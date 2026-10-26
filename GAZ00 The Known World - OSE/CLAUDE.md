@@ -58,6 +58,16 @@ Each book's `.md` file is the real source; edit that, then rebuild. Each kit's
 now archive-only. Don't edit them expecting it to reach the PDF; re-export over
 the `.md` file instead if a doc ever needs to be the source again.
 
+## Publishing a finished PDF to Drive
+
+This repo is the working copy; Google Drive (`/mnt/c/Users/RyanD/Google
+Drive/The Known World/...`) is only used as a distribution/sharing copy now
+— see `planning/project-overview.md`'s note at its top. If you do copy a
+freshly built PDF into a Drive-synced folder: **Drive sync can silently
+revert it to the previous version.** Wait a couple of minutes after copying,
+then check the file's size against the one you just built; if it reverted,
+copy it again.
+
 ## Shared house style
 
 - Page: cream `#fbf6ea`, dark red `#8b1a1a` Uncial headings, EB Garamond body,

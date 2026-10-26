@@ -69,7 +69,7 @@ Ys-Morath's final working wakes the Unmade, and the world begins to come apart. 
 - **Ysari survivors.** A few Ysari sleep and dream in Ithaqua's frozen library.
 - **Ys-Morath's human slaves.** Survivors at the empire's edges are the ancestors of some northern human peoples, barbarian kingdoms in the spirit of the Elric books, with an inherited dread of the Pale Lords.
 - **The southern elves' fate.** Deliberate: Ithaqua collects from elves who owed it, which deepens the elves' guilt.
-- **Peoples who reach the map later** (the Norse, the Ethengars, the Thyatians' ancestors): their forebears were among the survivors, and their gods travelled with them.
+- **Peoples who reach the map later** (the Norse, the Ethengars, the Thyatians' ancestors): their forebears were among the survivors, and their gods traveled with them.
 - **Broken Lands timing.** Shub-Niggurath is chained there in 3000 BC; the canyons are carved when the Glantri elves crack its seal in 1700 BC.
 
 ## The age of Nithia and the early peoples (2000–500 BC)
@@ -78,7 +78,7 @@ The Glantri elves crack the seal on Shub-Niggurath's prison, Tezcatlipoca steals
 
 | Date | Event | Change | Source |
 | --- | --- | --- | --- |
-| 1800 BC | Ilsundal plants the first Tree of Life with the blessing of *Rillifane Rallathil, the elven god of nature, whose roots are said to mingle with those of every plant in the world*, then passes from the world. The elves honour him among their gods; whether their prayers have truly raised him, even their priests cannot say. | Changed (2026-10-16): ascension is possible, but Ilsundal's is unconfirmed. | GAZ5 |
+| 1800 BC | Ilsundal plants the first Tree of Life with the blessing of *Rillifane Rallathil, the elven god of nature, whose roots are said to mingle with those of every plant in the world*, then passes from the world. The elves honor him among their gods; whether their prayers have truly raised him, even their priests cannot say. | Changed (2026-10-16): ascension is possible, but Ilsundal's is unconfirmed. | GAZ5 |
 | 1800 BC | *Moradin, the Soul Forger, remakes the ancient dwarves at his forge in the fires at the center of the world, turning them* into the modern, craft-minded race, forged to resist sorcery and corruption so they can never fall as Ys-Morath did. Replaces Kagyar. | Rewritten | GAZ6 |
 | 1800 BC | The Steel Wars divide the humanoid tribes. Plague, famine and massacres ravage Urzud and the population dwindles. | Kept | GAZ10 |
 | c. 1750–1700 BC | Eruptions and earthquakes split land away south of the Five Shires and Atruaghin lands, forming the islands of later Ierendi and the Minrothad/Dread isles. The Makai and the Malpheggi lizardmen are stranded, and the Meditor elves are left on the new Isles of Dread. The quakes also shake the Azcan jungle empire. Ierendi's kahuna say Cthulhu turned in its drowned tomb. | Changed (2026-10-16): Cthulhu's restlessness added. | GAZ4, GAZ9, GAZ14 |
@@ -131,7 +131,7 @@ The Glantri elves crack the seal on Shub-Niggurath's prison, Tezcatlipoca steals
 | 900 BC | Atruaghin returns to the Hollow World and begins the Mystic Conveyor. Removed with the Hollow World. | Cut | GAZ14 |
 | 896 BC | The first shadow elf expedition to the surface ends in disaster; few survive. | Kept | GAZ13 |
 | 811–784 BC | The Clanstrife breaks the hin lords (811–802), and the orcs crush the resistance and enslave the hin under the orc-king Thrail in the Time of Torment (801–784). | Kept | GAZ8 |
-| c. 800 BC | Atruaghin returns from his travels, leads the revolt that breaks the Red Orcs and raises the Atruaghin Plateau by a great working of Quetzalcoatl, the Law-Giver. Then he passes from the world, and his people's prayers raise him up as a demigod, the ancestor every clan honours. Alphatia has conquered the lands around its home continent, and the Milenian civilization is expanding. | Changed (2026-10-16): Atruaghin's ascension is real. | GAZ14, GAZ16 |
+| c. 800 BC | Atruaghin returns from his travels, leads the revolt that breaks the Red Orcs and raises the Atruaghin Plateau by a great working of Quetzalcoatl, the Law-Giver. Then he passes from the world, and his people's prayers raise him up as a demigod, the ancestor every clan honors. Alphatia has conquered the lands around its home continent, and the Milenian civilization is expanding. | Changed (2026-10-16): Atruaghin's ascension is real. | GAZ14, GAZ16 |
 | c. 800 BC | The Shiye elves settle in Alphatia, led by the elf-lord Eiryndul, whom they still revere as their patron. Replaces Eiryndul as an Immortal. | Rewritten | GAZ16 |
 | 800 BC | The ice recedes to the far north. Followers of Mealiden colonize Alfheim and begin the weather-change ceremonies. The elves drive the orcs out of the western open lands, and Darokin's human clans start building permanent settlements. | Kept | GAZ3, GAZ5, GAZ11 |
 | c. 795–792 BC | Tezcatlipoca turns Danel Tigerstripes and the Tiger Clan to his worship, and they take his jaguar as their sign. Stoneribs of the Bear Clan arrives too late and falls in single combat with Danel, but the clans' prayers raise him up, and he wanders the plateau ever after, testing each tribe's champion. Replaces Hattani becoming an Immortal. | Changed (2026-10-16) Tezcatlipoca replaces Nyarlathotep; Stoneribs (Gods book hero) replaces Hattani Stoneclaw. | GAZ14 |
@@ -152,7 +152,7 @@ The Glantri elves crack the seal on Shub-Niggurath's prison, Tezcatlipoca steals
 - **Akkila-Khan as Hastur's lich.** Still active in 1000 AC, behind the plague of 802 AC and nursing his grudge against the Ethengars.
 - **Lolth betraying Aengmor.** The Spider Queen of the Gods book betrays the underground elves; the survivors then raise their own god, Aelvorn. Tezcatlipoca, not Nyarlathotep, corrupts the Azcans (changed 2026-10-16).
 - **Atruaghin's ascension.** Real: Quetzalcoatl's favor gave him his long life, and his people's worship made him a demigod, as in *Gods of the Known World*. Cú Chulainn and Stoneribs were raised by their peoples' prayers. Ilsundal's and Mealiden's ascensions stay unconfirmed.
-- **Wogar.** Raised by his tribe's worship as the Red Orcs' war god. He has no entry in *Gods of the Known World* yet.
+- **Wogar.** Raised by his tribe's worship as the Red Orcs' war god. Added to *Gods of the Known World* 2026-10-17 (Nonhumans' Deities).
 - **Heroes from the Gods book** (2026-10-16). Cú Chulainn, Scáthach and the Master of the Hunt replace Halav, Petra and Zirchev; Qagwaaz replaces Tahkati Stormtamer; Yanauluha replaces Mahmatti Running Elk; Stoneribs replaces Hattani Stoneclaw.
 - **The Tuath** (2026-10-16). The Traldar are now the Tuath, a Celtic people; *Traladarans* and *Traladara* are the Thyatians' names for them and their land. Karameikos under Thyatis is the setting's Celts-and-Rome.
 - **Nithia's fall.** Nyarlathotep's doing, wearing a pharaoh's face, as *Gods of the Known World* hints. The forgetting killed Nithia's gods everywhere except in Thothia and among the Hutaaka.
@@ -368,8 +368,8 @@ Every bracketed tag in the rewrite, collected as eras are finished. Together the
 | *Cú Chulainn, Scáthach, the Master of the Hunt (filled; Gods of the Known World)* | The Tuath's heroes at the Ford of the Bolga; the Song of the Hound | Nithia (1000 BC) | Halav, Petra and Zirchev |
 | *Qagwaaz, Yanauluha, Stoneribs (filled; Gods of the Known World)* | Heroes of the Atruaghin clans | Nithia (1675–452 BC) | Tahkati Stormtamer, Mahmatti Running Elk, Hattani Stoneclaw |
 | *Quetzalcoatl, the Law-Giver (filled; Gods of the Known World)* | Grants Atruaghin his long life and powers the raising of the Atruaghin Plateau | Nithia (1265, c. 800 BC) | Ahuatzil; Atruaghin's Immortality |
-| *Aelvorn, the Light Below (born of the shadow elves' prayer)* | The god the shadow elves raise after Nyarlathotep's betrayal; chooses their kings through its shamans. Not yet in *Gods of the Known World* | Nithia (1104, 1040 BC); 500–900 AC (582 AC) | Rafiel and the Refuge of Stone |
-| *Wogar (raised by his tribe's worship)* | The Red Orcs' war god. Not yet in *Gods of the Known World* | Nithia (1263 BC) | Wogar's Immortality; Drazoggoth answering in his name |
+| *Aelvorn, the Light Below (filled; Gods of the Known World)* | The god the shadow elves raise after Nyarlathotep's betrayal; chooses their kings through its shamans | Nithia (1104, 1040 BC); 500–900 AC (582 AC) | Rafiel and the Refuge of Stone |
+| *Wogar (filled; Gods of the Known World)* | The Red Orcs' war god, raised by his tribe's worship | Nithia (1263 BC) | Wogar's Immortality; Drazoggoth answering in his name |
 | *The Celtic gods (filled; Gods of the Known World)* | The Tuath's gods after the Hutaaka abandon them; Lugh and Goibhnie teach and arm Cú Chulainn | Nithia (1000 BC) | The Traladaran patrons |
 | *Nithia's Egyptian gods* | Forgotten and starved when Nithia is erased; survive only in Thothia and among the Hutaaka | Nithia (500 BC) | The Immortals' curse |
 | *The Oasis Cities gods (filled; Gods of the Known World)* | The Alasiyans' gods after Nithia is forgotten; Al-Kalim's faith | 500 BC; 826 AC | The Sumerian Guardians |

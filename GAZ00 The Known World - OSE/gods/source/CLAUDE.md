@@ -4,11 +4,11 @@ A *Deities & Demigods*-style book for the Known World (Mystara), with every god 
 
 ## Files in this folder
 
-- `gods.md`: **the source text of the book.** Edit this, then rebuild. (It was exported from a Claude Doc, which is now only an archive.)
+- `gods.md`: **the source text of the book.** Edit this, then rebuild. It was exported from the Gods doc's current book tab. (That doc still has an older, out-of-date book tab from before Thothia and the Unmade were added — ignore or delete it; `gods.md` is the only source now, doc or no doc.)
 - `build.py`, `style.css`: turn `gods.md` into `Gods_of_the_Known_World.pdf`.
 - `cover.jpg`, `img/`: the cover and the 43 prepared images. `fonts/`: Uncial Antiqua and EB Garamond.
 - `prepare_images.py`: processes a raw render from `../images/` into a build-ready file in `img/`, per the rules below.
-- `Gods_of_the_Known_World_Art_Prompts.txt` (images 1–20) and `..._2.txt` (21–32): image prompts, as a file name on one line and the prompt on the next. Images 33–43 (Thothia and the Unmade) have no recorded prompts yet.
+- `Gods_of_the_Known_World_Art_Prompts.txt` (images 1–20), `..._2.txt` (21–32), and `..._3.txt` (33–43, Thothia and the Unmade): image prompts, as a file name on one line and the prompt on the next. Every image can now be regenerated from a saved prompt. Note: these prompt files use British spelling ("colour", "armour", "grey") consistently across all three — that's the established convention for this file specifically (prompt text for an image generator, not reader-facing prose), unlike the book text itself.
 
 ## Building the PDF
 
@@ -64,4 +64,3 @@ Save the original with its numbered file name into `../images/`, then run `pytho
 
 - A line-by-line prose proofread has not been done.
 - The `24_spot_gruumsh` image looks like a dwarf; it could be regenerated with "tusked orc face, no beard" added to its prompt.
-- Images 33–43 (Thothia and the Unmade) are processed and wired into `build.py`, but have no entries yet in the art-prompt `.txt` files, so they can't be regenerated from a saved prompt if needed.

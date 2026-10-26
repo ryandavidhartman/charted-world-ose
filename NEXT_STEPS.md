@@ -80,24 +80,44 @@ explicitly the *last* item in the agreed order, after 1–3 above are done.
 
 - **Gods of the Known World:** no line-by-line prose proofread yet;
   `24_spot_gruumsh` reads as a dwarf, not an orc, and could be regenerated
-  with "tusked orc face, no beard" added to its prompt; images 33–43
-  (Thothia, the Unmade) are built and wired into `build.py` but have no
-  saved prompts in the art-prompt `.txt` files.
+  with "tusked orc face, no beard" added to its prompt. (Resolved
+  2026-10-26: images 33–43 now have saved prompts in
+  `Gods_of_the_Known_World_Art_Prompts_3.txt`.)
 - **DM's Book / Player's Guide:** no line-by-line prose proofread yet.
 
 ## Reference
+
+**Which source to trust, when two disagree:**
+- **Dates and events:** `planning/unified-timeline.md` (the Campaign
+  Rewrite) is the authority. The DM's Book's Appendix A is a condensed
+  derivative of it, not the other way around.
+- **Design decisions** (cosmology, naming, god/hero swaps): `planning/
+  cosmology-decisions.md` is the authority.
+- **Everything else in `planning/`** (`project-overview.md`,
+  `timeline-faithful-pass.md`, `each-nation-in-half-a-page.pdf`,
+  `experimental/`) is background, not canon to override either of the above.
+  The still-older docs mentioned in `project-overview.md` (World Backbone,
+  Setting Decisions, Pantheon, The Book of Gods and Fiends, the early
+  Player's Guide and Karameikos drafts) predate the current cosmology
+  entirely and shouldn't override anything.
 
 - `planning/project-overview.md` — where things lived before the git move
   (now superseded by this repo's own structure — see the note at its top),
   and the full session log this plan was drawn from.
 - `planning/cosmology-decisions.md` — the design rulebook (the Maker, the
   Unmade as the Cthulhu Mythos beings, gods born from prayer, Ys-Morath
-  replacing Blackmoor, the Tuath names, hero/god swaps). The source to check
-  future content against for consistency.
+  replacing Blackmoor, the Tuath names, hero/god swaps).
 - `planning/unified-timeline.md` — the full era-by-era campaign timeline
-  (exported 2026-10-26 from the live Claude Doc), with a Change column per
-  row (Kept / Rewritten / New / Cut, some with a dated note), a Source
-  column naming the originating gazetteer, review notes per era, and a
-  Placeholder register at the end. The DM's Book's Appendix A timeline is a
-  condensed derivative of this; this file has the reasoning and sourcing
-  Appendix A doesn't carry.
+  (exported 2026-10-26 from the live Claude Doc, and updated the same day:
+  fixed two stale placeholder-register rows that still said Aelvorn and
+  Wogar weren't in the Gods book — they were added 2026-10-17 — and an
+  American-spelling pass), with a Change column per row (Kept / Rewritten /
+  New / Cut, some with a dated note), a Source column naming the
+  originating gazetteer, review notes per era, and a Placeholder register
+  at the end. The DM's Book's Appendix A timeline is a condensed derivative
+  of this; this file has the reasoning and sourcing Appendix A doesn't
+  carry.
+- `planning/timeline-faithful-pass.md` — the predecessor doc: a more literal
+  chronology straight from the Gazetteers, before the campaign's own
+  cosmology was applied. Superseded by `unified-timeline.md` for anything
+  the two disagree on.
