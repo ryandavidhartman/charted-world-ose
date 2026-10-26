@@ -1,0 +1,56 @@
+"""Process raw rendered art into build-ready images for img/.
+
+Usage: python3 prepare_images.py NN_opener_name.jpg NN_spot_name.jpg ...
+Reads each file from ../images/, processes by its opener/spot naming
+convention (see CLAUDE.md "Preparing new images"), and writes the result
+to img/ under the same filename. The cover and map.jpg are used unchanged
+and should not be passed to this script.
+"""
+import sys
+from PIL import Image
+
+SRC_DIR = '../images'
+DST_DIR = 'img'
+PAPER = (0xfb, 0xf6, 0xea)  # #fbf6ea
+
+
+def process_opener(name):
+    im = Image.open(f'{SRC_DIR}/{name}').convert('RGB')
+    w, h = im.size
+    target_h = w // 2  # crop to exactly 2:1
+    top = (h - target_h) // 2
+    im = im.crop((0, top, w, top + target_h))
+    im.save(f'{DST_DIR}/{name}', quality=92)
+
+
+def process_spot(name):
+    im = Image.open(f'{SRC_DIR}/{name}').convert('RGB')
+    # lighten each channel by 255/232, capped at 255
+    lighten = [min(255, round(i * 255 / 232)) for i in range(256)]
+    im = im.point(lighten * 3)
+    # multiply by the paper colour so white paper turns cream
+    r, g, b = im.split()
+    mult_r = [round(i * PAPER[0] / 255) for i in range(256)]
+    mult_g = [round(i * PAPER[1] / 255) for i in range(256)]
+    mult_b = [round(i * PAPER[2] / 255) for i in range(256)]
+    r = r.point(mult_r)
+    g = g.point(mult_g)
+    b = b.point(mult_b)
+    im = Image.merge('RGB', (r, g, b))
+    im.save(f'{DST_DIR}/{name}', quality=92)
+
+
+def main(names):
+    for name in names:
+        if '_opener_' in name:
+            process_opener(name)
+            print(f'opener: {name}')
+        elif '_spot_' in name:
+            process_spot(name)
+            print(f'spot:   {name}')
+        else:
+            print(f'skip (not opener/spot, copy unchanged if needed): {name}')
+
+
+if __name__ == '__main__':
+    main(sys.argv[1:])

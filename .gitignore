@@ -1,0 +1,17 @@
+# Build output (regenerate with each book's build.py) — not tracked.
+*.html
+Gods_of_the_Known_World.pdf
+The_Known_World_DMs_Book.pdf
+The_Known_World_Players_Guide.pdf
+
+# Original build-kit archives — redundant once extracted into source form.
+*.zip
+
+# Windows/Google Drive housekeeping files.
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc

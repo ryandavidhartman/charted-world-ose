@@ -1,0 +1,81 @@
+# The Known World (GAZ00, OSE)
+
+A three-book PDF series for an Old-School Essentials (OSE) take on the Known World
+(Mystara), set in 1000 AC. Each book is a self-contained Python/WeasyPrint build in
+its own kit folder, with its own `CLAUDE.md` for the details specific to that book.
+
+## The three books
+
+| Book | Kit folder | Shipped PDF |
+|---|---|---|
+| Player's Guide | `Player Book/pgkit/` | `Player Book/The_Known_World_Players_Guide.pdf` |
+| DM's Book | `DM Book/dmkit/` | `DM Book/The_Known_World_DMs_Book.pdf` |
+| Gods of the Known World | `gods/source/` | `gods/Gods_of_the_Known_World.pdf` |
+
+Open a kit folder to work on that book — its `CLAUDE.md` there has the chapter
+list, image maps, and open items. This file only covers what's shared across all
+three.
+
+## Common build steps
+
+Each kit folder has its own `<name>.md` source, `build.py`, `style.css`,
+`cover.jpg`, `img/`, and `fonts/` (Uncial Antiqua + EB Garamond, identical copies
+in all three kits). To build any one of them:
+
+```
+cd <kit folder>
+pip install weasyprint markdown
+python3 build.py
+```
+
+WeasyPrint needs the Pango/GTK libraries. On Windows, install them as the
+WeasyPrint docs describe (e.g. via MSYS2), or run the build under WSL — this
+machine's WSL already has them, so only `pip install` is needed there.
+
+After a successful build, copy the new PDF from the kit folder up to the book's
+own folder (the paths in the table above) — that's the one treated as "shipped."
+
+## One source of truth
+
+Each book's `.md` file is the real source; edit that, then rebuild. Each kit's
+`README.txt` still names the old Claude Doc it was exported from — those docs are
+now archive-only. Don't edit them expecting it to reach the PDF; re-export over
+the `.md` file instead if a doc ever needs to be the source again.
+
+## Shared house style
+
+- Page: cream `#fbf6ea`, dark red `#8b1a1a` Uncial headings, EB Garamond body,
+  two columns.
+- Header: "The Known World" (series name) at top left, chapter title at top
+  right. Footer: the individual book's title (not the series name) and the page
+  number.
+- `style.css` is forked per book from a common base — each adds its own footer
+  label and small per-book rules (e.g. the DM's Book and Player's Guide add an
+  `h4` level and a full-bleed `mappage` layout that the Gods book doesn't need).
+  Keep deltas between the three small and intentional; don't let them drift
+  without a reason.
+- American spelling throughout ("honor", "armor") — this was flagged as an open
+  item during the Gods book's port but all three `.md` files already use
+  American spelling, so it's resolved.
+
+## Images
+
+All three books follow the same prepared-image convention (documented in each
+kit's own `CLAUDE.md`, with a `prepare_images.py` script in each kit folder):
+- **Chapter openers** (`NN_opener_<name>.jpg`, full colour): centre-crop to 2:1.
+- **Spot illustrations** (`NN_spot_<name>.jpg`, black ink on white): lighten
+  each channel by ×255/232 (capped at 255), then multiply by the paper colour
+  `#fbf6ea` so the white paper turns cream.
+- Raw/original renders live in each book's own `images/` folder next to its kit
+  folder (e.g. `DM Book/images/`), one level up from `img/`.
+- The DM's Book and Player's Guide both place `img/map.jpg` — Thorfinn Tait's
+  *Known World* map from the Atlas of Mystara, used under CC BY-NC-SA 4.0 with
+  attribution in the caption — as a full-bleed page early in the book. Don't
+  recrop or reprocess this one; it's used as supplied.
+- Covers and frontispieces are used unchanged in every book.
+
+## Open items (series-wide)
+
+- No cross-book consistency pass has been done (terminology, calendar dates,
+  cross-references between books). Each book was written and ported
+  independently.
