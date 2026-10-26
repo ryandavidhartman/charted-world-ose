@@ -1,0 +1,77 @@
+# Known World OSE — project scope
+
+The full project: convert **every one of the fourteen original TSR Gazetteers**
+(GAZ1–14), plus Thyatis and Alphatia from the *Dawn of the Emperors* boxed set
+(split into GAZ15 and GAZ16), into new Old-School Essentials books — **plus an
+entirely new GAZ00**, covering what's common to the whole campaign rather than
+converting any single original gazetteer. That's 17 units in total. GAZ00 is
+the only one finished so far.
+
+Each regional gazetteer (GAZ01–16) becomes a **Player's Guide + DM's Book
+pair** — no separate Gods book per region; `Gods of the Known World` (part of
+GAZ00) already covers every land's pantheon. GAZ00 itself is the exception,
+with three books instead of two (DM's Book, Player's Guide, and the Gods book).
+
+## Status
+
+| # | Gazetteer | Status |
+|---|---|---|
+| 00 | The Known World (new, campaign-wide) | ✅ Done — three books, in this repo (`GAZ00 The Known World - OSE/`) |
+| 01 | Karameikos | 🟡 Draft PDFs exist in Drive (DM's Book + Player's Guide), dated before the Tuath/Celtic rename, no build kit — not yet in this repo |
+| 02 | Ylaruam | ⬜ Not started |
+| 03 | Glantri | ⬜ Not started |
+| 04 | Ierendi | ⬜ Not started |
+| 05 | Alfheim | ⬜ Not started |
+| 06 | Rockhome | ⬜ Not started |
+| 07 | Northern Reaches | ⬜ Not started |
+| 08 | Five Shires | ⬜ Not started |
+| 09 | Minrothad | ⬜ Not started |
+| 10 | Orcs of Thar | ⬜ Not started |
+| 11 | Darokin | 🟡 ~50 character/location images prepared in Drive, no text, no PDFs, no build kit yet — earlier stage than Karameikos |
+| 12 | Ethengar | ⬜ Not started |
+| 13 | Shadow Elves | ⬜ Not started |
+| 14 | Atruaghin | ⬜ Not started |
+| 15 | Thyatis | ⬜ Not started (source: the *Dawn of the Emperors* boxed set, not yet split from Alphatia) |
+| 16 | Alphatia | ⬜ Not started (same source as 15) |
+
+Per `planning/setting-decisions.md`'s 2026-10-13 decision log entry, the
+agreed order is **Karameikos, then Darokin**, and only after GAZ00's own
+`NEXT_STEPS.md` items (the Shaman class, the DM's Book usability review, the
+rules/consistency pass) are finished.
+
+## Drive folder naming — what to trust, what to leave out of git
+
+In `/mnt/c/Users/RyanD/Google Drive/The Known World/`, each gazetteer has up
+to two folders:
+- **`GAZxx ... (Basic)`** — the **original TSR Gazetteer**, a copyrighted,
+  commercially published product (PDF, often with a map zip). This is
+  reference material to convert *from*, never content to track in git. Treat
+  it exactly like the books already in `reference/`: a personal copy, kept
+  local, gitignored. (Confirmed by checking one: `GAZ02 ... (Basic)` holds
+  `GAZ2-9194-The_Emirates_of_Ylaruam.pdf` — a TSR product code, same pattern
+  as the Deities & Demigods and X1 PDFs already in `reference/`.)
+- **`GAZxx ... - OSE`** — **this project's own converted content**: your
+  prose, your prepared art, eventually a build kit. This is what gets
+  migrated into this repo, the same way GAZ00 was (see
+  `GAZ00 The Known World - OSE/CLAUDE.md` for exactly how that migration and
+  its build pipeline work — every future gazetteer should follow the same
+  pattern: its own top-level folder here, its own kit subfolder with
+  `<name>.md`/`build.py`/`style.css`/`fonts/`/`img/`, its own `CLAUDE.md`).
+
+When a `- OSE` folder's `images/` mixes your own prepared art with scans from
+the original product (as `GAZ11 Darokin - OSE/images/` currently does), sort
+that out *before* migrating: your art goes into the repo, the scans go into
+`reference/` instead.
+
+## Shared project files (apply across all 17 units, not just GAZ00)
+
+- `NEXT_STEPS.md` — currently all GAZ00 items; will grow per-gazetteer
+  sections as regional work starts.
+- `planning/` — cosmology, timeline, and design decisions apply campaign-wide,
+  not just to GAZ00. Every regional book should be checked against
+  `planning/cosmology-decisions.md` and `planning/unified-timeline.md` the
+  same way GAZ00's books are.
+- `reference/` — gitignored; personal copies of copyrighted source material
+  (the original Gazetteers, D&DG, X1, the OSE Demonic Grimoire). Grows as
+  each gazetteer's `(Basic)` folder gets its PDF copied in, on demand, not
+  all at once.

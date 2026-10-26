@@ -1,8 +1,12 @@
 # The Known World (GAZ00, OSE)
 
-A three-book PDF series for an Old-School Essentials (OSE) take on the Known World
-(Mystara), set in 1000 AC. Each book is a self-contained Python/WeasyPrint build in
-its own kit folder, with its own `CLAUDE.md` for the details specific to that book.
+GAZ00 is one of 17 units in the full project (see `../CLAUDE.md` at the repo
+root for the whole scope and status of the other sixteen) — the only one that
+isn't a conversion of an original TSR Gazetteer. It's new material covering
+what's common to the whole campaign: a three-book PDF series for an
+Old-School Essentials (OSE) take on the Known World (Mystara), set in 1000
+AC. Each book is a self-contained Python/WeasyPrint build in its own kit
+folder, with its own `CLAUDE.md` for the details specific to that book.
 
 ## The three books
 
