@@ -7,14 +7,26 @@ and git on 2026-10-26. Each item below was checked against the *current*
 
 ## 1. Build the Shaman class (not started)
 
-The plan: a base **Shaman** class (an OSE druid variant) in a **Player's
-Guide appendix**, with region-specific variants there (Ethengar, Atruaghin)
-and the humanoid / shadow-elf versions as DM-only material in the **DM's
-Book**. The Gods book's own Shamans write-up should then shrink to a pointer
-at the appendix instead of repeating the rules, and a broken DM's Book
-reference should be fixed.
+Decided (confirmed 2026-10-26, from the old session's notes):
+- A base **Shaman** class (an OSE druid variant: alignment per the god
+  served, leather armor + wooden shield + the god's favored weapon, a drum
+  as holy symbol, a 7th-level spirit journey, turns spirits/ghosts instead
+  of undead) goes in a **Player's Guide appendix**, with the **Ethengar**
+  and **Atruaghin** regional variants as named, playable write-ups there.
+- **Shadow-elf** and **Broken Lands humanoid** shamans get their own named
+  write-ups too — not generic — but placed in the **DM's Book** instead,
+  as NPC classes, or player classes only with the DM's permission. For the
+  shadow elves, `planning/cosmology-decisions.md` already has the specifics
+  to write from: Aelvorn's shamans reach at most 9th level, choose the
+  shadow-elf kings, and teach that Aelvorn is older than the sun.
+- The Gods book's own Shamans write-up should shrink to a pointer at the
+  Player's Guide appendix instead of repeating the rules.
+- **Not yet decided:** the Shaman's spell list. Using the OSE druid list
+  with a handful of region-appropriate swaps (e.g. for a steppe or desert
+  shaman) is a reasonable default — flagging it here as an assumption to
+  confirm, not a settled decision, before it's written.
 
-Checked against the current files (2026-10-26) — **none of this is done yet**:
+Checked against the current files (2026-10-26) — **none of this is built yet**:
 - `gods/source/gods.md`: the Eternal Sky chapter still has the *full* inline
   "### Shamans" section (alignment, armor/shield, the drum, spirit journey,
   turning spirits) — not trimmed to a pointer.
@@ -23,7 +35,8 @@ Checked against the current files (2026-10-26) — **none of this is done yet**:
   variant of the druid; ask your DM" with nothing to point to yet.
 - `DM Book/dmkit/dm.md` line ~1374 still has the broken reference: *"see
   Shaman — OSE Druid Variant"* — that document doesn't exist anywhere in the
-  project. This needs to point at the new PG appendix once it exists.
+  project. This needs to point at the new PG appendix once it exists. No
+  shadow-elf or Broken Lands humanoid shaman write-up exists yet either.
 
 ## 2. DM's Book usability review (not started)
 
@@ -81,3 +94,10 @@ explicitly the *last* item in the agreed order, after 1–3 above are done.
   Unmade as the Cthulhu Mythos beings, gods born from prayer, Ys-Morath
   replacing Blackmoor, the Tuath names, hero/god swaps). The source to check
   future content against for consistency.
+- `planning/unified-timeline.md` — the full era-by-era campaign timeline
+  (exported 2026-10-26 from the live Claude Doc), with a Change column per
+  row (Kept / Rewritten / New / Cut, some with a dated note), a Source
+  column naming the originating gazetteer, review notes per era, and a
+  Placeholder register at the end. The DM's Book's Appendix A timeline is a
+  condensed derivative of this; this file has the reasoning and sourcing
+  Appendix A doesn't carry.
