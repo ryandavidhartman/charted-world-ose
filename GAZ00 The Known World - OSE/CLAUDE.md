@@ -21,16 +21,16 @@ three.
 - `../NEXT_STEPS.md` (repo root): the current task list, folded in from the
   plan below and checked against the actual `.md` files as of 2026-10-26.
   Start here before picking up new work.
-- `../planning/project-overview.md`, `../planning/cosmology-decisions.md`, and
-  `../planning/unified-timeline.md` (repo root): the design-decision record
-  from the project's time as a set of Claude Docs — core cosmology (the
-  Maker, the Unmade as the Cthulhu Mythos beings, gods born from prayer), the
-  Ys-Morath/Tuath naming decisions, hero/god swaps, and the full era-by-era
-  campaign timeline with its Change/Source columns and review notes (the DM's
-  Book's Appendix A is a condensed derivative of it). Check new content
-  against `cosmology-decisions.md` and `unified-timeline.md` for consistency.
-  `project-overview.md` carries a note at its top marking which sections are
-  now superseded by this repo's own structure.
+- `../planning/` (repo root): the design-decision record from the project's
+  time as a set of Claude Docs — `cosmology-decisions.md` (core cosmology,
+  Ys-Morath/Tuath naming, hero/god swaps — the design authority),
+  `unified-timeline.md` (the full era-by-era timeline — the dates
+  authority), `timeline-faithful-pass.md` and `setting-decisions.md` (older,
+  superseded layers kept for reasoning and DM secrets not carried forward
+  elsewhere), and `project-overview.md` (session log, with a note at its top
+  marking which sections are superseded by this repo's own structure). See
+  `../NEXT_STEPS.md`'s Reference section for which source wins when two
+  disagree.
 
 ## Common build steps
 

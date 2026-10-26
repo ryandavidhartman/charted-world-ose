@@ -95,11 +95,19 @@ explicitly the *last* item in the agreed order, after 1–3 above are done.
   cosmology-decisions.md` is the authority.
 - **Everything else in `planning/`** (`project-overview.md`,
   `timeline-faithful-pass.md`, `each-nation-in-half-a-page.pdf`,
-  `experimental/`) is background, not canon to override either of the above.
-  The still-older docs mentioned in `project-overview.md` (World Backbone,
-  Setting Decisions, Pantheon, The Book of Gods and Fiends, the early
-  Player's Guide and Karameikos drafts) predate the current cosmology
-  entirely and shouldn't override anything.
+  `setting-decisions.md`, `experimental/`) is background, not canon to
+  override either of the above. `setting-decisions.md` carries its own
+  banner saying so, but is kept for its DM secrets and flavor detail — see
+  its own entry below. The still-older docs it names in turn (World
+  Backbone, Pantheon, The Book of Gods and Fiends, the early Player's Guide
+  and Karameikos drafts, the Punchlist, the Handoff Brief, the Desktop
+  Handoff) predate the current cosmology, were explicitly retired by the
+  user on 2026-10-13, and shouldn't override anything either.
+- **Example of the hierarchy actually mattering:** `setting-decisions.md`
+  says the Radiance was "cut entirely" from Glantri's cosmology (2026-10-08).
+  `cosmology-decisions.md`'s "Open threads" instead treats the Radiance as
+  an unresolved hook — possibly the bleeding heart of an Unmade. The newer
+  doc wins: the Radiance isn't cut, it's an open thread.
 
 - `planning/project-overview.md` — where things lived before the git move
   (now superseded by this repo's own structure — see the note at its top),
@@ -121,3 +129,18 @@ explicitly the *last* item in the agreed order, after 1–3 above are done.
   chronology straight from the Gazetteers, before the campaign's own
   cosmology was applied. Superseded by `unified-timeline.md` for anything
   the two disagree on.
+- `planning/setting-decisions.md` — the design doc one layer further back
+  than `cosmology-decisions.md`: the original Demonic Grimoire/fiend-based
+  framework (Infernus, Avaraz, Ghursag, etc.) that the Unmade later
+  replaced. Its framework is superseded, but it's kept for material that
+  wasn't carried forward anywhere else: the full "Working of the Unending
+  Crown" mechanics (Aelrhyn the White, the Unending Crown artifact, why
+  Avaraz froze Ys-Morath instead of ending it, Honor Island's Observatory
+  secretly fed by the sleepers' dreams), DM secrets (Al-Kalim trapped in
+  Enki's deep, the Night Spider is Set, vampirism's Ysari origin, Koriszegy,
+  the Iron Ring), and a long dated decision log with flavor details for
+  gods already in the current books (Odin, Thor, Zeus, Athena, Ra, Ptah,
+  Thoth, and others). Also confirms the full intended project scope: a core
+  pair plus the Gods book (done), then sixteen regional book pairs — one
+  per nation, Karameikos and Darokin explicitly named as the first two in
+  line.
