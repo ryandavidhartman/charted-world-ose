@@ -1,0 +1,58 @@
+NAME MAPPING: ORIGINAL -> NEW
+=============================
+
+NATIONS AND REGIONS
+Principalities of Glantri         -> Principalities of Veyrecourt
+Rockhome                          -> Deepcairn
+Atruaghin Clans                   -> Clans of Tavoruk
+Republic of Darokin               -> Republic of Callowmere
+Alfheim (elf kingdom, Canolbarth) -> Sylvaine
+Emirate of Ylaruam                -> Emirate of Qasirah
+The Five Shires                   -> The Five Hollows
+Grand Duchy of Karameikos         -> March of Valdren
+Kingdom of Ierendi                -> Kingdom of Corallis
+Minrothad Guilds                  -> Saltmere Compact
+Empire of Thyatis                 -> Empire of Aurelion
+Thanegioth Archipelago            -> Mistveil Isles
+Ethengar Khanate                  -> Torghul Khanate
+Heldann Freeholds                 -> Skaldmark Freeholds
+Kingdom of Vestland               -> Kingdom of Vesthavn
+Kingdom of Ostland                -> Kingdom of Austrheim
+Soderfjord Jarls                  -> Sundvik Jarldoms
+The Broken Lands                  -> The Shattered Reach
+
+CITIES
+Glantri City                      -> Veyre
+Darokin (city, capital)           -> Callowmere
+Selenica                          -> Harrowgate
+Zeaburg                           -> Sæborg
+Norrvik                           -> Nyvik
+Soderfjord                        -> Sundvik
+Specularum                        -> Glasshaven
+Ylaruam (city)                    -> Al-Qasir
+Biazzan                           -> Bezrah
+Tel Akbir                         -> Tel Hareth
+Kerendas                          -> Corventis
+Corunglain                        -> Coldbridge
+Akorros                           -> Larkwater
+Akesoli                           -> Orriston
+Castellan                         -> Vardhold
+Minrothad (city)                  -> Brinehold
+Ierendi (city)                    -> Port Corallis
+Thyatis (city, imperial capital)  -> Aurelion
+
+GEOGRAPHY
+Altan Tepe Mountains              -> Greyspine Mountains
+Lake Amsorak                      -> Lake Orrisane
+Streel River                      -> River Brindle
+Malpheggi Swamp                   -> Mirefen
+Canolbarth Forest                 -> Elderwold
+Alasiyan Desert                   -> Sahrun Waste
+Cruth Mountains                   -> Cragmoor Hills
+Isle of Dread                     -> Isle of Ashmaw
+Volcano (Altan Tepe, unnamed)     -> Emberhorn
+Volcano (Vestland, unnamed)       -> Skarnfell
+
+PEOPLE
+Atruaghin (legendary hero)        -> Tavoruk
+Duke Stephan Karameikos           -> Duke Aurek Valdren

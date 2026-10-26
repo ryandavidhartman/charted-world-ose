@@ -15,3 +15,8 @@ Thumbs.db
 # Python
 __pycache__/
 *.pyc
+
+# Third-party reference material (published, copyrighted books and modules
+# used for conversion reference). Kept locally so a Claude Code session can
+# read them, but never tracked or pushed — see reference/README.md.
+/reference/
