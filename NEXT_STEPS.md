@@ -103,11 +103,19 @@ explicitly the *last* item in the agreed order, after 1–3 above are done.
   and Karameikos drafts, the Punchlist, the Handoff Brief, the Desktop
   Handoff) predate the current cosmology, were explicitly retired by the
   user on 2026-10-13, and shouldn't override anything either.
-- **Example of the hierarchy actually mattering:** `setting-decisions.md`
-  says the Radiance was "cut entirely" from Glantri's cosmology (2026-10-08).
-  `cosmology-decisions.md`'s "Open threads" instead treats the Radiance as
-  an unresolved hook — possibly the bleeding heart of an Unmade. The newer
-  doc wins: the Radiance isn't cut, it's an open thread.
+- **The Radiance — not actually a conflict, despite looking like one.**
+  `setting-decisions.md` says the Radiance (GAZ3's buried artifact of
+  advanced pre-catastrophe technology, with a radiation-based explanation)
+  is "cut entirely" (2026-10-08). That's final and unqualified: **all of
+  Blackmoor as a technologically advanced civilization is gone**, full
+  stop, replaced everywhere by Ys-Morath (sorcery and pacts, not devices).
+  Confirmed again by the user 2026-10-26. `cosmology-decisions.md`'s "Open
+  threads" entry — something in Glantri possibly being the bleeding heart
+  of an Unmade — is a *different, unrelated* idea that happens to reuse the
+  name "Radiance." It was never a proposal to revive the cut tech artifact,
+  so there's nothing here for the source hierarchy to resolve. If that open
+  thread is ever written up, give it a different name to stop the two from
+  reading as the same decision.
 
 - `planning/project-overview.md` — where things lived before the git move
   (now superseded by this repo's own structure — see the note at its top),
