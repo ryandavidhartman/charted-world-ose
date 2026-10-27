@@ -32,7 +32,7 @@ SAME_PAGE = ('The Known World at a glance',)   # chapters that follow on without
 # art: spots before an h3, spots at the start of a chapter, openers under a chapter title
 SPOTS_H3 = {'What remains':'dm05_spot_sleeper','The Unmade':'dm06_spot_seal','The Lords of Death and undeath':'dm07_spot_lords'}
 SPOTS_H2 = {'The secrets register':'dm08_spot_secrets'}
-OPENERS = {'The shape of history':'dm01_opener_history','Ys-Morath and the Ysari':'dm02_opener_ysmorath','Nithia and its legacy':'dm03_opener_nithia','The cosmology':'dm04_opener_cosmology'}
+OPENERS = {'The shape of history':'dm01_opener_history','Ys-Morath and the Ysari':'dm02_opener_ysmorath','Nekhara and its legacy':'dm03_opener_nithia','The cosmology':'dm04_opener_cosmology'}
 def fig(cls, f): return f'<figure class="{cls}"><img src="img/{f}.jpg"></figure>' if os.path.exists(f'img/{f}.jpg') else ''
 for h, f in SPOTS_H3.items():
     tag = f'<h3>{h}</h3>'

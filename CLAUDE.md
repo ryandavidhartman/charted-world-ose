@@ -14,30 +14,34 @@ with three books instead of two (DM's Book, Player's Guide, and the Gods book).
 
 ## Status
 
-| # | Gazetteer | Status |
-|---|---|---|
-| 00 | The Known World (new, campaign-wide) | ✅ Done — three books, in this repo (`GAZ00 The Known World - OSE/`) |
-| 01 | Karameikos | 🟡 Draft PDFs exist in Drive (DM's Book + Player's Guide), dated before the Tuath/Celtic rename, no build kit — not yet in this repo |
-| 02 | Ylaruam | ⬜ Not started |
-| 03 | Glantri | ⬜ Not started |
-| 04 | Ierendi | ⬜ Not started |
-| 05 | Alfheim | ⬜ Not started |
-| 06 | Rockhome | ⬜ Not started |
-| 07 | Northern Reaches | ⬜ Not started |
-| 08 | Five Shires | ⬜ Not started |
-| 09 | Minrothad | ⬜ Not started |
-| 10 | Orcs of Thar | ⬜ Not started |
-| 11 | Darokin | 🟡 ~50 character/location images prepared in Drive, no text, no PDFs, no build kit yet — earlier stage than Karameikos |
-| 12 | Ethengar | ⬜ Not started |
-| 13 | Shadow Elves | ⬜ Not started |
-| 14 | Atruaghin | ⬜ Not started |
-| 15 | Thyatis | ⬜ Not started (source: the *Dawn of the Emperors* boxed set, not yet split from Alphatia) |
-| 16 | Alphatia | ⬜ Not started (same source as 15) |
+| # | Gazetteer (TSR) | New name | Status |
+|---|---|---|---|
+| 00 | The Known World (new, campaign-wide) | — | ✅ Done — three books, in this repo (`GAZ00 The Known World - OSE/`) |
+| 01 | Karameikos | March of Valdren | 🟡 Draft PDFs exist in Drive (DM's Book + Player's Guide), dated before the Tuath/Celtic rename, no build kit — not yet in this repo |
+| 02 | Ylaruam | Emirates of Qasirah | ⬜ Not started |
+| 03 | Glantri | Principalities of Veyrecourt | ⬜ Not started |
+| 04 | Ierendi | Kingdom of Corallis | ⬜ Not started |
+| 05 | Alfheim | Sylvaine | ⬜ Not started |
+| 06 | Rockhome | Deepcairn | ⬜ Not started |
+| 07 | Northern Reaches | Skaldmark, Vesthavn, Austrheim, Sundvik | ⬜ Not started |
+| 08 | Five Shires | The Five Hollows | ⬜ Not started |
+| 09 | Minrothad | Saltmere Compact | ⬜ Not started |
+| 10 | Orcs of Thar | The Shattered Reach | ⬜ Not started |
+| 11 | Darokin | Republic of Callowmere | 🟡 ~50 character/location images prepared in Drive, no text, no PDFs, no build kit yet — earlier stage than Karameikos |
+| 12 | Ethengar | Torghul Khanate | ⬜ Not started |
+| 13 | Shadow Elves | The shadow elves (Umbreth) | ⬜ Not started |
+| 14 | Atruaghin | Clans of Tavoruk | ⬜ Not started |
+| 15 | Thyatis | Empire of Aurelion | ⬜ Not started (source: the *Dawn of the Emperors* boxed set, not yet split from Alphatia) |
+| 16 | Alphatia | Empire of Caelanthe | ⬜ Not started (same source as 15) |
 
 Per `planning/setting-decisions.md`'s 2026-10-13 decision log entry, the
 agreed order is **Karameikos, then Darokin**, and only after GAZ00's own
 `NEXT_STEPS.md` items (the Shaman class, the DM's Book usability review, the
 rules/consistency pass) are finished.
+
+The gazetteer numbers and TSR titles in the first column are internal
+labels only. Every book uses the new names, which
+`planning/name-mapping.md` lists in full (decided 2026-10-27).
 
 ## Drive folder naming — what to trust, what to leave out of git
 

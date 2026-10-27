@@ -75,6 +75,24 @@ Ys-Morath — see `planning/cosmology-decisions.md`). This wasn't ported into
 the new git repo; it's still only in the old Google Drive location. Treat
 this as a rework of existing drafts, not a from-scratch write — and it's
 explicitly the *last* item in the agreed order, after 1–3 above are done.
+Since 2026-10-27 the rework must also apply `planning/name-mapping.md`
+(Karameikos → March of Valdren, Specularum → Glasshaven, and so on), and add
+new names there for every place GAZ1 needs that GAZ00 never mentioned.
+
+## 5. Finish the TSR → new-name changeover (opened 2026-10-27)
+
+The text of all three GAZ00 books, `unified-timeline.md` and
+`cosmology-decisions.md` now uses `planning/name-mapping.md` throughout,
+and the PDFs are rebuilt. Still open:
+- **The books' map (`img/map.jpg` in the DM's Book and Player's Guide) is
+  Thorfinn Tait's Atlas of Mystara map, with every TSR name on it.** It now
+  contradicts the text. Options: swap in `experimental/New World
+  Stylized.jpg` (and update the figure caption and credit in both
+  `build.py` files), or get the Atlas map relabeled.
+- **Art prompts and image filenames** still use old names in places (e.g.
+  `11_opener_glantri.jpg`). Harmless to the PDFs; rename only if wanted.
+- **`setting-decisions.md` and `timeline-faithful-pass.md`** are left with
+  the TSR names on purpose (a background log, and a TSR-faithful record).
 
 ## Other open items (from each book's own CLAUDE.md)
 
@@ -93,6 +111,10 @@ explicitly the *last* item in the agreed order, after 1–3 above are done.
   derivative of it, not the other way around.
 - **Design decisions** (cosmology, naming, god/hero swaps): `planning/
   cosmology-decisions.md` is the authority.
+- **Names:** `planning/name-mapping.md` is the authority for every TSR →
+  new name (decided 2026-10-27), and `experimental/New World Stylized.jpg`
+  is the canon map. The rest of `experimental/` (the hex map, the
+  `.txt` drafts) is superseded by `name-mapping.md`.
 - **Everything else in `planning/`** (`project-overview.md`,
   `timeline-faithful-pass.md`, `each-nation-in-half-a-page.pdf`,
   `setting-decisions.md`, `experimental/`) is background, not canon to

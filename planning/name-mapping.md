@@ -1,0 +1,376 @@
+# Name mapping: TSR originals → new names
+
+Decided 2026-10-27: every TSR region name is replaced across the whole
+project — all three GAZ00 books, the timeline, and every regional book to
+come. Section A is the user's own list (from `experimental/name_mapping.txt`,
+with Vesthavn confirmed over "Westhavn"); Sections B–F were proposed by
+Claude and approved by the user the same day. **All of it is canon**, and
+it was applied to the GAZ00 books, `unified-timeline.md` and
+`cosmology-decisions.md` on 2026-10-27. The map is
+`experimental/New World Stylized.jpg` (corrected 2026-10-27).
+
+Add new names here as each regional book needs them, before using them.
+
+Hit counts are occurrences in `dm.md` + `pg.md` + `gods.md` +
+`unified-timeline.md` as of 2026-10-27.
+
+## A. Approved (user's list)
+
+### Nations and regions
+| Original | New |
+|---|---|
+| Principalities of Glantri | Principalities of Veyrecourt |
+| Rockhome | Deepcairn |
+| Atruaghin Clans | Clans of Tavoruk |
+| Republic of Darokin | Republic of Callowmere |
+| Alfheim (elf kingdom, Canolbarth) | Sylvaine |
+| Emirate(s) of Ylaruam | Emirate of Qasirah |
+| The Five Shires | The Five Hollows |
+| Grand Duchy of Karameikos | March of Valdren |
+| Kingdom of Ierendi | Kingdom of Corallis |
+| Minrothad Guilds | Saltmere Compact |
+| Empire of Thyatis | Empire of Aurelion |
+| Thanegioth Archipelago | Mistveil Isles |
+| Ethengar Khanate | Torghul Khanate |
+| Heldann Freeholds | Skaldmark Freeholds |
+| Kingdom of Vestland | Kingdom of Vesthavn |
+| Kingdom of Ostland | Kingdom of Austrheim |
+| Soderfjord Jarls | Sundvik Jarldoms |
+| The Broken Lands | The Shattered Reach |
+
+### Cities
+| Original | New |
+|---|---|
+| Glantri City | Veyre |
+| Darokin (city) | Callowmere |
+| Selenica | Harrowgate |
+| Zeaburg | Sæborg |
+| Norrvik | Nyvik |
+| Soderfjord (town) | Sundvik |
+| Specularum | Glasshaven |
+| Ylaruam (city) | Al-Qasir |
+| Biazzan | Bezrah |
+| Tel Akbir | Tel Hareth |
+| Kerendas | Corventis |
+| Corunglain | Coldbridge |
+| Akorros | Larkwater |
+| Akesoli | Orriston |
+| Castellan | Vardhold |
+| Minrothad (city) | Brinehold |
+| Ierendi (city) | Port Corallis |
+| Thyatis (city) | Aurelion |
+
+### Geography
+| Original | New |
+|---|---|
+| Altan Tepe Mountains | Greyspine Mountains |
+| Lake Amsorak | Lake Orrisane |
+| Streel River | River Brindle |
+| Malpheggi Swamp | Mirefen |
+| Canolbarth Forest | Elderwold |
+| Alasiyan Desert | Sahrun Waste |
+| Cruth Mountains | Cragmoor Hills |
+| Isle of Dread | Isle of Ashmaw |
+| Volcano (Altan Tepe) | Emberhorn |
+| Volcano (Vestland) | Skarnfell |
+
+### People
+| Original | New |
+|---|---|
+| Atruaghin (legendary hero) | Tavoruk |
+| Duke Stephan/Stefan Karameikos | Duke Aurek Valdren |
+
+## B. Proposed: names the books use that Section A doesn't cover
+
+### Off-map nations and regions
+| Original (hits) | Proposed | Note |
+|---|---|---|
+| Alphatia / Alphatian (98 / 60) | Caelanthe / Caelanthine | *caelum*, "sky": flying ships, sorcerer-empire |
+| Nithia / Nithian (108 / 37) | Nekhara / Nekharan | the lost Egyptian-style empire |
+| Thothia / Thothian (82 / 22) | Amaret / Amareti | Nithia's surviving heir |
+| Sind / Sindhi (17 / 2) | Kesaria / Kesari | |
+| Sind Desert | Marudhar Desert | |
+| Hule / Hulean (4) | Kharesh / Khareshi | |
+| Norwold (17) | Frostholm | |
+| Isle of Dawn (25) | Isle of Daybreak | |
+| Ochalea (4) | Shenlai | |
+| Pearl Islands (4) | Nacre Isles | |
+| Hattias / Hattian (3 / 12) | Hollenfeld / Hollenfelder | Aurelion's Germanic province |
+| Milenia / Milenian (20) | Thessara / Thessaran | the old Greek empire |
+| Hyborea (4) | the Rimewastes | |
+| Vulcania (2) | Pyrrhenna | the southern elves' nation |
+| Atruaghin Plateau | Tavoruk Plateau | follows Section A |
+
+### Peoples (TSR-invented names)
+| Original (hits) | Proposed | Note |
+|---|---|---|
+| Traladara / Traladaran (21 / 5) | Tuathia / Tuathians | the Aurelians' exonym for the Tuath |
+| Alasiyans (Ylaruam desert folk) | Sahruni | follows Sahrun Waste |
+| Makistan / Makistani (6) | Makhran / Makhrani | |
+| Azcan / Azcans (27) | Xocani | |
+| Oltec / Oltecs (6) | Tolmani | |
+| Hutaaka (37) | Sabuti | Egyptian *sab*, "jackal" |
+| Hin (halflings) (33) | Hollowfolk (or just "halflings") | |
+| Atruatzin (16) | Tavotzin | Tavoruk's Azcan-era name |
+
+### Places inside regions (only those GAZ00 mentions)
+| Original | Proposed |
+|---|---|
+| Dengar (dwarf capital) | Drunmor |
+| Sardal Pass | Stonegate Pass |
+| Aengmor (shadow-elf city) | Umbreth |
+| Oenkmar (orc city) | Gorzhul |
+| Trollhattan | Trollhame |
+| Braejr (pre-Veyre settlement) | Brael |
+| Vesubia (river) | the Vesse |
+| Shaerdon (old name of the Shires) | Hollowdown |
+| Wereskalot | Thistlemoot |
+| Jaboor | Jazra |
+| Tameronikas | Tamerion |
+| Isles of Dread (variant) | Isle of Ashmaw |
+
+## C. Proposed: people names (demonyms)
+
+| Original | Proposed |
+|---|---|
+| Glantrian | Veyrean |
+| Rockhome dwarves / Rockhomer | Deepcairn dwarves |
+| Atruaghin (as adjective) | Tavoruk |
+| Darokinian | Callowmerian |
+| Alfheim elves | Sylvaine elves |
+| Ylari / Ylaruamite | Qasiri |
+| (Five) Shires (as adjective) | Hollows / Hollowfolk |
+| Karameikan | Valdrenese |
+| Ierendian | Corallian |
+| Minrothaddan | Saltmere (attributive), Saltmerers |
+| Thyatian | Aurelian |
+| Ethengarian / Ethengars | Torghul |
+| Heldanner | Skaldmarker |
+| Vestlander | Vesthavner |
+| Ostlander | Austrheimer |
+| Soderfjorder | Sundviker |
+
+## D. Proposed: kept as-is
+
+- **Descriptive names** that aren't TSR-flavored: Northern Reaches, Oasis
+  Cities, Honor Island, Fire Mountain, Open Isle, Lost Valley, Black Peak
+  Mountains, Black Eagle Barony, Fort Doom, Highforge, Land of Black Sand.
+- **"AC"** stays; only its gloss changes (the crowning of Aurelion's first
+  emperor).
+- **Places only a regional book needs** (Kelvin, Threshold, Luln, Glantri's
+  principalities, etc.) are renamed when that gazetteer is converted, and
+  added to this file then.
+
+## E. Proposed: TSR characters, clans and houses
+
+Decided 2026-10-27: TSR character names are in scope, including characters
+named for the old regions. **Mystara → the Known World** (decided).
+**Traldar → "the old Tuath"** (decided: they're the Tuath's own Bronze Age
+ancestors, so a separate name isn't needed).
+
+Proposed rules:
+- **Real-world names stay**: mythological gods, real cities (Ctesiphon), and
+  literary borrowings TSR itself took (Averoigne, Lankhmar, Nehwon).
+- **The timeline's "Replaces X" change notes keep the TSR name**, because
+  they cite the source being changed (e.g. "Replaces Kagyar"). Only the
+  narrative text changes. The same goes for Halav, Petra, Zirchev,
+  Marilenev, Tahkati, Mahmatti and Hattani, which now appear only in
+  those notes.
+- **Name-pattern example lists** in the Player's Guide swap any TSR
+  character names for the new ones; generic real names (Ingrid, Fatima)
+  stay.
+
+### Valdren (Karameikos)
+| Original | Proposed |
+|---|---|
+| Lady Olivia Prothemian | Lady Theodora Calvaris |
+| Adriana, Justin, Valen (the duke's children) | Irina, Marcus, Teodor |
+| Ludwig von Hendriks | Konrad von Raske |
+| Philip Vorloi | Andros Pelleran |
+| Sherlane Halaran | Edric Varne |
+| Desmond Kelvin | Rowan Kestrel |
+| Halag (before Fort Doom) | Hallek |
+| Koriszegy Keep | Varkoszy Keep |
+| Callarii (elves) | Larrani |
+| Pflarr (the Sabuti's name for Anubis) | Inpu |
+
+### Aurelion (Thyatis)
+| Original | Proposed |
+|---|---|
+| Thincol Torion (Thincol I, the Brave) | Galerius Varro (Galerius I) |
+| Gabrionus / Gabriela | Severinus / Severina |
+| Zendrolion Tatriokanitas (Zendrolion I) | Andrion Kallistratos (Andrion I) |
+| Valentia the Justiciar | Livia the Justiciar |
+| Lucinius (king) | Cassian |
+| Alexian II | Basilius II |
+| Houses: Jowett, Vorloi, Prothemian, Trenzantenbium, Machetos | Jorvane, Pelleran, Calvaris, Marcellan, Kantakos |
+
+### Caelanthe (Alphatia)
+| Original | Proposed |
+|---|---|
+| Eriadna the Wise | Seraphine the Wise |
+| Tylion IV | Orlian IV |
+| Kerothar | Corathen |
+| Zandor / Ericall | Talmir / Lucenne |
+| Alpha (homeland), Cape Alpha, "Alphas" | Caela, Cape Caela, Caelas |
+| Halzunthram | Irzhaldan |
+| Shiye (elves) / Eiryndul | Shaela / Iryndor |
+| Treaty of Edairo | Treaty of Edrenne |
+| Oceansend | Farstrand |
+
+### Veyrecourt (Glantri)
+| Original | Proposed |
+|---|---|
+| Lord Glantri | Lord Veyre |
+| Prince Etienne d'Ambreville | Prince Lucien de Maurival |
+| Jaggar von Drachenfels | Kasimir von Wyrmfels |
+| Dolores Hillsbury | Agathe Thornbury |
+| Morphail | Bogdan Vrask |
+| Vlaardoen (family) | Haalendoorn |
+| Battle of Braastar | Battle of Braestan |
+| Erewan (elf faction) / Erendyl (clan) | Elowan / Aerlinn |
+| Moorkroft | Varkhast |
+
+### Callowmere (Darokin)
+| Original | Proposed |
+|---|---|
+| the Darokin family / kings | the Callow family / kings (the republic is "Callow's mere") |
+| Corwyn Mauntea (and Charles Mauntea) | Benedict Marrow (and Edmund Marrow) |
+| Corwyn Attleson | Tobin Ashwell |
+| Corwyn Hoff | Gareth Holm |
+| Kalimi | Kellan Mercer |
+| Rypien Hallonica | Piers Galloway |
+| Lydia (Chancellor) | Rosalind |
+
+### The Five Hollows (Five Shires)
+| Original | Proposed |
+|---|---|
+| Gunzuth the Clanless | Gundo the Clanless |
+| Malf Quickhand | Bram Quickfinger |
+| Faerdinel (Keep) | Fennerly (Keep) |
+| Realm of Othrong | Realm of Ghrask |
+| Goghkh, Furgh Oorr (orc overlords) | Ghrask, Durgh Uzzor |
+| Name-table examples: Joam, Sildy, Wenda; Dustyboots, Plattermann | Tamsin, Pip, Hollis; Burrowes, Thistlewick |
+
+### Corallis (Ierendi)
+| Original | Proposed |
+|---|---|
+| Black Toes | Black Heel |
+| Kerby Matrongle / the Matrongle dynasty | Tobias Grenlowe / the Grenlowe dynasty |
+| Mad Creeg, Haradith | Mad Garrow, Haddon |
+
+### Saltmere Compact (Minrothad)
+| Original | Proposed |
+|---|---|
+| Minroth / Minrothism / Minrothists | Maldred / Maldredism / Maldredists |
+| Meditor clan (Missan, Oran Meditor) | Ventrel clan (Mirabel, Oren Ventrel) |
+| Verdier clan (Gregus Verdier) | Vasquel clan (Galen Vasquel) |
+| Corser clan (Hadric Corser) | Tarrow clan (Halric Tarrow) |
+| Elsan clan / Kasan clan | Siveth clan / Vosk clan |
+| Alfeisle | Sylvisle |
+| Calitha Starbrow | Nerissa Wavecrest |
+
+### Deepcairn (Rockhome)
+| Original | Proposed |
+|---|---|
+| Denwarf | Durnhald |
+| Everast (I, XV) | Thorvast |
+| Loktal Ironshield | Hargal Stonemantle |
+| Blystar III / Bollo | Brandar III / Harbek |
+| Stronghollow (family) / Wyrwarf (clan) | Deepdelve / Wyrdhal |
+
+### Sylvaine (Alfheim)
+| Original | Proposed |
+|---|---|
+| Ilsundal | Thalorien |
+| Mealiden | Sorrindel |
+| King Celedryl | King Lethandrel |
+| Alevar / the Grunalf clan | Alvendir / the Thornvale clan |
+| Myfallar the Old | Myrrandel the Old |
+| Feadiel (elves) | Feyrith |
+| Doriath (name table) | Iriel |
+
+### Qasirah (Ylaruam)
+| Original | Proposed |
+|---|---|
+| Al-Kalim | Al-Sahir |
+| the Nahmeh | the Nashid |
+| Cinsa-Men-Noo / Parsa | Khemmenu / Qarsa |
+
+### Torghul (Ethengar)
+| Original | Proposed |
+|---|---|
+| Moglai Khan / Toktai Khan | Orghai Khan / Tolugai Khan |
+| Akkila-Khan | Ulzhai-Khan |
+| Clans: Bortak, Kiyat, Taijit, Murkit, Yakka, Hajik, Ughur, Maghur | Borgai, Khoyat, Tayan, Merget, Yaghai, Khajin, Ugrai, Mangut |
+| Battle of Chongor | Battle of Tsagaan |
+
+### The Shattered Reach and the humanoids
+| Original | Proposed |
+|---|---|
+| King Thar / the Tharian Code | King Durgash / the Durgash Code |
+| Queen Udbala | Queen Mozgra |
+| King Kol (and the kobold realm "Kol") | King Kraal ("Kraal") |
+| Bagni Gullimaw | Grubba Bellyrot |
+| Loark (the Great Horde) | Gorvak |
+| Wogar | Grokhar |
+| Battle of Khuzud | Battle of Khazrun |
+| Thrail (orc-king over the halflings) | Ghurzak |
+| the Dol-Anur (river) | the Dunnar |
+| King Telemon (the shadow elves) | King Ilthenor |
+
+### Northern lands
+| Original | Proposed |
+|---|---|
+| Cnute the Bold | Hakon the Bold |
+| High King Maramet | High King Eystein |
+| Nordhartar Defense League | Hjartar League |
+| Hayavik | Hjalvik |
+
+### The Tavoruk Clans (Atruaghin) and the ancients
+| Original | Proposed |
+|---|---|
+| Danel Tigerstripes | Kesh Tigerstripes |
+| Ahmanni Turtlerider | Yaelu Turtlerider |
+| Atziann | Itzaran |
+| Ramenhotep XXIII | Nebkharu XXIII |
+
+### Uncertain origin (decided 2026-10-27: rename all)
+| Original | Proposed |
+|---|---|
+| Illodius (renegade wizard, 550 AC) | Vellodrin |
+| Urzud (where the beastmen gathered) | Grakmur |
+| Hazim the Lampbearer | Rashid the Lampbearer |
+| Elendaen (the water elves' Ocean Path) | Merellis |
+| Dainrouw (the wood elves' faith) | Sylwenna |
+| Augrism (the dwarves' faith in Saltmere) | the Anvil Creed |
+
+## F. Proposed: the calendar (decided 2026-10-27: rename)
+
+Each new name keeps the meaning of the TSR original, and the seasons still
+begin on the 1st of months 3, 6, 9 and 12.
+
+| # | Original | Proposed | Season |
+|---|---|---|---|
+| 1 | Nuwmont | Dawnmoon | Winter |
+| 2 | Vatermont | Floodmoon | Winter |
+| 3 | Thaumont | Thawmoon | Spring |
+| 4 | Flaurmont | Bloommoon | Spring |
+| 5 | Yarthmont | Seedmoon | Spring |
+| 6 | Klarmont | Brightmoon | Summer |
+| 7 | Felmont | Haymoon | Summer |
+| 8 | Fyrmont | Embermoon | Summer |
+| 9 | Ambyrmont | Harvestmoon | Autumn |
+| 10 | Sviftmont | Windmoon | Autumn |
+| 11 | Eirmont | Mistmoon | Autumn |
+| 12 | Kaldmont | Frostmoon | Winter |
+
+| Original day | Proposed |
+|---|---|
+| Lunadain | Moonsday |
+| Gromdain | Earthsday |
+| Tserdain | Windsday |
+| Moldain | Watersday |
+| Nytdain | Nightsday |
+| Loshdain | Starsday |
+| Soladain | Sunsday |
