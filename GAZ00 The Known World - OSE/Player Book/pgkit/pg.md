@@ -97,7 +97,7 @@ Each entry tells you how your people see themselves, which classes are common am
 
 **The Torghul Khanates.** You are of the horse clans of the steppe, newly united under Orghai, the Khan of Khans. You were riding before you could walk. You live under the Eternal Blue Sky, honor the spirits, and know that the shamans speak for both. To you, cities are cages.
 
-- **Common classes:** fighters (horse archers above all), shamans of the Sky and spirits (a variant of the druid; ask your DM), thieves. Magic-users are rare and feared.
+- **Common classes:** fighters (horse archers above all), shamans of the Sky and spirits (see [Appendix: The Shaman](#appendix-the-shaman)), thieves. Magic-users are rare and feared.
 - **Others assume** that you are a savage, a raider and a scout for the next invasion.
 - **Why adventure?** Your clan lost its herds. You are sent to see the world the Great Khan means to ride against. A spirit told you to go.
 - **From home:** a short composite bow, or a felt charm against evil spirits.
@@ -125,7 +125,7 @@ Each entry tells you how your people see themselves, which classes are common am
 
 **The Clans of Tavoruk.** You are a Child of Tavoruk, of the Bear, Elk, Horse, Turtle or Tiger clan, from the high plateau few outsiders ever climb. Your people remember Tavoruk, who led them there and became a god, and they keep his laws. You know the land, the animals and the spirits, and you know your clan's deeds by heart.
 
-- **Common classes:** fighters, shamans of the clan gods (a variant of the druid; ask your DM), thieves (rarely); rangers, if your DM uses them.
+- **Common classes:** fighters, shamans of the clan gods (see [Appendix: The Shaman](#appendix-the-shaman)), thieves (rarely); rangers, if your DM uses them.
 - **Others assume** that you are simple, and that you can track anything.
 - **Why adventure?** Your clan sent you to learn about the outsiders. A vision quest. To win a name worthy of your clan.
 - **From home:** a medicine bundle from your clan's shaman.
@@ -185,7 +185,7 @@ Your homeland's native tongue and its chief faith. Names and oaths for each peop
 
 ### Classes in the Known World
 
-**Clerics** serve one god or faith, whose temple trained them. They are welcome almost everywhere, though a cleric of a foreign god may be watched. In **Veyrecourt**, any cleric is put to death if discovered. In Torghul and the Tavoruk clans, priests are shamans, who speak to spirits as well as gods; they use the Shaman class, a variant of the druid, so ask your DM. In Qasirah, the Path of the Lamp's lampkeepers have the powers of clerics, though they teach that the gods are powers, not masters.
+**Clerics** serve one god or faith, whose temple trained them. They are welcome almost everywhere, though a cleric of a foreign god may be watched. In **Veyrecourt**, any cleric is put to death if discovered. In Torghul and the Tavoruk clans, priests are shamans, who speak to spirits as well as gods; they use the Shaman class, a variant of the druid (see [Appendix: The Shaman](#appendix-the-shaman)). In Qasirah, the Path of the Lamp's lampkeepers have the powers of clerics, though they teach that the gods are powers, not masters.
 
 **Fighters** are found everywhere: Aurelian legionaries, Northern huscarls, Torghul horse archers, Callowmerian caravan guards, Corallis marines, Qasiri desert riders, Veyrean princes' household troops and mercenaries of every land. A fighter who has served in an army can say which, and who still remembers them.
 
@@ -345,7 +345,7 @@ Shamans speak for the people to the sky and the spirits.
 - **Erlik Khan, the Judge Below** (C): the dead and the debts of the soul.
 - **The tenggeri**: fifty-five kindly western sky spirits and forty-four cruel eastern ones; ancestor spirits, place spirits and household spirits (N).
 
-**For shamans.** *Asks:* keep the spirits content; honor the ancestors. *Forbids:* offending a spirit of hearth or place. *Holy symbol:* a felt or silver sky-disc. *Enemies:* Erlik Khan's cruel spirits.
+**For shamans.** *Asks:* keep the spirits content; honor the ancestors. *Forbids:* offending a spirit of hearth or place. *Holy symbol:* a drum hung with a felt or silver sky-disc. *Enemies:* Erlik Khan's cruel spirits.
 
 ### The Northern Reaches: the Norse gods
 
@@ -373,7 +373,7 @@ The Makai honor the akua through priests called kahuna: **Pele** (N) of the volc
 
 **Raven** (N), the creator and trickster; **Snake-Man** (N), healing and renewal; **Coyote** (N), trickery; **Hastseltsi** (N), speed and horses; **Heng** (L), thunder and rain; **Hotoru** (N), the winds and crops; **Shakak** (C), winter and hunger; **Hastsezini** (C), fire; **Tobadzistsini** (C), war. The clans honor **Tavoruk** (L), who led them to the plateau and who they believe became a god, and **Quetzalcoatl, the Law-Giver** (L), behind him. Their heroes include **Yanauluha**, the First Priest, **Stoneribs** of the Bear Clan and **Qagwaaz** of the Horse Clan.
 
-**For shamans.** *Asks:* keep Tavoruk's laws; honor the animals and your clan. *Forbids:* wasteful killing; betraying the clan. *Holy symbol:* your clan's animal. *Enemies:* Shakak, Hastsezini and Tobadzistsini; the Tiger Clan's dark worship.
+**For shamans.** *Asks:* keep Tavoruk's laws; honor the animals and your clan. *Forbids:* wasteful killing; betraying the clan. *Holy symbol:* a drum painted with your clan's animal. *Enemies:* Shakak, Hastsezini and Tobadzistsini; the Tiger Clan's dark worship.
 
 ### Amaret: its ancient gods
 
@@ -823,3 +823,43 @@ Copy this onto your character sheet, or photocopy it. The second column tells yo
 | **What you've heard** | [What you've heard](#what-youve-heard) |  |
 | **Favorite oath** | [Sayings, oaths and curses](#sayings-oaths-and-curses) |  |
 | **Gift from home** | [A gift from home](#a-gift-from-home) |  |
+
+## Appendix: The Shaman
+
+On the Torghul steppe and among the Clans of Tavoruk, the priests are shamans. A shaman serves a god, and speaks to the spirits of the sky, the land, the animals and the ancestors. The Shaman class is a variant of the druid in the *Old-School Essentials Player's Book* (p52). Use the druid's level progression table, with the changes below.
+
+**Ability minimums:** none. **Prime requisite:** Wisdom. **Hit die type:** 1d6 (1d8 with the Advanced option), as the druid. **Combat aptitude:** semi-martial. **Maximum level:** 14. **Armor:** leather, wooden shields. **Weapons:** club, dagger, sling, spear and staff, as the druid, and your god's favored weapon. **Languages:** as for any character of your homeland. **Alignment:** any your god allows.
+
+### Shaman abilities
+
+**Serving a god.** A shaman serves a god and the spirits, not nature in the abstract, so the druid's rule that you must be Neutral does not apply. Your alignment must not oppose your god's. Some gods ask and give more; your DM will tell you.
+
+**Spells.** A shaman casts spells from the druid's list, with the changes your homeland's version gives below. The new spells come from the cleric's list, at the same level.
+
+**The drum.** A shaman's holy symbol is their drum, painted or hung with their god's sign, not mistletoe. A shaman who loses their drum cannot cast spells until they make a new one, which takes 1 week.
+
+**Speaking with spirits.** A shaman cannot turn undead, but can turn ghosts and spirits as a cleric of the same level. On a success, the shaman may ask the spirit one question instead of driving it off; it must answer truthfully, if briefly.
+
+**Spirit journey.** At 7th level, a shaman can enter a trance for 1 turn and travel in spirit to the upper or lower world of their faith, to bargain for the soul of someone sick or newly dead. Your DM may run it as a short adventure. A successful bargain works as *cure disease* or *raise dead*; no shaman spell restores the dead. The spirits always ask a price.
+
+**The druid's other abilities.** A shaman keeps all of them, including shape change at 7th level (into the animals of their homeland), with three changes. *Pass without trace* and path-finding work in the shaman's home country: the steppe, or the clans' plateau. A shaman speaks their people's shamans' secret tongue, not the druids', and learns the tongues of their homeland's spirits and creatures. Shamans have no limit on numbers at 12th level and above.
+
+### The Torghul shaman
+
+The Torghul call their shamans **böö** if men and **udgan** if women. They serve the gods of the Eternal Sky (see [Torghul: the Eternal Sky](#torghul-the-eternal-sky)). Geser takes no shamans, and Erlik Khan's few shamans are feared outcasts: play one only with your DM's permission.
+
+- **Drum:** hung with a felt or silver sky-disc.
+- **Your patron spirit.** At 1st level, choose one of the fifty-five kindly spirits of the western sky as your patron. Once per day, you may read the omens (a burned sheep's shoulder-blade, smoke, the flight of birds) and ask it one question about the day ahead. Your DM answers *yes*, *no* or *unclear*.
+- **Spirit journey:** up the nine heavens to Ülgen, or down to the felt palace of Erlik Khan, who judges the dead and keeps their souls. Bargain hard.
+- **Spells.** The steppe has few trees. Use the druid's list, but replace *warp wood* (2nd) with *bless*, *tree shape* (3rd) with *remove curse*, *speak with plants* (4th) with *protection from evil 10′ radius*, and *pass plant* (5th) with *commune*.
+
+### The clan shaman
+
+The shamans of the Clans of Tavoruk serve the clan gods, Tavoruk himself or the Law-Giver behind him (see [The Tavoruk clans: the gods of the clans](#the-tavoruk-clans-the-gods-of-the-clans)). Shakak, Hastsezini and Tobadzistsini have shamans too, but they are the clans' enemies: play one only with your DM's permission.
+
+- **Drum:** painted with your clan's animal.
+- **Relics.** At 1st level a vision shows you the relics you must carry, such as feathers, a claw or a painted shell. One always shows your god's sign.
+- **Your true name.** Every clan shaman has a true name, which they keep secret. No charm spell works on you unless the caster knows it.
+- **The clan comes first.** You spend time alone with your god every day. When great evil threatens your clan, you must protect it, even with your life.
+- **Spirit journey:** into the spirit world, where Raven and the animal spirits live.
+- **Spells.** Replace *heat metal* (2nd) with *bless*, *water breathing* (3rd) with *remove curse*, and *protection from plants and animals* (5th) with *commune*.

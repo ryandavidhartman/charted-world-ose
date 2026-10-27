@@ -67,7 +67,7 @@ for h, f in SPOTS_H3.items():
     assert tag in body, h
     body = body.replace(tag, fig('spot', f) + tag, 1)
 
-TOC_SUBS = ('Making a character of the Known World', 'The nations at a glance', 'The gods of the Known World', 'Coins and tongues', 'Background tables')
+TOC_SUBS = ('Making a character of the Known World', 'The nations at a glance', 'The gods of the Known World', 'Coins and tongues', 'Background tables', 'Appendix: The Shaman')
 chunks = re.split(r'(<h2[^>]*>.*?</h2>)', body)
 chapters, toc = [], []
 for i in range(1, len(chunks), 2):

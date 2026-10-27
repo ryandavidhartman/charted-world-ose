@@ -5,38 +5,46 @@ Folded in from `planning/project-overview.md` (the "next session" plan agreed
 and git on 2026-10-26. Each item below was checked against the *current*
 `.md` sources before being listed as open — see the note under each.
 
-## 1. Build the Shaman class (not started)
+## 1. Build the Shaman class (drafted 2026-10-27 — needs a rules check)
 
-Decided (confirmed 2026-10-26, from the old session's notes):
-- A base **Shaman** class (an OSE druid variant: alignment per the god
-  served, leather armor + wooden shield + the god's favored weapon, a drum
-  as holy symbol, a 7th-level spirit journey, turns spirits/ghosts instead
-  of undead) goes in a **Player's Guide appendix**, with the **Ethengar**
-  and **Atruaghin** regional variants as named, playable write-ups there.
-- **Shadow-elf** and **Broken Lands humanoid** shamans get their own named
-  write-ups too — not generic — but placed in the **DM's Book** instead,
-  as NPC classes, or player classes only with the DM's permission. For the
-  shadow elves, `planning/cosmology-decisions.md` already has the specifics
-  to write from: Aelvorn's shamans reach at most 9th level, choose the
-  shadow-elf kings, and teach that Aelvorn is older than the sun.
-- The Gods book's own Shamans write-up should shrink to a pointer at the
-  Player's Guide appendix instead of repeating the rules.
-- **Not yet decided:** the Shaman's spell list. Using the OSE druid list
-  with a handful of region-appropriate swaps (e.g. for a steppe or desert
-  shaman) is a reasonable default — flagging it here as an assumption to
-  confirm, not a settled decision, before it's written.
+Decided (2026-10-26, spell list confirmed 2026-10-27): a base **Shaman**
+class, an OSE druid variant (*Player's Book* p52): alignment as the god allows,
+leather + wooden shield + the god's favored weapon, the drum as holy symbol,
+a 7th-level spirit journey, turns spirits/ghosts instead of undead, casting
+from the **druid list with a few level-matched swaps for cleric spells**.
 
-Checked against the current files (2026-10-26) — **none of this is built yet**:
-- `gods/source/gods.md`: the Eternal Sky chapter still has the *full* inline
-  "### Shamans" section (alignment, armor/shield, the drum, spirit journey,
-  turning spirits) — not trimmed to a pointer.
-- `Player Book/pgkit/pg.md`: no Shaman appendix exists. Several passages
-  (Ethengar and Atruaghin homeland entries, the cleric section) say "a
-  variant of the druid; ask your DM" with nothing to point to yet.
-- `DM Book/dmkit/dm.md` line ~1374 still has the broken reference: *"see
-  Shaman — OSE Druid Variant"* — that document doesn't exist anywhere in the
-  project. This needs to point at the new PG appendix once it exists. No
-  shadow-elf or Broken Lands humanoid shaman write-up exists yet either.
+Built 2026-10-27:
+- **Player's Guide, *Appendix: The Shaman*** (last chapter, one page): the
+  base class, plus the playable **Torghul** shaman (böö/udgan; a western
+  tenger as patron, read through omens; *warp wood*, *tree shape*, *speak
+  with plants*, *pass plant* → *bless*, *remove curse*, *protection from evil 10'
+  radius*, *commune*) and the **clan shaman** of Tavoruk (vision relics,
+  true name vs charm, duty to the clan; *heat metal*, *water breathing*,
+  *protection from plants and animals* → *bless*, *remove curse*, *commune*). The homeland entries,
+  *Classes in the Known World* and both "For shamans" lines now point to it;
+  the holy symbols there are now drums (sky-disc / clan animal).
+- **DM's Book, *Rules of the Known World* → Classes:** the broken *"Shaman —
+  OSE Druid Variant"* reference is fixed, and two NPC write-ups added:
+  **Shadow-elf shamans** (Aelvorn, Neutral, max 9th, crystal-star symbol,
+  kingmakers since Tarasfir, the "older than the sun" secret, Lolth's
+  outcasts; *entangle*, *tree shape*, *speak with plants*, *pass plant* → *light*,
+  *continual light*, *protection from evil 10' radius*, *commune*) and
+  **Humanoid shamans** (level caps per god, reversed spells, Grokhar vs
+  Gruumsh, +1 HD per 2 levels, the Unmade answering those who reach too deep).
+- **Gods book:** the Eternal Sky's *Shamans* section is now a pointer; the
+  Tavoruk, humanoid and Aelvorn entries point to the new write-ups.
+
+Checked 2026-10-27 against the *OSE Player's Book* (May 2026 edition, now
+in `reference/`): weapons, armor, hit die and spell names match. Two swaps
+named spells the druid list doesn't have (*plant door*, *dissolve*) and were
+replaced with *speak with plants* (4th) and *protection from plants and
+animals* (5th). The appendix now also says which of the druid's own
+abilities a shaman keeps (shape change, charm immunity, pass without trace
+and path-finding in home terrain, languages) and drops the druid's
+nine/three/one limit at 12th level and above.
+
+Still open: the balance check under item 3. Shape change and the spirit
+journey both arrive at 7th level; watch whether that is too strong.
 
 ## 2. DM's Book usability review (not started)
 
@@ -57,7 +65,7 @@ Named checkpoints from `planning/cosmology-decisions.md`:
   cleric of Diancecht, 6 hp) matches it too.
 - **Lampkeepers are Lawful or Neutral.** ✅ Spot-checked 2026-10-26 — `gods.md`
   states this directly under the Path of the Lamp.
-- **The newer Gods-book material** (the Shaman rules, and the new Clanggedin,
+- **The newer material** (the Shaman class and its variants, and the new Clanggedin,
   Dumathoin, Abbathor entries) hasn't had a rules-balance check against the
   OSE conversion rules in the top-level `CLAUDE.md`.
 - No broader pass has been run across all three books for terminology,

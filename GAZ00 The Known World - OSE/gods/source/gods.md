@@ -125,7 +125,7 @@ AC −4 \[23\], HD 28 (224 hp), Att 1 × weapon (damage), THAC0 2 \[+17\], MV 12
 
 **Spheres:** what the god governs. **Symbol:** the holy symbol. **Worshippers:** who prays to them.
 
-A description, special powers, and **Clerics** notes (requirements, favored weapon, taboos, and granted powers) follow each block. Spell references assume *OSE Advanced Fantasy*, but every god works with Classic Fantasy if the referee caps clerical spells at 5th level.
+A description, special powers, and **Clerics** notes (requirements, favored weapon, taboos, and granted powers) follow each block. Spell references assume the *OSE Player's Book*.
 
 ## Pantheons of the Known World
 
@@ -389,13 +389,7 @@ The Torghul build no temples. They worship under the open sky, at **ovoo** (ston
 
 ### Shamans
 
-Torghul priests are shamans: **böö** if men, **udgan** if women. The **Shaman** is a variant of the OSE druid, and the same class serves the Tavoruk clans. Use the druid class, with these changes:
-
-- **Alignment and gods.** A shaman serves a god and the spirits, not nature in the abstract, and may be of any alignment that god allows. The druid's Neutral requirement does not apply.
-- **Arms.** A shaman may wear leather armor and use a wooden shield, as a druid does, and may also use their god's favored weapon.
-- **The drum.** A shaman's holy symbol is their drum, not mistletoe. A shaman who loses their drum cannot cast spells until they make a new one, which takes 1 week.
-- **Spirit journey.** No shaman spell restores the dead. Instead, a shaman of 7th level or higher may enter a trance for 1 turn and travel in spirit to the upper world of Ülgen or the lower world of Erlik Khan to bargain for a sick or newly dead person's soul. The referee may run this as a short adventure. Success has the effect of *cure disease* or *raise dead*.
-- **Speaking with spirits.** Shamans cannot turn undead, but they can turn ghosts and spirits as a cleric of their level. A successful result may be used to ask the spirit one question instead of driving it off.
+Torghul priests are shamans: **böö** if men, **udgan** if women. They use the **Shaman** class, a variant of the OSE druid that also serves the Tavoruk clans. The class and both playable versions are in the Player's Guide, *Appendix: The Shaman*: alignment as the god allows, the drum as holy symbol, turning spirits instead of undead, the spirit journey to Ülgen or Erlik Khan at 7th level, and the druid's spell list with a few spells swapped. The shadow-elf and humanoid shamans are NPC versions, in the DM's Book, *Rules of the Known World*.
 
 ### The 99 tenggeri
 
@@ -1287,7 +1281,7 @@ The phoenix watched the making of the world, and it stands for an everlasting li
 
 The gods of the elves, dwarves, halflings, gnomes, and humanoids are converted from *Deities & Demigods* with this book's rules. Each keeps the book's hit points, damage, spell immunity, and class levels, with HD clamped to its tier. Where the book prints a Charisma below 3, it is listed here as 3. These gods rarely have human worshippers, and their shamans and clerics advance only to the low levels noted for each.
 
-In OSE, demihumans are usually race-classes and cannot be clerics. Referees who want demihuman clergy can allow it using OSE Advanced Fantasy's separate race and class rules, capped at the level given for each god.
+A demihuman played as a race-class cannot be a cleric. Referees who want demihuman clergy can allow it using the *OSE Player's Book*'s separate race and class rules, capped at the level given for each god.
 
 ### Demihuman gods
 
@@ -1491,7 +1485,7 @@ Aelvorn is the god of the shadow elves, and they made him. When Lolth drowned Um
 
 **Powers.** Aelvorn sees perfectly in total darkness and hears every word spoken in the shadow elves' caverns. Once per round he can shine a beam of white light from his staff: undead and creatures of the deep take 3d10 damage, and any other creature it strikes must save vs. spells or be blinded for 1d6 turns. Once per day he can fill a cavern with gentle light that heals every shadow elf within it of 2d8 hp. Spiders will not approach him, and Lolth's servants within 60' of him must save vs. spells or flee. He regenerates 3 hp per round while touching living crystal, and he can be harmed only by +2 or better weapons.
 
-**Clerics.** Must be Neutral. Shadow elf shamans of Aelvorn rise no higher than 9th level, higher than the surface elves' clergy, because their god lives so close to his people. The shamans have chosen the shadow elves' kings ever since Tarasfir (1040 BC), and every king is crowned at Aelvorn's temple. Their teaching is that Aelvorn is older than the sun; only the eldest shamans know that he was born of their ancestors' prayers, and they guard that secret closely.
+**Clerics.** Must be Neutral. Shadow elf shamans of Aelvorn (see the DM's Book, *Shadow-elf shamans*) rise no higher than 9th level, higher than the surface elves' clergy, because their god lives so close to his people. The shamans have chosen the shadow elves' kings ever since Tarasfir (1040 BC), and every king is crowned at Aelvorn's temple. Their teaching is that Aelvorn is older than the sun; only the eldest shamans know that he was born of their ancestors' prayers, and they guard that secret closely.
 
 ### Garl Glittergold
 
@@ -1561,7 +1555,7 @@ Yondalla has two aspects. As the **Provider**, she makes barren things fertile, 
 
 These gods rule the outcasts and monsters of the Shattered Reach. They hate each other almost as much as they hate the demihumans, and the endless spirit war between Gruumsh's orcs and Maglubiyet's goblins is a mirror of the tribal raids in the badlands. Humanoid shamans gain hit points and fighting ability as they rise in level, as the book describes; OSE referees can simply use the shaman's HD and add 1 HD per 2 shaman levels.
 
-Humanoid shamans use the Shaman class or the cleric class. Their gods answer them; the Unmade sometimes answer instead, when a shaman reaches too deep.
+Humanoid shamans use the Shaman class (see the DM's Book, *Humanoid shamans*) or the cleric class. Their gods answer them; the Unmade sometimes answer instead, when a shaman reaches too deep.
 
 ### Gruumsh
 
@@ -3093,7 +3087,7 @@ Aurelian officials call the Old Faith the Church of Tuathia. Its druids tend the
 
 ### The druids
 
-Most Celtic clergy are druids. In OSE they use the druid class from *OSE Advanced Fantasy*. They are an elite, set apart from other people, and marry only within their order.
+Most Celtic clergy are druids. In OSE they use the druid class from the *OSE Player's Book*. They are an elite, set apart from other people, and marry only within their order.
 
 **Groves.** Druids hold their rites in woods made holy by planting mistletoe and holly, often around deep wells or pits for offerings. Only in a grove can a druid use *commune with nature*. Each grove is guarded by wild boars under the druids' control; the greater the grove, the larger the pack.
 
@@ -3469,7 +3463,7 @@ Tavoruk himself appears below among the heroes of the clans, as the demigod ance
 
 **The seasons.** At the turn of each season, the clan sacrifices important possessions for the good of the tribe: food, fine jewelry, and weapons used well in battle are burned.
 
-**Shamans.** Clan priests are shamans and use the Shaman class, the druid variant described under *Shamans* in the Eternal Sky chapter. Each spends time apart from the village every day, meditating with their patron. When great evil threatens the tribe, the shaman must protect it, by direct action or personal sacrifice. A shaman's lodge is taboo to the rest of the tribe and said to be guarded by strong spirits, so most worship takes place in the open.
+**Shamans.** Clan priests are shamans and use the Shaman class, the druid variant in the Player's Guide, *Appendix: The Shaman*, which gives the clan shaman's own rules. Each spends time apart from the village every day, meditating with their patron. When great evil threatens the tribe, the shaman must protect it, by direct action or personal sacrifice. A shaman's lodge is taboo to the rest of the tribe and said to be guarded by strong spirits, so most worship takes place in the open.
 
 **Relics.** Every priest wears magical symbols and relics, chosen through visions at the start of their career; one always reflects their patron's symbol. These are buried with the priest at death.
 
