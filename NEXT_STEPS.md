@@ -84,11 +84,12 @@ new names there for every place GAZ1 needs that GAZ00 never mentioned.
 The text of all three GAZ00 books, `unified-timeline.md` and
 `cosmology-decisions.md` now uses `planning/name-mapping.md` throughout,
 and the PDFs are rebuilt. Still open:
-- **The books' map (`img/map.jpg` in the DM's Book and Player's Guide) is
-  Thorfinn Tait's Atlas of Mystara map, with every TSR name on it.** It now
-  contradicts the text. Options: swap in `experimental/New World
-  Stylized.jpg` (and update the figure caption and credit in both
-  `build.py` files), or get the Atlas map relabeled.
+- **Maps swapped (2026-10-27).** The Player's Guide now uses
+  `experimental/New World Stylized.jpg`, and the DM's Book uses the labeled
+  `experimental/New World Hex.png` (converted to a 2400px JPEG). The Atlas
+  of Mystara credit is gone from both captions. Still open: the Stylized
+  map is only 1200×896, about 160 dpi at full page width, so it will print
+  a little soft. Swap in a higher-resolution export if one exists.
 - **Art prompts and image filenames** still use old names in places (e.g.
   `11_opener_glantri.jpg`). Harmless to the PDFs; rename only if wanted.
 - **`setting-decisions.md` and `timeline-faithful-pass.md`** are left with

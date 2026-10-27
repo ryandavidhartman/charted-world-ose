@@ -25,7 +25,7 @@ def widen(m):
 body = re.sub(r'<table>.*?</table>', widen, body, flags=re.S)
 
 MAP = ('<section class="mappage"><figure><img src="img/map.jpg">'
-       '<figcaption>The Known World, 1000 AC. Map by Thorfinn Tait, Atlas of Mystara (CC BY-NC-SA 4.0).</figcaption>'
+       '<figcaption>The Known World, 1000 AC.</figcaption>'
        '</figure></section>')
 SAME_PAGE = ('The Known World at a glance',)   # chapters that follow on without a page break
 

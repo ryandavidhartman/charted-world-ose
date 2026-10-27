@@ -45,7 +45,7 @@ The nations of the Known World in 1000 AC. Gazetteer numbers refer to the region
 
 **Beyond the map.** The ruins of Ys-Morath lie under the northern ice. The southern jungles hold what remains of the Xocani empire. Far beneath the Sea of Dread, Cthulhu dreams.
 
-&#91;image: The Known World, 1000 AC. Map by Thorfinn Tait, Atlas of Mystara (CC BY-NC-SA 4.0)\]
+&#91;image: The Known World, 1000 AC.\]
 
 ## The shape of history
 

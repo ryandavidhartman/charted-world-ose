@@ -14,7 +14,7 @@ It is the world as its people believe it. Some of what they believe is true, som
 
 The map of the Known World follows this page. Caelanthe, and Amaret on the Isle of Daybreak, lie beyond its eastern edge, across the Sea of Dawn; Kesaria and Kharesh lie beyond its western edge.
 
-&#91;image: The Known World, 1000 AC. Map by Thorfinn Tait, Atlas of Mystara (CC BY-NC-SA 4.0)\]
+&#91;image: The Known World, 1000 AC.\]
 
 ## Making a character of the Known World
 
