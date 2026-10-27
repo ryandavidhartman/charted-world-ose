@@ -95,6 +95,25 @@ and the PDFs are rebuilt. Still open:
 - **`setting-decisions.md` and `timeline-faithful-pass.md`** are left with
   the TSR names on purpose (a background log, and a TSR-faithful record).
 
+## 6. Smooth the god entries moved from the DM's Book (opened 2026-10-27)
+
+The DM's Book's god write-ups (~16,000 words) were moved into *Gods of the
+Known World*: each god's campaign write-up now follows its stats and cleric
+notes, and the Lords of Death and the Dragon Powers have their own
+chapters. The DM's Book went from 48 to 28 pages, the Gods book from 107 to
+122. The move was mechanical, so a prose pass is still needed:
+- Some entries now describe the god twice: once in the *Deities &
+  Demigods*-derived paragraph, once in **Nature**/**Appearance**. Trim the
+  overlap, and make sure the two never contradict.
+- A few region notes went into chapter intros by hand (Celtic, Greek,
+  humanoids, Callowmere, Veyrecourt). Check they read naturally there.
+- The Quick Reference doesn't list the Founders, the Judge of the Dead,
+  the Collector, Tiamat or Bahamut (none has a stat block in this book).
+
+Also new: **each regional Player's Guide needs a player-facing gods
+section**, because the Gods book is referee-only (see the root
+`CLAUDE.md`). Add it to each regional book's outline when that book starts.
+
 ## Other open items (from each book's own CLAUDE.md)
 
 - **Gods of the Known World:** no line-by-line prose proofread yet;

@@ -280,7 +280,7 @@ A few sages go further. They argue that beneath all the myths there was a single
 
 ### The gods of each land
 
-Every people honors its own gods, and a cleric serves one faith. Alignments are given as Lawful (L), Neutral (N) or Chaotic (C); a cleric's alignment must not oppose their god's: Lawful and Chaotic oppose each other, and Neutral opposes neither. Some gods take only druids, or only clerics of their own alignment; the For clerics lines below say so where it matters. *Gods of the Known World*, a separate book your DM may have, gives every god, hero and holy beast in detail.
+Every people honors its own gods, and a cleric serves one faith. Alignments are given as Lawful (L), Neutral (N) or Chaotic (C); a cleric's alignment must not oppose their god's: Lawful and Chaotic oppose each other, and Neutral opposes neither. Some gods take only druids, or only clerics of their own alignment; the For clerics lines below say so where it matters. Your DM has the full story of every god in *Gods of the Known World*, a book for the referee alone; what your character knows is what the summaries below give, and what your temple has taught you. Each land's regional Player's Guide tells more of its own gods.
 
 The lands are listed in the same order as the homelands. Under each, **For clerics** tells you what that faith asks of its priests.
 

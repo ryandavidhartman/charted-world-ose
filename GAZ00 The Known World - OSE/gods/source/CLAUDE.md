@@ -1,6 +1,6 @@
 # Gods of the Known World
 
-A *Deities & Demigods*-style book for the Known World (Mystara), with every god converted to Old-School Essentials (OSE). It is one book in the *Known World* series of PDFs — see the series-wide `CLAUDE.md` two levels up (`GAZ00 The Known World - OSE/CLAUDE.md`) for shared house style and conventions across all three books.
+A *Deities & Demigods*-style book for the Known World (Mystara), with every god converted to Old-School Essentials (OSE). It is **referee-only**: since 2026-10-27 each god's entry also carries the campaign write-up (nature, appearance, realm, worship, relationships, secrets, hooks) that used to be in the DM's Book, and the book has chapters for the Lords of Death and the Dragon Powers. Players get the player-facing version in each regional Player's Guide. It is one book in the *Known World* series of PDFs — see the series-wide `CLAUDE.md` two levels up (`GAZ00 The Known World - OSE/CLAUDE.md`) for shared house style and conventions across all three books.
 
 ## Files in this folder
 
