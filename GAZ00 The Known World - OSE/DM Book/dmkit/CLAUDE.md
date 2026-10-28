@@ -39,8 +39,8 @@ How the build works:
   `OPENERS` dict in `build.py`. Spot illustrations go just before a matching
   `###` heading (`SPOTS_H3`) or right after a chapter's `##` heading
   (`SPOTS_H2`). A new image needs an entry in one of these.
-- `img/map.jpg` (Thorfinn Tait's *Known World* map, CC BY-NC-SA 4.0, attributed
-  in the caption) is inserted as a full-bleed page right after "The Known World
+- `img/map.jpg` (the labeled hex map, `planning/experimental/New World
+  Hex.png` as a 2400px JPEG) is inserted as a full-bleed page right after "The Known World
   at a glance".
 
 ## Preparing new images

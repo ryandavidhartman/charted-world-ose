@@ -180,21 +180,36 @@ section**, because the Gods book is referee-only (see the root
 
 The DM's Book is now 30 pages.
 
-## 6. Finish the TSR → new-name changeover (opened 2026-10-27)
+## 6. Finish the TSR → new-name changeover (done 2026-10-27)
 
 The text of all three GAZ00 books, `unified-timeline.md` and
-`cosmology-decisions.md` now uses `planning/name-mapping.md` throughout,
-and the PDFs are rebuilt. Still open:
-- **Maps swapped (2026-10-27).** The Player's Guide now uses
-  `experimental/New World Stylized.jpg`, and the DM's Book uses the labeled
-  `experimental/New World Hex.png` (converted to a 2400px JPEG). The Atlas
-  of Mystara credit is gone from both captions. Still open: the Stylized
-  map is only 1200×896, about 160 dpi at full page width, so it will print
-  a little soft. Swap in a higher-resolution export if one exists.
-- **Art prompts and image filenames** still use old names in places (e.g.
-  `11_opener_glantri.jpg`). Harmless to the PDFs; rename only if wanted.
-- **`setting-decisions.md` and `timeline-faithful-pass.md`** are left with
-  the TSR names on purpose (a background log, and a TSR-faithful record).
+`cosmology-decisions.md` uses `planning/name-mapping.md` throughout.
+- **Image filenames renamed** (2026-10-27), in both each book's `images/`
+  and `img/` folders, with the build scripts and art-prompt files updated:
+  `02_opener_corallis`, `03_opener_torghul`, `04_opener_qasirah`,
+  `09_opener_tavoruk`, `10_opener_mistveil`, `11_opener_veyrecourt`,
+  `12_opener_callowmere`, `37_opener_amaret`, `43_spot_grokhar` (Gods book)
+  and `dm03_opener_nekhara` (DM's Book). `32_spot_elenoin_grahluk` keeps its
+  name: the Elenoin and Grahluk are Moorcock's, not TSR's.
+- **Art prompts:** checked; the prompt texts never used TSR names, only their
+  filename headers did, and those are fixed.
+- **Kit docs:** the GAZ00, DM's Book and Player's Guide `CLAUDE.md` files no
+  longer describe the old Atlas of Mystara map.
+- **Higher-resolution Stylized map (2026-10-27).** `New World Stylized.jpg`
+  (1200×896) was upscaled 4× with Real-ESRGAN (`RealESRGAN_x4plus`, chosen
+  over the anime model, which flattened texture) to `experimental/New World
+  Stylized 4x.jpg` (4800×3584). The Player's Guide's `img/map.jpg` is that
+  master resized to 3000px wide (about 350 dpi at page width). Lettering
+  stays crisp. Two labels on the master were then corrected by script:
+  "EMIRATE OF QASIRAH" → "EMIRATES OF QASIRAH" (the map's own S from QASIRAH,
+  set on the label's arc) and the malformed "Sahrun Waste" (redrawn in
+  Linux Biolinum Italic at the same angle, with a matching glow). The user
+  also smoothed the Aurelion–Corventis road by hand. `New Stylized Map No Names.jpg` (a fresh, unlabeled
+  generation with different geography) is kept but unused.
+- `setting-decisions.md` and `timeline-faithful-pass.md` keep the TSR names
+  on purpose (a background log, and a TSR-faithful record). The old Atlas map
+  (`known-world-8-150dpi.png`) is still in the DM's Book's and Player's
+  Guide's `images/` folders, unused.
 
 ## 7. Consistency check across the three GAZ00 books (opened 2026-10-27)
 
@@ -247,9 +262,10 @@ new names there for every place GAZ1 needs that GAZ00 never mentioned.
 - **Design decisions** (cosmology, naming, god/hero swaps): `planning/
   cosmology-decisions.md` is the authority.
 - **Names:** `planning/name-mapping.md` is the authority for every TSR →
-  new name (decided 2026-10-27), and `experimental/New World Stylized.jpg`
-  is the canon map. The rest of `experimental/` (the hex map, the
-  `.txt` drafts) is superseded by `name-mapping.md`.
+  new name (decided 2026-10-27). The maps are `experimental/New World
+  Stylized.jpg` (Player's Guide) and the labeled `New World Hex.png` (DM's
+  Book). The `.txt` drafts in `experimental/` are superseded by
+  `name-mapping.md`.
 - **Everything else in `planning/`** (`project-overview.md`,
   `timeline-faithful-pass.md`, `each-nation-in-half-a-page.pdf`,
   `setting-decisions.md`, `experimental/`) is background, not canon to

@@ -1,13 +1,13 @@
 01_frontispiece.jpg
 A classic fantasy oil painting in the style of 1980s fantasy role-playing book art, rich saturated colours, painterly brushwork, portrait orientation (3:4). The interior of a vast, ancient temple of many gods, seen at night. An aged, white-bearded sage in a dark hooded robe stands in the foreground on worn flagstones, holding up a glowing brass lantern, looking up in awe. Its warm golden light reaches into the shadows and falls on towering statues of gods from many lands lining the hall: a bearded sky-king with a thunderbolt, a red-bearded god with a great hammer, a coiling feathered serpent carved in green stone, a dwarven smith-god at an anvil, an elven archer with a crescent moon, a fire goddess carved in black volcanic rock. Incense smoke drifts through shafts of cool blue moonlight from high windows. Reverent, mysterious, epic mood. No text, no lettering, no logos, no frame or border.
 
-02_opener_ierendi.jpg
+02_opener_corallis.jpg
 A classic fantasy oil painting in the style of 1980s fantasy role-playing book art, rich saturated colours, painterly brushwork, wide landscape composition (16:9). A lush tropical island coast at sunset. Behind the beach, a great volcano glows, and in its rising smoke and lava light the shape of a powerful, dignified fire goddess with flowing hair is faintly visible. In the turquoise sea, the vast dark shape of a giant octopus spirit stirs beneath the waves. Double-hulled voyaging canoes with crab-claw sails ride the swell toward a gleaming white coral palace on the shore, surrounded by palms. Respectful, majestic, mythic mood; inspired by Pacific island landscapes, with no caricature. No text, no lettering, no logos, no frame or border.
 
-03_opener_ethengar.jpg
+03_opener_torghul.jpg
 A classic fantasy oil painting in the style of 1980s fantasy role-playing book art, rich saturated colours, painterly brushwork, wide landscape composition (16:9). An endless green steppe under an immense, deep-blue sky that fills most of the picture. High in the towering clouds, a white horse made of light gallops with lightning at its hooves. On a hilltop in the foreground stands a stone cairn wrapped in blue silk scarves, where a shaman in a fringed robe beats a round drum. Below, a camp of round felt tents, herds of horses, and riders with horse-hair banners spread across the grass toward the horizon. Vast, open, reverent mood; inspired by the Central Asian steppe, with no caricature. No text, no lettering, no logos, no frame or border.
 
-04_opener_ylaruam.jpg
+04_opener_qasirah.jpg
 A classic fantasy oil painting in the style of 1980s fantasy role-playing book art, rich saturated colours, painterly brushwork, wide landscape composition (16:9). A great desert oasis city at dusk, built of golden sandstone in the style of ancient Palmyra: long colonnades, a grand temple with a columned courtyard, and a sacred spring surrounded by palms at its heart. A caravan of camels winds in from the dunes. In the twilight sky, a great eagle spreads its wings across the stars, with a blazing sun setting on one side and a pale crescent moon rising on the other. In a narrow street in the foreground, a humble figure in a plain robe holds up a small oil lamp, its tiny flame bright against the dusk. No text, no lettering, no logos, no frame or border.
 
 05_opener_nonhumans.jpg
@@ -22,16 +22,16 @@ A classic fantasy oil painting in the style of 1980s fantasy role-playing book a
 08_opener_celtic.jpg
 A classic fantasy oil painting in the style of 1980s fantasy role-playing book art, rich saturated colours, painterly brushwork, wide landscape composition (16:9). A misty oak grove at dawn deep in an ancient forest, its trees hung with mistletoe and holly. Druids in white and pale-blue robes, wearing torcs at their throats, gather in a circle around a bubbling bronze cauldron beside a standing stone. Wild boars watch from the undergrowth. In the mist behind the trees loom the faint, enormous shapes of the old gods: a huge, shabby giant leaning on a great club, a warrior with a gleaming silver hand, and a woman crowned with fire. Quiet, ancient, mysterious mood. No text, no lettering, no logos, no frame or border.
 
-09_opener_atruaghin.jpg
+09_opener_tavoruk.jpg
 A classic fantasy oil painting in the style of 1980s fantasy role-playing book art, rich saturated colours, painterly brushwork, wide landscape composition (16:9). A towering plateau of red and gold cliffs rising above grasslands and forest at sunset, with a sea on the far horizon. Above the plateau, a storm gathers, and through it flies a gigantic thunderbird, lightning crackling from its wings. A great black raven glides along the cliff edge. On a high ledge stands the figure of a strong, dignified ancestor-hero looking over the land, with small villages and herds below. The people are a fictional fantasy culture; dignified and respectful, with no stereotyped costume. No text, no lettering, no logos, no frame or border.
 
-10_opener_thanegioth.jpg
+10_opener_mistveil.jpg
 A classic fantasy oil painting in the style of 1980s fantasy role-playing book art, rich saturated colours, painterly brushwork, wide landscape composition (16:9). A chain of remote jungle islands rising from a misty emerald sea. On the largest island, a great stepped stone pyramid rises above the canopy, a temple at its summit glowing with firelight. Above it, a magnificent feathered serpent with iridescent green and gold plumes coils through the clouds. Smaller pyramids and ruined causeways are half-swallowed by vines, and a lone sailing ship approaches through the mist. Lush, mysterious, slightly ominous mood. No text, no lettering, no logos, no frame or border.
 
-11_opener_glantri.jpg
+11_opener_veyrecourt.jpg
 A classic fantasy oil painting in the style of 1980s fantasy role-playing book art, rich saturated colours, painterly brushwork, wide landscape composition (16:9). The high chamber of a wizard's tower at night, its tall windows open on a moonlit city of spires and canals. A richly robed wizard-prince stands within a glowing summoning circle inscribed on the floor, arms raised. Around the circle, four elemental lords take shape: a towering figure of living fire, a giant of earth and roots, a green-skinned figure of water, and a whirlwind with a face. Above them, a symbol of eight red arrows radiating from a circle burns in the air, and from it a vast, shadowy, beautiful figure leans down to listen. Dark, dangerous, magical mood. No text, no lettering, no logos, no frame or border.
 
-12_opener_darokin.jpg
+12_opener_callowmere.jpg
 A classic fantasy oil painting in the style of 1980s fantasy role-playing book art, rich saturated colours, painterly brushwork, wide landscape composition (16:9). A crowded street of temples in a rich merchant city at dusk. Temples of many different faiths and styles stand side by side: marble columns, a timber hall with carved posts, a domed shrine, a pagoda-like tower, all hung with banners and lanterns. Merchants, pilgrims, priests and pickpockets throng the street between market stalls. At the far end of the street, a dark, ancient temple stands in shadow, and in its doorway the faint shapes of robed, mummified skeletal figures with staffs watch the crowd. Lively, cynical, mysterious mood. No text, no lettering, no logos, no frame or border.
 
 13_spot_thor.jpg

@@ -98,10 +98,12 @@ kit's own `CLAUDE.md`, with a `prepare_images.py` script in each kit folder):
   `#fbf6ea` so the white paper turns cream.
 - Raw/original renders live in each book's own `images/` folder next to its kit
   folder (e.g. `DM Book/images/`), one level up from `img/`.
-- The DM's Book and Player's Guide both place `img/map.jpg` — Thorfinn Tait's
-  *Known World* map from the Atlas of Mystara, used under CC BY-NC-SA 4.0 with
-  attribution in the caption — as a full-bleed page early in the book. Don't
-  recrop or reprocess this one; it's used as supplied.
+- The DM's Book and Player's Guide both place `img/map.jpg` as a full-bleed
+  page early in the book, captioned "The Known World, 1000 AC." Since
+  2026-10-27 these are the project's own maps from `planning/experimental/`:
+  the Player's Guide uses `New World Stylized 4x.jpg` (a 4× Real-ESRGAN upscale of `New World Stylized.jpg`) resized to 3000px wide, and the DM's
+  Book uses the labeled `New World Hex.png`, converted to a 2400px JPEG.
+  Don't recrop or reprocess them.
 - Covers and frontispieces are used unchanged in every book.
 
 ## Open items (series-wide)

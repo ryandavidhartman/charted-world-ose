@@ -63,4 +63,4 @@ Save the original with its numbered file name into `../images/`, then run `pytho
 ## Open items
 
 - A line-by-line prose proofread has not been done.
-- The `24_spot_gruumsh` image looks like a dwarf; it could be regenerated with "tusked orc face, no beard" added to its prompt.
+- The `24_spot_gruumsh` image stays as it is (decided 2026-10-27).

@@ -48,17 +48,17 @@ spots = {'Thor':'13_spot_thor','Pele':'14_spot_pele','Tengri':'15_spot_eternal_s
   'Allat':'21_spot_allat','The Path of the Lamp':'22_spot_lampkeeper','Moradin':'23_spot_moradin','Gruumsh':'24_spot_gruumsh',
   'Athena':'25_spot_athena','Cerberus':'26_spot_cerberus','Raven':'27_spot_raven','Māui':'28_spot_maui','Dagda':'29_spot_dagda',
   'Erlik Khan':'30_spot_erlik_khan','Mictlantecuhtli':'31_spot_mictlantecuhtli','Elenoin':'32_spot_elenoin_grahluk',
-  'Ra':'38_spot_ra','Anubis':'39_spot_anubis','Set':'40_spot_set','Aelvorn':'42_spot_aelvorn','Grokhar':'43_spot_wogar',
+  'Ra':'38_spot_ra','Anubis':'39_spot_anubis','Set':'40_spot_set','Aelvorn':'42_spot_aelvorn','Grokhar':'43_spot_grokhar',
   'Scáthach':'41_spot_scathach',
   'Cthulhu':'34_spot_cthulhu','Nyarlathotep':'35_spot_nyarlathotep','Deep Ones':'36_spot_deep_ones'}
 for h, f in spots.items():
     tag = f'<h3>{h}</h3>'
     assert tag in body, h
     body = body.replace(tag, f'<figure class="spot"><img src="img/{f}.jpg"></figure>' + tag, 1)
-openers = {'Corallis':'02_opener_ierendi','Torghul':'03_opener_ethengar','Qasirah':'04_opener_ylaruam',
-  'Amaret':'37_opener_thothia','Nonhumans':'05_opener_nonhumans',
-  'Norse':'06_opener_norse','Greek':'07_opener_greek','Celtic':'08_opener_celtic','Tavoruk':'09_opener_atruaghin',
-  'Mistveil':'10_opener_thanegioth','Veyrecourt':'11_opener_glantri','Callowmere':'12_opener_darokin',
+openers = {'Corallis':'02_opener_corallis','Torghul':'03_opener_torghul','Qasirah':'04_opener_qasirah',
+  'Amaret':'37_opener_amaret','Nonhumans':'05_opener_nonhumans',
+  'Norse':'06_opener_norse','Greek':'07_opener_greek','Celtic':'08_opener_celtic','Tavoruk':'09_opener_tavoruk',
+  'Mistveil':'10_opener_mistveil','Veyrecourt':'11_opener_veyrecourt','Callowmere':'12_opener_callowmere',
   'Unmade':'33_opener_unmade'}
 # split into chapters
 chunks = re.split(r'(<h2>.*?</h2>)', body)
