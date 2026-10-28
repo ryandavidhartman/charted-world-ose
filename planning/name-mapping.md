@@ -24,7 +24,7 @@ Hit counts are occurrences in `dm.md` + `pg.md` + `gods.md` +
 | Atruaghin Clans | Clans of Tavoruk |
 | Republic of Darokin | Republic of Callowmere |
 | Alfheim (elf kingdom, Canolbarth) | Sylvaine |
-| Emirate(s) of Ylaruam | Emirate of Qasirah |
+| Emirate(s) of Ylaruam | Emirates of Qasirah |
 | The Five Shires | The Five Hollows |
 | Grand Duchy of Karameikos | March of Valdren |
 | Kingdom of Ierendi | Kingdom of Corallis |
@@ -128,6 +128,17 @@ Hit counts are occurrences in `dm.md` + `pg.md` + `gods.md` +
 | Jaboor | Jazra |
 | Tameronikas | Tamerion |
 | Isles of Dread (variant) | Isle of Ashmaw |
+| Malfton (Open Isle's port; named for Malf Quickhand) | Bramton (follows Bram Quickfinger) |
+| Ardelphia (Darokin town) | Alderwick |
+| Ust-Urt Valley | Qarasu Valley |
+| Red Orcland | the Red Holds |
+| Ogremoor | Ogrefell |
+| Skullhorn Pass | Ravenhorn Pass |
+| Gapton (Minrothad refuge colony) | Saltrest |
+| Harbortown (Minroth's colony) | Maldred's Landing |
+| Trader's Isle | Cinderholm |
+| Sylvan Realm | the Eldwood |
+| Makai (Ierendi's native people) | Wailani |
 
 ## C. Proposed: people names (demonyms)
 
@@ -240,7 +251,7 @@ Proposed rules:
 | Corwyn Mauntea (and Charles Mauntea) | Benedict Marrow (and Edmund Marrow) |
 | Corwyn Attleson | Tobin Ashwell |
 | Corwyn Hoff | Gareth Holm |
-| Kalimi | Kellan Mercer |
+| Kalimi | Vardon Mercer |
 | Rypien Hallonica | Piers Galloway |
 | Lydia (Chancellor) | Rosalind |
 

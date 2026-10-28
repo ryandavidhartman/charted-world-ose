@@ -95,7 +95,7 @@ Each entry tells you how your people see themselves, which classes are common am
 - **Why adventure?** To bring water, or wealth, home to your oasis. A blood-debt to pay, or to collect. A vow made to the Lamp, or to the gods.
 - **From home:** a fine waterskin and a lamp, which you would never sell.
 
-**The Torghul Khanates.** You are of the horse clans of the steppe, newly united under Orghai, the Khan of Khans. You were riding before you could walk. You live under the Eternal Blue Sky, honor the spirits, and know that the shamans speak for both. To you, cities are cages.
+**The Torghul Khanate.** You are of the horse clans of the steppe, newly united under Orghai, the Khan of Khans. You were riding before you could walk. You live under the Eternal Blue Sky, honor the spirits, and know that the shamans speak for both. To you, cities are cages.
 
 - **Common classes:** fighters (horse archers above all), shamans of the Sky and spirits (see [Appendix: The Shaman](#appendix-the-shaman)), thieves. Magic-users are rare and feared.
 - **Others assume** that you are a savage, a raider and a scout for the next invasion.
@@ -109,7 +109,7 @@ Each entry tells you how your people see themselves, which classes are common am
 - **Why adventure?** To earn a name the skalds will sing. An outlawry for a killing that was not your fault. A sea-chest of silver to bring home and buy a farm with.
 - **From home:** a sea-chest, or a silver arm-ring.
 
-**The Kingdom of Corallis.** You come from the islands: from the Makai, whose ancestors have lived there since before history, or from the descendants of the convicts and settlers who came later. Your rulers are chosen each year by a contest, the Trial of the Fire Mountain. You grew up among fishermen, sailors, privateers and visitors from every land.
+**The Kingdom of Corallis.** You come from the islands: from the Wailani, whose ancestors have lived there since before history, or from the descendants of the convicts and settlers who came later. Your rulers are chosen each year by a contest, the Trial of the Fire Mountain. You grew up among fishermen, sailors, privateers and visitors from every land.
 
 - **Common classes:** fighters, thieves, clerics of the akua (the kahuna).
 - **Others assume** that you are a pirate, or a pleasure-traveler with no idea how hard the world is.
@@ -175,7 +175,7 @@ Your homeland's native tongue and its chief faith. Names and oaths for each peop
 | **Qasirah** | Qasiri | The gods of the Oasis Cities; the Path of the Lamp |
 | **Torghul** | Torghul | The Eternal Sky |
 | **The Northern Reaches** | Northern | The Norse gods |
-| **Corallis** | Makai, if you are Makai; otherwise none beyond Aurelian | The akua; the settlers' gods |
+| **Corallis** | Wailani, if you are Wailani; otherwise none beyond Aurelian | The akua; the settlers' gods |
 | **Saltmere** | None beyond Aurelian (elf and dwarf families speak their own) | The Aurelian gods; Maldredism |
 | **The Tavoruk clans** | The clans' tongue | The gods of the clans |
 | **Amaret** | Amareti | The gods of Amaret |
@@ -230,7 +230,7 @@ Seventeen realms make up the Known World and its near neighbors in 1000 AC.
 | **Principalities of Veyrecourt** | The Council of wizard-princes | A proud, decadent realm where only wizards may rule. |
 | **Republic of Callowmere** | The Merchants' Council and Chancellor Benedict Marrow | A merchant republic where every creed keeps a temple. |
 | **Emirates of Qasirah** | A sultan, over the emirates | A desert realm united by Al-Sahir, dreaming of a garden in the sand. |
-| **Torghul Khanates** | Orghai Khan, Khan of Khans | Horse clans newly united under one khan. |
+| **Torghul Khanate** | Orghai Khan, Khan of Khans | Horse clans newly united under one khan. |
 | **The Northern Reaches** | The kings of Vesthavn and Austrheim; the Sundvik jarls' League | Vesthavn trades, Austrheim raids and Sundvik feuds. |
 | **Kingdom of Corallis** | A Fire-King and Fire-Queen, chosen each year by the Trial of the Fire Mountain, with the Tribunal | A free island kingdom of convicts' heirs, sailors and privateers. |
 | **Saltmere Compact** | Ruling guild master Oren Ventrel | An island trading federation of guilds and merchant-princes. |
@@ -359,7 +359,7 @@ Shamans speak for the people to the sky and the spirits.
 
 ### Corallis: the akua of the isles
 
-The Makai honor the akua through priests called kahuna: **Pele** (N) of the volcano, **Kanaloa** (N) of the ocean, **Kāne** (L) of the sky and fresh water, **Lono** (L) of the rain and peace, **Kū** (N) of war, **Hina** (L) of the moon and tides, and **Māui** (N), the trickster hero. **Milu** (C) rules the island dead. Corallis's settlers keep the gods their ancestors brought.
+The Wailani honor the akua through priests called kahuna: **Pele** (N) of the volcano, **Kanaloa** (N) of the ocean, **Kāne** (L) of the sky and fresh water, **Lono** (L) of the rain and peace, **Kū** (N) of war, **Hina** (L) of the moon and tides, and **Māui** (N), the trickster hero. **Milu** (C) rules the island dead. Corallis's settlers keep the gods their ancestors brought.
 
 **For clerics.** *Asks:* keep the kapu, the sacred laws; respect the volcano and the sea. *Forbids:* breaking kapu. *Holy symbol:* a carved wooden figure of your akua. *Enemies:* Milu's restless dead.
 
@@ -415,7 +415,7 @@ The Tolmani and the free peoples of the southern jungles honor **Quetzalcoatl, t
 
 **Tongues.** **Aurelian** is the common tongue of trade and travel across the Known World; nearly every merchant, sailor and official speaks it, and it is the "Common" of the rules. Each people also keeps its own tongue:
 
-- **Human tongues:** Aurelian; Caelanthine; the Tuath's Celtic tongue, which the Aurelians call Tuathian; the Northern tongue of the Reaches; Torghul; Qasiri; the Makai tongue of Corallis; Amareti; the tongues of Veyrecourt's principalities, such as Averoignian and Morathine; the tongues of the Tavoruk clans; and the speech of distant lands.
+- **Human tongues:** Aurelian; Caelanthine; the Tuath's Celtic tongue, which the Aurelians call Tuathian; the Northern tongue of the Reaches; Torghul; Qasiri; the Wailani tongue of Corallis; Amareti; the tongues of Veyrecourt's principalities, such as Averoignian and Morathine; the tongues of the Tavoruk clans; and the speech of distant lands.
 - **Demihuman tongues:** Elvish, Dwarvish, Gnomish and the halflings' own tongue, each with regional dialects.
 - **Humanoid tongues:** the languages of the orcs, goblins, gnolls, ogres and other tribes of the Shattered Reach and the wild places.
 - **Alignment languages:** Lawful, Neutral and Chaotic, as in the rules.
@@ -439,7 +439,7 @@ You can tell where a traveler comes from by how they swear.
 | **The Tavoruk clans** | "Tavoruk sees." "By the four winds!" "Tiger-hearted" (a traitor). | "The plateau was raised for us; we keep it." "Walk softly; the animals are listening." |
 | **Amareti** | "By the Ankh!" "Thoth records it." "May your name be forgotten." | "Every name spoken lives." "The gods were old before the empire." |
 | **Elves** | "Corellon's bow!" "By the Tree." "Leaf-blighted" (rotten or doomed). | "A thousand years is a long time to hold a grudge, but not too long." |
-| **Dwarves** | "By the Forge!" "Moradin's hammer!" "Unfinished!" (a dwarf's harshest word for poor work). | "Remember Sardal." "Stone forgets nothing, and neither do we." |
+| **Dwarves** | "By the Forge!" "Moradin's hammer!" "Unfinished!" (a dwarf's harshest word for poor work). | "Remember Stonegate." "Stone forgets nothing, and neither do we." |
 | **Halflings** | "Yondalla's apron!" "Orc-bait" (a coward). | "A full larder is a full heart." "We rose three times; we can rise again." |
 
 ## Names of the Known World
@@ -458,7 +458,7 @@ A name tells others where you were born and often who your family is. Use these 
 | **Qasiri** | A given name, "ibn" (son of) or "bint" (daughter of) and the father's name, and often a tribe or place | Suleiman, Abdallah, Hamid, Yasmin, Fatima | ibn Hamid, al-Sahir, of the Makhrani (a Qasiri people) |
 | **Torghul** | A single name, with "Khan" for a chief and a clan or tribe for strangers | Orghai, Tolugai, Baka, Chibai, Muhuli | Khan; of the Merget; of the Borgai |
 | **Northmen** | A given name and a father's name: -son for sons, -dottir for daughters | Hakon, Ottar, Finnbogi, Ingrid, Sigrid, Thrainkell | Torson, Haraldsdottir; epithets such as the Bold or the Just |
-| **Corallis** | Makai names, or the mixed names of settlers' descendants, with nicknames common | Haddon, Tobias, Mad Garrow, Black Heel | Grenlowe; a nickname earned in the Trial or at sea |
+| **Corallis** | Wailani names, or the mixed names of settlers' descendants, with nicknames common | Haddon, Tobias, Mad Garrow, Black Heel | Grenlowe; a nickname earned in the Trial or at sea |
 | **Saltmere** | A given name and a family name, which is usually also the name of the family's guild-clan | Oren, Mirabel, Halric, Galen, Bram | Ventrel, Vasquel, Tarrow, Siveth, Vosk |
 | **The Tavoruk clans** | A given name and a name earned from an animal or deed | Tavoruk, Yanauluha, Kesh, Yaelu, Qagwaaz | Running Elk, Stoneribs, Tigerstripes, Turtlerider |
 | **Amareti** | Long, solemn names honoring the gods | Nebkharu, Aketheti | a number for kings: Nebkharu XXIII |
@@ -511,10 +511,10 @@ Every northern people tells some version of the same tale. Long ago, before the 
 | --- | --- |
 | c. 2800 BC | Elven lore tells that the elves' southern homeland was lost in the War of the Gods. A quarrel over dangerous magic divided the survivors, and Thalorien led those who rejected it on a long march north. |
 | c. 2500 BC | As the ice retreats, gnomes and dwarves settle the hills and mountains of the north. |
-| c. 2100 BC | Thalorien's people reach the Sylvan Realm. The Ventrel and Vasquel clans break away and settle in what is now southern Valdren. |
+| c. 2100 BC | Thalorien's people reach the Eldwood. The Ventrel and Vasquel clans break away and settle in what is now southern Valdren. |
 | c. 2000 BC | The Torghul arrive on the steppes. The first humans settle the coasts and islands of the Northern Reaches. The humanoid tribes, orcs, goblins, ogres, giants and trolls, spread across the wild lands. |
 | 1800 BC | Thalorien plants the first Tree of Life and passes from the world; the elves believe he became a god. The dwarves say that in the same age Moradin remade their people at his forge, to resist sorcery and corruption. |
-| c. 1750–1700 BC | Eruptions and earthquakes split land away from the southern coast, forming the islands of Corallis and the Isle of Ashmaw. The Makai and the Ventrel elves are left on the new islands, and the Vasquel later sail to join them. |
+| c. 1750–1700 BC | Eruptions and earthquakes split land away from the southern coast, forming the islands of Corallis and the Isle of Ashmaw. The Wailani and the Ventrel elves are left on the new islands, and the Vasquel later sail to join them. |
 | 1725–1709 BC | King Gorvak raises the Great Horde of the humanoids and ravages Frostholm and the steppes, where the warlord Ulzhai-Khan joins him. Ulzhai-Khan betrays Gorvak at the Battle of Tsagaan (1709), and the horde splinters into the land that becomes the Shattered Reach. |
 | 1701–1681 BC | Faith in the Eternal Sky revives, and the Torghul turn on Ulzhai-Khan. He builds a fortress in the Shattered Reach and raids the borders of Veyrecourt and Torghul until 1688, when he disappears and is believed dead. Baka becomes the first Khan of all the Torghul; his poisoning (1681) begins the first War of Succession. |
 | 1700 BC | **A great cataclysm** tears the Shattered Reach into a maze of canyons, buries Gorvak's horde and scorches the steppes into the Land of Black Sand. The elves of Veyrecourt vanish. No one knows what caused it. |
@@ -525,7 +525,7 @@ Every northern people tells some version of the same tale. Long ago, before the 
 | c. 1400 BC | Tavotzin, now called Tavoruk, unites the scattered southern peoples as the Children of Tavoruk. The Tuath fall under the rule of the jackal-headed Sabuti. Durnhald finds the great cavern of Drunmor, and Thorvast I becomes the second king of the dwarves. |
 | c. 1300 BC | The halflings arrive at Fennerly and meet the Gentle Folk, a fading elven people. |
 | 1263–1254 BC | King Grokhar dies, and his orc tribe, the Red Orcs, worships him as its war god. The Red Orcs conquer the Tavoruk clans (1257), then split into three nations, one of which moves into the Shattered Reach. |
-| c. 1100 BC | The Maldredists tell that Maldred led their ancestors to the Isle of Ashmaw and founded Harbortown, then vanished from a volcanic peak on Trader's Isle, promising to return. |
+| c. 1100 BC | The Maldredists tell that Maldred led their ancestors to the Isle of Ashmaw and founded Maldred's Landing, then vanished from a volcanic peak on Cinderholm, promising to return. |
 | 1000 BC | **The Song of the Hound.** Gnolls invade the Tuath's lands, and the Sabuti abandon the Tuath. Cú Chulainn of Dún Lavv, Scáthach of Dún Scáith and the huntsman who will become the Master of the Hunt hold the Ford of the Bolga until the gnolls withdraw, but only a fifth of the Tuath survive. The Song says Lugh taught the Hound the arts of war, that he died bound to a standing stone so that he would die on his feet, and that the Tuath's gods raised him up to watch over them. |
 | 1000 BC | Orcs conquer the halflings' lands. Other hordes march against the dwarves of King Brandar III. |
 | c. 1000 BC | The wizard Corathen becomes the first Emperor of Caelanthe. |
@@ -574,7 +574,7 @@ Every northern people tells some version of the same tale. Long ago, before the 
 | 360 AC | Maldred traders carry slaves for Aurelion, including halflings, to the Isle of Ashmaw. |
 | 395 AC | The **Morathine**, a proud people of wizards, come to Veyrecourt and settle it. They build Brael in 450. |
 | 400 AC | Dún Mara, the Tuath's chief town, grows into a trading port, and Aurelian clerics first write down *The Song of the Hound*. Traders bring lycanthropy and vampirism to the Tuath's woods and, by 410, to seaside kingdoms across the region. Austrheim's raiders range from Aurelion to Frostholm. |
-| 443–445 AC | **The Silver Purge:** elven and human expeditions cleanse Dread Island of lycanthropes. |
+| 443–445 AC | **The Silver Purge:** elven and human expeditions cleanse the Isle of Ashmaw of lycanthropes. |
 | 450 AC | Bram Quickfinger leads a halfling slave revolt; the freed halflings settle Open Isle. |
 | 475–488 AC | The forest elves found Verdon (475). Hakon the Bold unites Austrheim (478). Halric Tarrow founds the city of Brinehold (488). |
 
@@ -586,9 +586,9 @@ Every northern people tells some version of the same tale. Long ago, before the 
 | 500–527 AC | Big Chief Sitting Drool unites the Shattered Reach, besieges Coldbridge and sacks it (523). Captured and then ransomed back (525–526), he is assassinated by adventurers in 527. |
 | 550 AC | The renegade wizard Vellodrin opens portals and brings an army of beast-men into Sylvaine. Sylvaine's wizards close the portals and drive out the Callowmerians who invaded behind him. |
 | 560 AC | Sylvaine and Callowmere together crush a shadow elf invasion. |
-| 570–602 AC | Halfling outcasts settle Corallis (570), and Aurelion builds prisons there. Aurelion seizes the islands and the halflings' ships (586), and the halflings turn to piracy. Mad Garrow's prisoners, with the Makai, drive out the Aurelians and found the **Kingdom of Corallis** (600–602). |
+| 570–602 AC | Halfling outcasts settle Corallis (570), and Aurelion builds prisons there. Aurelion seizes the islands and the halflings' ships (586), and the halflings turn to piracy. Mad Garrow's prisoners, with the Wailani, drive out the Aurelians and found the **Kingdom of Corallis** (600–602). |
 | 614 AC | Ottar the Just founds the Kingdom of Vesthavn. |
-| 645–662 AC | A Great Khan's invasion of Veyrecourt is broken at Skullhorn Pass (645), and a Morathine invasion of Torghul is massacred on the steppes (662). |
+| 645–662 AC | A Great Khan's invasion of Veyrecourt is broken at Ravenhorn Pass (645), and a Morathine invasion of Torghul is massacred on the steppes (662). |
 | 691–713 AC | Galen Vasquel founds the Saltmere Compact (691). Corallis's Honor Island wizards launch dragon-prowed fire-ships, which destroy an Aurelian patrol (713) and make Corallis a sea power. |
 | 700 AC | Iriel takes Sylvaine's throne. An orc horde is destroyed at the Battle of Blackflame in the Hollows. |
 | 730–788 AC | Settlers pour into Veyrecourt and war with the Morathine. Caelanthe, which counts the Morathine's magic as heresy, sends the wizard Irzhaldan (786), who crushes them at Braestan (788) and makes Veyrecourt a Caelanthine dominion. |
@@ -616,7 +616,7 @@ Every northern people tells some version of the same tale. Long ago, before the 
 | 985–992 AC | Empress Seraphine builds a fortress city at Caela in Frostholm and makes her son Lucenne its king (992). Galerius I begins conquering the Hinterlands of the southern continent (990). |
 | 989 AC | Baron von Raske of the Black Eagle Barony invades the Five Hollows and is beaten three times. |
 | 989–998 AC | Oren Ventrel becomes Saltmere's ruling guild master and reopens its borders (991). Assassins strike at him in 995 and 998. |
-| **1000 AC** | **The present.** Aurelion celebrates its thousandth year under Galerius I, and Caelanthe's Empress Seraphine watches; there has been no great war between them for forty years, and many believe one is due. Deepcairn counts 1,492 years since Sardal. Saltmere marks 150 years of nationhood. Orghai Khan turns Torghul strength outward. In the Five Hollows, trouble is stirring again. |
+| **1000 AC** | **The present.** Aurelion celebrates its thousandth year under Galerius I, and Caelanthe's Empress Seraphine watches; there has been no great war between them for forty years, and many believe one is due. Deepcairn counts 1,492 years since Stonegate Pass. Saltmere marks 150 years of nationhood. Orghai Khan turns Torghul strength outward. In the Five Hollows, trouble is stirring again. |
 
 ## Background tables
 
@@ -701,7 +701,7 @@ Every family in the Known World remembers something: a battle, a flight, a betra
 | **Veyrecourt** | The Morathine come to Veyrecourt (395 AC) | The settlers' wars (730–788 AC) | The plague and the Years of Infamy (802–803 AC) | Lord Veyre founds the republic (828–829 AC) |
 | **Callowmere** | Ansel Callowmere declares himself king (21 AC) | The last orcs driven out (293 AC) | Sitting Drool sacks Coldbridge (523 AC) | The Great Merger (927–934 AC) |
 | **Qasirah** | The colonies drive the Sahruni into the desert (150–250 AC) | Al-Sahir unites the tribes (825–831 AC) | Al-Sahir's pilgrimage (c. 835–860 AC) | Rashid the Lampbearer preaches (c. 970 AC) |
-| **Torghul** | The revolt against Ulzhai-Khan (1701–1681 BC) | The defeat at Skullhorn Pass (645 AC) | Tolugai Khan's horde (919–926 AC) | Orghai becomes Khan of Khans (984–996 AC) |
+| **Torghul** | The revolt against Ulzhai-Khan (1701–1681 BC) | The defeat at Ravenhorn Pass (645 AC) | Tolugai Khan's horde (919–926 AC) | Orghai becomes Khan of Khans (984–996 AC) |
 | **The Northern Reaches** | The first settlers on the coasts (c. 2000 BC) | Hakon the Bold unites Austrheim (478 AC) | Ottar the Just founds Vesthavn (614 AC) | Tolugai Khan's horde strikes the Skaldmark Freeholds, the Northmen's kin to the north (919–926 AC) |
 | **Corallis** | The land splits into islands (c. 1750–1700 BC) | The halfling outcasts and the Aurelian prisons (570–602 AC) | Honor Island's fire-ships (713 AC) | The first Trial of the Fire Mountain (867 AC) |
 | **Saltmere** | Maldred leads the ancestors to the isles (c. 1100 BC) | Bram Quickfinger's slave revolt (450 AC) | Galen Vasquel founds the Guilds (691 AC) | The borders close (890 AC) and reopen (991 AC) |

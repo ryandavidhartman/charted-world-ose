@@ -56,7 +56,8 @@ for i in range(1, len(chunks), 2):
     if title not in TOC_SKIP:
         subs = '<ul>' + ''.join(f'<li><a href="#{a}">{re.sub(r"<[^>]+>", "", t)}</a></li>' for a, t in re.findall(r'<h[34] id="([^"]+)">(.*?)</h[34]>', chunks[i+1])) + '</ul>'
     toc.append(f'<li><a href="#{cid}">{title}</a>{subs}</li>')
-    inner = re.sub(r'(<table class="wide">.*?</table>)', r'</div>\1<div class="cols">', chunks[i+1], flags=re.S)
+    # a wide table leaves the columns, taking its heading with it
+    inner = re.sub(r'((?:<h3[^>]*>(?:(?!</h3>).)*</h3>\s*)?<table class="wide">.*?</table>)', r'</div>\1<div class="cols">', chunks[i+1], flags=re.S)
     inner = inner.replace('<div class="cols"></div>', '')
     brk = '' if title in SAME_PAGE else ' newpage'
     top = fig('opener', OPENERS[title]) if title in OPENERS else ''

@@ -207,7 +207,7 @@ Kanaloa rules the sea from the reef to the abyss and often appears as a vast oct
 
 **Clerics.** Any alignment. Favored weapon: spear. Kahuna of Kanaloa must never refuse aid to anyone lost at sea. From 3rd level they may cast *water breathing* once per day.
 
-**In the Known World.** Honored by every Makai fisher and sailor; his kahuna keep watch over the southern sea, beneath which Cthulhu dreams.
+**In the Known World.** Honored by every Wailani fisher and sailor; his kahuna keep watch over the southern sea, beneath which Cthulhu dreams.
 
 ### Kū
 
@@ -267,7 +267,7 @@ Pele came across the sea fleeing her elder sister Nāmaka, who drowned each fire
 
 **In the Known World.** The most feared of the akua. Each year since 867 AC the Trial of the Fire Mountain, held on her slopes, has chosen Corallis's Fire-King and Fire-Queen. Her kahuna preside over it, which gives them quiet influence over who rules.
 
-**Worship and cults.** Kahuna and Makai families, and settlers who live in the mountain's shadow. Offerings are thrown into the crater, and no one with sense carries a stone away from her slopes.
+**Worship and cults.** Kahuna and Wailani families, and settlers who live in the mountain's shadow. Offerings are thrown into the crater, and no one with sense carries a stone away from her slopes.
 
 **Relationships.** Her sister Nāmaka, Eyes of the Sea, is her old rival; where lava meets the sea, they fight still. Kanaloa keeps the deep.
 
@@ -935,7 +935,7 @@ Osiris is the lord and protector of the dead and the god of the grain that dies 
 
 **Symbol and associations.** The crook and flail. Grain, the green of new growth, the scales of judgment, the feather of truth and the djed pillar.
 
-**In the Known World.** When Nekhara was taught to forget in 500 BC, its gods starved, and Osiris with them. He lives on, shrunken, only because Amaret and the Sabuti still know his name. His domain holds fifteen centuries of Nekharan dead whom no one living mourns. Maldred, who lies in a Nekharan tomb on Trader's Isle, was buried in his rites. Wherever a Nekharan tomb is opened, Osiris's servants take notice.
+**In the Known World.** When Nekhara was taught to forget in 500 BC, its gods starved, and Osiris with them. He lives on, shrunken, only because Amaret and the Sabuti still know his name. His domain holds fifteen centuries of Nekharan dead whom no one living mourns. Maldred, who lies in a Nekharan tomb on Cinderholm, was buried in his rites. Wherever a Nekharan tomb is opened, Osiris's servants take notice.
 
 **Worship and cults.** Amaret's priests, who keep the old rites. The Sabuti honor him through Inpu. Elsewhere, no one, though Nekharan tomb inscriptions still bear his prayers.
 
@@ -4812,7 +4812,7 @@ Each Lord of Death is described with its own pantheon, as listed above. The Judg
 
 ## The Dragon Powers
 
-Two great dragons stand apart from the other gods, born of the prayers of dragonkind itself, and every dragon in the world owes something to one or the other. **Tiamat** is Chaotic and **Bahamut** is Lawful; their enmity is older than Ys-Morath. Both remember what the Ysari did to dragonkind.
+Two great dragons stand apart from the other gods, born of the prayers of dragonkind itself, and every dragon in the world owes something to one or the other. **Tiamat** is Chaotic and **Bahamut** is Lawful; their enmity is as old as the War of the Gods. Both remember what the Ysari did to dragonkind.
 
 ### Tiamat
 

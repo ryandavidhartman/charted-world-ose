@@ -63,7 +63,27 @@ Round 1 (a single read-through, not the agent loop) fixed:
 - The at-a-glance table's Gazetteer column is gone (GAZ numbers are internal).
 - Kelvin → Kestrel, and missed "Stefan" → Aurek (timeline, PG name list).
 
-Still open: rounds 2–3, ideally with the agent loop.
+Round 2 (2026-10-27, the three-agent loop: referee walkthrough, editor,
+canon/secrets checker) fixed the serious and medium findings: a stray
+"[image: …]" placeholder printing on p. 4; the secrets register split to
+one secret per row, with two Player's-Guide leaks reworded (the Tuath's
+Nekharan past, Arawn and the Tuath's dead); the gods-by-region table now
+names each region's Gods-book chapter; *Where the gods are strong* is
+summarized under Clerics and faith; the Unmade's name rule and the humanoid
+shamans' level caps are bullets; dragon enmity is "as old as the War of the
+Gods" (both books); Dread Island → Isle of Ashmaw, Torghul Khanate
+(singular), Hjartar League; timeline fixes (Deepcairn 1492, Marrow's title).
+
+Decided after round 2 (2026-10-27): "the Pale Ones" are elves and human
+settlers alike (GAZ3 says so; both books aligned); Vardon Mercer and
+"Emirates of Qasirah" kept, name-mapping.md corrected; the last TSR place
+names in GAZ00 renamed and added to name-mapping.md (Bramton, Alderwick,
+Qarasu Valley, the Red Holds, Ogrefell, Ravenhorn Pass, Saltrest, Maldred's
+Landing, Cinderholm, the Eldwood, the Wailani), plus leftover "Sardal" →
+Stonegate.
+Deferred: trimming the repeated tellings of Ys-Morath's and Nekhara's falls;
+a glossary of one-off proper nouns; naming the rulers of Qasirah, Amaret
+and the Northern Reaches. Round 3 still to run.
 
 ## 3. Rules check + cross-book consistency pass (partly spot-checked, not complete)
 
