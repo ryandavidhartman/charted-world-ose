@@ -451,7 +451,7 @@ A name tells others where you were born and often who your family is. Use these 
 | People | How names work | Given names | Family names and epithets |
 | --- | --- | --- | --- |
 | **The Tuath** | A given name, then "mac" (son of) or "ní" (daughter of) and a parent's name, and the clan for formal occasions | Aodh, Bran, Cormac, Fergus, Brigid, Deirdre, Niamh, Siobhan | mac Fergusa, ní Bhriain; of Clann Mara |
-| **Aurelians** | Given name and family name, long and grand among the nobility | Stefan, Olliver, Livia, Cassian, Severina, Galerius | Valdren, Jorvane, Pelleran, Calvaris, Marcellan |
+| **Aurelians** | Given name and family name, long and grand among the nobility | Aurek, Olliver, Livia, Cassian, Severina, Galerius | Valdren, Jorvane, Pelleran, Calvaris, Marcellan |
 | **Caelanthines** | A single given name for most; the great add a title or place | Seraphine, Corathen, Orlian, Caelas, Talmir, Lucenne | the Wise; of Caela; Emperor, Queen or Lord before the name |
 | **Veyreans** | Many peoples' names side by side; princes add their principality | Lucien, Kasimir, Agathe, Bogdan | de Maurival, Haalendoorn; Prince of Nouvelle Averoigne |
 | **Callowmerians** | Plain given name and family name, often a trade or a place | Benedict, Edmund, Rosalind, Vardon, Piers, Ansel | Marrow, Galloway, Mercer, Ashwell |

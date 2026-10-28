@@ -3,6 +3,7 @@ Usage: export the DM's Book doc tab as markdown to dm.md, then: python3 build.py
 Needs: pip install weasyprint markdown
 """
 import re, os, markdown
+from markdown.extensions.toc import TocExtension
 from weasyprint import HTML
 
 md = open('dm.md', encoding='utf-8').read()
@@ -10,7 +11,12 @@ md = open('dm.md', encoding='utf-8').read()
 md = re.sub(r'\A# [^\n]*\n\n[^\n]*\n', '', md)
 # drop any image the doc export carries (the map is placed by this script)
 md = re.sub(r'^!\[[^\]]*\]\([^)]*\)\s*$', '', md, flags=re.M)
-body = markdown.markdown(md, extensions=['tables', 'sane_lists'])
+def slug(value, separator='-'):
+    v = re.sub(r'[^\w\s-]', '', value.lower()).strip()
+    return re.sub(r'\s+', separator, v)
+body = markdown.markdown(md, extensions=['tables', 'sane_lists', TocExtension(slugify=slug)])
+# in-book cross-references get a page number
+body = re.sub(r'<a href="#([^"]+)">', r'<a class="xref" href="#\1">', body)
 
 # wide tables: 4+ columns, or long-text tables, span both columns
 WIDE_AFTER = ('The secrets register',)
@@ -35,16 +41,21 @@ SPOTS_H2 = {'The secrets register':'dm08_spot_secrets'}
 OPENERS = {'The shape of history':'dm01_opener_history','Ys-Morath and the Ysari':'dm02_opener_ysmorath','Nekhara and its legacy':'dm03_opener_nithia','The cosmology':'dm04_opener_cosmology'}
 def fig(cls, f): return f'<figure class="{cls}"><img src="img/{f}.jpg"></figure>' if os.path.exists(f'img/{f}.jpg') else ''
 for h, f in SPOTS_H3.items():
-    tag = f'<h3>{h}</h3>'
+    tag = f'<h3 id="{slug(h)}">{h}</h3>'
     assert tag in body, h
     body = body.replace(tag, fig('spot', f) + tag, 1)
 
-chunks = re.split(r'(<h2>.*?</h2>)', body)
+# chapters whose sections are listed on the contents page
+TOC_SKIP = ('For the referee', 'The Known World at a glance', 'The secrets register', 'Appendix B: The calendar')
+chunks = re.split(r'(<h2[^>]*>.*?</h2>)', body)
 chapters, toc = [], []
 for i in range(1, len(chunks), 2):
     title = re.sub(r'<[^>]+>', '', chunks[i])
-    cid = f'ch{len(chapters)+1}'
-    toc.append(f'<li><a href="#{cid}">{title}</a></li>')
+    cid = re.search(r'id="([^"]+)"', chunks[i]).group(1)
+    subs = ''
+    if title not in TOC_SKIP:
+        subs = '<ul>' + ''.join(f'<li><a href="#{a}">{re.sub(r"<[^>]+>", "", t)}</a></li>' for a, t in re.findall(r'<h[34] id="([^"]+)">(.*?)</h[34]>', chunks[i+1])) + '</ul>'
+    toc.append(f'<li><a href="#{cid}">{title}</a>{subs}</li>')
     inner = re.sub(r'(<table class="wide">.*?</table>)', r'</div>\1<div class="cols">', chunks[i+1], flags=re.S)
     inner = inner.replace('<div class="cols"></div>', '')
     brk = '' if title in SAME_PAGE else ' newpage'

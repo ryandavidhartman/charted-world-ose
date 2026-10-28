@@ -157,7 +157,9 @@ Hit counts are occurrences in `dm.md` + `pg.md` + `gods.md` +
   Mountains, Black Eagle Barony, Fort Doom, Highforge, Land of Black Sand.
 - **"AC"** stays; only its gloss changes (the crowning of Aurelion's first
   emperor).
-- **Places only a regional book needs** (Kelvin, Threshold, Luln, Glantri's
+- **Kelvin → Kestrel** (decided 2026-10-27): the town is named for its
+  baron's family, so it follows Desmond Kelvin → Rowan Kestrel.
+- **Places only a regional book needs** (Threshold, Luln, Glantri's
   principalities, etc.) are renamed when that gazetteer is converted, and
   added to this file then.
 

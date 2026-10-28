@@ -15,33 +15,33 @@ This is the core book of the campaign: the material common to every region of th
 
 **The theme: history repeats.** Ys-Morath fell by trafficking with the Unmade. Nekhara fell to one of them, and forgot its own gods. In 1000 AC, Veyrecourt's wizard-princes walk the same road. But not every fall needs the Unmade: the Thessaran Empire destroyed itself, and most wars, hordes and conspiracies in this world are entirely mortal. In Valdren the oldest story of all is playing out again, as the Aurelian empire remakes a Celtic land in its own image. The Unmade and the old secrets are rare, which is what makes them matter.
 
-**Using this book.** The regional DM's Books refer here for anything beyond their borders. This book's appendices, the full world timeline and the calendar, are also added to each regional book when its PDF is built.
+**Using this book.** The regional DM's Books refer here for anything beyond their borders. This book's appendices, the full [world timeline](#appendix-a-the-world-timeline) and [the calendar](#appendix-b-the-calendar), are also added to each regional book when its PDF is built.
 
 ## The Known World at a glance
 
-The nations of the Known World in 1000 AC. Gazetteer numbers refer to the regional books.
+The nations of the Known World in 1000 AC.
 
-| Nation | Gazetteer | Government in 1000 AC | Faith | In brief |
-| --- | --- | --- | --- | --- |
-| **March of Valdren** | GAZ1 | Duke Aurek Valdren III | The Old Faith of the Tuath (the Celtic gods); the Aurelians' Greek gods and the Mysteries of Hades | A Celtic land being remade by the empire, its two peoples uneasy; vampire-haunted woods and the Black Eagle Barony. |
-| **Emirates of Qasirah** | GAZ2 | A sultan of the Preceptors faction, over the emirates | The gods of the Oasis Cities, challenged by the Path of the Lamp | Desert realm of Al-Sahir's emirates and the Dream of the Desert Garden; Nekhara's forgotten heirs. |
-| **Principalities of Veyrecourt** | GAZ3 | Council of wizard-princes | Clerics outlawed; pacts with the Lords of Law and Chaos; the Halls of the Founders | A decadent magocracy walking Ys-Morath's road; home of the Morathine. |
-| **Kingdom of Corallis** | GAZ4 | Fire-King and Fire-Queen, chosen yearly by the Trial of the Fire Mountain, with the Tribunal | The akua of the isles; settlers' imported gods | A free island realm of convicts' heirs and privateers; Honor Island's dragon ships. |
-| **Elves of Sylvaine** | GAZ5 | King Iriel | The elven gods, Rillifane and Corellon above all | The elven forest kingdom of the Tree of Life, with a guilty kinship to the Ysari. |
-| **Dwarves of Deepcairn** | GAZ6 | King Thorvast XV | Moradin and the dwarven gods | The dwarven kingdom, 1492 years since Stonegate Pass. |
-| **The Northern Reaches** | GAZ7 | Vesthavn's king; Austrheim's king; the Sundvik jarls' Hjartar Defense League | The Norse gods | Vesthavn trades, Austrheim raids, Sundvik feuds. Their Ragnarok remembers the War of the Gods. |
-| **The Five Hollows** | GAZ8 | Council of the five Sheriffs | Yondalla | The halfling homeland, won back from orcs and dwarves in three Risings. |
-| **Saltmere Compact** | GAZ9 | Ruling guild master Oren Ventrel | The Greek gods (Poseidon and Hermes); the elven and dwarven beliefs; Maldredism | An island trading federation of guilds, merchant-princes and secret privateers. |
-| **The Shattered Reach** | GAZ10 | King Durgash and his Legion | The humanoid gods, Gruumsh above all | A canyon maze carved when Shub-Niggurath's seal cracked, crowded with humanoid tribes; Ulzhai-Khan's lich lurks here. |
-| **Republic of Callowmere** | GAZ11 | Merchants' Council; Chancellor Benedict Marrow | The Nehwon gods, and a marketplace of every faith | A merchant republic of every creed, where dark cults hide most easily. |
-| **Torghul Khanates** | GAZ12 | Orghai Khan, Khan of Khans | Tengri, the Eternal Blue Sky, and the spirits | Horse clans newly united, turning their aggression outward. |
-| **The Shadow Elves** | GAZ13 | King Ilthenor | Aelvorn, the Light Below, their own god | Elves of the deep caverns beneath the Shattered Reach, survivors of Lolth's betrayal. |
-| **The Clans of Tavoruk** | GAZ14 | Clan chiefs on the Tavoruk Plateau | The gods of the clans; Tavoruk; Quetzalcoatl's old laws | The Children of Tavoruk, descendants of the southern Xocani and Tolmani. |
-| **Empire of Aurelion** | GAZ15 | Emperor Galerius I, with the Senate | The Greek gods, carried from Thessara | The old empire to the east, celebrating its millennium. |
-| **Empire of Caelanthe** | GAZ16 | Empress Seraphine the Wise, with the Grand Council | The Lords of Law and the elemental lords | A native sorcerous empire of Law, Ys-Morath's opposite and Aurelion's rival. |
-| **Amaret** | GAZ16 | A pharaoh, under Caelanthine rule | Nekhara's Egyptian gods, kept alive by Amaret's memory | The one Nekharan colony spared, now a Caelanthine subject kingdom on the Isle of Daybreak; keeper of a faith the world forgot. |
-| **Kesaria** | — | — | Gods of the south-west (Indian-based) | A minor neighbor beyond Callowmere. |
-| **Kharesh** | — | Theocracy | — | Home, in time, of the Master of the Desert Nomads, Nyarlathotep's high priest. |
+| Nation | Government in 1000 AC | Faith | In brief |
+| --- | --- | --- | --- |
+| **March of Valdren** | Duke Aurek Valdren III | The Old Faith of the Tuath (the Celtic gods); the Aurelians' Greek gods and the Mysteries of Hades | A Celtic land being remade by the empire, its two peoples uneasy; vampire-haunted woods and the Black Eagle Barony. |
+| **Emirates of Qasirah** | A sultan of the Preceptors faction, over the emirates | The gods of the Oasis Cities, challenged by the Path of the Lamp | Desert realm of Al-Sahir's emirates and the Dream of the Desert Garden; Nekhara's forgotten heirs. |
+| **Principalities of Veyrecourt** | Council of wizard-princes | Clerics outlawed; pacts with the Lords of Law and Chaos; the Halls of the Founders | A decadent magocracy walking Ys-Morath's road; home of the Morathine. |
+| **Kingdom of Corallis** | Fire-King and Fire-Queen, chosen yearly by the Trial of the Fire Mountain, with the Tribunal | The akua of the isles; settlers' imported gods | A free island realm of convicts' heirs and privateers; Honor Island's dragon ships. |
+| **Elves of Sylvaine** | King Iriel | The elven gods, Rillifane and Corellon above all | The elven forest kingdom of the Tree of Life, with a guilty kinship to the Ysari. |
+| **Dwarves of Deepcairn** | King Thorvast XV | Moradin and the dwarven gods | The dwarven kingdom, 1492 years since Stonegate Pass. |
+| **The Northern Reaches** | Vesthavn's king; Austrheim's king; the Sundvik jarls' Hjartar Defense League | The Norse gods | Vesthavn trades, Austrheim raids, Sundvik feuds. Their Ragnarok remembers the War of the Gods. |
+| **The Five Hollows** | Council of the five Sheriffs | Yondalla | The halfling homeland, won back from orcs and dwarves in three Risings. |
+| **Saltmere Compact** | Ruling guild master Oren Ventrel | The Greek gods (Poseidon and Hermes); the elven and dwarven beliefs; Maldredism | An island trading federation of guilds, merchant-princes and secret privateers. |
+| **The Shattered Reach** | King Durgash and his Legion | The humanoid gods, Gruumsh above all | A canyon maze carved when Shub-Niggurath's seal cracked, crowded with humanoid tribes; Ulzhai-Khan's lich lurks here. |
+| **Republic of Callowmere** | Merchants' Council; Chancellor Benedict Marrow | The Nehwon gods, and a marketplace of every faith | A merchant republic of every creed, where dark cults hide most easily. |
+| **Torghul Khanates** | Orghai Khan, Khan of Khans | Tengri, the Eternal Blue Sky, and the spirits | Horse clans newly united, turning their aggression outward. |
+| **The Shadow Elves** | King Ilthenor | Aelvorn, the Light Below, their own god | Elves of the deep caverns beneath the Shattered Reach, survivors of Lolth's betrayal. |
+| **The Clans of Tavoruk** | Clan chiefs on the Tavoruk Plateau | The gods of the clans; Tavoruk; Quetzalcoatl's old laws | The Children of Tavoruk, descendants of the southern Xocani and Tolmani. |
+| **Empire of Aurelion** | Emperor Galerius I, with the Senate | The Greek gods, carried from Thessara | The old empire to the east, celebrating its millennium. |
+| **Empire of Caelanthe** | Empress Seraphine the Wise, with the Grand Council | The Lords of Law and the elemental lords | A native sorcerous empire of Law, Ys-Morath's opposite and Aurelion's rival. |
+| **Amaret** | A pharaoh, under Caelanthine rule | Nekhara's Egyptian gods, kept alive by Amaret's memory | The one Nekharan colony spared, now a Caelanthine subject kingdom on the Isle of Daybreak; keeper of a faith the world forgot. |
+| **Kesaria** | — | Gods of the south-west (Indian-based) | A minor neighbor beyond Callowmere. |
+| **Kharesh** | Theocracy | — | Home, in time, of the Master of the Desert Nomads, Nyarlathotep's high priest. |
 
 **Beyond the map.** The ruins of Ys-Morath lie under the northern ice. The southern jungles hold what remains of the Xocani empire. Far beneath the Sea of Dread, Cthulhu dreams.
 
@@ -49,7 +49,7 @@ The nations of the Known World in 1000 AC. Gazetteer numbers refer to the region
 
 ## The shape of history
 
-A summary of the world's ages. The full timeline, entry by entry, is Appendix A. The world's cosmology follows *Gods of the Known World*: the Maker made the world and fell silent, the Unmade slept beneath it, and the gods were born from mortal prayer.
+A summary of the world's ages. The full timeline, entry by entry, is [Appendix A](#appendix-a-the-world-timeline). The world's cosmology follows *Gods of the Known World*: the Maker made the world and fell silent, the Unmade slept beneath it, and the gods were born from mortal prayer.
 
 ### The godless age and Ys-Morath (before 3000 BC)
 
@@ -87,7 +87,7 @@ Aurelion took Tuathia (900 AC) and Aurek Valdren made it a march (970 AC). Callo
 
 ### What may come
 
-The gazetteers look ahead: war between humans and orcs in the Shattered Reach around 1020 AC; the Kin faction rising in Qasirah around 1050 AC; Vesthavn's crown, the Sonora, fought over around 1150 AC; and in 1200 AC the war of the Master of the Desert Nomads, Nyarlathotep's high priest, against Callowmere. None of it is fixed.
+Some futures are already in motion: war between humans and orcs in the Shattered Reach around 1020 AC; the Kin faction rising in Qasirah around 1050 AC; Vesthavn's crown, the Sonora, fought over around 1150 AC; and in 1200 AC the war of the Master of the Desert Nomads, Nyarlathotep's high priest, against Callowmere. None of it is fixed.
 
 ## Ys-Morath and the Ysari
 
@@ -241,14 +241,14 @@ Spirits were born alongside the gods, from the same first prayers, and from ever
 The Known World uses OSE's own tools instead of the general skills system:
 
 - **Ability checks** (an OSE optional rule) for most uncertain tasks.
-- **Secondary skills** (optional, p24) for a character's background trade.
+- **Secondary skills** (optional; *OSE Player's Book* p24) for a character's background trade.
 - **Gazetteer skills on NPCs** are flavor: an NPC "with Tracking" is simply good at tracking.
 - **Regional skills that matter** become racial traits, cultural or clan secondary skills, or short special rules: for example, Treewalking and Tracking for Sylvaine elves, the Sylvaine clans' signature skills, and Saltmere's naval rules such as Rigging Combat.
 - **Skills never replace class abilities.** A thief's own abilities are always better than any matching skill.
 
 ### Classes
 
-- **The Shaman**, a variant of the OSE druid, serves the Torghul steppe and the Tavoruk clans: see the Player's Guide, *Appendix: The Shaman*, for the class and its two playable versions. Shadow elves and humanoids have shamans of their own, described below as NPC classes.
+- **The Shaman**, a variant of the OSE druid, serves the Torghul steppe and the Tavoruk clans: see the Player's Guide, *Appendix: The Shaman*, for the class and its two playable versions. Shadow elves and humanoids have shamans of their own, described below as NPC classes: [Shadow-elf shamans](#shadow-elf-shamans) and [Humanoid shamans](#humanoid-shamans).
 - **Druids** of the Tuath use the OSE druid class and keep the Old Faith's groves and *The Song of the Hound*.
 - **Kahuna** of Corallis use the cleric class, as *Gods of the Known World* describes.
 - **Other regional classes** from the gazetteers, such as Saltmere's merchant-princes, are decided as each region is reworked.
@@ -292,7 +292,7 @@ Orcs, goblins, gnolls and the other humanoids are served by shamans, who use the
 
 ### Names and languages
 
-- **Gods' names:** as *Gods of the Known World* gives them (see the naming principle under *The cosmology*).
+- **Gods' names:** as *Gods of the Known World* gives them (see the naming principle under [Principles](#principles)).
 - **The Tuath** speak a Celtic tongue and use Celtic names for their places, clans and heroes: Dún Lavv, Dún Mara, Clann Mara. *Tuathia* and *Tuathians* are the Aurelians' names for the land and its people, and the imperial ones in official use.
 - **Alignment languages** (Lawful, Neutral, Chaotic) are used as in OSE.
 - **Each region** sets its own human tongues and dialects in its gazetteer.
@@ -309,23 +309,29 @@ The world's great hidden truths, region by region. Each regional DM's Book expan
 | The world | Vampirism began as a failed Ysari working for eternal life. | No one living |
 | The world | Ascension by worship is real but rare; Al-Sahir may be the next. | The gods |
 | Valdren | The Tuath once served Nekhara's gods in Sabuti temples, and turned to the Celtic gods when the Sabuti abandoned them. | The Sabuti |
-| Valdren | Cú Chulainn truly was raised by the Tuath's prayers and truly comes in their darkest hours; Scáthach and the Master of the Hunt rest in Dún Scáith, hidden in Manannan's mist; Dún Lavv lies beneath Kelvin. | The druids' eldest; the gods |
+| Valdren | Cú Chulainn truly was raised by the Tuath's prayers and truly comes in their darkest hours; Scáthach and the Master of the Hunt rest in Dún Scáith, hidden in Manannan's mist; Dún Lavv lies beneath Kestrel. | The druids' eldest; the gods |
 | Valdren | The Cult of the Hound is empowered by Dagda's warlike side, not by any return of the Hound in Duke Aurek. | No one |
 | Valdren | Hades shares the dead with the other Lords of Death; the Tuath's souls go to Arawn. | The Mysteries' highest initiates |
 | Valdren | The Iron Ring's hidden master belongs to one of Hastur's circles. | The master alone |
-| Aurelion | Andrion I murdered Cassian for the throne; the madness story is his lie. Livia the Justiciar, Andrion's widow, was Cassian's unrecognized half-sister and secretly a wizard. | A scholar who digs deep enough |
-| Aurelion | The Hollenfelder creed of racial purity and enslavement, and the Storm Soldiers who spread it, are fed by Nyarlathotep, wearing the faces of Hollenfelder preachers. | No one |
 | Qasirah | The Sahruni Nekharan gods were forgotten and starved; Al-Sahir lives in the deep desert, and his followers' prayers may yet raise him. | No one in Qasirah |
 | Qasirah | Nyarlathotep, in a kind teacher's face, is slowly turning the Preceptors' judges toward merciless zeal. | No one |
 | Qasirah | The Great Race lie frozen in time in buried cities beneath the deep desert. | No one living |
 | Veyrecourt | The Morathine descend from Ys-Morath's sorcerer caste, and their fire-arts are Cthuga's. The Voice of the Founders is a cabal of wizard-princes. | The Morathine's oldest houses; the cabal |
 | Corallis | Honor Island's dragon-ship designs come from the dreams of the sleeping Ysari. Cthulhu dreams beneath the Sea of Dread. | No one; Kanaloa's eldest kahuna |
 | Sylvaine and the elves | The elves and the Ysari were one people; the southern elves were Ithaqua's debt. | The eldest elves |
+| Deepcairn | Abbathor's cult survives among Deepcairn's own dwarves, its clerics keeping their faith hidden; it is a ready source of villains. | Abbathor's clerics |
+| Northern Reaches | Ragnarok is the memory of Ys-Morath's fall and the War of the Gods. | No one |
+| Saltmere | Maldredism's god is Ptah; Maldred lies in a Nekharan tomb beneath Trader's Isle. | No one |
 | Shattered Reach | The canyons were carved when the Veyrecourt elves cracked the Elder Sign over Shub-Niggurath's prison in 1700 BC; it still seethes in the caverns below. Ulzhai-Khan lives on as Hastur's lich. | Ulzhai-Khan |
 | Shattered Reach | Shub-Niggurath whispers in King Durgash's dreams and feeds his ambitions; Durgash does not know who helps him. | No one |
-| Saltmere | Maldredism's god is Ptah; Maldred lies in a Nekharan tomb beneath Trader's Isle. | No one |
+| Callowmere | The god Callowmere honors as Death is the Collector, the Lords of Death's agent among the living. The city's tolerance of every creed makes it the easiest place in the world for the Unmade's cults to hide. | The Lords of Death |
+| Torghul | The Ten Thousand Fists of Khan, who smuggle shamans and clerics into Veyrecourt to break the wizards' rule, are sponsored by Torghul. | The Fists' inner circle |
+| Torghul | Ulzhai-Khan, whom the Torghul have believed dead since 1688 BC, lives on in the Shattered Reach as Hastur's lich. | Ulzhai-Khan |
 | Shadow elves | Aelvorn was born of their own prayers in the dark; Lolth still whispers to their outcasts. | Aelvorn's eldest shamans |
-| Northern Reaches | Ragnarok is the memory of Ys-Morath's fall and the War of the Gods. | No one |
+| Tavoruk clans | The "Qagwaaz" who led the Horse Clan's priests into alliance with Tezcatlipoca (1259 BC) was Tezcatlipoca's priests wearing the hero's face. | Itzaran, Tezcatlipoca's undying high priest |
+| Aurelion | Andrion I murdered Cassian for the throne; the madness story is his lie. Livia the Justiciar, Andrion's widow, was Cassian's unrecognized half-sister and secretly a wizard. | A scholar who digs deep enough |
+| Aurelion | The Hollenfelder creed of racial purity and enslavement, and the Storm Soldiers who spread it, are fed by Nyarlathotep, wearing the faces of Hollenfelder preachers. | No one |
+| Caelanthe | Fire-magic can open a door to Cthuga, as Caelanthe's priests claim, and Kakatal's forbidden fire-worship survives in secret cellar shrines, even in noble houses. | Kakatal's hidden followers |
 | Amaret, the Sabuti | What Nekhara was, and why it was erased: Nyarlathotep taught it to forget. | Amaret's priests; the Sabuti |
 | Amaret | Pharaoh Nebkharu XXIII secretly serves Set, whom his hidden cult calls "the Night Spider"; Queen Aketheti, who speaks for him, is Set's centuries-old daughter, a vampire and giant spider in human form. The last Nekharan kingdom is sliding toward the darkness that doomed Nekhara, and whether the power behind the cult is truly Set or Nyarlathotep wearing his face is unknown. | The pharaoh, the queen and a few of the cult |
 | The far future | The Master of the Desert Nomads will be Nyarlathotep's high priest. | — |
@@ -594,7 +600,7 @@ The last century brings Aurelion's conquest of Tuathia, Callowmere's merchant re
 | 959–962 AC | A new war breaks out between Aurelion and Caelanthe. Angered by a broken trade treaty, Caelanthe's Emperor Orlian IV overruns Aurelian holdings on the Isle of Daybreak (959). The next spring his forces storm Aurelion and kill Emperor Severinus V. Galerius the Brave, a gladiator, leads the city's survivors in a wild counterattack that drives the Caelanthines out. He marries Severinus's daughter Severina, assassinates generals until the army is his, has every known knight of the Order of the White Drake executed, and becomes Emperor Galerius I. He retakes the Isle of Daybreak cities within two years, though Farstrand declares its independence. In Caelanthe, the Grand Council turns against the defeated Orlian IV, and he steps down for his daughter, Seraphine the Wise. |
 | 965 AC | Mirabel Ventrel is assassinated; the guild leaders rule as regents until Oren Ventrel comes of age. |
 | c. 970 AC | Rashid the Lampbearer, a water-carrier, preaches in the markets of Al-Qasir that the gods are powers, not masters, and that the Lamp, the light of truth, lives in every person. The priests of Yarhibol have him exiled to the deep desert, and he is never seen again, but the Path of the Lamp spreads through the cities. Its followers say the Lamp is the Maker's own light. |
-| 970 AC | Stefan trades his ancestral lands to the Emperor for Tuathia and a guarantee of autonomy; it becomes the March of Valdren. He puts down the revolt of Clann Mara, Dún Mara's old ruling clan, and survives an assassination attempt. He grants baronies to Konrad von Raske (who seizes Hallek and renames it Fort Doom), Andros Pelleran, Edric Varne and Rowan Kestrel, and starts building roads and an army. |
+| 970 AC | Aurek trades his ancestral lands to the Emperor for Tuathia and a guarantee of autonomy; it becomes the March of Valdren. He puts down the revolt of Clann Mara, Dún Mara's old ruling clan, and survives an assassination attempt. He grants baronies to Konrad von Raske (who seizes Hallek and renames it Fort Doom), Andros Pelleran, Edric Varne and Rowan Kestrel, and starts building roads and an army. |
 | 971–975 AC | Gareth Holm becomes Chancellor of Callowmere after Mercer resigns (971); Piers Galloway succeeds him on his death (975). |
 | 975 AC | Corallis founds its Academy of Naval Science. |
 | 975 AC | King Durgash unites the Shattered Reach, imposes the Durgash Code of Conduct and creates the Legion, threatening Callowmere's trade. Aurelion views the new military power with concern. |

@@ -46,13 +46,24 @@ nine/three/one limit at 12th level and above.
 Still open: the balance check under item 3. Shape change and the spirit
 journey both arrive at 7th level; watch whether that is too strong.
 
-## 2. DM's Book usability review (not started)
+## 2. DM's Book usability review (round 1 done 2026-10-27)
 
 The Player's Guide went through a fresh-eyes review loop (new-player
 walkthrough agent + editor agent + canon/secrets checker, fix only
 serious/medium findings, stop after 3 rounds or a clean pass). The DM's Book
-never got the equivalent pass, framed around "can a referee find things
-fast?" instead of "can a new player follow this?"
+review asks "can a referee find things fast?" instead.
+
+Round 1 (a single read-through, not the agent loop) fixed:
+- The contents page now lists each chapter's sections (two columns, one page).
+- In-book cross-references are links with page numbers, as in the Player's Guide.
+- The secrets register follows the at-a-glance table's nation order, and gained
+  rows, from material already in the books, for Deepcairn, Callowmere,
+  Torghul, the Tavoruk clans and Caelanthe. The Five Hollows and Kesaria have
+  no secrets anywhere yet; their regional books should add them.
+- The at-a-glance table's Gazetteer column is gone (GAZ numbers are internal).
+- Kelvin → Kestrel, and missed "Stefan" → Aurek (timeline, PG name list).
+
+Still open: rounds 2–3, ideally with the agent loop.
 
 ## 3. Rules check + cross-book consistency pass (partly spot-checked, not complete)
 
