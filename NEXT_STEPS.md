@@ -46,7 +46,7 @@ nine/three/one limit at 12th level and above.
 Still open: the balance check under item 3. Shape change and the spirit
 journey both arrive at 7th level; watch whether that is too strong.
 
-## 2. DM's Book usability review (round 1 done 2026-10-27)
+## 2. DM's Book usability review (done 2026-10-27, three rounds)
 
 The Player's Guide went through a fresh-eyes review loop (new-player
 walkthrough agent + editor agent + canon/secrets checker, fix only
@@ -81,6 +81,21 @@ names in GAZ00 renamed and added to name-mapping.md (Bramton, Alderwick,
 Qarasu Valley, the Red Holds, Ogrefell, Ravenhorn Pass, Saltrest, Maldred's
 Landing, Cinderholm, the Eldwood, the Wailani), plus leftover "Sardal" →
 Stonegate.
+Round 3 (2026-10-27) found nothing serious. Fixed: a doubled sentence in
+Shadow-elf shamans; three more register rows split to one secret each, and
+the Shattered Reach row now says where the stolen Elder Sign is (unknown);
+the gods-by-region chapter column completed (Callowmere, Saltmere); the
+526 AC truce clarified; small grammar fixes. Renamed leftovers: Sea of Dread
+→ Sea of Ashmaw, Council of Dread → Council of the Isles, the Sylvan lands →
+the Eldwood, Sitting Drool → Slobbertusk, Kraal → the Bonepit, Ottar →
+Ragnvald, Finnbogi → Hrolf, Bridenfjord → Skarnfjord, Vyalia → the Ithiel,
+and the PG's elf name examples. **Canon correction:** GAZ9's history places
+Minroth's colony, the slave trade and the Silver Purge on Trader's Isle and
+the "Colony Islands" (the Minrothad chain), not on the southern Isle of
+Dread, so the early rename had wrongly put Maldred's colony, New Caelanthe, the Silver
+Purge (on Dread Island, now Greyholm) and the halfling revolt on the far
+southern Isle of Ashmaw; all moved back to the Saltmere isles.
+
 Deferred: trimming the repeated tellings of Ys-Morath's and Nekhara's falls;
 a glossary of one-off proper nouns; naming the rulers of Qasirah, Amaret
 and the Northern Reaches. Round 3 still to run.

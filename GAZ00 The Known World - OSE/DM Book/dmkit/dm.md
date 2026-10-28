@@ -43,7 +43,7 @@ The nations of the Known World in 1000 AC.
 | **Kesaria** | — | Gods of the south-west (Indian-based) | A minor neighbor beyond Callowmere. |
 | **Kharesh** | Theocracy | — | Home, in time, of the Master of the Desert Nomads, Nyarlathotep's high priest. |
 
-**Beyond the map.** The ruins of Ys-Morath lie under the northern ice. The southern jungles hold what remains of the Xocani empire. Far beneath the Sea of Dread, Cthulhu dreams.
+**Beyond the map.** The ruins of Ys-Morath lie under the northern ice. The southern jungles hold what remains of the Xocani empire. Far beneath the Sea of Ashmaw, Cthulhu dreams.
 
 ## The shape of history
 
@@ -57,7 +57,7 @@ The Maker raised the world, set its first peoples on it, and fell silent. For th
 
 Aelrhyn the White, last emperor of a dying Ys-Morath, attempted the **Working of the Unending Crown** to wall his empire off from time and make it eternal. The working opened the gate that is **Yog-Sothoth**. Cthuga ruled it a breach and took its due in fire; Ithaqua kept its bargain by freezing Ys-Morath under the northern ice forever, and froze the southern elven homeland, which owed it, along with it. Through the open gate the shock ran down into the roots of the world, and **the Unmade woke**. Fire fell, the seas rose, the world tipped on its axis and the land began to come apart.
 
-In their terror the surviving peoples cried out to anything that might save them, and something answered: **the gods were born** from those first prayers, each people's gods shaped by its own fears and hopes. Each pantheon fought the Unmade for its own people's corner of the world, and every creation myth remembers that war from where its people stood. The gods won, but could not destroy the Unmade, so they **bound** them with Elder Signs: Cthulhu drowned beneath the Sea of Dread, Shub-Niggurath chained beneath the future Shattered Reach, Hastur cast out beyond the stars, Cthuga sealed in the realm of fire, and the gate of Yog-Sothoth shut. Ithaqua, which never slept, keeps the frozen north, and Nyarlathotep walks free. Ys-Morath's human sorcerer caste survived at the frozen edge.
+In their terror the surviving peoples cried out to anything that might save them, and something answered: **the gods were born** from those first prayers, each people's gods shaped by its own fears and hopes. Each pantheon fought the Unmade for its own people's corner of the world, and every creation myth remembers that war from where its people stood. The gods won, but could not destroy the Unmade, so they **bound** them with Elder Signs: Cthulhu drowned beneath the Sea of Ashmaw, Shub-Niggurath chained beneath the future Shattered Reach, Hastur cast out beyond the stars, Cthuga sealed in the realm of fire, and the gate of Yog-Sothoth shut. Ithaqua, which never slept, keeps the frozen north, and Nyarlathotep walks free. Ys-Morath's human sorcerer caste survived at the frozen edge.
 
 ### Ice and migration (3000–2000 BC)
 
@@ -69,16 +69,16 @@ The surviving elves split over Ysari arts, and Thalorien led the Returnists nort
 - **The Shattered Reach (1700 BC).** Gorvak's Great Horde, marching under Gruumsh, was buried when the Veyrecourt elves dug up the Elder Sign sealing **Shub-Niggurath**'s prison; its spawn poured up and carved the Shattered Reach. The surviving elves fled underground. Ulzhai-Khan gave himself to **Hastur** and became its lich (1688 BC).
 - **The south.** **Tezcatlipoca**, the Xocani god of treachery, corrupted their priesthood through the elf Itzaran (1500 BC). The ruler Tavotzin escaped, became Tavoruk, and with the power of Quetzalcoatl, the Law-Giver, raised the Tavoruk Plateau (c. 800 BC); his people's prayers then raised him up as a demigod.
 - **Beneath the Shattered Reach.** The underground elves served **Lolth**, the Spider Queen, until she betrayed them (1290 BC); in the dark their prayers gave birth to a god of their own, Aelvorn, and they became the shadow elves (1104 BC).
-- **Nekhara rises.** Its traders reached the **Tuath**, the Celtic native people of Valdren (1500 BC), who later fell under the rule of Nekhara's jackal-headed servants, the Sabuti (1400 BC). Maldred colonized the Isle of Ashmaw (1100 BC). Nekhara's experiments made the first gnolls (1050 BC), whose invasion of the Tuath's lands became *The Song of the Hound* (1000 BC), the saga of Cú Chulainn's last stand at the Ford of the Bolga. In the east, the native sorcerers of Caelanthe began their empire.
+- **Nekhara rises.** Its traders reached the **Tuath**, the Celtic native people of Valdren (1500 BC), who later fell under the rule of Nekhara's jackal-headed servants, the Sabuti (1400 BC). Maldred colonized the isles that became Saltmere (1100 BC). Nekhara's experiments made the first gnolls (1050 BC), whose invasion of the Tuath's lands became *The Song of the Hound* (1000 BC), the saga of Cú Chulainn's last stand at the Ford of the Bolga. In the east, the native sorcerers of Caelanthe began their empire.
 - **The fall (500 BC).** Nyarlathotep came to Nekhara wearing a pharaoh's face (700 BC) and in 500 BC taught it to forget. Nekhara's gods starved, and the empire was erased from the world and from memory. Only Amaret was spared.
 
 ### The rise of Aurelion (500 BC–0 AC)
 
-The Aurelian tribes crossed the Sea of Dread from the south, bringing the Olympian gods with them. The dwarves secured Deepcairn at Stonegate Pass (492 BC). The Thessaran Empire destroyed itself (50 BC), and the Aurelians threw off Caelanthine rule (2 BC). Andrion I, the first Emperor of Aurelion, was crowned in **0 AC**, and the calendar begins.
+The Aurelian tribes crossed the Sea of Ashmaw from the south, bringing the Olympian gods with them. The dwarves secured Deepcairn at Stonegate Pass (492 BC). The Thessaran Empire destroyed itself (50 BC), and the Aurelians threw off Caelanthine rule (2 BC). Andrion I, the first Emperor of Aurelion, was crowned in **0 AC**, and the calendar begins.
 
 ### The colonial centuries (0–900 AC)
 
-Callowmere's kings, Aurelian and Caelanthine colonies in Qasirah, and the Isle of Ashmaw's traders shaped the age. The **Morathine** came south into Veyrecourt (395 AC). Lycanthropy and vampirism spread along the coasts (400 AC). Corallis broke free of Aurelion (600 AC) and began rebuilding Ysari dragon ships (691 AC). Caelanthe conquered Veyrecourt as a war on heresy (788 AC), Ulzhai-Khan's plague swept it (802 AC), and Caelanthe lost it to Lord Veyre's republic (829 AC). Al-Sahir forged the Emirates of Qasirah under the old gods of the Oasis Cities (831 AC) and vanished into the deep desert (900 AC).
+Callowmere's kings, Aurelian and Caelanthine colonies in Qasirah, and the Saltmere isles' traders shaped the age. The **Morathine** came south into Veyrecourt (395 AC). Lycanthropy and vampirism spread along the coasts (400 AC). Corallis broke free of Aurelion (600 AC) and began rebuilding Ysari dragon ships (691 AC). Caelanthe conquered Veyrecourt as a war on heresy (788 AC), Ulzhai-Khan's plague swept it (802 AC), and Caelanthe lost it to Lord Veyre's republic (829 AC). Al-Sahir forged the Emirates of Qasirah under the old gods of the Oasis Cities (831 AC) and vanished into the deep desert (900 AC).
 
 ### The modern century (900–1000 AC)
 
@@ -125,7 +125,7 @@ The Ysari are an inhuman elder race, distantly related to the elves: ancient, be
 
 ### The lure of eternity
 
-Fragments of the Ysari's rituals for eternal life still surface and tempt ambitious mortals, with no Unmade needed. This world has no Immortals to petition; these rituals are what ambitious mortals chase instead, alongside the slower road the gods themselves allow: to be worshipped widely enough that prayer raises you up.
+Fragments of the Ysari's rituals for eternal life still surface and tempt ambitious mortals, with no Unmade needed. This world has no Immortals to petition; these rituals are what the ambitious chase instead, alongside the slower road the gods themselves allow: to be worshipped widely enough that prayer raises you up.
 
 - **Vampirism** began as a failed Ysari working for eternal life, tested on slaves.
 - **Vellodrin** (550 AC) loosed beast-men on Sylvaine seeking power for an Ysari ritual.
@@ -143,7 +143,7 @@ Fragments of the Ysari's rituals for eternal life still surface and tempt ambiti
 
 ### The empire
 
-Nekhara grew from the farming settlements of the river Nekhara around 2000 BC into an empire of monuments, cities and conquest, with an Egyptian flavor: pharaohs, pyramids and the Egyptian gods. At its height around 1000 BC it ruled the southern islands and enslaved the human peoples of the Northern Reaches. Its traders reached the Tuath of Valdren (1500 BC), and Maldred colonized the Isle of Ashmaw (1100 BC). Its sorcerer-priests made the first gnolls from the Black Moon trolls (1050 BC).
+Nekhara grew from the farming settlements of the river Nekhara around 2000 BC into an empire of monuments, cities and conquest, with an Egyptian flavor: pharaohs, pyramids and the Egyptian gods. At its height around 1000 BC it ruled the southern islands and enslaved the human peoples of the Northern Reaches. Its traders reached the Tuath of Valdren (1500 BC), and Maldred colonized the isles that became Saltmere (1100 BC). Its sorcerer-priests made the first gnolls from the Black Moon trolls (1050 BC).
 
 ### The fall (500 BC)
 
@@ -190,9 +190,9 @@ This chapter sets out the principles of the world beyond the world and shows whi
 | Qasirah | The gods of the Oasis Cities; the Path of the Lamp | Bel, Yarhibol, Allat, Manat | The Oasis Cities and the Path of the Lamp |
 | Caelanthe | The Lords of Law and the elemental lords | Donblas the Justice Maker; Misha of the winds; Kakatal of fire, a heresy | The Lords of Law and Chaos |
 | Veyrecourt | Pacts with the Lords of Law and Chaos; clerics outlawed | Arioch, Xiombarg, the lesser lords of Chaos; the Seven-Eyed Gossip; the Founders | The Lords of Law and Chaos |
-| Callowmere | The Nehwon gods, and every faith besides | Death, Kos, the Old Gods of the City; Hermes, Tyche and Manannan among merchants | The Gods of Callowmere |
+| Callowmere | The Nehwon gods, and every faith besides | Death, Kos, the Old Gods of the City; Hermes, Tyche and Manannan among merchants | The Gods of Callowmere; The Greek Gods; The Celtic Gods |
 | Corallis | The akua of the isles; settlers' gods | Pele, Kanaloa, Kāne, Lono | The Akua of the Isles |
-| Saltmere | The Greek gods; the elven and dwarven beliefs; Maldredism | Poseidon, Hermes; Deep Sashelas, Rillifane, Moradin, Ptah | The Greek Gods; Nonhumans' Deities |
+| Saltmere | The Greek gods; the elven and dwarven beliefs; Maldredism | Poseidon, Hermes; Deep Sashelas, Rillifane, Moradin, Ptah | The Greek Gods; Nonhumans' Deities; The Gods of Amaret |
 | Torghul | The Eternal Sky | Tengri, Etügen, Ülgen, Erlik Khan | The Eternal Sky |
 | Tavoruk clans | The gods of the clans | Raven, Heng, Hotoru; Tavoruk | The Gods of the Clans of Tavoruk |
 | Xocani, Tolmani, the Mistveil | The southern gods | Quetzalcoatl, Tezcatlipoca, Mictlantecuhtli | The Gods of the Mistveil Isles |
@@ -209,7 +209,7 @@ Every god in the table above has its full entry in *Gods of the Known World*, wh
 
 ### The Unmade
 
-The Unmade are the powers that lay beneath the world before the gods were born: the drowned deep, the endless night, the killing ice and the fire under the mountains. They are not gods; no people prayed them into being, and they need no worship to exist. The gods bound them in the War of the Gods (3000 BC), sealing each prison with **Elder Signs**, but could not destroy them, and every rite their cults perform loosens the Binding a little. In 1000 AC the Binding is weakening. They are the Cthulhu Mythos of *Deities & Demigods*, recast for the Known World; *Gods of the Known World* gives their statistics, their servant races, the house rule *Madness*, the rules in *Cults of the Unmade*, and the Elder Signs and the Necronomicon.
+The Unmade are the powers that lay beneath the world before the gods were born: the drowned deep, the endless night, the killing ice and the fire under the mountains. They are not gods; no people prayed them into being, and they need no worship to exist. The gods bound them in the War of the Gods (3000 BC), sealing each prison with **Elder Signs**, but could not destroy them, and every rite their cults perform loosens the Binding a little. In 1000 AC the Binding is weakening. They are the Cthulhu Mythos of *Deities & Demigods*, recast for the Known World; *Gods of the Known World* gives their statistics, their servant races, the house rule *Madness*, the rules in *Cults of the Unmade*, the Elder Signs and the Necronomicon.
 
 **What every referee should know.**
 
@@ -261,7 +261,7 @@ The Known World uses OSE's own tools instead of the general skills system:
 
 *The Light Below's priests, who choose the kings.*
 
-The shadow elves' priests are shamans of **Aelvorn**. They are NPCs; a player may run one only with the referee's permission, using the *OSE Player's Book*'s rules for choosing race and class separately (*Character Races*, p. 29) with the Shaman class from the Player's Guide (*Appendix: The Shaman*, its last chapter). Use the Shaman class from the Player's Guide, with these changes:
+The shadow elves' priests are shamans of **Aelvorn**. They are NPCs; a player may run one only with the referee's permission, using the rules for choosing race and class separately (*OSE Player's Book*, *Character Races*, p. 29). Use the Shaman class (Player's Guide, *Appendix: The Shaman*) with these changes:
 
 - **Alignment:** must be Neutral. **Maximum level:** 9th, higher than any surface elf's clergy, because Aelvorn lives so close to his people.
 - **Holy symbol:** a white star of living crystal set on black, not a drum. A shaman who loses it cannot cast spells until they find living crystal and cut a new one, which takes 1 week once the crystal is found.
@@ -291,9 +291,9 @@ Orcs, goblins, gnolls and the other humanoids are served by shamans, who use the
 ### Clerics and faith
 
 - **Every cleric serves a faith** and receives spells from its gods. A cleric of the Old Faith who prays to the Hound is answered by Cú Chulainn; a Maldredist is answered by Ptah without knowing it.
-- **Where the gods are strong.** A god's power, and its clerics' spells, depend on how many people honor it in the land (house rule in *Gods of the Known World*, *Using Deities in OSE*). In short: where most people honor the god, its clerics regain spells normally. Where it has only a temple or a community, they regain spells normally within 1 mile of a temple and only 1st–3rd level spells elsewhere. Where no one honors it, they regain only 1st- and 2nd-level spells.
+- **Where the gods are strong.** A god's power, and its clerics' spells, depend on how many people honor it in the land (house rule in *Gods of the Known World*, *Using Deities in OSE*). In short: where most people honor the god, its clerics regain spells normally. Where it has only a temple or a community, they regain spells normally within 1 mile of a temple and only 1st–3rd-level spells elsewhere. Where no one honors it, they regain only 1st- and 2nd-level spells.
 - **Cults of the Unmade** use the cleric class and draw spells from the cracks in the Binding, not from a god.
-- **Veyrecourt outlaws clerics**, and with them druids and shamans; discovered divine casters are executed. Its wizard-princes bargain with the Lords of Law and Chaos instead. Some clerics still slip in: see the Ten Thousand Fists in [the secrets register](#the-secrets-register) (Torghul).
+- **Veyrecourt outlaws clerics**, and with them druids and shamans; discovered divine casters are executed. Its wizard-princes bargain with the Lords of Law and Chaos instead. Some clerics still slip in, smuggled by the Ten Thousand Fists: see Torghul in [the secrets register](#the-secrets-register).
 - **Folk magic,** such as the Tuath's charms, works unreliably at the referee's discretion, through the favor of the spirits and gods.
 - **Alignment.** A cleric's alignment should match their god's OSE alignment, as *Gods of the Known World* gives it, or at least not oppose it.
 
@@ -327,21 +327,24 @@ The world's great hidden truths, region by region. Each regional DM's Book expan
 | Veyrecourt | The Morathine descend from Ys-Morath's sorcerer caste, and their fire-arts are Cthuga's. | The Morathine's oldest houses |
 | Veyrecourt | The Voice of the Founders is a cabal of wizard-princes. | The cabal |
 | Corallis | Honor Island's dragon-ship designs come from the dreams of the sleeping Ysari. | No one |
-| Corallis | Cthulhu dreams beneath the Sea of Dread. | Corallis's kahuna |
+| Corallis | Cthulhu dreams beneath the Sea of Ashmaw. | Corallis's kahuna |
 | Sylvaine and the elves | The elves and the Ysari were one people; the southern elves were Ithaqua's debt. | Most elves, who never admit it to outsiders |
 | Deepcairn | Abbathor's cult survives among Deepcairn's own dwarves, its clerics keeping their faith hidden; it is a ready source of villains. | Abbathor's clerics |
 | Northern Reaches | Ragnarok is the memory of Ys-Morath's fall and the War of the Gods. | No one |
 | Saltmere | Maldredism's god is Ptah; Maldred lies in a Nekharan tomb beneath Cinderholm. | No one |
-| Shattered Reach | The canyons were carved when the Veyrecourt elves cracked the Elder Sign over Shub-Niggurath's prison in 1700 BC; it still seethes in the caverns below. | Ulzhai-Khan |
+| Shattered Reach | The canyons were carved when the Veyrecourt elves cracked the Elder Sign over Shub-Niggurath's prison in 1700 BC; it still seethes in the caverns below. Where the stolen Sign is now, no one knows. | Ulzhai-Khan; perhaps Aelvorn's eldest shamans |
 | Shattered Reach | Ulzhai-Khan, whom the Torghul have believed dead since 1688 BC, lives on as Hastur's lich. | Ulzhai-Khan alone |
 | Shattered Reach | Shub-Niggurath whispers in King Durgash's dreams and feeds his ambitions; Durgash does not know who helps him. | No one |
-| Callowmere | The god Callowmere honors as Death is the Collector, the Lords of Death's agent among the living. The city's tolerance of every creed makes it the easiest place in the world for the Unmade's cults to hide. | The Lords of Death |
+| Callowmere | The god Callowmere honors as Death is the Collector, the Lords of Death's agent among the living. | The Lords of Death |
+| Callowmere | The city's tolerance of every creed makes it the easiest place in the world for the Unmade's cults to hide, and many do. | The cults themselves |
 | Torghul | The Ten Thousand Fists of Khan, who smuggle shamans and clerics into Veyrecourt to break the wizards' rule, are sponsored by Torghul. | The Fists' inner circle |
 | Shadow elves | Aelvorn was born of their own prayers in the dark; Lolth still whispers to their outcasts. | Aelvorn's eldest shamans |
 | Tavoruk clans | The "Qagwaaz" who led the Horse Clan's priests into alliance with Tezcatlipoca (1259 BC) was Tezcatlipoca's priests wearing the hero's face. | Itzaran, Tezcatlipoca's undying high priest |
-| Aurelion | Andrion I murdered Cassian for the throne; the madness story is his lie. Livia the Justiciar, Andrion's widow, was Cassian's unrecognized half-sister and secretly a wizard. | A scholar who digs deep enough |
+| Aurelion | Andrion I murdered Cassian for the throne; the madness story is his lie. | A scholar who digs deep enough |
+| Aurelion | Livia the Justiciar, Andrion's widow, was Cassian's unrecognized half-sister and secretly a wizard. | A scholar who digs deep enough |
 | Aurelion | The Hollenfelder creed of racial purity and enslavement, and the Storm Soldiers who spread it, are fed by Nyarlathotep, wearing the faces of Hollenfelder preachers. | No one |
-| Caelanthe | Fire-magic can open a door to Cthuga, as Caelanthe's priests claim, and Kakatal's forbidden fire-worship survives in secret cellar shrines, even in noble houses. | Kakatal's hidden followers |
+| Caelanthe | Fire-magic can open a door to Cthuga, as Caelanthe's priests claim. | No one for certain |
+| Caelanthe | Kakatal's forbidden fire-worship survives in secret cellar shrines, even in noble houses. | Kakatal's hidden followers |
 | Amaret, the Sabuti | What Nekhara was, and why it was erased: Nyarlathotep taught it to forget. | Amaret's priests; the Sabuti |
 | Amaret | Pharaoh Nebkharu XXIII secretly serves Set, whom his hidden cult calls "the Night Spider"; Queen Aketheti, who speaks for him, is Set's centuries-old daughter, a vampire and giant spider in human form. | The pharaoh, the queen and a few of the cult |
 | Amaret | Whether the power behind the Night Spider cult is truly Set, or Nyarlathotep wearing his face, is unknown; the last Nekharan kingdom is sliding toward the darkness that doomed Nekhara. | No one |
@@ -381,7 +384,7 @@ Ys-Morath's final working wakes the Unmade, and the world begins to come apart. 
 | 3000 BC | **The Unmade wake.** Through the open gate the shock runs down into the roots of the world, and the sleeping Unmade rise. Fire falls, the seas rise, the world tips on its axis and the land begins to come apart. |
 | 3000 BC | **The gods are born.** In their terror the surviving peoples cry out to anything that might save them, and something answers. Out of those first prayers the gods are born, each people's gods shaped by its own fears and hopes, its own sky and sea: the gods of the elves and dwarves, of the northern and southern humans, of the Xocani and Tolmani, of the beastmen. |
 | 3000 BC | **The War of the Gods.** Each pantheon fights the Unmade for its own people's corner of the world, and every creation myth remembers that war from where its people stood: the Northmen's gods slaying the frost giant Ymir, the Olympians casting the titans into the pit, the Celtic gods breaking the one-eyed Fomorians, the Eternal Sky driving Erlik Khan below, the akua rising out of Pō, the first night. The gods win. |
-| 3000 BC | **The Binding.** The gods cannot destroy the Unmade, so they bind them, sealing each prison with Elder Signs. Cthulhu is drowned in a sunken city beneath the Sea of Dread. Shub-Niggurath is chained in caverns beneath what will become the Shattered Reach. Hastur is cast out beyond the stars, Cthuga sealed in the realm of elemental fire (though it keeps a door, a Palace of Fire in a volcano of the Isle of Ashmaw), and the gate of Yog-Sothoth shut. Ithaqua, which never slept, cannot be caught and keeps the frozen north. Azathoth never rises at all. Nyarlathotep slips away, and walks free. |
+| 3000 BC | **The Binding.** The gods cannot destroy the Unmade, so they bind them, sealing each prison with Elder Signs. Cthulhu is drowned in a sunken city beneath the Sea of Ashmaw. Shub-Niggurath is chained in caverns beneath what will become the Shattered Reach. Hastur is cast out beyond the stars, Cthuga sealed in the realm of elemental fire (though it keeps a door, a Palace of Fire in a volcano of the Isle of Ashmaw), and the gate of Yog-Sothoth shut. Ithaqua, which never slept, cannot be caught and keeps the frozen north. Azathoth never rises at all. Nyarlathotep slips away, and walks free. |
 | 3000 BC | Human slaves at the empire's edges survive the fire and the ice and scatter. Their descendants become some of the northern human peoples, barbarian kingdoms that inherit a dread of the Pale Lords long after forgetting who they were. |
 | 3000 BC | The empire's human sorcerer caste, servants whom the Ysari taught to wield Cthuga's fire, survives at Ys-Morath's frozen edge. They withdraw into the far north and keep the fire-arts alive. Their descendants are the Morathine. |
 | 3000 BC | Elves of the colony in Ys-Morath flee south and hide in the shattered country above Shub-Niggurath's prison, the future Shattered Reach. |
@@ -410,7 +413,7 @@ The Veyrecourt elves crack the seal on Shub-Niggurath's prison, Tezcatlipoca ste
 | 1800 BC | Thalorien plants the first Tree of Life with the blessing of Rillifane Rallathil, the elven god of nature, whose roots are said to mingle with those of every plant in the world, then passes from the world. The elves honor him among their gods; whether their prayers have truly raised him, even their priests cannot say. |
 | 1800 BC | Moradin, the Soul Forger, remakes the ancient dwarves at his forge in the fires at the center of the world, turning them into the modern, craft-minded race, forged to resist sorcery and corruption so they can never fall as Ys-Morath did. |
 | 1800 BC | The Steel Wars divide the humanoid tribes. Plague, famine and massacres ravage Grakmur and the population dwindles. |
-| c. 1750–1700 BC | Eruptions and earthquakes split land away south of the Five Hollows and Tavoruk lands, forming the islands of later Corallis and the Saltmere isles and the Isle of Ashmaw. The Wailani and the Mirefen lizardmen are stranded, and the Ventrel elves are left on the new Isle of Ashmaw. The quakes also shake the Xocani jungle empire. Corallis's kahuna say Cthulhu turned in its drowned tomb. |
+| c. 1750–1700 BC | Eruptions and earthquakes split land away south of the Five Hollows and Tavoruk lands, forming the islands of later Corallis and Saltmere. The Wailani and the Mirefen lizardmen are stranded, and the Ventrel elves are left on the new Saltmere isles. The quakes also shake the Xocani jungle empire. Corallis's kahuna say Cthulhu turned in its drowned tomb. |
 | 1725 BC | Gorvak, a champion of Gruumsh, raises the Great Horde at Grakmur and leads it east on his Quest for a Blue Knife, ravaging human lands. |
 | 1722 BC | The Great Horde ravages Frostholm and picks up Norse culture. |
 | 1720 BC | Ulzhai-Khan conquers the southern steppes. |
@@ -441,14 +444,14 @@ The Veyrecourt elves crack the seal on Shub-Niggurath's prison, Tezcatlipoca ste
 | 1299 BC | Trolls from Vesthavn take a wrong turn and pop up in the Shattered Reach, founding Trollhame (and Grubba Bellyrot eats an elephant). Nekhara enslaves the Black Moon horde. |
 | 1296 BC | Ogres kill King Grokhar's Great Shaman at the Battle of Khazrun and flee with his treasure. They settle in the Marudhar Desert and adopt the local culture. |
 | 1290 BC | Lolth betrays her own worshippers, as is her nature: she drowns Umbreth in lava, killing many of the underground elves. The survivors flee into the deepest tunnels beneath the Shattered Reach and turn from her. |
-| 1270–1269 BC | The Great Drought dries up the ogres' wells. They migrate east, devastating and enslaving Kesaria villages, and settle in the Shattered Reach, founding Ogrefell. |
+| 1270–1269 BC | The Great Drought dries up the ogres' wells. They migrate east, devastating and enslaving the villages of Kesaria, and settle in the Shattered Reach, founding Ogrefell. |
 | 1265–1259 BC | Tavoruk and Yaelu Turtlerider become lovers, but his unnaturally long life, the mark of the favor of Quetzalcoatl, the Law-Giver, rules out marriage. In 1260 he leaves to explore the world, appoints clan chiefs and sets down the Words of Tavoruk. Yanauluha becomes the first of the clan priests. Priests of the Horse Clan, claiming to speak for Qagwaaz, ally with Tezcatlipoca against Tavoruk; the voice they hear is Tezcatlipoca's own, wearing Qagwaaz's face. |
 | 1263 BC | King Grokhar dies. His tribe worships him, and its prayers raise him up as the Red Orcs' own god of war. The tribe continues along the coast toward the Tavoruk lands, picking up feathers, war paint, light cavalry tactics and scalping. |
 | 1257 BC | Grokhar's Red Orcs sack the Tavoruk capital and enslave the clans. |
 | 1254 BC | The Grokhar Tribe splits into three nations. One settles south of the Tavoruk lands and another in the Five Hollows. The third heads north, burns a trading post called Larkwater and moves into the central Shattered Reach. |
 | 1190 BC | Descendants of the Great Horde surface in the Shattered Reach. The tribes meet again and discover the Rock of Gorzhul, and Gorvak's Blue Knife turns out to be the sacrificial dagger in its temple of Tezcatlipoca, an obsidian blade. The Quest for a Blue Knife ends and a truce is proclaimed. |
 | 1104 BC | The underground elves who survived Lolth's betrayal find a vast cavern sanctuary and call themselves shadow elves. In the dark their prayers give birth to a god of their own, Aelvorn, the Light Below. Work begins on the City of the Stars, and Myrrandel the Old is chosen as temporary king. |
-| 1100 BC | Nekharans led by Maldred, agent of Ptah, the Opener of the Ways, colonize the Isle of Ashmaw and found Maldred's Landing. Maldred later vanishes from a volcanic peak on Cinderholm; he dies and is entombed there, though his followers expect his return. |
+| 1100 BC | Nekharans led by Maldred, agent of Ptah, the Opener of the Ways, colonize Cinderholm, in the isles that will become Saltmere, and found Maldred's Landing. Maldred later vanishes from a volcanic peak on Cinderholm; he dies and is entombed there, though his followers expect his return. |
 | 1050 BC | Foul experiments in Nekhara turn the Black Moon trolls into gnolls. The gnolls rebel, escape and later invade Valdren. Nekharan priests visit the shamans of Gorzhul, increasingly offending Tezcatlipoca. |
 | 1040 BC | Tarasfir, chosen by the shamans of Aelvorn, is enthroned as the first King of the Shadow Elves. |
 | 1000 BC | A great humanoid migration. Gnolls cross southern Callowmere (whose humans flee north into orc country) and invade the Tuath's lands. The Sabuti abandon the Tuath and retreat to their valley, and the Tuath turn from their betrayers' Nekharan gods to the gods of their forests and hills, the Celtic gods. Cú Chulainn of Dún Lavv, Scáthach of Dún Scáith and the huntsman who will become the Master of the Hunt hold the Ford of the Bolga until the gnolls withdraw. Only a fifth of the Tuath survive, ending their Golden Age. The same wave sends orcs and goblins against the dwarves of King Brandar III, and Shattered Reach orcs conquer the future Five Hollows. |
@@ -472,7 +475,7 @@ The Veyrecourt elves crack the seal on Shub-Niggurath's prison, Tezcatlipoca ste
 | 500 BC | Nekharan settlements and the Mirefen lizardman cultures vanish from the southern islands. With Nekhara gone, the weak tribal cultures of the Northern Reaches mainland are left at the mercy of the giant clans. |
 | 500 BC | As Nekhara is destroyed, the last Black Moon gnolls scatter east and west, and the Rock of Gorzhul sinks into the earth. |
 | 500 BC | The Tuath are deep in their Dark Age. Their clans drift apart, and *The Song of the Hound*, kept by the druids, is their only shared bond. |
-| 500 BC | The first roots of Aurelian culture appear among peoples fleeing the expanding Thessaran Empire. Three tribes, the Aurelians, Corventines and Hollenfelders, named for mountains far to the south, cross the Sea of Dread from the southern continent, bringing the Olympian gods with them, found cities named for their tribes, and begin preying on Caelanthine sea-trade. Their folklore later turns the tribes' names into three brother-kings who led the crossing. |
+| 500 BC | The first roots of Aurelian culture appear among peoples fleeing the expanding Thessaran Empire. Three tribes, the Aurelians, Corventines and Hollenfelders, named for mountains far to the south, cross the Sea of Ashmaw from the southern continent, bringing the Olympian gods with them, found cities named for their tribes, and begin preying on Caelanthine sea-trade. Their folklore later turns the tribes' names into three brother-kings who led the crossing. |
 | c. 500 BC | Cut off from its fallen mother empire, Amaret on the Isle of Daybreak is impoverished and in turmoil. Caelanthe moves in, as much from pity as from greed, and makes it a province. |
 
 ### Rise of Aurelion and the road to the Crowning (500 BC–0 AC)
@@ -501,7 +504,7 @@ The dwarves secure Deepcairn, Sylvaine's founder passes from the world, and Aure
 
 ### 0–500 AC
 
-The first five centuries of the new era bring Callowmere's early kings, colonies in Qasirah and the Isle of Ashmaw, and the Morathine's arrival in Veyrecourt as heirs of Ys-Morath. Shub-Niggurath's curse of lycanthropy, with vampirism alongside it, spreads along the coasts until the Silver Purge.
+The first five centuries of the new era bring Callowmere's early kings, colonies in Qasirah and the Saltmere isles, and the Morathine's arrival in Veyrecourt as heirs of Ys-Morath. Shub-Niggurath's curse of lycanthropy, with vampirism alongside it, spreads along the coasts until the Silver Purge.
 
 | Date | Event |
 | --- | --- |
@@ -516,26 +519,26 @@ The first five centuries of the new era bring Callowmere's early kings, colonies
 | 150 AC | The first Aurelian colonies appear on Qasirah's southeast coast and in the Greyspines foothills; the Sahruni are driven into the desert, enslaved or assimilated. |
 | 200 AC | Dwarven colonization beyond Deepcairn is well underway and generally welcomed by human nations. |
 | 250 AC | Aurelian colonies in Qasirah thrive, and Caelanthine colonies spring up on the northern and central coast. Displaced Qasiri migrate into Callowmere. |
-| 250 AC | Caelanthines found New Caelanthe on the Isle of Ashmaw and adapt their magic to seafaring. |
-| 276–300 AC | The human and elven cultures of the Isle of Ashmaw meet and trade. In 284 they clash over slaving, and the elves force a peace. The water elves found the port of Seahome. |
+| 250 AC | Caelanthines found New Caelanthe in the Saltmere isles and adapt their magic to seafaring. |
+| 276–300 AC | The human and elven cultures of the Saltmere isles meet and trade. In 284 they clash over slaving, and the elves force a peace. The water elves found the port of Seahome. |
 | 293 AC | The last orc tribes are driven out of Callowmere. |
 | 313 AC | The Hollenfelders, who believe conquered peoples should be enslaved rather than made citizens, rebel and march on Aurelion. Emperor Basilius II withstands their siege and scatters them with Corventine cavalry. Hollenfeld is occupied and its walls torn down. Behind the Hollenfelder creed stands Nyarlathotep, which has worn the faces of Hollenfelder hate-preachers for centuries. |
-| 360 AC | Maldred traders carry slaves for Aurelion and bring halfling slaves to the Isle of Ashmaw. Behind the trade stands a hidden cult of Cthulhu among the Maldred slaving houses, which sells its weakest cargo to the Deep Ones. |
+| 360 AC | Maldred traders carry slaves for Aurelion and bring halfling slaves to the Saltmere isles. Behind the trade stands a hidden cult of Cthulhu among the Maldred slaving houses, which sells its weakest cargo to the Deep Ones. |
 | 390 AC | A humanoid raid on Sylvaine ends in disaster, and some orcs are captured. |
 | 395 AC | The Morathine come south out of the far north as the ice retreats and colonize Veyrecourt. They are the heirs of Ys-Morath's human sorcerer caste, who kept the empire's fire-arts alive at its frozen edge for thirty-four centuries, and they see themselves as born to rule. |
 | 400 AC | Caelanthe is first recognized as a powerful eastern empire. |
 | 400 AC | Dún Mara shifts from fishing to trade and starts to grow. Aurelian clerics write down *The Song of the Hound* for the first time. Traders carrying Shub-Niggurath's curse of lycanthropy, and the curse of vampirism, which answers to no god or Unmade, settle in Tuathia's deep woods. |
 | 400 AC | Austrheim raiders range as far south as Aurelion and as far north as Frostholm. The Northern Reaches mainland tribes suffer from both sea raiders and giant clans. |
 | 410 AC | Maldred traders unknowingly spread lycanthropy and vampirism to the seaside kingdoms. |
-| 443–445 AC | The Silver Purge: elven and human expeditions cleanse the Isle of Ashmaw of Shub-Niggurath's lycanthropes, and the human population is decimated. |
+| 443–445 AC | The Silver Purge: elven and human expeditions cleanse Greyholm, in the Saltmere isles, of Shub-Niggurath's lycanthropes, and the human population is decimated. |
 | 450 AC | The Morathine build the city of Brael. |
-| 450 AC | Bram Quickfinger leads a halfling slave revolt that breaks the hold of Cthulhu's cult on the Isle of Ashmaw; the freed halflings sail to the island they name Open Isle. |
+| 450 AC | Bram Quickfinger leads a halfling slave revolt that breaks the hold of Cthulhu's cult on the Saltmere isles; the freed halflings sail to the island they name Open Isle. |
 | 475 AC | The forest elves found the trading port of Verdon. |
 | 478 AC | King Hakon the Bold unites Austrheim. |
 | 488 AC | Halric Tarrow, the Great Uniter, gathers the remaining humans, founds the city of Brinehold and lays the groundwork for a trading federation. |
 | 500 AC | Caelanthe and Aurelion begin their colonial disputes. Their Qasirah colonies war on and off for three centuries while the colonies decline. Maldred traders stay neutral and dominate shipping for both sides. |
 | 500 AC | The sons of Hakon colonize the Northern Reaches mainland; punitive expeditions curb troll and giant raids. |
-| 500 AC | Big Chief Sitting Drool unites the Shattered Reach and besieges Coldbridge; orcs threaten Callowmere's capital. |
+| 500 AC | Big Chief Slobbertusk unites the Shattered Reach and besieges Coldbridge; orcs threaten Callowmere's capital. |
 
 ### 500–900 AC
 
@@ -546,9 +549,9 @@ These four centuries make most of the modern nations. Corallis breaks free of Au
 | 501–504 AC | The Elfwar in Callowmere. |
 | 502 AC | Coldbridge is relieved, but a Callowmere punitive expedition is massacred and eaten in Trollhame, causing a scandal in Callowmere. |
 | 520 AC | The halflings found Bramton, the port and capital of Open Isle. |
-| 520–522 AC | A second Callowmere punitive expedition is massacred in Kraal, and the first caravans try to cross the tribal lands (520). Sitting Drool besieges Coldbridge again and burns the surrounding villages (522). |
-| 523 AC | Coldbridge falls to Sitting Drool's orc armies. Thousands die, the city is looted, and its enslaved people are carried back to the Shattered Reach. |
-| 525–527 AC | A third punitive expedition, from Veyrecourt and Callowmere, brings Sitting Drool back in chains (525). He is then traded back for the slaves and gold taken from Coldbridge, causing a political uproar in Callowmere and a truce with Callowmere and Veyrecourt (526). Adventurers assassinate him in 527; the tribes break apart again, and several hordes invade the Red Holds. |
+| 520–522 AC | A second Callowmere punitive expedition is massacred at the Bonepit, and the first caravans try to cross the tribal lands (520). Slobbertusk besieges Coldbridge again and burns the surrounding villages (522). |
+| 523 AC | Coldbridge falls to Slobbertusk's orc armies. Thousands die, the city is looted, and its enslaved people are carried back to the Shattered Reach. |
+| 525–527 AC | A third punitive expedition, from Veyrecourt and Callowmere, brings Slobbertusk back in chains (525). He is then traded back for the slaves and gold taken from Coldbridge, causing a political uproar in Callowmere and a truce between the tribes and both Callowmere and Veyrecourt (526). Adventurers assassinate him in 527; the tribes break apart again, and several hordes invade the Red Holds. |
 | 550 AC | The renegade wizard Vellodrin, working alone from a fragment of an ancient Ysari ritual for eternal life, needs the power of Sylvaine's magic pockets for his working. He opens portals into another plane and brings through an army of tens of thousands of beast-men to seize the forest. Callowmere sees the elves helpless and invades too. In their finest hour, Sylvaine's wizards open a gate of their own, close Vellodrin's portal and recall his army, then drive the Callowmerians out with heavy losses. His magic strips the forest bare across a wide stretch, and Sylvaine Town is later founded on the scar. |
 | 560 AC | A Sylvaine–Callowmere alliance crushes a shadow elf invasion. |
 | 570–571 AC | Cast-offs from the Five Hollows make the first settlement on the island of Corallis, already home to aboriginal tribes. Aurelion then builds prisons on five islands where the cast-offs settled. |
@@ -557,9 +560,9 @@ These four centuries make most of the modern nations. Corallis breaks free of Au
 | 585 AC | Torghul raiders attack the Morathine in Veyrecourt and are driven out. |
 | 586 AC | Aurelion, at war with Caelanthe and short of ships, seizes the Corallis islands from the halflings along with every ship in harbor. In retaliation the halflings begin raiding Aurelian shipping, a piracy that continues to 1000 AC. |
 | 600–602 AC | Mad Garrow leads a prisoner rebellion that, with native help, drives the Aurelians from the islands, then claims them all as the Kingdom of Corallis. |
-| 600 AC | Varkhast conquers the Sylvan lands; Feyrith elves arrive in Sylvaine. |
-| 601–700 AC | Galen Vasquel, the Second Uniter, is born on Sylvisle. He unifies the forest elves by 646 and founds the Council of Dread and the Saltmere Compact in 691. He is assassinated in 700. |
-| 614 AC | Ottar the Just defeats King Finnbogi of Austrheim at the Battle of Bridenfjord and founds the Kingdom of Vesthavn. Austrheim keeps raiding the southern mainland coasts, while Vesthavn trades with the Caelanthine and Aurelian colonies. |
+| 600 AC | Varkhast conquers the Eldwood; Feyrith elves arrive in Sylvaine. |
+| 601–700 AC | Galen Vasquel, the Second Uniter, is born on Sylvisle. He unifies the forest elves by 646 and founds the Council of the Isles and the Saltmere Compact in 691. He is assassinated in 700. |
+| 614 AC | Ragnvald the Just defeats King Hrolf of Austrheim at the Battle of Skarnfjord and founds the Kingdom of Vesthavn. Austrheim keeps raiding the southern mainland coasts, while Vesthavn trades with the Caelanthine and Aurelian colonies. |
 | 637–650 AC | Black Heel takes Corallis's throne and marries Tobias Grenlowe of Veyrecourt, beginning the Grenlowe family's long rule. He sets up the Council of Lords (642). Aurelian expeditions are beaten off with help from the Honor Island wizards' war fleets (644), and the first naval school opens (650). |
 | 645 AC | A Great Khan's major invasion of Veyrecourt is defeated at Ravenhorn Pass. |
 | 662 AC | A Morathine invasion of Torghul is massacred on the steppes. |

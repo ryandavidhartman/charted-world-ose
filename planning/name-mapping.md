@@ -127,7 +127,13 @@ Hit counts are occurrences in `dm.md` + `pg.md` + `gods.md` +
 | Wereskalot | Thistlemoot |
 | Jaboor | Jazra |
 | Tameronikas | Tamerion |
-| Isles of Dread (variant) | Isle of Ashmaw |
+| Isles of Dread (GAZ9's timeline name for the chain Minroth settled; its events happen on Trader's Isle and the Colony Islands, not on the southern Isle of Dread) | the Saltmere isles |
+| Dread Island (one of the Minrothad Isles) | Greyholm |
+| Sea of Dread | Sea of Ashmaw |
+| Council of Dread (Minrothad) | Council of the Isles |
+| Kraal (where a Darokin expedition died) | the Bonepit |
+| Bridenfjord (battle, 614 AC) | Skarnfjord |
+| Vyalia (Karameikos elf clan) | the Ithiel |
 | Malfton (Open Isle's port; named for Malf Quickhand) | Bramton (follows Bram Quickfinger) |
 | Ardelphia (Darokin town) | Alderwick |
 | Ust-Urt Valley | Qarasu Valley |
@@ -352,6 +358,10 @@ Proposed rules:
 | Original | Proposed |
 |---|---|
 | Illodius (renegade wizard, 550 AC) | Vellodrin |
+| Big Chief Sitting Drool (orc chief, 500 AC) | Big Chief Slobbertusk |
+| Ottar the Just (founder of Vestland, 614 AC) | Ragnvald the Just |
+| King Finnbogi (of Ostland, 614 AC) | King Hrolf |
+| Calitha (sample elf name; Calitha Starbrow → Nerissa Wavecrest) | Elaria, Dawnbough |
 | Urzud (where the beastmen gathered) | Grakmur |
 | Hazim the Lampbearer | Rashid the Lampbearer |
 | Elendaen (the water elves' Ocean Path) | Merellis |

@@ -1039,7 +1039,7 @@ When a mortal creates a very useful device, there is a 5% chance Ptah rewards th
 
 **Symbol and associations.** His staff, or a builder's square. Bulls, stone, and the tools of every craft.
 
-**In the Known World.** Ptah sent his agent Maldred to the Sea of Dread in 1100 BC. The forgetting of 500 BC erased Ptah's name with Nekhara's, and Saltmere's Maldredists now receive his spells without knowing which god grants them; their prayers are much of what keeps him alive. Amaret still honors him by name.
+**In the Known World.** Ptah sent his agent Maldred to the Sea of Ashmaw in 1100 BC. The forgetting of 500 BC erased Ptah's name with Nekhara's, and Saltmere's Maldredists now receive his spells without knowing which god grants them; their prayers are much of what keeps him alive. Amaret still honors him by name.
 
 **Worship and cults.** In Amaret, builders, sculptors and craftsmen. In Saltmere, the Maldredists, unknowing.
 
@@ -4882,7 +4882,7 @@ Cult priests use the cleric class and must be Chaotic. They draw their spells no
 
 | Unmade | Where it lies | Its cult |
 | --- | --- | --- |
-| Cthulhu | A sunken city beneath the Sea of Dread | Deep Ones and coastal villages from Corallis to Saltmere |
+| Cthulhu | A sunken city beneath the Sea of Ashmaw | Deep Ones and coastal villages from Corallis to Saltmere |
 | Hastur | A black lake beyond the stars | Sorcerers; Ithaqua's worshippers in the far north |
 | Ithaqua | Walks free in the frozen north | Hunters and tribes beyond the Northern Reaches |
 | Cthuga | A palace of fire in a volcano of the Isle of Ashmaw | Fire-cultists and pyromancers |
@@ -4901,7 +4901,7 @@ AC 2 \[17\], HD 30 (400 hp), Att 30 × tentacle (1d10), THAC0 2 \[+17\], MV 180'
 
 **Casts as:** magic-user 20 (top row). **Spheres:** the drowned deep, dreams, madness, the end of the world. **Symbol:** an image of Cthulhu. **Worshippers:** Deep Ones and the coastal folk who trade and breed with them. **Spell immunity:** 80%.
 
-Cthulhu is a mountain of rubbery, scaled flesh a hundred feet tall, with a head like an octopus whose face is a mass of feeding tentacles, great taloned hands and feet, and narrow wings folded on its back. When the gods broke the Unmade, they could not hold Cthulhu down, so they drowned it. It lies in a sealed stone tomb at the heart of a sunken city somewhere beneath the Sea of Dread, and it is not dead but dreaming. Its dreams leak into the sleep of sensitive people along the southern coasts, who wake with half-remembered words in a language no one speaks.
+Cthulhu is a mountain of rubbery, scaled flesh a hundred feet tall, with a head like an octopus whose face is a mass of feeding tentacles, great taloned hands and feet, and narrow wings folded on its back. When the gods broke the Unmade, they could not hold Cthulhu down, so they drowned it. It lies in a sealed stone tomb at the heart of a sunken city somewhere beneath the Sea of Ashmaw, and it is not dead but dreaming. Its dreams leak into the sleep of sensitive people along the southern coasts, who wake with half-remembered words in a language no one speaks.
 
 The sunken city is built on angles that are wrong. Sometimes, in great storms or earthquakes, part of it rises above the waves. Anyone who enters it must save vs. spells at +4 or be insane for 1d6 days.
 
@@ -4911,7 +4911,7 @@ If the seal on its tomb is ever broken, every creature within 100 miles must sav
 
 **Clerics.** Cthulhu's cult is old, secret, and widespread among fishing villages, smugglers, and those who have married into the Deep Ones' families. Its priests keep the sea's treasure flowing to the cult and wait for the night the stars come right. Favored weapon: a barbed spear. Cult priests may cast *water breathing* once per day.
 
-**In the Known World.** Drowned by the gods in a sunken city beneath the Sea of Dread, Cthulhu is not dead but dreaming, and its dreams leak into the sleep of sensitive people along the southern coasts. The eruptions that split Corallis and the Isle of Ashmaw from the mainland (c. 1750–1700 BC) are said by the kahuna to be its turning in its tomb. Its cult worked behind the Maldred slave trade from 360 AC, selling its weakest cargo to the Deep Ones, until Bram Quickfinger's revolt broke its hold in 450 AC. In 1000 AC it works quietly in fishing villages from Corallis to Saltmere.
+**In the Known World.** Drowned by the gods in a sunken city beneath the Sea of Ashmaw, Cthulhu is not dead but dreaming, and its dreams leak into the sleep of sensitive people along the southern coasts. The eruptions that split Corallis and the Saltmere isles from the mainland (c. 1750–1700 BC) are said by the kahuna to be its turning in its tomb. Its cult worked behind the Maldred slave trade from 360 AC, selling its weakest cargo to the Deep Ones, until Bram Quickfinger's revolt broke its hold in 450 AC. In 1000 AC it works quietly in fishing villages from Corallis to Saltmere.
 
 **Cults.** Deep Ones, and the coastal villages that trade and marry with them.
 

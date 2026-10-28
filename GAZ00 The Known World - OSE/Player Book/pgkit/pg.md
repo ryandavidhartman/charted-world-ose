@@ -195,7 +195,7 @@ Your homeland's native tongue and its chief faith. Names and oaths for each peop
 
 **Dwarves** come from Deepcairn, or from dwarf families in Callowmere, the Northern Reaches or the Saltmere Compact. In Veyrecourt, a dwarf is unwelcome and may be in danger.
 
-**Elves** come from Sylvaine, or from the elf clans of Valdren (the Larrani and the Vyalia), Veyrecourt's Elowan, and the Saltmere Compact.
+**Elves** come from Sylvaine, or from the elf clans of Valdren (the Larrani and the Ithiel), Veyrecourt's Elowan, and the Saltmere Compact.
 
 **Halflings** come from the Five Hollows, or from halfling families in Callowmere, Valdren, Corallis and the Saltmere Compact.
 
@@ -457,12 +457,12 @@ A name tells others where you were born and often who your family is. Use these 
 | **Callowmerians** | Plain given name and family name, often a trade or a place | Benedict, Edmund, Rosalind, Vardon, Piers, Ansel | Marrow, Galloway, Mercer, Ashwell |
 | **Qasiri** | A given name, "ibn" (son of) or "bint" (daughter of) and the father's name, and often a tribe or place | Suleiman, Abdallah, Hamid, Yasmin, Fatima | ibn Hamid, al-Sahir, of the Makhrani (a Qasiri people) |
 | **Torghul** | A single name, with "Khan" for a chief and a clan or tribe for strangers | Orghai, Tolugai, Baka, Chibai, Muhuli | Khan; of the Merget; of the Borgai |
-| **Northmen** | A given name and a father's name: -son for sons, -dottir for daughters | Hakon, Ottar, Finnbogi, Ingrid, Sigrid, Thrainkell | Torson, Haraldsdottir; epithets such as the Bold or the Just |
+| **Northmen** | A given name and a father's name: -son for sons, -dottir for daughters | Hakon, Ragnvald, Hrolf, Ingrid, Sigrid, Thrainkell | Torson, Haraldsdottir; epithets such as the Bold or the Just |
 | **Corallis** | Wailani names, or the mixed names of settlers' descendants, with nicknames common | Haddon, Tobias, Mad Garrow, Black Heel | Grenlowe; a nickname earned in the Trial or at sea |
 | **Saltmere** | A given name and a family name, which is usually also the name of the family's guild-clan | Oren, Mirabel, Halric, Galen, Bram | Ventrel, Vasquel, Tarrow, Siveth, Vosk |
 | **The Tavoruk clans** | A given name and a name earned from an animal or deed | Tavoruk, Yanauluha, Kesh, Yaelu, Qagwaaz | Running Elk, Stoneribs, Tigerstripes, Turtlerider |
 | **Amareti** | Long, solemn names honoring the gods | Nebkharu, Aketheti | a number for kings: Nebkharu XXIII |
-| **Elves** | A flowing given name and a clan | Lethandrel, Iriel, Sorrindel, Alvendir, Calitha | of the Aerlinn, of the Larrani, Starbrow |
+| **Elves** | A flowing given name and a clan | Lethandrel, Iriel, Sorrindel, Alvendir, Elaria | of the Aerlinn, of the Larrani, Dawnbough |
 | **Dwarves** | A given name, the clan, and often a father's name | Thorvast, Durnhald, Hargal, Harbek, Brandar | Ironshield, Deepdelve; son of Thorvast |
 | **Halflings** | A given name and a homely family name | Gundo, Bram, Tamsin, Pip, Hollis | Quickhand, Burrowes, Thistlewick, the Clanless |
 
@@ -514,7 +514,7 @@ Every northern people tells some version of the same tale. Long ago, before the 
 | c. 2100 BC | Thalorien's people reach the Eldwood. The Ventrel and Vasquel clans break away and settle in what is now southern Valdren. |
 | c. 2000 BC | The Torghul arrive on the steppes. The first humans settle the coasts and islands of the Northern Reaches. The humanoid tribes, orcs, goblins, ogres, giants and trolls, spread across the wild lands. |
 | 1800 BC | Thalorien plants the first Tree of Life and passes from the world; the elves believe he became a god. The dwarves say that in the same age Moradin remade their people at his forge, to resist sorcery and corruption. |
-| c. 1750–1700 BC | Eruptions and earthquakes split land away from the southern coast, forming the islands of Corallis and the Isle of Ashmaw. The Wailani and the Ventrel elves are left on the new islands, and the Vasquel later sail to join them. |
+| c. 1750–1700 BC | Eruptions and earthquakes split land away from the southern coast, forming the islands of Corallis and Saltmere. The Wailani and the Ventrel elves are left on the new islands, and the Vasquel later sail to join them. |
 | 1725–1709 BC | King Gorvak raises the Great Horde of the humanoids and ravages Frostholm and the steppes, where the warlord Ulzhai-Khan joins him. Ulzhai-Khan betrays Gorvak at the Battle of Tsagaan (1709), and the horde splinters into the land that becomes the Shattered Reach. |
 | 1701–1681 BC | Faith in the Eternal Sky revives, and the Torghul turn on Ulzhai-Khan. He builds a fortress in the Shattered Reach and raids the borders of Veyrecourt and Torghul until 1688, when he disappears and is believed dead. Baka becomes the first Khan of all the Torghul; his poisoning (1681) begins the first War of Succession. |
 | 1700 BC | **A great cataclysm** tears the Shattered Reach into a maze of canyons, buries Gorvak's horde and scorches the steppes into the Land of Black Sand. The elves of Veyrecourt vanish. No one knows what caused it. |
@@ -525,7 +525,7 @@ Every northern people tells some version of the same tale. Long ago, before the 
 | c. 1400 BC | Tavotzin, now called Tavoruk, unites the scattered southern peoples as the Children of Tavoruk. The Tuath fall under the rule of the jackal-headed Sabuti. Durnhald finds the great cavern of Drunmor, and Thorvast I becomes the second king of the dwarves. |
 | c. 1300 BC | The halflings arrive at Fennerly and meet the Gentle Folk, a fading elven people. |
 | 1263–1254 BC | King Grokhar dies, and his orc tribe, the Red Orcs, worships him as its war god. The Red Orcs conquer the Tavoruk clans (1257), then split into three nations, one of which moves into the Shattered Reach. |
-| c. 1100 BC | The Maldredists tell that Maldred led their ancestors to the Isle of Ashmaw and founded Maldred's Landing, then vanished from a volcanic peak on Cinderholm, promising to return. |
+| c. 1100 BC | The Maldredists tell that Maldred led their ancestors to Cinderholm, in the isles that became Saltmere, and founded Maldred's Landing, then vanished from a volcanic peak on Cinderholm, promising to return. |
 | 1000 BC | **The Song of the Hound.** Gnolls invade the Tuath's lands, and the Sabuti abandon the Tuath. Cú Chulainn of Dún Lavv, Scáthach of Dún Scáith and the huntsman who will become the Master of the Hunt hold the Ford of the Bolga until the gnolls withdraw, but only a fifth of the Tuath survive. The Song says Lugh taught the Hound the arts of war, that he died bound to a standing stone so that he would die on his feet, and that the Tuath's gods raised him up to watch over them. |
 | 1000 BC | Orcs conquer the halflings' lands. Other hordes march against the dwarves of King Brandar III. |
 | c. 1000 BC | The wizard Corathen becomes the first Emperor of Caelanthe. |
@@ -567,14 +567,14 @@ Every northern people tells some version of the same tale. Long ago, before the 
 | 21–122 AC | Ansel Callowmere declares himself king (21). Orcs end his line (88), and the elves of Sylvaine back Tobin Ashwell as the first of the Callow Kings. |
 | 100 AC | Muhuli Khan drives the Makhrani out of the steppes. Lethandrel becomes king of Sylvaine. |
 | 130 AC | Elves from beneath the earth, the shadow elves, ask Sylvaine for a home; King Lethandrel turns them away. |
-| 150–250 AC | Aurelian, then Caelanthine, colonies spread along Qasirah's coasts, driving the Sahruni into the desert. Caelanthines found New Caelanthe on the Isle of Ashmaw. |
-| 276–300 AC | The humans and elves of the Isle of Ashmaw meet and trade, clash over slaving (284) and make peace. The water elves found Seahome. |
+| 150–250 AC | Aurelian, then Caelanthine, colonies spread along Qasirah's coasts, driving the Sahruni into the desert. Caelanthines found New Caelanthe in the Saltmere isles. |
+| 276–300 AC | The humans and elves of the Saltmere isles meet and trade, clash over slaving (284) and make peace. The water elves found Seahome. |
 | 293 AC | The last orc tribes are driven out of Callowmere. |
 | 313 AC | The Hollenfelders, who hold that conquered peoples should be slaves rather than citizens, rebel and besiege Aurelion. Emperor Basilius II defeats them and tears down the walls of Hollenfeld. |
-| 360 AC | Maldred traders carry slaves for Aurelion, including halflings, to the Isle of Ashmaw. |
+| 360 AC | Maldred traders carry slaves for Aurelion, including halflings, to the Saltmere isles. |
 | 395 AC | The **Morathine**, a proud people of wizards, come to Veyrecourt and settle it. They build Brael in 450. |
 | 400 AC | Dún Mara, the Tuath's chief town, grows into a trading port, and Aurelian clerics first write down *The Song of the Hound*. Traders bring lycanthropy and vampirism to the Tuath's woods and, by 410, to seaside kingdoms across the region. Austrheim's raiders range from Aurelion to Frostholm. |
-| 443–445 AC | **The Silver Purge:** elven and human expeditions cleanse the Isle of Ashmaw of lycanthropes. |
+| 443–445 AC | **The Silver Purge:** elven and human expeditions cleanse Greyholm, in the Saltmere isles, of lycanthropes. |
 | 450 AC | Bram Quickfinger leads a halfling slave revolt; the freed halflings settle Open Isle. |
 | 475–488 AC | The forest elves found Verdon (475). Hakon the Bold unites Austrheim (478). Halric Tarrow founds the city of Brinehold (488). |
 
@@ -583,11 +583,11 @@ Every northern people tells some version of the same tale. Long ago, before the 
 | Date | Event |
 | --- | --- |
 | 500 AC | Aurelion and Caelanthe begin three centuries of on-and-off colonial wars in Qasirah, and Maldred traders grow rich carrying for both. Hakon's sons settle the Northern Reaches mainland. |
-| 500–527 AC | Big Chief Sitting Drool unites the Shattered Reach, besieges Coldbridge and sacks it (523). Captured and then ransomed back (525–526), he is assassinated by adventurers in 527. |
+| 500–527 AC | Big Chief Slobbertusk unites the Shattered Reach, besieges Coldbridge and sacks it (523). Captured and then ransomed back (525–526), he is assassinated by adventurers in 527. |
 | 550 AC | The renegade wizard Vellodrin opens portals and brings an army of beast-men into Sylvaine. Sylvaine's wizards close the portals and drive out the Callowmerians who invaded behind him. |
 | 560 AC | Sylvaine and Callowmere together crush a shadow elf invasion. |
 | 570–602 AC | Halfling outcasts settle Corallis (570), and Aurelion builds prisons there. Aurelion seizes the islands and the halflings' ships (586), and the halflings turn to piracy. Mad Garrow's prisoners, with the Wailani, drive out the Aurelians and found the **Kingdom of Corallis** (600–602). |
-| 614 AC | Ottar the Just founds the Kingdom of Vesthavn. |
+| 614 AC | Ragnvald the Just founds the Kingdom of Vesthavn. |
 | 645–662 AC | A Great Khan's invasion of Veyrecourt is broken at Ravenhorn Pass (645), and a Morathine invasion of Torghul is massacred on the steppes (662). |
 | 691–713 AC | Galen Vasquel founds the Saltmere Compact (691). Corallis's Honor Island wizards launch dragon-prowed fire-ships, which destroy an Aurelian patrol (713) and make Corallis a sea power. |
 | 700 AC | Iriel takes Sylvaine's throne. An orc horde is destroyed at the Battle of Blackflame in the Hollows. |
@@ -699,10 +699,10 @@ Every family in the Known World remembers something: a battle, a flight, a betra
 | **Aurelion** | The revolt against Caelanthe and the Crowning (2 BC–0 AC) | Livia makes every free subject a citizen (20 AC) | The Hollenfelder rebellion (313 AC) | The war with Caelanthe, and Galerius the Brave (959–962 AC) |
 | **Caelanthe** | Corathen becomes the first emperor (c. 1000 BC) | The conquest of the Aurelian tribes (192–190 BC) | Irzhaldan's war on the Morathine (786–788 AC) | The fortress city of Caela (985–992 AC) |
 | **Veyrecourt** | The Morathine come to Veyrecourt (395 AC) | The settlers' wars (730–788 AC) | The plague and the Years of Infamy (802–803 AC) | Lord Veyre founds the republic (828–829 AC) |
-| **Callowmere** | Ansel Callowmere declares himself king (21 AC) | The last orcs driven out (293 AC) | Sitting Drool sacks Coldbridge (523 AC) | The Great Merger (927–934 AC) |
+| **Callowmere** | Ansel Callowmere declares himself king (21 AC) | The last orcs driven out (293 AC) | Slobbertusk sacks Coldbridge (523 AC) | The Great Merger (927–934 AC) |
 | **Qasirah** | The colonies drive the Sahruni into the desert (150–250 AC) | Al-Sahir unites the tribes (825–831 AC) | Al-Sahir's pilgrimage (c. 835–860 AC) | Rashid the Lampbearer preaches (c. 970 AC) |
 | **Torghul** | The revolt against Ulzhai-Khan (1701–1681 BC) | The defeat at Ravenhorn Pass (645 AC) | Tolugai Khan's horde (919–926 AC) | Orghai becomes Khan of Khans (984–996 AC) |
-| **The Northern Reaches** | The first settlers on the coasts (c. 2000 BC) | Hakon the Bold unites Austrheim (478 AC) | Ottar the Just founds Vesthavn (614 AC) | Tolugai Khan's horde strikes the Skaldmark Freeholds, the Northmen's kin to the north (919–926 AC) |
+| **The Northern Reaches** | The first settlers on the coasts (c. 2000 BC) | Hakon the Bold unites Austrheim (478 AC) | Ragnvald the Just founds Vesthavn (614 AC) | Tolugai Khan's horde strikes the Skaldmark Freeholds, the Northmen's kin to the north (919–926 AC) |
 | **Corallis** | The land splits into islands (c. 1750–1700 BC) | The halfling outcasts and the Aurelian prisons (570–602 AC) | Honor Island's fire-ships (713 AC) | The first Trial of the Fire Mountain (867 AC) |
 | **Saltmere** | Maldred leads the ancestors to the isles (c. 1100 BC) | Bram Quickfinger's slave revolt (450 AC) | Galen Vasquel founds the Guilds (691 AC) | The borders close (890 AC) and reopen (991 AC) |
 | **The Tavoruk clans** | Qagwaaz tames the horses (1675 BC) | The Red Orcs conquer the clans (1257 BC) | Tavoruk raises the plateau (c. 800 BC) | Kesh Tigerstripes turns the Tiger Clan (c. 795 BC) |
