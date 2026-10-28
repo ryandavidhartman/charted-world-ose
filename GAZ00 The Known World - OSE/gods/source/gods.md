@@ -68,7 +68,7 @@ In TSR's official Known World, divine power belongs to the Immortals, mortals wh
 
 ## Using Deities in OSE
 
-Every divine being in this book belongs to one of four tiers, and the tier sets its baseline numbers. Individual gods vary within the ranges below.
+Every divine being in this book belongs to one of four tiers, and the tier sets its baseline numbers. Individual gods vary within the ranges below, except Armor Class: each god keeps the AC its myth gives it, so the AC column shows only what is typical.
 
 | Tier | AC | HD | THAC0 | Saves (D/W/P/B/S) | Spell immunity | Harmed only by | Regeneration |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -389,7 +389,7 @@ The Torghul build no temples. They worship under the open sky, at **ovoo** (ston
 
 ### Shamans
 
-Torghul priests are shamans: **böö** if men, **udgan** if women. They use the **Shaman** class, a variant of the OSE druid that also serves the Tavoruk clans. The class and both playable versions are in the Player's Guide, *Appendix: The Shaman*: alignment as the god allows, the drum as holy symbol, turning spirits instead of undead, the spirit journey to Ülgen or Erlik Khan at 7th level, and the druid's spell list with a few spells swapped. The shadow-elf and humanoid shamans are NPC versions, in the DM's Book, *Rules of the Known World*.
+Torghul priests are shamans: **böö** if men, **udgan** if women. They use the **Shaman** class, a variant of the OSE druid that also serves the Tavoruk clans. The class and both playable versions are in the Player's Guide, *Appendix: The Shaman*: alignment as the god allows, the drum as holy symbol, turning spirits instead of undead, the spirit journey to Ülgen or Erlik Khan at 7th level (once a month), and the druid's spell list with a few spells swapped. The shadow-elf and humanoid shamans are NPC versions, in the DM's Book, *Rules of the Known World*.
 
 ### The 99 tenggeri
 
@@ -1325,7 +1325,7 @@ Moradin forged the first dwarves from iron and mithril in the fire at the heart 
 
 **Clanggedin** (the Father of Battle) · *Lesser god* · Lawful
 
-AC −3 \[22\], HD 22 (300 hp), Att 2 × battle axe (3d10 +10), THAC0 4 \[+15\], MV 90' (30'), SV D3 W3 P3 B3 S3, ML 12, AL Lawful, XP —
+AC −3 \[22\], HD 24 (300 hp), Att 2 × battle axe (3d10 +12), THAC0 4 \[+15\], MV 90' (30'), SV D3 W3 P3 B3 S3, ML 12, AL Lawful, XP —
 
 **S** 24 **I** 17 **W** 18 **D** 19 **C** 24 **Ch** 17 (22 to dwarves)
 
@@ -1343,7 +1343,7 @@ Clanggedin is a broad, silver-bearded dwarf in battered plate, always armed, alw
 
 **Dumathoin** (the Keeper of Secrets under the Mountain) · *Lesser god* · Neutral
 
-AC −4 \[23\], HD 24 (320 hp), Att 1 × mattock (4d10 +10), THAC0 4 \[+15\], MV 90' (30') / burrow 90' (30'), SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
+AC −4 \[23\], HD 24 (320 hp), Att 1 × mattock (4d10 +14), THAC0 4 \[+15\], MV 90' (30') / burrow 90' (30'), SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
 
 **S** 25 **I** 21 **W** 22 **D** 16 **C** 25 **Ch** 15 (21 to dwarves)
 
@@ -1361,7 +1361,7 @@ Dumathoin is silent and patient: a huge dwarf with a beard of stone and eyes lik
 
 **Abbathor** (the Great Master of Greed) · *Demigod* · Chaotic
 
-AC −1 \[20\], HD 18 (200 hp), Att 1 × jeweled dagger (2d10 +8), THAC0 6 \[+13\], MV 120' (40'), SV D4 W4 P4 B4 S5, ML 12, AL Chaotic, XP —
+AC −1 \[20\], HD 19 (200 hp), Att 1 × jeweled dagger (2d10 +8), THAC0 6 \[+13\], MV 120' (40'), SV D4 W4 P4 B4 S5, ML 12, AL Chaotic, XP —
 
 **S** 20 **I** 20 **W** 16 **D** 22 **C** 21 **Ch** 9 (16 to dwarves)
 
@@ -3459,7 +3459,7 @@ Tavoruk himself appears below among the heroes of the clans, as the demigod ance
 
 **Sympathy.** A priest who wants to control something must have a part of it. To call for rain, the priest sprinkles water on the ground while casting. To set a quest on someone, the priest must have something of theirs: a lock of hair or a piece of worn clothing.
 
-**Names.** Names have great power. No charm spell works on a clan shaman unless the caster knows the shaman's true name. Any rite involving demons or devils requires a large fire to control them.
+**Names.** Names have great power. No charm spell works on a clan shaman of 7th level or higher unless the caster knows the shaman's true name. Any rite involving demons or devils requires a large fire to control them.
 
 **The seasons.** At the turn of each season, the clan sacrifices important possessions for the good of the tribe: food, fine jewelry, and weapons used well in battle are burned.
 
@@ -4219,7 +4219,7 @@ AC −2 \[21\], HD 19 (152 hp), Att 2 × claw (6d12) and 1 × bite (10d10), THAC
 
 **S** 25 **I** 22 **W** 13 **D** 25 **C** 20 **Ch** 21
 
-Meerclar usually takes the form of a giant sabre-toothed tigress. When summoned, she rarely comes in person, preferring to act through a cat in or near the area, and she can see through the eyes of any cat at any time. If forced to come herself, she tries to kill the caller. She casts spells as a 14th-level druid and fights as a 15th-level fighter. Spell immunity 50%.
+Meerclar usually takes the form of a giant saber-toothed tigress. When summoned, she rarely comes in person, preferring to act through a cat in or near the area, and she can see through the eyes of any cat at any time. If forced to come herself, she tries to kill the caller. She casts spells as a 14th-level druid and fights as a 15th-level fighter. Spell immunity 50%.
 
 **Nnuuurrrr'c'c** (Master of the Insect Swarm, the King with Wings) · *Demigod* · Neutral
 
@@ -4482,7 +4482,7 @@ Kos appears as a northern barbarian dressed in the furs of ancient monsters. He 
 
 **The Red God** (War God of the East) · *Lesser god* · Neutral
 
-AC −2 \[21\], HD 24 (311 hp), Att 2 × sabre (3d10 +12) and 2 × dirk (1d10 +12), THAC0 4 \[+15\], MV 180' (60'), SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
+AC −2 \[21\], HD 24 (311 hp), Att 2 × saber (3d10 +12) and 2 × dirk (1d10 +12), THAC0 4 \[+15\], MV 180' (60'), SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
 
 **S** 24 **I** 22 **W** 17 **D** 25 **C** 24 **Ch** 24
 
@@ -4490,9 +4490,9 @@ AC −2 \[21\], HD 24 (311 hp), Att 2 × sabre (3d10 +12) and 2 × dirk (1d10 +1
 
 The Red God is a massive dark-skinned man in red studded leather, carrying a bronze shield. He always wears a moustache and a pointed helm, and his boots and belt shine as brightly as if lit by *continual light*. He is very protective of his more important worshippers; when they are in foreign lands, he sometimes helps them in situations he would ignore in the East, by sending an 8th-level magic-user to their aid. Caravans from the eastern route bring his worship to Callowmere.
 
-**Powers.** The Red God wears a +4 *ring of protection*, a helm of telepathy and teleportation, and a *displacer cloak*. He fights with a +3 sabre in his right hand and a +4 dirk in his left. The sabre raises an *anti-magic shell* around him that does not limit his own spells.
+**Powers.** The Red God wears a +4 *ring of protection*, a helm of telepathy and teleportation, and a *displacer cloak*. He fights with a +3 saber in his right hand and a +4 dirk in his left. The saber raises an *anti-magic shell* around him that does not limit his own spells.
 
-**Clerics.** Any alignment. Favored weapon: sabre.
+**Clerics.** Any alignment. Favored weapon: saber.
 
 ### The Gods of Trouble
 
@@ -5418,7 +5418,7 @@ The AD&D stats in *Deities & Demigods* convert to OSE line by line with the rule
 | Armor Class | Keep the descending number. Add ascending AC in brackets: 19 − AC (AC −4 becomes −4 \[23\]). |
 | Move | Multiply inches by 10 for feet per turn, then divide by 3 for the encounter rate (12" becomes 120' (40')). |
 | Hit points | Keep the book's hp. Set HD to hp ÷ 8, rounded, then clamp it to the tier's range. |
-| Attacks and damage | Keep the number of attacks and the damage dice. Add the extended Strength modifier only if the book's damage doesn't already include it. |
+| Attacks and damage | Keep the number of attacks and the damage dice. Add the AD&D Strength damage bonus (+7 at 19, +8 at 20, +9 at 21, +10 at 22, +11 at 23, +12 at 24, +14 at 25) only if the book's damage doesn't already include it. |
 | To-hit | Ignore the AD&D matrices. Use the tier THAC0. |
 | Saving throws | Use the tier saves. A god whose book entry names a special save weakness keeps it. |
 | Magic resistance | Becomes spell immunity at the same percentage, capped at 90%. |

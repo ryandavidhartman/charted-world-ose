@@ -43,8 +43,8 @@ abilities a shaman keeps (shape change, charm immunity, pass without trace
 and path-finding in home terrain, languages) and drops the druid's
 nine/three/one limit at 12th level and above.
 
-Still open: the balance check under item 3. Shape change and the spirit
-journey both arrive at 7th level; watch whether that is too strong.
+Balance checked under item 3 (2026-10-27): spirit journey once a month;
+the clan shaman's true-name protection from 7th level.
 
 ## 2. DM's Book usability review (done 2026-10-27, three rounds)
 
@@ -100,22 +100,26 @@ Deferred: trimming the repeated tellings of Ys-Morath's and Nekhara's falls;
 a glossary of one-off proper nouns; naming the rulers of Qasirah, Amaret
 and the Northern Reaches. Round 3 still to run.
 
-## 3. Rules check + cross-book consistency pass (partly spot-checked, not complete)
+## 3. Rules check + cross-book consistency pass (done 2026-10-27)
 
-Named checkpoints from `planning/cosmology-decisions.md`:
 - **Old Faith takes druids only, except Diancecht (Lawful) and Arawn
-  (Chaotic), who also take clerics.** ✅ Spot-checked 2026-10-26 — `gods.md`
-  has this exactly right (every other Celtic god says "Druids only";
-  Diancecht's line reads "Druids and Lawful clerics"; Arawn has no druid-only
-  restriction). The Player's Guide's worked example (Siobhan, a Lawful
-  cleric of Diancecht, 6 hp) matches it too.
-- **Lampkeepers are Lawful or Neutral.** ✅ Spot-checked 2026-10-26 — `gods.md`
-  states this directly under the Path of the Lamp.
-- **The newer material** (the Shaman class and its variants, and the new Clanggedin,
-  Dumathoin, Abbathor entries) hasn't had a rules-balance check against the
-  OSE conversion rules in the top-level `CLAUDE.md`.
-- No broader pass has been run across all three books for terminology,
-  calendar dates, or cross-references beyond the two points above.
+  (Chaotic)**, and **Lampkeepers are Lawful or Neutral**: ✅ spot-checked
+  2026-10-26.
+- **Every Gods-book stat block (189)** checked by script against the tier
+  table and the conversion appendix. Fixed: Clanggedin (HD 24, +12 damage),
+  Dumathoin (+14), Abbathor (HD 19). The rules text now matches the book's
+  practice: gods keep their myth's AC (the tier AC column is "typical"), and
+  damage uses the AD&D Strength bonus. Lolth (two forms) and Hate (a fog)
+  are deliberate exceptions.
+- **The Shaman's balance** against the druid it is built on (OSE balances
+  the druid against the cleric). Decided: the clan shaman's true-name charm
+  protection starts at 7th level, replacing the druid's fairy-charm
+  immunity; the spirit journey works at most once a month; the god's
+  favored weapon stays.
+- **Cross-book pass** (scripted, all three books): every link and section
+  reference resolves; every god's alignment in the Player's Guide matches
+  the Gods book; every date matches unified-timeline.md; British "sabre"
+  → "saber". The DM's Book had its own canon check in item 2.
 
 ## 4. Karameikos regional books (drafted pre-rename, needs updating — not started)
 

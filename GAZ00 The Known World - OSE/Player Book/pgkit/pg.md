@@ -840,7 +840,7 @@ On the Torghul steppe and among the Clans of Tavoruk, the priests are shamans. A
 
 **Speaking with spirits.** A shaman cannot turn undead, but can turn ghosts and spirits as a cleric of the same level. On a success, the shaman may ask the spirit one question instead of driving it off; it must answer truthfully, if briefly.
 
-**Spirit journey.** At 7th level, a shaman can enter a trance for 1 turn and travel in spirit to the upper or lower world of their faith, to bargain for the soul of someone sick or newly dead. Your DM may run it as a short adventure. A successful bargain works as *cure disease* or *raise dead*; no shaman spell restores the dead. The spirits always ask a price.
+**Spirit journey.** At 7th level, at most once a month, a shaman can enter a trance for 1 turn and travel in spirit to the upper or lower world of their faith, to bargain for the soul of someone sick or newly dead. Your DM may run it as a short adventure. A successful bargain works as *cure disease* or *raise dead*; no shaman spell restores the dead. The spirits always ask a price.
 
 **The druid's other abilities.** A shaman keeps all of them, including shape change at 7th level (into the animals of their homeland), with three changes. *Pass without trace* and path-finding work in the shaman's home country: the steppe, or the clans' plateau. A shaman speaks their people's shamans' secret tongue, not the druids', and learns the tongues of their homeland's spirits and creatures. Shamans have no limit on numbers at 12th level and above.
 
@@ -859,7 +859,7 @@ The shamans of the Clans of Tavoruk serve the clan gods, Tavoruk himself or the 
 
 - **Drum:** painted with your clan's animal.
 - **Relics.** At 1st level a vision shows you the relics you must carry, such as feathers, a claw or a painted shell. One always shows your god's sign.
-- **Your true name.** Every clan shaman has a true name, which they keep secret. No charm spell works on you unless the caster knows it.
+- **Your true name.** Every clan shaman has a true name, which they keep secret. From 7th level, instead of the druid's immunity to fairy charms, no charm spell works on you unless the caster knows it.
 - **The clan comes first.** You spend time alone with your god every day. When great evil threatens your clan, you must protect it, even with your life.
 - **Spirit journey:** into the spirit world, where Raven and the animal spirits live.
 - **Spells.** Replace *heat metal* (2nd) with *bless*, *water breathing* (3rd) with *remove curse*, and *protection from plants and animals* (5th) with *commune*.
