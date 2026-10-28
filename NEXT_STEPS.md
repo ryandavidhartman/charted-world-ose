@@ -5,7 +5,13 @@ Folded in from `planning/project-overview.md` (the "next session" plan agreed
 and git on 2026-10-26. Each item below was checked against the *current*
 `.md` sources before being listed as open — see the note under each.
 
-## 1. Build the Shaman class (drafted 2026-10-27 — needs a rules check)
+**Order (decided 2026-10-27):** items 1–3 are done. Next come item 4
+(smoothing the god entries) and item 5 (the DM's Book items deferred from
+its review), then item 6 (finishing the name changeover), then item 7 (a consistency
+check across the three GAZ00 books), and only then item 8 (the March of
+Valdren books).
+
+## 1. Build the Shaman class (done 2026-10-27)
 
 Decided (2026-10-26, spell list confirmed 2026-10-27): a base **Shaman**
 class, an OSE druid variant (*Player's Book* p52): alignment as the god allows,
@@ -71,7 +77,7 @@ Nekharan past, Arawn and the Tuath's dead); the gods-by-region table now
 names each region's Gods-book chapter; *Where the gods are strong* is
 summarized under Clerics and faith; the Unmade's name rule and the humanoid
 shamans' level caps are bullets; dragon enmity is "as old as the War of the
-Gods" (both books); Dread Island → Isle of Ashmaw, Torghul Khanate
+Gods" (both books); Dread Island renamed (now Greyholm, see round 3), Torghul Khanate
 (singular), Hjartar League; timeline fixes (Deepcairn 1492, Marrow's title).
 
 Decided after round 2 (2026-10-27): "the Pale Ones" are elves and human
@@ -96,9 +102,7 @@ Dread, so the early rename had wrongly put Maldred's colony, New Caelanthe, the 
 Purge (on Dread Island, now Greyholm) and the halfling revolt on the far
 southern Isle of Ashmaw; all moved back to the Saltmere isles.
 
-Deferred: trimming the repeated tellings of Ys-Morath's and Nekhara's falls;
-a glossary of one-off proper nouns; naming the rulers of Qasirah, Amaret
-and the Northern Reaches. Round 3 still to run.
+The items the review deferred are now item 5 below.
 
 ## 3. Rules check + cross-book consistency pass (done 2026-10-27)
 
@@ -121,39 +125,7 @@ and the Northern Reaches. Round 3 still to run.
   the Gods book; every date matches unified-timeline.md; British "sabre"
   → "saber". The DM's Book had its own canon check in item 2.
 
-## 4. Karameikos regional books (drafted pre-rename, needs updating — not started)
-
-`GAZ01 The Grand Duchy of Karameikos - OSE/` already has
-`Karameikos_DMs_Book.pdf` and `Karameikos_Players_Guide.pdf`, but they're
-dated **Oct 11**, before the Oct 16–17 cosmology/naming decisions. They
-almost certainly still use the original gazetteer names (Halav, Petra,
-Zirchev, Traladaran, Blackmoor, etc.) rather than the Tuath/Celtic names
-decided afterward (Cú Chulainn, Scáthach, the Master of the Hunt, Tuath,
-Ys-Morath — see `planning/cosmology-decisions.md`). This wasn't ported into
-the new git repo; it's still only in the old Google Drive location. Treat
-this as a rework of existing drafts, not a from-scratch write — and it's
-explicitly the *last* item in the agreed order, after 1–3 above are done.
-Since 2026-10-27 the rework must also apply `planning/name-mapping.md`
-(Karameikos → March of Valdren, Specularum → Glasshaven, and so on), and add
-new names there for every place GAZ1 needs that GAZ00 never mentioned.
-
-## 5. Finish the TSR → new-name changeover (opened 2026-10-27)
-
-The text of all three GAZ00 books, `unified-timeline.md` and
-`cosmology-decisions.md` now uses `planning/name-mapping.md` throughout,
-and the PDFs are rebuilt. Still open:
-- **Maps swapped (2026-10-27).** The Player's Guide now uses
-  `experimental/New World Stylized.jpg`, and the DM's Book uses the labeled
-  `experimental/New World Hex.png` (converted to a 2400px JPEG). The Atlas
-  of Mystara credit is gone from both captions. Still open: the Stylized
-  map is only 1200×896, about 160 dpi at full page width, so it will print
-  a little soft. Swap in a higher-resolution export if one exists.
-- **Art prompts and image filenames** still use old names in places (e.g.
-  `11_opener_glantri.jpg`). Harmless to the PDFs; rename only if wanted.
-- **`setting-decisions.md` and `timeline-faithful-pass.md`** are left with
-  the TSR names on purpose (a background log, and a TSR-faithful record).
-
-## 6. Smooth the god entries moved from the DM's Book (opened 2026-10-27)
+## 4. Smooth the god entries moved from the DM's Book (opened 2026-10-27)
 
 The DM's Book's god write-ups (~16,000 words) were moved into *Gods of the
 Known World*: each god's campaign write-up now follows its stats and cleric
@@ -172,14 +144,84 @@ Also new: **each regional Player's Guide needs a player-facing gods
 section**, because the Gods book is referee-only (see the root
 `CLAUDE.md`). Add it to each regional book's outline when that book starts.
 
+## 5. DM's Book items deferred from its review (opened 2026-10-27)
+
+The usability review (item 2) left three things for later:
+- **Repeated tellings.** The fall of Ys-Morath is told in full four times
+  (*The shape of history*, *Ys-Morath and the Ysari*, the cosmology's
+  principles, and one 200-word Appendix A row), and Nekhara's fall three
+  times, two of them nearly word for word. Keep the full version in each
+  one's own chapter, cut the others to a summary and a pointer, and split
+  the long Appendix A row into short dated rows.
+- **A glossary of one-off proper nouns.** Names that appear once with no
+  explanation, mostly in the secrets register: the Hollenfelder creed, the
+  Storm Soldiers, the Iron Ring, the Preceptors, the Kin faction, the
+  Sonora, the Black Eagle Barony, the Ten Thousand Fists and the like. A
+  short glossary (one line each, plus the regional book it belongs to), or a
+  gloss where each first appears.
+- **Unnamed rulers.** The at-a-glance table gives Qasirah only "a sultan",
+  Amaret "a pharaoh" (the register names Pharaoh Nebkharu XXIII), and the
+  Northern Reaches' kings no names. Skaldmark and the Mistveil Isles have no
+  row, and Kesaria's government is a dash. Name them from the sources, or
+  say where they will be covered.
+
+## 6. Finish the TSR → new-name changeover (opened 2026-10-27)
+
+The text of all three GAZ00 books, `unified-timeline.md` and
+`cosmology-decisions.md` now uses `planning/name-mapping.md` throughout,
+and the PDFs are rebuilt. Still open:
+- **Maps swapped (2026-10-27).** The Player's Guide now uses
+  `experimental/New World Stylized.jpg`, and the DM's Book uses the labeled
+  `experimental/New World Hex.png` (converted to a 2400px JPEG). The Atlas
+  of Mystara credit is gone from both captions. Still open: the Stylized
+  map is only 1200×896, about 160 dpi at full page width, so it will print
+  a little soft. Swap in a higher-resolution export if one exists.
+- **Art prompts and image filenames** still use old names in places (e.g.
+  `11_opener_glantri.jpg`). Harmless to the PDFs; rename only if wanted.
+- **`setting-decisions.md` and `timeline-faithful-pass.md`** are left with
+  the TSR names on purpose (a background log, and a TSR-faithful record).
+
+## 7. Consistency check across the three GAZ00 books (opened 2026-10-27)
+
+A full read of the DM's Book, *Gods of the Known World* and the Player's
+Guide against each other, done after items 4–6 because those change all
+three. Item 3's pass was scripted (links, section references, alignments,
+dates); this one reads for meaning:
+- **Facts agree.** Every god, place, people, event and secret is described
+  the same way wherever it appears: same names, dates, alignments, ranks,
+  relationships and outcomes. The authorities still win when two disagree
+  (`unified-timeline.md` for dates, `cosmology-decisions.md` for design,
+  `name-mapping.md` for names).
+- **Each book keeps to its readers.** Nothing in the Player's Guide reveals
+  a secret from the DM's Book's register or the Gods book. The DM's Book
+  and the Gods book don't contradict what players are told, except where a
+  secret deliberately does.
+- **Terms and rules match.** The same name for the same thing (e.g. the Old
+  Faith, the Binding, the Lords of Death), and the same rule wherever it is
+  restated (the Shaman, *Where the gods are strong*, the calendar).
+- **Cross-references land.** Every pointer from one book to another names a
+  section that exists and says what the pointer claims.
+
+## 8. March of Valdren (Karameikos) regional books (drafted pre-rename — not started)
+
+`GAZ01 The Grand Duchy of Karameikos - OSE/` already has
+`Karameikos_DMs_Book.pdf` and `Karameikos_Players_Guide.pdf`, but they're
+dated **Oct 11**, before the Oct 16–17 cosmology/naming decisions. They
+almost certainly still use the original gazetteer names (Halav, Petra,
+Zirchev, Traladaran, Blackmoor, etc.) rather than the Tuath/Celtic names
+decided afterward (Cú Chulainn, Scáthach, the Master of the Hunt, Tuath,
+Ys-Morath — see `planning/cosmology-decisions.md`). This wasn't ported into
+the new git repo; it's still only in the old Google Drive location. Treat
+this as a rework of existing drafts, not a from-scratch write — and it's
+explicitly the *last* item in the agreed order, after items 1–7 above.
+Since 2026-10-27 the rework must also apply `planning/name-mapping.md`
+(Karameikos → March of Valdren, Specularum → Glasshaven, and so on), and add
+new names there for every place GAZ1 needs that GAZ00 never mentioned.
+
 ## Other open items (from each book's own CLAUDE.md)
 
-- **Gods of the Known World:** no line-by-line prose proofread yet;
-  `24_spot_gruumsh` reads as a dwarf, not an orc, and could be regenerated
-  with "tusked orc face, no beard" added to its prompt. (Resolved
-  2026-10-26: images 33–43 now have saved prompts in
-  `Gods_of_the_Known_World_Art_Prompts_3.txt`.)
-- **DM's Book / Player's Guide:** no line-by-line prose proofread yet.
+- **All three books:** no line-by-line prose proofread yet.
+- The `24_spot_gruumsh` illustration stays as it is (decided 2026-10-27).
 
 ## Reference
 
