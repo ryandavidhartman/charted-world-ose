@@ -156,26 +156,29 @@ Also new: **each regional Player's Guide needs a player-facing gods
 section**, because the Gods book is referee-only (see the root
 `CLAUDE.md`). Add it to each regional book's outline when that book starts.
 
-## 5. DM's Book items deferred from its review (opened 2026-10-27)
+## 5. DM's Book items deferred from its review (done 2026-10-27)
 
-The usability review (item 2) left three things for later:
-- **Repeated tellings.** The fall of Ys-Morath is told in full four times
-  (*The shape of history*, *Ys-Morath and the Ysari*, the cosmology's
-  principles, and one 200-word Appendix A row), and Nekhara's fall three
-  times, two of them nearly word for word. Keep the full version in each
-  one's own chapter, cut the others to a summary and a pointer, and split
-  the long Appendix A row into short dated rows.
-- **A glossary of one-off proper nouns.** Names that appear once with no
-  explanation, mostly in the secrets register: the Hollenfelder creed, the
-  Storm Soldiers, the Iron Ring, the Preceptors, the Kin faction, the
-  Sonora, the Black Eagle Barony, the Ten Thousand Fists and the like. A
-  short glossary (one line each, plus the regional book it belongs to), or a
-  gloss where each first appears.
-- **Unnamed rulers.** The at-a-glance table gives Qasirah only "a sultan",
-  Amaret "a pharaoh" (the register names Pharaoh Nebkharu XXIII), and the
-  Northern Reaches' kings no names. Skaldmark and the Mistveil Isles have no
-  row, and Kesaria's government is a dash. Name them from the sources, or
-  say where they will be covered.
+- **Repeated tellings.** *The shape of history* now gives Ys-Morath's rise
+  and fall in a few sentences with page-numbered links to *Ys-Morath and the
+  Ysari* and *The Working of the Unending Crown*, which keep the full story.
+  Appendix A is copied into every regional book, so it must stand alone: it
+  keeps the full story, but the 210-word Working row is split into five short
+  dated rows (the Working, Fire, Ice, the southern elves, Aelrhyn's blade).
+  Nekhara's fall was already short in the history summary; its chapter and
+  its Appendix A row keep their versions for the same reason.
+- **Glossary.** New chapter *Names to know* (one page, before Appendix A):
+  19 one-off factions, places and orders, each glossed only from what the
+  timeline, the Gods book and the Player's Guide already say, with the
+  regional book it belongs to. The secrets register links to it.
+- **Rulers.** Amaret's row names Pharaoh Nebkharu XXIII. New rows for the
+  Skaldmark Freeholds (free farmers' holds, no king) and the Mistveil Isles.
+  New names, in both the DM's Book and the Player's Guide and added to
+  name-mapping.md: Sultan Nasir al-Hakim (Qasirah; GAZ2 leaves the sultan
+  unnamed), King Sigurd Ragnvaldsson (Vesthavn) and King Ulfar Ironbrow
+  (Austrheim). Kesaria's government and Kharesh's faith stay a dash: no
+  source says.
+
+The DM's Book is now 30 pages.
 
 ## 6. Finish the TSR → new-name changeover (opened 2026-10-27)
 

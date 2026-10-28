@@ -24,12 +24,13 @@ The nations of the Known World in 1000 AC.
 | Nation | Government in 1000 AC | Faith | In brief |
 | --- | --- | --- | --- |
 | **March of Valdren** | Duke Aurek Valdren III | The Old Faith of the Tuath (the Celtic gods); the Aurelians' Greek gods and the Mysteries of Hades | A Celtic land being remade by the empire, its two peoples uneasy; vampire-haunted woods and the Black Eagle Barony. |
-| **Emirates of Qasirah** | A sultan of the Preceptors faction, over the emirates | The gods of the Oasis Cities, challenged by the Path of the Lamp | Desert realm of Al-Sahir's emirates and the Dream of the Desert Garden; Nekhara's forgotten heirs. |
+| **Emirates of Qasirah** | Sultan Nasir al-Hakim, of the Preceptors faction, over the emirates | The gods of the Oasis Cities, challenged by the Path of the Lamp | Desert realm of Al-Sahir's emirates and the Dream of the Desert Garden; Nekhara's forgotten heirs. |
 | **Principalities of Veyrecourt** | Council of wizard-princes | Clerics outlawed; pacts with the Lords of Law and Chaos; the Halls of the Founders | A decadent magocracy walking Ys-Morath's road; home of the Morathine. |
 | **Kingdom of Corallis** | Fire-King and Fire-Queen, chosen yearly by the Trial of the Fire Mountain, with the Tribunal | The akua of the isles; settlers' imported gods | A free island realm of convicts' heirs and privateers; Honor Island's dragon ships. |
 | **Elves of Sylvaine** | King Iriel | The elven gods, Rillifane and Corellon above all | The elven forest kingdom of the Tree of Life, with a guilty kinship to the Ysari. |
 | **Dwarves of Deepcairn** | King Thorvast XV | Moradin and the dwarven gods | The dwarven kingdom, 1492 years since Stonegate Pass. |
-| **The Northern Reaches** | Vesthavn's king; Austrheim's king; the Sundvik jarls' Hjartar League | The Norse gods | Vesthavn trades, Austrheim raids, Sundvik feuds. Their Ragnarok remembers the War of the Gods. |
+| **The Northern Reaches** | King Sigurd Ragnvaldsson of Vesthavn; King Ulfar Ironbrow of Austrheim; the Sundvik jarls' Hjartar League | The Norse gods | Vesthavn trades, Austrheim raids, Sundvik feuds. Their Ragnarok remembers the War of the Gods. |
+| **The Skaldmark Freeholds** | Free farmers' holds, with no king | The Norse gods | The Northmen's kin to the north; they held off Tolugai Khan's Torghul horde (919–926 AC). |
 | **The Five Hollows** | Council of the five Sheriffs | Yondalla | The halfling homeland, won back from orcs and dwarves in three Risings. |
 | **Saltmere Compact** | Ruling guild master Oren Ventrel | The Greek gods (Poseidon and Hermes); the elven and dwarven beliefs; Maldredism | An island trading federation of guilds, merchant-princes and secret privateers. |
 | **The Shattered Reach** | King Durgash and his Legion | The humanoid gods, Gruumsh above all | A canyon maze carved when Shub-Niggurath's seal cracked, crowded with humanoid tribes; Ulzhai-Khan's lich lurks here. |
@@ -39,8 +40,9 @@ The nations of the Known World in 1000 AC.
 | **The Clans of Tavoruk** | Clan chiefs on the Tavoruk Plateau | The gods of the clans; Tavoruk; Quetzalcoatl's old laws | The Children of Tavoruk, descendants of the southern Xocani and Tolmani. |
 | **Empire of Aurelion** | Emperor Galerius I, with the Senate | The Greek gods, carried from Thessara | The old empire to the east, celebrating its millennium. |
 | **Empire of Caelanthe** | Empress Seraphine the Wise, with the Grand Council | The Lords of Law and the elemental lords | A native sorcerous empire of Law, Ys-Morath's opposite and Aurelion's rival. |
-| **Amaret** | A pharaoh, under Caelanthine rule | Nekhara's Egyptian gods, kept alive by Amaret's memory | The one Nekharan colony spared, now a Caelanthine subject kingdom on the Isle of Daybreak; keeper of a faith the world forgot. |
+| **Amaret** | Pharaoh Nebkharu XXIII, under Caelanthine rule | Nekhara's Egyptian gods, kept alive by Amaret's memory | The one Nekharan colony spared, now a Caelanthine subject kingdom on the Isle of Daybreak; keeper of a faith the world forgot. |
 | **Kesaria** | — | Gods of the south-west (Indian-based) | A minor neighbor beyond Callowmere. |
+| **The Mistveil Isles** | — | The southern gods | Islands a thousand miles out to sea, known to the mainland mostly through myth. |
 | **Kharesh** | Theocracy | — | Home, in time, of the Master of the Desert Nomads, Nyarlathotep's high priest. |
 
 **Beyond the map.** The ruins of Ys-Morath lie under the northern ice. The southern jungles hold what remains of the Xocani empire. Far beneath the Sea of Ashmaw, Cthulhu dreams.
@@ -51,11 +53,11 @@ A summary of the world's ages. The full timeline, entry by entry, is [Appendix A
 
 ### The godless age and Ys-Morath (before 3000 BC)
 
-The Maker raised the world, set its first peoples on it, and fell silent. For three thousand years there were no gods, and beneath the world's foundations the **Unmade** slept. In this age a single elder people split into two: the **elves** and the **Ysari**. The elves raised the first civilization on the southern continent. The Ysari built **Ys-Morath** in the north, an empire of beautiful, cruel sorcery that rose to power from about 4000 BC by reaching into the dreams of the sleeping Unmade, the only powers there were to bargain with: a pact with **Cthuga**, the Living Flame, lesser bargains with **Ithaqua**, the Wind Walker, and bound dragons. It ruled humans as a lesser people, ruled the northern seas with dragon ships, and drew on the dreams of **Shub-Niggurath** to breed the first beastmen as slaves, the ancestors of every orc and goblin. Far to the south, the Tolmani and the warlike Xocani grew up untouched.
+The Maker raised the world, set its first peoples on it, and fell silent. For three thousand years there were no gods, and beneath the world's foundations the **Unmade** slept. In this age a single elder people split into two: the **elves**, who raised the first civilization on the southern continent, and the **Ysari**, who built **Ys-Morath** in the north by bargaining with the sleeping Unmade. Ys-Morath ruled humans as a lesser people and bred the first beastmen as slaves, the ancestors of every orc and goblin (see [Ys-Morath and the Ysari](#ys-morath-and-the-ysari)). Far to the south, the Tolmani and the warlike Xocani grew up untouched.
 
 ### The War of the Gods (3000 BC)
 
-Aelrhyn the White, last emperor of a dying Ys-Morath, attempted the **Working of the Unending Crown** to wall his empire off from time and make it eternal. The working opened the gate that is **Yog-Sothoth**. Cthuga ruled it a breach and took its due in fire; Ithaqua kept its bargain by freezing Ys-Morath under the northern ice forever, and froze the southern elven homeland, which owed it, along with it. Through the open gate the shock ran down into the roots of the world, and **the Unmade woke**. Fire fell, the seas rose, the world tipped on its axis and the land began to come apart.
+Aelrhyn the White, last emperor of a dying Ys-Morath, attempted the **Working of the Unending Crown** to make his empire eternal, and it opened the gate that is **Yog-Sothoth**. Fire and ice ended Ys-Morath (see [The Working of the Unending Crown](#the-working-of-the-unending-crown)), and through the open gate the shock ran down into the roots of the world: **the Unmade woke**. Fire fell, the seas rose, the world tipped on its axis and the land began to come apart.
 
 In their terror the surviving peoples cried out to anything that might save them, and something answered: **the gods were born** from those first prayers, each people's gods shaped by its own fears and hopes. Each pantheon fought the Unmade for its own people's corner of the world, and every creation myth remembers that war from where its people stood. The gods won, but could not destroy the Unmade, so they **bound** them with Elder Signs: Cthulhu drowned beneath the Sea of Ashmaw, Shub-Niggurath chained beneath the future Shattered Reach, Hastur cast out beyond the stars, Cthuga sealed in the realm of fire, and the gate of Yog-Sothoth shut. Ithaqua, which never slept, keeps the frozen north, and Nyarlathotep walks free. Ys-Morath's human sorcerer caste survived at the frozen edge.
 
@@ -306,7 +308,7 @@ Orcs, goblins, gnolls and the other humanoids are served by shamans, who use the
 
 ## The secrets register
 
-The world's great hidden truths, region by region. Each regional DM's Book expands on its own.
+The world's great hidden truths, region by region. Each regional DM's Book expands on its own. Names used here without explanation are glossed in [Names to know](#names-to-know).
 
 | Region | Secret | Who knows |
 | --- | --- | --- |
@@ -352,6 +354,30 @@ The world's great hidden truths, region by region. Each regional DM's Book expan
 
 The Five Hollows, Kesaria and Kharesh have no world-level secrets; their regional books add their own.
 
+## Names to know
+
+Factions, places and orders that this book mentions only in passing. Each belongs to the regional book named in brackets, which will describe it in full.
+
+- **Black Eagle Barony.** Baron Konrad von Raske's barony in Valdren, granted in 970 AC; he seized Hallek and renamed it Fort Doom. It invaded the Five Hollows in 989 AC and was beaten. (March of Valdren)
+- **Coldbridge.** A Callowmerian town on the edge of the Shattered Reach, besieged by Big Chief Slobbertusk in 500 AC and sacked in 523 AC. (Callowmere)
+- **Cult of the Hound.** Tuath who believe Cú Chulainn lives again in Duke Aurek. Their spells are real, but they come from Dagda's warlike side. (March of Valdren)
+- **Dream of the Desert Garden.** Al-Sahir's dream of turning Qasirah's sands into a garden, the emirates' shared purpose. (Qasirah)
+- **Grand Council.** Caelanthe's council of master wizards, which rules beside the emperor and once deposed one (2 BC). (Caelanthe)
+- **Halls of the Founders.** Veyrecourt's official cult of its mummified founder-wizards, run by wizards called Shepherds; it grants no spells. (Veyrecourt)
+- **Hjartar League.** The Sundvik jarls' alliance, formed in 950 AC, which made the Sundvik Jarldoms. (Northern Reaches)
+- **Hollenfelders.** One of the three tribes that founded Aurelion. Their creed holds that conquered peoples should be slaves, not citizens; they rebelled in 313 AC. (Aurelion)
+- **Iron Ring.** A criminal ring in Valdren: mortal greed and cruelty, under a hidden master no member has seen. (March of Valdren)
+- **Kin.** The Qasiri faction that traces Al-Sahir's succession by blood; rivals of the Preceptors. (Qasirah)
+- **Merchants' Council.** Callowmere's standing council of fifteen merchants, which elects the Chancellor (since 934 AC). (Callowmere)
+- **Mysteries of Hades.** The Aurelian mystery faith of Hades in Valdren, with graded initiations and a war on the undead. (March of Valdren)
+- **Preceptors.** The Qasiri council of scholars that traces Al-Sahir's succession through the wisest; Qasirah's sultans in 1000 AC are of their faction. (Qasirah)
+- **Shepherds.** See *Halls of the Founders*.
+- **Sonora.** Vesthavn's enchanted crown. (Northern Reaches)
+- **Storm Soldiers.** The Aurelian movement that carries the Hollenfelder creed of racial purity and enslavement into 1000 AC. (Aurelion)
+- **Ten Thousand Fists of Khan.** An underground sect in Veyrecourt, sponsored by Torghul, that smuggles in shamans and clerics to break the wizards' rule. (Veyrecourt)
+- **Tribunal.** Corallis's council beside the Fire-King and Fire-Queen, part elected and part appointed (since 980 AC). (Corallis)
+- **Voice of the Founders.** The hidden cabal of wizard-princes whose visions reach the Shepherds through their talismans. (Veyrecourt)
+
 ## Appendix A: The world timeline
 
 The history of the Known World, from the dawn of the sentient races to 1000 AC. This is the referee's version, with nothing hidden; the Player's Guide gives the history as it is commonly known.
@@ -380,7 +406,11 @@ Ys-Morath's final working wakes the Unmade, and the world begins to come apart. 
 
 | Date | Event |
 | --- | --- |
-| 3000 BC | **The Working of the Unending Crown.** Aelrhyn the White, Four Hundred and Twelfth Emperor of Ys-Morath, attempts a working meant to make his dying empire eternal by walling it off from time. Ys-Morath's pact with Cthuga grants fire while the empire endures and every Ysari soul when it ends; Aelrhyn's working is a loophole, sealed by a secret bargain with Ithaqua, so that it never ends. To reach outside time the working opens the gate that is Yog-Sothoth. Cthuga rules it a breach and takes its due at once: fire falls across the north and burns the empire's cities. Ithaqua keeps its bargain exactly: it seals Ys-Morath, its capital Ys, its people and its bound horrors under the northern ice, preserved forever. Aelrhyn still sits enthroned there, wearing the Unending Crown. The working burns the empire's bound dragons as its fire, and a few Ysari survive in Ithaqua's frozen library, not dead but sleeping and dreaming, their souls disputed between the two Unmade. Ithaqua also collects from the southern elves, who owed it for the Ysari arts they had dabbled in, and freezes their homeland into the southern icecap. Aelrhyn's own blade, bound with a fragment of Cthuga's fire, is flung far across the world. |
+| 3000 BC | **The Working of the Unending Crown.** Aelrhyn the White, Four Hundred and Twelfth Emperor of Ys-Morath, tries to make his dying empire eternal by walling it off from time. Ys-Morath's pact with Cthuga grants fire while the empire endures and every Ysari soul when it ends; the working is a loophole, sealed by a secret bargain with Ithaqua, so that it never ends. To reach outside time, it opens the gate that is Yog-Sothoth. |
+| 3000 BC | **Fire.** Cthuga rules the working a breach and takes its due at once: fire falls across the north and burns the empire's cities. The empire's bound dragons burn as the working's fire. |
+| 3000 BC | **Ice.** Ithaqua keeps its bargain exactly: it seals Ys-Morath, its capital Ys, its people and its bound horrors under the northern ice, preserved forever. Aelrhyn still sits enthroned there, wearing the Unending Crown. A few Ysari survive in Ithaqua's frozen library, not dead but sleeping and dreaming, their souls disputed between the two Unmade. |
+| 3000 BC | Ithaqua also collects from the southern elves, who owed it for the Ysari arts they had dabbled in, and freezes their homeland into the southern icecap. |
+| 3000 BC | Aelrhyn's own blade, bound with a fragment of Cthuga's fire, is flung far across the world. |
 | 3000 BC | **The Unmade wake.** Through the open gate the shock runs down into the roots of the world, and the sleeping Unmade rise. Fire falls, the seas rise, the world tips on its axis and the land begins to come apart. |
 | 3000 BC | **The gods are born.** In their terror the surviving peoples cry out to anything that might save them, and something answers. Out of those first prayers the gods are born, each people's gods shaped by its own fears and hopes, its own sky and sea: the gods of the elves and dwarves, of the northern and southern humans, of the Xocani and Tolmani, of the beastmen. |
 | 3000 BC | **The War of the Gods.** Each pantheon fights the Unmade for its own people's corner of the world, and every creation myth remembers that war from where its people stood: the Northmen's gods slaying the frost giant Ymir, the Olympians casting the titans into the pit, the Celtic gods breaking the one-eyed Fomorians, the Eternal Sky driving Erlik Khan below, the akua rising out of Pō, the first night. The gods win. |

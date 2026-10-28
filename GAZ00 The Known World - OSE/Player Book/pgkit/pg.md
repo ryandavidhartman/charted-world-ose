@@ -229,9 +229,9 @@ Seventeen realms make up the Known World and its near neighbors in 1000 AC.
 | **Empire of Caelanthe** | Empress Seraphine the Wise, with the Grand Council | An empire of sorcerers, Aurelion's ancient rival. |
 | **Principalities of Veyrecourt** | The Council of wizard-princes | A proud, decadent realm where only wizards may rule. |
 | **Republic of Callowmere** | The Merchants' Council and Chancellor Benedict Marrow | A merchant republic where every creed keeps a temple. |
-| **Emirates of Qasirah** | A sultan, over the emirates | A desert realm united by Al-Sahir, dreaming of a garden in the sand. |
+| **Emirates of Qasirah** | Sultan Nasir al-Hakim, over the emirates | A desert realm united by Al-Sahir, dreaming of a garden in the sand. |
 | **Torghul Khanate** | Orghai Khan, Khan of Khans | Horse clans newly united under one khan. |
-| **The Northern Reaches** | The kings of Vesthavn and Austrheim; the Sundvik jarls' League | Vesthavn trades, Austrheim raids and Sundvik feuds. |
+| **The Northern Reaches** | King Sigurd Ragnvaldsson of Vesthavn, King Ulfar Ironbrow of Austrheim; the Sundvik jarls' League | Vesthavn trades, Austrheim raids and Sundvik feuds. |
 | **Kingdom of Corallis** | A Fire-King and Fire-Queen, chosen each year by the Trial of the Fire Mountain, with the Tribunal | A free island kingdom of convicts' heirs, sailors and privateers. |
 | **Saltmere Compact** | Ruling guild master Oren Ventrel | An island trading federation of guilds and merchant-princes. |
 | **The Clans of Tavoruk** | Clan chiefs on the Tavoruk Plateau | The Children of Tavoruk, keepers of the plateau. |
