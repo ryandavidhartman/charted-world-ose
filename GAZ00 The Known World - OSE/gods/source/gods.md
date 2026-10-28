@@ -259,11 +259,11 @@ Pele came across the sea fleeing her elder sister Nāmaka, who drowned each fire
 
 **Nature.** The fire that makes islands and unmakes them. She is passionate, proud and jealous, quick to wrath and generous to those who show her respect.
 
-**Appearance.** A tall woman with hair of flowing lava, or an old woman with a white dog who asks travelers for food. Those who share it are spared her anger.
+**Appearance.** In her own form, a tall woman with hair of flowing lava. As an old woman she walks with a white dog and asks travelers for food; those who share it are spared her anger.
 
 **Realm.** The crater of the Fire Mountain.
 
-**Symbol and associations.** A flame above a mountain. Fresh black lava, volcanic glass and the red glow of the crater at night.
+**Associations.** Fresh black lava, volcanic glass and the red glow of the crater at night.
 
 **In the Known World.** The most feared of the akua. Each year since 867 AC the Trial of the Fire Mountain, held on her slopes, has chosen Corallis's Fire-King and Fire-Queen. Her kahuna preside over it, which gives them quiet influence over who rules.
 
@@ -423,13 +423,13 @@ Tengri is the sky itself, endless and all-seeing. He rarely takes a shape. When 
 
 **Ovoo.** A traveler who walks around an ovoo three times clockwise and adds a stone gains +1 on their next saving throw that day.
 
-**Nature.** Not a person so much as the sky itself: vast, remote and impersonal. Tengri grants destiny and the mandate to rule, and does not answer small prayers. Every other god and spirit lives beneath him.
+**Nature.** Vast, remote and impersonal. Tengri grants destiny and the mandate to rule, and does not answer small prayers. Every other god and spirit lives beneath him.
 
-**Appearance.** Tengri has no image. He is the open blue sky over the steppe.
+**Appearance.** No image of Tengri is ever made: he is the open blue sky over the steppe.
 
 **Realm.** The sky, above all the ninety-nine tenggeri.
 
-**Symbol and associations.** A blue silk scarf tied to an ovoo cairn. The color blue, the high sky and the eagle.
+**Associations.** Blue silk scarves tied to ovoo cairns, the color blue, the high sky and the eagle.
 
 **In the Known World.** A khan rules by Tengri's mandate. When Orghai was proclaimed Khan of Khans in 996 AC, the tribes said that Tengri had chosen him, and a khan whose fortunes fail is said to have lost it. The revival of faith in the Eternal Sky in 1701 BC is what turned the Torghul against Ulzhai-Khan.
 
@@ -491,13 +491,13 @@ Erlik Khan was Ülgen's brother, and the first to rebel. He was cast down to rul
 
 **Clerics.** Must be Chaotic. Favored weapon: sword. His few shamans are feared outcasts. They may cast *cause disease* once per day from 3rd level.
 
-**Nature.** The lord of the world beneath the steppe, who weighs every Torghul soul and keeps a tally of every debt it left unpaid. The myths say he spoiled the first creation and was driven below by his brother Ülgen, and he is neither forgiving nor kind. But he is exact. Below the Eternal Sky and the Earth Mother lies his kingdom, and every rider comes to it in the end.
+**Nature.** He weighs every Torghul soul and keeps a tally of every debt it left unpaid. The myths say he also spoiled the first creation. He is neither forgiving nor kind, but he is exact. Below the Eternal Sky and the Earth Mother lies his kingdom, and every rider comes to it in the end.
 
-**Appearance.** A broad, black-bearded khan in dark furs, riding a black ox, carrying a tally-stick in one hand and a noose in the other. Shamans who travel below see him seated in a felt palace beside a river of tears.
+**Appearance.** A broad, black-bearded khan in dark furs, riding a black ox, carrying a tally-stick in one hand and a noose in the other. Shamans who travel below see him seated in his iron palace beside a river of tears.
 
 **Realm.** The lower world beneath the steppe, entered through a hole in the earth or a river that flows backward. Its herds are dark and its grass is gray.
 
-**Symbol and associations.** A notched tally-stick. Black oxen, nooses, ash, felt, and the color black.
+**Associations.** A notched tally-stick, black oxen, nooses, ash, felt and the color black.
 
 **In the Known World.** Erlik Khan is Torghul's seat among the Lords of Death. The Torghul do not worship him; they negotiate with him. When a soul is stolen by one of the eastern tenggeri and a sick man begins to fade, a shaman rides below to bargain for its return, and Erlik Khan names the price.
 
@@ -583,7 +583,7 @@ Geser is a son of the western tenggeri, sent down to earth as a mortal child to 
 
 **Albasty.** AC 5 \[14\], HD 5, Att 2 × claw (1d6) and special, THAC0 15 \[+4\], MV 120' (40'), SV D10 W11 P12 B13 S14, ML 8, AL Chaotic, XP 500. A hag-like demon that preys on women in childbirth and on newborns. It can become invisible at will, and any newborn it touches must save vs. death or sicken and die within a day. It fears iron and Umay's name: a yurt with an iron blade beneath the cradle is safe.
 
-**In the Known World.** The fifty-five benevolent western sky spirits and the forty-four malevolent eastern ones. When an eastern spirit steals a soul, a shaman must ride below to Erlik Khan to bargain for it. The family dead, honored in every ger, and the spirits of mountains, rivers, springs and passes.
+**In the Known World.** The tenggeri are the fifty-five kindly spirits of the western sky and the forty-four cruel spirits of the eastern sky. When an eastern spirit steals a soul, a shaman must ride below to Erlik Khan to bargain for it. Below them are the family dead, honored in every ger, and the spirits of mountains, rivers, springs and passes.
 
 ## The Oasis Cities and the Path of the Lamp (Qasirah)
 
@@ -617,7 +617,7 @@ Bel is the king of the gods and keeper of the order of the heavens. He defeated 
 
 **Realm.** The vault of the heavens, where every star keeps its appointed place.
 
-**Symbol and associations.** An eagle with outspread wings beneath a crescent and a star. The stars, calendars, crowns and the great temple courtyard.
+**Associations.** A crescent and a star above his eagle, calendars, crowns and the great temple courtyard.
 
 **In the Known World.** The first of the Oasis gods. Emirs call on him in war and in judgment, and the faithful believe his stars fought for Al-Sahir's armies in the wars of 825–831 AC. His astrologer-priests set the dates of every festival and every caravan departure.
 
@@ -699,7 +699,7 @@ Yarhibol is a sun god and the guardian of Qasirah's great spring. His priests sp
 
 **Realm.** The gate of the east, from which he rides out each morning, and the spring where he rests at noon.
 
-**Symbol and associations.** A sun disk with rays above flowing water. Dawn, noon, wells, springs and oracles.
+**Associations.** Dawn, noon, wells, springs and oracles.
 
 **In the Known World.** The guardian of Qasirah's great spring. His priests speak his oracles at its mouth, test witnesses by the Truthtelling, and control its water. The toll they charge on that water has made them the richest and least loved priesthood in the city, and the Path of the Lamp's main target.
 
@@ -759,13 +759,13 @@ Manat measures out each life and weighs it at its end. She is the oldest of the 
 
 **Clerics.** Any alignment. Favored weapon: none; priests of Manat use spells only. They may cast *detect lie* at will on anyone who has sworn by her.
 
-**Nature.** The goddess who measures out each life and cuts it at its appointed length. She is patient and impartial, and she cannot be bargained with; the Qasiri say that even the gods' lives are measured by her cord.
+**Nature.** Patient and impartial. She cuts each life at its appointed length and cannot be bargained with; the Qasiri say that even the gods' lives are measured by her cord.
 
 **Appearance.** A veiled woman holding a measuring-rod and a cord, or a black stone in the desert that casts no shadow.
 
 **Realm.** The house of the measured dead beneath the desert, where the Qasiri dead rest in long, cool galleries, each in the place her cord appointed.
 
-**Symbol and associations.** A measuring-rod, or a knotted cord. Sand-glasses, black stones, dusk and the end of a journey.
+**Associations.** A measuring-rod and a knotted cord, sand-glasses, black stones, dusk and the end of a journey.
 
 **In the Known World.** Manat is Qasirah's seat among the Lords of Death. The Qasiri honor her at funerals and in times of plague. She has been owed a famous soul since 900 AC, when Qasirah mourned the death of Al-Sahir. The soul never came, and Manat knows exactly how long it is overdue.
 
@@ -895,13 +895,13 @@ Ra is the king of the gods and the sun itself. By day he sails across the sky in
 
 **Clerics.** Must be Neutral. Favored weapon: mace. Ra's high priest is always the pharaoh. Each dawn and dusk, his clerics greet and mourn the sun with chanted hymns, and they may never let a day pass without seeing the sunrise.
 
-**Nature.** The king of the gods and the sun itself, who sails across the sky by day and through the land beneath by night, fighting the serpent Apep so that the sun may rise again. He is ancient, proud and kingly, and he demands order and reverence.
+**Nature.** Ancient, proud and kingly. He demands order and reverence from gods and mortals alike.
 
-**Appearance.** A falcon-headed man crowned with the disk of the sun, standing in a golden boat.
+**Appearance.** Temple paintings show him standing in his golden sun-boat.
 
 **Realm.** The boat of the sun, sailing the sky by day and the underworld by night.
 
-**Symbol and associations.** The sun disk, or a falcon. Obelisks, gold and the scarab.
+**Associations.** The falcon, obelisks, gold and the scarab.
 
 **In the Known World.** The chief of Nekhara's gods. When Nekhara was taught to forget, Ra starved with the rest of its gods, and only Amaret's prayers keep him alive. In 1000 AC Ra is honored openly only in Amaret, whose pharaohs rule as the Son of Ra. That makes Pharaoh Nebkharu XXIII's hidden service to Set a betrayal of the god whose name he rules by.
 
@@ -927,13 +927,13 @@ Osiris is the lord and protector of the dead and the god of the grain that dies 
 
 **Clerics.** Must be Lawful. Favored weapon: flail. Osiris watches his clerics closely: when one does a great deed for the faith, there is a 5% chance he grants them a *wish*.
 
-**Nature.** The god who died and rose again, lord of the dead and of the grain that returns each year. He judges each soul by weighing its heart against a feather. He is gentle with the just and merciless to the false. He has suffered the loneliest fate of any Lord: his own people have forgotten him.
+**Nature.** He judges each soul by weighing its heart against a feather, gentle with the just and merciless to the false. He has suffered the loneliest fate of any Lord: his own people have forgotten him.
 
-**Appearance.** A green- or black-skinned king, wrapped like a mummy below the chest, wearing a tall white crown and holding the crook and flail.
+**Appearance.** Below the chest he is wrapped like a mummy. Some temples paint his skin black instead of green.
 
 **Realm.** The Field of Reeds, his domain in the Land of the Dead, where Nekhara's dead dwell. Anubis, called Inpu by the Sabuti, guards its gates.
 
-**Symbol and associations.** The crook and flail. Grain, the green of new growth, the scales of judgment, the feather of truth and the djed pillar.
+**Associations.** The crook and flail, grain, the green of new growth, the scales of judgment, the feather of truth and the djed pillar.
 
 **In the Known World.** When Nekhara was taught to forget in 500 BC, its gods starved, and Osiris with them. He lives on, shrunken, only because Amaret and the Sabuti still know his name. His domain holds fifteen centuries of Nekharan dead whom no one living mourns. Maldred, who lies in a Nekharan tomb on Cinderholm, was buried in his rites. Wherever a Nekharan tomb is opened, Osiris's servants take notice.
 
@@ -999,11 +999,11 @@ Thoth was the teacher of the gods and knows everything that can be known, magic 
 
 **Nature.** The scribe of the gods, inventor of writing and keeper of every record. He is impartial and patient, and he values knowledge for its own sake. At the judgment of the dead, he writes down what is found.
 
-**Appearance.** An ibis-headed man with a scribe's palette and reed pen, or a great baboon.
+**Appearance.** He also appears as a great baboon.
 
 **Realm.** A library in the heavens that holds every word ever written.
 
-**Symbol and associations.** An ibis, or a reed pen and palette. Baboons, the moon, scrolls and hieroglyphs.
+**Associations.** The reed pen and palette, baboons, the moon, scrolls and hieroglyphs.
 
 **In the Known World.** Amaret's namesake and chief patron. His temple libraries keep Amaret's memory of Nekhara, and scholars across the Known World would give a great deal to read them.
 
@@ -1033,11 +1033,11 @@ When a mortal creates a very useful device, there is a 5% chance Ptah rewards th
 
 **Nature.** The creator who shaped the world by thought and word, and the patron of craftsmen and builders. As Opener of the Ways, he opens new roads, new lands and new beginnings to those who follow him.
 
-**Appearance.** A green-skinned man wrapped like a mummy, in a close-fitting cap, holding a staff that joins the symbols of life, stability and power.
+**Appearance.** Amaret's temples show him as a green-skinned man wrapped like a mummy, in a close-fitting cap, holding a staff that joins the symbols of life, stability and power.
 
 **Realm.** A great workshop in the heavens, where the first forms of all things are kept.
 
-**Symbol and associations.** His staff, or a builder's square. Bulls, stone, and the tools of every craft.
+**Associations.** His staff, the builder's square, stone and the tools of every craft.
 
 **In the Known World.** Ptah sent his agent Maldred to the Sea of Ashmaw in 1100 BC. The forgetting of 500 BC erased Ptah's name with Nekhara's, and Saltmere's Maldredists now receive his spells without knowing which god grants them; their prayers are much of what keeps him alive. Amaret still honors him by name.
 
@@ -1305,13 +1305,13 @@ Moradin forged the first dwarves from iron and mithril in the fire at the heart 
 
 **Other dwarven gods.** *Deities & Demigods* names three more dwarven gods without stats: **Clanggedin**, **Dumathoin** and **Abbathor**. They are given stats here for the first time.
 
-**Nature.** The father and maker of the dwarves, who forged their souls and still keeps them. He is stern, steadfast and just, values craft, loyalty and endurance, and despises waste, sloth and sorcery that corrupts.
+**Nature.** He still keeps the souls he forged. He is stern, steadfast and just, values craft, loyalty and endurance, and despises waste, sloth and sorcery that corrupts.
 
 **Appearance.** A broad, ancient dwarf with a beard of white fire, carrying a great hammer and working an anvil that rings like thunder.
 
 **Realm.** His forge in the fires at the center of the world.
 
-**Symbol and associations.** A hammer and anvil. Fire, iron, stone and the dwarven rune for "made well."
+**Associations.** Fire, iron, stone and the dwarven rune for "made well."
 
 **In the Known World.** In 1800 BC Moradin remade the ancient dwarves at his forge, turning them into the modern, craft-minded race, forged to resist sorcery and corruption so that they could never fall as Ys-Morath did. The dwarves remember the Battle of Stonegate Pass (492 BC), year 0 of their calendar, as his victory over Gruumsh's people. In Saltmere, the Anvil Creed of dwarves and some humans honors his twelve Watchers over craftsmen.
 
@@ -1393,13 +1393,13 @@ Corellon is the ideal of the elves: a master of every art and craft, of music an
 
 **Other elven gods.** The book names **Rillifane Rallathil** (below), **Labelas Enoreth**, god of long life, and **Hanali Celanil**, goddess of romantic love.
 
-**Nature.** The creator and protector of the elves, embodying the highest ideals of elvenkind: art, music, magic, beauty and the defense of the world against the Unmade. Corellon is male or female, both or neither, as it pleases.
+**Nature.** The creator and protector of the elves, embodying the highest ideals of elvenkind: art, music, magic, beauty and the defense of the world against the Unmade.
 
 **Appearance.** A slender, ageless elf of shifting form, bearing a bow whose arrows never miss and a crescent-moon emblem.
 
 **Realm.** A forest realm beyond the world, where the souls of the elves go.
 
-**Symbol and associations.** A blue quarter-moon. Starlight, the bow, music and the high magic of the elves.
+**Associations.** Starlight, the bow, music and the high magic of the elves.
 
 **In the Known World.** Elven lore says the elves sprang from the blood Corellon shed driving the Spider Queen, Lolth, from the sunlit world. The elves of Sylvaine believe that Thalorien and Sorrindel passed beyond the world to Corellon's side; whether their prayers truly raised them, even their priests cannot say. The shadow elves turned from Lolth to a god of their own, Aelvorn, and Corellon has never reached them in the dark.
 
@@ -1425,13 +1425,13 @@ Rillifane's clerics describe him as a vast, ghostly oak whose roots touch the ro
 
 **Clerics.** Clerics of Rillifane rise no higher than 7th level. Many neutral wood elves honor Skerrit the Forester alongside him, and the two faiths work together without friction.
 
-**Nature.** The god of the living forest, whose roots are said to mingle with those of every plant in the world. He is patient and protective, and the enemy of those who hunt for sport or kill the forest for gain.
+**Nature.** The god of the living forest, patient and protective, who keeps every creature in its place in nature.
 
-**Appearance.** A towering oak in the shape of an elf, or a tall elf with bark-brown skin and leaves in his hair.
+**Appearance.** In elf form, leaves grow in his hair.
 
 **Realm.** The great forest beyond the world, whose roots reach every wood on it.
 
-**Symbol and associations.** An oak. Acorns, deer, leaves and the green of spring.
+**Associations.** Acorns, deer, leaves and the green of spring.
 
 **In the Known World.** Rillifane blessed the first Tree of Life, which Thalorien planted in 1800 BC, and every clan's Tree of Life since is under his care. With Corellon he is the greatest god of Sylvaine. Saltmere's wood elves honor him through the Sylwenna.
 
@@ -1461,7 +1461,7 @@ Sashelas always knows where food or enemies can be found beneath the waves. Twen
 
 **Realm.** A palace of coral and pearl in the depths of the sea.
 
-**Symbol and associations.** A dolphin. Pearls, coral, the tides and the sea winds.
+**Associations.** Pearls, coral, the tides and the sea winds.
 
 **In the Known World.** The god behind Saltmere's Merellis, the Ocean Path of the water elves. The Merellis honor Nerissa Wavecrest, who taught her people seafaring and led them to the islands, as his servant who passed beyond the world. His sea spells are the root of the merchant-princes' sea magic.
 
@@ -1505,11 +1505,9 @@ Garl appears as a handsome, golden-skinned gnome whose eyes are always-changing 
 
 **Nature.** The protector of the gnomes and the god of their humor and their craft. He loves a joke, a gem and a well-made device, and his mischievous exploits fill a whole cycle of gnomish tales. Behind the jokes, he is a fierce guardian of his people.
 
-**Appearance.** A handsome, golden-skinned gnome whose eyes are gemstones of ever-changing color.
-
 **Realm.** Glittering caverns beyond the world, full of gems and laughter.
 
-**Symbol and associations.** A gold nugget. Gems, clever traps, practical jokes and fine metalwork.
+**Associations.** Gems, clever traps, practical jokes and fine metalwork.
 
 **In the Known World.** The patron of Valdren's Highforge gnomes. He was also the god of the Northern Reaches gnomes whom the kobolds wiped out in 490 BC, and gnomish tales say he still mourns them.
 
@@ -1535,13 +1533,13 @@ Yondalla has two aspects. As the **Provider**, she makes barren things fertile, 
 
 **Clerics.** Halfling clerics of Yondalla rise no higher than 5th level.
 
-**Nature.** The mother of the halflings, with two faces. As the Provider she is goddess of fertility, growing things, birth and youth; as the Protector she guards her people against all who would harm them.
+**Nature.** The mother of the halflings, warm as the Provider and fierce as the Protector.
 
 **Appearance.** A strong, motherly halfling woman in green and gold, holding a shield and a horn of plenty.
 
 **Realm.** Green hills and gardens beyond the world, where halfling souls go.
 
-**Symbol and associations.** A shield bearing a horn of plenty. Gardens, hearths, harvests and the home.
+**Associations.** A horn of plenty on her shield, gardens, hearths, harvests and the home.
 
 **In the Known World.** The chief goddess of the Hollowfolk of the Five Hollows, and of the halfling settlers of Corallis and of Saltmere's Open Isle. Hin tradition credits the Protector with every Rising that freed the Hollows, and the Provider with every good harvest since. Halfling souls go to her rather than to the Lords of Death.
 
@@ -1553,9 +1551,9 @@ Yondalla has two aspects. As the **Provider**, she makes barren things fertile, 
 
 ### Humanoid gods
 
-These gods rule the outcasts and monsters of the Shattered Reach. They hate each other almost as much as they hate the demihumans, and the endless spirit war between Gruumsh's orcs and Maglubiyet's goblins is a mirror of the tribal raids in the badlands. Humanoid shamans gain hit points and fighting ability as they rise in level, as the book describes; OSE referees can simply use the shaman's HD and add 1 HD per 2 shaman levels.
+These gods rule the outcasts and monsters of the Shattered Reach. They hate each other almost as much as they hate the demihumans, and the endless spirit war between Gruumsh's orcs and Maglubiyet's goblins is a mirror of the tribal raids in the badlands.
 
-Humanoid shamans use the Shaman class (see the DM's Book, *Humanoid shamans*) or the cleric class. Their gods answer them; the Unmade sometimes answer instead, when a shaman reaches too deep.
+Humanoid shamans use the Shaman class (see the DM's Book, *Humanoid shamans*) or the cleric class. They gain hit points and fighting ability as they rise in level, as *Deities & Demigods* describes; in OSE, use the creature's own HD and add 1 HD per 2 shaman levels. Their gods answer them; the Unmade sometimes answer instead, when a shaman reaches too deep.
 
 ### Gruumsh
 
@@ -1855,11 +1853,11 @@ His +3 bow fires ten +3 arrows per round. He wears +5 mail and a +5 helm. His **
 
 **Nature.** The chief of the Norse gods, who seeks wisdom at any price; he gave an eye for it, and he would give more. He knows the world's end is coming, and he gathers the bravest of the slain for that last battle. He is wise, cunning and cold, and he keeps his own counsel even from the gods.
 
-**Appearance.** A tall, grey-bearded man with one eye, a wide-brimmed hat and a blue cloak, leaning on a spear. Two ravens ride his shoulders and two wolves walk at his heels. He comes to the world as a one-eyed wanderer who asks questions at the door.
+**Appearance.** A tall, gray-bearded man with one eye, a wide-brimmed hat and a blue cloak, leaning on a spear. Two ravens ride his shoulders and two wolves walk at his heels.
 
 **Realm.** Asgard, home of the gods. In his hall, Valhalla, the warriors chosen by his Valkyries feast and fight until the end of the world.
 
-**Symbol and associations.** A spear, or two ravens. Wolves, runes and the gallows.
+**Associations.** He is also shown as a spear or two ravens. Wolves, runes and the gallows.
 
 **In the Known World.** The chief god of all three Northern kingdoms. The skalds sing of Ragnarok as a war still to come, and Odin's whole purpose is to be ready for it. Those who fall in battle may be chosen for Valhalla; the rest go to Hel, and the two have never agreed where the line falls. Rune-carvers say Odin won the runes for mortals, and every rune-stone in the Reaches is cut in his name.
 
@@ -1907,11 +1905,11 @@ Thor is a huge red-bearded warrior in black and yellow, who rides the sky in a c
 
 **Nature.** The strongest of the gods and the friend of ordinary people. He is blunt, generous and quick to anger, loves a feast and a fight, and stands between farmers and the giants who would destroy them.
 
-**Appearance.** A huge, red-bearded man in iron gloves, carrying the hammer Mjolnir, riding a chariot drawn by two goats. Thunder is the sound of its wheels.
+**Appearance.** He wears iron gloves and carries the hammer Mjolnir. Thunder is the sound of his chariot's wheels.
 
 **Realm.** Bilskirnir, his vast hall in Asgard.
 
-**Symbol and associations.** A hammer. Goats, iron, lightning and the hearth of a farmhouse.
+**Associations.** Goats, iron, lightning and the hearth of a farmhouse.
 
 **In the Known World.** The common folk's favorite god across the Reaches, and above all in Sundvik, whose farmsteads live in fear of the giant clans. A hammer amulet hangs at nearly every Sundvik throat, and every one of them is a prayer against giants. Austrheim's raiders carry them too.
 
@@ -2223,11 +2221,11 @@ Hel rules the dead who did not die in battle from her dismal palace in Niflheim.
 
 **Nature.** The stern queen of those who die of sickness, age and misfortune, the dead who do not fall in battle. She is grim and unforgiving, but not a fiend: she keeps what is hers and gives back nothing. She knows that one day, at Ragnarok, the dead will march.
 
-**Appearance.** A tall woman whose body is half living flesh and half dead, a beautiful face beside a corpse's. She dresses in gray and rides a pale horse.
+**Appearance.** She dresses in gray.
 
 **Realm.** Helheim, her domain in the Land of the Dead: a cold, misty hall beyond a bridge and a gate, where the Northmen's dead dwell.
 
-**Symbol and associations.** Her half-and-half face. Mist, frost, the bridge of the dead, gray, black dogs and ravens at the gate.
+**Associations.** Mist, frost, the bridge of the dead, gray, black dogs and ravens at the gate.
 
 **In the Known World.** Hel is the Northern Reaches' seat among the Lords of Death. The Northmen fear her, but they respect her; every death in bed is hers, and every Northman knows it. Ragnarok, which the skalds sing of as a war still to come, is the Northmen's memory of Ys-Morath's fall and the War of the Gods. Hel's long patience is a promise, and a threat: she expects to see the world end a second time. Warriors' souls are claimed by Odin's halls, a quarrel that has never been settled.
 
@@ -2337,7 +2335,7 @@ Sleipnir is gray, with the lower part of each of his eight legs white. He can pu
 
 AC 4 \[15\], HD 16 (75 hp each), Att 1 × bite (2d10), THAC0 8 \[+11\], MV 240' (80'), SV D4 W5 P6 B5 S8, ML 12, AL Neutral, XP —
 
-Odin's wolves are giant black wolves with greying muzzles. They travel the planes for Odin and tell him what is happening. Odin uses them to punish humans who aid giants against the gods.
+Odin's wolves are giant black wolves with graying muzzles. They travel the planes for Odin and tell him what is happening. Odin uses them to punish humans who aid giants against the gods.
 
 **Powers.** Freke and Gere can teleport between planes at will, find any hidden object, and sense anything magical. Spell immunity 50%.
 
@@ -2423,11 +2421,11 @@ Fossergrim are enchanted beings that live in waterfalls and look like normal men
 
 ## The Greek Gods (Aurelion, Saltmere, the Valdrenese nobility)
 
-The gods of Olympus are the state faith of the Empire of Aurelion. Their great temples stand beside the canal in the imperial capital, and the emperor rules with their blessing. The Saltmere Compact, closely allied to Aurelion, share the faith and favor Poseidon and Hermes above the rest. In Valdren, the Greek gods are the official faith of the realm, kept by the Aurelian nobility who came with Duke Aurek, while the native people keep the Celtic gods and the old ways.
+The gods of Olympus are the state faith of the Empire of Aurelion. Their great temples stand beside the canal in the imperial capital, and the emperor rules with their blessing. The Saltmere Compact, closely allied to Aurelion, shares the faith and favors Poseidon and Hermes above the rest. In Valdren, the Greek gods are the official faith of the realm, kept by the Aurelian nobility who came with Duke Aurek, while the native people keep the Celtic gods and the old ways.
 
 Many of the Greek gods are children of the **titans**, elder beings who ruled before mortals existed and needed no worship: the Unmade, as the Aurelians remember them. Their children gained their power from mortal worship and used it to overthrow the titans. Because they depend on mortals, the Greek gods share mortal faults: they are jealous, envious, petty, and quick to fly into a rage.
 
-The Titans, heroes such as Heracles and Odysseus, and creatures such as Cerberus and the Furies belong to Aurelian myth and adventure, not to the temples. Hades sits among *The Lords of Death*.
+The titans, heroes such as Heracles and Odysseus, and creatures such as Cerberus and the Furies belong to Aurelian myth and adventure, not to the temples. Hades sits among *The Lords of Death*.
 
 ### The faith in play
 
@@ -2461,11 +2459,11 @@ Zeus is the son of the titans Kronos and Rhea. He led the gods in their overthro
 
 **Nature.** King of the gods and lord of the sky, who keeps order among gods and mortals by strength and judgment rather than kindness. He upholds oaths, hospitality and the right of the strong to rule, and his justice is swift and often harsh. He is proud and passionate, and his favor is never safe to count on.
 
-**Appearance.** A powerfully built, bearded man in his prime, crowned and holding a thunderbolt, with an eagle at his side. In the world he comes as a storm over the mountains, as an eagle, or as a stately stranger asking for a night's shelter.
+**Appearance.** He is shown crowned and holding a thunderbolt, with an eagle at his side. In the world he comes as a storm over the mountains, as an eagle, or as a stately stranger asking for a night's shelter.
 
 **Realm.** Olympus, the palace of the gods on a mountain beyond the clouds.
 
-**Symbol and associations.** A thunderbolt, or an eagle with spread wings. Bulls, the scepter and the color purple.
+**Associations.** The eagle, bulls, the scepter and the color purple.
 
 **In the Known World.** The Thessarans honored Zeus as king of the gods, and the Aurelians took him up with the rest of Thessara's gods. Every emperor since Andrion I, crowned in 0 AC, has claimed his favor, and the imperial eagle is his bird. Aurelians hold that the empire's rule over its provinces is his gift.
 
@@ -2529,11 +2527,11 @@ Hades rules the realm of the dead that bears his name. In a good mood, speaking 
 
 **Nature.** The stern and just warden of the dead, who sees every soul to its proper place. He is cold, possessive and unbending: a soul that belongs to him will come to him, sooner or later. He hates disorder among the dead above all things, which makes him the undead's oldest enemy.
 
-**Appearance.** A tall, pale, bearded king in dark robes, crowned and carrying a two-pronged staff. He is seldom seen, and when he is, he often wears a helm that makes him invisible.
+**Appearance.** When he holds court, a bearded king in dark robes, crowned and carrying a two-pronged staff. He is seldom seen, and he often wears a helm that makes him invisible.
 
 **Realm.** His domain in the Land of the Dead, a gray kingdom beyond a dark river, where the Aurelian dead go, and the Thessarans before them.
 
-**Symbol and associations.** A black ram, or a two-pronged staff. Cypress, narcissus, keys, coins for the ferryman, gems and metals from deep in the earth.
+**Associations.** The two-pronged staff, cypress, narcissus, keys, coins for the ferryman, gems and metals from deep in the earth.
 
 **In the Known World.** Hades is Aurelion's seat among the Lords of Death and the god of the Mysteries of Hades, the Church of Valdren. The Mysteries honor him as the warden of the dead's order and hunt the undead in his name; the Order of the Griffon is their sword. Their highest degree teaches the truth few Aurelians suspect: that Hades shares the dead with the other Lords, and that the Tuath's souls go to Arawn. In vampire-haunted Valdren, his faith has a crusade on its doorstep.
 
@@ -2561,11 +2559,11 @@ Athena appears as a beautiful woman in a war helm with a spear and shield, often
 
 **Nature.** The goddess of wisdom and of war fought with skill and discipline rather than rage. She values reason, strategy, craft and just law, and she despises Ares's mindless slaughter.
 
-**Appearance.** A grey-eyed woman in a crested helm, with spear and shield and an owl on her shoulder. She sends owls as her messengers, and is said to come to her favorites in the guise of an old teacher.
+**Appearance.** Her eyes are gray. She sends owls as her messengers, and is said to come to her favorites in the guise of an old teacher.
 
 **Realm.** Olympus, where her hall is both a library and an armory.
 
-**Symbol and associations.** An owl, or an olive branch. Olive trees, the shield and the color grey.
+**Associations.** The olive branch, olive trees, the shield and the color gray.
 
 **In the Known World.** The patron of Aurelion's law, learning and legions. Aurelians credit her with the discipline that won their freedom from Caelanthe in the revolt of 2 BC. The empire's law courts and schools stand under her protection, and its jurists swear by her name.
 
@@ -3083,7 +3081,7 @@ The native people call themselves the **Tuath**, "the People"; *Tuathians* is th
 
 The Celtic gods all take human form. Each has its own sphere of influence, and when mortals meddle seriously with a god's sphere, that god takes an interest, often by force. They are tolerant of what their priests do, as long as it serves the faith. Harming nature is the surest way to earn their anger.
 
-Aurelian officials call the Old Faith the Church of Tuathia. Its druids tend the sacred groves and keep *The Song of the Hound*. The **Birth-Mothers**, who watch over the fates of the newborn, are honored at every birth with bread, salt and honey. Arawn, Lord of the Dead, sits among *The Lords of Death*.
+Aurelian officials call the Old Faith the Church of Tuathia. The **Birth-Mothers**, who watch over the fates of the newborn, are honored at every birth with bread, salt and honey. Arawn, Lord of the Dead, also sits among *The Lords of Death*.
 
 ### The druids
 
@@ -3119,7 +3117,7 @@ Dagda leads a very loose pantheon. He likes to walk the earth as a shabbily dres
 
 **Realm.** A hall in the crown of the world-oak, above the clouds, where his cauldron feeds every guest who comes. Arawn's realm lies among its roots.
 
-**Symbol and associations.** A club, or a cauldron. Oaks, bronze, the harp that orders the seasons, and the flint arrowheads farmers turn up in their fields, which the Tuath call thunder-stones.
+**Associations.** His club, oaks, bronze, the harp that orders the seasons, and the flint arrowheads farmers turn up in their fields, which the Tuath call thunder-stones.
 
 **In the Known World.** *The Song of the Hound* says Dagda's cauldron fed the Tuath through the gnoll war of 1000 BC. The Cult of the Hound looks to him as well as to Cú Chulainn: they are wrong that the Hound lives again in Duke Aurek, but Dagda's warlike side favors those who would win back the Golden Age by the sword. His battle with Arawn, the storm above against the dark below, is a great myth of the Tuath, and every thunderstorm is a round of it.
 
@@ -3175,7 +3173,7 @@ AC −4 \[23\], HD 30 (325 hp), Att 2 × club (2d10 +11), THAC0 2 \[+17\], MV 15
 
 **Casts as:** cleric 20, druid 14; magic-user spells of up to 3rd level as a 20th-level caster; fights as ranger 17; bard 15. **Spheres:** death, the dead, the underworld. **Symbol:** a black star on a gray background. **Worshippers:** all who worship death. **Spell immunity:** 75%.
 
-Arawn looks like an ordinary man and lives on an island in the sea that only the dead can find. If someone restores to life a person he wants, there is a chance he comes to claim them: 2% per level of the dead person, if they worshipped the Celtic gods. He will either fight for them or, 25% of the time, offer a substitute from the endless ranks of the dead.
+Arawn looks like an ordinary man and lives in Annwn, beneath the roots of the world-oak, which only the dead can find. If someone restores to life a person he wants, there is a chance he comes to claim them: 2% per level of the dead person, if they worshipped the Celtic gods. He will either fight for them or, 25% of the time, offer a substitute from the endless ranks of the dead.
 
 **Powers.** Each round, Arawn can flash two *death spells* from his eyes at separate targets. He is immune to all spells that cause direct damage. He fights with a +3 club. Anyone who touches him with a magic weapon dies (save vs. death).
 
@@ -3187,7 +3185,7 @@ Arawn looks like an ordinary man and lives on an island in the sea that only the
 
 **Realm.** Annwn, the green meadows beneath the roots of the world-oak, where the dead of the Tuath graze their herds beside slow water.
 
-**Symbol and associations.** A white hound with red ears. Cattle, horns, willow and water, buried gold, songs and riddles, and the crossroads.
+**Associations.** He is also shown as a white hound with red ears. Cattle, horns, willow and water, buried gold, songs and riddles, and the crossroads.
 
 **In the Known World.** Arawn's endless battle with Dagda, the dark below against the storm above, is a great myth of the Tuath, and every thunderstorm is a round of it. He is the patron of the village wise-women and charm-makers whose folk magic the Old Faith welcomes. The Mysteries of Hades teach their highest initiates that the Tuath's souls go to him, not to Hades.
 
@@ -3271,7 +3269,7 @@ Brigit is a tall woman with flame-colored hair who wears +5 armor made of tongue
 
 **Realm.** The deep earth beneath the world-oak, where her flame burns in a spring that never freezes.
 
-**Symbol and associations.** A woven cross of rushes, or a flame above water. Flax, wool, sheep, wells and springs.
+**Associations.** A woven cross of rushes, a flame above water, flax, wool, sheep, wells and springs.
 
 **In the Known World.** *The Song of the Hound* tells that Brigit taught Scáthach the healer's arts, and that with Manannan she hid Dún Scáith in mist so that Scáthach and the Master of the Hunt could rest there. The Tuath's fortune-telling, from tea-leaves to the cards, is her gift; the Old Faith welcomes it, and the Mysteries of Hades distrust it.
 
@@ -3337,7 +3335,7 @@ Goibhnie is a hugely built man who makes weapons and amulets of great power for 
 
 **Realm.** A great smithy in the sky. Its sparks are the stars.
 
-**Symbol and associations.** Hammer and tongs, or a horseshoe. Anvils, bronze and iron, and the hearthstone.
+**Associations.** Hammer and tongs, the horseshoe, anvils, bronze and iron, and the hearthstone.
 
 **In the Known World.** *The Song of the Hound* tells that Goibhnie forged Cú Chulainn's arms and taught the Tuath to work bronze. In every village of the Tuath the forge is half a shrine. Families keep their hearth-flame alive through the winter and carry embers from it to light the fire in a new house.
 
@@ -3729,7 +3727,7 @@ Quetzalcoatl is also called Kukulcan, and in his aspect as god of the wind, Ehec
 
 **Realm.** The bright sky above the jungle, where the morning star rises.
 
-**Symbol and associations.** A feathered serpent. The morning star, quetzal feathers, the wind and the written calendar.
+**Associations.** The morning star, quetzal feathers, the wind and the written calendar.
 
 **In the Known World.** The chief god of the Tolmani and of Tavotzin's resistance against the corrupted Xocani priesthood. The Law-Giver granted Tavoruk his long life, and his power raised the Tavoruk Plateau around 800 BC. The Tavoruk clans' oldest traditions still honor him.
 
@@ -3755,13 +3753,13 @@ Tezcatlipoca is the sun that ripens the crops but also brings drought and famine
 
 **Clerics.** Must be Chaotic. Favored weapon: club.
 
-**Nature.** The god of the night sky and of betrayal, who always plots the overthrow of Quetzalcoatl. He spreads disorder and war, but he is also the source of wealth, and he rewards the ambitious lavishly until they are no longer useful. He delights in wearing other faces.
+**Nature.** He rewards the ambitious lavishly until they are no longer useful, and he delights in wearing other faces.
 
-**Appearance.** Rarely seen. When he takes form it is as a giant jaguar, or as a man with a smoking obsidian mirror in place of one foot. More often he comes as someone else entirely.
+**Appearance.** In his own form he is a man with a smoking obsidian mirror in place of one foot.
 
 **Realm.** The night sky, and the smoke that rises from his mirror.
 
-**Symbol and associations.** A jaguar, or an obsidian mirror. Night, smoke, obsidian blades and sacrifice.
+**Associations.** The obsidian mirror, night, smoke, obsidian blades and sacrifice.
 
 **In the Known World.** Around 1500 BC the elf Itzaran sold himself to Tezcatlipoca and became his undying high priest, and together they turned the Xocani priesthood against Quetzalcoatl and drove out the ruler Tavotzin. His priests destroyed Tavotzin's refuge of Mictlan (1420 BC), spoke to the Horse Clan's priests in the face of their hero Qagwaaz (1259 BC), and turned Kesh Tigerstripes's Tiger Clan, who still wear his jaguar (c. 795 BC). The obsidian dagger of his temple at Gorzhul ended the humanoids' Quest for a Blue Knife (1190 BC).
 
@@ -3809,7 +3807,7 @@ Mictlantecuhtli usually appears as a lich. He can be summoned only after at leas
 
 **Realm.** Mictlan, the southern Land of the Dead, reached by a journey through nine perilous levels: mountains that crash together, winds of knives, a dark river crossed on the back of a dog. At the bottom, in a windowless house, he waits.
 
-**Symbol and associations.** A skull with owl feathers. Owls, dogs, bones, the north, darkness and copal smoke.
+**Associations.** A skull with owl feathers, owls, bones, the north, darkness and copal smoke.
 
 **In the Known World.** Mictlantecuhtli is the Xocani and Tolmani seat among the Lords of Death. Tavotzin's hidden refuge, founded after he lost his throne (c. 1468 BC), took its name from his realm, and Tezcatlipoca's priests destroyed it in 1420 BC.
 
@@ -4031,7 +4029,7 @@ Donblas is so beautiful that beings of less than 12th level fall down and worshi
 
 **Realm.** The realm of Law, a city of perfect order beyond the stars.
 
-**Symbol and associations.** A single amber arrow pointing upward. Scales, the sword and the color white.
+**Associations.** Scales, the sword and the color white.
 
 **In the Known World.** Caelanthe's highest god. Caelanthe has seen itself as Law's answer to Ys-Morath since its founding under Corathen around 1000 BC, and its conquest of Veyrecourt in 788 AC was fought in his name as a war on Ys-Morath's heresy. In 1000 AC Empress Seraphine the Wise's courts judge in his name.
 
@@ -4091,7 +4089,7 @@ Kakatal is a lord of the fire elementals. He has no human worshippers, but all c
 
 **Realm.** The elemental realm of fire, where Cthuga is sealed and against which Kakatal keeps guard.
 
-**Symbol and associations.** A flame, or a red-hot coal. Forges, volcanoes and smoke.
+**Associations.** Red-hot coals, forges, volcanoes and smoke.
 
 **In the Known World.** In Caelanthine eyes, the corrupt path. Caelanthines believe that fire-magic opens a door to Cthuga, the Unmade whose fire Ys-Morath and Veyrecourt's Morathine took up, and they are not entirely wrong. His worship is heresy in Caelanthe, and Caelanthe's loathing of fire-magic, and the old feud of the Followers of the Air against the Followers of the Fire, both turn on him.
 
@@ -4121,7 +4119,7 @@ Misha is a lord of the air elementals, with power over many beings of the elemen
 
 **Realm.** The elemental realm of air.
 
-**Symbol and associations.** A spiral of wind, or a feather. Clouds, birds and high places.
+**Associations.** The feather, clouds, birds and high places.
 
 **In the Known World.** The patron of Caelanthine sorcery above all others, and of the old Followers of the Air, whose feud with the Followers of the Fire runs through Caelanthine history. Caelanthine wizards invoke him at an apprentice's first casting, and Caelanthe's flying ships are said to sail under his blessing.
 
@@ -5023,8 +5021,6 @@ Yog-Sothoth lies outside time and space and touches every point of both. Seen fr
 
 **Clerics.** Yog-Sothoth has no priests, only magic-users, who must be Chaotic. Such a magic-user may cast *dimension door* once per day without memorizing it.
 
-**In the Known World.** The most reckless princes seek the Unmade's gate itself (see *The Unmade*).
-
 **In the Known World.** It lies outside time and space. Aelrhyn's working opened its gate in 3000 BC to wall Ys-Morath off from time, and that is what woke the Unmade. The gods shut the gate again, but every sorcerer who opens a way between worlds borrows from it, and Veyrecourt's most reckless princes seek it out on purpose.
 
 ### Azathoth
@@ -5043,7 +5039,7 @@ Azathoth is a blind, mindless, shapeless mass the size of a star, floating at th
 
 **Clerics.** Azathoth's priests are all mad. No one knows how it grants their spells, or whether it is aware of them at all.
 
-**In the Known World.** Azathoth the mindless center of all things, never rose at all; it does not know the world exists.
+**In the Known World.** Azathoth, the mindless center of all things, never stirred when the others woke; it does not know the world exists.
 
 ### Nyarlathotep
 
@@ -5182,7 +5178,7 @@ Every god, demigod, and titan in this book, by region. Tiers are G (greater god)
 
 | God | Tier | Alignment | Spheres |
 | --- | --- | --- | --- |
-| Death | G | Neutral | Death, the dying |
+| Death (the Collector) | G | Neutral | Death, the dying |
 | Kos | G | Neutral | Doom, battle, courage |
 | The Red God | L | Neutral | War, the East |
 | The Gods of Trouble | L | Chaotic | Trouble, failure |
@@ -5404,6 +5400,15 @@ The Unmade are not gods and no land honors them, but they use the god tiers.
 | Shub-Niggurath | L | Chaotic | Spawning, monsters |
 | Nyarlathotep | L | Chaotic | Deceit, temptation, ruin |
 | Ithaqua | D | Chaotic | The north wind, snow, the hunt |
+
+### Powers without statistics in this book
+
+These powers are described in full but take their statistics from elsewhere. The Founders of Veyre are wizards, not gods, and are not listed.
+
+- **The Judge of the Dead** · Lawful · the dead of Kesaria, judgment. Statistics: *Deities & Demigods*, Indian mythos.
+- **The Collector** · Neutral · the appointed hour of death. Statistics: as Death (Callowmere).
+- **Tiamat** · Chaotic · evil dragons, hoards. Statistics: *B/X Book of Monsters*, Appendix A.
+- **Bahamut** · Lawful · good dragons, justice. Statistics: *B/X Book of Monsters*, Appendix A.
 
 ### Not converted
 

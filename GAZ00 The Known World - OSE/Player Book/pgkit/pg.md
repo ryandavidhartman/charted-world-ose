@@ -850,7 +850,7 @@ The Torghul call their shamans **böö** if men and **udgan** if women. They ser
 
 - **Drum:** hung with a felt or silver sky-disc.
 - **Your patron spirit.** At 1st level, choose one of the fifty-five kindly spirits of the western sky as your patron. Once per day, you may read the omens (a burned sheep's shoulder-blade, smoke, the flight of birds) and ask it one question about the day ahead. Your DM answers *yes*, *no* or *unclear*.
-- **Spirit journey:** up the nine heavens to Ülgen, or down to the felt palace of Erlik Khan, who judges the dead and keeps their souls. Bargain hard.
+- **Spirit journey:** up the nine heavens to Ülgen, or down to the iron palace of Erlik Khan, who judges the dead and keeps their souls. Bargain hard.
 - **Spells.** The steppe has few trees. Use the druid's list, but replace *warp wood* (2nd) with *bless*, *tree shape* (3rd) with *remove curse*, *speak with plants* (4th) with *protection from evil 10′ radius*, and *pass plant* (5th) with *commune*.
 
 ### The clan shaman

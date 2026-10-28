@@ -125,20 +125,32 @@ The items the review deferred are now item 5 below.
   the Gods book; every date matches unified-timeline.md; British "sabre"
   → "saber". The DM's Book had its own canon check in item 2.
 
-## 4. Smooth the god entries moved from the DM's Book (opened 2026-10-27)
+## 4. Smooth the god entries moved from the DM's Book (done 2026-10-27)
 
 The DM's Book's god write-ups (~16,000 words) were moved into *Gods of the
-Known World*: each god's campaign write-up now follows its stats and cleric
-notes, and the Lords of Death and the Dragon Powers have their own
-chapters. The DM's Book went from 48 to 28 pages, the Gods book from 107 to
-122. The move was mechanical, so a prose pass is still needed:
-- Some entries now describe the god twice: once in the *Deities &
-  Demigods*-derived paragraph, once in **Nature**/**Appearance**. Trim the
-  overlap, and make sure the two never contradict.
-- A few region notes went into chapter intros by hand (Celtic, Greek,
-  humanoids, Callowmere, Veyrecourt). Check they read naturally there.
-- The Quick Reference doesn't list the Founders, the Judge of the Dead,
-  the Collector, Tiamat or Bahamut (none has a stat block in this book).
+Known World* mechanically, so 37 entries had a *Deities & Demigods*-derived
+description followed by the campaign's **Nature**/**Appearance**/**Symbol and
+associations**. Done:
+- **Doubled text trimmed** in all 37: sentences in Nature and Appearance that
+  repeated the description were cut (Ra's Nature had been near-verbatim; Garl's
+  Appearance was dropped entirely).
+- **Contradictions reconciled:** Erlik Khan's palace is iron, not felt (the
+  Player's Guide's shaman text fixed too); Arawn lives in Annwn beneath the
+  world-oak, not on an island; Hades is no longer both dark-skinned and pale;
+  Rillifane no longer both green- and bark-skinned; Ptah's mummy form is
+  "how Amaret's temples show him".
+- **Symbols:** "Symbol and associations" became **Associations** in 32 entries,
+  so no entry names a second symbol against its stat block's; extra emblems
+  read "also shown as…" (Odin, Arawn).
+- **Hand-placed notes** (Celtic, Greek and humanoid intros, Spirits of the
+  steppe, Yog-Sothoth, Azathoth) rewritten to read cleanly: no repeats, no
+  fragments, no self-reference.
+- **Quick Reference:** Callowmere's row reads "Death (the Collector)"; a new
+  short list, *Powers without statistics in this book*, covers the Judge of
+  the Dead (Lawful, by the conversion rule from Yama's LN), the Collector,
+  Tiamat and Bahamut, each with where its statistics are. The Founders stay
+  out (wizards, not gods).
+- "grey" → "gray" throughout.
 
 Also new: **each regional Player's Guide needs a player-facing gods
 section**, because the Gods book is referee-only (see the root
