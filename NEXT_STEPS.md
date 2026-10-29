@@ -232,6 +232,39 @@ dates); this one reads for meaning:
 - **Cross-references land.** Every pointer from one book to another names a
   section that exists and says what the pointer claims.
 
+Round 1 (2026-10-29): the DM's Book and Player's Guide read in full; in the
+Gods book, the framing chapters (Introduction, Pantheons, the Lords of
+Death, the Dragon Powers, the Unmade), every pantheon introduction, every
+**In the Known World** paragraph, and every entry the other two books point
+to. Fixed:
+- **Gods book.** The Maker no longer sets beastmen among the first peoples
+  (the Ysari bred them, 4500 BC); Thoth no longer gives Amaret its name
+  (a Thothia leftover, three places); Erlik Khan is "the Judge Below", as in
+  the Player's Guide, not a second "Judge of the Dead"; two broken
+  "**Using him.** ." lines (Erlik Khan, Arawn); Kakatal now has secret human
+  followers, as his own entry and the secrets register say; Donblas was
+  driven out of Veyrecourt, not the whole world; the Mistveil gods were born
+  of prayer like every pantheon, and the "parallel world" is their priests'
+  teaching; Callowmere's Death entry names the Lords of Necessity and the
+  Shadowland as Callowmere's names for the Lords of Death and the Land of the
+  Dead; "the Church of Valdren" dropped from Hades; Set's entry carries the
+  Set-or-Nyarlathotep doubt; Grokhar's self-referencing "Statistics" line
+  cut; the Founders kept the Collector waiting "for generations" (since 829
+  AC), not centuries; the Path of the Lamp says its followers call the Lamp
+  the Maker's light; the Pantheons table gains a Caelanthe row; "Hin" →
+  Hollowfolk (Yondalla).
+- **Player's Guide.** "Galen Vasquel founds the Guilds" → the Saltmere
+  Compact; the Callowmere kings row is 21–88 AC, not 21–122; the 360 AC
+  slave-trade row reworded to match the DM's Book; Amaret's ruler named
+  (Nebkharu XXIII); the worked example no longer places Dún Lavv in the
+  hills (it lies beneath Kestrel, a secret).
+- **DM's Book.** Nothing needed changing.
+
+Kept as descriptive names, like Black Eagle Barony: the Order of the
+Griffon, the Order of the White Drake, the Followers of the Air and of the
+Fire. Not yet done: the Gods book's stat-block descriptions and powers
+paragraphs (mostly *D&DG*-derived) were not read line by line in round 1.
+
 ## 8. March of Valdren (Karameikos) regional books (drafted pre-rename — not started)
 
 `GAZ01 The Grand Duchy of Karameikos - OSE/` already has

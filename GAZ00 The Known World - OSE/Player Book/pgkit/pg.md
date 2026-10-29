@@ -235,7 +235,7 @@ Seventeen realms make up the Known World and its near neighbors in 1000 AC.
 | **Kingdom of Corallis** | A Fire-King and Fire-Queen, chosen each year by the Trial of the Fire Mountain, with the Tribunal | A free island kingdom of convicts' heirs, sailors and privateers. |
 | **Saltmere Compact** | Ruling guild master Oren Ventrel | An island trading federation of guilds and merchant-princes. |
 | **The Clans of Tavoruk** | Clan chiefs on the Tavoruk Plateau | The Children of Tavoruk, keepers of the plateau. |
-| **Amaret** | A pharaoh, under Caelanthine rule | A small, old kingdom on the Isle of Daybreak that keeps a faith found nowhere else. |
+| **Amaret** | Pharaoh Nebkharu XXIII, under Caelanthine rule | A small, old kingdom on the Isle of Daybreak that keeps a faith found nowhere else. |
 | **Elves of Sylvaine** | King Iriel | The elven forest kingdom of the Tree of Life. |
 | **Dwarves of Deepcairn** | King Thorvast XV | The dwarven mountain kingdom, 1,492 years since the Battle of Stonegate Pass. |
 | **The Five Hollows** | The Council of the five Sheriffs | The halfling homeland, won back from its conquerors in three Risings. |
@@ -564,14 +564,14 @@ Every northern people tells some version of the same tale. Long ago, before the 
 | Date | Event |
 | --- | --- |
 | 20 AC | Andrion dies. His widow, **Livia the Justiciar**, holds the empire together, makes every free subject a citizen and founds the Senate. |
-| 21–122 AC | Ansel Callowmere declares himself king (21). Orcs end his line (88), and the elves of Sylvaine back Tobin Ashwell as the first of the Callow Kings. |
+| 21–88 AC | Ansel Callowmere declares himself king (21). Orcs end his line (88), and the elves of Sylvaine back Tobin Ashwell as the first of the Callow Kings. |
 | 100 AC | Muhuli Khan drives the Makhrani out of the steppes. Lethandrel becomes king of Sylvaine. |
 | 130 AC | Elves from beneath the earth, the shadow elves, ask Sylvaine for a home; King Lethandrel turns them away. |
 | 150–250 AC | Aurelian, then Caelanthine, colonies spread along Qasirah's coasts, driving the Sahruni into the desert. Caelanthines found New Caelanthe in the Saltmere isles. |
 | 276–300 AC | The humans and elves of the Saltmere isles meet and trade, clash over slaving (284) and make peace. The water elves found Seahome. |
 | 293 AC | The last orc tribes are driven out of Callowmere. |
 | 313 AC | The Hollenfelders, who hold that conquered peoples should be slaves rather than citizens, rebel and besiege Aurelion. Emperor Basilius II defeats them and tears down the walls of Hollenfeld. |
-| 360 AC | Maldred traders carry slaves for Aurelion, including halflings, to the Saltmere isles. |
+| 360 AC | Maldred traders carry slaves for Aurelion, and bring halfling slaves to the Saltmere isles. |
 | 395 AC | The **Morathine**, a proud people of wizards, come to Veyrecourt and settle it. They build Brael in 450. |
 | 400 AC | Dún Mara, the Tuath's chief town, grows into a trading port, and Aurelian clerics first write down *The Song of the Hound*. Traders bring lycanthropy and vampirism to the Tuath's woods and, by 410, to seaside kingdoms across the region. Austrheim's raiders range from Aurelion to Frostholm. |
 | 443–445 AC | **The Silver Purge:** elven and human expeditions cleanse Greyholm, in the Saltmere isles, of lycanthropes. |
@@ -704,7 +704,7 @@ Every family in the Known World remembers something: a battle, a flight, a betra
 | **Torghul** | The revolt against Ulzhai-Khan (1701–1681 BC) | The defeat at Ravenhorn Pass (645 AC) | Tolugai Khan's horde (919–926 AC) | Orghai becomes Khan of Khans (984–996 AC) |
 | **The Northern Reaches** | The first settlers on the coasts (c. 2000 BC) | Hakon the Bold unites Austrheim (478 AC) | Ragnvald the Just founds Vesthavn (614 AC) | Tolugai Khan's horde strikes the Skaldmark Freeholds, the Northmen's kin to the north (919–926 AC) |
 | **Corallis** | The land splits into islands (c. 1750–1700 BC) | The halfling outcasts and the Aurelian prisons (570–602 AC) | Honor Island's fire-ships (713 AC) | The first Trial of the Fire Mountain (867 AC) |
-| **Saltmere** | Maldred leads the ancestors to the isles (c. 1100 BC) | Bram Quickfinger's slave revolt (450 AC) | Galen Vasquel founds the Guilds (691 AC) | The borders close (890 AC) and reopen (991 AC) |
+| **Saltmere** | Maldred leads the ancestors to the isles (c. 1100 BC) | Bram Quickfinger's slave revolt (450 AC) | Galen Vasquel founds the Saltmere Compact (691 AC) | The borders close (890 AC) and reopen (991 AC) |
 | **The Tavoruk clans** | Qagwaaz tames the horses (1675 BC) | The Red Orcs conquer the clans (1257 BC) | Tavoruk raises the plateau (c. 800 BC) | Kesh Tigerstripes turns the Tiger Clan (c. 795 BC) |
 | **Amaret** | A tomb opened that should have stayed shut | A priest who defied the Caelanthine governor | The war between Aurelion and Caelanthe (959–962 AC) | A family scroll older than Caelanthe itself |
 | **Sylvaine** | The long journey with Thalorien (c. 2800–2100 BC) | The first Tree of Life (1800 BC) | Vellodrin's beast-men (550 AC) | The shadow elf invasion (560 AC) |
@@ -778,7 +778,7 @@ Here is one character made with this book, step by step.
 
 **1. Ability scores.** Rolling 3d6 in order gives Strength 11, Intelligence 9, Wisdom 15, Dexterity 10, Constitution 13 and Charisma 12.
 
-**2. Homeland.** The player wants a character with deep roots in the land, and chooses **Valdren: the Tuath**, from the hills where Dún Lavv, the Hound's city, once stood. They find Valdren on the map, on the south coast.
+**2. Homeland.** The player wants a character with deep roots in the land, and chooses **Valdren: the Tuath**, from the hills, where the clans still sing of Dún Lavv, the Hound's lost city. They find Valdren on the map, on the south coast.
 
 **3. Class.** With a good Wisdom, a cleric. Following the rules, the player trades 2 points of Strength for 1 of Wisdom (Strength 9, Wisdom 16), and rolls a 5 on her hit die; with Constitution 13 (+1) she has 6 hit points.
 

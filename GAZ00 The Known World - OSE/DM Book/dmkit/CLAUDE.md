@@ -55,5 +55,5 @@ new file to `OPENERS`, `SPOTS_H2`, or `SPOTS_H3` in `build.py`.
 ## Open items
 
 - No line-by-line prose proofread has been done.
-- No cross-check has been done against the Gods book or Player's Guide for
-  consistency of names, dates, or cross-references.
+- Cross-book consistency check: round 1 done 2026-10-29 (see
+  `../../../NEXT_STEPS.md`, item 7).

@@ -12,7 +12,7 @@ This book gathers them all. It gives every land of the Known World its pantheon:
 
 No two faiths in the Known World agree on how the world began, and every one of them is partly right.
 
-Before the gods there was the Maker. The Maker raised the land from the sea, kindled the sun, and set the first peoples on the world: elves in the forests of the south, beastmen in the cold north, and humans along the rivers. Then the Maker fell silent. Whether it departed, slept, or died, no one knows. No temple stands to it, no cleric draws power from it, and the gods themselves will not speak of it.
+Before the gods there was the Maker. The Maker raised the land from the sea, kindled the sun, and set the first peoples on the world: an elder people, forebears of the elves and of Ys-Morath's lords, and humans along the rivers. Then the Maker fell silent. Whether it departed, slept, or died, no one knows. No temple stands to it, no cleric draws power from it, and the gods themselves will not speak of it.
 
 The Maker did not build on nothing. Beneath the foundations of the world lay older things, never made and never meant to be: powers of the drowned deep, the endless night, the killing ice, and the fire under the mountains. Sages call them **the Unmade**. While the Maker watched, they slept.
 
@@ -149,6 +149,7 @@ Each region has a home pantheon. Three are new to this book.
 | Amaret (Isle of Daybreak); the Sabuti of Valdren | The gods of Amaret (Egyptian), starved | *D&DG* |
 | Aurelion | Greek | *D&DG* |
 | Vesthavn, Austrheim, Sundvik | Norse | *D&DG* |
+| Caelanthe | Melnibonéan: the Lords of Law and the elemental lords | *D&DG* (first printings only) |
 | Qasirah | The Oasis Cities, challenged by the Path of the Lamp | New, this book |
 
 The Nehwon and Melnibonéan pantheons are based on Fritz Leiber's and Michael Moorcock's fiction. They suit a home campaign, but a book meant to be shared publicly should replace them with original gods.
@@ -477,7 +478,7 @@ AC −3 \[22\], HD 23 (184 hp), Att 1 × golden staff (3d8), THAC0 4 \[+15\], MV
 
 ### Erlik Khan
 
-**Erlik Khan** (Lord of the Underworld, Judge of the Dead) · *Lesser god* · Chaotic
+**Erlik Khan** (Lord of the Underworld, the Judge Below) · *Lesser god* · Chaotic
 
 AC −3 \[22\], HD 23 (184 hp), Att 1 × black iron sword (3d10 + drain 1 level), THAC0 4 \[+15\], MV 120' (40'), SV D3 W3 P3 B3 S3, ML 12, AL Chaotic, XP —
 
@@ -507,7 +508,7 @@ Erlik Khan was Ülgen's brother, and the first to rebel. He was cast down to rul
 
 **Hooks.** A shaman asks the adventurers to come below with her, because Erlik Khan's price for a khan's son is a living witness. A dead Torghul warrior returns, sent from below to collect a debt from a foreigner.
 
-**Using him.** . He is met through shamans' journeys, and is best used as a judge, not an opponent.
+**Using him.** He is met through shamans' journeys, and is best used as a judge, not an opponent.
 
 ### Umay
 
@@ -814,7 +815,7 @@ The Path does not deny the old gods exist. It teaches that they are powers, not 
 
 **Lampkeepers.** The Path's teachers are called lampkeepers. They use the OSE cleric class, with these changes:
 
-- Lampkeepers draw their power from the Lamp itself, not from a god. In the official Known World's cosmology, an Immortal of light may stand behind the movement, unknown to its followers.
+- Lampkeepers draw their power from the Lamp itself, not from a god. Its followers say the Lamp is the Maker's own light; whether that is true, no one knows. In the official Known World's cosmology, an Immortal of light may stand behind the movement, unknown to its followers.
 - A lampkeeper's holy symbol is their lamp. If its flame is ever used to light something stolen, they lose their spells until they atone.
 - Lampkeepers may never accept payment for healing or for water.
 - Lampkeepers turn undead and ghuls at +1 level.
@@ -843,7 +844,7 @@ The old faith and the Path are not at war, but the emirate is close to it.
 
 ## The Gods of Amaret
 
-Amaret is a small kingdom on the Isle of Daybreak, ruled by a pharaoh under the Caelanthine crown, and it keeps a faith the rest of the world has forgotten. Its gods are old: the sun-king Ra, Osiris of the dead and the harvest, Isis the enchantress, ibis-headed Thoth, who gave the kingdom its name, and a dozen more. Amareti priests teach that their ancestors brought these gods from a great homeland across the sea, and that the homeland's people forgot them. They do not say what that homeland was called, because their oldest records do not say either. Whole lines of names have been chiseled from them.
+Amaret is a small kingdom on the Isle of Daybreak, ruled by a pharaoh under the Caelanthine crown, and it keeps a faith the rest of the world has forgotten. Its gods are old: the sun-king Ra, Osiris of the dead and the harvest, Isis the enchantress, ibis-headed Thoth, the kingdom's chief patron, and a dozen more. Amareti priests teach that their ancestors brought these gods from a great homeland across the sea, and that the homeland's people forgot them. They do not say what that homeland was called, because their oldest records do not say either. Whole lines of names have been chiseled from them.
 
 Gods live on prayer, and these gods lost nearly all of theirs. They survive on what Amaret gives them, on the prayers of the jackal-headed Sabuti in a hidden valley of Valdren, and on a few faiths that no longer know whose they are. They are diminished, proud, and hungry, and every one of them would give a great deal for new worshippers.
 
@@ -991,7 +992,7 @@ AC −4 \[23\], HD 24 (290 hp), Att 1 × sceptre (death at a touch), THAC0 4 \[+
 
 **Casts as:** magic-user 30 and illusionist 30 (top row); fights as fighter 5. **Spheres:** knowledge, writing, magic, records, wisdom. **Symbol:** an ibis. **Worshippers:** scribes, scholars, and seekers of knowledge. **Spell immunity:** 65%.
 
-Thoth was the teacher of the gods and knows everything that can be known, magic above all. He appears as a man with the head of an ibis, carrying a scribe's palette. Amaret is named for him, and his temple libraries hold the kingdom's memory, including some of what the rest of the world forgot. Scholars from every land would give a great deal to read them.
+Thoth was the teacher of the gods and knows everything that can be known, magic above all. He appears as a man with the head of an ibis, carrying a scribe's palette. He is Amaret's chief patron, and his temple libraries hold the kingdom's memory, including some of what the rest of the world forgot. Scholars from every land would give a great deal to read them.
 
 **Powers.** Thoth knows at once whenever new knowledge appears in the world: a new spell, a new device, a new discovery. His spells always deal the maximum possible damage (saves still apply). Once per round he can negate any magical or physical force he has met before, within 300'; since he has been attacked by a *fireball* in the past, fireballs simply fail near him. His sceptre delivers a *death spell* at a touch. He owns three books that hold all clerical, magical, and divine knowledge. They have been stolen several times, and the thieves always regretted it. As a shrunken lesser god, he can be harmed only by +2 or better weapons.
 
@@ -1005,7 +1006,7 @@ Thoth was the teacher of the gods and knows everything that can be known, magic 
 
 **Associations.** The reed pen and palette, baboons, the moon, scrolls and hieroglyphs.
 
-**In the Known World.** Amaret's namesake and chief patron. His temple libraries keep Amaret's memory of Nekhara, and scholars across the Known World would give a great deal to read them.
+**In the Known World.** Amaret's chief patron. His temple libraries keep Amaret's memory of Nekhara, and scholars across the Known World would give a great deal to read them.
 
 **Worship and cults.** Amareti scribes, scholars and wizards. Every temple of Thoth keeps a library.
 
@@ -1081,7 +1082,7 @@ Set is the murderer of his brother Osiris and the enemy of Osiris and Horus for 
 
 **Clerics.** Must be Chaotic. Favored weapon: spear. They worship in secret, at night, and many are assassins as well as priests.
 
-**In the Known World.** The secret patron of Pharaoh Nebkharu XXIII, whose hidden cult calls him the Night Spider; Queen Aketheti is his daughter.
+**In the Known World.** The secret patron of Pharaoh Nebkharu XXIII, whose hidden cult calls him the Night Spider; Queen Aketheti is his daughter. Whether the power behind the cult is truly Set, or Nyarlathotep wearing his face, is unknown (see Nyarlathotep).
 
 ### Bast
 
@@ -1541,7 +1542,7 @@ Yondalla has two aspects. As the **Provider**, she makes barren things fertile, 
 
 **Associations.** A horn of plenty on her shield, gardens, hearths, harvests and the home.
 
-**In the Known World.** The chief goddess of the Hollowfolk of the Five Hollows, and of the halfling settlers of Corallis and of Saltmere's Open Isle. Hin tradition credits the Protector with every Rising that freed the Hollows, and the Provider with every good harvest since. Halfling souls go to her rather than to the Lords of Death.
+**In the Known World.** The chief goddess of the Hollowfolk of the Five Hollows, and of the halfling settlers of Corallis and of Saltmere's Open Isle. Hollowfolk tradition credits the Protector with every Rising that freed the Hollows, and the Provider with every good harvest since. Halfling souls go to her rather than to the Lords of Death.
 
 **Worship and cults.** Every Hollowfolk household keeps a small shrine to her by the hearth. Sheriffs and clan masters honor the Protector; farmers and families, the Provider.
 
@@ -1689,7 +1690,7 @@ Grokhar was a mortal orc king, and he is the only humanoid god known to have bee
 
 **Clerics.** Must be Chaotic. Red Orc shamans wear red war paint and carry gri-gri; they rise no higher than 5th level. Gruumsh's shamans call Grokhar an upstart and a usurper, and the two cults feud bitterly in King Durgash's Legion.
 
-**In the Known World.** A mortal king who died in 1263 BC and was raised by his tribe's worship as their own war-god. Gruumsh's shamans call him a usurper. Statistics: *Gods of the Known World*, Nonhumans' deities (Grokhar).
+**In the Known World.** A mortal king who died in 1263 BC and was raised by his tribe's worship as their own war-god. Gruumsh's shamans call him a usurper.
 
 ### Other nonhuman gods
 
@@ -2533,7 +2534,7 @@ Hades rules the realm of the dead that bears his name. In a good mood, speaking 
 
 **Associations.** The two-pronged staff, cypress, narcissus, keys, coins for the ferryman, gems and metals from deep in the earth.
 
-**In the Known World.** Hades is Aurelion's seat among the Lords of Death and the god of the Mysteries of Hades, the Church of Valdren. The Mysteries honor him as the warden of the dead's order and hunt the undead in his name; the Order of the Griffon is their sword. Their highest degree teaches the truth few Aurelians suspect: that Hades shares the dead with the other Lords, and that the Tuath's souls go to Arawn. In vampire-haunted Valdren, his faith has a crusade on its doorstep.
+**In the Known World.** Hades is Aurelion's seat among the Lords of Death and the god of the Mysteries of Hades. The Mysteries honor him as the warden of the dead's order and hunt the undead in his name; the Order of the Griffon is their sword. Their highest degree teaches the truth few Aurelians suspect: that Hades shares the dead with the other Lords, and that the Tuath's souls go to Arawn. In vampire-haunted Valdren, his faith has a crusade on its doorstep.
 
 **Worship and cults.** Throughout Aurelion, at funerals and in miners' shrines. In Valdren, the Mysteries of Hades, with its graded initiations and its war on the undead.
 
@@ -3195,7 +3196,7 @@ Arawn looks like an ordinary man and lives in Annwn, beneath the roots of the wo
 
 **Hooks.** A herd vanishes into a fen, and a horned herdsman offers to return it for a song. A grandmother's charm stops working, because someone has offended the Lord Below. An Aurelian convert's soul is claimed by both Arawn and Hades, and the adventurers are asked to settle it.
 
-**Using him.** . He is best used as a presence and a bargainer, not an opponent.
+**Using him.** He is best used as a presence and a bargainer, not an opponent.
 
 ### Manannan mac Lir
 
@@ -3693,7 +3694,7 @@ These gods are neither better nor worse than those of other pantheons, but they 
 
 ### A world apart
 
-These gods are said to have come from the stars, and their home is not like that of other pantheons. They come from a parallel version of the mortal world, separate from the one the Known World lies in. *Commune* and *gate* spells cast by their clerics connect only with that parallel world and the plane where the gods dwell. No one else can summon these gods without knowing the special ceremonies used to contact them, and the gods cannot travel to any plane except those where they have worshippers.
+Like every pantheon, these gods were born of their peoples' prayers in the War of the Gods, which the Xocani and Tolmani call the End of the Fifth Sun. Their priests teach otherwise: that the gods came from the stars, out of a world parallel to this one, and their realm is indeed set apart from those of other pantheons. *Commune* and *gate* spells cast by their clerics connect only with that realm. No one else can summon these gods without knowing the special ceremonies used to contact them, and the gods cannot travel to any plane except those where they have worshippers.
 
 ### The faith in play
 
@@ -4019,7 +4020,7 @@ AC −6 \[25\], HD 30 (400 hp), Att 2 × rod (3d10 +14), THAC0 2 \[+17\], MV 150
 
 **Casts as:** cleric 20, magic-user 30, illusionist 30; fights as fighter 25; bard 15. **Spheres:** Law, justice, order. **Symbol:** an amber arrow pointing upward. **Worshippers:** the Lawful. **Spell immunity:** 50%.
 
-Donblas is so beautiful that beings of less than 12th level fall down and worship him, whatever their alignment. The forces of Chaos drove him out of the mortal world, and he waits to be summoned back, for he is the Justice Maker and means to do justice if given the chance.
+Donblas is so beautiful that beings of less than 12th level fall down and worship him, whatever their alignment. The forces of Chaos drove him out of Veyrecourt, and there he waits to be summoned back, for he is the Justice Maker and means to do justice if given the chance.
 
 **Powers.** Donblas is protected by displacement. His weapon is a rod that combines a *mace of disruption*, a *hammer of thunderbolts*, and a *rod of lordly might*. It comes with him to any plane where he takes his fighting form.
 
@@ -4079,7 +4080,7 @@ AC −2 \[21\], HD 24 (289 hp), Att 1 × flaming fist (6d8 +14), THAC0 4 \[+15\]
 
 **Casts as:** any fire spell, as a 30th-level caster; fights as fighter 18. **Spheres:** fire elementals, fire. **Symbol:** three flames. **Worshippers:** fire elementals and creatures of fire. **Spell immunity:** 50%.
 
-Kakatal is a lord of the fire elementals. He has no human worshippers, but all creatures of fire honor him.
+Kakatal is a lord of the fire elementals. All creatures of fire honor him; few humans dare to, and those who do keep it hidden.
 
 **Powers.** The heat of Kakatal's body deals 4d10 damage to anyone within 20'. No amount of water or fire can affect him, and only +4 or better weapons can harm him. He can summon 1d10 fire elementals of 16 HD whenever he wishes.
 
@@ -4452,7 +4453,7 @@ AC −5 \[24\], HD 30 (350 hp), Att up to 10 per round (see below), THAC0 2 \[+1
 
 **Casts as:** cleric 30, magic-user 30, illusionist 30; fights as fighter 30; assassin 15; bard 23. **Spheres:** death, the dying. **Symbol:** a death's head. **Worshippers:** people of every alignment. **Spell immunity:** 90%.
 
-Death is called a minor death: he is responsible for all the dying in this world, and the Lords of Necessity, beings about whom very little is known, give him quotas to meet. He appears as a man with a cadaverous skin and can know a being's entire past history at a glance. He lives in a huge fort in the heart of the Shadowland, a land of endless twilight where the dead rest beneath the earth until Death calls on them. Everything in this world is mortal, and even Death knows that he will die one day.
+Callowmere's priests call Death a minor death: he is responsible for all the dying in this world, and the Lords of Necessity, beings about whom very little is known, give him quotas to meet. (The Lords of Necessity are the Lords of Death, and the Shadowland is Callowmere's name for the Land of the Dead.) He appears as a man with a cadaverous skin and can know a being's entire past history at a glance. Callowmere's tales give him a huge fort in the heart of the Shadowland, a land of endless twilight where the dead rest beneath the earth until Death calls on them; in truth he has no realm of his own. Everything in this world is mortal, and even Death knows that he will die one day.
 
 **Powers.** Death's sword slays anything it touches.
 
@@ -4798,7 +4799,7 @@ Each Lord of Death is described with its own pantheon, as listed above. The Judg
 
 **Symbol and associations.** An hourglass. Gray cloaks, closed doors, a ledger, the last candle in a house.
 
-**In the Known World.** The Collector's work is rarely noticed, because it rarely fails. When it does, the results are spectacular. The calamity that broke Varkoszy Keep in Valdren was its struggle with a dying lord who refused to go; it could only bind him to his ruin. The Ysari sleeping in Ithaqua's frozen library are beyond its reach, an affront the council has never forgiven. Veyrecourt's mummified Founders have kept it waiting for centuries.
+**In the Known World.** The Collector's work is rarely noticed, because it rarely fails. When it does, the results are spectacular. The calamity that broke Varkoszy Keep in Valdren was its struggle with a dying lord who refused to go; it could only bind him to his ruin. The Ysari sleeping in Ithaqua's frozen library are beyond its reach, an affront the council has never forgiven. Veyrecourt's mummified Founders have kept it waiting for generations.
 
 **Worship and cults.** None. Some old soldiers and midwives leave a chair empty by the door, in case it comes.
 

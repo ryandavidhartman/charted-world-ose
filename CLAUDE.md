@@ -45,11 +45,11 @@ with no secrets, since players aren't meant to read the Gods book.
 
 Per `planning/setting-decisions.md`'s 2026-10-13 decision log entry, the
 agreed order is **Karameikos, then Darokin**, and only after GAZ00's own
-`NEXT_STEPS.md` items 1–7 are finished (the Shaman class, the DM's Book
-usability review and the rules/consistency pass are done; smoothing the god
-entries, the DM's Book's deferred items, the name changeover and a
-consistency check across the three GAZ00 books remain, in that order;
-order revised 2026-10-27).
+`NEXT_STEPS.md` items 1–7 are finished (items 1–6 are done: the Shaman
+class, the DM's Book usability review, the rules/consistency pass,
+smoothing the god entries, the DM's Book's deferred items and the name
+changeover; item 7, a consistency check across the three GAZ00 books,
+remains; order revised 2026-10-27).
 
 The gazetteer numbers and TSR titles in the first column are internal
 labels only. Every book uses the new names, which
