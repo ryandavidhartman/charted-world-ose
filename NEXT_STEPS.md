@@ -5,9 +5,11 @@ Folded in from `planning/project-overview.md` (the "next session" plan agreed
 and git on 2026-10-26. Each item below was checked against the *current*
 `.md` sources before being listed as open — see the note under each.
 
-**Order (decided 2026-10-27):** items 1–7 are done (item 7 finished
-2026-10-29). Next is item 8 (the March of Valdren books), to start only
-when the user says so.
+**Order (decided 2026-10-27, revised 2026-10-29):** items 1–7 are done
+(item 7 finished 2026-10-29). The three GAZ00 books are good but not yet
+great, so items 8–11 (a quality pass on each book, then a deep proofread)
+come next, in that order. The March of Valdren books (item 12) wait until
+those are done and the user says so.
 
 ## 1. Build the Shaman class (done 2026-10-27)
 
@@ -292,7 +294,39 @@ entries (they agree). Fixed:
 - **Player's Guide:** the clan shaman no longer gives Shakak shamans (the
   Gods book says no one prays to him).
 
-## 8. March of Valdren (Karameikos) regional books (drafted pre-rename — not started)
+## 8. DM's Book rework (open, added 2026-10-29)
+
+The weakest of the three books: hard to follow and, worse, boring.
+- **Diagnose first:** where a referee gets lost, which sections read as
+  reference dumps instead of material to run, and what the best original
+  Gazetteer DM's books do that this one doesn't.
+- **Restructure for clarity and table use:** an order a referee can follow,
+  with the things needed at the table easy to find.
+- **Make it lively:** hooks, rumors, NPC voices and sidebars in place of
+  flat summaries, without losing any canon.
+
+## 9. Gods book: art and layout (open, added 2026-10-29)
+
+- **More art:** count which entries have no illustration, then write an art
+  list with prompts, in the same style as the existing art.
+- **Organization and layout:** how the pantheons are grouped and ordered;
+  a layout within each entry (stat block, write-up, hooks) that is easy to
+  scan; page flow and breaks.
+
+## 10. Player's Guide polish (open, added 2026-10-29)
+
+The strongest book, so the lightest touch: carry over what items 8–9 teach
+about layout and voice, so the three books read as a set.
+
+## 11. Deep proofread of all three GAZ00 books (open, added 2026-10-29)
+
+Last, because items 8–10 change much of the text. Line by line through
+the DM's Book, *Gods of the Known World* and the Player's Guide: typos,
+grammar, awkward or unclear sentences, consistent style (American spelling,
+capitalization, italics, number formats), and layout faults in the built
+PDFs (bad breaks, widows, overflowing tables, misplaced art).
+
+## 12. March of Valdren (Karameikos) regional books (drafted pre-rename — not started)
 
 `GAZ01 The Grand Duchy of Karameikos - OSE/` already has
 `Karameikos_DMs_Book.pdf` and `Karameikos_Players_Guide.pdf`, but they're
@@ -303,14 +337,14 @@ decided afterward (Cú Chulainn, Scáthach, the Master of the Hunt, Tuath,
 Ys-Morath — see `planning/cosmology-decisions.md`). This wasn't ported into
 the new git repo; it's still only in the old Google Drive location. Treat
 this as a rework of existing drafts, not a from-scratch write — and it's
-explicitly the *last* item in the agreed order, after items 1–7 above.
+explicitly the *last* item in the agreed order, after items 1–11 above.
 Since 2026-10-27 the rework must also apply `planning/name-mapping.md`
 (Karameikos → March of Valdren, Specularum → Glasshaven, and so on), and add
 new names there for every place GAZ1 needs that GAZ00 never mentioned.
 
 ## Other open items (from each book's own CLAUDE.md)
 
-- **All three books:** no line-by-line prose proofread yet.
+- **All three books:** no line-by-line prose proofread yet (now item 11).
 - The `24_spot_gruumsh` illustration stays as it is (decided 2026-10-27).
 
 ## Reference
