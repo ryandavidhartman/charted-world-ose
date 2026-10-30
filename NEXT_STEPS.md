@@ -294,16 +294,65 @@ entries (they agree). Fixed:
 - **Player's Guide:** the clan shaman no longer gives Shakak shamans (the
   Gods book says no one prays to him).
 
-## 8. DM's Book rework (open, added 2026-10-29)
+## 8. DM's Book rework (planned 2026-10-29; next: the narrator profile)
 
 The weakest of the three books: hard to follow and, worse, boring.
-- **Diagnose first:** where a referee gets lost, which sections read as
-  reference dumps instead of material to run, and what the best original
-  Gazetteer DM's books do that this one doesn't.
-- **Restructure for clarity and table use:** an order a referee can follow,
-  with the things needed at the table easy to find.
-- **Make it lively:** hooks, rumors, NPC voices and sidebars in place of
-  flat summaries, without losing any canon.
+
+**Diagnosis (2026-10-29).** Over half the words (about 9,500 of 17,800)
+are Appendix A's date tables, filling pages 19–29; the same history is
+told four or five times (the Unmade's waking in five places); the order
+puts effects before causes (nations, then history, then cosmology) and
+names before their introductions; the prose is dense summary and bullet
+lists, with 55 parenthesized dates; designer's notes ("a nod to Elric")
+sit in the in-world text; the cosmology chapter is mostly pointers to the
+Gods book; no art after p. 17, no sidebars or quotations. The canon itself
+is clean after item 7, so text can be moved freely.
+
+**What the book is for (decided 2026-10-29).** The regional DM's Books are
+the *campaign* books. This book is optional reference for the whole world,
+for referees who want to deep-dive: not needed to run a game, but it must
+be easy to find things in and, above all, **fun to read and browse**. Page
+count is no constraint.
+
+**Decided so far (2026-10-29):**
+- **A framing narrator** who retells many other voices: a **Saltmere
+  merchant-scholar** who buys lore like cargo (every quoted source says
+  where it came from and what it cost), raised Maldredist and searching
+  for the name of their own forgotten god (Ptah, which only a truth box
+  tells the referee). Their most important correspondent is an **Amaret
+  temple-scribe**, whose letters appear as quoted voices: solemn where the
+  merchant is wry, Amaret's memory of Nekhara, and unknowingly serving a
+  pharaoh who serves the Night Spider. Their friendship runs through the
+  book as a slow-burn story.
+- **The reader always knows who is speaking.** Fixed looks, shown on a
+  *How to read this book* page: the narrator (body text), quoted voices
+  (indented italic with attribution), **The truth** (boxed, dark red,
+  always canon; follows wherever the narrator is wrong in a way that
+  matters), **Behind the curtain** (small sidebar for designer's notes),
+  and plain rules text with no narrator.
+- **Timeline:** Appendix A becomes a condensed timeline (copied into every
+  regional book); a new Appendix B holds the full detailed timeline (this
+  book only); the calendar becomes Appendix C, the NPC shaman classes
+  Appendix D.
+
+**Structure (approved 2026-10-29):** How to read this book;
+the narrator's preface; Part I, the world beyond the world (cosmology
+first); Part II, the ages (history told once, one spread per age, more for
+Ys-Morath and Nekhara); Part III, the lands (half a page per nation in the
+narrator's voice); Part IV, relics and lost places; Part V, mysteries
+(evidence and two or three possible answers each); Part VI, for the
+referee (the secrets register, extended with how each secret might come
+out, and a d100 rumor table); Part VII, rules; the appendices; an index
+that absorbs *Names to know*. Each major topic is a self-contained spread:
+art, an in-world quotation, the story as prose, the truth, who knows,
+echoes in the regional books, and a few seeds.
+
+**Working order (approved 2026-10-29):** (1) narrator profile and style sheet, with
+names for both characters and the box styles in `style.css`; (2) a
+prototype spread (suggested: *The Working of the Unending Crown*) built to
+PDF, to judge look and voice before committing; (3) write the book part by
+part, reviewing each; (4) art list and prompts; (5) index and final
+layout.
 
 ## 9. Gods book: art and layout (open, added 2026-10-29)
 
