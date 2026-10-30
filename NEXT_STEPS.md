@@ -5,11 +5,9 @@ Folded in from `planning/project-overview.md` (the "next session" plan agreed
 and git on 2026-10-26. Each item below was checked against the *current*
 `.md` sources before being listed as open — see the note under each.
 
-**Order (decided 2026-10-27):** items 1–3 are done. Next come item 4
-(smoothing the god entries) and item 5 (the DM's Book items deferred from
-its review), then item 6 (finishing the name changeover), then item 7 (a consistency
-check across the three GAZ00 books), and only then item 8 (the March of
-Valdren books).
+**Order (decided 2026-10-27):** items 1–7 are done (item 7 finished
+2026-10-29). Next is item 8 (the March of Valdren books), to start only
+when the user says so.
 
 ## 1. Build the Shaman class (done 2026-10-27)
 
@@ -211,7 +209,7 @@ The text of all three GAZ00 books, `unified-timeline.md` and
   (`known-world-8-150dpi.png`) is still in the DM's Book's and Player's
   Guide's `images/` folders, unused.
 
-## 7. Consistency check across the three GAZ00 books (opened 2026-10-27)
+## 7. Consistency check across the three GAZ00 books (done 2026-10-29, two rounds)
 
 A full read of the DM's Book, *Gods of the Known World* and the Player's
 Guide against each other, done after items 4–6 because those change all
