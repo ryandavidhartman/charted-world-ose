@@ -294,7 +294,7 @@ entries (they agree). Fixed:
 - **Player's Guide:** the clan shaman no longer gives Shakak shamans (the
   Gods book says no one prays to him).
 
-## 8. DM's Book rework (planned 2026-10-29; next: the narrator profile)
+## 8. DM's Book rework (planned 2026-10-29; next: the box styles and the prototype spread)
 
 The weakest of the three books: hard to follow and, worse, boring.
 
@@ -353,6 +353,14 @@ prototype spread (suggested: *The Working of the Unending Crown*) built to
 PDF, to judge look and voice before committing; (3) write the book part by
 part, reviewing each; (4) art list and prompts; (5) index and final
 layout.
+
+**Step 1, narrator profile: approved 2026-10-29.** See
+`GAZ00 The Known World - OSE/DM Book/narrator-profile.md`: Hesper Cadwell,
+a Saltmere merchant-prince, narrates *A Ledger of the Known World*; her
+correspondent is Khaemthot, a scribe of Thoth in Edrenne (Amaret's capital,
+newly named). Their story ends as a Part V Mystery, the letter that never
+came. The style sheet there fixes the look of each voice; the box styles
+still need adding to `style.css` (with the prototype spread).
 
 ## 9. Gods book: art and layout (open, added 2026-10-29)
 

@@ -121,6 +121,7 @@ Hit counts are occurrences in `dm.md` + `pg.md` + `gods.md` +
 | Aengmor (shadow-elf city) | Umbreth |
 | Oenkmar (orc city) | Gorzhul |
 | Trollhattan | Trollhame |
+| Edairo (Thothia's capital) | Edrenne (Amaret's capital; decided 2026-10-29, matching the Treaty of Edrenne) |
 | Braejr (pre-Veyre settlement) | Brael |
 | Vesubia (river) | the Vesse |
 | Shaerdon (old name of the Shires) | Hollowdown |
@@ -360,6 +361,13 @@ Proposed rules:
 | The sultan of Qasirah (GAZ2 leaves him unnamed) | Sultan Nasir al-Hakim, of the Preceptors faction |
 | The king of Vesthavn | King Sigurd Ragnvaldsson, a descendant of Ragnvald the Just |
 | The king of Austrheim | King Ulfar Ironbrow |
+
+### The DM's Book narrators (new, decided 2026-10-29)
+| Character | Name |
+|---|---|
+| The framing narrator, a Saltmere merchant-prince | Hesper Cadwell |
+| Her correspondent, a scribe of Thoth in Edrenne | Khaemthot |
+| The DM's Book's in-world title | *A Ledger of the Known World* |
 
 ### Uncertain origin (decided 2026-10-27: rename all)
 | Original | Proposed |
