@@ -90,3 +90,39 @@ ul.toc li { margin: 0 0 4pt; }
 ul.toc ul li { margin: 0 0 1.5pt; }
 a.xref { color: inherit; text-decoration: none; }
 a.xref::after { content: " (p.\a0" target-counter(attr(href), page) ")"; font-style: normal; }
+
+/* --- The voices of the Ledger (NEXT_STEPS item 8; see ../narrator-profile.md) --- */
+@font-face { font-family: "Hiero"; src: url(fonts/NotoSansEgyptianHieroglyphs-Regular.ttf); }
+:root { --truth: #f2e3c6; --curtain: #8a8076; }
+/* an in-world epigraph across both columns, under the opener */
+.epigraph { column-span: all; margin: 0 0.6in 10pt; text-align: center; font-style: italic; font-size: 10.5pt; }
+.epigraph p { margin: 0 0 2pt; }
+.epigraph p.attr { text-align: center; }
+/* quoted voices: everyone the narrator collected */
+.voice, .letter { margin: 5pt 0 8pt 4pt; padding: 0 0 0 8pt; border-left: 1.2pt solid var(--red); font-style: italic; text-align: left; break-inside: avoid; }
+.voice p, .letter p { margin: 0 0 3pt; }
+p.attr { font-style: normal; font-size: 7.9pt; letter-spacing: 0.4pt; text-transform: uppercase; color: #5b4c3c; line-height: 1.25; margin-top: 3pt; }
+/* the scribe's letters: a quoted voice with an ibis and a dateline */
+.letter p.dateline { font-style: normal; font-size: 8.4pt; letter-spacing: 0.4pt; text-transform: uppercase; color: var(--red); margin-bottom: 2pt; }
+.letter p.dateline::before { content: "\1315E"; font-family: "Hiero"; font-size: 15pt; color: var(--red); vertical-align: -3pt; margin-right: 4pt; }
+/* the truth: always canon, for the referee */
+.truth { background: var(--truth); border: 1.2pt solid var(--red); padding: 5pt 7pt 2pt; margin: 6pt 0 9pt; text-align: left; break-inside: avoid; }
+.truth::before { content: "The truth"; display: block; font-family: "Uncial", "EBG"; color: var(--red); font-size: 11pt; margin-bottom: 2pt; }
+.truth p { margin: 0 0 4pt; font-size: 9.4pt; }
+/* behind the curtain: designers' notes, never canon */
+.curtain { border-top: 0.6pt solid var(--curtain); border-bottom: 0.6pt solid var(--curtain); padding: 3pt 0 1pt; margin: 6pt 0 8pt; font-size: 8.4pt; color: #3d362f; text-align: left; break-inside: avoid; }
+.curtain::before { content: "Behind the curtain"; display: block; font-size: 7.9pt; letter-spacing: 0.6pt; text-transform: uppercase; color: var(--curtain); margin-bottom: 1pt; }
+.curtain p { margin: 0 0 3pt; }
+/* the ledger panel that closes each spread: plain reference, no narrator */
+.ledger { background: var(--band); border-top: 1.2pt solid var(--red); border-bottom: 1.2pt solid var(--red); padding: 4pt 6pt 1pt; margin: 6pt 0 8pt; font-size: 8.9pt; text-align: left; break-inside: avoid; }
+.ledger p { margin: 0 0 3pt; }
+.ledger ul { margin: 0 0 3pt; padding-left: 11pt; }
+.ledger li { margin-bottom: 1pt; }
+/* spreads: a shallower opener, a smaller spot, a raised initial to open the narrator's text */
+section.spread figure.opener img { height: 2.35in; object-fit: cover; }
+section.spread figure.spot img { max-height: 1.7in; }
+section.spread .cols > p:first-of-type::first-letter { font-family: "Uncial", "EBG"; color: var(--red); font-size: 19pt; line-height: 0.8; }
+/* the ledger strip and the curtain close a spread across both columns */
+section.spread .ledger { display: flex; gap: 0.3in; margin-top: 8pt; }
+section.spread .ledger .lcol { flex: 1; }
+section.spread .ledger ul { break-inside: avoid; }

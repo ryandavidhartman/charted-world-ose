@@ -178,6 +178,36 @@ Colors and fonts stay within the house style (cream `#fbf6ea`, dark red
 - **Truth boxes are short**: three to six sentences. If the truth needs more,
   it belongs in the secrets register.
 
+**Keeping the lore digestible** (added 2026-10-29, after the prototype:
+the user found it strong but dense, with "a lot of lore being presented at
+once"):
+- **One revelation per truth box.** A box corrects only what the narrator
+  has just got wrong. Anything else gets a one-line pointer to the spread
+  that owns it, never a retelling (e.g. the Unmade's waking belongs to
+  Part I's *The Binding*, not to the Working).
+- **A budget of new names.** At most five or six new proper nouns per
+  spread. Everything else is described, not named, as Hesper already says
+  "the Wind that Walks".
+- **Room between ideas.** A paragraph of story between revelations, and
+  white space on the page. The four-page features use their extra room to
+  slow down, not to pack more in.
+- **One story per spread.** Each spread tells one story (the Working is
+  "the emperor who tried to cheat death"); a second story gets its own
+  spread (the sleepers and the dragon ships become *What the ice kept*).
+
+**Length and art (proposed after the prototype, not yet decided).**
+Two pages hold about 1,250 words with one opener and the ledger strip, and
+no spot illustration. Proposed rule: ordinary topics get two pages and one
+picture; the great topics (Ys-Morath, Nekhara, the Binding) get four-page
+features with two or three pictures.
+
+**The spread template** (as built in the prototype): title; a shallow
+opener (2.35in); an in-world epigraph across both columns; the narrator's
+text in short `###` sections, opening with a large red initial; quoted
+voices and letters between; truth boxes; a small *Behind the curtain*;
+and the **ledger strip** across the foot of the last page: *Who knows*,
+*Who would kill to keep it*, *Echoes*, *Seeds*.
+
 ## Samples
 
 These show the voices; they are not final book text.

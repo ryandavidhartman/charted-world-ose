@@ -294,7 +294,7 @@ entries (they agree). Fixed:
 - **Player's Guide:** the clan shaman no longer gives Shakak shamans (the
   Gods book says no one prays to him).
 
-## 8. DM's Book rework (planned 2026-10-29; next: the box styles and the prototype spread)
+## 8. DM's Book rework (in progress; steps 1–2 done 2026-10-29; next: revise the prototype)
 
 The weakest of the three books: hard to follow and, worse, boring.
 
@@ -360,7 +360,35 @@ a Saltmere merchant-prince, narrates *A Ledger of the Known World*; her
 correspondent is Khaemthot, a scribe of Thoth in Edrenne (Amaret's capital,
 newly named). Their story ends as a Part V Mystery, the letter that never
 came. The style sheet there fixes the look of each voice; the box styles
-still need adding to `style.css` (with the prototype spread).
+are in `style.css` (scoped to `section.spread`, so the current book is
+unchanged).
+
+**Step 2, prototype spread: done 2026-10-29.** *The Working of the
+Unending Crown*, in `DM Book/dmkit/prototype.md`, built by
+`build_prototype.py` to `prototype.pdf` (two pages; build output, not
+tracked). The user: "very good", Hesper's wit "nice", the layout good,
+"a STRONG start", but too much lore at once, so it needs careful editing.
+Four rules against density (one revelation per truth box, five or six new
+names per spread, room between ideas, one story per spread) are now in
+`narrator-profile.md`'s style sheet. Build notes: a floated drop cap and
+`column-span` both crash WeasyPrint here, so the chapter opens with a
+raised initial and the build script moves the ledger strip below the
+columns; the ibis is U+1315E from the bundled Noto Sans Egyptian
+Hieroglyphs font (OFL). The elf's Ilvarethi quotation was cut to fit and
+belongs on the Ysari spread.
+
+**Pick up here (stopped for the night 2026-10-29):**
+1. Revise the prototype against the four density rules: the first truth
+   box down to the Ysari and the three Unmade, with a pointer to *The
+   Binding* for the waking; the sleepers and the dragon ships moved out to
+   their own spread, *What the ice kept*. Rebuild and show the user.
+2. Ask the user to decide the proposed length rule (two pages and one
+   picture for ordinary topics, four-page features for Ys-Morath, Nekhara
+   and the Binding).
+3. Then step 3: list every spread of Parts I–V (title, its one story, its
+   pages), for approval before writing Part I.
+4. Before the real book uses the spread markup, fold `build_prototype.py`'s
+   handling (md_in_html, attr_list, the ledger strip) into `build.py`.
 
 ## 9. Gods book: art and layout (open, added 2026-10-29)
 
