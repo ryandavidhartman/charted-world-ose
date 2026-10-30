@@ -299,7 +299,7 @@ The Tuath, the native people of Valdren whom the Aurelians call Tuathians, honor
 
 - **Zeus** (N): the sky and rulership; king of the gods. **Hera** (N): marriage and intrigue.
 - **Athena** (L): wisdom and skilled war; patron of the legions. **Nike** (L): victory. **Demeter** (L): harvests.
-- **Hades** (C): the underworld and the dead; god of the Mysteries of Hades, whose initiates hunt the undead.
+- **Hades** (L): the underworld and the dead; god of the Mysteries of Hades, whose initiates hunt the undead.
 - **Poseidon** (N): the sea; patron of the fleet. **Apollo** (N): the sun and prophecy. **Artemis** (N): the hunt. **Aphrodite** (N): love. **Dionysus** (N): wine. **Hephaestus** (N): smiths. **Hermes** (N): merchants and thieves. **Pan** (N): wild places. **Tyche** (N): luck. **Hecate** (C): magic and the night. **Ares** (C): slaughter.
 
 **For clerics.** *Asks:* serve your god's sphere; give the temple its due. *Forbids:* impiety toward your god's festivals. *Holy symbol:* your god's sign: Zeus's thunderbolt, Athena's owl, Poseidon's trident. *Enemies:* each god has its own; all oppose Chaos.
@@ -855,7 +855,7 @@ The Torghul call their shamans **böö** if men and **udgan** if women. They ser
 
 ### The clan shaman
 
-The shamans of the Clans of Tavoruk serve the clan gods, Tavoruk himself or the Law-Giver behind him (see [The Tavoruk clans: the gods of the clans](#the-tavoruk-clans-the-gods-of-the-clans)). Shakak, Hastsezini and Tobadzistsini have shamans too, but they are the clans' enemies: play one only with your DM's permission.
+The shamans of the Clans of Tavoruk serve the clan gods, Tavoruk himself or the Law-Giver behind him (see [The Tavoruk clans: the gods of the clans](#the-tavoruk-clans-the-gods-of-the-clans)). Hastsezini and Tobadzistsini have shamans too, but they are Chaotic and feared: play one only with your DM's permission. Shakak has none; no one prays to him.
 
 - **Drum:** painted with your clan's animal.
 - **Relics.** At 1st level a vision shows you the relics you must carry, such as feathers, a claw or a painted shell. One always shows your god's sign.

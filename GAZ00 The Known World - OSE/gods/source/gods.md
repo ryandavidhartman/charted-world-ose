@@ -166,7 +166,7 @@ Corallis's priests are called **kahuna**, meaning masters of a sacred craft. In 
 
 Two ideas hold Corallis together: **mana**, the spiritual power a person carries, and **kapu**, the sacred laws that protect it.
 
-**Mana.** Every hero, noble, and kahuna has a Mana score from 0 to 5. A character gains 1 point for a deed the whole kingdom hears of, such as slaying a famous monster or winning the royal tournament, and loses 1 for a public defeat or a broken kapu. A character may add their Mana score to reaction rolls with Corallians and to retainer morale. Once per session, a character with Mana 3 or higher may spend 1 point to reroll a failed saving throw.
+**Mana.** Every hero, noble, and kahuna has a Mana score from 0 to 5. A character gains 1 point for a deed the whole kingdom hears of, such as slaying a famous monster or winning the Trial of the Fire Mountain, and loses 1 for a public defeat or a broken kapu. A character may add their Mana score to reaction rolls with Corallians and to retainer morale. Once per session, a character with Mana 3 or higher may spend 1 point to reroll a failed saving throw.
 
 This is why Corallis's adventurer-monarchs are loved but powerless. They hold the most mana in the land, but the aristocratic families hold the law, the land, and the kapu. Mana makes a ruler sacred, not obeyed.
 
@@ -236,7 +236,7 @@ AC −4 \[23\], HD 25 (200 hp), Att 1 × staff (2d10), THAC0 2 \[+17\], MV 150' 
 
 **Casts as:** cleric and druid (top rows). **Spheres:** rain, agriculture, fertility, peace, music. **Symbol:** a tall staff with a crosspiece hung with white kapa. **Worshippers:** farmers, musicians, peacemakers, the common people.
 
-Lono brings the winter rains that make the taro grow. Each year his image is carried around the islands during the **Makahiki**, a season of harvest, games, and feasting when war is forbidden. In Corallis the Makahiki is also tournament season, when heroes compete for the crown.
+Lono brings the winter rains that make the taro grow. Each year his image is carried around the islands during the **Makahiki**, a season of harvest, games, and feasting when war is forbidden. In Corallis the Makahiki is also the season of the Trial of the Fire Mountain, when champions compete for the Fire Crown.
 
 **Powers.** Lono can control weather at will. Once per year he can declare a Makahiki peace over an island: anyone who starts a fight there before the season ends must save vs. spells or be struck helpless with fever for 1 week.
 
@@ -588,11 +588,11 @@ Geser is a son of the western tenggeri, sent down to earth as a mortal child to 
 
 ## The Oasis Cities and the Path of the Lamp (Qasirah)
 
-Qasirah's old faith is the **Pantheon of the Oasis Cities**, drawn from the pre-Islamic gods of Palmyra and the Nabataean caravan kingdoms. Its temples, priests, and wealth are now challenged by the **Path of the Lamp**, a reform movement spreading through the cities. Neither side can yet claim the emirate, and that struggle is Qasirah's main source of adventure.
+Qasirah's old faith is the **Pantheon of the Oasis Cities**, drawn from the pre-Islamic gods of Palmyra and the Nabataean caravan kingdoms. Its temples, priests, and wealth are now challenged by the **Path of the Lamp**, a reform movement spreading through the cities. Neither side can yet claim the Emirates, and that struggle is Qasirah's main source of adventure.
 
 ### The old faith
 
-The gods of the Oasis Cities are city and caravan gods. Each great temple holds a **betyl**, a sacred standing stone in which its god dwells, and the temples grow rich on caravan offerings and on the water of the sacred springs. Qasirah's own oasis spring is sacred to Yarhibol, and his priests collect a toll from every caravan that drinks there.
+The gods of the Oasis Cities are city and caravan gods. Each great temple holds a **betyl**, a sacred standing stone in which its god dwells, and the temples grow rich on caravan offerings and on the water of the sacred springs. Al-Qasir's oasis spring is sacred to Yarhibol, and his priests collect a toll from every caravan that drinks there.
 
 Priests of the old faith use the OSE cleric class. Every temple is also a market, a bank, and a court, so a high priest is as much a merchant prince as a holy figure.
 
@@ -606,7 +606,7 @@ AC −5 \[24\], HD 28 (224 hp), Att 1 × thunderbolt (4d10), THAC0 2 \[+17\], MV
 
 **Casts as:** cleric (top row). **Spheres:** cosmic order, the stars, fate, law. **Symbol:** an eagle with outstretched wings. **Worshippers:** judges, astrologers, city magistrates, the great temples.
 
-Bel is the king of the gods and keeper of the order of the heavens. He defeated the chaos-serpent at the beginning of time, and the stars move in their courses at his command. His temple in Qasirah is the largest building in the city, and its priests read every caravan's fortune in the stars before it departs.
+Bel is the king of the gods and keeper of the order of the heavens. He defeated the chaos-serpent at the beginning of time, and the stars move in their courses at his command. His temple in Al-Qasir is the largest building in the city, and its priests read every caravan's fortune in the stars before it departs.
 
 **Powers.** Bel can read the fate of any mortal at a glance and can alter one roll of that mortal's per day. Any oath sworn in his temple is binding: an oathbreaker is struck as by *geas*.
 
@@ -654,9 +654,9 @@ AC −6 \[25\], HD 29 (232 hp), Att 2 × stone fist (3d10), THAC0 2 \[+17\], MV 
 
 **S** 25 **I** 20 **W** 22 **D** 15 **C** 25 **Ch** 22
 
-**Casts as:** cleric (top row). **Spheres:** mountains, kingship, dynasties, the dead of noble houses. **Symbol:** a plain block of black stone. **Worshippers:** the Emir's family, the noble houses, tomb-builders.
+**Casts as:** cleric (top row). **Spheres:** mountains, kingship, dynasties, the dead of noble houses. **Symbol:** a plain block of black stone. **Worshippers:** the emirs' families, the noble houses, tomb-builders.
 
-Dushara is a god of the mountains who is worshipped as a black stone, never as a statue. He is the patron of the Emir's royal family, and the royal tombs are cut into the cliffs of his sacred mountain. As long as the Emir honors Dushara, the dynasty endures; a ruler who neglects him invites rebellion.
+Dushara is a god of the mountains who is worshipped as a black stone, never as a statue. He is the patron of the emirs' ruling houses, and their tombs are cut into the cliffs of his sacred mountain. As long as an emir honors Dushara, the dynasty endures; a ruler who neglects him invites rebellion.
 
 **Powers.** Dushara can cause any rock to move, open, or seal at will. He can grant one living descendant of a royal house a vision of their ancestors once per year.
 
@@ -688,13 +688,13 @@ AC −3 \[22\], HD 21 (168 hp), Att 1 × sun-spear (3d8 fire), THAC0 4 \[+15\], 
 
 **Casts as:** cleric (top row). **Spheres:** the sun, sacred springs, oracles, justice. **Symbol:** a radiant sun over flowing water. **Worshippers:** the oasis dwellers, water-sellers, those who seek oracles.
 
-Yarhibol is a sun god and the guardian of Qasirah's great spring. His priests speak his oracles at the spring's mouth, and they control its water. The toll they charge on that water has made them the richest and least loved priesthood in the city, and it is the Path of the Lamp's main target.
+Yarhibol is a sun god and the guardian of Al-Qasir's great spring. His priests speak his oracles at the spring's mouth, and they control its water. The toll they charge on that water has made them the richest and least loved priesthood in the city, and it is the Path of the Lamp's main target.
 
 **Powers.** Yarhibol can make any spring flow or fail at will. Undead cannot enter direct sunlight within 1 mile of him.
 
 **Clerics.** Must be Lawful. Favored weapon: spear. Priests of Yarhibol may cast *commune* once per month at the sacred spring, from 7th level.
 
-**Nature.** The sun, who sees everything that happens under the sky, and the keeper of the sacred spring that is Qasirah's life. He is just and plain-spoken, and he has no patience for liars.
+**Nature.** The sun, who sees everything that happens under the sky, and the keeper of the sacred spring that is Al-Qasir's life. He is just and plain-spoken, and he has no patience for liars.
 
 **Appearance.** A young warrior with rays rising from his head, standing at the mouth of a spring.
 
@@ -702,7 +702,7 @@ Yarhibol is a sun god and the guardian of Qasirah's great spring. His priests sp
 
 **Associations.** Dawn, noon, wells, springs and oracles.
 
-**In the Known World.** The guardian of Qasirah's great spring. His priests speak his oracles at its mouth, test witnesses by the Truthtelling, and control its water. The toll they charge on that water has made them the richest and least loved priesthood in the city, and the Path of the Lamp's main target.
+**In the Known World.** The guardian of Al-Qasir's great spring. His priests speak his oracles at its mouth, test witnesses by the Truthtelling, and control its water. The toll they charge on that water has made them the richest and least loved priesthood in the city, and the Path of the Lamp's main target.
 
 **Worship and cults.** Every oasis spring is a shrine to him. Judges, witnesses and anyone swearing an oath honor him; caravans pay his toll.
 
@@ -823,11 +823,11 @@ The Path does not deny the old gods exist. It teaches that they are powers, not 
 
 ### Faith in conflict
 
-The old faith and the Path are not at war, but the emirate is close to it.
+The old faith and the Path are not at war, but the Emirates are close to it.
 
 | Faction | Allegiance | What they want |
 | --- | --- | --- |
-| The Emir's family | Dushara and the old faith | Stability and the dynasty's legitimacy; the heir is rumored to attend lampkeepers' sermons in secret. |
+| The emirs' families | Dushara and the old faith | Stability and their dynasties' legitimacy; one emir's heir is rumored to attend lampkeepers' sermons in secret. |
 | Priests of Yarhibol | Old faith | To keep the spring toll, which funds their temple and much of the city treasury. |
 | Priests of Bel | Old faith | To preserve the temples' place as courts and banks; they see the Path as a threat to law. |
 | Priests of Allat and Baalshamin | Old faith, divided | Many quietly agree with the Path's teaching on sanctuary and rain; some protect lampkeepers. |
@@ -838,7 +838,7 @@ The old faith and the Path are not at war, but the emirate is close to it.
 **Adventure hooks**
 
 - A lampkeeper is accused of defiling Yarhibol's spring. The party must find out who really poisoned the water before a riot breaks out.
-- The Emir's heir hires the party to find Rashid the Lampbearer, whom some pilgrims claim to have seen alive in the deep desert.
+- An emir's heir hires the party to find Rashid the Lampbearer, whom some pilgrims claim to have seen alive in the deep desert.
 - A betyl is stolen from the temple of Dushara, and the priests blame the Path. The thief is someone who profits from the feud.
 - A caravan carrying the spring toll to the treasury is ambushed by raiders blessed by al-ʻUzza, and the party must recover it or decide whether to give it to the poor.
 
@@ -1404,11 +1404,11 @@ Corellon is the ideal of the elves: a master of every art and craft, of music an
 
 **In the Known World.** Elven lore says the elves sprang from the blood Corellon shed driving the Spider Queen, Lolth, from the sunlit world. The elves of Sylvaine believe that Thalorien and Sorrindel passed beyond the world to Corellon's side; whether their prayers truly raised them, even their priests cannot say. The shadow elves turned from Lolth to a god of their own, Aelvorn, and Corellon has never reached them in the dark.
 
-**Worship and cults.** Every elven clan; his clerics wear a blue quarter-moon talisman. Elven wizards honor him as the source of their art.
+**Worship and cults.** Every elven clan; his clerics wear a blue crescent-moon talisman. Elven wizards honor him as the source of their art.
 
 **Relationships.** Chief of the elven gods. Lolth is his ancient enemy.
 
-**Hooks.** An elven bard's song, unsung for a thousand years, names the place where Corellon's blood first fell. A shadow elf priest and a Sylvaine cleric receive the same vision on the same night. A blue quarter-moon talisman found on a dead human makes an elf clan very uneasy.
+**Hooks.** An elven bard's song, unsung for a thousand years, names the place where Corellon's blood first fell. A shadow elf priest and a Sylvaine cleric receive the same vision on the same night. A blue crescent-moon talisman found on a dead human makes an elf clan very uneasy.
 
 ### Rillifane Rallathil
 
@@ -1896,7 +1896,7 @@ AC −4 \[23\], HD 30 (399 hp), Att 2 × hammer (10d10 +16), or 3 with his glove
 
 **Casts as:** druid 10; fights as fighter 20; bard 3. **Spheres:** thunder, storms, strength, protection of mankind, fair play. **Symbol:** a hammer. **Worshippers:** warriors, farmers who need rain, and anyone who wants a fair fight; people of every alignment. **Spell immunity:** 80%.
 
-Thor is a huge red-bearded warrior in black and yellow, who rides the sky in a chariot drawn by his goats, Tanngrisner and Tanngjost. He is mankind's best friend among the gods and warns his worshippers when evil comes. He spends much of his time fighting giants, and his name alone forces giants to check morale. He is the most popular god in Vesthavn and Austrheim.
+Thor is a huge red-bearded warrior in black and yellow, who rides the sky in a chariot drawn by his goats, Tanngrisner and Tanngjost. He is mankind's best friend among the gods and warns his worshippers when evil comes. He spends much of his time fighting giants, and his name alone forces giants to check morale. He is the most popular god in the Northern Reaches.
 
 **Powers.** Thor's servants and allies within 270' gain +2 on all dice rolls. His girdle, **Megingjard**, lets him wield his hammer and break any barrier or object. His iron glove, **Jarn Greiper**, lets him strike three times per round and hold his hammer even when it is red-hot. Any lightning spell cast within 200' of Thor turns and strikes its caster.
 
@@ -2002,7 +2002,7 @@ AC −5 \[24\], HD 30 (388 hp), Att 3 attacks every 2 rounds × two-handed sword
 
 **Casts as:** cleric 13, druid 13, magic-user 20; fights as ranger 15; bard 15. **Spheres:** sunshine, weather, harvests, the elves. **Symbol:** an ice-blue two-handed sword. **Worshippers:** farmers, sailors seeking fair winds, elves. **Spell immunity:** 75%.
 
-Frey is a Vanir, son of Njord and Skadi, and lord of storms and calms. He rules the land of the elves, called Sylvaine, which gives Norse traders a ready story about the Known World's elf kingdom. The elves of Elderwold find this amusing.
+Frey is a Vanir, son of Njord and Skadi, and lord of storms and calms. He rules Álfheim, the land of the elves, and Norse traders like to say that Álfheim is Sylvaine. The elves of Elderwold find this amusing.
 
 **Powers.** Frey's +4 two-handed sword deals 2d10 to most foes, 5d10 to giants, and 10d10 to fire giants. His ship, **Skidbladnir**, carries all the gods and their mounts, sails at 600' per round wherever he commands, and folds into a 1-inch cube when not in use. He can be harmed only by +3 or better weapons.
 
@@ -2218,7 +2218,7 @@ Hel rules the dead who did not die in battle from her dismal palace in Niflheim.
 
 **Powers.** With a wave of her hand, Hel can afflict any being she looks at with plague, costing it 5 hp per round until it dies or is cured. Her +3 sword causes disease. Within 270' of her is an aura of withering that drains 20 hp from anyone who fails a save vs. spells. No physical weapon can harm her.
 
-**Clerics.** Any alignment; Hel's clerics are feared but needed, since they speak for the dead.
+**Clerics.** Neutral or Chaotic; Hel's clerics are feared but needed, since they speak for the dead.
 
 **Nature.** The stern queen of those who die of sickness, age and misfortune, the dead who do not fall in battle. She is grim and unforgiving, but not a fiend: she keeps what is hers and gives back nothing. She knows that one day, at Ragnarok, the dead will march.
 
@@ -2314,7 +2314,7 @@ AC −3 \[22\], Fighter 9 (99 hp), Att 3 attacks every 2 rounds × two-handed sw
 
 Skirnir is Frey's loyal servant, always at his side in battle, and he serves in Frey's place when the god is away from his elven kingdom. He wears +4 chainmail and wields a +3 two-handed sword.
 
-**Powers.** A split second before any blow or spell would end his life, Skirnir is teleported to Sylvaine, whether he wants to go or not.
+**Powers.** A split second before any blow or spell would end his life, Skirnir is teleported to Frey's elven realm, whether he wants to go or not.
 
 ### Creatures of the gods
 
@@ -2422,7 +2422,7 @@ Fossergrim are enchanted beings that live in waterfalls and look like normal men
 
 ## The Greek Gods (Aurelion, Saltmere, the Valdrenese nobility)
 
-The gods of Olympus are the state faith of the Empire of Aurelion. Their great temples stand beside the canal in the imperial capital, and the emperor rules with their blessing. The Saltmere Compact, closely allied to Aurelion, shares the faith and favors Poseidon and Hermes above the rest. In Valdren, the Greek gods are the official faith of the realm, kept by the Aurelian nobility who came with Duke Aurek, while the native people keep the Celtic gods and the old ways.
+The gods of Olympus are the state faith of the Empire of Aurelion. Their great temples stand beside the canal in the imperial capital, and the emperor rules with their blessing. The Saltmere Compact, long Aurelion's trading partner, shares the faith and favors Poseidon and Hermes above the rest. In Valdren, the Greek gods are the official faith of the realm, kept by the Aurelian nobility who came with Duke Aurek, while the native people keep the Celtic gods and the old ways.
 
 Many of the Greek gods are children of the **titans**, elder beings who ruled before mortals existed and needed no worship: the Unmade, as the Aurelians remember them. Their children gained their power from mortal worship and used it to overthrow the titans. Because they depend on mortals, the Greek gods share mortal faults: they are jealous, envious, petty, and quick to fly into a rage.
 
@@ -2512,9 +2512,9 @@ Poseidon is the brother of Zeus and Hades. He appears as a huge man and commands
 
 ### Hades
 
-**Hades** (Lord of the Underworld and the Dead) · *Greater god* · Chaotic
+**Hades** (Lord of the Underworld and the Dead) · *Greater god* · Lawful
 
-AC −1 \[20\], HD 30 (390 hp), Att 2 × sword (5d10 +12), THAC0 2 \[+17\], MV 240' (80'), SV D2 W2 P2 B2 S2, ML 12, AL Chaotic, XP —
+AC −1 \[20\], HD 30 (390 hp), Att 2 × sword (5d10 +12), THAC0 2 \[+17\], MV 240' (80'), SV D2 W2 P2 B2 S2, ML 12, AL Lawful, XP —
 
 **S** 24 **I** 24 **W** 20 **D** 24 **C** 25 **Ch** 24 (3 in his fearsome form)
 
@@ -2524,7 +2524,7 @@ Hades rules the realm of the dead that bears his name. In a good mood, speaking 
 
 **Powers.** Hades changes shape at will. If he is not in melee, his eyes can cast two *death spells* per round at a range of 120'. Touching his body with any non-metal object sets off an explosion of death rays in a 30' radius (save vs. death). He controls all things of earth and can reshape any amount of it in a word, turning a sword to dust or armor to gold (save allowed). He fights with a +4 sword. His chariot, drawn by nightmares, cannot be touched by mortals or gods while he rides it. He also owns a helm of invisibility, which he may use only against the enemies of Olympus.
 
-**Clerics.** Must be Chaotic. Favored weapon: sword.
+**Clerics.** Must be Lawful. Favored weapon: sword. *Deities & Demigods* makes Hades evil; this book keeps him Lawful, as the stern warden of the dead's order (see the conversion appendix).
 
 **Nature.** The stern and just warden of the dead, who sees every soul to its proper place. He is cold, possessive and unbending: a soul that belongs to him will come to him, sooner or later. He hates disorder among the dead above all things, which makes him the undead's oldest enemy.
 
@@ -3618,7 +3618,7 @@ AC −2 \[21\], HD 24 (344 hp), Att 2 × bow (1d10) or spear (3d10 +14), THAC0 4
 
 Tobadzistsini usually appears as a massively built man, but he changes shape at will. On a whim, he sometimes joins battles between tribes that interest him, either fighting himself or strengthening one side. Warriors promise him kills in battle, which are burned after the victory.
 
-**Clerics.** Any alignment. Favored weapon: spear. They are often found in the war bands when the clans unite under an elected war leader.
+**Clerics.** Neutral or Chaotic. Favored weapon: spear. They are often found in the war bands when the clans unite under an elected war leader.
 
 ### Heroes of the clans
 
@@ -3720,7 +3720,7 @@ Quetzalcoatl is also called Kukulcan, and in his aspect as god of the wind, Ehec
 
 **Powers.** In battle, Quetzalcoatl usually takes a monster's form and attacks with it. If he loses a great many hit points, he returns to the form he started the battle in, quadruples its powers, and attacks again. He fights until his side has won or he has been personally defeated. Nothing can harm him while it shares his current form: as a dragon, no dragon can hurt him, and as a magic-user, no spell can.
 
-**Clerics.** Any alignment. Favored weapon: club.
+**Clerics.** Lawful or Neutral. Favored weapon: club.
 
 **Nature.** The feathered serpent of the sky, who gave the southern peoples their laws, their calendar and their crafts. He is wise and merciful, and he teaches that a people lives by its laws or dies without them. He hates human sacrifice.
 
@@ -3748,7 +3748,7 @@ AC −2 \[21\], HD 30 (400 hp), Att 2 × claw (3d10), THAC0 2 \[+17\], MV any di
 
 **Casts as:** cleric 9, magic-user 15; fights as fighter 20; assassin 15; bard 6. **Spheres:** the sun, the moon and night, treachery, war, wealth. **Symbol:** a jaguar. **Worshippers:** the treacherous and the ambitious. **Spell immunity:** 85%.
 
-Tezcatlipoca is the sun that ripens the crops but also brings drought and famine, and he is the god of the moon and the night. He and his followers always plot the overthrow of Quetzalcoatl, and he is the patron of treacherous schemes and betrayal. He spreads disorder and war, but is also the source of wealth. He rarely takes physical form, preferring to remain invisible and ethereal; when he does, it is usually as a giant jaguar or bear. Sometimes he takes human form to pose as someone else in one of his schemes. Tezcatlipoca's part in Known World history is new to this book: around 1500 BC the elf Itzaran sold himself to him and, as his undying high priest, turned the Xocani priesthood against Quetzalcoatl and drove out the ruler Tavotzin, who became Tavoruk. His jaguar sign is still worn by the Tiger Clan of the Tavoruk plateau, whom his priests turned around 795 BC, and the obsidian dagger of his temple at Gorzhul ended the humanoids' Quest for a Blue Knife.
+Tezcatlipoca is the sun that ripens the crops but also brings drought and famine, and he is the god of the moon and the night. He and his followers always plot the overthrow of Quetzalcoatl, and he is the patron of treacherous schemes and betrayal. He spreads disorder and war, but is also the source of wealth. He rarely takes physical form, preferring to remain invisible and ethereal; when he does, it is usually as a giant jaguar or bear. Sometimes he takes human form to pose as someone else in one of his schemes. His part in Known World history, under In the Known World below, is new to this book.
 
 **Powers.** Each year, at a great festival, Tezcatlipoca's priests sacrifice a young, flawless captive who has been pampered for a full year beforehand. Adventurers stranded in the islands could find themselves chosen.
 
@@ -4050,7 +4050,7 @@ AC −8 \[27\], HD 24 (300 hp), Att 2 × fist (6d10), THAC0 4 \[+15\], MV 180' (
 
 **Casts as:** druid 14, magic-user 15, illusionist 15; fights as fighter 20. **Spheres:** the earth, the old world before Law and Chaos. **Symbol:** a dirty clenched fist. **Worshippers:** the Chaotic. **Spell immunity:** 90%.
 
-Darnizhaan was the greatest of the "Dead Gods", beings with godlike powers who ruled over everything before the coming of Law and Chaos. He was the god of the earth, but he fears all the new gods that roam the planes and will not come near one of them or their creatures.
+Veyrean lore calls Darnizhaan the greatest of the "Dead Gods", beings with godlike powers who ruled over everything before the coming of Law and Chaos, and makes him their god of the earth. Whatever he is, he fears all the new gods that roam the planes and will not come near one of them or their creatures.
 
 **Powers.** No manufactured item of any kind can harm Darnizhaan. There is a 5% chance he attacks anyone digging deeper than 100' into the earth, unless they are associated with Law or Chaos. The deep mines of Deepcairn make that a real danger.
 
@@ -4110,7 +4110,7 @@ AC −2 \[21\], HD 24 (189 hp), Att 1 × fist (8d8) or whirlwind, THAC0 4 \[+15\
 
 **Casts as:** any weather or wind spell, as a 20th-level magic-user, druid, or cleric; fights as fighter 18. **Spheres:** air elementals, wind, storms. **Symbol:** a tornado. **Worshippers:** air elementals. **Spell immunity:** 50%.
 
-Misha is a lord of the air elementals, with power over many beings of the elemental plane of air. No humans worship him.
+Misha is a lord of the air elementals, with power over many beings of the elemental plane of air. He has no priests; Caelanthe's wizards honor him instead.
 
 **Powers.** In 3 rounds, Misha can turn into a whirlwind 300' high, 60' across at the base and 180' across at the top, dealing 6d10 damage to everything it touches. Missile weapons cannot harm him, and only +4 or better weapons can. He can summon 1d20 air elementals of 16 HD to aid him in battle.
 
@@ -4300,8 +4300,8 @@ He advises adventurers and charges steep fees, such as killing a rare magical bi
 
 The Lords of Chaos are the patrons most princes would rather not admit to; the Lords of Law and the elemental lords are shared with Caelanthe.
 
-- **Saint Vesk of the Locks.** Lawful · thieves. A master thief who reformed, venerated by later generations as the patron of Veyre's thieves.
-- **Teodric of the Cup.** Lawful · martyrs and the persecuted. He manifests in those being tortured and breaks their bonds; the hidden patron of Veyrecourt's hunted clerics.
+- **Saint Vesk of the Locks.** Lawful · thieves. Veyre's name for **Votishal** (see *The Gods of Callowmere*): a master thief who reformed, venerated by later generations as the patron of Veyre's thieves.
+- **Teodric of the Cup.** Lawful · martyrs and the persecuted. Veyre's name for **Issek of the Jug** (see *The Gods of Callowmere*). He manifests in those being tortured and breaks their bonds; the hidden patron of Veyrecourt's hunted clerics.
 
 Every immigrant people brings its gods to Veyrecourt, and they survive behind the shutters of the **Street of Hidden Gods**: house-shrines, cellar temples and secret congregations. The **Ten Thousand Fists of Khan**, an underground sect sponsored by Torghul, smuggles in shamans and clerics to break the wizards' rule.
 
@@ -4361,7 +4361,7 @@ They arrive as armies of 10 to 10,000, depending on the summoner's power and the
 | Every 5,000 | 7th level |
 | 10,000 | 8th level |
 
-So 10,000 Kelmain troops are led by one 8th-level leader, two 7th, ten 6th, forty 5th, two hundred 4th, one thousand 3rd, and two thousand 2nd, for a total of 13,253 Kelmain. Ten troops come with one 3rd-level and two 2nd-level leaders. In a desperate hour, Veyrecourt's elected dictator might be tempted to summon them, and then have to deal with Kelmain who mean to keep the land.
+So 10,000 Kelmain troops are led by one 8th-level leader, two 7th, ten 6th, forty 5th, two hundred 4th, one thousand 3rd, and two thousand 2nd, for a total of 13,253 Kelmain. Ten troops come with one 3rd-level and two 2nd-level leaders. In a desperate hour, Veyrecourt's council of wizard-princes might be tempted to summon them, and then have to deal with Kelmain who mean to keep the land.
 
 ### Mist giant
 
@@ -5348,7 +5348,7 @@ The gods of Amaret are listed at their starved tiers; their tiers in *Deities & 
 | Zeus | G | Neutral | Sky, rulership, law |
 | Hera | G | Neutral | Marriage, intrigue |
 | Poseidon | G | Neutral | Sea, earthquakes, horses |
-| Hades | G | Chaotic | Death, the underworld |
+| Hades | G | Lawful | Death, the underworld |
 | Athena | G | Lawful | Wisdom, strategy |
 | Apollo | G | Neutral | Sun, prophecy, music, archery |
 | Ares | G | Chaotic | War, slaughter |
@@ -5430,7 +5430,7 @@ The AD&D stats in *Deities & Demigods* convert to OSE line by line with the rule
 | Magic resistance | Becomes spell immunity at the same percentage, capped at 90%. |
 | Psionics | Drop the psionic ability points. Keep any psionic disciplines that matter to the god's myth as spell-like powers usable at will or 3 times a day. |
 | Class levels | Map each class to its OSE Advanced equivalent (cleric, druid, fighter, illusionist, magic-user, paladin, ranger, thief, and so on). Levels above the OSE cap cast from the cap's spell table. |
-| Alignment | Lawful Good, Lawful Neutral, and most Neutral Good gods become **Lawful**. True Neutral, Chaotic Neutral, and Chaotic Good gods become **Neutral**. Every evil god becomes **Chaotic**, unless it is a tyrant of order, which the referee may keep Lawful. |
+| Alignment | Lawful Good, Lawful Neutral, and most Neutral Good gods become **Lawful**. True Neutral, Chaotic Neutral, and Chaotic Good gods become **Neutral**. Every evil god becomes **Chaotic**, unless it is a tyrant of order, which the referee may keep Lawful; this book keeps Hades Lawful. |
 | Ability scores | Keep them. Use the extended modifier table. |
 | Plane | The book's outer planes become a short line on where the god dwells. Use the Known World's own cosmology if preferred. |
 | Items and artifacts | Keep them as written descriptions. Convert any bonuses straight across. |

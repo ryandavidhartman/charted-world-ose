@@ -262,8 +262,37 @@ to. Fixed:
 
 Kept as descriptive names, like Black Eagle Barony: the Order of the
 Griffon, the Order of the White Drake, the Followers of the Air and of the
-Fire. Not yet done: the Gods book's stat-block descriptions and powers
-paragraphs (mostly *D&DG*-derived) were not read line by line in round 1.
+Fire.
+
+Round 2 (2026-10-29): the rest of the Gods book read line by line (every
+description, powers and clerics paragraph; stat lines were checked by
+script in item 3), plus a script comparing the Quick Reference with the
+entries (they agree). Fixed:
+- **Corallis:** the Mana rule and Lono's Makahiki now name the Trial of the
+  Fire Mountain, not a "royal tournament".
+- **Qasirah:** the chapter assumed one Emir ruling the land; it now speaks
+  of the emirs' houses (Dushara, *Faith in conflict*, a hook) and the
+  Emirates, and the great spring and Bel's temple are Al-Qasir's.
+- **Cleric alignments:** three gods allowed clerics of the opposed
+  alignment, against the Player's Guide's rule: Hel and Tobadzistsini are
+  now Neutral or Chaotic, Quetzalcoatl Lawful or Neutral.
+- **Hades is Lawful** (decided 2026-10-29), as `setting-decisions.md` had
+  it for the Mysteries of Hades: stat block, clerics, Quick Reference, the
+  conversion appendix's tyrant-of-order note, and the Player's Guide.
+- **Veyre's saints** (decided 2026-10-29): Saint Vesk of the Locks and
+  Teodric of the Cup are Veyre's names for Votishal and Issek of the Jug.
+- **Smaller fixes:** Thor is the Reaches' most popular god, not just
+  Vesthavn's and Austrheim's (his entry also says Sundvik); Frey rules
+  Álfheim, which Norse traders say is Sylvaine, and Skirnir is teleported
+  to Frey's realm, not to Sylvaine (a mechanical rename); Saltmere is
+  Aurelion's trading partner, not "closely allied" (it signed neutrality
+  pacts in 950 AC); Corellon's talisman is a crescent moon throughout;
+  Tezcatlipoca's history no longer appears twice; Darnizhaan's "Dead Gods"
+  are Veyrean lore, not fact; Misha has no priests but is honored by
+  Caelanthe's wizards (he had "no human worshippers"); the Kelmain entry's
+  "elected dictator" (Glantri's) is now the council of wizard-princes.
+- **Player's Guide:** the clan shaman no longer gives Shakak shamans (the
+  Gods book says no one prays to him).
 
 ## 8. March of Valdren (Karameikos) regional books (drafted pre-rename — not started)
 
