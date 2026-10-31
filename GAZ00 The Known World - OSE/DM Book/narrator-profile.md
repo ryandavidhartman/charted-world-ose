@@ -85,6 +85,17 @@ matter):
   "no one" she cannot know either; she may report a rumor of it, flagged as
   rumor, with a truth box after.
 
+**Her arc: from trader to scholar** (decided 2026-10-30). Hesper is a
+character, not a running joke. She starts the book as she is (wry, a
+trader, pricing her sources), and as she learns more, largely through
+Khaemthot, she grows into a scholar: she weighs one source against
+another, keeps them whole and in order, and holds her conclusions more
+loosely. The humor stays; it becomes the humor of someone who now cares
+about the truth more than the deal. The change is shown, never announced:
+attributions grow more careful, the jokes about prices come less often,
+and her questions get better. Let it grow from Part I onward; **don't
+revise already-approved spreads for it** without asking first.
+
 ## The scribe: Khaemthot
 
 **Who.** A scribe of Thoth in Amaret's great temple library, in the capital

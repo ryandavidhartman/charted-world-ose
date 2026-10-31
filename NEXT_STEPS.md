@@ -410,6 +410,10 @@ belongs on the Ysari spread.
    Were Never Made* (the names) and I.3 *The Watch No One Remembers* (the
    animals and the forgotten watches), both drafted, awaiting review; the
    spread list is renumbered to match. I.3 still needs an opener on the art list.
+   I.2 and I.3 approved and committed 2026-10-30. I.4 *The Binding*
+   (feature) drafted, awaiting review: its text fills about two and a
+   half pages, so the four pages need two more pictures (a large one of
+   the five witnesses or the prisons, and the Elder Sign in the dwarf's box).
 4. Before the real book uses the spread markup, fold `build_prototype.py`'s
    handling (md_in_html, attr_list, the ledger strip) into `build.py`.
 

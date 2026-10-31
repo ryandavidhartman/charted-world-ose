@@ -242,3 +242,135 @@ The watches are real wardenships. When the gods bound the Unmade, most temples t
 - A new Aurelian magistrate in Valdren orders a druids' sinkhole filled in, as a danger to cattle.
 </div>
 </div>
+
+## The Binding
+
+<!-- opener: dm01_opener_history.jpg -->
+<!-- spot: the-prisons dm06_spot_seal.jpg -->
+
+<div class="epigraph" markdown="1">
+We did not choose the gods. We screamed, and they were the ones who came.
+
+A Torghul shaman, at a horse-fair on the steppe, 990 AC. A good mare, which I could not afford and bought anyway.
+{: .attr }
+</div>
+
+Every people I have traded with has a story of a great war at the beginning of things, when the gods fought monsters for the world and won. I collected them for years as a curiosity, the way some captains collect shells. It was a long time before I laid them side by side, as I would lay out bills of lading from five ports for the same cargo, and saw that they were the same war.
+
+### Five witnesses
+
+Here are the witnesses. Each tells it from where its own people stood.
+
+<div class="voice" markdown="1">
+Odin and his brothers slew the frost giant, and his blood drowned the world, and they built the land again from his bones.
+
+A skald of Vesthavn, 984 AC. The same wedding as the end of the world; it was a long wedding.
+{: .attr }
+</div>
+
+<div class="voice" markdown="1">
+The Olympians cast the Titans down into the pit, and set a bronze wall around it, and a gate, and guards on the gate.
+
+A schoolmaster of Aurelion, teaching it to boys who were not listening, 979 AC. Free; I stood at the window.
+{: .attr }
+</div>
+
+<div class="voice" markdown="1">
+The gods of the Tuath broke the one-eyed Fomorians, who came out of the sea and the dark, and drove them back into it.
+
+A druid of Valdren, 983 AC. The same druid who wanted nothing.
+{: .attr }
+</div>
+
+<div class="voice" markdown="1">
+Ülgen of the high sky drove his brother Erlik Khan down under the earth, and there he rules the dead, and there he waits.
+
+The Torghul shaman of the mare, 990 AC.
+{: .attr }
+</div>
+
+<div class="voice" markdown="1">
+Out of Pō, the first night, the akua rose, and the dark went down beneath the sea, and the sea closed over it.
+
+A chant of Corallis, sung at a launching, 988 AC. I paid the singers, under protest.
+{: .attr }
+</div>
+
+Look at them as a merchant would. A monster from the dark, the deep or the cold; a war; a victory; and then, every time, the monster put *down*: into the pit, under the earth, beneath the sea. Not one of these stories kills its monster. They lock it away. Five ports, five clerks, five spellings, and one cargo.
+
+### Something answered
+
+The story under the stories, as far as I can piece it together, goes like this. Something broke in the far north three thousand years before Aurelion's first crown; I tell how in *The Working of the Unending Crown*. The things beneath the world woke. Fire fell from the sky, the seas rose, the world tipped like a ship taking a sea on her beam, and the land began to come apart.
+
+And the peoples of the world, who had lived three thousand years with no one listening, cried out to anything that might save them.
+
+Something answered. Every people says so, and every people says it was their own gods: the sky-king of the Northmen, the thunderer of Aurelion, the Dagda of the Tuath, the Eternal Sky of the steppe. Each people's gods came in its own shape, wearing its own weather. The Torghul shaman's words are the truest I have heard on it. Nobody chose. They screamed, and the gods were the ones who came.
+
+<div class="letter" markdown="1">
+Edrenne, Mistmoon 990
+{: .dateline }
+
+My friend of the sea: you write that the gods were born of terror, and you are pleased with the phrase. Do not use it in Edrenne. We teach that the gods were born of the first prayer. Terror is only what a prayer sounds like from outside the temple.
+
+But I will grant you this, since you are far away and the queen does not read my letters yet. When I copy the oldest hymns, the hand that wrote them shakes. Every copyist since has kept the shake, faithfully, letter by letter. No one has ever told a novice why.
+</div>
+
+<div class="truth" markdown="1">
+**The gods were born in that war.** No god existed before 3000 BC. The terror of the waking was the first true prayer, and each people's prayers gave birth to its own gods, shaped by its own fears and hopes. Each pantheon then fought the Unmade for its own people's corner of the world. Every creation myth is one witness's account of the same war, and none is wrong.
+</div>
+
+<div class="curtain" markdown="1">
+The War of the Gods takes the place of TSR's Great Rain of Fire, 3000 BC. The myths are those of *Deities & Demigods*; we have only noticed that they rhyme.
+</div>
+
+### The prisons
+
+The gods won. That much every temple agrees on. But they could not kill what they fought, any more than you can kill the sea, so they did what every story says: they locked it away. The sages call it **the Binding**. Here is what I have been able to learn of where the locks are, and I give it to you without the names, for reasons I have already explained.
+
+The drowned one was drowned: sunk in a city under the Sea of Ashmaw, south of my own islands, where it is said to dream. The Black Goat of the Woods was chained in caverns under the earth, in the country we now call the Shattered Reach; how that country came to be shattered is told in *The day the ground opened*. The King could not be held within the world at all, and was cast out beyond the stars. The Living Flame was sealed away in a realm of fire, though the Corallians say it keeps a door in a volcano on the Isle of Ashmaw, and I have never sailed close enough to find out. The gate was shut.
+
+Not every lock caught. The wind that walks never slept in the first place, and could not be caught; it keeps the frozen north, and the northern whalers know better than to ask its leave. The Center of All Things never rose at all, which the sages say is the only reason any of us are here. And the Messenger, the one of many faces, slipped away in the confusion and has walked free ever since. I mention that one last, because it is the one that keeps me awake.
+
+<div class="voice" markdown="1">
+Every story I know ends with the monster in the pit. My grandmother asked me once who keeps the key. I said the gods. She asked me who keeps the gods.
+
+A sailmaker of Brinehold, mending my mainsail, 991 AC. He charged me for the sail.
+{: .attr }
+</div>
+
+### The Elder Signs
+
+Every lock needs a seal. The gods sealed each prison with what the sages call **Elder Signs**: small stones, gray or greenish, cut in the shape of a five-pointed star. Every pantheon made them, during the Binding, and no living priest knows how.
+
+I have held one. A dwarf of Deepcairn showed it to me in 994 AC, in a velvet box, in a locked room, with two guards at the door; he wanted to know what Saltmere would pay for it. It was the size of my palm, cold, and heavier than stone should be. I did not buy it. I have never been sorry for a sale I did not make, except that one, and I do not know which way I am sorry.
+
+<div class="voice" markdown="1">
+You do not own one of those. You keep it, until something comes for it.
+
+The dwarf's guard, as I left, 994 AC. Unasked, and so free.
+{: .attr }
+</div>
+
+The watches I wrote of in *The watch no one remembers* were set over these seals, or so I believe. The gods won their war and locked the doors, and then they asked us to stand guard. Most of us have forgotten what we are guarding. The doors have not.
+
+<div class="truth" markdown="1">
+**The Binding is weakening.** It does not hold the Unmade by force alone: every rite their cults perform frays it a little, and one seal, over the Black Goat's prison, has already been dug up and lost. In 1000 AC the Binding is weaker than it has been since the war. Hesper does not know this; almost no one does.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** Every faith remembers the war; almost none knows the gods were born in it. The eldest priests of a few faiths know the Binding is weakening, and so do the cults' inner circles.
+
+**Who would kill to keep it.** The cults, who want the seals forgotten; temples that would rather not admit their gods are younger than the world.
+
+**Echoes.** The Shattered Reach (the broken prison); Corallis and Saltmere (the drowned one, the Isle of Ashmaw); the Northern Reaches (the wind that walks); Veyrecourt (wizards who study the gate); every land's creation myth.
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- The dwarf with the Elder Sign has been robbed. The thieves left the gold and took the box.
+- A scholar has collected nine creation myths and noticed what Hesper noticed. Three temples want the manuscript; one wants the scholar.
+- A temple's ancient altar-stone, cracked in an earthquake, turns out to have a small gray star set into its base.
+</div>
+</div>
