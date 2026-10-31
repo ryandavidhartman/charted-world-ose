@@ -445,3 +445,80 @@ I did not answer that letter for some months.
 - A wandering preacher of a starved god of Amaret is drawing crowds. Someone in Edrenne wants him protected, and someone else wants him stopped.
 </div>
 </div>
+
+## Raised by Prayer
+
+<div class="epigraph" markdown="1">
+He died, and we would not let him go. So he did not go.
+
+A Red Orc mercenary in Callowmere's pay, 985 AC, as his sergeant translated it for me. The sergeant charged me; the orc did not.
+{: .attr }
+</div>
+
+Every people says its great heroes went to the gods when they died. Most of them are being polite. But if the gods were born of prayer, as I have come to believe, then there is no reason prayer should stop at gods. A mortal honored widely enough, and long enough, might be raised up the same way.
+
+I would have liked the clearest proof of it to be a saint, or a philosopher, or at the very least a sea captain. It is an orc.
+
+### The king who was not let go
+
+I met him, or rather his worshipper, on a caravan road outside Callowmere, where the Republic hires Red Orcs to guard its wagons from other orcs. He was enormous, painted red from brow to belt, and hung with feathers and a little bag on a cord that his sergeant told me was a gri-gri, and not to touch.
+
+<div class="voice" markdown="1">
+Grokhar came out of the dead north, out of the ice, with nothing. The gri-gri floated before him, and he followed it south for steel, and he found it. When he died the tribe would not let him go. We sang him up. Now he rides in front of us, and when we must move or die, he sends the gri-gri again.
+
+The same Red Orc, 985 AC. He would not say more with his god's name in the air.
+{: .attr }
+</div>
+
+I took this for a war-story, and wrote it down as one. Then, years later, in a Callowmere archive, I found a copy of a winter-count of the Tavoruk clans, the painted hides on which they keep their years. It records a tribe of red-painted orcs who came in the year after their king's death, sacked the clans' chief city, and split into three nations, one of which settled in what is now the Shattered Reach. The clan that kept it had every reason to hate those orcs, which makes it an excellent witness. Its count and the orc's story agree.
+
+I did not want the first ascension I could prove to belong to an orc. The evidence is not obliged to flatter me.
+
+### An upstart, say the old gods
+
+Not every god welcomes a new arrival. The shamans of Gruumsh, the one-eyed god of the orcs, call Grokhar an upstart and a usurper, and in the Shattered Reach the two cults feud inside King Durgash's own army. That, more than anything, convinced me Grokhar was real. No one feuds with a story.
+
+<div class="truth" markdown="1">
+**Grokhar is a god.** He was a mortal orc king, dead in 1263 BC, raised to a demigod by his tribe's prayers; the tribe became the Red Orcs. He is the only humanoid god known to have been raised by worship. Once in a generation, when his people must move or die, he truly does send a floating gri-gri to lead them, and it always points toward plunder.
+</div>
+
+### How it is done
+
+Grokhar is not alone, though he is the best documented. The Tuath of Valdren say their hero Cú Chulainn was raised by their prayers after he died holding a ford against the gnolls, and that he still comes to their villages in the darkest hours; I tell that in *The Song of the Hound*. The Tavoruk clans say the same of the ancestor whose name they bear, in *The king who became a god*. The elves believe two of their great leaders passed beyond the world to their god's side, but even their priests will not swear to it.
+
+Every case I know of has three things in common. The hero was honored by a whole people, not a family. The honoring went on for generations, not years. And the people needed the hero badly. You cannot buy your way to it, or build a temple to yourself and wait. I know at least one prince who has tried.
+
+<div class="truth" markdown="1">
+Cú Chulainn and Tavoruk were truly raised by prayer. The elves' Thalorien and Sorrindel are matters of faith; leave them open. Raising takes generations of a whole people's worship: **no player character ascends within a campaign.** Their legends are made in life.
+</div>
+
+### The next one
+
+There may be another on the way. In Qasirah, the man who forged the emirates walked into the deep desert a century ago, seeking a road around death, and his followers have been praying for him ever since. I tell his story in *The Dream of the Desert Garden*. When I mentioned it to my friend in Edrenne, his answer was not what I expected.
+
+<div class="letter" markdown="1">
+Edrenne, Harvestmoon 987
+{: .dateline }
+
+My friend of the sea: every pharaoh of Nekhara expected to be raised up, and built a mountain of stone to be prayed to from. It almost never worked. The people would not do it on command. And when the last pharaohs saw that the slow road would not carry them, some of them went looking for a faster one.
+
+You know how that story ends. I would rather your desert king stayed lost.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** Every faith with a raised hero knows it; few outside them believe it. The gods know exactly how it is done.
+
+**Who would kill to keep it.** Rival cults, like Gruumsh's shamans, who would rather the newcomer were forgotten; the gods of a people, if a hero threatens to take their worshippers.
+
+**Echoes.** The Shattered Reach (Grokhar and Gruumsh); Valdren (the Hound); the Clans of Tavoruk; Sylvaine (Thalorien and Sorrindel); Qasirah (Al-Sahir).
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- A floating gri-gri appears over a Red Orc camp, and points straight at the party's home town.
+- A dying hero's followers ask the party to carry his story to every village in the land, before he is forgotten.
+- A prince builds a temple to himself and pays a congregation to pray in it. Something answers, and it is not him.
+</div>
+</div>
