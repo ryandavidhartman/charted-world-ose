@@ -195,11 +195,12 @@ once"):
   "the emperor who tried to cheat death"); a second story gets its own
   spread (the sleepers and the dragon ships become *What the ice kept*).
 
-**Length and art (proposed after the prototype, not yet decided).**
-Two pages hold about 1,250 words with one opener and the ledger strip, and
-no spot illustration. Proposed rule: ordinary topics get two pages and one
-picture; the great topics (Ys-Morath, Nekhara, the Binding) get four-page
-features with two or three pictures.
+**Length and art (decided 2026-10-30).** Every ordinary spread is
+exactly **two pages**, with one opener. A story told to the density rules
+runs about a page and a half; the spare half-page goes to **art** (a spot
+illustration) or one more quoted voice, never to more lore. The great
+topics (Ys-Morath, Nekhara, the Binding) get **four-page features** with two
+or three pictures.
 
 **The spread template** (as built in the prototype): title; a shallow
 opener (2.35in); an in-world epigraph across both columns; the narrator's

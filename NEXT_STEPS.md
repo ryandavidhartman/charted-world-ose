@@ -294,7 +294,7 @@ entries (they agree). Fixed:
 - **Player's Guide:** the clan shaman no longer gives Shakak shamans (the
   Gods book says no one prays to him).
 
-## 8. DM's Book rework (in progress; steps 1–2 done 2026-10-29; next: revise the prototype)
+## 8. DM's Book rework (in progress; steps 1–2 done 2026-10-29, prototype revised and length rule decided 2026-10-30; next: the spread list)
 
 The weakest of the three books: hard to follow and, worse, boring.
 
@@ -378,13 +378,21 @@ Hieroglyphs font (OFL). The elf's Ilvarethi quotation was cut to fit and
 belongs on the Ysari spread.
 
 **Pick up here (stopped for the night 2026-10-29):**
-1. Revise the prototype against the four density rules: the first truth
-   box down to the Ysari and the three Unmade, with a pointer to *The
-   Binding* for the waking; the sleepers and the dragon ships moved out to
-   their own spread, *What the ice kept*. Rebuild and show the user.
-2. Ask the user to decide the proposed length rule (two pages and one
-   picture for ordinary topics, four-page features for Ys-Morath, Nekhara
-   and the Binding).
+1. ~~Revise the prototype against the four density rules~~ (done
+   2026-10-30): the Working's spread now has two one-line truth boxes
+   (the Ysari and the three Unmade, pointing to *The Binding*; then the
+   crown and the blade), and *What the Ice Kept* is its own spread (the
+   lamps under the ice, the astronomer's journal, Corallis's fire-ships,
+   one truth box). `build_prototype.py` now builds any number of spreads,
+   each with an optional opener and spot; the second has no colour opener
+   yet, so the sleeper spot stands in. Both lean spreads run about a page
+   and a half.
+2. ~~Decide the length rule~~ (decided 2026-10-30): every ordinary
+   spread is exactly two pages with one opener, the spare half-page filled
+   by a spot or one more quoted voice, never more lore; four-page features
+   for Ys-Morath, Nekhara and the Binding. Recorded in
+   `narrator-profile.md`. The art list (step 4) must allow an opener and a
+   spot for every spread.
 3. Then step 3: list every spread of Parts I–V (title, its one story, its
    pages), for approval before writing Part I.
 4. Before the real book uses the spread markup, fold `build_prototype.py`'s
