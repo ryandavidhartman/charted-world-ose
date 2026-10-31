@@ -33,6 +33,16 @@ a merchant-prince's license. ("Merchant-prince" is canon; the class's rules
 belong to the Saltmere regional book.) Now retired from the sea to a
 counting-house in Brinehold, writing this.
 
+**Her look** (decided 2026-10-30, for the art; the prose need not
+describe her). Tall and rangy, with sun-browned, weathered skin and
+gray-green eyes. Dark brown hair cut short at the jaw, going iron-gray
+from her forties. A thin pale scar through her left eyebrow, from a
+parted line in her first year at sea. A small silver hoop in one ear, as
+Saltmere sailors wear. Always a long, dark-blue sea coat with brass
+buttons, salt-stained; from 980 AC a merchant-prince's silver signet
+ring. Her right forefinger is often ink-stained, more so as the book goes
+on. Prompts give her age for the scene (born c. 945 AC).
+
 **Why she writes.** Two reasons, one public and one private.
 - *Public:* Saltmere has been open to the world only since 991 AC, and she
   thinks her people know nothing of it. Knowledge is a cargo like any

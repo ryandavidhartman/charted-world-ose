@@ -1,9 +1,10 @@
 """Build draft spreads of the reworked DM's Book (NEXT_STEPS item 8).
-Usage: python3 build_prototype.py [source.md]  ->  source.pdf  (default prototype.md)
+Usage: python3 build_prototype.py [source.md ...]  ->  source.pdf  (default prototype.md;
+several sources are built in order into draft.pdf)
 Uses the book's own style.css, fonts and img/; the voice boxes are
 <div class="..." markdown="1"> blocks (md_in_html), attribution lines {: .attr }.
 Each ## heading starts a new spread. Art goes in comments right after the ##:
-<!-- opener: dm02_opener_ysmorath.jpg -->  under the title
+<!-- opener: dm02_opener_ysmorath.jpg -->  under the title (add top/bottom/30% to move the crop)
 <!-- spot: a-journal-from-brinehold dm05_spot_sleeper.jpg -->  before that ### id
 """
 import re, sys, markdown
@@ -14,15 +15,16 @@ def slug(value, separator='-'):
     v = re.sub(r'[^\w\s-]', '', value.lower()).strip()
     return re.sub(r'\s+', separator, v)
 
-src = sys.argv[1] if len(sys.argv) > 1 else 'prototype.md'
-stem = src.rsplit('.', 1)[0]
-md = open(src, encoding='utf-8').read()
+srcs = sys.argv[1:] or ['prototype.md']
+stem = srcs[0].rsplit('.', 1)[0] if len(srcs) == 1 else 'draft'
+md = '\n\n'.join(open(f, encoding='utf-8').read() for f in srcs)
 body = markdown.markdown(md, extensions=['tables', 'sane_lists', 'attr_list', 'md_in_html', TocExtension(slugify=slug)])
 sections = []
 for part in re.split(r'(?=<h2[^>]*>)', body)[1:]:
     h2, rest = re.match(r'\s*(<h2[^>]*>.*?</h2>)(.*)', part, flags=re.S).groups()
-    m = re.search(r'<!-- opener: (\S+) -->', rest)
-    opener = f'<figure class="opener"><img src="img/{m.group(1)}"></figure>' if m else ''
+    m = re.search(r'<!-- opener: (\S+)(?: (\S+))? -->', rest)
+    pos = f' style="object-position: center {m.group(2)}"' if m and m.group(2) else ''
+    opener = f'<figure class="opener"><img src="img/{m.group(1)}"{pos}></figure>' if m else ''
     for h3, img in re.findall(r'<!-- spot: (\S+) (\S+) -->', rest):
         rest = rest.replace(f'<h3 id="{h3}">', f'<figure class="spot"><img src="img/{img}"></figure><h3 id="{h3}">', 1)
     rest = re.sub(r'<!-- (opener|spot): .*? -->\s*', '', rest)

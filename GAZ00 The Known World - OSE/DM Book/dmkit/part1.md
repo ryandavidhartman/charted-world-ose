@@ -1,7 +1,8 @@
 ## The Silence of the Maker
 
-<!-- opener: dm04_opener_cosmology.jpg -->
+<!-- opener: dm09_opener_maker.jpg -->
 <!-- spot: a-proof-for-sale dm08_spot_secrets.jpg -->
+
 
 <div class="epigraph" markdown="1">
 Every temple in this city will tell you who made the world. Walk to the next temple and ask again.
@@ -90,6 +91,8 @@ The Maker stands where TSR's Known World put its Immortals and their source of p
 ## The Things That Were Never Made
 
 <!-- opener: dm04_opener_cosmology.jpg -->
+<!-- spot: a-name-in-wax dm10_spot_wax.jpg -->
+
 
 <div class="epigraph" markdown="1">
 Mend what the sea tears. Keep what the sea gives. Name nothing the nets bring up.
@@ -181,7 +184,9 @@ The Unmade are the Cthulhu Mythos of *Deities & Demigods*, recast: not visitors 
 
 ## The Watch No One Remembers
 
-<!-- spot: the-guest-no-one-wants dm06_spot_seal.jpg -->
+<!-- opener: dm11_opener_headland.jpg -->
+<!-- spot: the-guest-no-one-wants dm12_spot_lamp.jpg -->
+
 
 <div class="epigraph" markdown="1">
 Keep the fire lit and the deep place watched, and do not ask the deep place why.
@@ -246,7 +251,10 @@ The watches are real wardenships. When the gods bound the Unmade, most temples t
 ## The Binding
 
 <!-- opener: dm01_opener_history.jpg -->
+<!-- spot: five-witnesses dm14_spot_witnesses.jpg -->
 <!-- spot: the-prisons dm06_spot_seal.jpg -->
+<!-- spot: the-elder-signs dm13_spot_elder_sign.jpg -->
+
 
 <div class="epigraph" markdown="1">
 We did not choose the gods. We screamed, and they were the ones who came.
@@ -377,6 +385,9 @@ The watches I wrote of in *The watch no one remembers* were set over these seals
 
 ## How a God Is Made, and How One Dies
 
+<!-- opener: dm15_opener_temples.jpg -->
+<!-- spot: gods-go-where-their-people-go dm16_spot_ship_shrine.jpg -->
+
 <div class="epigraph" markdown="1">
 Every name spoken lives.
 
@@ -447,6 +458,9 @@ I did not answer that letter for some months.
 </div>
 
 ## Raised by Prayer
+
+<!-- opener: dm17_opener_red_orcs.jpg -->
+<!-- spot: the-king-who-was-not-let-go dm18_spot_orc_guard.jpg -->
 
 <div class="epigraph" markdown="1">
 He died, and we would not let him go. So he did not go.
@@ -525,6 +539,9 @@ You know how that story ends. I would rather your desert king stayed lost.
 
 ## When a Prayer Reaches the Wrong Ear
 
+<!-- opener: dm19_opener_false_hero.jpg -->
+<!-- spot: the-god-who-answered-kindly dm20_spot_mirror.jpg -->
+
 <div class="epigraph" markdown="1">
 Pray with your eyes open.
 
@@ -595,6 +612,9 @@ That is the question I have been left with, and I have put it to priests of six 
 
 ## The Council of the Dead
 
+<!-- opener: dm21_opener_stranger.jpg -->
+<!-- spot: one-land-many-doors dm07_spot_lords.jpg -->
+
 <div class="epigraph" markdown="1">
 Leave a chair by the door. It is rude to keep it standing.
 
@@ -664,6 +684,9 @@ It is not for the dead, you understand. It is so that someone has said them. Osi
 
 ## The Dragons' Grudge
 
+<!-- opener: dm22_opener_dragons.jpg 15% -->
+<!-- spot: the-old-man-on-the-road dm23_spot_old_man.jpg -->
+
 <div class="epigraph" markdown="1">
 Where are the Pale Lords? Tell me, and I will leave your village standing.
 
@@ -731,6 +754,9 @@ I will be honest, since this ledger is meant to be. I do not love Corallis, and 
 </div>
 
 ## Small Gods of Springs and Doorways
+
+<!-- opener: dm24_opener_spring.jpg -->
+<!-- spot: the-thirteen dm25_spot_whale.jpg -->
 
 <div class="epigraph" markdown="1">
 Every spring has a master. Drink first, then pay; but pay.

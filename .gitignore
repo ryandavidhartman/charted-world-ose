@@ -5,6 +5,8 @@ The_Known_World_DMs_Book.pdf
 The_Known_World_Players_Guide.pdf
 prototype.pdf
 part[0-9]*.pdf
+front.pdf
+draft.pdf
 
 # Original build-kit archives — redundant once extracted into source form.
 *.zip

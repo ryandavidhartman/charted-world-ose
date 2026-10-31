@@ -423,6 +423,43 @@ belongs on the Ysari spread.
    Grudge* (needs an opener) approved and committed. I.10 *Small Gods
    of Springs and Doorways* drafted, awaiting review (needs an opener):
    the last spread of Part I.
+   I.10 approved and committed: **Part I is drafted** (ten spreads).
+   **Part I art list (2026-10-30):** 17 new prompts, `dm09`–`dm25`,
+   appended to `DM Book/The_Known_World_DMs_Book_Art_Prompts.txt` in the
+   existing style (openers told to keep the subject in the middle band,
+   since spreads crop them to a shallow strip). Every spread gets an
+   opener and a spot:
+
+   | Spread | Opener | Spot |
+   |---|---|---|
+   | I.1 The Silence of the Maker | dm09 maker (new) | dm08 secrets |
+   | I.2 The Things That Were Never Made | dm04 cosmology | dm10 wax (new) |
+   | I.3 The Watch No One Remembers | dm11 headland (new) | dm12 lamp (new) |
+   | I.4 The Binding (feature) | dm01 history | dm06 seal; dm13 Elder Sign; dm14 witnesses (new) |
+   | I.5 How a God Is Made | dm15 temples (new) | dm16 ship shrine (new) |
+   | I.6 Raised by Prayer | dm17 Red Orcs (new) | dm18 orc guard (new) |
+   | I.7 When a Prayer Reaches the Wrong Ear | dm19 false hero (new) | dm20 mirror (new) |
+   | I.8 The Council of the Dead | dm21 stranger (new) | dm07 lords |
+   | I.9 The Dragons' Grudge | dm22 dragons (new) | dm23 old man (new) |
+   | I.10 Small Gods of Springs and Doorways | dm24 spring (new) | dm25 whale (new) |
+
+   **Rendered and placed 2026-10-30.** All 17 prepared into `img/` and set
+   in `part1.md`; every ordinary spread now fills exactly two pages, and
+   *The Binding* three (with three spots). Hesper's look (now in
+   `narrator-profile.md`) holds across the deathbed and spring paintings.
+   An opener's crop can be moved with a second word in its comment
+   (`<!-- opener: dm22_opener_dragons.jpg 15% -->`, used to keep Tiamat's
+   heads in the strip). Known mismatch: in `dm21` the gray stranger stands
+   by the door, while the text has it sitting in the chair.
+   **Front matter drafted 2026-10-30** (`dmkit/front.md`): *How to Read
+   This Book* (one page: the book's purpose, Hesper named at once, the
+   five voices with a sample of each, the spreads and the ledger strip)
+   and Hesper's preface, *To Whoever Buys This Ledger* (her one admission
+   of the nameless god, how she met Khaemthot, signed Thawmoon 1000 AC).
+   Build with `python3 build_prototype.py front.md part1.md` to
+   `draft.pdf`. The preface fills one page; it needs an opener (a
+   frontispiece of Hesper at her desk in Brinehold, prompt `dm26` in the
+   art prompts file) to fill its two.
 4. Before the real book uses the spread markup, fold `build_prototype.py`'s
    handling (md_in_html, attr_list, the ledger strip) into `build.py`.
 
