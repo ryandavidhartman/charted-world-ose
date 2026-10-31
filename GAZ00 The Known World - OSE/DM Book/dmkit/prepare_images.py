@@ -17,9 +17,13 @@ PAPER = (0xfb, 0xf6, 0xea)  # #fbf6ea
 def process_opener(name):
     im = Image.open(f'{SRC_DIR}/{name}').convert('RGB')
     w, h = im.size
-    target_h = w // 2  # crop to exactly 2:1
-    top = (h - target_h) // 2
-    im = im.crop((0, top, w, top + target_h))
+    if w >= 2 * h:  # wider than 2:1: crop the sides instead
+        left = (w - 2 * h) // 2
+        im = im.crop((left, 0, left + 2 * h, h))
+    else:  # crop to exactly 2:1
+        target_h = w // 2
+        top = (h - target_h) // 2
+        im = im.crop((0, top, w, top + target_h))
     im.save(f'{DST_DIR}/{name}', quality=92)
 
 

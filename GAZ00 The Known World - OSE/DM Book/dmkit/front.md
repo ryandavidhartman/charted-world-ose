@@ -57,10 +57,12 @@ Dates are given as AC (after the crowning of Aurelion's first emperor) or BC (be
 
 ## To Whoever Buys This Ledger
 
-<div class="epigraph" markdown="1">
-Write it down, then. Nothing written is ever wholly lost.
+<!-- opener: dm26_opener_hesper.jpg -->
 
-Khaemthot of Edrenne, in a letter, Bloommoon 999 AC, when I told him I meant to write this.
+<div class="epigraph" markdown="1">
+A cargo not written down is a cargo stolen.
+
+A saying of the Saltmere factors, taught to every ship's boy, as it was to me in 957 AC.
 {: .attr }
 </div>
 
@@ -89,6 +91,19 @@ I will say this once and not again.
 My people pray to a god who sent us Maldred and then lost his name. We are Maldredists, a small faith in the isles; our clerics pray, and are answered, by a power none of us can name. He answers us still. Somewhere in the world, I have always thought, someone must remember what to call him. I have spent thirty years buying every scrap of old lore I could find, in the hope that one of them would hold it.
 
 I have not found them yet. Perhaps you will.
+
+When I wrote to Khaemthot that I meant to put it all in a book, this was his answer.
+
+<div class="letter" markdown="1">
+Edrenne, Bloommoon 999
+{: .dateline }
+
+My friend of the sea: write it down, then. Nothing written is ever wholly lost. A thing that is only remembered dies with the last who remembers it; a thing that is written waits, sometimes a very long time, for someone to read it. Nekhara forgot because it burned its books. Do not be modest, and do not leave anything out because you think it foolish. The foolish things are often the ones that last.
+
+You call it a ledger. Here we would call it a book of names, which is the same thing, kept for a different reason. If you find the name you have been looking for, write that one down first.
+
+The queen asks to be remembered to you. It is two years now since she gave me the keys to the lower archive, and I work there most nights. It is very quiet. I think you would like it.
+</div>
 
 ### What follows
 

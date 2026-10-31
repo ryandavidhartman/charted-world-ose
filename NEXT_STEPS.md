@@ -457,9 +457,11 @@ belongs on the Ysari spread.
    and Hesper's preface, *To Whoever Buys This Ledger* (her one admission
    of the nameless god, how she met Khaemthot, signed Thawmoon 1000 AC).
    Build with `python3 build_prototype.py front.md part1.md` to
-   `draft.pdf`. The preface fills one page; it needs an opener (a
-   frontispiece of Hesper at her desk in Brinehold, prompt `dm26` in the
-   art prompts file) to fill its two.
+   `draft.pdf`. The preface has its frontispiece (`dm26`, Hesper at her
+   desk in Brinehold) and Khaemthot's full reply to her plan ("write it
+   down, then"); its epigraph is now a Saltmere factors' saying.
+   `prepare_images.py` now crops renders wider than 2:1 at the sides
+   instead of padding them.
 4. Before the real book uses the spread markup, fold `build_prototype.py`'s
    handling (md_in_html, attr_list, the ledger strip) into `build.py`.
 
