@@ -592,3 +592,72 @@ That is the question I have been left with, and I have put it to priests of six 
 - The party's own cleric has a dream in which their god asks for something cruel.
 </div>
 </div>
+
+## The Council of the Dead
+
+<div class="epigraph" markdown="1">
+Leave a chair by the door. It is rude to keep it standing.
+
+The midwife at my father's deathbed, setting out a chair, 974 AC.
+{: .attr }
+</div>
+
+Every people sends its dead somewhere different. The Aurelians send them down to Hades, the Northmen to Hel's hall or Odin's, the Amareti to the scales of Osiris; we Maldredists, who have no god of the dead, simply commend them to the god we cannot name and hope he keeps good records. For years I took it for granted that there must be as many lands of the dead as there are peoples. It was only when I began to set my sources side by side that I saw how badly the stories fit that idea. The gods of the dead in different faiths know each other. They quarrel, in the myths, over particular souls. They keep, as one Kesari tale has it, *minutes*.
+
+### One land, many doors
+
+The first person to say it plainly to me was a woman of the Mysteries of Hades in Valdren, the Aurelian faith that hunts the undead there. She had risen high in it, and was dying, and said she no longer cared what her superiors thought.
+
+<div class="voice" markdown="1">
+At the third grade they tell you Hades rules the dead. At the fifth they tell you he does not rule them alone. I never reached the seventh. I expect I shall find out the rest soon enough.
+
+An initiate of the Mysteries of Hades, near Kestrel, 989 AC. She died that winter.
+{: .attr }
+</div>
+
+<div class="truth" markdown="1">
+**The dead have one land and many lords.** The Land of the Dead is ruled jointly by a council of gods, one for each great human people: Hades, Osiris, Hel and their peers. The dead go to the gods of the faith they followed in life; elves pass to their own god, dwarves to Moradin's forge, halflings to Yondalla. The Unmade claim the souls of those who served them. *Gods of the Known World* names every Lord under *The Lords of Death*.
+</div>
+
+### The gray stranger
+
+My father died in his bed in 974 AC, on the island where I was born. I was home from the sea for the first time in four years. The midwife who had brought me into the world came to sit with him at the end, and the first thing she did was set an empty chair by the door.
+
+Late in the night I looked up and there was someone in it. A traveler, I thought, in a gray cloak, waiting out the rain. I remember that I nodded, and that the stranger nodded back. I do not remember the face, though I have tried for twenty-six years. When I looked again my father had gone, and so had the stranger, and the chair was empty, and the rain had stopped.
+
+I have since learned that this is a common story. In Callowmere, which honors it as a god, it is called Death. Elsewhere it has no name at all, only a chair by the door. The sages call it **the Collector**, and say it keeps a ledger of the hours: so many souls, at such a time, in such a place. I have kept ledgers all my life. I find I do not mind the thought of my father's name written in a careful hand, in a book that balances.
+
+<div class="truth" markdown="1">
+**The Collector is the council's agent.** It carries out the dying the Lords of Death decree, neither cruel nor kind, patient with the dying and unyielding with cheats. It rarely fails. The god Callowmere honors as Death is the Collector; no mortal knows it.
+</div>
+
+### Those who will not go
+
+If the dead have a council and the council has a clerk, then the undead are something very simple: debts unpaid. Every ghost, every walking corpse, every vampire is a soul that has refused to go where it was sent. Undeath has no patron god; no Lord of Death claims them. It is why the Mysteries of Hades hunt them with such zeal, and why, I think, the old soldiers and midwives leave the chair by the door. It is better manners to be ready.
+
+<div class="letter" markdown="1">
+Edrenne, Dawnmoon 975
+{: .dateline }
+
+My friend of the sea: I am sorry for your news, which I have only now received. You ask what we do for the dead. On the feast of Osiris we read their names aloud in the temple, as many as we have. We have fifteen centuries of the dead of Nekhara whom no one living remembers, and we read until our voices give out. We will never finish.
+
+It is not for the dead, you understand. It is so that someone has said them. Osiris is very tired, and very patient, and it is the least we can do.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** Every faith knows its own Lord of the Dead; only the highest initiates of a few know that the Lords sit as one council. No mortal knows that Callowmere's Death is the Collector.
+
+**Who would kill to keep it.** Few; but every undead thing has reason to fear those who know, and the Mysteries of Hades guard their upper grades closely.
+
+**Echoes.** Valdren (the Mysteries of Hades); Callowmere (Death); Amaret (Osiris and the reading of the names); Kesaria (the Judge of the Dead).
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- The Collector arrives for a character, and the hour is wrong: someone has swapped two names in its ledger.
+- A gambler claims he once beat a gray stranger at dice, and the stranger is coming back for a rematch.
+- A dying initiate of the Mysteries offers to tell the party what is taught at the seventh grade, if they will guard her bed tonight.
+</div>
+</div>
