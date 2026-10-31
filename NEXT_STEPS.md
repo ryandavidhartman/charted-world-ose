@@ -414,6 +414,8 @@ belongs on the Ysari spread.
    (feature) drafted, awaiting review: its text fills about two and a
    half pages, so the four pages need two more pictures (a large one of
    the five witnesses or the prisons, and the Elder Sign in the dwarf's box).
+   I.4 committed 2026-10-30. I.5 *How a God Is Made, and How One Dies*
+   drafted, awaiting review (no art yet: needs an opener).
 4. Before the real book uses the spread markup, fold `build_prototype.py`'s
    handling (md_in_html, attr_list, the ledger strip) into `build.py`.
 

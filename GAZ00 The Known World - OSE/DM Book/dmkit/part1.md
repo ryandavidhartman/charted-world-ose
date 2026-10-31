@@ -374,3 +374,74 @@ The watches I wrote of in *The watch no one remembers* were set over these seals
 - A temple's ancient altar-stone, cracked in an earthquake, turns out to have a small gray star set into its base.
 </div>
 </div>
+
+## How a God Is Made, and How One Dies
+
+<div class="epigraph" markdown="1">
+Every name spoken lives.
+
+Carved over the door of the temple library of Thoth in Edrenne, as Khaemthot copied it for me in his first letter, 970 AC.
+{: .attr }
+</div>
+
+In Callowmere there is a street where every faith in the world keeps a temple, and they fight over the plots the way captains fight over berths in a crowded harbor. I used to think it was vanity. A priest of Hermes, of all people, set me right.
+
+<div class="voice" markdown="1">
+You think this is a house for the god? It is a door. Where no one prays, he cannot come in. Every temple on this street is a door held open, and every priest on it would nail the next one shut if the Council let him.
+
+A priest of Hermes in Callowmere, 981 AC. He asked for a donation; I made one, which I think surprised us both.
+{: .attr }
+</div>
+
+### Where the gods are strong
+
+That is the whole secret of the gods, as far as I can tell, and it explains more than any sermon. The gods were born of prayer, and they live on it still. A god is mighty where its people honor it, weaker where few remember it, and helpless where no one does.
+
+I did not take the priest's word for it. Over the years I asked every cleric I carried as a passenger the same question: can you pray up your strongest spells here, as easily as at home? The answers were remarkably consistent, for clerics. At home, yes. In a city with a temple of their own, yes, so long as they stayed near it. At sea, or in a land where no one knew their god, only the small prayers came. A priest of Thor told me, in some disgust, that four days out of Vesthavn he could barely mend a cut.
+
+<div class="truth" markdown="1">
+**This is a rule as well as lore.** Where most people honor a god, its clerics regain spells normally. Where it has only a temple or a community, they regain spells normally within a mile of a temple, and only 1st- to 3rd-level spells elsewhere. Where no one honors it, only 1st and 2nd. See *Where the gods are strong* in *Gods of the Known World*.
+</div>
+
+### Gods go where their people go
+
+It follows that a god cannot simply conquer another's country. To win a land, a god must win its people, which is why the real wars of the gods are fought by missionaries, and by men with torches outside other people's temples.
+
+It follows too that when a people moves, its gods move with it. The Aurelians brought the Olympians across the sea with them; the Northmen carried their gods in the longships. Every Saltmere vessel I ever sailed in had a shrine below decks, and I used to think it was for luck. I know better now. We were carrying the gods with us, so they could reach us where we were going.
+
+### How a god dies
+
+And it follows, last of all, that a god can die. My friend in Edrenne explained it to me, in a letter I have kept with more care than most of my contracts.
+
+<div class="letter" markdown="1">
+Edrenne, Frostmoon 978
+{: .dateline }
+
+My friend of the sea: you ask why we copy every name, even of gods no one prays to. Because a god is a name held in common. While a people says it, the god lives. When they stop, the god does not fall in battle; it fades, as a voice fades when the listeners leave the hall. Nekhara stopped saying the names of its gods, and in a generation they were starving. Only our prayers on this island keep them alive, and small.
+
+That is why the scribes of Thoth copy everything. We are not keeping books. We are keeping gods.
+</div>
+
+I did not answer that letter for some months.
+
+<div class="truth" markdown="1">
+**The starved gods can rise.** Amaret's gods are a tier weaker than their full strength, kept alive by one small kingdom's worship; only Anubis, whom the Sabuti never stopped honoring as Inpu, is whole. If their worship spreads again, with new temples that flourish for a generation, they regain their full power. Every one of them knows it, and some will do almost anything to bring it about. How Nekhara forgot is told in *The Forgetting*.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** Every priest knows that power follows worship. Few will say aloud that a god can die; Amaret's priests say it often.
+
+**Who would kill to keep it.** Not a secret so much as a war: every temple would close its rivals' doors if it could.
+
+**Echoes.** Callowmere (the street of temples); Amaret (the starved gods); Saltmere (a faith whose god has no name); every land's missionaries.
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- A Callowmere temple burns in the night. Three rival faiths blame each other; a fourth quietly buys the plot.
+- A shipwrecked priest on a foreign shore finds his god cannot hear him, and hires the party to get him to the nearest temple.
+- A wandering preacher of a starved god of Amaret is drawing crowds. Someone in Edrenne wants him protected, and someone else wants him stopped.
+</div>
+</div>
