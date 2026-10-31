@@ -729,3 +729,83 @@ I will be honest, since this ledger is meant to be. I do not love Corallis, and 
 - An old man shares the party's campfire, with a cage of seven silent birds, and asks about the dragon they killed last year.
 </div>
 </div>
+
+## Small Gods of Springs and Doorways
+
+<div class="epigraph" markdown="1">
+Every spring has a master. Drink first, then pay; but pay.
+
+My Torghul guide, at a spring below a mountain pass, 990 AC.
+{: .attr }
+</div>
+
+Most people, most days, do not deal with gods. The gods are far off and busy, and you do not trouble a king about a leaking roof. What most people deal with, in every land I know, are smaller powers: the spirit of a spring, a mountain pass, a reef, a hearth, a family's dead. The sages call them all **spirits**, and say they were born alongside the gods, of the same first prayers, and of every prayer since that was too small to raise a god. A fisherman asking the reef to spare his nets is not praying to anyone in particular. Something hears him anyway.
+
+Spirits are not worshipped, as a rule. They are bargained with. On that, at least, I am qualified to speak.
+
+### The master of the pass
+
+In 990 AC I crossed the steppe with a Torghul guide and a mare I had bought, rather against my judgment, at a horse-fair. At the foot of every pass, and beside every spring, my guide stopped, poured out a little milk, and said a few words. At the third spring I was tired, and thirsty, and in a hurry, and I drank, and did not pay.
+
+The mare went lame on the pass that afternoon. My guide said nothing at all. He rode back down to the spring, alone, with the last of our milk, and came back an hour later, and the next morning the mare was sound.
+
+I have told this story to a great many sensible people, and they have all explained it to me: a stone in the hoof, a strained tendon, a night's rest. I have no way to test it. I note only that I paid at every spring for the rest of the journey, and that I still do, at every spring I pass, in every country.
+
+<div class="voice" markdown="1">
+The spirit of the place is the master of the place. You are a guest. A guest who does not greet the master is not a guest; he is a thief. We do not say this to be pious. We say it so that you will get home.
+
+My Torghul guide, that night, 990 AC.
+{: .attr }
+</div>
+
+### The family at the hearth
+
+The spirits nearest to most people are their own dead. The Torghul keep little felt figures of their honored ancestors in every tent, and feed them milk and fat; a family that neglects them has bad luck, and knows why. The Tuath leave a bowl out at the door on certain nights. In Corallis, of all places, I found the custom I love most: every family there has a guardian spirit, an ancestor who takes the shape of an animal, a shark or an owl or a turtle, and watches over them.
+
+<div class="voice" markdown="1">
+My grandfather is a shark. I have never eaten shark, and I never will, and when I went over the side in the storm, something big came up under me and pushed me back against the hull until they could haul me in. You can believe it or not. I know who it was.
+
+A net-fisher of Corallis, 988 AC.
+{: .attr }
+</div>
+
+My own people leave the first fish of the season on the rock at the harbor mouth. I asked my father once whom it was for. He said it was for the rock.
+
+<div class="truth" markdown="1">
+**The spirits are real.** They are mostly Neutral, bargained with rather than worshipped, and a slight to one has consequences at the referee's discretion: a lame horse, a lost path, fouled water. Kept faith earns small help in return. Each regional book gives its land's spirits; *Gods of the Known World* gives the steppe's, the isles' and the desert's.
+</div>
+
+### The Thirteen
+
+There is one more kind of spirit, and every people I know believes in it, which is rare. It is said that of every kind of beast there are thirteen perfect ones, wise as any person, the models for all the rest of their kind; and that when their kind is wronged badly enough, they come.
+
+<div class="voice" markdown="1">
+Captain Hallvard killed whales for forty years, more than any man in Vesthavn, and was proud of it. The year he took a cow and her calf both, a whale came up under his ship in a flat calm, white as bone and longer than the ship, and looked at him. Just looked. He sailed home and never went out again.
+
+A Vesthavn harpooner, who had sailed with the captain, 988 AC.
+{: .attr }
+</div>
+
+I have no evidence for the Thirteen beyond stories like this one, and I have a great many stories like this one. Every hunter I have met speaks of them with a care that does not sound like superstition.
+
+<div class="truth" markdown="1">
+**The Thirteen of Every Kind are real.** There are thirteen perfect, intelligent specimens of every kind of animal, and they come to aid their kind when it, or a key member of it, is gravely wronged. Some mortals worship them, hoping to use them; that never ends well.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** Everyone knows of spirits; most people keep faith with a few. Shamans, kahuna and druids know them best.
+
+**Who would kill to keep it.** No one keeps spirits secret. But a spirit slighted, or a sacred place spoiled, can make enemies of a whole village.
+
+**Echoes.** The Torghul Khanate (the masters of springs and passes, the ancestor figures); Corallis (the family guardians); Valdren (the bowl at the door); the Clans of Tavoruk; every land.
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- An Aurelian engineer's new road runs past a spring without stopping. Every horse that uses it goes lame.
+- A beast the party hunted for sport turns out to have been one of the Thirteen of its kind. Twelve remain.
+- A Corallian family's shark guardian has started following the wrong ship.
+</div>
+</div>
