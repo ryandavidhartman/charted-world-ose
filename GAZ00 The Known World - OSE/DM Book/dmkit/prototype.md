@@ -49,12 +49,12 @@ The queen asked after you, by the way. I had not known she read my letters. She 
 The Pale Lords are the **Ysari**, an inhuman elder race kin to the elves. The Living Flame is **Cthuga**, the Wind that Walks is **Ithaqua**, and the gate Aelrhyn opened is **Yog-Sothoth**: all three are Unmade, powers older than the gods. Khaemthot's hymn is right; how the gods answered the fire is told in *The Binding*.
 </div>
 
-### The crown and the sword
+### The crown
 
-They say Aelrhyn sits enthroned in his frozen city still, with his crown on his head; that is the Unending Crown the Working is named for. They say, too, that his sword flew burning from the dying city and came down somewhere in the world, still hungry. Three different men have tried to sell me that sword. None of them had it.
+They say Aelrhyn sits enthroned in his frozen city still, with his crown on his head. That is the Unending Crown the Working is named for, and I have met three men who meant to go north and take it. I have met none who came back. As for his sword, which they say flew burning from the city, that is a story of its own, and I tell it in *Aelrhyn's blade*.
 
 <div class="truth" markdown="1">
-Both stories are true. The Unending Crown is still on Aelrhyn's head, under the ice. **Aelrhyn's blade**, bound with a fragment of Cthuga's fire, is somewhere in the world, waiting to be found.
+The story is true. Aelrhyn sits under the ice in frozen Ys, wearing the Unending Crown: the greatest artifact in the world, and still on its owner's head.
 </div>
 
 <div class="curtain" markdown="1">
@@ -75,7 +75,7 @@ Aelrhyn is a deliberate nod to Michael Moorcock's Elric: the last emperor of a c
 
 - A Morathine house hires the party to buy back every copy of its catechism, starting with Hesper's.
 - An elf offers the party a fortune to steal one page of Hesper's ledger.
-- A fourth man offers Aelrhyn's sword for sale. This one has it.
+- A fourth adventurer recruits the party to go north for the crown. He has a map, and it is genuine.
 </div>
 </div>
 

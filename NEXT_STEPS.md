@@ -294,7 +294,7 @@ entries (they agree). Fixed:
 - **Player's Guide:** the clan shaman no longer gives Shakak shamans (the
   Gods book says no one prays to him).
 
-## 8. DM's Book rework (in progress; steps 1–2 done 2026-10-29, prototype revised and length rule decided 2026-10-30; next: the spread list)
+## 8. DM's Book rework (in progress; steps 1–2 done 2026-10-29, prototype revised and length rule decided 2026-10-30; spread list drafted 2026-10-30; next: write Part I)
 
 The weakest of the three books: hard to follow and, worse, boring.
 
@@ -393,8 +393,15 @@ belongs on the Ysari spread.
    for Ys-Morath, Nekhara and the Binding. Recorded in
    `narrator-profile.md`. The art list (step 4) must allow an opener and a
    spot for every spread.
-3. Then step 3: list every spread of Parts I–V (title, its one story, its
-   pages), for approval before writing Part I.
+3. ~~Step 3's spread list~~ (drafted 2026-10-30):
+   `GAZ00 The Known World - OSE/DM Book/spread-list.md` lists every
+   spread of Parts I–V (title, its one story, pages; about 95 pages) and
+   maps each section of the current book to its new home. Decided with
+   it: Part III is four nations to a spread; *The god with no name* is a
+   Part V mystery answered in a truth box; the Working keeps only the
+   crown, and the sword gets IV.2, *Aelrhyn's blade* (the prototype is
+   updated to match). Next: write Part I, spread by spread, reviewing
+   each.
 4. Before the real book uses the spread markup, fold `build_prototype.py`'s
    handling (md_in_html, attr_list, the ledger strip) into `build.py`.
 
