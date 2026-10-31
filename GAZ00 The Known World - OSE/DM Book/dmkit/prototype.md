@@ -1,5 +1,7 @@
 ## The Working of the Unending Crown
 
+<!-- opener: dm02_opener_ysmorath.jpg -->
+
 <div class="epigraph" markdown="1">
 First the fire, and the sky burning; then the winter, and no spring after it. That is how the world ended the first time.
 
@@ -80,6 +82,8 @@ Aelrhyn is a deliberate nod to Michael Moorcock's Elric: the last emperor of a c
 </div>
 
 ## What the Ice Kept
+
+<!-- spot: a-journal-from-brinehold dm05_spot_sleeper.jpg -->
 
 <div class="epigraph" markdown="1">
 Fire in the keel, the sea beneath it, and the gods between the two.

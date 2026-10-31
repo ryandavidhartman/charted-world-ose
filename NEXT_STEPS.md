@@ -294,7 +294,7 @@ entries (they agree). Fixed:
 - **Player's Guide:** the clan shaman no longer gives Shakak shamans (the
   Gods book says no one prays to him).
 
-## 8. DM's Book rework (in progress; steps 1–2 done 2026-10-29, prototype revised and length rule decided 2026-10-30; spread list drafted 2026-10-30; next: write Part I)
+## 8. DM's Book rework (in progress; steps 1–2 done 2026-10-29, prototype revised and length rule decided 2026-10-30; spread list drafted 2026-10-30; writing Part I)
 
 The weakest of the three books: hard to follow and, worse, boring.
 
@@ -402,6 +402,10 @@ belongs on the Ysari spread.
    crown, and the sword gets IV.2, *Aelrhyn's blade* (the prototype is
    updated to match). Next: write Part I, spread by spread, reviewing
    each.
+   **Part I, in progress (2026-10-30):** drafts go in `dmkit/part1.md`,
+   built by `python3 build_prototype.py part1.md` (art now set by
+   `<!-- opener: -->` and `<!-- spot: -->` comments after each `##`).
+   I.1 *The Silence of the Maker* drafted, awaiting review.
 4. Before the real book uses the spread markup, fold `build_prototype.py`'s
    handling (md_in_html, attr_list, the ledger strip) into `build.py`.
 
