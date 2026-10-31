@@ -88,9 +88,11 @@ His name is Khaemthot, and he is a scribe of Thoth in Edrenne, in Amaret, where 
 
 I will say this once and not again.
 
-My people pray to a god who sent us Maldred and then lost his name. We are Maldredists, a small faith in the isles; our clerics pray, and are answered, by a power none of us can name. He answers us still. Somewhere in the world, I have always thought, someone must remember what to call him. I have spent thirty years buying every scrap of old lore I could find, in the hope that one of them would hold it.
+I am a Maldredist. It is a small faith, found only in my own isles. Long ago a prophet named Maldred came to our islands and taught our ancestors to worship his god, and our clerics have prayed to that god ever since. He has always answered them. But somewhere in the centuries since Maldred, the god's name was lost. We pray to him, and he hears us, and not one of us knows what to call him.
 
-I have not found them yet. Perhaps you will.
+I do not think a god should go unnamed. Somewhere in the world, I have always believed, someone must still remember his name: a scholar, a temple, an old book. For thirty years I have bought every scrap of old lore I could find, hoping one of them would hold it.
+
+I have not found it yet. Perhaps you will.
 
 When I wrote to Khaemthot that I meant to put it all in a book, this was his answer.
 
