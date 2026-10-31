@@ -522,3 +522,73 @@ You know how that story ends. I would rather your desert king stayed lost.
 - A prince builds a temple to himself and pays a congregation to pray in it. Something answers, and it is not him.
 </div>
 </div>
+
+## When a Prayer Reaches the Wrong Ear
+
+<div class="epigraph" markdown="1">
+Pray with your eyes open.
+
+A saying of the Tavoruk clans, from a horse-trader of the Plateau, 992 AC. He meant it about horses, too.
+{: .attr }
+</div>
+
+A prayer, it seems to me, is a letter sent without a seal. You know to whom you addressed it. You cannot know who opens it. I have sent a great many letters in my life, and lost a few, and once had one answered by a man who was not the man I wrote to; it cost me a cargo of amber. So I listen with some sympathy to the stories, found in more lands than you would think, of prayers that were answered by the wrong god.
+
+### The hero who answered
+
+The clearest of them I heard on the Tavoruk Plateau, at a horse-fair, from an elder of the Horse Clan, who told it to the young herders as a warning and let me listen.
+
+<div class="voice" markdown="1">
+Long ago our priests prayed to Qagwaaz, who runs down the wild horses for sport and is first into every fight. And Qagwaaz answered. He came to them in dreams, with his club and his laugh, and told them where the buffalo would be, and they were there. He told them which clans would make good friends, and they made friends. And at the end he told them whom to kneel to, and they knelt. That is how the Horse Clan came to serve the jaguar, for a while. We do not tell this story because we are proud of it.
+
+An elder of the Horse Clan, at a horse-fair on the Plateau, 992 AC.
+{: .attr }
+</div>
+
+The jaguar is the sign of the southern god of treachery, whom the Tavoruk name only when they must. The elder did not say how the clan found its way back, and I did not ask; there were young people listening, and it was not my story.
+
+<div class="truth" markdown="1">
+**It was never Qagwaaz.** In 1259 BC Tezcatlipoca's priests spoke to the Horse Clan's priests wearing their hero's face, and led them into alliance with their god. Tezcatlipoca delights in wearing other faces; his undying high priest still remembers the trick fondly.
+</div>
+
+### The god who answered kindly
+
+Not every wrong answer is a trap. In Valdren there is a new movement among the Tuath, the Cult of the Hound, who believe that their great hero has come again in Duke Aurek, and pray to the Hound in the Duke's name. The Old Faith's druids think them fools. The trouble is that their prayers work. I have seen one of their priests close a wound with a word.
+
+So either the Hound has returned in an Aurelian duke, which I doubt, having met the Duke, or someone else is answering letters addressed to the Hound.
+
+<div class="truth" markdown="1">
+**Dagda answers them.** The Cult of the Hound's spells are real, but they come from the warlike side of Dagda, the Tuath's father-god, who favors those who would win back their land by the sword. Duke Aurek is no Hound. The Old Faith's own prayers to the Hound are answered by Cú Chulainn himself.
+</div>
+
+### A thousand faces
+
+There is one more story, and I set it down only as a rumor. In more ports than I like, I have heard of a teacher, or a preacher, or a counselor to a prince, who is kind, and wise, and patient, and whose pupils grow harder and crueler under his teaching until they will do anything. The face is never the same twice. The stories never say where he goes afterwards.
+
+I do not know what to make of it. But I have noticed that the sailors' tales of the one of many faces, the Messenger, the one that slipped away from the war, begin to sound very like it.
+
+<div class="truth" markdown="1">
+**The rumor is true.** The Messenger is Nyarlathotep, the one of the Unmade that walks free, and it is at work in several lands in 1000 AC behind faces no one suspects. The secrets register gives them; *The Forgetting* tells what it did with one of them before.
+</div>
+
+### How would you know?
+
+That is the question I have been left with, and I have put it to priests of six faiths. The best answer came from a priest of Thoth, and it was not much of a comfort: you know a god by what it asks of you, not by the face it wears. A god that asks you to grow kinder may be the wrong god, but it is probably not a dangerous one. A god that asks you to grow harder should be asked, very politely, for its name.
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** The Horse Clan's elders know they were deceived, though not by whom. Almost no one knows what answers the Cult of the Hound. No one knows the faces the Messenger wears.
+
+**Who would kill to keep it.** The Cult of the Hound, whose faith rests on the Duke; Tezcatlipoca's priesthood; whatever wears the faces.
+
+**Echoes.** The Clans of Tavoruk (the Horse Clan); Valdren (the Cult of the Hound); Qasirah and Aurelion (faces the Messenger wears); Amaret (perhaps one more).
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- A village's patron spirit starts asking for things it never asked for before.
+- A Cult of the Hound priest learns where his spells really come from, and does not take it well.
+- The party's own cleric has a dream in which their god asks for something cruel.
+</div>
+</div>
