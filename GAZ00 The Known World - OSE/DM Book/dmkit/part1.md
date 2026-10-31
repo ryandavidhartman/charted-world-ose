@@ -661,3 +661,71 @@ It is not for the dead, you understand. It is so that someone has said them. Osi
 - A dying initiate of the Mysteries offers to tell the party what is taught at the seventh grade, if they will guard her bed tonight.
 </div>
 </div>
+
+## The Dragons' Grudge
+
+<div class="epigraph" markdown="1">
+Where are the Pale Lords? Tell me, and I will leave your village standing.
+
+A red dragon, to the people of a fishing village north of Vesthavn, 961 AC, as the survivors remembered it. They could not tell it.
+{: .attr }
+</div>
+
+I have seen one dragon in my life, a long way off, over the mountains of the north, turning in the sun. My whole crew stopped work to watch it, and nobody spoke until it was gone. I mention this so you know that what follows is collected, not seen. I do not expect to see another, and I am not sorry.
+
+Dragons, the sages agree, have gods of their own. They were born, like every other god, of prayer, but of dragonkind's own prayers, and they belong to no people's pantheon. There are two of them, and they have hated each other since the war at the beginning of the world. What surprised me, when I set the stories side by side, is that on one subject they agree.
+
+### The mother of five colors
+
+The first is **Tiamat**, the mother of the evil dragons, with five heads of five colors and a hoard no one has ever seen the end of. She forgets nothing, the stories say, and forgives less. And the thing she has least forgotten is the north.
+
+The Pale Lords of Ys-Morath kept dragons as other empires keep horses. They harnessed them to their ships, and bound some into the very hulls; I have written elsewhere of a journal that describes a beast "sung into the wood" of a keel, in *What the ice kept*. And when the last emperor's great Working came, the dragons were what it burned.
+
+<div class="voice" markdown="1">
+The Mother counts her children. She counts the ones who burned. She has counted them every day for three thousand years, and the count is never less.
+
+A kobold priest of Tiamat, in a Callowmere gaol, 993 AC. The gaoler let me in for a silver piece; the kobold said nothing else, and bit him.
+{: .attr }
+</div>
+
+### The old man on the road
+
+The second is **Bahamut**, the king of the good dragons, platinum-scaled and patient, who is said to walk the world in disguise to see how it fares. The traveler's tale is always the same: a kindly old man, met on a lonely road, with seven golden canaries in a cage.
+
+I have a story of my own, and I tell it here for the first time. In 980 AC, out of Brinehold, I carried a passenger of that very description: old, courteous, paying in coin I could not identify, with a cage of seven yellow birds that never once sang. He asked me, over the whole voyage, a great many questions about Corallis and the shipyards of Honor Island. I took him for an Aurelian spy and answered as little as I could. He thanked me as he left, and said that I was right to be careful, and that I would make a good scholar if I ever stopped being a merchant.
+
+I was offended for a week. I have thought about it every year since.
+
+<div class="truth" markdown="1">
+**It was Bahamut.** He remembers Ys-Morath as clearly as Tiamat does; his good dragons were bound and burned beside her children. Unlike her, he does not blame every people for what the Ysari did, which is why good dragons sometimes help mortals at all.
+</div>
+
+### What they watch
+
+Here is the thing on which the two of them agree. Both are watching Honor Island.
+
+The Corallians have spent three centuries building dragon-prowed fire-ships from old fragments of northern shipcraft. They do not bind dragons in them; no one alive can. But they are built to the Pale Lords' designs, and to a dragon, that is enough. Every Saltmere captain has a story of a Corallian dragon ship shadowed by something high up in the clouds.
+
+I will be honest, since this ledger is meant to be. I do not love Corallis, and for years I took a certain quiet satisfaction in the thought of its fleet being watched by dragons. I take less now. A dragon that is watching for the Pale Lords' ships is watching for the Pale Lords. And I have come to believe, as you will read in *What the ice kept*, that there is something under the northern ice for them to find.
+
+<div class="truth" markdown="1">
+**Tiamat watches with fury, Bahamut warily.** Tiamat's children have struck at the dragon ships before and will again. Bahamut holds back while nothing bound burns in them, but he wants to know everything that happens in Honor Island's shipyards. And should the sleeping Ysari ever stir, Tiamat means to be there.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** Every dragon knows. Among mortals, a few sages, Tiamat's cults, and the knightly orders that take the platinum dragon as their badge.
+
+**Who would kill to keep it.** Tiamat's cults, who want any fragment of Ysari shipcraft destroyed; Honor Island, which wants its ships left alone.
+
+**Echoes.** Corallis (the dragon ships); the Northern Reaches (the red dragon's question); Saltmere (the old man on the road).
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- A red dragon wakes from a long sleep with one question: where are the Pale Lords?
+- A Corallian dragon ship limps into port with claw marks down its hull. Five colors of scale are caught in the wood.
+- An old man shares the party's campfire, with a cage of seven silent birds, and asks about the dragon they killed last year.
+</div>
+</div>

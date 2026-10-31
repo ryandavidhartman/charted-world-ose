@@ -419,7 +419,8 @@ belongs on the Ysari spread.
    I.6 *Raised by Prayer* (needs an opener) approved and committed.
    I.7 *When a Prayer Reaches the Wrong Ear* drafted, awaiting review
    (needs an opener), approved and committed. I.8 *The Council of the
-   Dead* drafted, awaiting review (needs an opener).
+   Dead* (needs an opener) approved and committed. I.9 *The Dragons'
+   Grudge* drafted, awaiting review (needs an opener).
 4. Before the real book uses the spread markup, fold `build_prototype.py`'s
    handling (md_in_html, attr_list, the ledger strip) into `build.py`.
 
