@@ -19,42 +19,47 @@ keeps them out of parentheses.
   correspondent in Edrenne. Her private reason (the nameless god) is only
   hinted at.
 
-## Part I: The world beyond the world (20 pages)
+## Part I: The world beyond the world (22 pages)
 
 Cosmology first, so that every later spread can lean on it.
 
 1. **The silence of the Maker** (2 pp). *A world made and then left alone:*
    the Maker raised the world and its first peoples and fell silent, and for
    three thousand years nobody answered any prayer.
-2. **The things that were never made** (2 pp). *What lies beneath:* the
-   Unmade by their epithets (the drowned deep, the endless night, the
-   killing ice, the fire under the mountains), why no one prays them into
-   being, and why Hesper will not write their names: speaking one may be
-   heard, and the dogs howl before they come. Only the truth box names
-   them.
-3. **The Binding** (feature, 4 pp). *The war that made the gods and how it
+2. **The things that were never made** (2 pp). *What lies beneath, and
+   why no one names it:* the Unmade by their epithets (the drowned deep,
+   the endless night, the killing ice, the fire under the mountains), why
+   they are not gods, and why Hesper will not write their names: a name
+   bought in black wax, a kahuna who will not say one over the water.
+   Only the truth boxes name them, with a key from epithet to name.
+3. **The watch no one remembers** (2 pp). *How the world notices them:*
+   the animals that sense them (Hesper's ship's cat and dog), and the
+   watches that temples keep without knowing why: the kahuna's headland
+   fires, the druids' sinkholes, a dwarven hall's lamp burning for
+   fifteen centuries. (Split from spread 2 on 2026-10-30, as too dense.)
+4. **The Binding** (feature, 4 pp). *The war that made the gods and how it
    ended:* the waking, the terror, the first prayers answered, every
    people's creation myth remembering the same war from where it stood; then
    each Unmade sealed in its own prison with Elder Signs, Ithaqua left
    keeping the north and Nyarlathotep left walking free. Opener:
    `dm01_opener_history`.
-4. **How a god is made, and how one dies** (2 pp). *Power follows worship:*
+5. **How a god is made, and how one dies** (2 pp). *Power follows worship:*
    gods travel with their peoples, grow strong where honored and starve
    where forgotten, with Nekhara as the warning (a pointer, not a
    retelling). The gods-by-region table moves to Part VII.
-5. **Raised by prayer** (2 pp). *How a mortal becomes a god:* Cú Chulainn,
+6. **Raised by prayer** (2 pp). *How a mortal becomes a god:* Cú Chulainn,
    Tavoruk, Stoneribs and Grokhar, and why it takes generations; Thalorien
    and Sorrindel as matters of faith.
-6. **When a prayer reaches the wrong ear** (2 pp). *Faces and masks:*
+7. **When a prayer reaches the wrong ear** (2 pp). *Faces and masks:*
    powers that answer under other names: Tezcatlipoca's disguises,
    Nyarlathotep's thousand faces, the Hound answered by Cú Chulainn
    himself. (Ptah stays out of this one; see Part V.)
-7. **The council of the dead** (2 pp). *Where the dead go, and who comes for
+8. **The council of the dead** (2 pp). *Where the dead go, and who comes for
    them:* the Lords of Death sit as one council, the Collector carries out
    its decrees, and every undead is a soul cheating the council.
-8. **The dragons' grudge** (2 pp). *Tiamat and Bahamut,* born of
+9. **The dragons' grudge** (2 pp). *Tiamat and Bahamut,* born of
    dragonkind's own prayers, and what both remember of Ys-Morath.
-9. **Small gods of springs and doorways** (2 pp). *Spirits:* born of every
+10. **Small gods of springs and doorways** (2 pp). *Spirits:* born of every
    prayer too small to raise a god, bargained with rather than worshipped;
    the Thirteen of Every Kind.
 
@@ -187,11 +192,11 @@ box except where canon has already decided.
 | For the referee | How to read this book; Hesper's preface |
 | The Known World at a glance | Part III opening |
 | The shape of history | Part II (one spread per age) and the Appendix A timeline |
-| Ys-Morath and the Ysari | II.1; II.2; IV.1–3; I.8 (the dragons); II.11 (Caelanthe) |
+| Ys-Morath and the Ysari | II.1; II.2; IV.1–3; I.9 (the dragons); II.11 (Caelanthe) |
 | Nekhara and its legacy | II.7; II.8; III (Amaret, Qasirah); IV.5; V.2; V.4 |
-| The cosmology: principles | I.1–6; demons, alignment and naming go to Part VII |
+| The cosmology: principles | I.1–7; demons, alignment and naming go to Part VII |
 | The gods by region | Part VII, with *Clerics and faith* |
-| The Unmade, Lords of Death, dragon powers, spirits | I.2–3, I.7, I.8, I.9 |
+| The Unmade, Lords of Death, dragon powers, spirits | I.2–4, I.8, I.9, I.10 |
 | Rules of the Known World | Part VII, unchanged |
 | The secrets register | Part VI, extended |
 | Names to know | The index |

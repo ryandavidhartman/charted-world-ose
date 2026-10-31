@@ -405,7 +405,11 @@ belongs on the Ysari spread.
    **Part I, in progress (2026-10-30):** drafts go in `dmkit/part1.md`,
    built by `python3 build_prototype.py part1.md` (art now set by
    `<!-- opener: -->` and `<!-- spot: -->` comments after each `##`).
-   I.1 *The Silence of the Maker* drafted, awaiting review.
+   I.1 *The Silence of the Maker* approved and committed. I.2 was too
+   dense, so it is now two spreads (2026-10-30): I.2 *The Things That
+   Were Never Made* (the names) and I.3 *The Watch No One Remembers* (the
+   animals and the forgotten watches), both drafted, awaiting review; the
+   spread list is renumbered to match. I.3 still needs an opener on the art list.
 4. Before the real book uses the spread markup, fold `build_prototype.py`'s
    handling (md_in_html, attr_list, the ledger strip) into `build.py`.
 
