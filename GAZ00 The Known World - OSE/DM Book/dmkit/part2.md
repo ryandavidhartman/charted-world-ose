@@ -249,7 +249,7 @@ Thalorien and the Returnists stand where TSR's Ilsundal led the elves north from
 
 - The shipwright's apprentice asks the party to find out who paid him to tell Hesper. Someone did.
 - An elf scholar hires the party to recover a verse of the walking-song cut from every copy, and sung now only by one blind singer.
-- Explorers in the far south report elves in the ice, living, who speak an old tongue and ask after "the ones who walked away".
+- A whaler back from the far south swears that, on a still night by the ice, he heard voices under it, in an old tongue, asking after "the ones who walked away". No one has gone to check.
 </div>
 </div>
 

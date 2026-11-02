@@ -556,10 +556,11 @@ belongs on the Ysari spread.
    is II.10 *The fire-keepers come south* (0–600 AC; the Morathine leave
    the ice and settle Veyrecourt; Elsewhere: the Hollenfelder revolt,
    lycanthropy and vampirism spread, Callowmere's kings, Corallis breaks
-   free), then II.11–II.14. Open questions for the user, unanswered: the
-   II.2 seed with living elves in the southern ice; Khaemthot's claim that
-   Amaret was spared because its priests burned the edict unread; whether
-   to re-render `dm45` with the body-bearers nearer the middle.
+   free), then II.11–II.14. The three open questions were settled the same
+   night: the fate of the elves who stayed in Pyrrhenna stays open (II.2's
+   seed softened to a whaler's unproven rumor); Khaemthot's reason for
+   Amaret's survival (the edict burned unread) stays his own account, not
+   canon; `dm45` is kept as it is.
 4. Before the real book uses the spread markup, fold `build_prototype.py`'s
    handling (md_in_html, attr_list, the ledger strip) into `build.py`.
 
