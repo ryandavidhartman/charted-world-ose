@@ -506,6 +506,14 @@ belongs on the Ysari spread.
    Stars; one truth box (Aelvorn was born of their prayers in 1104 BC).
    Art prompts `dm35_opener_city_of_stars` and `dm36_spot_lavender`
    rendered and placed 2026-11-01; the spread fills its two pages.
+   II.5 committed 2026-11-01. II.6 *The King Who Became a God* drafted,
+   awaiting review: the Plateau as land lifted; a clan priest's three
+   evenings (Tavotzin refuses to kneel to the Smoking Mirror, the long
+   life and the Turtle Clan woman who waited, the return and the raising,
+   pointing to *Raised by Prayer* for the orcs and the ascension); the
+   pale stranger, and one truth box (he is Itzaran, a Veyrecourt elf).
+   Art prompts `dm37_opener_plateau` and `dm38_spot_waiting` rendered
+   and placed 2026-11-01; the spread fills its two pages.
 4. Before the real book uses the spread markup, fold `build_prototype.py`'s
    handling (md_in_html, attr_list, the ledger strip) into `build.py`.
 

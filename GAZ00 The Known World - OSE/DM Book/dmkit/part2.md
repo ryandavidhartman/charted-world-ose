@@ -512,3 +512,92 @@ The shadow elves' history follows GAZ13, with Lolth in place of the original's b
 - A pale, hooded buyer at a market asks the party what color the sea is, and pays in crystals that hum faintly at night.
 </div>
 </div>
+
+## The King Who Became a God
+
+<!-- opener: dm37_opener_plateau.jpg -->
+<!-- spot: a-long-life-and-its-price dm38_spot_waiting.jpg -->
+
+<div class="epigraph" markdown="1">
+The land was lifted so that we would remember to be worthy of it.
+
+From the Words of Tavoruk, as a clan priest recited them at the horse-fair, 992 AC. He would take nothing for it, and was offended that I offered.
+{: .attr }
+</div>
+
+I have written in *The day the ground opened* of a country where the land fell away. Here is one where the land went up.
+
+The Tavoruk Plateau rises out of the grasslands of the south like a table set on a floor: a vast tableland of prairie and hills, walled on every side by cliffs so sheer that in 992 AC our horses were hauled up the last of them in slings. I have seen islands thrown up by volcanoes, and they look like it. The Plateau does not. It looks as if someone took hold of a country by its edges and lifted it, carefully, so as not to spill anything.
+
+The clans who live on it say that is exactly what happened, and that they know who did it. He was their first king, and they pray to him now.
+
+### The prince who would not kneel
+
+The story begins far to the south, in the jungles where the old **Xocani** empire built its stepped temples. A clan priest told it to me over three evenings at the horse-fair, in a tent full of children who already knew every word and corrected him when he left one out.
+
+Long ago, he said, the Xocani priests turned away from the Law-Giver, the feathered god of order whom their fathers had served, and gave their temples to his enemy, the Smoking Mirror, god of night and treachery. The clans name that one only when they must. Every priest in the empire knelt to the new god. Only the young ruler, **Tavotzin**, refused.
+
+<div class="voice" markdown="1">
+They said to him: kneel, and keep your throne. He said: a throne you keep by kneeling is a footstool. So they took it from him.
+
+A clan priest of the Plateau, at the horse-fair, 992 AC. The children said the line with him.
+{: .attr }
+</div>
+
+They drove him out. He hid with his last companions in caverns under the jungle for fifty years, until the Smoking Mirror's priests found the place and killed everyone in it but him. He came up out of the ground alone, gathered the scattered peoples who had fled the empire as he had, and took a new name for a new people. He called himself **Tavoruk**, and they called themselves his children.
+
+### A long life, and its price
+
+The Law-Giver had not forgotten the one ruler who refused to kneel. Tavoruk lived, the priest said, as no mortal lives: for centuries, unaging, the god's favor on him like a cloak. The clans count it as a gift. The story they tell about it is not a happy one.
+
+He loved a woman of the Turtle Clan, and she loved him, and he would not marry her, because he would still be young when she was old, and young when she was dead. So he set down his laws for the clans, the **Words of Tavoruk**, named their chiefs, and went away to see the world. He was gone, the priest said, for more than four hundred years.
+
+<div class="voice" markdown="1">
+She waited, and grew old waiting, and when she died, she asked to be buried facing the road.
+
+The same priest, 992 AC. This was the one line the children did not say with him.
+{: .attr }
+</div>
+
+While he was gone, a tribe of red-painted orcs came up from the coast and made the clans their slaves, which I told from the orcs' side in *Raised by prayer*. When Tavoruk came back at last, he broke them. Then, by the Law-Giver's power, he raised the land under his people's feet, so that no one would ever walk in on them again, and passed out of the world. The clans pray to him still, as the ancestor of them all; whether their prayers made him a god, I leave to *Raised by prayer* as well.
+
+### The pale stranger
+
+There is one more piece of the story, and the priest told it last, on the third night, after the children had gone to sleep. The Xocani priests did not turn on their own. Someone turned them: a stranger who lived among them in disguise for many years before he showed his face, and who was the first to kneel to the Smoking Mirror, and the last to stop.
+
+<div class="voice" markdown="1">
+He was not one of us. He was pale as a grub from under a stone, with long ears, and eyes like a fox's, and he had come from the north, running from a fire. He is still there. The Mirror does not let go of what it buys.
+
+The clan priest, on the third night, 992 AC. He asked me afterward not to write it down. I have, and I am sorry.
+{: .attr }
+</div>
+
+Pale, long-eared, from the north, running from a fire. Two hundred years before the Xocani priests turned, the elves of Veyrecourt vanished in a fire, and I wrote in *A god made in the dark* that most of them went down. I begin to think that not all of them did.
+
+<div class="truth" markdown="1">
+**The pale stranger is Itzaran,** an elf who survived the Veyrecourt cataclysm, fled south and hid among the Xocani. Around 1500 BC he sold himself to the Smoking Mirror, **Tezcatlipoca**, and became his undying high priest. He turned the Xocani priesthood against Quetzalcoatl, the Law-Giver, and he serves his god still.
+</div>
+
+<div class="curtain" markdown="1">
+Tavoruk is GAZ14's Atruaghin, and Itzaran stands in for Atziann, who became the Immortal Atzanteotl; the Hollow World is cut. The Xocani and their gods draw on Mesoamerican myth, and should be played with respect.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** Every clan knows Tavoruk's story. A few clan priests know of the pale stranger; no one outside the clans does, and only Tezcatlipoca's priests know his name.
+
+**Who would kill to keep it.** Itzaran, who likes his disguises; the Tiger Clan, which wears his god's jaguar.
+
+**Echoes.** The Clans of Tavoruk (the Words, the Plateau, the clans' faith); the southern jungles (the Xocani ruins); the shadow elves and Veyrecourt (the vanished elves).
+
+**Elsewhere in this age.** Far to the east, the Caelanthines begin building an empire on sorcery. Followers of an elf-lord, Sorrindel, settle the forest that becomes Sylvaine. See Appendix A.
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- A clan priest asks the party to find the grave of the woman of the Turtle Clan, which faces a road no one has used in two thousand years.
+- A pale, long-eared traveler in a southern port pays very kindly for a stranger's company, and asks nothing of him at all.
+- Hesper's ledger reaches the Plateau. A clan priest is found dead in his tent, with an obsidian mirror laid on his chest.
+</div>
+</div>
