@@ -482,6 +482,14 @@ belongs on the Ysari spread.
    them), Khaemthot on hiding versus forgetting, and the first Tree of
    Life. Art prompts `dm29_opener_long_walk` and `dm30_spot_shipwright`
    rendered and placed 2026-11-01; the spread fills its two pages.
+   II.2 committed 2026-11-01. II.3 *The Children of the Slave-Pens*
+   drafted, awaiting review: a goblin teller's *Running* (the pens, the
+   flight north to the Rimewastes, the empire burning behind them, the
+   gods born of hunted things' prayers, the gathering at Grakmur); one
+   truth box (the beastmen's gods are their own); the first *Elsewhere
+   in this age* line in a ledger strip. Art prompts `dm31_opener_running`
+   and `dm32_spot_teller` rendered and placed 2026-11-01; the spread
+   fills its two pages.
 4. Before the real book uses the spread markup, fold `build_prototype.py`'s
    handling (md_in_html, attr_list, the ledger strip) into `build.py`.
 

@@ -252,3 +252,90 @@ Thalorien and the Returnists stand where TSR's Ilsundal led the elves north from
 - Explorers in the far south report elves in the ice, living, who speak an old tongue and ask after "the ones who walked away".
 </div>
 </div>
+
+## The Children of the Slave-Pens
+
+<!-- opener: dm31_opener_running.jpg -->
+<!-- spot: the-running dm32_spot_teller.jpg -->
+
+<div class="epigraph" markdown="1">
+Sleep with one eye open. He-Who-Watches keeps the other.
+
+An orc saying of the Shattered Reach, as a caravan sergeant translated it, 985 AC. The sergeant charged me, as sergeants do.
+{: .attr }
+</div>
+
+I wrote in *The Pale Lords* that I have never met an orc or a goblin who could say where their people came from before the slave-pens. That is true. What I did not say is that they can tell you a great deal about what came after, if you sit long enough and pay the right teller. The best I ever heard was a goblin.
+
+### The teller
+
+She kept a stall at a border market on the edge of the Shattered Reach, where the tribes come down to sell what they have taken and buy what they cannot take. She was very old, very small, and had one good eye and one milky one, and she sold stories the way the stall beside her sold knives: by the inch, and no haggling. I bought the longest she had. The tribes call it **the Running**, and every orc, goblin and ogre in the Reach knows some part of it. She knew all of it.
+
+<div class="voice" markdown="1">
+In the pens we were born, and in the pens we were counted, and when we were too many they let some out to be hunted, for the sport. That is the first thing. Every child must know it first. Then the second thing: some of us did not wait to be let out.
+
+A goblin teller at a border market of the Shattered Reach, 992 AC. Two silver pieces an hour; I stayed four hours, and she threw in the ending.
+{: .attr }
+</div>
+
+### The Running
+
+The ones who broke out ran north, the teller said, because north was where the hunters would not follow: past the last farms, past the last forests, into a country of snow that the Running calls **the Rimewastes**. The hunters' hounds lost the scent in the ice. The ones who could not bear the cold died, and the ones who could had children, and their children grew fur, or fat, or whatever the cold demanded. I have seen white-pelted beastmen offered for sale as curiosities in the northern ports, and I never knew before where they came from.
+
+Then, in the teller's words, "the sky caught fire behind us, and we did not look back to watch." She told it as a small thing, a line between verses. I made her say it twice.
+
+Think what that means. When the Pale Lords' empire burned, its cities, its masters and its dragons with it, the only people far enough away to live through it unharmed were the ones who had been running from it. I have heard sermons with less in them.
+
+<div class="voice" markdown="1">
+They hunted us to the edge of the world, and the world ended, and we were over the edge. That is why we are still here, and they are not. Tell that to your Pale Lords, sea-woman, when you find one.
+
+The same teller, 992 AC. This part she told standing up.
+{: .attr }
+</div>
+
+### A god who never sleeps
+
+In the ice, the Running says, the beastmen learned to pray. I had always assumed, as most of my people do, that the orcs' gods were demons of some kind, or the dark thing in the deep their masters bred them from. The teller laughed at me for an inch of story I had not paid for.
+
+Who would hunted things pray to? To something that would keep watch while they slept. The orcs' great god is **Gruumsh**, whom ordinary orcs call He-Who-Watches, with one eye that never closes. The goblins have **Maglubiyet**, a general, because a people who are always fleeing want, more than anything, someone to tell them where to stand. That is not a demon's theology. It is a refugee's.
+
+<div class="truth" markdown="1">
+**The beastmen's gods are their own.** Gruumsh, Maglubiyet and the other humanoid gods were born of the runaways' prayers, as every people's gods were, and owe nothing to the Ysari or to what the Ysari bred them from. Cruel gods, for a cruel life; but the beastmen raised them, and no one else.
+</div>
+
+### Grakmur
+
+Six hundred years they stayed in the snow, by the teller's count. When they came down at last, they were no longer one people but many, orc and goblin, ogre and worse, and the empire they had fled was gone. They walked into its empty edges, where no one had lived since the fire, and gathered at a place the Running calls **Grakmur**: the first town any of them had ever built for themselves, with no one to count them. There the teller stopped.
+
+<div class="voice" markdown="1">
+That is where we stopped running. What came after, ask someone else. It is not a happy story, and I do not sell those.
+
+The same teller, 992 AC. The ending, thrown in.
+{: .attr }
+</div>
+
+What came after is told in *The day the ground opened*. I will say only this here. The elves walked away from the Pale Lords, and the beastmen ran, and both peoples have made their own gods and their own songs about it since. Neither would thank me for saying they have anything in common. I have never said it to either, and I am saying it now only because I have been paid in advance.
+
+<div class="curtain" markdown="1">
+The Running follows GAZ10's humanoid history (Hyborea, Urzud), here the Rimewastes and Grakmur. He-Who-Watches is the orcs' own name for Gruumsh in *Gods of the Known World*; the reading of it as a sentry is ours.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** Every orc and goblin knows some of the Running; the tellers know it all. Outsiders rarely ask.
+
+**Who would kill to keep it.** No one. The tribes would rather it were better known.
+
+**Echoes.** The Shattered Reach (Grakmur, the tribes, their gods); the Northern Reaches (the white-pelted breeds); Callowmere (its orc mercenaries).
+
+**Elsewhere in this age.** On the steppe, the herders' prayers raise the Eternal Sky. Dwarves and gnomes move into the northern hills as the ice draws back. In the southern jungles, the Xocani crush the Tolmani. See Appendix A.
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- The goblin teller has died, and the Running dies with her unless someone finds her apprentice, who was sold south last spring.
+- A tribe of the Reach offers the party gold to find the ruins of Grakmur, which no living orc has seen.
+- A white-pelted ogre in a northern menagerie speaks a few words of a language no one in the port knows. A Morathine adept offers to buy him, at any price.
+</div>
+</div>
