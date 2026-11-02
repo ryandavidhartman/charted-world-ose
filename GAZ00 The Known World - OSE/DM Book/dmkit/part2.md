@@ -163,3 +163,92 @@ Aelrhyn is a deliberate nod to Michael Moorcock's Elric: the last emperor of a c
 </div>
 </div>
 
+
+## The Kin Who Never Speak of It
+
+<!-- opener: dm29_opener_long_walk.jpg -->
+<!-- spot: what-the-song-leaves-out dm30_spot_shipwright.jpg -->
+
+<div class="epigraph" markdown="1">
+Out of the south we came, walking; and we do not look behind.
+
+The refrain of an elven walking-song, sung at a wedding on my own isles, 979 AC. I was a guest, and it was free, and I have heard it every year since.
+{: .attr }
+</div>
+
+I grew up within sight of elven sails. Saltmere has had elves longer than it has had Saltmerers: wood elves in the island forests, sea elves along the reefs, and two old clans who have lived there since the sea tore the isles from the mainland, nearly three thousand years ago. Every child on the isles knows them, trades with them, and is a little afraid of them. I thought I knew elves. I knew their prices.
+
+What I did not know, until I was past forty, was that the elves have been running from something for four thousand years, and that it is the same thing I wrote of in *The Pale Lords*.
+
+### The long walk
+
+Every elf on the isles can sing the walking-song. It tells of a homeland far to the south, warm and green, and of a winter that came out of a clear sky and did not end. It tells of the survivors gathering in a new land, which the song calls **Pyrrhenna**, and of how they did not stay. A prince named **Thalorien** led them north, on foot and by sea, for seven hundred years, until they came to forests where no winter could follow. The elves who walked with him are called **the Returnists**, and they are the grandparents of nearly every elf you will ever meet.
+
+It is a fine song. I have heard it sung by firelight and wept like a fool. But I am a trader, and I read songs the way I read a ship's manifest. A manifest tells you what a ship carries, and if you know ships, it also tells you what the ship is not admitting to carrying. The walking-song says where the elves went. It never says why the winter came.
+
+<div class="voice" markdown="1">
+Returnists. Returning, my lady, not going. You go to a place. You return to what you were.
+
+An elf of the isles, explaining the word to a child (not me), 983 AC. Overheard on the quay, and so free.
+{: .attr }
+</div>
+
+Returning to what they were before what? The child did not ask. I did, later, of someone else.
+
+### What the song leaves out
+
+The one who answered was a shipwright of the old clans, very old even for an elf, who had built two hulls for me and liked how I paid. We were three bottles down, on his own slip, and he had been talking about the Pale Lords' ships, which he said no elf would ever build again. I asked him why the winter came. He was quiet a long time.
+
+<div class="voice" markdown="1">
+Some of our grandfathers' grandfathers learned arts from their cousins in the north. Good arts, strong arts. To use them you borrowed, and what you borrowed from was the cold. When the north fell, the cold came south to be paid. It took the whole country. That is the winter. Now you know, and you will not ask me again.
+
+An elf shipwright of the Saltmere isles, 987 AC. He never built for me again, and I have never been sure it was the debt or the wine.
+{: .attr }
+</div>
+
+*Their cousins in the north.* I sat on that slip until the tide turned.
+
+<div class="truth" markdown="1">
+**The elves' homeland was frozen as a debt.** Southern elves who used Ysari arts owed the Wind that Walks, **Ithaqua**; when the Working broke Ys-Morath, it collected, and froze their whole land with them. Most elves know this. Almost none will tell an outsider, and the shipwright was very drunk.
+</div>
+
+### The ones who stayed
+
+The song has a second silence, and it is the one I find harder to forgive. Not every survivor in Pyrrhenna walked north. Some meant to keep the arts that had cost them their homeland, on the reasoning (and I have heard merchants use it) that the debt was paid now, so the arts were free. Thalorien's people walked away from them. The song does not say what became of them. No elf I have asked will say whether they died, or froze, or are there still. They are spoken of, when they are spoken of at all, the way an old family speaks of a son in prison.
+
+<div class="letter" markdown="1">
+Edrenne, Frostmoon 987
+{: .dateline }
+
+My friend of the sea: you write that your elves have forgotten. They have not. Nekhara forgot, and I know what forgetting looks like: an empty shelf, and no one who knows it was ever full. Your elves have a full shelf, and keep it locked, and every one of them knows where the key is. That is not forgetting. It is the opposite, and I think it is harder.
+
+Be gentle with your shipwright. A man who has told a secret four thousand years old deserves at least to have his wine paid for.
+</div>
+
+### The tree
+
+Thalorien's road ended in a forest far to the west, and there, the elves say, he planted the first **Tree of Life**, with the blessing of their god of the green, **Rillifane**, and then passed out of the world. The elves believe he went to the gods; whether he did is a question I leave to them, and the sages argue it in *Raised by prayer*.
+
+Every elven clan has kept a Tree since. I have seen the one on my own isles, from a respectful distance: vast, silver-barked, and guarded more carefully than any treasury in Brinehold. Outsiders call it the elves' great wonder. I have come to think it is something else as well. It is what a people plants when it means to stay where it is, and keep its hands clean, and never borrow from the cold again.
+
+<div class="curtain" markdown="1">
+Thalorien and the Returnists stand where TSR's Ilsundal led the elves north from Vulcania (Pyrrhenna here); the original split between magic and technology becomes a split over Ysari sorcery.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** Most elves know their homeland was a debt and the Ysari their kin. Outsiders hear it only from a drunk elf, and rarely believe it.
+
+**Who would kill to keep it.** Few would kill; many would lie. An elf who tells it may lose kin and friends.
+
+**Echoes.** Sylvaine (the Tree of Life, Thalorien); Saltmere (its two old clans); the Northern Reaches (the cold that collects); Veyrecourt (elves who later settled its frozen valleys).
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- The shipwright's apprentice asks the party to find out who paid him to tell Hesper. Someone did.
+- An elf scholar hires the party to recover a verse of the walking-song cut from every copy, and sung now only by one blind singer.
+- Explorers in the far south report elves in the ice, living, who speak an old tongue and ask after "the ones who walked away".
+</div>
+</div>

@@ -474,6 +474,14 @@ belongs on the Ysari spread.
    prompts, `dm27_opener_ys` and `dm28_spot_ivory`, rendered and placed
    2026-11-01; the spread fills its two pages.
    *What the Ice Kept* stays in `prototype.md` until Part IV.
+   II.1 committed 2026-11-01. II.2 *The Kin Who Never Speak of It*
+   drafted, awaiting review: the elves' walking-song on Hesper's own
+   isles, a Saltmere elf shipwright's drunken account of the debt (truth
+   box: Ithaqua collected the southern homeland), the ones who stayed in
+   Pyrrhenna (left unanswered, since canon does not say what became of
+   them), Khaemthot on hiding versus forgetting, and the first Tree of
+   Life. Art prompts `dm29_opener_long_walk` and `dm30_spot_shipwright`
+   rendered and placed 2026-11-01; the spread fills its two pages.
 4. Before the real book uses the spread markup, fold `build_prototype.py`'s
    handling (md_in_html, attr_list, the ledger strip) into `build.py`.
 
