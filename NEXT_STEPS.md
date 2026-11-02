@@ -552,16 +552,29 @@ belongs on the Ysari spread.
    and placed 2026-11-01, the opener's crop moved to the top (`0%`) to keep
    Andrion's crown; the spread fills its two pages. `prepare_images.py`
    now takes `.png` originals and always writes a `.jpg` to `img/`.
-   **Pick up here (stopped for the night 2026-11-01):** II.1–II.9 are
-   drafted, illustrated and committed (`part2.md`, 22 pages so far). Next
-   is II.10 *The fire-keepers come south* (0–600 AC; the Morathine leave
-   the ice and settle Veyrecourt; Elsewhere: the Hollenfelder revolt,
-   lycanthropy and vampirism spread, Callowmere's kings, Corallis breaks
-   free), then II.11–II.14. The three open questions were settled the same
-   night: the fate of the elves who stayed in Pyrrhenna stays open (II.2's
-   seed softened to a whaler's unproven rumor); Khaemthot's reason for
-   Amaret's survival (the edict burned unread) stays his own account, not
-   canon; `dm45` is kept as it is.
+   II.10 *The Fire-keepers Come South* drafted 2026-11-02: the Morathine's one principality under the Haalendoorn in
+   1000 AC; thirty-four centuries at the edge of the ice (a Northern
+   skald's fires on the ice); the walk south in 395 AC (the II.1
+   fire-adept's "take back a throne"); the adept's claim that the fire
+   is now their own (truth box: still Cthuga's; their pacts are with
+   Kakatal, and no one can be sure which answers); "the Pale Ones";
+   Brael (450 AC) and the Torghul raid (585 AC); Khaemthot's Brightmoon
+   998 letter ("It is keeping someone"; the queen reads Hesper's letters
+   now). New names: Haalendoorn, Brael, Kakatal. Art prompts `dm47_opener_fire_keepers` and
+   `dm48_spot_ember` rendered and placed 2026-11-02 (the renders came as
+   JPEGs); the spread fills its two pages (`part2.md`, 24 pages). Kept (2026-11-02): the
+   queen reading the letters "as a matter of course", and Hesper's
+   Corallis jab in the Elsewhere line.
+   **Pick up here (stopped for the night 2026-11-02):** II.1–II.10 are
+   drafted, illustrated and committed (`part2.md`, 24 pages so far). Next
+   is II.11 *The war on heresy* (788–829 AC; Caelanthe's conquest of
+   Veyrecourt, Ulzhai-Khan's plague, Lord Veyre's republic), then
+   II.12–II.14. Next free art number is dm49. No open questions.
+   Earlier, on 2026-11-01, three open questions were settled: the fate of the
+   elves who stayed in Pyrrhenna stays open (II.2's seed softened to a
+   whaler's unproven rumor); Khaemthot's reason for Amaret's survival
+   (the edict burned unread) stays his own account, not canon; `dm45` is
+   kept as it is.
    Six more answered the same night: Lolth's whisper to the outcasts stays
    unspoken (II.5); one ledger strip per feature; *Elsewhere* stays in the
    strip; the white-pelted beastmen and the sentry reading of

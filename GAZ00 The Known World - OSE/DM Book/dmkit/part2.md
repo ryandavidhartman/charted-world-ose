@@ -914,3 +914,94 @@ Aurelion is TSR's Thyatis and Caelanthe its Alphatia; Andrion I and Cassian are 
 - A Deepcairn engineer claims the palace has a room Andrion ordered built and then bricked up, the night after his crowning.
 </div>
 </div>
+
+## The Fire-keepers Come South
+
+<!-- opener: dm47_opener_fire_keepers.jpg -->
+<!-- spot: brael dm48_spot_ember.jpg -->
+
+<div class="epigraph" markdown="1">
+We kept the fire thirty-four hundred years at the edge of the ice. Do not tell us where we may warm our hands.
+
+Carved over the door of an old Morathine house in Veyrecourt. The fire-adept who lived behind it translated it for nothing, and watched to see whether I understood.
+{: .attr }
+</div>
+
+Veyrecourt sells nothing I want and buys everything I have. It is a land of wizard-princes, a dozen peoples each in a principality of its own, and every one of them is sure it should rule the rest. One people is surer than all the others, and has been sure for six hundred years: the **Morathine**. In 1000 AC they hold a single principality, under the old house of **Haalendoorn**, and they will still tell you, over a very good dinner that you will pay for later, that the whole land is theirs.
+
+They have a reason, of a kind. They came first, and they came from further away than anyone.
+
+### The edge of the ice
+
+The Morathine are the heirs of the Pale Lords' human sorcerers: the servants the Lords taught to wield fire, and stationed at the rim of their empire. When the empire went under the ice, the servants at its edge lived. Then, for thirty-four centuries, they stayed there, at the edge of the ice, keeping the fire the Lords had given them.
+
+I have tried to imagine thirty-four centuries of anything. My family has fished the same reef for perhaps two, and we talk of nothing but leaving it.
+
+<div class="voice" markdown="1">
+North of the last land, where nothing lives, there were fires on the ice. They did not move and they did not go out, and the whales would not swim near them. Then one winter they were gone, and no saga says where.
+
+A skald of the Northern Reaches, in a Saltmere harbor tavern, 977 AC. A round of drinks; he sang it twice.
+{: .attr }
+</div>
+
+### The ice goes back
+
+In 395 AC the ice went back, as it does now and then, and the fire-keepers came south. They crossed the mountains into the valleys of Veyrecourt, found them nearly empty, and filled them. A people who had spent thirty-four centuries telling each other they were the heirs of an empire did not come south to be anyone's neighbors.
+
+<div class="voice" markdown="1">
+We did not come south to find a home, madam. We came to take back a throne. The Lords had left it empty, and we were nearest.
+
+The fire-adept, Veyrecourt, 981 AC. Thrown in with a catechism I had paid for, which tells you how often he says it.
+{: .attr }
+</div>
+
+### Whose fire
+
+I asked the adept, since I was paying, whose fire it is that they keep. He said it was theirs. The Lords' fire, he said, had a price, and the price fell due when the Lords fell, and was paid; what his people carried out of the north was their own. Today the Morathine make their pacts with the Fire Lord, as Veyrecourt's sorcerers make pacts with all the lords of Law and Chaos, and I have heard worse arrangements. A debt that dies with the debtor is the best kind.
+
+<div class="truth" markdown="1">
+**The fire is still Cthuga's.** The Morathine's fire-arts are the gift of the Living Flame, the Unmade that paid for the Pale Lords' sorcery, whether its keepers know it or not. Their pacts are made with **Kakatal**, the Fire Lord, who stands guard over the realm where Cthuga is sealed; when a Morathine calls on fire, no one can be sure which of the two answers. Whether any house still bargains with Cthuga knowingly is the referee's to decide.
+</div>
+
+### The Pale Ones
+
+The Morathine are copper-skinned and red-haired, and they find fair skin disgusting. They call the elves and the settlers alike "the Pale Ones", and the elves worst of all, as poor copies of their old masters. The adept approved of my complexion, which is the sun's work and not my mother's. It is the only thing about me a nobleman has ever approved of. He disapproved of everything else.
+
+You will see where this goes. A people who think they were born to rule, and call everyone who comes after them pale, are storing up a war; how it came, and who won it, is told in *The war on heresy*.
+
+### Brael
+
+In 450 AC the Morathine built **Brael**, the first city of their own in thirty-four centuries, and they built it to be looked at. In 585 AC Torghul horsemen came over the passes to see what the fire-keepers had, and learned what fire-sorcery does to horses. The Morathine were masters of Veyrecourt, as they had always meant to be. It lasted three hundred years, which is a long time for anyone to be master of anything.
+
+<div class="letter" markdown="1">
+Edrenne, Brightmoon 998
+{: .dateline }
+
+My friend of the sea: you ask whether any fire can be kept alight for thirty-four centuries. The lamp before Thoth in our temple has burned since before the Crowning, and it takes forty novices and a great deal of oil. A fire kept longer than that, my friend, is not being kept. It is keeping someone.
+
+The queen, who reads your letters now as a matter of course, asks me to tell you that you spell *Morathine* three different ways.
+</div>
+
+<div class="curtain" markdown="1">
+The Morathine replace GAZ3's Flaems, who were an Alphatian faction from another world; their discovery of the Radiance is cut. Haalendoorn and Brael are GAZ3's Vlaardoen and Braejr. Kakatal, the Fire Lord, comes from the Melnibonéan pantheon of *Deities & Demigods*.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** Every Morathine knows whose servants their ancestors were, and boasts of it. Only a few adepts wonder whose fire they keep, and Caelanthe has always suspected all of them.
+
+**Who would kill to keep it.** A Morathine house whose pact would not bear looking at; and Caelanthe, to prove it.
+
+**Echoes.** Veyrecourt (the Morathine, the Haalendoorn, Brael); Caelanthe (its loathing of fire-sorcery); the Torghul Khanate (the raid of 585 AC); the Northern Reaches (the fires on the ice).
+
+**Elsewhere in this age.** Callowmere is ruled by kings. The Hollenfelders, who would rather enslave conquered peoples than make citizens of them, rise against Aurelion in 313 AC and are broken. From 400 AC traders carry lycanthropy and vampirism along the coasts, until the Silver Purge. In 600 AC Corallis, an Aurelian prison colony, which explains a great deal, drives out its jailers and makes itself a kingdom. See Appendix A.
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- Where the ice has gone back this summer, a whaler has found a ring of black stones around a hearth. The ash in it is still warm.
+- A Morathine house hires the party to carry a coal from its house-fire, which has never been let go out, across the mountains to a cousin's new hall. It must arrive burning. At night it whispers.
+- A Torghul clan keeps the skull of a fire-adept taken in the raid of 585 AC. His house wants it back; the clan's shaman says it talks in its sleep.
+</div>
+</div>
