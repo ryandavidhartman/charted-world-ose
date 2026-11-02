@@ -608,11 +608,6 @@ Since 2026-10-27 the rework must also apply `planning/name-mapping.md`
 (Karameikos → March of Valdren, Specularum → Glasshaven, and so on), and add
 new names there for every place GAZ1 needs that GAZ00 never mentioned.
 
-## Other open items (from each book's own CLAUDE.md)
-
-- **All three books:** no line-by-line prose proofread yet (now item 11).
-- The `24_spot_gruumsh` illustration stays as it is (decided 2026-10-27).
-
 ## Reference
 
 **Which source to trust, when two disagree:**

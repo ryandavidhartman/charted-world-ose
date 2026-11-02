@@ -59,8 +59,8 @@ Save the original with its numbered file name into `../images/`, then run `pytho
 - **Label anything not from *Deities & Demigods*** as new, invented, or a suggested house rule.
 - Real faiths (Hawaiian, Tengri, Native, Aztec and Maya) are treated respectfully; the book's darkest details (such as Tlaloc's child sacrifices) are left out.
 - The user's other *Known World* books were shared for **style only**; ignore their content about gods.
+- The `24_spot_gruumsh` image stays as it is; don't redo it (decided 2026-10-27).
 
 ## Open items
 
 - A line-by-line prose proofread has not been done.
-- The `24_spot_gruumsh` image stays as it is (decided 2026-10-27).
