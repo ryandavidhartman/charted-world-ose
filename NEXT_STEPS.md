@@ -498,6 +498,14 @@ belongs on the Ysari spread.
    is Hastur's lich). Art prompts `dm33_opener_ground_opened` and
    `dm34_spot_tower` rendered and placed 2026-11-01; the spread fills
    its two pages.
+   II.4 committed 2026-11-01. II.5 *A God Made in the Dark* drafted,
+   awaiting review: a shadow elf buys lavender at Hesper's stall (988 AC);
+   an exile in Callowmere tells of going down from the burning hills, the
+   Spider Queen's city of Umbreth drowned in fire, two hundred years of
+   praying to no one, and the Light Below answering in the City of the
+   Stars; one truth box (Aelvorn was born of their prayers in 1104 BC).
+   Art prompts `dm35_opener_city_of_stars` and `dm36_spot_lavender`
+   rendered and placed 2026-11-01; the spread fills its two pages.
 4. Before the real book uses the spread markup, fold `build_prototype.py`'s
    handling (md_in_html, attr_list, the ledger strip) into `build.py`.
 

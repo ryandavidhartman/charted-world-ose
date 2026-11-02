@@ -423,3 +423,92 @@ The day the ground opened replaces GAZ10's and GAZ13's Blackmoor device and the 
 - The light in the canyon tower has gone out, for the first time in anyone's memory.
 </div>
 </div>
+
+## A God Made in the Dark
+
+<!-- opener: dm35_opener_city_of_stars.jpg -->
+<!-- spot: down-from-the-burning-hills dm36_spot_lavender.jpg -->
+
+<div class="epigraph" markdown="1">
+Light below, and stone above.
+
+A greeting of the shadow elves, given to me once, by mistake, 988 AC. The one who said it looked as if he wished he had not.
+{: .attr }
+</div>
+
+Few people on the surface have ever met a shadow elf, and fewer still have traded with one. I have done both, once each, and I count them among the strangest sales of my life.
+
+The first was in 988 AC, at the same border market on the edge of the Shattered Reach where, years later, I would buy the goblin's story. A buyer came to my stall at dusk, hooded, and paid in small clear crystals that the moneychanger next to me weighed and accepted without a word, which I have never seen a moneychanger do. Under the hood he was an elf, but pale as milk, with eyes too large for daylight, and he winced at every lamp. He bought a sprig of dried lavender from a bale I had taken as dunnage. Then he held it up and asked me what color it had been when it grew.
+
+I told him. He paid twice what I asked, and went down into the canyons before the moon was up. That was how I learned that the shadow elves are real, and that they live under the Reach, and that they miss the sun.
+
+### Down from the burning hills
+
+I wrote in *The day the ground opened* that the elves of Veyrecourt vanished, all at once, in the year the Reach was made. They did not vanish. They went down.
+
+The second shadow elf I met, years later in Callowmere, was an exile, and would not say from what. She had a little of her people's history to sell, and a great need to sell it. Her people's story begins in fire: the hills burning, the sky black, and the survivors running not away across the land, as the beastmen did, but down, into the caves beneath the broken country, because down was the only direction that was not on fire.
+
+<div class="voice" markdown="1">
+Our mothers went into the ground with the sky burning behind them, and they did not come up again. Your people say we hid. We did not hide. We were buried alive, and we lived.
+
+A shadow elf exile in Callowmere, 994 AC. 30 gold pieces; she counted them twice.
+{: .attr }
+</div>
+
+### The Spider's city
+
+In the dark, she said, her people found a temple, already old, of a goddess they knew: the **Spider Queen**, whom the elves of the sunlit world call their god's ancient enemy. Far from their own gods, hungry and frightened, they worshipped her anyway, and built a great city around her temple, which they called **Umbreth**. For more than a century it was the most beautiful place under the world.
+
+Then the Spider Queen did what spiders do. One day, by her will, the rock beneath Umbreth turned to fire, and the city drowned in it.
+
+<div class="voice" markdown="1">
+We gave her a city. She gave it back to us burning. Never pray to anything that is hungrier than you are.
+
+A lament of Umbreth, as the exile sang it for me, 994 AC. Included in the price; she sang it without my asking.
+{: .attr }
+</div>
+
+I have heard many gods described by people who were angry with them. I have never heard one described with such exactness.
+
+### The Light Below
+
+The survivors fled deeper still, into tunnels no one had ever walked. And there, by the exile's account, they did what everyone in this ledger does in the end: they prayed, to no one, for a very long time. Nearly two hundred years, she said. The hymns of those years have no god's name in them, only the word *light*.
+
+At last they came to a vast cavern, its roof set with crystals that shine like a night sky, and they called it **the City of the Stars**. There, the exile said, a light answered them, cold and patient and their own, and they named it **Aelvorn**, the Light Below. His shamans have chosen the shadow elves' kings ever since, and have taught that Aelvorn is older than the sun.
+
+<div class="voice" markdown="1">
+Aelvorn was before the sun, and will be after it, and he has never left us in the dark. Whoever says he came late is a liar, or a surface elf.
+
+From a hymn of Aelvorn, as the exile recited it, 994 AC. She smiled when she said "liar", and did not explain.
+{: .attr }
+</div>
+
+I have put her two accounts side by side, as I have learned to: two hundred years of praying to no one, and a god who never left them. Both cannot be true. The exile knew it, I think. It may be why she is an exile.
+
+<div class="truth" markdown="1">
+**Aelvorn was born of the shadow elves' prayers** in the City of the Stars, in 1104 BC, as every people's gods are born. He is no older than that. Only his eldest shamans know it, and they guard the secret closely; the rest of his people believe the hymn.
+</div>
+
+<div class="curtain" markdown="1">
+The shadow elves' history follows GAZ13, with Lolth in place of the original's betrayer and Aelvorn, new to this setting, in place of Rafiel and the Refuge of Stone.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** Aelvorn's eldest shamans know his birth. Surface elves know little of the shadow elves, and want to know less.
+
+**Who would kill to keep it.** Aelvorn's shamans, whose right to choose kings rests on the hymn.
+
+**Echoes.** The shadow elves (Aelvorn, the City of the Stars, Umbreth's ruins); the Shattered Reach (the caverns beneath it); Sylvaine (the shadow elves' long envy); Veyrecourt (its vanished elves).
+
+**Elsewhere in this age.** After their first khan is poisoned, the Torghul split into hundreds of clans. Halflings come to the Five Hollows and meet a fading elven folk. See Appendix A.
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- The exile hires the party to carry a letter down into the Reach, to someone in the City of the Stars. She will not say who; she weeps when she seals it.
+- Explorers find Umbreth's ruins under a crust of black rock, and a temple at their heart without a single cobweb in it.
+- A pale, hooded buyer at a market asks the party what color the sea is, and pays in crystals that hum faintly at night.
+</div>
+</div>
