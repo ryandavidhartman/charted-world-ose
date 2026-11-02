@@ -490,6 +490,14 @@ belongs on the Ysari spread.
    in this age* line in a ledger strip. Art prompts `dm31_opener_running`
    and `dm32_spot_teller` rendered and placed 2026-11-01; the spread
    fills its two pages.
+   II.3 committed 2026-11-01. II.4 *The Day the Ground Opened* drafted,
+   awaiting review: Hesper rides the Reach's rim in 990 AC; Gorvak's
+   Great Horde and Ulzhai-Khan's double betrayal; the black years and
+   the Land of Black Sand; the vanished Veyrecourt elves as a cheap rumor,
+   then two truth boxes (the elves broke the Black Goat's seal; Ulzhai-Khan
+   is Hastur's lich). Art prompts `dm33_opener_ground_opened` and
+   `dm34_spot_tower` rendered and placed 2026-11-01; the spread fills
+   its two pages.
 4. Before the real book uses the spread markup, fold `build_prototype.py`'s
    handling (md_in_html, attr_list, the ledger strip) into `build.py`.
 

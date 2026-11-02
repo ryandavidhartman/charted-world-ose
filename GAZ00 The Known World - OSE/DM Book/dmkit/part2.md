@@ -339,3 +339,87 @@ The Running follows GAZ10's humanoid history (Hyborea, Urzud), here the Rimewast
 - A white-pelted ogre in a northern menagerie speaks a few words of a language no one in the port knows. A Morathine adept offers to buy him, at any price.
 </div>
 </div>
+
+## The Day the Ground Opened
+
+<!-- opener: dm33_opener_ground_opened.jpg -->
+<!-- spot: the-khan-who-did-not-die dm34_spot_tower.jpg -->
+
+<div class="epigraph" markdown="1">
+May the ground open under you.
+
+The commonest curse among the orcs of the Shattered Reach. I have had it said to me four times, once by a customer.
+{: .attr }
+</div>
+
+In 990 AC I rode east with a Callowmere caravan to buy horses on the steppe, and for nine days our road ran along the rim of the Shattered Reach. I have sailed past a great many cliffs. I had never looked down into a country that had been cut to pieces.
+
+There is no other way to say it. The Reach is a maze of canyons, hundreds of feet deep, branching and doubling back, red and black and bone-yellow, with no river at the bottom of most of them to explain how they got there. Water carves slowly, and leaves its signature. These were not carved. They look as if something came up from underneath and the land fell away from it. Our guide would not camp within sight of the edge, and after the second night neither would I.
+
+### The Great Horde
+
+The orcs who live down there tell a story about how it happened, and so, from the other side, do the Torghul. The two stories meet in the middle, which is more than most pairs of stories do.
+
+Some seventeen centuries before Aurelion's first crown, a warlord named **Gorvak** came out of Grakmur, the beastmen's old town, with the largest army the tribes had ever put together: **the Great Horde**. It marched east for fifteen years, burning as it went, on what the orcs still call the Quest for a Blue Knife. What the knife was, or why Gorvak wanted it, no orc has ever been able to tell me. I suspect Gorvak did not know either. A horde needs a reason to keep marching more than it needs a good one.
+
+On the steppe, the Horde found an ally: a human warlord called **Ulzhai-Khan**, who brought his riders over to Gorvak, helped him enslave the Torghul clans, and then, at the decisive battle, changed sides again and betrayed him. The Horde broke. Gorvak and what was left of it fled west into the broken hills that would become the Reach.
+
+<div class="voice" markdown="1">
+Ulzhai-Khan sold his own people to the orcs, and then sold the orcs to his own people, and then the Sky sold him. He was a good trader. Do not be like him.
+
+The Torghul shaman of the mare, 990 AC. He was looking at me when he said it.
+{: .attr }
+</div>
+
+### The black years
+
+Then, in one day, the ground opened.
+
+The orcs' account is short: the earth split, something came up out of it, and the Horde went down. The Torghul account is longer, because they were far enough away to watch. Fire and black smoke rose from the west and the sky went dark, and when the ash came down at last, the grassland at the steppe's western edge had been burned to glass and black grit, and has never grown back. The Torghul call it **the Land of Black Sand**; I crossed a corner of it, and my horse would not drink from any water we found there.
+
+Nobody I have met knows what caused it. The sages offer a falling star, an earthquake, the anger of the orcs' gods or of the Torghul's. There is one more story, and I give it for what I paid for it, which was very little. In the same year, the elves who had lived in the frozen valleys of what is now Veyrecourt vanished, all of them, at once. A Veyrecourt wizard told me the elves had been digging in the hills for treasure, and found some.
+
+<div class="truth" markdown="1">
+**The elves broke a seal.** Elves of Veyrecourt dug up the Elder Sign over the Black Goat of the Woods' prison and carried it off as treasure. The seal failed, the Black Goat's spawn poured up out of the deep, and its flood dissolved the land into the canyons, burying the Horde. The spawn sank back, but the Reach has bred monsters ever since. Where the stolen Sign is now, no one knows.
+</div>
+
+I wrote in *The Binding* that I once held an Elder Sign in a velvet box, and that the dwarf's guard told me, as I left, that no one owns one: you keep it, until something comes for it. I did not know, when I wrote that, what happens when you stop keeping one. I have stood at the edge of the Reach. I know now.
+
+### The khan who did not die
+
+Ulzhai-Khan did not long enjoy his betrayal. Within a few years the Torghul turned on him too, as the shaman said, and drove him into the Reach, where he built himself a fortress and raided the steppe from it. Then, one winter, the raids stopped. He was never seen again, and the Torghul, who agree on very little, agreed to rejoice. They still name their worst horse in every herd after him.
+
+<div class="voice" markdown="1">
+There is a tower in the canyons where a light burns that no one lit. My grandfather saw it. His grandfather saw it. Nobody goes to see who is reading by it.
+
+An orc of the Reach, a guard on our caravan, 990 AC. Free; he said it to frighten me, and it worked.
+{: .attr }
+</div>
+
+<div class="truth" markdown="1">
+**Ulzhai-Khan is not dead.** In his fortress he gave himself to the King, the Unmade cast out beyond the stars (**Hastur**), and rose as its lich. He has lived in the Reach ever since, above the Black Goat's prison, nursing his grudges. No one knows but him.
+</div>
+
+<div class="curtain" markdown="1">
+The day the ground opened replaces GAZ10's and GAZ13's Blackmoor device and the demon Ooyxblix with the Binding's broken seal; Ulzhai-Khan is TSR's Akkila-Khan, whose patron was a demon lord and is now Hastur.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** No one outside knows what opened the ground; the elves' survivors may remember (see *A god made in the dark*). Ulzhai-Khan alone knows he lives.
+
+**Who would kill to keep it.** Ulzhai-Khan; whoever now holds the stolen Elder Sign.
+
+**Echoes.** The Shattered Reach (the canyons, the tribes, the lich); the Torghul Khanate (the Land of Black Sand, the traitor-khan); Veyrecourt (its vanished elves); the shadow elves.
+
+**Elsewhere in this age.** The dwarves say Moradin remade them at his forge, to resist sorcery. Giants, trolls and gnolls are driven south into the Northern Reaches. In the southern grasslands, Qagwaaz tames the first horses. See Appendix A.
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- A Veyrecourt antiquary offers the party a small gray five-pointed stone, "elven work, from the hills". It is warm.
+- A Torghul herder pays the party to find his son, who went into the Land of Black Sand after a glint of something and has not come back.
+- The light in the canyon tower has gone out, for the first time in anyone's memory.
+</div>
+</div>
