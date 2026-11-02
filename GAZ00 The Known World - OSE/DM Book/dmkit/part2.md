@@ -601,3 +601,146 @@ Tavoruk is GAZ14's Atruaghin, and Itzaran stands in for Atziann, who became the 
 - Hesper's ledger reaches the Plateau. A clan priest is found dead in his tent, with an obsidian mirror laid on his chest.
 </div>
 </div>
+
+## The River Kings
+
+<!-- opener: dm39_opener_river.jpg -->
+<!-- spot: the-jackal-folk dm40_spot_cartouche.jpg -->
+<!-- spot: trolls-into-dogs dm42_spot_maldred.jpg -->
+
+<div class="epigraph" markdown="1">
+I am the river's son. My name is cut in stone, that it may live forever.
+
+A carved stone from the Qasirah desert, bought in 983 AC. The name itself has been cut out of the stone with a chisel. I paid by the pound.
+{: .attr }
+</div>
+
+There is a desert in Qasirah that is full of ruins: temple doors standing in the sand with no temple behind them, avenues of broken statues that lead nowhere, a pyramid so worn that the caravans use it as a landmark and call it the Old Woman. The people who live beside them, the **Sahruni**, are the builders' own descendants, and they cannot tell you who built them. Ask, and they will tell you it was giants, or djinn, or nobody. They are not lying. They do not know.
+
+An empire was here once, and its own grandchildren have forgotten its name. I learned it, as I learned most of what follows, from the one people who still remember: the scribes of Amaret, and one scribe above all. For once in this ledger I paid nothing for my history, and it is the best I have.
+
+The empire's name was **Nekhara**.
+
+### The river
+
+Where the desert is now, a river ran: wide, slow and brown, flooding every year and leaving black earth behind it, as the Nekhara's own hymns describe it. Farmers settled its banks three thousand years ago. Within a few centuries they had kings, and the kings had become **pharaohs**: god-kings who built mountains of stone to be buried in, and who ruled a land so rich that its tombs were richer than most countries.
+
+Their gods were many, and old, and most of them wore the heads of animals: a falcon, an ibis, a cat, a jackal. The Nekharans kept every god's name written down, on temple walls and tomb walls and papyrus, so that no god would ever be forgotten. Khaemthot says that was their great pride. I will come to what it was worth.
+
+<div class="letter" markdown="1">
+Edrenne, Haymoon 983
+{: .dateline }
+
+My friend of the sea: the stone you sent me reads, "I am the river's son. My name is cut in stone, that it may live forever." The chisel-marks are deliberate, and old; whoever cut the name out knew how to read it. I have shown it to the novices, and told them to look at it every morning before they begin to copy. Thank you. It is the most instructive thing you have ever sent me, including the forgery.
+</div>
+
+### The jackal-folk
+
+Nekhara's gods were served by more than humans. In the mountains to the west lived the **Sabuti**: tall, jackal-headed, devout, and very old, who served the gods of Nekhara as priests and soldiers, though they were never Nekharans themselves. Where the empire wanted a subject people taught to worship, it sent the Sabuti; and so, some twenty-four centuries ago, the Sabuti came to the Tuath of what is now Valdren, made them their subjects, and built them temples to Nekhara's gods. How the Sabuti abandoned them, and what answered instead, is told in *The Song of the Hound*. The Sabuti themselves still keep a hidden valley; I tell that in *The Lost Valley*.
+
+### The empire at its height
+
+Two thousand years ago Nekhara was at its height: its fleets held the southern islands, its armies held the north, and the Northmen's ancestors, who had been the Pale Lords' cattle once, became Nekhara's slaves. I have never told a Northman that. I think he would rather not know he was a slave twice.
+
+And it sent colonists across the sea. Some eleven hundred years before Aurelion's first crown, a Nekharan prophet named **Maldred** led a company of settlers to a volcanic isle in what are now my own islands, and founded a town there. I was raised on his story: how he brought our ancestors over the water, and taught them, and one day climbed the mountain of the isle and did not come down, promising to return. My mother told it to me every winter.
+
+<div class="voice" markdown="1">
+He crossed the water with us, and he climbed the mountain without us, and he will come down again when we have learned what he came to teach. Now go to sleep.
+
+My mother, on a winter night on our island, about 952 AC. Free, every winter, and I never once thanked her for it.
+{: .attr }
+</div>
+
+I said in my preface that I would speak of my own faith only once, and I will keep to that. But I will say that I never knew, until Khaemthot told me, that Maldred was a Nekharan.
+
+### Trolls into dogs
+
+Every empire keeps a room it does not show visitors. Nekhara's was in its temples, where its sorcerer-priests, some two thousand years ago, took a horde of captured trolls and remade them. What came out walked on two legs, with the heads of hyenas, and bred true. They were the first **gnolls**, and they rebelled almost at once, escaped, and became the terror of half the continent.
+
+<div class="letter" markdown="1">
+Edrenne, Embermoon 984
+{: .dateline }
+
+My friend of the sea: yes, it is true. We have the priests' own records, and I have read them; I wish I had not. You ask why Amaret keeps such things. Because a people that remembers only its glories is not remembering. It is advertising. If we keep the names of our gods, we must keep the names of what was done in their temples, too. That is the price of memory, and we pay it.
+</div>
+
+<div class="curtain" markdown="1">
+Nekhara is TSR's Nithia, with Egyptian gods from *Deities & Demigods*; the Sabuti are the Hutaakans of GAZ1, and the gnolls' making follows GAZ10.
+</div>
+
+## The Forgetting
+
+<!-- opener: dm03_opener_nekhara.jpg -->
+<!-- spot: the-pharaoh-with-no-face dm41_spot_faceless.jpg -->
+
+<div class="epigraph" markdown="1">
+There was a river here. Ask the sand where it went.
+
+A saying of the Sahruni of Qasirah, said of anything lost past finding. Free, and I wish it were less useful.
+{: .attr }
+</div>
+
+What follows is Khaemthot's story more than mine. I have only the ruins and a few things I bought; he has the records of the one city that watched it happen, and has read them all his life. I give his words where I can, and keep my own out of the way.
+
+### The pharaoh with no face
+
+About seventeen hundred years ago, the records of Amaret say, a new pharaoh came to the throne of Nekhara. The records give his line as unbroken, his coronation as proper, his reign as long. They do not give his face. The sculptors of his statues, Khaemthot told me, left the faces smooth: not broken, not defaced, never carved. The records say only that they "could not see it to cut it".
+
+I did not believe that until I saw one. In 989 AC a Sahruni guide took me, for a fee he kept doubling, to a statue in the desert of a seated pharaoh, twice the height of a man, perfect in every detail of its robes and its crown and its hands. Its face is a smooth oval of stone. The guide would not stand in front of it, and after a moment neither would I.
+
+Under that pharaoh and those after him, Nekhara's rulers began to look for power the slow road would not give them, and found the same kind of bargain the Pale Lords made, as I told in *The Working of the Unending Crown*. For two centuries the empire grew richer and stranger.
+
+<div class="truth" markdown="1">
+**The pharaoh with no face was the Messenger.** Nyarlathotep, the one of many faces who slipped the Binding, wore a pharaoh's face to corrupt Nekhara's rulers, and the sculptors truly could not see it.
+</div>
+
+### The edict
+
+Some fifteen hundred years ago, the last pharaohs gave an order that Khaemthot will not write out in full, even now. The temples were to be burned. The names of the gods were to be cut out of every wall, every tomb, every stone in the empire. Their worship was forbidden, on pain of death. Every stonecutter in Nekhara was set to the work, and they did it thoroughly. My stone from the desert is one of millions.
+
+And the people did as they were told, and then a little more, as people do. They stopped saying the names aloud. Then they stopped teaching them to their children. Within a generation, almost no one in Nekhara could have told you what the gods had been called.
+
+<div class="letter" markdown="1">
+Edrenne, Windmoon 997
+{: .dateline }
+
+My friend of the sea: you write that Nekhara fell because it grew proud. Every empire grows proud; that is not why they fall. Nekhara fell because it was taught to forget, and it learned the lesson perfectly.
+
+The gods did not die in a battle. No god ever does. They grew thin, as a voice grows thin in an emptying hall, and the river that their hymns had kept in its bed for fifteen centuries remembered that it did not have to stay there. The rains failed. The river went into the sand. Things of wind and fire came up out of the desert where the temples had been, and no one could remember whom to pray to against them. In a hundred years there was no Nekhara, and in two hundred, no one could say there had been.
+
+Only we were spared, on our island across the sea, because the edict came to us late and our priests burned it unread. That is all that stands between the gods of Nekhara and nothing: one small city, and the names we read aloud.
+
+The queen has given me the keys to the lower archive. It is cold down there, and very quiet, and I have never been so happy.
+</div>
+
+I wrote back that I was glad for him. I was.
+
+### Who forgot
+
+**Amaret**, on the Isle of Daybreak, kept the gods alive, though poor and small, and it was soon a province of Caelanthe and is a subject kingdom still. The Sabuti, who were never Nekharans, kept their own god. Everyone else forgot. The Sahruni took up the gods of the desert's oases, and live beside the ruins of a faith that destroyed their ancestors. The Tuath had already turned to gods of their own.
+
+And on my own islands, Maldred's people kept his teachings and lost his god's name. But I said I would not speak of that again.
+
+<div class="curtain" markdown="1">
+The Forgetting replaces Nithia's erasure by the Immortals. Nyarlathotep's pharaoh echoes Lovecraft's, who "came out of Egypt" and "looked like a Pharaoh".
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** Amaret's scribes know what Nekhara was and how it fell; no one knows the faceless pharaoh's true name. The Sabuti remember their own part.
+
+**Who would kill to keep it.** Whatever wore the pharaoh's face, and those who serve it still; some say there are servants in Amaret.
+
+**Echoes.** Amaret (its gods, its library, its pharaoh); Qasirah (the Sahruni, the ruins); Valdren (the Tuath, the Sabuti); Saltmere (Maldred's people); the Northern Reaches (slaves twice over).
+
+**Elsewhere in this age.** Caelanthe conquers the lands around its home. In the south, the Thessaran civilization spreads. See Appendix A.
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- A Sahruni guide offers the party a statue with no face, buried to the shoulders. He wants it gone from his land, and will pay them to take it.
+- A stonecutter's chisel from the edict, its handle carved with a god's name the cutter could not bring himself to forget, comes up for sale in Qasirah. Amaret's scribes and someone else both bid.
+- A Maldredist cleric of the poorer islands begins to dream of a river.
+</div>
+</div>

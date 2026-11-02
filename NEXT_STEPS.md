@@ -514,6 +514,22 @@ belongs on the Ysari spread.
    pale stranger, and one truth box (he is Itzaran, a Veyrecourt elf).
    Art prompts `dm37_opener_plateau` and `dm38_spot_waiting` rendered
    and placed 2026-11-01; the spread fills its two pages.
+   II.6 committed 2026-11-01. II.7 *Nekhara* (feature) drafted, awaiting
+   review. *The River Kings*: the chiseled name on Hesper's desert stone,
+   the river and its gods, the Sabuti, the empire's height and Maldred
+   (Hesper lingers, then stops herself), the first gnolls; Khaemthot's
+   letters of 983 and 984. *The Forgetting*: the faceless pharaoh's statue
+   (truth box: it was Nyarlathotep), the edict, Khaemthot's Windmoon 997
+   eulogy in full (the letter the How to Read page quotes, with the keys
+   to the lower archive), and who forgot. Khaemthot says Amaret was spared
+   because its priests burned the edict unread; canon gives no reason,
+   so this is his account. Art: `dm03` stays on *The Forgetting*;
+   `dm39_opener_river`, `dm40_spot_cartouche` and `dm41_spot_faceless`
+   rendered and placed 2026-11-01. *The Forgetting* fills its two pages;
+   *The River Kings* (no ledger strip) left page 16 half empty, so it got
+   one more voice (Hesper's mother's winter tale of Maldred) and a second
+   spot, `dm42_spot_maldred` (rendered and placed 2026-11-01; page 16
+   is now about four-fifths full).
 4. Before the real book uses the spread markup, fold `build_prototype.py`'s
    handling (md_in_html, attr_list, the ledger strip) into `build.py`.
 
