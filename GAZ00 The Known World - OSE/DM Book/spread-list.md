@@ -72,7 +72,8 @@ text, a sentence each, pointing to Appendix A), so nothing is lost.
 1. **Ys-Morath** (feature, 4 pp, before 3000 BC), in two halves:
    - **The Pale Lords.** *The empire at its height:* the Ysari, their
      Ilvarethi name among the elves, Ys, the dragon ships, and the beastmen
-     bred as slaves. Opener: `dm02_opener_ysmorath`.
+     bred as slaves. (Opener changed 2026-11-01: `dm27_opener_ys`; `dm02` went
+     to the Working, whose ritual it shows.)
    - **The Working of the Unending Crown.** *The emperor who tried to cheat
      death* (the prototype, with its crown-and-sword section cut to the crown
      only, since the blade gets its own spread in Part IV).
@@ -96,8 +97,8 @@ text, a sentence each, pointing to Appendix A), so nothing is lost.
    raised with Quetzalcoatl's power, and his people's prayers raising him.
 7. **Nekhara** (feature, 4 pp, 2000–500 BC), in two halves:
    - **The river kings.** *The empire at its height:* the river, the
-     pyramids, the Sabuti, Maldred's colonists, the first gnolls. Opener:
-     `dm03_opener_nekhara`.
+     pyramids, the Sabuti, Maldred's colonists, the first gnolls. (Opener changed 2026-11-01:
+     `dm39_opener_river`; `dm03` went to the Forgetting.)
    - **The Forgetting.** *An empire taught to forget its gods:* the pharaoh's
      face that was not a pharaoh, the burned temples, the starving gods, the
      river gone, and only Amaret spared. A letter from Khaemthot belongs

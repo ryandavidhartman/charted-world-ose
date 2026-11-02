@@ -11,6 +11,7 @@ great, so items 8–11 (a quality pass on each book, then a deep proofread)
 come next, in that order. The March of Valdren books (item 12) wait until
 those are done and the user says so.
 
+
 ## 1. Build the Shaman class (done 2026-10-27)
 
 Decided (2026-10-26, spell list confirmed 2026-10-27): a base **Shaman**
@@ -561,6 +562,12 @@ belongs on the Ysari spread.
    seed softened to a whaler's unproven rumor); Khaemthot's reason for
    Amaret's survival (the edict burned unread) stays his own account, not
    canon; `dm45` is kept as it is.
+   Six more answered the same night: Lolth's whisper to the outcasts stays
+   unspoken (II.5); one ledger strip per feature; *Elsewhere* stays in the
+   strip; the white-pelted beastmen and the sentry reading of
+   He-Who-Watches stay; the Blue Knife's reveal is now an *Elsewhere*
+   sentence in *The Forgetting*; future PNG renders are converted to
+   quality-95 JPEG in `images/` before committing.
 4. Before the real book uses the spread markup, fold `build_prototype.py`'s
    handling (md_in_html, attr_list, the ledger strip) into `build.py`.
 

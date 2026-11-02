@@ -733,7 +733,7 @@ The Forgetting replaces Nithia's erasure by the Immortals. Nyarlathotep's pharao
 
 **Echoes.** Amaret (its gods, its library, its pharaoh); Qasirah (the Sahruni, the ruins); Valdren (the Tuath, the Sabuti); Saltmere (Maldred's people); the Northern Reaches (slaves twice over).
 
-**Elsewhere in this age.** Caelanthe conquers the lands around its home. In the south, the Thessaran civilization spreads. See Appendix A.
+**Elsewhere in this age.** The descendants of Gorvak's Horde find the Rock of Gorzhul, and his Blue Knife turns out to be the obsidian dagger in its temple of the Smoking Mirror. Caelanthe conquers the lands around its home. In the south, the Thessaran civilization spreads. See Appendix A.
 
 </div>
 <div class="lcol" markdown="1">
