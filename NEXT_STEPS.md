@@ -541,6 +541,25 @@ belongs on the Ysari spread.
    the Aurelian written copy against the sung Song. Art prompts
    `dm43_opener_ford` and `dm44_spot_hearth` rendered and placed
    2026-11-01; the spread fills its two pages.
+   II.8 committed 2026-11-01. II.9 *The First Crown* drafted, awaiting
+   review: AC as "after a murder"; the tribes' crossing with their gods,
+   three centuries of piracy, two of Caelanthine rule; Cassian and
+   Andrion's revolt; the Aurelian story of Cassian's madness against a
+   Caelanthine wizard's, which Hesper wrote off as sour grapes (truth
+   box: Andrion's invention); Elsewhere: Stonegate Pass, Thessara's fall.
+   Art prompts `dm45_opener_crowning` and `dm46_spot_coin` rendered (as PNGs)
+   and placed 2026-11-01, the opener's crop moved to the top (`0%`) to keep
+   Andrion's crown; the spread fills its two pages. `prepare_images.py`
+   now takes `.png` originals and always writes a `.jpg` to `img/`.
+   **Pick up here (stopped for the night 2026-11-01):** II.1–II.9 are
+   drafted, illustrated and committed (`part2.md`, 22 pages so far). Next
+   is II.10 *The fire-keepers come south* (0–600 AC; the Morathine leave
+   the ice and settle Veyrecourt; Elsewhere: the Hollenfelder revolt,
+   lycanthropy and vampirism spread, Callowmere's kings, Corallis breaks
+   free), then II.11–II.14. Open questions for the user, unanswered: the
+   II.2 seed with living elves in the southern ice; Khaemthot's claim that
+   Amaret was spared because its priests burned the edict unread; whether
+   to re-render `dm45` with the body-bearers nearer the middle.
 4. Before the real book uses the spread markup, fold `build_prototype.py`'s
    handling (md_in_html, attr_list, the ledger strip) into `build.py`.
 

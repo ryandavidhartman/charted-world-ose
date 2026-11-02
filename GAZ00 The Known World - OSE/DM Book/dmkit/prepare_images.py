@@ -3,15 +3,21 @@
 Usage: python3 prepare_images.py NN_opener_name.jpg NN_spot_name.jpg ...
 Reads each file from ../images/, processes by its opener/spot naming
 convention (see CLAUDE.md "Preparing new images"), and writes the result
-to img/ under the same filename. The cover and map.jpg are used unchanged
-and should not be passed to this script.
+to img/ under the same filename, always as a JPEG (a .png source becomes
+.jpg). The cover and map.jpg are used unchanged and should not be passed
+to this script.
 """
+import os
 import sys
 from PIL import Image
 
 SRC_DIR = '../images'
 DST_DIR = 'img'
 PAPER = (0xfb, 0xf6, 0xea)  # #fbf6ea
+
+
+def out_name(name):
+    return os.path.splitext(name)[0] + '.jpg'
 
 
 def process_opener(name):
@@ -24,7 +30,7 @@ def process_opener(name):
         target_h = w // 2
         top = (h - target_h) // 2
         im = im.crop((0, top, w, top + target_h))
-    im.save(f'{DST_DIR}/{name}', quality=92)
+    im.save(f'{DST_DIR}/{out_name(name)}', 'JPEG', quality=92)
 
 
 def process_spot(name):
@@ -41,7 +47,7 @@ def process_spot(name):
     g = g.point(mult_g)
     b = b.point(mult_b)
     im = Image.merge('RGB', (r, g, b))
-    im.save(f'{DST_DIR}/{name}', quality=92)
+    im.save(f'{DST_DIR}/{out_name(name)}', 'JPEG', quality=92)
 
 
 def main(names):

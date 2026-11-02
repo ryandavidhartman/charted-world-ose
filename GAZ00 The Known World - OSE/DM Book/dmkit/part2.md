@@ -830,3 +830,87 @@ The rest of the Hound's story, after the raven, is told in *Raised by prayer*; w
 - A gnoll chieftain who claims descent from the wolf-headed king wants his ancestor's skull back from a Tuath barrow, and will pay in Tuath captives.
 </div>
 </div>
+
+## The First Crown
+
+<!-- opener: dm45_opener_crowning.jpg 0% -->
+<!-- spot: the-morning-of-the-crown dm46_spot_coin.jpg -->
+
+<div class="epigraph" markdown="1">
+ANDRION, FIRST OF HIS NAME, CROWNED BY THE GODS.
+
+The legend on a gold coin of Aurelion's first emperor, which I keep on my desk. I paid twice its weight for it, and it is still the cheapest thing on the desk.
+{: .attr }
+</div>
+
+Every date in this ledger has two letters after it, and I have written them so often that I stopped seeing them years ago. AC: After the Crowning. Nearly the whole Known World counts its years from the morning a man named Andrion put a crown on his own head in the city of Aurelion, a thousand years ago this year. This is the story of that morning, and how close the world came to counting from somewhere else.
+
+### Pirates
+
+The Aurelians did not begin as an empire. They began as refugees. Some fifteen hundred years ago a great empire of the southern continent, long since fallen, was swallowing its neighbors, and three tribes ran from it: across the Sea of Ashmaw, in open boats, with their families, their cattle and their gods. As a sailor I take my hat off to that crossing. I have made it in a good ship in a good season, and been glad to see land.
+
+They founded three cities on the northern shore and named each for its tribe, and Aurelian children are still taught that three brother-kings led them over. The brothers are a nursery story; the gods are not. The thunderer and his family came over in those boats, and have been Aurelion's gods ever since.
+
+What the three tribes did next, I am obliged to report, was piracy. For three centuries they preyed on the shipping of **Caelanthe**, the great sorcerous empire to the east. I do not judge them. I have been offered the same opportunity myself, more than once, and turned it down only because the margins were poor.
+
+<div class="voice" markdown="1">
+And the Caelanthines, being wizards, and having no sense of humor, came over the sea and conquered us for it.
+
+A schoolmaster of Aurelion, teaching it to boys who were not listening, 979 AC. Free; I stood at the window again.
+{: .attr }
+</div>
+
+### Two hundred years of wizards
+
+They did. Caelanthe took the Aurelian cities nearly two hundred years before the Crowning, for their gold, their labor, and some peace on the sea-lanes, and ruled them with wizard-governors for almost two centuries. The Aurelians remember it as a long and noble resistance. Khaemthot, whose city was a Caelanthine province too, assures me it was mostly paperwork.
+
+The Caelanthines taught their subjects letters, arts and a little magic, which is how empires plant the seeds of their own fall. One of their best pupils was an Aurelian named **Cassian**, trained as a wizard in their own schools. In the last years before the Crowning, Cassian and a general named **Andrion** killed every Caelanthine wizard in Aurelion in a single night and declared the city free. The other subject peoples rose with them. Caelanthe, exhausted, made peace, and recognized Cassian as king.
+
+### The morning of the crown
+
+Here the stories part.
+
+In the Aurelian telling, which every schoolboy knows, King Cassian had been driven mad by the Caelanthine magic he had studied. He raved; he spoke of making peace with the old masters on any terms; he grew dangerous. Andrion, his oldest friend, did what had to be done, with tears in his eyes, and the grateful city crowned him in Cassian's place. The thunderer himself, they say, sent an eagle to circle over the crowning.
+
+<div class="voice" markdown="1">
+Mad? Cassian was the sanest man in the city, which is why he was willing to make peace. Andrion wanted the crown from the first day of the revolt, and he took it on the last. Your Aurelian schoolbooks are written in his ink.
+
+A wizard of Caelanthe, at a dinner in an eastern port, 986 AC. Unasked, and I thought it was sour grapes.
+{: .attr }
+</div>
+
+I thought so for years. I like Aurelion: its ports are honest, its coin is good, and its people say what they mean, which is more than I can say for a Caelanthine. A wizard of the empire that lost was bound to say the winner was a murderer. I wrote "sour grapes" in my notes, and moved on.
+
+<div class="truth" markdown="1">
+**The Caelanthine is right.** Andrion meant to take the throne from the start. He killed Cassian, and the two allied kings who might have stood in his way, and invented the story of Cassian's madness to cover it. Aurelian histories teach it as fact, and in 1000 AC almost no Aurelian doubts it.
+</div>
+
+### Year one
+
+Andrion was crowned the first Emperor of Aurelion, conquered the two kingdoms whose kings he had killed, and had a dwarf of Deepcairn design his palace, which is still standing and still magnificent. Both empires came out of the war ruined, and both recovered. A thousand years later they are still each other's oldest enemy, and still trading, because no one has ever found a way to make war pay as well as commerce.
+
+So the year this ledger is written, the year Aurelion's millennium is being celebrated in every port I know, counts a thousand years from a murder. I find I do not mind as much as I should. Most ledgers, if you go back far enough, begin with something no one wants to look at.
+
+<div class="curtain" markdown="1">
+Aurelion is TSR's Thyatis and Caelanthe its Alphatia; Andrion I and Cassian are Zendrolion I and Lucinius Trenzantenbium of *Dawn of the Emperors*, whose crowning murder is the original's.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** Caelanthe's historians, who are not believed in Aurelion; a few Aurelian scholars, who keep quiet.
+
+**Who would kill to keep it.** Few would kill over so old a story, though an Aurelian scholar who said it aloud would lose his post, and perhaps more, in the millennium year.
+
+**Echoes.** Aurelion (the Crowning, its gods, its millennium); Caelanthe (its old provinces, its old grudge); Deepcairn (the palace).
+
+**Elsewhere in this age.** At Stonegate Pass the dwarves of Deepcairn break a great horde of beastmen; they count their years from that victory. In the south, the Thessaran Empire, which the Aurelians fled, destroys itself. See Appendix A.
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- A Caelanthine archive offers to sell the party Cassian's last letter, in his own hand, sane and clear. Three Aurelian buyers have already been turned away.
+- The millennium games need an eagle to circle over the emperor at the crowning anniversary. The trained one has died, and the party has a week.
+- A Deepcairn engineer claims the palace has a room Andrion ordered built and then bricked up, the night after his crowning.
+</div>
+</div>

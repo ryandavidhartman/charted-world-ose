@@ -48,7 +48,9 @@ How the build works:
 Save the original with its numbered file name into `../images/`, then run
 `python3 prepare_images.py NN_opener_name.jpg NN_spot_name.jpg ...` to write
 the processed version into `img/` (crop openers to 2:1; lighten + cream-tint
-spots — see the top-level `CLAUDE.md` for the exact rule). Don't pass the cover
+spots — see the top-level `CLAUDE.md` for the exact rule). A `.png` original
+is fine: the prepared file is always written as a `.jpg` of the same name,
+which is what the markdown refers to. Don't pass the cover
 or `map.jpg` to the script; they're used unchanged. After processing, add the
 new file to `OPENERS`, `SPOTS_H2`, or `SPOTS_H3` in `build.py`.
 
