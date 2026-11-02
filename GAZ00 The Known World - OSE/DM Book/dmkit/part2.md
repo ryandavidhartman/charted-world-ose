@@ -744,3 +744,89 @@ The Forgetting replaces Nithia's erasure by the Immortals. Nyarlathotep's pharao
 - A Maldredist cleric of the poorer islands begins to dream of a river.
 </div>
 </div>
+
+## The Song of the Hound
+
+<!-- opener: dm43_opener_ford.jpg -->
+<!-- spot: the-masters-who-left dm44_spot_hearth.jpg -->
+
+<div class="epigraph" markdown="1">
+He bound himself to the stone with his own belt, that he might die standing; and the raven came down.
+
+*The Song of the Hound*, as it is sung by the hearths of the Tuath. I have heard it nine times, and paid for it once.
+{: .attr }
+</div>
+
+Valdren is an Aurelian province now, with an Aurelian duke, Aurelian roads and Aurelian taxes, and its port is the best place on the south coast to sell Saltmere salt fish. But go a day inland, into the hills, and you are among the **Tuath**, the people who were there first; and if you are lucky, and patient, and stay the night, you will hear *The Song of the Hound*.
+
+I heard it first in 983 AC, by a hearth in a hill village, from an old druid who wanted nothing from me and got it. It took the whole night. Every child in the house knew it by heart, and every one of them stayed awake to the end, which is more than I can say for any sermon I have sat through.
+
+### The masters who left
+
+The Song begins with a betrayal. For four hundred years, it says, the Tuath had been ruled by the jackal-headed Sabuti, who taught them to bow to Nekhara's gods in Nekhara's temples; I told how that came about in *The River Kings*. Then the gnolls came down out of the north, a horde of them, and the Sabuti looked at the horde, and went home. They withdrew into their own hidden valley, shut the way behind them, and left the Tuath to it.
+
+The gnolls, if you remember, were Nekhara's own making. I did not point that out to the druid. I think he knew.
+
+<div class="voice" markdown="1">
+They taught us to kneel to their gods, and their gods did not come. They taught us to trust them, and they did not stay. That is the first verse, and the Song makes us sing it every time, so that we do not forget it.
+
+The druid, by his hearth in the hills of Valdren, 983 AC. He wanted nothing; I left a ham.
+{: .attr }
+</div>
+
+### The gods of the hills
+
+Then, the Song says, the Tuath turned to the gods of their own forests and hills: the father-god with his cauldron and his club, the god of every skill, the smith, the war-goddess who goes as a raven. And the gods answered.
+
+I wrote in my notes that night, being younger and pleased with myself, that the Tuath had changed suppliers when the old one failed to deliver. In the morning I made the mistake of reading it to the druid.
+
+<div class="voice" markdown="1">
+We did not find new gods. We came home. The groves were here the whole time, in the hills where the jackals never climbed. Somebody kept them. Somebody always does.
+
+The druid, in the morning, 983 AC. He did not ask me to stay another night.
+{: .attr }
+</div>
+
+<div class="truth" markdown="1">
+**The Celtic gods were the Tuath's own all along,** born in the War of the Gods. Under the Sabuti most Tuath knelt to Nekhara's gods, but the hill clans and their druids kept the groves, so the old gods grew thin and never died. When the Tuath turned back, they answered.
+</div>
+
+### The ford
+
+The heart of the Song is a single fight. The gnolls drove the Tuath back until there was nowhere left to go but across a river, at a place called **the Ford of the Bolga**, and three people held it while the rest crossed: the warrior-queen **Scáthach**, a huntsman whom the Song does not name, and the champion **Cú Chulainn** of Dún Lavv, called the Hound. The god of every skill had taught him war, the Song says, and the smith-god had forged his arms.
+
+They held for days. At the end the Hound met the gnolls' king, a wolf-headed giant, alone in the ford, and killed him, and took his own death-wound doing it. He would not fall. He tied himself to a standing stone at the water's edge with his own belt, so that he would die on his feet, facing them, and the horde, seeing him there, dared not cross. Not until a raven came down out of the sky and settled on his shoulder did they know that he was dead; and by then they had spent themselves on the ford, and they turned back.
+
+Only one Tuath in five lived through that war. The Song calls what they lost the Golden Age, and Dún Lavv, the Hound's city, has never been found.
+
+### Two Songs
+
+I have since bought a written copy, made by Aurelian clerics some four hundred years after the Crowning: the first time anyone wrote the Song down. It is a handsome book, and I paid a handsome price for it. It is also not quite the Song I heard.
+
+In the Aurelian copy the Sabuti are "the Tuath's allies", who are "forced to withdraw". The gods of the hills are given Aurelian titles. And the raven is a figure of speech. I have read the two side by side, the way I would compare two copies of a contract, and I know which one I believe: the one sung by people whose grandmothers' grandmothers crossed that ford. A copy made by the winners always tidies up the losers' gods.
+
+The rest of the Hound's story, after the raven, is told in *Raised by prayer*; what answers in his name today, in *When a prayer reaches the wrong ear*.
+
+<div class="curtain" markdown="1">
+*The Song of the Hound* replaces GAZ1's *Song of King Halav*: Cú Chulainn, Scáthach and the Master of the Hunt stand where Halav, Petra and Zirchev stood, and Cú Chulainn's death bound to a standing stone, with the Morrigan as a raven on his shoulder, comes from the Ulster Cycle.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** Every Tuath knows the Song. The druids know their gods never left; the Aurelian clergy prefer their own copy.
+
+**Who would kill to keep it.** No one. The Cult of the Hound would rather the Song were read their way.
+
+**Echoes.** Valdren (the Song, the druids, the Cult of the Hound); the Sabuti's valley (*The Lost Valley*); Callowmere (whose humans fled north before the gnolls).
+
+**Elsewhere in this age.** The same wave of beastmen sends orcs and goblins against the dwarves, and orcs of the Shattered Reach take the land that will be the Five Hollows. See Appendix A.
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- Quarrymen in the hills are cutting up a standing stone by a river. The marks of a belt are worn into it at chest height.
+- A druid hires the party to find Dún Lavv, and asks them to sing the Song's last verse at its gate, if they find one.
+- A gnoll chieftain who claims descent from the wolf-headed king wants his ancestor's skull back from a Tuath barrow, and will pay in Tuath captives.
+</div>
+</div>

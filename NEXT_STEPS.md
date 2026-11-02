@@ -530,6 +530,17 @@ belongs on the Ysari spread.
    one more voice (Hesper's mother's winter tale of Maldred) and a second
    spot, `dm42_spot_maldred` (rendered and placed 2026-11-01; page 16
    is now about four-fifths full).
+   II.7 committed 2026-11-01. **Decided 2026-11-01:** the Celtic gods
+   are the Tuath's old gods returning (born in the War of the Gods, kept
+   alive through the Sabuti centuries by the hill clans' druids);
+   recorded in `planning/setting-decisions.md` and the timeline.
+   II.8 *The Song of the Hound* drafted, awaiting review: the Song heard
+   by a hill druid's hearth (983 AC); the Sabuti leaving; Hesper's
+   "changed suppliers" note and the druid's "We came home" (truth box:
+   the old gods returning); the ford, the standing stone and the raven;
+   the Aurelian written copy against the sung Song. Art prompts
+   `dm43_opener_ford` and `dm44_spot_hearth` rendered and placed
+   2026-11-01; the spread fills its two pages.
 4. Before the real book uses the spread markup, fold `build_prototype.py`'s
    handling (md_in_html, attr_list, the ledger strip) into `build.py`.
 
