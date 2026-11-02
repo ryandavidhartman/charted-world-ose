@@ -1,0 +1,165 @@
+## The Pale Lords
+
+<!-- opener: dm27_opener_ys.jpg -->
+<!-- spot: ships-that-ate dm28_spot_ivory.jpg -->
+
+<div class="epigraph" markdown="1">
+Hush now, or the Pale Lords will hear you, and feed you to the ship.
+
+A mother of Vesthavn, to a child who would not sleep, aboard my own ship, 982 AC. Free; I was trying to sleep too.
+{: .attr }
+</div>
+
+Most nurseries frighten their children with wolves. The north frightens them with its own history. Every northern child knows the Pale Lords before it knows the names of its gods: a cold and beautiful people, older than humankind, who ruled the north with sorcery and dragons, and kept the children's ancestors as slaves.
+
+I have spent more on the Pale Lords than on any other subject in this ledger, and I have less to show for it. No one has ever found one of their cities. No one has ever shown me a coin of theirs, a tomb, a single line in their own hand. What I have is what their slaves remembered, what their heirs let slip, and one piece of ivory. Here it is, all of it.
+
+### The masters of the north
+
+The skalds say the Pale Lords were tall and pale as frost, beautiful the way a winter morning is beautiful, and about as kind. They ruled from a city called **Ys**, white towers on a cold shore, and their empire was **Ys-Morath**. They did not hate the humans they ruled. That, the skalds say, was the worst of it: they did not think about them enough to hate them.
+
+<div class="voice" markdown="1">
+We were the Lords' cattle before we were anyone's people. That is why a Northman bows to no one, not to a king, and not to a god if he can help it.
+
+A skald of Vesthavn, after the wedding, 984 AC. He had sobered up, which made it worth the price of breakfast.
+{: .attr }
+</div>
+
+It is the proudest thing I have ever heard a Northman say, and the saddest. My own people bought and sold men once; I will come to that in its place, and I will not enjoy it any more than I enjoyed hearing this.
+
+### Ships that ate
+
+In 986 AC a trapper came down out of the northern ice-fields to the coast with a carving of walrus ivory, no longer than my hand, and sold it to me on the quay. It is the only thing in this ledger that I believe the Pale Lords touched.
+
+It shows a ship. Her prow is a dragon's head, and not a carved one: the jaws are open and the eyes are alive. Behind it, where a hold should be, the ribs of the hull are cut like the bars of a cage, and inside them, coiled tight, sleeps a second dragon. The work is finer than any carver I know could manage, and I have shown it to the best of them.
+
+<div class="voice" markdown="1">
+Found it where the ice went back, that summer. There was more under it. I did not dig.
+
+The trapper, on the quay, 986 AC. Forty gold pieces, which he drank in front of me.
+{: .attr }
+</div>
+
+The skalds have the rest. Some of the Pale Lords' ships, they say, were drawn by sea dragons in harness; others had a dragon bound into the hull itself, half vessel and half captive beast, and those were the ones that ate. Now you know what the Vesthavn mother meant. The ships ruled every sea of the north, and some sailors' charms against them are still nailed to Northern masts, by men who could not tell you what they are for.
+
+### The kennels
+
+The heir I spoke of is a fire-adept of one of the old **Morathine** houses of Veyrecourt, who claim the Pale Lords' human sorcerers as their ancestors. He sold me a great deal, at a great price, and told me some of it for nothing, the way a man talks about his family's dogs. This was one such thing.
+
+<div class="voice" markdown="1">
+The Lords bred them as you breed hounds, and for the same reasons, and when they ran, they were hunted as hounds are. Your orcs are strays, madam. Every one of them.
+
+A fire-adept of an old Morathine house, Veyrecourt, 981 AC. Thrown in with a dearer purchase, which comes next.
+{: .attr }
+</div>
+
+I have ridden beside orcs on caravan roads, and eaten at their fires, and I did not repeat it to them. Nor did I believe it, at first. But I have never heard any people, orc or goblin, say where they came from before the slave-pens, and I have asked.
+
+<div class="truth" markdown="1">
+The adept is right. The Pale Lords bred the first **beastmen** as slave stock, from the dreams of the Black Goat of the Woods, which never meant them to serve. They are the ancestors of the orcs, goblins and most of their kin. How the runaways fared is told in *The children of the slave-pens*.
+</div>
+
+### A word the elves do not use
+
+The same adept, in the same breath, called the elves "the Pale Ones", and meant it as an insult: poor copies, he said, of better masters. I did not understand him. Four years later, buying wine in Sylvaine, I asked an elf vintner whether his people remembered the Pale Lords. He answered with a word I had never heard.
+
+<div class="voice" markdown="1">
+The Ilvarethi. The elder-blooded. It is an old word; it means nothing. Will you take the wine, or not?
+
+An elf vintner of Sylvaine, 985 AC. He raised his price after, and I had earned it.
+{: .attr }
+</div>
+
+Elder-blooded. Elder than whom? A word that means nothing does not make a man raise his price. I set the adept's sneer beside the vintner's word, as I would set two bills against each other, and I did not like the sum. I have never said it to an elf. I have noticed that they never say it to me.
+
+<div class="truth" markdown="1">
+The Pale Lords called themselves the **Ysari**: an inhuman elder race, and the elves' own kin. The two peoples parted so long ago that neither remembers it willingly. *Ilvarethi* admits the common blood, which is why elves rarely say it before outsiders. Most elves know; none will say so.
+</div>
+
+<div class="curtain" markdown="1">
+Ys-Morath takes the place of TSR's Blackmoor, and the Ysari owe their cold beauty and cruelty to Moorcock's Melnibonéans. The bound-dragon ships are ours.
+</div>
+
+## The Working of the Unending Crown
+
+<!-- opener: dm02_opener_ysmorath.jpg -->
+
+<div class="epigraph" markdown="1">
+First the fire, and the sky burning; then the winter, and no spring after it. That is how the world ended the first time.
+
+A skald of Vesthavn, at a wedding feast, 984 AC. Free, though I bought the ale.
+{: .attr }
+</div>
+
+Every people I have traded with remembers the end of the world as fire followed by ice. The Northmen put it in the future, where it frightens them less. The elves do not speak of it at all, which, I have learned, is how elves speak of the things that matter. It took me twenty years and a great deal of money to understand that they were all remembering the same night, and that it happened three thousand years before the first Emperor of Aurelion was crowned.
+
+The Pale Lords did it. Every story agrees on that. They ruled the north before there were gods (I know how that sounds; my friend in Edrenne has something to say about it below), and their last emperor tried to make his empire live forever. Most emperors try something of the sort. This one nearly managed it.
+
+### The emperor who would not end
+
+His name was **Aelrhyn**, called the White, and he was the four hundred and twelfth of his line. I have that from the Morathine fire-adept, who sold it to me for more than I paid for my first ship. The Morathine claim descent from the Pale Lords' human sorcerers, the ones who lived through the night, and for once a noble family's boast is true.
+
+Aelrhyn was white as bone, with eyes like a fresh wound, and sorcery had kept him alive so long that no one remembered him young. His empire, **Ys-Morath**, was dying around him, as empires do. He set out to cure it of dying.
+
+<div class="voice" markdown="1">
+Who kept the fire? We kept the fire, at the edge of the ice, when the Lords were gone. Whose fire was it? Not ours. Who will ask for it back? Do not say the name.
+
+A catechism of an old Morathine house of Veyrecourt, copied in 981 AC. 340 gold pieces, and a promise I have now broken.
+{: .attr }
+</div>
+
+### A matter of contract
+
+As a trader I admire the Working for its terms, if not for its results. The Pale Lords' sorcery was paid for by a power the Morathine call the Living Flame. Its contract was simple: fire for as long as Ys-Morath endured, and when Ys-Morath ended, every soul of the Pale Lords, owed in full.
+
+Read that clause twice. If the empire never ended, the debt never fell due. So Aelrhyn's sorcerers went quietly to a second party, the one northern sailors call the Wind that Walks, and bought eternity from it. Any Saltmere factor could have told them how that goes: cheat one creditor by borrowing from another, and you end up owing both.
+
+### Fire, then ice
+
+To wall his empire off from time, Aelrhyn opened a door. The Morathine word for it means "gate", and also "the one who is the gate", which I did not understand and was not encouraged to ask about.
+
+The Living Flame called the Working a breach of contract and collected at once, in fire; the dragons the Pale Lords kept bound burned as its fuel. The Wind that Walks kept its bargain to the letter. Ys-Morath would never end, so it froze the empire, whole, under the northern ice, where it has not ended since.
+
+<div class="letter" markdown="1">
+Edrenne, Thawmoon 996
+{: .dateline }
+
+My friend of the sea: you ask whether your Pale Lords came before the gods. You know I may not answer as a priest. As a librarian, I can tell you that the oldest of our sun-hymns, which I copied in my novice year, does not begin with the sun. It begins: *"Before the gods, the fire; and the gods were the answer to the fire."* Make of that what a merchant will.
+
+The queen asked after you, by the way. I had not known she read my letters. She says she enjoys your hand.
+</div>
+
+<div class="truth" markdown="1">
+The Living Flame is **Cthuga**, the Wind that Walks is **Ithaqua**, and the gate Aelrhyn opened is **Yog-Sothoth**: all three are Unmade, powers older than the gods. Khaemthot's hymn is right; how the gods answered the fire is told in *The Binding*.
+</div>
+
+### The crown
+
+They say Aelrhyn sits enthroned in his frozen city still, with his crown on his head. That is the Unending Crown the Working is named for, and I have met three men who meant to go north and take it. I have met none who came back. As for his sword, which they say flew burning from the city, that is a story of its own, and I tell it in *Aelrhyn's blade*.
+
+<div class="truth" markdown="1">
+The story is true. Aelrhyn sits under the ice in frozen Ys, wearing the Unending Crown: the greatest artifact in the world, and still on its owner's head.
+</div>
+
+<div class="curtain" markdown="1">
+Aelrhyn is a deliberate nod to Michael Moorcock's Elric: the last emperor of a cruel, decadent elder race, who destroys his empire by trying to save it. Cthuga, Ithaqua and Yog-Sothoth come from *Deities & Demigods*' Cthulhu Mythos; the loophole is ours.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** The oldest Morathine houses know whose fire they keep. Most elves know their kinship with the Ysari, and never admit it to outsiders.
+
+**Who would kill to keep it.** The Morathine houses; some elves, for shame.
+
+**Echoes.** Veyrecourt (the Morathine); Sylvaine (the kinship); the Northern Reaches (the end of the world, still to come); Caelanthe (its war on fire-sorcery).
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- A Morathine house hires the party to buy back every copy of its catechism, starting with Hesper's.
+- An elf offers the party a fortune to steal one page of Hesper's ledger.
+- A fourth adventurer recruits the party to go north for the crown. He has a map, and it is genuine.
+</div>
+</div>
+

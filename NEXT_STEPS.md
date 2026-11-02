@@ -462,6 +462,18 @@ belongs on the Ysari spread.
    down, then"); its epigraph is now a Saltmere factors' saying.
    `prepare_images.py` now crops renders wider than 2:1 at the sides
    instead of padding them.
+   **Part II, in progress (2026-11-01):** drafts go in `dmkit/part2.md`
+   (`python3 build_prototype.py part2.md`). II.1 *Ys-Morath* (feature)
+   drafted, awaiting review: a new first half, *The Pale Lords* (the
+   nursery threat, Ys, the ivory dragon-ship carving, the Morathine
+   adept's "strays", the elf vintner's *Ilvarethi*; two truth boxes, the
+   beastmen and the Ysari kinship), then the prototype's *Working*, with
+   the Ysari reveal moved out of its first truth box and the adept no
+   longer introduced twice. Art swap: `dm02` (the Working's ritual and
+   falling star) stays on the Working; *The Pale Lords* gets two new
+   prompts, `dm27_opener_ys` and `dm28_spot_ivory`, rendered and placed
+   2026-11-01; the spread fills its two pages.
+   *What the Ice Kept* stays in `prototype.md` until Part IV.
 4. Before the real book uses the spread markup, fold `build_prototype.py`'s
    handling (md_in_html, attr_list, the ledger strip) into `build.py`.
 
