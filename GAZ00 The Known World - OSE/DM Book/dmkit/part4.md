@@ -61,3 +61,74 @@ A merchant asks one question of any shipyard: who is paying for the ships? A fle
 - An astronomer of the Observatory has stopped dreaming, and is terrified of what that means.
 </div>
 </div>
+
+## Aelrhyn's Blade
+
+<!-- opener: dm70_opener_blade.jpg -->
+<!-- spot: the-third-sword dm71_spot_sailcloth.jpg -->
+
+<div class="epigraph" markdown="1">
+It flew burning out of Ys, and it has not stopped burning.
+
+A saying of the old Morathine houses of Veyrecourt. The fire-adept gave it to me free, which in his case meant he wanted to see my face.
+{: .attr }
+</div>
+
+When the Working broke and Ys went under the ice, they say, the last emperor's sword flew out of his hand and over the world, burning, and came down somewhere no one saw. The skalds put it in the sea. The Morathine put it in the south. The elves, as usual, will not say. All of them agree on one thing: there is a fire bound in the blade, and it is still hungry.
+
+I have been offered Aelrhyn's sword three times. I have kept the receipts.
+
+### The first sword
+
+In 982, in Vesthavn, a dealer in antiquities showed me a great black longsword in a whalebone case, cut with runes along its length, and asked four thousand gold pieces for it. It was very handsome. I had a dwarf of my acquaintance look at it before I said anything. She told me it was Deepcairn steel, about forty years old, and that the runes said, in her own tongue, *made for the northern trade*.
+
+### The second sword
+
+In 989 an agent of a Veyrecourt prince offered me a second, which glowed red when it was drawn and was warm to the hand. He wanted ten thousand. I could not afford it, which was the best luck I had that year. I learned later that it was a perfectly good magic sword out of Caelanthe, with a spell of heat laid on it, worth perhaps a tenth of the price. The prince still owns it, and still shows it to guests.
+
+### The third sword
+
+In the winter of 995, a beggar stopped me on Brinehold quay with a bundle of old sailcloth. Inside was a short blade, black and pitted as a cinder, without a mark on it. He wanted three silver pieces. It was warm, he said, in the middle of Frostmoon, and he held it out so I could feel it. I told him a sword that is warm in Frostmoon has been sleeping by somebody's fire, and I bought him a meal instead, and went home pleased with myself. I did not see him again.
+
+<div class="truth" markdown="1">
+**The third sword was real.** The blade the beggar offered Hesper for three silver pieces on Brinehold quay was Aelrhyn's own. Where it went after, and who carries it now, is the referee's to decide.
+</div>
+
+### What it costs
+
+I asked the Morathine adept, once, what the true blade would do to the man who carried it. He did not laugh, which was the only time.
+
+<div class="voice" markdown="1">
+It is hungry, madam. It is always a little warm, and it grows hotter until it is fed, and the more it is fed the hotter it burns. What it kills does not go to the dead. It goes home. And when there is no one left to feed it, it eats the hand that holds it, and that goes home too.
+
+The Morathine fire-adept, Veyrecourt, 981 AC. Thrown in, unasked, with the rest of what I had paid for.
+{: .attr }
+</div>
+
+I did not ask him where home was. I have chosen, since, not to work it out.
+
+<div class="truth" markdown="1">
+**The adept is right.** Every soul the blade takes, and at last its bearer's own, goes to Cthuga, as Ys-Morath's pact always promised.
+</div>
+
+<div class="curtain" markdown="1">
+The hungry sword nods to Elric's Stormbringer, but it is not a copy: it does not speak or choose its wielder, and what it feeds is a fire.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** No one knows where the blade is. The oldest Morathine houses know what it does, and that it is real.
+
+**Who would kill to keep it.** Its bearer, whoever that is now. Any Morathine house, to bring it home. Caelanthe, to see it destroyed.
+
+**Echoes.** Veyrecourt (the Morathine, the prince's fake); Saltmere (Brinehold quay); the Northern Reaches (the first fake); Caelanthe (the second).
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- In midwinter a beggar is found dead in a Brinehold alley, burned from the inside, with no fire anywhere near him.
+- A Morathine house offers the party a fortune to find "a warm sword" and bring it home unfed.
+- Someone has begun selling fakes of the fakes, in whalebone cases with painted runes. One buyer swears his is warm.
+</div>
+</div>

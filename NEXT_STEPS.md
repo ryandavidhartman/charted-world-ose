@@ -606,8 +606,12 @@ belongs on the Ysari spread.
    lead added to its truth box (decided 2026-11-07), keeping
    its spot `dm05_spot_sleeper`, with its new colour opener
    `dm69_opener_ice` placed; it fits two pages, and is committed.
-   Next is IV.2 *Aelrhyn's blade*, then IV.3–IV.8. Next free art number
-   is dm70.
+   IV.2 *Aelrhyn's Blade* (the three swords Hesper was offered; decided:
+   the cheapest, a beggar's on Brinehold quay in 995, was real, and every
+   soul it takes goes to Cthuga; recorded in the secrets register and the
+   decision log) is drafted, illustrated and committed (4 pages so far).
+   Next is IV.3 *Fragments of eternity*, then IV.4–IV.8. Next free art
+   number is dm72.
    Earlier, on 2026-11-01, three open questions were settled: the fate of the
    elves who stayed in Pyrrhenna stays open (II.2's seed softened to a
    whaler's unproven rumor); Khaemthot's reason for Amaret's survival
