@@ -599,8 +599,14 @@ belongs on the Ysari spread.
    the Mistveil Isles; Kesaria's government and Kharesh's faith stay
    unknown to Hesper, as canon leaves them; one truth: the Mistveil gods
    were born of prayer) is drafted, illustrated and committed. Part III
-   is finished at 14 pages, its planned length. Next is Part IV,
-   *Relics and lost places*. Next free art number is dm69.
+   is finished at 14 pages, its planned length.
+   **Part IV, in progress (2026-11-07):** drafts go in `dmkit/part4.md`
+   (`python3 build_prototype.py part4.md`). IV.1 *What the Ice Kept* is
+   ported from `prototype.md` (approved 2026-10-30) with only a bold
+   lead added to its truth box (decided 2026-11-07), keeping
+   its spot `dm05_spot_sleeper`, with its new colour opener
+   `dm69_opener_ice` placed; it fits two pages, waiting to be committed. Then
+   IV.2–IV.8. Next free art number is dm70.
    Earlier, on 2026-11-01, three open questions were settled: the fate of the
    elves who stayed in Pyrrhenna stays open (II.2's seed softened to a
    whaler's unproven rumor); Khaemthot's reason for Amaret's survival
