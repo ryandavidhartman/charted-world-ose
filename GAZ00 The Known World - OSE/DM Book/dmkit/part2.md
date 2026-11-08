@@ -1251,3 +1251,83 @@ Galerius is Thincol the Brave of *Dawn of the Emperors*, Severina is Gabriela, a
 - A new gladiator fights in Galerius's old style, with a scar painted where the emperor's is, and the crowd adores him. Someone at court wants to know who is paying for him.
 </div>
 </div>
+
+## The Year of the Thousand
+
+<!-- opener: dm55_opener_millennium.jpg -->
+<!-- spot: what-the-sailors-say dm56_spot_fishing_boat.jpg -->
+
+<div class="epigraph" markdown="1">
+A THOUSAND YEARS, AND A THOUSAND MORE.
+
+Stamped on Aurelion's millennium silver, 1000 AC. I have a purse of them. The silver is thin.
+{: .attr }
+</div>
+
+I am writing this in the year of the thousand. Aurelion is a thousand years old, counting from the day its first emperor was crowned. My own Compact is a hundred and fifty. The dwarves of Deepcairn count fourteen hundred and ninety-two since their pass, and do not see why anyone is excited. Everyone, this year, is counting something.
+
+This is the last of the ages, and the only one I have lived in. So I will tell you how the world looks from my counting-house window, and then I will tell you what I think comes next, and the book will tell you where I am wrong.
+
+### A thousand years in Aurelion
+
+Aurelion means to celebrate all year, and it can afford to. Every Saltmere ship I still have a share in has carried wine there since Dawnmoon. Galerius will stand on the palace steps and the crowd will shout his name, as it has for forty years; the city is hung with laurel, and the arena has not had an empty seat since the new year. I have been to a great many festivals, and I know the sound of a city that is glad to be alive. This one is glad to be old.
+
+### The world, more or less at peace
+
+Galerius in Aurelion and **Seraphine** the Wise in Caelanthe have not fought a real war for forty years. They squabble over the islands between them and the cold lands in the north, and everyone in every port tells me that a war is due. On the steppe, **Orghai Khan** has made the clans one people and is looking over his borders to see what is there. In the Shattered Reach, King Durgash has given the orcs a law and an army. In Qasirah the lamps of a new faith are being lit at dusk outside the old temples. In the Tuath's old land, an Aurelian duke is building roads.
+
+I do not believe in the war. I have watched trade do what no god and no emperor could: it has made the Known World too useful to itself to burn. Aurelion's grain comes in Caelanthine hulls, and Caelanthe's lords drink Aurelian wine, and neither of them will cut off the other's supper. A war is due, they tell me. So is my pension.
+
+### A hundred and fifty years
+
+My own people are newer at this than anyone. For a century the Isolation Act kept foreigners out of our isles, and nine years ago it was repealed, and now our harbors are full of strangers and my people are sailing out into a world they know nothing about. That is why I wrote this. It is a hundred and fifty years since our guilds made a nation of a scatter of islands and a great many grudges, and I think we have done well, and I think we are about to find out how big the world is.
+
+<div class="voice" markdown="1">
+The drowned one turns over in his sleep. You can feel it in the swell, madam, when there is no wind. My father felt it once. I have felt it three times this year.
+
+A fisherman of the southern isles, Brinehold quay, Thawmoon 1000. For a mug of hot wine, and he would not take a second.
+{: .attr }
+</div>
+
+### What the sailors say
+
+Sailors are frightened people; it is a frightening trade. This year they are more frightened than I have known them. The fishermen of the south say the drowned one is restless. Whalers say the lights under the northern ice are brighter. Corallis's dragon ships sail in weather no ship of that design should survive, and Corallis's wizards cannot quite say how they built them, which I would mock harder if it did not frighten me. Veyrecourt's princes are bargaining with powers I would not sell rope to.
+
+I have put all of this in the book because I paid for it, not because I believe it. Every age has had its sailors' terrors, and every age has ended in a festival.
+
+<div class="letter" markdown="1">
+Edrenne, Dawnmoon 1000
+{: .dateline }
+
+My friend of the sea: Aurelion counts its thousandth year and thinks itself old. Nekhara counted fifteen hundred and thought itself eternal, and I keep its calendars on a shelf no one visits. Count, by all means. But do not mistake the counting for the keeping.
+
+I have found, in the lower archive, a shelf that I think will interest you more than anything I have ever sent you. I will say nothing more until I am sure. The queen says I am very close.
+</div>
+
+<div class="truth" markdown="1">
+**What may come.** Hesper's peace is less safe than she thinks. Some futures are already in motion: war between humans and orcs in the Shattered Reach around 1020 AC; the Kin rising in Qasirah around 1050 AC; Vesthavn's crown fought over around 1150 AC; and in 1200 AC the war of the Master of the Desert Nomads, Nyarlathotep's high priest, against Callowmere. None of it is fixed.
+</div>
+
+<div class="curtain" markdown="1">
+1000 AC is the year the original Gazetteers share as their present. The futures in the truth box come from GAZ2, GAZ7 and GAZ10, and from modules X4, X5 and X10; the Master of the Desert Nomads is theirs; making him Nyarlathotep's priest is ours.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** No one knows the future. The eldest priests of a few faiths and the cults' inner circles know the Binding is weakening (see *The Binding*), which is the next best thing.
+
+**Who would kill to keep it.** Whoever profits from a war that has not started yet, and there is always someone.
+
+**Echoes.** Every regional book: this is the world they open in.
+
+**Elsewhere this year.** Deepcairn counts 1492 under Thorvast XV. In Amaret, Pharaoh Nebkharu XXIII rules for Caelanthe, and his young queen speaks for him. In Veyrecourt the Morathine hold a single principality and still call the land theirs. In the Five Hollows, trouble is beginning to stir. See Appendix&nbsp;A.
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- A crate of Aurelion's millennium silver is found to be not thin but hollow, and every coin holds a slip of paper with a name on it. Some of the names belong to Caelanthine officers.
+- A Brinehold fishing fleet comes home one boat short, on a flat calm sea. The missing boat's net is found the next morning, hauled up on the quay, with no one near it.
+- An Aurelian astrologer, hired to cast the empire's next thousand years, has fled the city. Galerius wants to know what he saw.
+</div>
+</div>
