@@ -1087,3 +1087,87 @@ Irzhaldan is GAZ3's Halzunthram, whose Alphatian protectorate was colonial; here
 - Prospectors in the old gold country open a sealed miners' cache. In it is a jar marked with a sign no one can read, and the first of them has begun to cough.
 </div>
 </div>
+
+## The Dream of the Desert Garden
+
+<!-- opener: dm51_opener_garden.jpg -->
+<!-- spot: into-the-deep-desert dm52_spot_footprints.jpg -->
+
+<div class="epigraph" markdown="1">
+Plant the palm whose dates your grandchildren will eat, and do not ask them to thank you.
+
+From the Nashid. Recited to me by a well-digger in Al-Qasir, 979 AC, who would take no money for it, which I have never forgotten.
+{: .attr }
+</div>
+
+Qasirah buys copper pipe from me, and has for twenty years. It buys more than any nation in the world, and it does not need most of it yet. Every length goes into the **Dream of the Desert Garden**: a plan to turn a desert the size of three kingdoms into farmland, which the Qasiri expect to finish in about a thousand years. They are the only customers I have ever had who pay for a cargo their grandchildren will unload.
+
+The man who sold them the Dream is the subject of this spread. So is the question of whether he is dead.
+
+### It is said of Al-Sahir
+
+The Qasiri never say that **Al-Sahir** did a thing. They say *it is said of Al-Sahir* that he did it, and then they tell you, and they believe every word. It is said of him that he could smell water under the sand before he could walk, that he crossed the deep desert alone at sixteen, and that the djinn knew him by name. I have bought stories in every port of the world, and I have never met a people so honest about which kind they are selling.
+
+What is not merely said is this. He was born in 800 AC, in a tribe of the deep desert, and in 825 he rode out of it with ten thousand warriors and took a village of mud walls and one good well. The village is the capital now, **Al-Qasir**. Within a year he had the desert tribes and the hill clans under one banner, and the old gods of the oasis cities over all of them. Within five more he had driven Caelanthe's colonies and Aurelion's out of the land, and the towns opened their gates to him.
+
+### The garden
+
+Here is the part a merchant admires. In 831 he called every chief in the land to Al-Qasir, and he knew what most conquerors never learn: an alliance against a common enemy lasts exactly as long as the enemy. So he gave them a new one. The desert was the enemy now. Every scholar, every wizard and every coin in the land would go to bringing water to the sand, and the work would outlast all of them.
+
+The chiefs grumbled, and signed, and asked him to be their sultan. He refused, which is how a man gets asked twice, and on the second asking he accepted.
+
+<div class="voice" markdown="1">
+They had been killing each other over wells for a thousand years. He gave them a well big enough for everyone, and told them it was not dug yet.
+
+A caravan master of Al-Qasir, 984 AC. Thrown in with a camel I did not want, and sold at a loss.
+{: .attr }
+</div>
+
+### The Path of the Dynast
+
+Then, having won everything, he went looking for more time. In about 835 he made a pilgrimage to the oldest temples of the oasis gods to ask their favor for his people, and he came home asking a different question. A man who has planted a thousand-year garden, I suppose, wants to see it grow. The Qasiri call his search the **Path of the Dynast**: the road of a ruler who will not leave his people.
+
+Twenty years later came the **Nashid**, the book of his journey, which every Qasiri child knows by heart. It is so full of djinn and wonders that only a fool reads it as a ship's log, and only a worse fool reads it as a fable. In 858 he founded the **Preceptors**, a council of the wise, to rule after him. In 860 he left public life, and for forty years no one outside his household saw him.
+
+### Into the deep desert
+
+In 900 AC the Preceptors announced that Al-Sahir had died quietly among his family. Qasirah mourned for a year. Then it began to pray to him, which the Qasiri insist is not the same thing as worship, and which I cannot tell apart from it.
+
+In Al-Qasir I asked who had washed the body. I asked for three seasons and paid well, and no one could tell me. A death has witnesses: a priest, a washer, a gravedigger who drinks. Al-Sahir's had none that I could buy. What everyone could give me, for nothing, was the saying: *Al-Sahir walked further than we will.*
+
+His blood relations, who call themselves the **Kin**, hold that the throne should pass through his family. The Preceptors hold that he left it to the wisest, and the Preceptors have it. If he is alive, it is still his to give. No one in Al-Qasir says so aloud.
+
+<div class="letter" markdown="1">
+Edrenne, Windmoon 996
+{: .dateline }
+
+My friend of the sea: you ask whether a people can pray a man into a god. My temple teaches that every god was a prayer before it was a god, and that a name spoken often enough is never wholly dead. The desert people's forefathers were Nekharans, who forgot their gods and starved them. Their children are not likely to make the same mistake twice. They say his name at every well, I am told, and it is a great many wells.
+</div>
+
+<div class="truth" markdown="1">
+**Al-Sahir is alive.** He walked into the deep desert in 900 AC, still on the Path of the Dynast, and he is there yet: no longer simply mortal, and not a god. His people's prayers may raise him, as Tavoruk's people raised Tavoruk (see *The king who became a god*). Whether they do is the referee's call.
+</div>
+
+<div class="curtain" markdown="1">
+Al-Sahir is GAZ2's Al-Kalim, and the Nashid is its Nahmeh. His pilgrimage to the Old Man of the Sea and his artifact of time travel are cut: here the oasis gods are the whole of his faith, and his road to eternity runs through his people's prayers. Like the Gazetteer, we keep the Emirates' faith our own invention and move it no closer to any real one.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** Al-Sahir himself, and no one in Qasirah. Manat, the goddess who keeps Qasirah's dead, knows only that his soul has been overdue since 900 AC.
+
+**Who would kill to keep it.** The Preceptors' hard men, since proof that he lives would reopen the succession to the Kin. The Kin would kill as readily to find that proof.
+
+**Echoes.** Qasirah (the Dream, the Nashid, the Preceptors and the Kin); the Oasis gods (Manat's overdue soul); the Clans of Tavoruk (a king raised by prayer); Ys-Morath (another ruler who would not die).
+
+**Elsewhere in this age.** In 850 Saltmere's guilds make themselves a nation, and in 890 they shut its doors to foreigners for a century. In 858 Veyrecourt decides that only wizards may be nobles, and expels the rest the next year. In 867 Corallis begins choosing its king and queen by sending them up a volcano, which is one way to do it. See Appendix&nbsp;A.
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- A Kin envoy hires the party to find a caravan guide who swears that last summer, at a dry well no map shows, he watered an old man who knew his grandfather's name.
+- The Preceptors have a new copy of the Nashid made from the oldest manuscript they hold. It has a chapter no other copy has, in a fresh hand, that follows the Path past the year 900.
+- Diggers on a new canal for the Dream break into a Nekharan tomb. Its walls show the garden Al-Sahir described, already planted.
+</div>
+</div>

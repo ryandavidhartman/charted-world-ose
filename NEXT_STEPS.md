@@ -565,12 +565,11 @@ belongs on the Ysari spread.
    JPEGs); the spread fills its two pages (`part2.md`, 24 pages). Kept (2026-11-02): the
    queen reading the letters "as a matter of course", and Hesper's
    Corallis jab in the Elsewhere line.
-   **Pick up here (2026-11-07):** II.1–II.11 are drafted, illustrated
-   and committed (II.11 *The War on Heresy*, 788–829 AC: Irzhaldan's
-   conquest, the Forty Years War, the plague and the Years of Infamy,
-   Lord Veyre's republic, the dwarves' passage to Fortress Island on
-   Guild ships; `part2.md` is 26 pages so far). Next is II.12, then
-   II.13–II.14. Next free art number is dm51.
+   **Pick up here (2026-11-07):** II.1–II.12 are drafted, illustrated
+   and committed (II.12 *The Dream of the Desert Garden*, 800–900 AC:
+   Al-Sahir unites the tribes, the Dream, the Path of the Dynast, the
+   death no one witnessed; `part2.md` is 28 pages so far). Next is
+   II.13, then II.14. Next free art number is dm53.
    Earlier, on 2026-11-01, three open questions were settled: the fate of the
    elves who stayed in Pyrrhenna stays open (II.2's seed softened to a
    whaler's unproven rumor); Khaemthot's reason for Amaret's survival
