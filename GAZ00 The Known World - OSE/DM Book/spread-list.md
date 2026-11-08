@@ -190,7 +190,9 @@ box except where canon has already decided.
    Maldredists pray to? Her evidence, her three guesses, and Maldred's tomb
    under Cinderholm; the truth box answers it (Ptah).
 5. **The letter that never came** (2 pp). *Khaemthot's last letter,* and
-   why it stopped. Closes the book.
+   why it stopped. Closes the book. (Set up in III.5, 2026-11-07: Hesper
+   has never sailed to Edrenne and says "I mean to go this year"; Part V
+   can pay that off or leave it hanging.)
 
 ## Where the old book's content goes
 

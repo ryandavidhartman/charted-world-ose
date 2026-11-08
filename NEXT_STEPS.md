@@ -589,9 +589,14 @@ belongs on the Ysari spread.
    Northern Reaches, the Skaldmark Freeholds; truths: Abbathor's hidden
    cult in Deepcairn; Ragnarok is a garbled memory of Ys-Morath's fall
    and the War of the Gods; a freeholder's voice fills the spare space)
-   is drafted, illustrated and committed (10 pages so far). Next is
-   III.5 *The empires of the east*, then III.6. Next free art number is
-   dm65.
+   is drafted, illustrated and committed (10 pages so far). III.5 *The
+   Empires of the East* (Aurelion, Caelanthe, Amaret; truths:
+   Nyarlathotep feeds the Storm Soldiers' creed; Kakatal's secret cellar
+   shrines in Caelanthe; the pharaoh serves the Night Spider, with
+   Khaemthot's letter praising him, per the narrator profile; the queen's
+   own secret is left for V.2) is drafted, illustrated and committed
+   (12 pages so far). Next is III.6 *Beyond the map's edge*, the last
+   spread of Part III. Next free art number is dm67.
    Earlier, on 2026-11-01, three open questions were settled: the fate of the
    elves who stayed in Pyrrhenna stays open (II.2's seed softened to a
    whaler's unproven rumor); Khaemthot's reason for Amaret's survival

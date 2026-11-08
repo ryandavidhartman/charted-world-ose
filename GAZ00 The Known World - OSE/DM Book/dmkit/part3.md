@@ -281,3 +281,72 @@ A freeholder of the Skaldmark, aboard my ship as far as Vesthavn, 989 AC. He pai
 - **The Skaldmark Freeholds.** A Torghul envoy from Orghai Khan's Golden Court asks the freeholders for the old khan's helmet back, politely, once.
 </div>
 </div>
+
+## The Empires of the East
+
+<!-- opener: dm65_opener_east.jpg -->
+<!-- spot: amaret dm66_spot_ibis_letter.jpg -->
+
+<div class="epigraph" markdown="1">
+Two empires, one strait, and a thousand years of each pretending the other started it.
+
+A Saltmere pilot of the eastern strait, 984 AC. He had piloted for both, and been paid late by both.
+{: .attr }
+</div>
+
+### Aurelion
+
+Aurelion is the best port in the world, and I have never pretended otherwise. Its harbor takes a hundred ships at once, its courts enforce a contract, and its Senate argues so loudly that you can hear the price of grain change from the quay. Every free subject of the empire has been a citizen for nearly a thousand years, which is why the empire is still here; its first emperor's widow saw to that. Its gods came with its people across the sea, and they are a cheerful, quarrelsome family who look very like the Senate.
+
+It has its ugly side. There is a brotherhood, the **Storm Soldiers**, that holds the creed the Hollenfelders rose for seven centuries ago: that the conquered should be slaves, not citizens, and that some peoples were born to serve. They are louder this year than I have known them. I find them frightening, and I am not the only captain who now keeps her halfling crew aboard in Aurelion.
+
+<div class="truth" markdown="1">
+**The creed has a teacher.** The Hollenfelder creed of purity and enslavement, and the Storm Soldiers who spread it, have been fed for centuries by Nyarlathotep, wearing the faces of Hollenfelder preachers. No one suspects it.
+</div>
+
+### Caelanthe
+
+Caelanthe is an empire of sorcerers, and it has never let anyone forget it. Its **Empress Seraphine** is called the Wise, and seems to deserve it; she has kept the peace with Aurelion for forty years, which is longer than any of her fathers managed. Its sorcerer-lords govern by rule and record, and a Caelanthine customs house is the slowest and most honest in the world. Its gods are the Lords of Law and the elemental lords, and the one thing it will not forgive is fire-sorcery, which it has crossed half the world to stamp out (see *The war on heresy*).
+
+I sell them nothing that burns. It saves a great deal of paperwork.
+
+<div class="truth" markdown="1">
+**Caelanthe keeps fire in its cellars.** The forbidden worship of Kakatal, the Fire Lord, survives in secret shrines, even in noble houses. His hidden followers know it; the empire does not.
+</div>
+
+### Amaret
+
+Amaret is a small kingdom on the Isle of Daybreak, under Caelanthe's rule and a pharaoh of its own, **Nebkharu XXIII**. It is the one land in the world that remembers Nekhara, and its temples still worship Nekhara's gods, whom everyone else forgot. My friend Khaemthot keeps its library in Edrenne. In thirty years of letters I have never once sailed there; there was always a cargo somewhere else. I mean to go this year.
+
+<div class="voice" markdown="1">
+Every name spoken lives. That is why we say the old ones every morning, even the ones no one prays to. Someone must.
+
+An Amareti sailor, mending a sail on Brinehold quay, 996 AC. Free; he said it was owed.
+{: .attr }
+</div>
+
+<div class="letter" markdown="1">
+Edrenne, Frostmoon 999
+{: .dateline }
+
+My friend of the sea: you ask after our pharaoh. He is the most devout in a century. He has restored the night rites in the old temple of Set, which no pharaoh has troubled with for two hundred years, and the queen attends him there herself, every night, though she is so young. I have never known the temples so full.
+</div>
+
+<div class="truth" markdown="1">
+**The pharaoh serves the Night Spider.** Nebkharu XXIII secretly serves Set, god of evil and the night, whom his hidden cult calls the Night Spider. What his queen is, and whether the power behind the cult is truly Set, is the subject of *The Night Spider's master*.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- **Aurelion.** A Storm Soldier officer offers the party good pay to escort a "shipment of labor" across the empire. The shipment is chained.
+- **Caelanthe.** A Caelanthine lord's steward hires the party to clear his master's cellar of rats. The rats are not the problem.
+
+</div>
+<div class="lcol" markdown="1">
+<p>&nbsp;</p>
+
+- **Amaret.** A temple novice in Edrenne flees to the harbor and begs passage on any ship. She will only say that she was sent to sweep the high stacks.
+</div>
+</div>
