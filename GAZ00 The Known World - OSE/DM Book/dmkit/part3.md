@@ -161,3 +161,63 @@ The sultan rules with the Preceptors, its council of the wise, and their courts 
 - **Qasirah.** A judge the party once wronged has become the most merciless on the bench, and he has begun to thank them for it.
 </div>
 </div>
+
+## The Broken Middle
+
+<!-- opener: dm61_opener_broken_middle.jpg -->
+<!-- spot: the-torghul-khanate dm62_spot_smuggled_cleric.jpg -->
+
+<div class="epigraph" markdown="1">
+Between the canyons and the steppe there is nothing a sane trader wants, except the road across it.
+
+A Callowmere caravan master, 990 AC, on the ninth day along the rim of the Shattered Reach. Free, and repeated nightly.
+{: .attr }
+</div>
+
+### The Shattered Reach
+
+From the rim, the Shattered Reach looks like a giant took a hammer to the land and then lost interest. It is a maze of canyons, badlands and red rock, and it is full of orcs, goblins, ogres and worse, and has been for longer than anyone has kept records.
+
+For most of that time they fought each other, which suited everyone else. Then, in 975, a king named **Durgash** made them stop. He gave the tribes a written law, which is more than some human kingdoms have, and an army he calls the **Legion**, which drills. Callowmere's caravan masters, who used to fear raids, now fear something worse: tolls, paid on time to an orderly enemy. I have met one of Durgash's tax-collectors. He was polite, and he was thorough, and I have not been so frightened since the storming of Aurelion.
+
+<div class="truth" markdown="1">
+**Durgash has help he does not know about.** Shub-Niggurath, the Black Goat, sealed in the caverns beneath the Reach, whispers in his dreams and feeds his ambitions. He believes every idea is his own.
+</div>
+
+### The shadow elves
+
+Under the Reach, they say, there are elves. I have met two, both exiles, both selling. They are pale as candle-wax and dislike daylight, they have a king, **Ilthenor**, who has reigned for four hundred years, and they worship a god of their own whom they call the Light Below. Surface elves become very quiet when you mention them, which is how I knew they were real.
+
+They do not trade with the surface, or not openly. Things go missing from the edges of Sylvaine, now and then, and the elves say nothing, and I have drawn my own conclusions. How the shadow elves came to be under the world, and to have a god of their own, is told in *A god made in the dark*.
+
+### Veyrecourt
+
+I have said that Veyrecourt sells nothing I want and buys everything I have, and it is still true. It is ruled by its wizards: only a wizard may be a prince, and the princes sit in council and quarrel like cats in a sack. They have outlawed clerics, and hang them when they find them. In place of gods they keep the **Halls of the Founders**, where the mummified bodies of the first wizard-princes lie in state, and their keepers receive visions from them that happen to agree with whichever prince is paying.
+
+The Morathine, the fire-keepers, still hold one principality and still think the whole land is theirs (see *The fire-keepers come south*). Veyrecourt's wizards bargain with powers that would make a Callowmere moneylender blush. I sell them silk and do not stay to dinner.
+
+### The Torghul Khanate
+
+In 990 I rode east to buy horses on the steppe, and came home with nine, a saddle I still cannot sit in, and a healthy respect for the Torghul. For a thousand years their clans fought one another as hard as they fought anyone else. Then a khan named **Orghai** made them one, in twelve years, by being better at it than anyone. In 996 they proclaimed him Khan of Khans.
+
+He welcomes foreigners at his Golden Court now, and asks a great many questions about their neighbors' walls. The Torghul pray to the Eternal Blue Sky and to the spirits, and they hate Veyrecourt for hanging their shamans. Veyrecourt has an underground, the **Ten Thousand Fists**, who smuggle clerics and shamans across its borders to break the wizards' rule; I have carried one of their passengers myself, in a barrel of salt fish, and asked no questions.
+
+<div class="truth" markdown="1">
+**The Ten Thousand Fists are Torghul's.** The underground is sponsored by the Khanate, which wants Veyrecourt's wizards broken. Only the Fists' inner circle knows.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- **The Shattered Reach.** One of Durgash's tax-collectors has deserted with a year's tolls and asks the party to get him to Callowmere. He says the king has started sleepwalking.
+- **The shadow elves.** A shadow elf exile wants the party to carry a message to the surface elves of Sylvaine. She will not say which side of the quarrel she is on.
+
+</div>
+<div class="lcol" markdown="1">
+<p>&nbsp;</p>
+
+- **Veyrecourt.** A Shepherd of the Halls receives a vision that no prince paid for. It names the party.
+- **The Torghul Khanate.** A Fists smuggler hires the party to get a priest across the Veyrecourt border. The priest is a Torghul shaman, and he is carrying a map of the passes.
+</div>
+</div>
