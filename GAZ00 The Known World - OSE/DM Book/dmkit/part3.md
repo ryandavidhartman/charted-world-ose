@@ -97,3 +97,67 @@ And for ninety years, from 360 AC, the Maldred trading houses carried slaves: fo
 - **Saltmere.** A Brinehold heir pays the party to burn an old slaving house's ledgers. Her grandmother wants them read.
 </div>
 </div>
+
+## The Heartlands
+
+<!-- opener: dm59_opener_heartlands.jpg -->
+<!-- spot: qasirah dm60_spot_winter_count.jpg -->
+
+<div class="epigraph" markdown="1">
+Every road in the world comes to Callowmere, and pays the toll.
+
+A toll-keeper on the river road, 982 AC. He charged me the toll.
+{: .attr }
+</div>
+
+### Callowmere
+
+If I could live anywhere but my own islands, I would live in Callowmere. It is a republic of merchants, run by a standing council of fifteen merchants who govern it the way they run their firms: carefully, profitably, and with an eye on the next quarter. Every road in the middle of the world runs through it, and so does every caravan, and so, sooner or later, does everyone.
+
+It sells everything. I bought more of this book in Callowmere than anywhere else: from its booksellers, its sages, its archives, and once from a kobold in its gaol. It has a street where every faith in the world keeps a temple, cheek by jowl, and nobody burns anybody, which is more than I can say for most cities. It hires orcs to guard its caravans from other orcs, and pays them well, and they are loyal.
+
+There is no place in the world where a stranger is more welcome, so long as the stranger pays.
+
+<div class="truth" markdown="1">
+**Callowmere's welcome is a cult's best friend.** A city that asks no one's faith is the easiest place in the world for the Unmade's cults to hide, and many do.
+</div>
+
+### Sylvaine
+
+The elves of Sylvaine are the only people in the world who would not sell me a story. I tried for twenty years. They buy my salt and my wine, and they are courteous, and they will tell you anything you like about trees.
+
+Their kingdom is a forest, and each of their clans keeps a **Tree of Life** at its heart, which I have not seen and which they hold more sacred than anything in the world. Their king, **Iriel**, was an adventurer before he was a king, and is said to miss it. In 550 a mad wizard brought an army of beast-men out of another world to take the forest, and the elves' wizards sent it back; you can still see the scar, a wide stretch where the forest was stripped bare, and a town stands on it now.
+
+What the elves will not sell is their past. *The kin who never speak of it* tells as much of it as I could put together from other people.
+
+### The Clans of Tavoruk
+
+The clans live on a plateau in the south-west, a great table of land with cliffs on every side that, they say, their god-king raised out of the plain with a greater god's power. I have never been up it. Outsiders are not forbidden, exactly. They are simply not helped, and the cliffs do the rest.
+
+I have traded at the foot of the cliffs, for horses, hides and turquoise, and once for a painted hide that the clans call a winter-count, a year on every picture, which is now the best history I own. The clans keep their old gods, Raven and the rest, and above them **Tavoruk**, who was a king, and whom their prayers made a god. *Raised by prayer* tells how.
+
+### Qasirah
+
+I have told the Emirates' story in *The Dream of the Desert Garden*. Here is what a trader sees now.
+
+The sultan rules with the Preceptors, its council of the wise, and their courts are the strictest anywhere I trade. I approve. A contract made in Al-Qasir is kept, and a cheat is caught, and in recent years the judges have grown stricter still, under a new teacher at their college whom everyone praises. Meanwhile the temples charge for water at the springs, and in the markets the lampkeepers of the Path of the Lamp preach that water should be free, which is a very attractive doctrine to anyone who is not selling water.
+
+<div class="truth" markdown="1">
+**The new teacher is Nyarlathotep.** Behind a kind face, it is turning the Preceptors' judges toward merciless zeal, one pupil at a time (see *When a prayer reaches the wrong ear*). No one in Qasirah suspects it.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- **Callowmere.** A temple on the street of temples changes hands for twice its worth. The buyer will not say what faith it is for.
+- **Sylvaine.** On the beast-men's scar, a sapling has begun to grow. The elves are afraid of it.
+
+</div>
+<div class="lcol" markdown="1">
+<p>&nbsp;</p>
+
+- **Tavoruk.** A clan's winter-count has been stolen and sold in Callowmere. The clan wants it back before its next picture is painted.
+- **Qasirah.** A judge the party once wronged has become the most merciless on the bench, and he has begun to thank them for it.
+</div>
+</div>

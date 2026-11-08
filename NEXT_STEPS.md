@@ -578,8 +578,11 @@ belongs on the Ysari spread.
    Hollows, Corallis, Saltmere; truths: the Cult of the Hound's spells
    come from the Dagda; a cult of the drowned one behind the Maldred
    slaving houses) are drafted, illustrated and committed (4 pages).
-   Next is III.2 *The heartlands*, then III.3–III.6. Next free art
-   number is dm59.
+   III.2 *The Heartlands* (Callowmere, Sylvaine, Tavoruk, Qasirah;
+   truths: Callowmere's welcome hides the Unmade's cults; the Preceptors'
+   new teacher is Nyarlathotep) is drafted, illustrated and committed
+   (6 pages so far). Next is III.3 *The broken middle*, then III.4–III.6.
+   Next free art number is dm61.
    Earlier, on 2026-11-01, three open questions were settled: the fate of the
    elves who stayed in Pyrrhenna stays open (II.2's seed softened to a
    whaler's unproven rumor); Khaemthot's reason for Amaret's survival
