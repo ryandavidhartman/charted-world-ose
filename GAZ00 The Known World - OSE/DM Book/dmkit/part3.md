@@ -221,3 +221,63 @@ He welcomes foreigners at his Golden Court now, and asks a great many questions 
 - **The Torghul Khanate.** A Fists smuggler hires the party to get a priest across the Veyrecourt border. The priest is a Torghul shaman, and he is carrying a map of the passes.
 </div>
 </div>
+
+## The North
+
+<!-- opener: dm63_opener_north.jpg -->
+<!-- spot: the-skaldmark-freeholds dm64_spot_hjalvik.jpg -->
+
+<div class="epigraph" markdown="1">
+North of here the coin is silver, the beer is black, and the winter has opinions.
+
+A Vesthavn harbor-master, welcoming my first ship, 981 AC. He said it to every captain; it was still true.
+{: .attr }
+</div>
+
+### Deepcairn
+
+The dwarves of Deepcairn count their years from a battle: Stonegate Pass, where they broke a great horde fourteen hundred and ninety-two years ago, and have kept their mountains ever since. Their king is **Thorvast XV**, and every king before him is carved in the hall where he sits, and there is room on the wall for a great many more.
+
+I have done business with dwarves all my life, and they are the best bargainers I know: hard, fair, and exact to the last copper. A dwarf's word is worth more than most kings' seals. They make the finest steel in the world and charge for it accordingly, and they have not forgiven Veyrecourt for the Years of Infamy, and will not sell it so much as a nail. One of their halls keeps a lamp burning at the roots of the mountain for a guest no one wants; I sold it oil for years, and never asked who the guest was (see *The watch no one remembers*).
+
+<div class="truth" markdown="1">
+**Not every dwarf keeps faith.** A hidden cult of Abbathor, the dwarves' god of greed, survives among Deepcairn's own people, its clerics keeping their faith secret. It is a ready source of villains.
+</div>
+
+### The Northern Reaches
+
+Three kingdoms share the cold coasts, and they could not be more different if they tried. **Vesthavn** trades: it is modern, orderly, and keeps an enchanted crown, the Sonora, in its treasury, which it shows to visitors and never lets them touch. **Austrheim** raids, as its grandfathers did, and is Aurelion's ally, which keeps it in silver and the empire's enemies awake. **Sundvik** feuds: its jarls made a league fifty years ago and have been fighting over who leads it ever since.
+
+They all worship the same gods, Odin and Thor and the rest, and their skalds all sing the same end of the world: the long winter, the fire-giant, the wolf that swallows the sun, the gods dying in their last battle. They sing it as a prophecy, the way we sing of the weather. The skald who sang it to me had the decency to look worried.
+
+<div class="truth" markdown="1">
+**Ragnarok is a memory, not a prophecy.** It is the Northmen's garbled memory of Ys-Morath's fall and of the War of the Gods (see *The Binding*). Their ancestors saw it happen, and the skalds have sung it forward ever since. No one in the north knows.
+</div>
+
+### The Skaldmark Freeholds
+
+North again, beyond the kingdoms, the Northmen's kin farm a hard land with no king at all: every freeholder is master of his own hold, and they meet in council when they must and not otherwise. They are the plainest people I have traded with, and the most stubborn.
+
+In 919 the Torghul came off the steppe, a horde under a great khan, and the freeholders turned them back. In 926 the horde came again and besieged the town of Hjalvik, and the khan died under its walls; the town died too, but the horde went home. The freeholders keep his helmet in their council hall. Six years ago a party of their settlers moved onto Torghul grazing, and none came back, and the freeholders have not forgotten that either.
+
+<div class="voice" markdown="1">
+We have no king because we have never needed one. When the horde came, every man was king of his own wall, and every wall held but one.
+
+A freeholder of the Skaldmark, aboard my ship as far as Vesthavn, 989 AC. He paid his passage in cheese, and the cheese was excellent.
+{: .attr }
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- **Deepcairn.** A dwarven guild master offers the party a contract so generous it can only be a test of their honesty. It is not a test.
+- **The Northern Reaches.** A Vesthavn treasurer asks the party, quietly, to find out why the Sonora has grown warm to the touch.
+
+</div>
+<div class="lcol" markdown="1">
+<p>&nbsp;</p>
+
+- **The Skaldmark Freeholds.** A Torghul envoy from Orghai Khan's Golden Court asks the freeholders for the old khan's helmet back, politely, once.
+</div>
+</div>

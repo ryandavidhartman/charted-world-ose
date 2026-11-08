@@ -585,8 +585,13 @@ belongs on the Ysari spread.
    the shadow elves, Veyrecourt, the Torghul Khanate; truths:
    Shub-Niggurath feeds Durgash's ambitions in dreams; the Ten Thousand
    Fists are sponsored by the Torghul) is drafted, illustrated and
-   committed (8 pages so far). Next is III.4 *The north*, then
-   III.5–III.6. Next free art number is dm63.
+   committed (8 pages so far). III.4 *The North* (Deepcairn, the
+   Northern Reaches, the Skaldmark Freeholds; truths: Abbathor's hidden
+   cult in Deepcairn; Ragnarok is a garbled memory of Ys-Morath's fall
+   and the War of the Gods; a freeholder's voice fills the spare space)
+   is drafted, illustrated and committed (10 pages so far). Next is
+   III.5 *The empires of the east*, then III.6. Next free art number is
+   dm65.
    Earlier, on 2026-11-01, three open questions were settled: the fate of the
    elves who stayed in Pyrrhenna stays open (II.2's seed softened to a
    whaler's unproven rumor); Khaemthot's reason for Amaret's survival
