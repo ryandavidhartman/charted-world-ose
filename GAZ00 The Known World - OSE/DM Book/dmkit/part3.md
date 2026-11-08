@@ -350,3 +350,61 @@ My friend of the sea: you ask after our pharaoh. He is the most devout in a cent
 - **Amaret.** A temple novice in Edrenne flees to the harbor and begs passage on any ship. She will only say that she was sent to sweep the high stacks.
 </div>
 </div>
+
+## Beyond the Map's Edge
+
+<!-- opener: dm67_opener_beyond.jpg -->
+<!-- spot: the-mistveil-isles dm68_spot_pyramid.jpg -->
+
+<div class="epigraph" markdown="1">
+Here the chart ends. Beyond, ask a priest.
+
+Written in the margin of an old Saltmere sea-chart, at its western edge. I bought the chart for the margin.
+{: .attr }
+</div>
+
+### Kesaria
+
+West of Callowmere, past the last caravan-house I know, lies Kesaria. I have been there once, and I would go again tomorrow. It is warm, crowded, and loud with temples, and its gods are so many that the Kesari call them by titles rather than names: the Storm King, the Sun-Charioteer, the Lotus Lady, who brings fortune, and the Night Mother, whom thieves pray to and everyone else avoids. They have a creator of their own, too, the Artificer, whose story is quite different from ours.
+
+I cannot tell you who rules Kesaria. I asked three caravan masters, and got three answers, and a fourth man told me that the question was very foreign of me. Their judge of the dead I can tell you about: he keeps a ledger of every soul's deeds, and the Kesari say he can be argued with. A wife once followed him to the gates and talked her husband back out. I have argued with harbor-masters for thirty years, and I believe it.
+
+### Kharesh
+
+Further west, beyond a desert I have not crossed, is Kharesh, and its priests rule it. That is nearly all I know. Its traders come east now and then, quiet men with good silver, who pay without haggling, which in my experience is never a good sign. I never learned whom they pray to. I asked one, and he smiled and said I would know in time.
+
+The desert between Kharesh and the rest of us is full of nomad tribes, who raid the caravans and pray to a god of their own. The traders of Kharesh pass through them unharmed. I have wondered about that.
+
+### The Mistveil Isles
+
+A thousand miles out to sea, where the charts give up, there are islands. No Saltmere ship I know of has been there and come back with a cargo; a few have come back. Their crews tell of jungle islands crowned with stepped pyramids, of priest-kings whose lowest cleric may command any commoner, of caves so full of bats that the sky goes dark at dusk, and of gods who came down from the stars and do not think as people think.
+
+I have put the isles in this book because I paid for them, and because the sailors who told me were sober and frightened, which is the worst combination.
+
+<div class="voice" markdown="1">
+We put in for water and found a stair. It went up through the trees to a temple, and there were fresh flowers on the altar, and no one anywhere. We left the water. We sailed that night.
+
+A Saltmere bosun who had been to the isles, Brinehold, 992 AC. For a meal; he ate it with his back to the wall.
+{: .attr }
+</div>
+
+<div class="truth" markdown="1">
+**The Mistveil gods were born of prayer.** Like every pantheon, they were born in the War of the Gods, which the southern peoples call the End of the Fifth Sun. That they came from the stars, out of a world apart, is their priests' teaching. Their realm is set apart from other gods', and their clerics' spells reach only it.
+</div>
+
+That is the edge of my map, and the edge of the lands I can vouch for. What lies beyond it, and what was lost inside it, comes next.
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- **Kesaria.** A widow hires the party to argue her husband's case before the Judge of the Dead. She has the way to the gates, she says; what she lacks is a lawyer.
+- **Kharesh.** A Khareshi trader pays the party, in good silver and without haggling, to carry a sealed box to a nomad chief in the desert.
+
+</div>
+<div class="lcol" markdown="1">
+<p>&nbsp;</p>
+
+- **The Mistveil Isles.** A Corallis privateer has come back from the isles with a hold of gold and no crew but himself. He wants to go back, and he is hiring.
+</div>
+</div>

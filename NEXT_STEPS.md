@@ -595,8 +595,12 @@ belongs on the Ysari spread.
    shrines in Caelanthe; the pharaoh serves the Night Spider, with
    Khaemthot's letter praising him, per the narrator profile; the queen's
    own secret is left for V.2) is drafted, illustrated and committed
-   (12 pages so far). Next is III.6 *Beyond the map's edge*, the last
-   spread of Part III. Next free art number is dm67.
+   (12 pages so far). III.6 *Beyond the Map's Edge* (Kesaria, Kharesh,
+   the Mistveil Isles; Kesaria's government and Kharesh's faith stay
+   unknown to Hesper, as canon leaves them; one truth: the Mistveil gods
+   were born of prayer) is drafted, illustrated and committed. Part III
+   is finished at 14 pages, its planned length. Next is Part IV,
+   *Relics and lost places*. Next free art number is dm69.
    Earlier, on 2026-11-01, three open questions were settled: the fate of the
    elves who stayed in Pyrrhenna stays open (II.2's seed softened to a
    whaler's unproven rumor); Khaemthot's reason for Amaret's survival
