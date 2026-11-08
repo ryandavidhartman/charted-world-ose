@@ -565,11 +565,12 @@ belongs on the Ysari spread.
    JPEGs); the spread fills its two pages (`part2.md`, 24 pages). Kept (2026-11-02): the
    queen reading the letters "as a matter of course", and Hesper's
    Corallis jab in the Elsewhere line.
-   **Pick up here (stopped for the night 2026-11-02):** II.1–II.10 are
-   drafted, illustrated and committed (`part2.md`, 24 pages so far). Next
-   is II.11 *The war on heresy* (788–829 AC; Caelanthe's conquest of
-   Veyrecourt, Ulzhai-Khan's plague, Lord Veyre's republic), then
-   II.12–II.14. Next free art number is dm49. No open questions.
+   **Pick up here (2026-11-07):** II.1–II.11 are drafted, illustrated
+   and committed (II.11 *The War on Heresy*, 788–829 AC: Irzhaldan's
+   conquest, the Forty Years War, the plague and the Years of Infamy,
+   Lord Veyre's republic, the dwarves' passage to Fortress Island on
+   Guild ships; `part2.md` is 26 pages so far). Next is II.12, then
+   II.13–II.14. Next free art number is dm51.
    Earlier, on 2026-11-01, three open questions were settled: the fate of the
    elves who stayed in Pyrrhenna stays open (II.2's seed softened to a
    whaler's unproven rumor); Khaemthot's reason for Amaret's survival

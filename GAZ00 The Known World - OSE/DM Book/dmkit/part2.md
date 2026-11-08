@@ -1005,3 +1005,85 @@ The Morathine replace GAZ3's Flaems, who were an Alphatian faction from another 
 - A Torghul clan keeps the skull of a fire-adept taken in the raid of 585 AC. His house wants it back; the clan's shaman says it talks in its sleep.
 </div>
 </div>
+
+## The War on Heresy
+
+<!-- opener: dm49_opener_braestan.jpg -->
+<!-- spot: lord-veyre dm50_spot_full_fare.jpg -->
+
+<div class="epigraph" markdown="1">
+BY ALL ITS PEOPLES, FOR ALL ITS PEOPLES.
+
+Carved over the door of the council hall in Veyre, 829 AC. The stone was quarried by dwarves, who had been put on ships the year before.
+{: .attr }
+</div>
+
+Caelanthe has never cared much what its neighbors worship. It rules Amaret, whose gods the rest of the world forgot, and leaves them be. It has fought Aurelion for a thousand years over sea-lanes and provinces, and never once over the thunderer. There is one faith Caelanthe will cross half the world to put out, and it is a fire.
+
+This is the story of how it crossed half the world, and what it found when it got there.
+
+### The Pale Ones come west
+
+From 730 AC settlers poured into Veyrecourt: elves out of Sylvaine, Aurelians driven out of Qasirah by Caelanthe's own colonies, anyone who had heard the valleys were good land. The Morathine had been masters there for three hundred years, and called every one of them the Pale Ones. For fifty years the two sides traded insults and the occasional farm. In 784 an Aurelian settler killed a Morathine lord, and the next year, at **Brael**, the <span style="hyphens: none">Morathine</span> broke the settlers' army and drove it south of the river **Vesse**.
+
+That should have been the end of it. Instead a ship came from the east.
+
+### Irzhaldan
+
+Caelanthe sent a wizard named **Irzhaldan**, with an army behind him, and he offered the beaten settlers his help. The settlers, who could not believe their luck, took it. In 788 he shattered the Morathine at **Braestan**, and a treaty gave the south to the elves, the north to the Morathine and the west to the settlers, with a council at Brael to bind the three together. That same year Irzhaldan seized the council and declared Veyrecourt a dominion of Caelanthe, which was what he had come for.
+
+I have bought a copy of his proclamation from a dealer in Caela. It says nothing about land. It says the fire of the Pale Lords has been brought south again, and Caelanthe will not suffer it to burn.
+
+<div class="voice" markdown="1">
+We did not want their valleys. Their valleys are cold. We wanted the fire out, and he very nearly put it out.
+
+A magistrate of Caelanthe, in Caela, 993 AC. Over tea, unasked; she seemed sorry he had failed.
+{: .attr }
+</div>
+
+### Forty years
+
+The elves declared themselves free at once. The Morathine rose, and the Aurelian settlers, who had fought them five years before, rose beside them; there is nothing like a foreign wizard to make the Pale Ones look like family. The war that followed lasted forty years, and Veyreans still call it the Forty Years War, as if there had only ever been one.
+
+In 802, in the middle of it, gold was found in the mountains, and dwarves came over the passes to dig for it in armed bands that answered to no one. That same year a plague struck. More than half of Veyrecourt fell sick, and the dwarves did not. The settlers drew the obvious conclusion, and hunted the dwarves down, for years, until most of them had fled. The dwarves call those years the **Years of Infamy**, and have not forgiven Veyrecourt since.
+
+<div class="truth" markdown="1">
+**The plague came out of the Shattered Reach.** **Ulzhai-Khan**, Hastur's lich, loosed it in the King's name, and the gold rush only carried it. The dwarves resisted it because they are dwarves. In 1000 AC no one in Veyrecourt or Deepcairn knows where it came from, and Ulzhai-Khan's agents are looking for another.
+</div>
+
+### Lord Veyre
+
+It was during one of the dwarf-hunts, of all things, that a war hero of Aurelian blood named **Lord Veyre** caught Irzhaldan in an ambush, in 828, and took him. With their wizard gone the Caelanthines surrendered the council, and their army was disbanded. The next year Lord Veyre founded the Republic of Veyrecourt, with a voice for every people in it, and Brael was renamed **Veyre** in his honor.
+
+Every people but one. The same year Veyre was won, the last dwarves were expelled. Some went to Callowmere. The rest sailed for the Saltmere Isles on Guild ships, and settled on **Fortress Island**, where their great-grandchildren still live. I looked up the passage in the Guild's ledgers for 828. We charged them full fare.
+
+<div class="letter" markdown="1">
+Edrenne, Leafmoon 994
+{: .dateline }
+
+My friend of the sea: you ask why Caelanthe tolerates our gods and went to war over a fire. Our gods are small, and they are grateful. The Caelanthines have read the same old books as I have, and they know whose fire it was that the Pale Lords kept. They are not tolerant, my friend. They are frightened, and they are frightened of the right thing.
+</div>
+
+<div class="curtain" markdown="1">
+Irzhaldan is GAZ3's Halzunthram, whose Alphatian protectorate was colonial; here it is a war on Ysari heresy. Lord Veyre is Lord Alexander Glantri, and Braestan is Braastar. The plague is no longer Yagrai's; it is Hastur's.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** Caelanthe knows why it went to war, and says so to anyone who asks. Where the plague came from, only Ulzhai-Khan knows.
+
+**Who would kill to keep it.** Ulzhai-Khan, for his plague. Any Morathine house that Irzhaldan's war-notes name.
+
+**Echoes.** Veyrecourt (Irzhaldan, Lord Veyre, the republic); Caelanthe (its fear of fire); Deepcairn and Saltmere (the Years of Infamy, Fortress Island); Callowmere (the dwarves who stayed); the Shattered Reach (the plague).
+
+**Elsewhere in this age.** In Corallis the merchants rise, force the Council of Lords to let the people elect their king and queen, and form a Council of Citizens in 790. In 800 the orcs of the Reach, starving, pour out in the Orcwars, and caravans are plundered as a matter of course. See Appendix A.
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- Irzhaldan's war-notes, a list of the Morathine houses he believed still bargained knowingly with the fire, turn up in a Veyre auction. Three houses bid; one hires the party to make sure no one wins.
+- A Fortress Island dwarf hires the party to bring home the bones of a great-grandmother killed in the Years of Infamy, from a Veyrecourt valley where dwarves are still not welcome.
+- Prospectors in the old gold country open a sealed miners' cache. In it is a jar marked with a sign no one can read, and the first of them has begun to cough.
+</div>
+</div>
