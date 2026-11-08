@@ -317,6 +317,7 @@ The world's great hidden truths, region by region. Each regional DM's Book expan
 | The world | The Binding is weakening, and the cults of the Unmade know it. | The cults' inner circles |
 | The world | Vampirism began as a failed Ysari working for eternal life. | No one living |
 | The world | Aelrhyn's blade is real and loose in the world: in 995 AC a beggar offered it on Brinehold quay for three silver pieces. Every soul it takes, and at last its bearer's own, goes to Cthuga. Who carries it now is the referee's to decide. | No one; the oldest Morathine houses know what it does |
+| The world | A true translation of the Necronomicon was sold in Callowmere in 990 AC to the moneylender Osric Pell, who died torn apart in the street in 991; the book vanished that night. Where it is now is the referee's to decide. | No one; Callowmere's sages know it was real |
 | The world | Ascension by worship is real but rare; Al-Sahir may be the next. | The gods |
 | Valdren | Before the Celtic gods, the Tuath worshipped Nekhara's gods in their Sabuti masters' temples. | The Sabuti |
 | Valdren | Cú Chulainn truly was raised by the Tuath's prayers, and truly comes in their darkest hours. | The druids' eldest; the gods |

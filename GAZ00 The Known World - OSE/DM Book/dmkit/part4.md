@@ -193,3 +193,66 @@ I did not sell. I had seen what the first two fragments made. The page is in my 
 - An old vampire of the Valdren woods wants a scholar who can read the Lords' hand. It pays in years.
 </div>
 </div>
+
+## A Book I Would Not Buy
+
+<!-- opener: dm74_opener_book.jpg 15% -->
+<!-- spot: the-man-who-bought-it dm75_spot_lantern_street.jpg -->
+
+<div class="epigraph" markdown="1">
+What sleeps is not gone. What is bound is not broken. What is forgotten is waiting.
+
+Recited by the man who offered me the book, Callowmere, 990 AC. It was the only line of it he would say aloud.
+{: .attr }
+</div>
+
+I have bought nearly everything in this ledger, and I have told you what it cost. This is the one thing I would not buy, at any price, and I have never been sorry.
+
+### The offer
+
+In 990, in Callowmere, on the street of the booksellers, a quiet man asked me into a back room and showed me a box. In the box was a book bound in dark, cracked leather, very old, translated, he said, out of the tongue of a lost empire. He named a price that would have bought a ship. He let me read one line, and he told me the name of the book, and I have not written it here, for the same reason I do not write the names of the things it is about.
+
+I have handled cargo in a hurricane with steady hands. My hands were not steady. I thanked him, and I left without haggling, which is the only time in thirty years I have done that.
+
+### The man who wrote it
+
+Every sage in Callowmere knows the story, and none of them likes to tell it. The book was written long ago by a sorcerer remembered only as **Alhazred**, who spent years alone in the desert listening to the night, and wrote down what it told him: of the things beneath the world, how they were bound, and how they will come back. He was torn apart in a city street by something no one could see. The book was banned and every copy burned. Not every copy, it seems.
+
+### The man who bought it
+
+A week later the book was sold to a moneylender of Callowmere, a collector of curiosities named **Osric Pell**. I knew him a little. He was a careful man, who never lent a copper he could not get back. Over that summer he grew thin, and stopped coming to his counting-house, and sent his clerk out to buy charts of the stars.
+
+<div class="voice" markdown="1">
+He said the stars would be right on the ninth. He said it the way a man says his ship is due in.
+
+Osric Pell's clerk, Callowmere, 991 AC. I paid him a month's wages, which was what he had lost.
+{: .attr }
+</div>
+
+On the morning of the tenth, the watch found what was left of him in the street outside his house. No one had heard a thing. The watch blamed dogs. His heirs searched the house from cellar to roof, and the book was not in it.
+
+<div class="truth" markdown="1">
+**The book was a true translation.** It was one of the few copies of the Necronomicon to survive the burnings, and it vanished the night Osric Pell died. Where it is now is the referee's to decide. Its contents and what reading it does are in *Gods of the Known World*.
+</div>
+
+<div class="curtain" markdown="1">
+The Necronomicon and Alhazred come from H. P. Lovecraft, by way of the Cthulhu Mythos in *Deities & Demigods*. Here Alhazred has no nation.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** No one knows where the book went. Callowmere's sages know it was real, and say nothing.
+
+**Who would kill to keep it.** Whoever has it now; any cult of the Unmade, to get it; the temples of half the world, to burn it.
+
+**Echoes.** Callowmere (the street of booksellers, where cults hide most easily); every land with a cult of the Unmade.
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- Osric Pell's clerk, now gray, has begun buying star-charts again. He says he is only curious.
+- A Callowmere bookseller offers the party a box, very cheaply, to carry out of the city unopened.
+- A sage asks the party to check a list of every known copy of the book against the temples that claim to have burned them. Two of the claims are lies.
+</div>
+</div>

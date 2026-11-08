@@ -613,8 +613,17 @@ belongs on the Ysari spread.
    IV.3 *Fragments of Eternity* (vampirism, Vellodrin's page, the
    Veyrecourt princes who buy the Lords' writing; one truth: vampirism
    is a failed Ysari working tested on slaves) is drafted, illustrated
-   and committed (6 pages so far). Next is IV.4 *A book I would not buy*,
-   then IV.5–IV.8. Next free art number is dm74.
+   and committed (6 pages so far). IV.4 *A Book I Would Not Buy* (the
+   Necronomicon offered to Hesper in Callowmere in 990, which she
+   refused; its buyer Osric Pell torn apart in 991; decided: the copy was
+   a true translation and vanished, now in the secrets register and the
+   decision log) is drafted, illustrated and committed (8 pages so far;
+   `dm74_opener_book` is cropped at 15% to keep both faces).
+   **Stopped for the night 2026-11-07.** Next is IV.5 *The Lost Valley*
+   (the Sabuti temple-city), then IV.6–IV.8, then Part V. Next free art
+   number is dm76. Renders now usually arrive as PNG (sometimes with a
+   doubled dot, `name..png`): convert to a quality-95 JPEG of the right
+   name in `images/`, delete the PNG, then run `prepare_images.py`.
    Earlier, on 2026-11-01, three open questions were settled: the fate of the
    elves who stayed in Pyrrhenna stays open (II.2's seed softened to a
    whaler's unproven rumor); Khaemthot's reason for Amaret's survival
