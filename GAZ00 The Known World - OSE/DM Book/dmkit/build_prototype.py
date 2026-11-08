@@ -6,6 +6,7 @@ Uses the book's own style.css, fonts and img/; the voice boxes are
 Each ## heading starts a new spread. Art goes in comments right after the ##:
 <!-- opener: dm02_opener_ysmorath.jpg -->  under the title (add top/bottom/30% to move the crop)
 <!-- spot: a-journal-from-brinehold dm05_spot_sleeper.jpg -->  before that ### id
+<!-- wide -->  anywhere in a spread: no columns (for a rules-text page such as a wide table)
 """
 import re, sys, markdown
 from markdown.extensions.toc import TocExtension
@@ -32,7 +33,11 @@ for part in re.split(r'(?=<h2[^>]*>)', body)[1:]:
     ledger = re.search(r'<div class="ledger">.*?</div>\s*$', rest, flags=re.S)
     strip = ledger.group(0) if ledger else ''
     rest = rest[:ledger.start()] if ledger else rest
-    sections.append(f'<section class="chapter newpage spread">{h2}{opener}<div class="cols">{rest}</div>{strip}</section>')
+    # <!-- wide --> sets a rules-text page full width, without the two columns
+    wide = '<!-- wide -->' in rest
+    rest = rest.replace('<!-- wide -->', '')
+    body_html = rest if wide else f'<div class="cols">{rest}</div>'
+    sections.append(f'<section class="chapter newpage spread">{h2}{opener}{body_html}{strip}</section>')
 css = open('style.css', encoding='utf-8').read()
 doc = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>{css}</style></head><body>
 {''.join(sections)}</body></html>'''

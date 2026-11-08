@@ -134,6 +134,12 @@ Half a page per nation in Hesper's voice: what a trader sees, what she
 bought there, one truth if she is wrong. Grouped four to a spread by
 neighborhood; a spread with three nations gives its spare half-page to art.
 
+Decided 2026-11-07: the four-nation spreads keep a shallow opener like
+every other spread, so each entry runs a little under half a page (about
+200–250 words); the ledger strip is **seeds only, one per nation**; the
+opening's full-bleed map is added at the final layout (step 5), since
+`build.py` already places it and the draft build does not.
+
 - **Opening** (2 pp + the map). *The Known World at a glance* (the table,
   as rules text) and the full-bleed map.
 1. **The southern coast:** March of Valdren, the Five Hollows, Corallis,

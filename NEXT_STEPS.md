@@ -567,8 +567,19 @@ belongs on the Ysari spread.
    Corallis jab in the Elsewhere line.
    **Pick up here (2026-11-07):** Part II is finished: II.1–II.14 are
    drafted, illustrated and committed in `part2.md` (32 pages, its
-   planned length; II.14 *The Year of the Thousand* closes it). Next is
-   Part III, *The lands*. Next free art number is dm57.
+   planned length; II.14 *The Year of the Thousand* closes it).
+   **Part III, in progress (2026-11-07):** drafts go in `dmkit/part3.md`
+   (`python3 build_prototype.py part3.md`; a `<!-- wide -->` comment sets
+   a spread full width, for the glance table). Decided: shallow openers
+   on the four-nation spreads, a seeds-only ledger strip (one seed per
+   nation), the full-bleed map added at final layout (see
+   `spread-list.md`). The opening (*The Known World at a Glance*, the
+   table as rules text) and III.1 *The Southern Coast* (Valdren, the Five
+   Hollows, Corallis, Saltmere; truths: the Cult of the Hound's spells
+   come from the Dagda; a cult of the drowned one behind the Maldred
+   slaving houses) are drafted, illustrated and committed (4 pages).
+   Next is III.2 *The heartlands*, then III.3–III.6. Next free art
+   number is dm59.
    Earlier, on 2026-11-01, three open questions were settled: the fate of the
    elves who stayed in Pyrrhenna stays open (II.2's seed softened to a
    whaler's unproven rumor); Khaemthot's reason for Amaret's survival
