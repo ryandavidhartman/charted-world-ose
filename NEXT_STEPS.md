@@ -605,8 +605,9 @@ belongs on the Ysari spread.
    ported from `prototype.md` (approved 2026-10-30) with only a bold
    lead added to its truth box (decided 2026-11-07), keeping
    its spot `dm05_spot_sleeper`, with its new colour opener
-   `dm69_opener_ice` placed; it fits two pages, waiting to be committed. Then
-   IV.2–IV.8. Next free art number is dm70.
+   `dm69_opener_ice` placed; it fits two pages, and is committed.
+   Next is IV.2 *Aelrhyn's blade*, then IV.3–IV.8. Next free art number
+   is dm70.
    Earlier, on 2026-11-01, three open questions were settled: the fate of the
    elves who stayed in Pyrrhenna stays open (II.2's seed softened to a
    whaler's unproven rumor); Khaemthot's reason for Amaret's survival
