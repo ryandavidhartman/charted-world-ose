@@ -1171,3 +1171,83 @@ Al-Sahir is GAZ2's Al-Kalim, and the Nashid is its Nahmeh. His pilgrimage to the
 - Diggers on a new canal for the Dream break into a Nekharan tomb. Its walls show the garden Al-Sahir described, already planted.
 </div>
 </div>
+
+## The Gladiator Emperor
+
+<!-- opener: dm53_opener_counterattack.jpg -->
+<!-- spot: the-emperor dm54_spot_helm_crown.jpg -->
+
+<div class="epigraph" markdown="1">
+GALERIUS! GALERIUS! GALERIUS!
+
+The crowd in the great arena of Aurelion, 958 AC, and every year since. I have heard it myself, and it costs a copper to stand.
+{: .attr }
+</div>
+
+This year Aurelion turns a thousand, and the man who will stand on the palace steps for the celebrations was born a shipwright's son at the far end of the world, and fought in the arena for money. The empire calls him **Galerius** the Brave. I was in the harbor the day he earned the name, and I have never quite got over it.
+
+### The favorite of the arena
+
+His mother was Aurelian and his father a Northman, and he was born in 938 AC in a cold colony in the far north, where his father built ships. His name was **Thrainkell Torson**, and he had no patience for building ships. At eighteen he came south to fight in the arena, because it was the fastest way he knew to be rich and famous, and it worked. The crowds could not say *Thrainkell*, so they called him Galerius instead. Within two years they could not stop saying it.
+
+### The storming
+
+Aurelion's emperor in those years was a scholar who loved the arts and let the army rot, and Caelanthe noticed. In 959 a trade treaty broke, and I will not pretend to know whose fault it was, and Caelanthe's fleets took Aurelion's cities on the Isle of Daybreak and wintered there. In the spring of 960 they came across the strait.
+
+I was fifteen, a ship's boy on a Saltmere trader lying in Aurelion's harbor, and we could not get out. Caelanthe's sorcerers broke the great gates with their spells, drove straight through the city to the palace, and killed the emperor and most of his family in it. From the masthead I watched the palace burn, and I thought, as children do, that I was watching the end of the world.
+
+<div class="voice" markdown="1">
+We were not an army. That is why it worked. Their wizards had planned for an army.
+
+A retired gladiator, now a wine-seller near the arena, Aurelion, 986 AC. For the price of his worst amphora, which I drank.
+{: .attr }
+</div>
+
+### The counterattack
+
+Galerius gathered every gladiator in the city, every sellsword, and every soldier who could still stand, and threw them at the Caelanthines without a plan, because he did not have one. Caelanthe's sorcerers knew what to do with an army in good order. They had no idea what to do with a mob of the best killers in the city, and they broke, and by nightfall they were running for their ships.
+
+In the burning palace Galerius found the old emperor's youngest daughter, **Severina**, alive. Within the season he had married her. Within the year he was Emperor Galerius I, and the whole city sang about it. I sang it too, all the way home, and I am not ashamed of it.
+
+<div class="truth" markdown="1">
+**Galerius has never loved Severina.** On the night of the storming she was hiding in her maid's clothes; he knew her through the disguise, and talked her into marrying him for the claim her name carried. He has kept her since for his children's sake and ignored her otherwise. She knows it. She keeps to the palace's back corridors, and speaks to few but her children.
+</div>
+
+### The emperor
+
+He did not stop to enjoy it. He had the generals who would not obey a gladiator killed until the army was his. He had every knight he could find of the **Order of the White Drake**, whom he called Caelanthe's friends inside the walls, put to death. Within two years he had taken back the cities on the Isle of Daybreak. His own birthplace in the north took the chance to declare itself free of Aurelion, and it is free still; I do not think he has forgiven it.
+
+In 990 he turned south, to the wild lands across the sea from Aurelion, and has been conquering them tribe by tribe ever since. He is sixty-two this year and looks forty. I know how; I have sold the potions.
+
+<div class="letter" markdown="1">
+Edrenne, Leafmoon 999
+{: .dateline }
+
+My friend of the sea: my temple holds that a man who gives up his name gives up part of what will remember him. Your emperor traded his for a crowd. I wonder whether he will miss it when the crowd stops shouting.
+
+The queen, to whom I read your account, says she has seen a great many empires saved by men like him, and that their grandsons never keep them. I did not ask how many she meant. She was smiling.
+</div>
+
+<div class="curtain" markdown="1">
+Galerius is Thincol the Brave of *Dawn of the Emperors*, Severina is Gabriela, and his northern birthplace is Oceansend. His hard heart and her sorrow come from the boxed set's DM's Sourcebook, which says of his rescue of the empire that his motives were hardly noble but his deeds were real.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** Severina, her children, and the palace servants who have watched her for forty years. The city still sings the love story.
+
+**Who would kill to keep it.** No one, quite. Galerius would ruin anyone who made a song of it, if it ever touched his children's claim.
+
+**Echoes.** Aurelion (Galerius, Severina, the millennium); Caelanthe (the war of 959–962, and the knights of the White Drake); the far north (his birthplace, free of Aurelion since 960); *The first crown* (Aurelion's first emperor also took the throne by blood).
+
+**Elsewhere in this age.** In 900 Aurelion takes the Tuath's trade town of Dún Mara and calls their land a protectorate. From 927 Callowmere's great merchant families make themselves a republic, and run it as a firm. In about 970 a water-carrier of Qasirah begins preaching the Path of the Lamp. In 975 King Durgash unites the Shattered Reach under one law, and in 996 Orghai is proclaimed Khan of Khans on the steppe. See Appendix&nbsp;A.
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- An old Caelanthine sorcerer, a prisoner in Aurelion since 960, offers the party the name of the knight who really opened the city's gates, in exchange for his freedom.
+- Severina asks the party, privately, to carry a sealed letter to the far north, to the family of a shipwright named Tor.
+- A new gladiator fights in Galerius's old style, with a scar painted where the emperor's is, and the crowd adores him. Someone at court wants to know who is paying for him.
+</div>
+</div>

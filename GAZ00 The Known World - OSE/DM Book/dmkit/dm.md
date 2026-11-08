@@ -344,6 +344,7 @@ The world's great hidden truths, region by region. Each regional DM's Book expan
 | Tavoruk clans | The "Qagwaaz" who led the Horse Clan's priests into alliance with Tezcatlipoca (1259 BC) was Tezcatlipoca's priests wearing the hero's face. | Itzaran, Tezcatlipoca's undying high priest |
 | Aurelion | Andrion I murdered Cassian for the throne; the madness story is his lie. | A scholar who digs deep enough |
 | Aurelion | Livia the Justiciar, Andrion's widow, was Cassian's unrecognized half-sister and secretly a wizard. | A scholar who digs deep enough |
+| Aurelion | Galerius I has never loved Empress Severina: on the night of the storming (960 AC) he saw through her maid's disguise and talked her into marriage for her claim. She knows it. | Severina, her children and the palace servants |
 | Aurelion | The Hollenfelder creed of racial purity and enslavement, and the Storm Soldiers who spread it, are fed by Nyarlathotep, wearing the faces of Hollenfelder preachers. | No one |
 | Caelanthe | Fire-magic can open a door to Cthuga, as Caelanthe's priests claim. | No one for certain |
 | Caelanthe | Kakatal's forbidden fire-worship survives in secret cellar shrines, even in noble houses. | Kakatal's hidden followers |

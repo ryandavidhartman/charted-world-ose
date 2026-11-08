@@ -565,11 +565,12 @@ belongs on the Ysari spread.
    JPEGs); the spread fills its two pages (`part2.md`, 24 pages). Kept (2026-11-02): the
    queen reading the letters "as a matter of course", and Hesper's
    Corallis jab in the Elsewhere line.
-   **Pick up here (2026-11-07):** II.1–II.12 are drafted, illustrated
-   and committed (II.12 *The Dream of the Desert Garden*, 800–900 AC:
-   Al-Sahir unites the tribes, the Dream, the Path of the Dynast, the
-   death no one witnessed; `part2.md` is 28 pages so far). Next is
-   II.13, then II.14. Next free art number is dm53.
+   **Pick up here (2026-11-07):** II.1–II.13 are drafted, illustrated
+   and committed (II.13 *The Gladiator Emperor*, 938–996 AC: Galerius
+   from the arena to the throne, Hesper a ship's boy in the harbor in
+   960, Severina's loveless marriage as the truth; `part2.md` is 30 pages
+   so far). Next is II.14, the last spread of Part II. Next free art
+   number is dm55.
    Earlier, on 2026-11-01, three open questions were settled: the fate of the
    elves who stayed in Pyrrhenna stays open (II.2's seed softened to a
    whaler's unproven rumor); Khaemthot's reason for Amaret's survival

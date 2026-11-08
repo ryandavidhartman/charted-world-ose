@@ -28,7 +28,8 @@ book's real title, *The Known World — DM's Book*, unchanged on the cover.
 **Who.** A human merchant-prince of the Saltmere Compact, about 55 in
 1000 AC (born c. 945 AC). Born on one of the poorer islands into a
 Maldredist fishing family with no guild-clan of note; went to sea as a
-ship's boy on a Tarrow-clan trader, and by 980 AC sailed her own ship under
+ship's boy on a Tarrow-clan trader (she was aboard, at fifteen, in Aurelion's
+harbor when Caelanthe stormed the city in 960 AC), and by 980 AC sailed her own ship under
 a merchant-prince's license. ("Merchant-prince" is canon; the class's rules
 belong to the Saltmere regional book.) Now retired from the sea to a
 counting-house in Brinehold, writing this.
