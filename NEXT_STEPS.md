@@ -610,8 +610,11 @@ belongs on the Ysari spread.
    the cheapest, a beggar's on Brinehold quay in 995, was real, and every
    soul it takes goes to Cthuga; recorded in the secrets register and the
    decision log) is drafted, illustrated and committed (4 pages so far).
-   Next is IV.3 *Fragments of eternity*, then IV.4–IV.8. Next free art
-   number is dm72.
+   IV.3 *Fragments of Eternity* (vampirism, Vellodrin's page, the
+   Veyrecourt princes who buy the Lords' writing; one truth: vampirism
+   is a failed Ysari working tested on slaves) is drafted, illustrated
+   and committed (6 pages so far). Next is IV.4 *A book I would not buy*,
+   then IV.5–IV.8. Next free art number is dm74.
    Earlier, on 2026-11-01, three open questions were settled: the fate of the
    elves who stayed in Pyrrhenna stays open (II.2's seed softened to a
    whaler's unproven rumor); Khaemthot's reason for Amaret's survival

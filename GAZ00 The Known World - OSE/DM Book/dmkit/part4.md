@@ -132,3 +132,64 @@ The hungry sword nods to Elric's Stormbringer, but it is not a copy: it does not
 - Someone has begun selling fakes of the fakes, in whalebone cases with painted runes. One buyer swears his is warm.
 </div>
 </div>
+
+## Fragments of Eternity
+
+<!-- opener: dm72_opener_vellodrin.jpg -->
+<!-- spot: the-third-fragment dm73_spot_page.jpg -->
+
+<div class="epigraph" markdown="1">
+Forever is only a matter of method.
+
+A prince of Veyrecourt, to his guests, at a dinner I did not stay for. His steward repeated it to me in the kitchen, for a silver piece, and crossed himself after.
+{: .attr }
+</div>
+
+The Pale Lords could not bear to end. Their great Working was the last and largest of their attempts to live forever, but it was not the first, and it did not take all the others under the ice with it. Pieces of their rituals survive: in the cellars of old Morathine houses, in relics the ice gave back, in the margins of books that should have been burned. Every generation, someone finds one. I have crossed the wake of three of them.
+
+### The first fragment
+
+Around 400 AC, traders brought vampires to the southern coasts. My own people's ships carried them, among others, in the holds of the Maldred trading houses, ten years later; we did not know what we were carrying, and that is the only defense I can make. The woods of Valdren have never been rid of them since.
+
+Ask anyone on the coast where vampires come from and you will get a curse, a sin, or a grandmother's story. Nobody I have asked could tell me where the first one came from.
+
+<div class="truth" markdown="1">
+**Vampirism is a failed Ysari working.** The Pale Lords tested their rituals for eternal life on slaves, and some of those slaves' souls refused to die. The curse came south, carried by the Lords' human thralls or recovered from their relics centuries later. No one living knows.
+</div>
+
+### The second fragment
+
+In 550 AC a wizard named **Vellodrin**, working alone, opened gates into another world and brought through an army of beast-men, tens of thousands of them, to take the forest of Sylvaine. He did not want the forest. He wanted the old magic in its hidden places, to power a working of his own. The elves' wizards closed his gates and sent his army back, and Vellodrin was never seen again.
+
+The elves burned his papers. They missed one page, which a Callowmere bookseller sold me in 986 for more than it was worth, because the writing on it was in no hand he knew. I showed it to the Morathine fire-adept.
+
+<div class="voice" markdown="1">
+That is the Lords' hand, madam. Put it away. No: put it further away than that.
+
+The Morathine fire-adept, Veyrecourt, 987 AC. Free; he would not touch the page to read more.
+{: .attr }
+</div>
+
+### The third fragment
+
+I put it away. Two years later an agent of a Veyrecourt prince came to my counting-house, having heard, as Veyreans always hear, and offered me ten times what I had paid for it. Veyrecourt's princes buy every scrap of the Pale Lords' writing they can find. They do not say why. They do not need to: they are the most powerful wizards in the world, they are growing old, and they have read the same stories I have.
+
+I did not sell. I had seen what the first two fragments made. The page is in my strongbox, and I have left instructions to burn it, unread, when I die.
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** No one living knows where vampires came from. The old Morathine houses can read the Lords' hand, and will not. Veyrecourt's princes know what they are buying.
+
+**Who would kill to keep it.** A prince who has found a fragment that works. Any vampire old enough to suspect what it is.
+
+**Echoes.** Valdren (its vampire-haunted woods); Saltmere (the Maldred trading houses); Sylvaine (Vellodrin's scar); Veyrecourt (the princes' collections, the Morathine); Qasirah (another ruler's road to forever, *The Dream of the Desert Garden*).
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- A Veyrecourt prince's collection is up for sale after his sudden death. The heirs cannot find the body.
+- An elf of Sylvaine asks the party to find the last page of Vellodrin's notes, which her grandmother failed to burn.
+- An old vampire of the Valdren woods wants a scholar who can read the Lords' hand. It pays in years.
+</div>
+</div>
