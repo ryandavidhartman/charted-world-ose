@@ -639,7 +639,19 @@ belongs on the Ysari spread.
    cult. New name: Nalani. Art `dm78_opener_canoe` (cropped at 10% to keep
    Hesper's face) and `dm79_spot_footprints` rendered and placed
    2026-11-08; it fits two pages (12 pages so far). Kept (2026-11-08): the hint
-   that Hesper's own island trades with the Deep Ones (decision log). Then IV.6–IV.8, then Part V. Next free art number is dm80. Renders now usually arrive as PNG (sometimes with a
+   that Hesper's own island trades with the Deep Ones (decision log).
+   Committed. IV.7 *The Sleepers in the Sand* (2026-11-08) is drafted: a
+   rumor told as one, since the secrets register says no one living
+   knows. In 951 the Sahruni guide Tariq, nineteen, wakes after a
+   sandstorm in a black-stone city built for beings that do not walk,
+   and finds a motionless, dustless ridged cone in its hall; the sand
+   covers the city again, and he draws thirty maps of it, no two alike,
+   before he dies in 985. Hesper bought them from his son (988). One
+   truth, from canon: the Great Race froze themselves in time in buried
+   cities under the deep desert; their bond with the Unmade is unknown.
+   New name: Tariq. Art `dm80_opener_city` (cropped at 25% to show
+   the round doorway) and `dm81_spot_sleeper_hall` rendered and placed
+   2026-11-08; it fits two pages (14 pages so far). Then IV.6–IV.8, then Part V. Next free art number is dm82. Renders now usually arrive as PNG (sometimes with a
    doubled dot, `name..png`): convert to a quality-95 JPEG of the right
    name in `images/`, delete the PNG, then run `prepare_images.py`.
    Earlier, on 2026-11-01, three open questions were settled: the fate of the

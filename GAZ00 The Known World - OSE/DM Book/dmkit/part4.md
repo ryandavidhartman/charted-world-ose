@@ -425,3 +425,70 @@ The changing villagers come from H. P. Lovecraft's *The Shadow over Innsmouth*, 
 - Every child in a Saltmere fishing village has the same dream on the same night, and wakes saying a word no one in the village will repeat.
 </div>
 </div>
+
+## The Sleepers in the Sand
+
+<!-- opener: dm80_opener_city.jpg 25% -->
+<!-- spot: the-one-who-waited dm81_spot_sleeper_hall.jpg -->
+
+<div class="epigraph" markdown="1">
+The desert keeps everything. It gives back only what it is tired of holding.
+
+A saying of the Sahruni of Qasirah. Free; they say it whenever a well runs dry.
+{: .attr }
+</div>
+
+What follows is a story, and I bought it as one. The man it happened to is dead, and no one I know has seen what he saw. I put it in this ledger because I have bought a great many stories, and this is the one I cannot stop turning over.
+
+### The storm
+
+In 951, a salt caravan of forty camels crossing the deep desert of Qasirah was caught in a sandstorm that blew for three days. Its youngest guide was a Sahruni of nineteen named **Tariq**. When the wind dropped, on the fourth morning, the caravan was standing in the street of a city.
+
+It had not been there on the way out. It was built of black stone, and it went on further than he could see: towers without windows, and walls with no corners, and broad ramps where any city of men would have stairs. The doorways were round, and twice the height of a man, and the lowest of them began a man's height off the ground. Tariq said it looked like a city built by someone who did not walk.
+
+I have seen Nekhara's ruins in that desert, the temple doors and the faceless statues. This was not one of them. Nekhara built for men.
+
+### The one who waited
+
+The caravan master would not let anyone leave the camels, but Tariq was nineteen. He took a torch and went up a ramp into the largest building he could see, and in its hall he found one of the builders.
+
+<div class="voice" markdown="1">
+It stood in the middle of the hall, taller than two men, and it did not move. There was dust a finger deep on the floor and on the walls and on the ceiling, and there was no dust on it. My father said that was how he knew it was not dead. Dust settles on the dead. It was waiting, he said, and he could feel the waiting, the way you feel a held breath.
+
+Tariq's son, a rope-seller in Al-Qasir, 988 AC. I bought his father's maps from him, and the story came with them.
+{: .attr }
+</div>
+
+What it looked like, his son could tell me only in pieces, because his father never told it the same way twice: a great ridged cone, the color of old horn, with long arms rising from the top of it, and on one of the arms a head like a lantern, with three eyes. All three were open. Tariq backed out of the hall without turning around, and he said it never once looked at him. He said he would have preferred that it had.
+
+### The thirty maps
+
+The next morning the wind rose again, and the caravan ran from it, and when it dropped the city was gone under the sand.
+
+Tariq spent the rest of his life looking for it. Every spring he went into the deep desert with two camels and came out in the autumn with nothing, and every winter he drew a map of where it had been. He drew thirty of them before he died in 985. No two put the city in the same place. His son sold me all thirty for the price of one good camel, and they hang in my counting-house now, side by side, and I have spent more evenings than I will admit trying to make them agree.
+
+<div class="truth" markdown="1">
+**The city was real, and so was the sleeper.** The Great Race were the masters of the world in the godless age, before the gods were born. When their civilization fell, some of them froze themselves in time, and their buried cities lie beneath Qasirah's deep desert, where the moving sands hide and uncover them. A mortal who frees one may be rewarded with knowledge no living sage has. Whether they have any bond with the Unmade is unknown. They are in *Gods of the Known World*.
+</div>
+
+<div class="curtain" markdown="1">
+The Great Race come from H. P. Lovecraft's *The Shadow out of Time*, by way of *Deities & Demigods*. Lovecraft's version swaps minds across time; ours simply froze themselves in it.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** No one living. Tariq's son knows the story, and does not believe it.
+
+**Who would kill to keep it.** No one yet. Anyone who learns what a sleeper might teach.
+
+**Echoes.** Qasirah (the deep desert, the Sahruni, *The Dream of the Desert Garden*); Nekhara's ruins in the same sand (*The River Kings*); the godless age (*The Pale Lords*).
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- A caravan comes out of the deep desert a day early and one camel short. Its guide has not stopped drawing a city since.
+- Tariq's son is selling copies of the maps again. His new buyer pays twice what Hesper did and asks for the originals.
+- The Preceptors' new teacher has asked their college for every map of the deep desert in its library.
+</div>
+</div>
