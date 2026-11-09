@@ -651,7 +651,17 @@ belongs on the Ysari spread.
    cities under the deep desert; their bond with the Unmade is unknown.
    New name: Tariq. Art `dm80_opener_city` (cropped at 25% to show
    the round doorway) and `dm81_spot_sleeper_hall` rendered and placed
-   2026-11-08; it fits two pages (14 pages so far). Then IV.6–IV.8, then Part V. Next free art number is dm82. Renders now usually arrive as PNG (sometimes with a
+   2026-11-08; it fits two pages (14 pages so far), and is committed.
+   IV.8 *The Jungle Empire* (2026-11-08) is drafted: in 982, at a river
+   town on the jungle's edge, the town and the quiet men in black pamper
+   Hesper's cabin boy Tam Fenwick and offer gold to keep him a year "as
+   they would care for a god"; an old woman of the river folk gives her a
+   green feather and "Take him home. Tonight."; she sails at midnight.
+   One truth, from canon: the Xocani priesthood still rules the ruins
+   under Itzaran and sacrifices a pampered captive each year. New name:
+   Tam Fenwick. Art `dm82_opener_river_town` and
+   `dm83_spot_feather` rendered and placed 2026-11-08; it fits two pages.
+   It closes Part IV (16 pages, its planned length). Next is Part V. Then IV.6–IV.8, then Part V. Next free art number is dm84. Renders now usually arrive as PNG (sometimes with a
    doubled dot, `name..png`): convert to a quality-95 JPEG of the right
    name in `images/`, delete the PNG, then run `prepare_images.py`.
    Earlier, on 2026-11-01, three open questions were settled: the fate of the

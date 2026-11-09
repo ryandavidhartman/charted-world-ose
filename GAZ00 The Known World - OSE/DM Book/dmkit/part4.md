@@ -492,3 +492,68 @@ The Great Race come from H. P. Lovecraft's *The Shadow out of Time*, by way of *
 - The Preceptors' new teacher has asked their college for every map of the deep desert in its library.
 </div>
 </div>
+
+## The Jungle Empire
+
+<!-- opener: dm82_opener_river_town.jpg -->
+<!-- spot: the-green-feather dm83_spot_feather.jpg -->
+
+<div class="epigraph" markdown="1">
+There is a city of gold in the southern jungles, ruled by a god who eats hearts.
+
+A sailors' rumor, told in every port south of Brinehold. Free, and worth every copper.
+{: .attr }
+</div>
+
+South of the Tavoruk Plateau the jungle begins, and it goes on, I am told, to the edge of the world. Somewhere inside it are the cities of the **Xocani**, who were a great empire before Nekhara was a village, and fell, as *The King Who Became a God* tells. Every sailor knows they are ruins now. I thought so too, until the summer they tried to buy my cabin boy.
+
+### The river town
+
+In 982 I took my ship up a brown river to a town at the jungle's edge, to wait for a cargo of cacao that came three weeks late. The town was poor and friendly, and the people in it were of two kinds: the river folk, who traded with me, and a few quiet men in black, who did not, and whom the river folk bowed to in the street.
+
+On the second day, the men in black noticed **Tam Fenwick**.
+
+### The boy they were kind to
+
+Tam was sixteen, and the handsomest boy I ever shipped: no scar on him, no missing tooth, and a voice that made the crew forgive him for being useless with a rope. From the second day, the town could not do enough for him. Women brought him flowers. Old men taught him to play a clay flute. The men in black sent him a cloak of feathers and a girl to bring him his meals, and he walked through the market like a prince, and nobody let him pay for anything.
+
+<div class="voice" markdown="1">
+Best three weeks of my life, madam, and I still don't know what I did to earn them. I'd go back tomorrow if you'd let me.
+
+Tam Fenwick, master of his own ship now, Brinehold, 997 AC. Over a dinner he insisted on paying for.
+{: .attr }
+</div>
+
+On the last day, the men in black came to my ship with a chest of gold dust and asked me to leave Tam with them for a year, as their honored guest. They would care for him as they would care for a god, they said; those were the words. I have been offered a great deal for a great many cargoes. I had never been offered anything for a member of my crew, and I am ashamed to say that I stood there a long moment and thought it might be a fine thing for the boy.
+
+### The green feather
+
+That evening an old woman of the river folk came down to the quay with a basket of fruit to sell. She sold me nothing. She put a single green feather into my hand, closed my fingers over it, and said four words in the trade-tongue: *Take him home. Tonight.*
+
+We sailed on the ebb, at midnight, without the cacao. When I gave Tam the feather the next morning and told him why, he laughed at me. I made him wear it in his cap anyway, all the way home. He wears it still, I notice, though he says it is for luck.
+
+<div class="truth" markdown="1">
+**The Xocani priesthood still rules the ruins.** In the lost cities of the southern jungle, Tezcatlipoca's priests keep his worship as they have for twenty-five centuries. Each year they choose a flawless captive, treat him as a god for a year, and then sacrifice him. Tam had been chosen. Their high priest is still Itzaran, the undying elf of *The King Who Became a God*.
+</div>
+
+<div class="curtain" markdown="1">
+The Xocani are GAZ14's Azcans. The pampered year comes from the Aztec festival of Toxcatl, and the green feather is the Law-Giver's sign. The Xocani are invented, not a portrait of any real people, and should be played with respect.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** The river folk at the jungle's edge; the Tavoruk clans, who remember the empire's fall. Few others believe the priests survive.
+
+**Who would kill to keep it.** The priesthood and its undying high priest.
+
+**Echoes.** Tavoruk (*The King Who Became a God*); the Mistveil Isles (*Beyond the Map's Edge*); the Shattered Reach (the obsidian Blue Knife).
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- A pampered stranger in a southern port has no idea why everyone is so kind to him. One of the party, perhaps.
+- An obsidian mirror bought from a river trader shows each viewer someone else's face.
+- Tam Fenwick asks the party to sail south with him. He wants to know what he was spared, and he has kept the feather.
+</div>
+</div>
