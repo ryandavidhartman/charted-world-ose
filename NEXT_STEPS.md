@@ -627,7 +627,19 @@ belongs on the Ysari spread.
    Nekhara's fall and the faceless pharaoh (V.2 stays open); its rites are
    only hinted, in a seed. In the secrets register and the decision log.
    New name: Ronan. Art `dm76_opener_valley` and `dm77_spot_jackal_post`
-   rendered and placed 2026-11-08; it fits two pages (10 pages so far). Then IV.6–IV.8, then Part V. Next free art number is dm78. Renders now usually arrive as PNG (sometimes with a
+   rendered and placed 2026-11-08; it fits two pages (10 pages so far),
+   and is committed. IV.6 *The Drowned Dreamer* (2026-11-08) is drafted:
+   in 993 Hesper pulls the kahuna Nalani from a drifting canoe, and by
+   Kanaloa's law Nalani owes her what the kahuna know (the drowned city,
+   the shared dreams) and tells of a boy of her village who changed at
+   twenty-one and swam down to the fish-folk; Hesper calls it a Corallian
+   sorrow and is told to count the young men of her own island. One
+   truth, from canon: villages from Corallis to Saltmere's poorer isles
+   trade brides to the Deep Ones and are the heart of the drowned one's
+   cult. New name: Nalani. Art `dm78_opener_canoe` (cropped at 10% to keep
+   Hesper's face) and `dm79_spot_footprints` rendered and placed
+   2026-11-08; it fits two pages (12 pages so far). Kept (2026-11-08): the hint
+   that Hesper's own island trades with the Deep Ones (decision log). Then IV.6–IV.8, then Part V. Next free art number is dm80. Renders now usually arrive as PNG (sometimes with a
    doubled dot, `name..png`): convert to a quality-95 JPEG of the right
    name in `images/`, delete the PNG, then run `prepare_images.py`.
    Earlier, on 2026-11-01, three open questions were settled: the fate of the

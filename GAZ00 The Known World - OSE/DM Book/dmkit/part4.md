@@ -347,3 +347,81 @@ The Sabuti are the Hutaakans of GAZ1, *The Grand Duchy of Karameikos*, and their
 - A valley raider swears the temple keeps a rite for every god of Nekhara, and that one shrine there has stood shut and unswept for fifteen hundred years. He wants to know whose it is.
 </div>
 </div>
+
+## The Drowned Dreamer
+
+<!-- opener: dm78_opener_canoe.jpg 10% -->
+<!-- spot: the-boy-who-swam-out dm79_spot_footprints.jpg -->
+
+<div class="epigraph" markdown="1">
+Kanaloa sits upon the door of the deep. Do not call him away from it.
+
+A chant of the kahuna of Kanaloa, as Nalani sang it to me on my own deck, 993 AC. Sung for a debt, she said, and not for sale.
+{: .attr }
+</div>
+
+Twice the kahuna of Corallis refused to tell me what they watch for; I told of it in *The Things That Were Never Made* and *The Southern Coast*. The third time, a kahuna told me everything she knew. It cost me nothing but a little water and a day's sailing, and I would give a great deal to give it back.
+
+### The canoe
+
+In 993 I was bringing pepper home from the south, two days below Corallis, in a calm so flat that the stars lay on the water. In the middle watch the lookout called a boat. It was an outrigger canoe, alone, a hundred miles from any shore, and in it lay an old woman with a broken paddle across her knees and her lips cracked white. She had been there three days.
+
+We gave her water, a little at a time, and my bunk. When she could speak she told me her name was **Nalani**, and that she was a kahuna of Kanaloa, and that I was the Saltmere woman who goes about asking for names. I did not know I was so famous.
+
+### Kanaloa's law
+
+A kahuna of Kanaloa may never refuse help to anyone lost at sea. That is their god's law, and every sailor on the southern routes has blessed it. I had never thought to ask what it means when the kahuna is the one who is lost.
+
+<div class="voice" markdown="1">
+His law goes both ways. You have taken one of his own out of his water, so now I owe you, and what you wanted was to know. I will tell you what we know. You will be sorry. That is not my concern; the debt is.
+
+Nalani, a kahuna of Kanaloa, aboard my ship, 993 AC.
+{: .attr }
+</div>
+
+What the kahuna know is this. Far to the south, under the sea, there is a city, older than any people, and in the city a tomb, and in the tomb something the gods could not kill, so they drowned it. Kanaloa sits on the door. The thing in the tomb is not dead. It sleeps, and it dreams, and in the fishing villages along the coast, sometimes, the children dream with it, all of them the same dream on the same night.
+
+### The boy who swam out
+
+She had not gone to sea to watch. She had gone after a boy.
+
+He was a fisherman's son of her own village on the south shore, and he had always been a little strange: he slept badly, and swam better than anyone, and dreamed. The summer he turned twenty-one he stopped sleeping at all. His eyes grew round and pale, and his skin grew cold, and he would sit on the beach at night looking out to sea. His mother brought him to Nalani. Nalani asked her who his father was. His mother would not say.
+
+<div class="voice" markdown="1">
+He swam out at moonrise, and I followed him in my canoe. Far out, the sea went still, and there were lights under it. And there were people, coming up out of the deep to meet him, many of them, and he went down to them. They looked glad to see him. That is the thing I will not forget. They were so glad.
+
+Nalani, aboard my ship, 993 AC.
+{: .attr }
+</div>
+
+Then the calm held her, three days, until we came.
+
+I told her, when she had finished, that I was sorry for her village, and that this was a Corallian sorrow. I said it kindly; I meant it as comfort. She looked at me for a long time, and then she told me to go home to my own island some summer, and count the young men in the fishing boats, and ask their mothers who their fathers were.
+
+I have not been home since.
+
+<div class="truth" markdown="1">
+**Some fishing villages trade with the Deep Ones.** From Corallis to the poorer isles of Saltmere, a few villages give brides to the fish-folk of the drowned one in return for gold and good catches. Their children look human until about the age of twenty-one; then they begin to change, and at last go down to the sea. These villages, quiet and prosperous, are the heart of the drowned one's cult. The Deep Ones are in *Gods of the Known World*.
+</div>
+
+<div class="curtain" markdown="1">
+The changing villagers come from H. P. Lovecraft's *The Shadow over Innsmouth*, by way of the Deep Ones in *Deities & Demigods*. Kanaloa and the kahuna come from Hawaiian religion, recast for Corallis.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** The kahuna of Kanaloa; the trading villages themselves, who say nothing.
+
+**Who would kill to keep it.** Every village that trades, to keep its bargain; the drowned one's cult, to keep its villages.
+
+**Echoes.** Corallis (the kahuna, the south shore); Saltmere (its poorer isles, its old slave trade, *The Southern Coast*); every fishing coast of the south.
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- Golden tiaras of strange workmanship turn up in a Glasshaven market. The seller is a fisherman who has never been rich before.
+- Nalani, older now, asks the party to come out with her on the next still night. She wants to find the boy and ask him what they promised his mother.
+- Every child in a Saltmere fishing village has the same dream on the same night, and wakes saying a word no one in the village will repeat.
+</div>
+</div>
