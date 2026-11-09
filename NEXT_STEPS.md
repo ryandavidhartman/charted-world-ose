@@ -672,7 +672,12 @@ belongs on the Ysari spread.
    for it; answers: a Veyrecourt vault, or the lich's tower. No new
    names. Art `dm84_opener_auction` and
    `dm85_spot_star_stone` rendered and placed 2026-11-08; it fits two
-   pages. Next free art number is dm86. Renders now usually arrive as PNG (sometimes with a
+   pages.
+   **Stopped for the night 2026-11-08.** V.1 is committed (049ab53).
+   Next is V.2 *The Night Spider's master* (Set, or Nyarlathotep wearing
+   his face?), then V.3–V.5, in the new format. Next free art number is
+   dm86. Renders may land in `images/` (PNG or JPEG, sometimes with a
+   doubled dot) or in `C:\Users\RyanD\Downloads`. Next free art number is dm86. Renders now usually arrive as PNG (sometimes with a
    doubled dot, `name..png`): convert to a quality-95 JPEG of the right
    name in `images/`, delete the PNG, then run `prepare_images.py`.
    Earlier, on 2026-11-01, three open questions were settled: the fate of the
