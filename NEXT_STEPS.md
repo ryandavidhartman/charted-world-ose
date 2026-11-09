@@ -661,7 +661,18 @@ belongs on the Ysari spread.
    under Itzaran and sacrifices a pampered captive each year. New name:
    Tam Fenwick. Art `dm82_opener_river_town` and
    `dm83_spot_feather` rendered and placed 2026-11-08; it fits two pages.
-   It closes Part IV (16 pages, its planned length). Next is Part V. Then IV.6–IV.8, then Part V. Next free art number is dm84. Renders now usually arrive as PNG (sometimes with a
+   It closes Part IV (16 pages, its planned length), and is committed.
+   **Part V, in progress (2026-11-08):** drafts go in `dmkit/part5.md`
+   (`python3 build_prototype.py part5.md`). Format decided: Hesper's
+   evidence and guesses, then a new *The answers* box (`.answers` in
+   `style.css`) giving the referee each option. V.1 *The Missing Seal*
+   is drafted: the Veyrecourt wizard's family chronicle (996), the warm
+   star-shaped stone at a dead prince's auction in 997 (outbid by a
+   nameless servant), and Ulzhai-Khan riding into the Reach to search
+   for it; answers: a Veyrecourt vault, or the lich's tower. No new
+   names. Art `dm84_opener_auction` and
+   `dm85_spot_star_stone` rendered and placed 2026-11-08; it fits two
+   pages. Next free art number is dm86. Renders now usually arrive as PNG (sometimes with a
    doubled dot, `name..png`): convert to a quality-95 JPEG of the right
    name in `images/`, delete the PNG, then run `prepare_images.py`.
    Earlier, on 2026-11-01, three open questions were settled: the fate of the

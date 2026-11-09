@@ -109,6 +109,11 @@ p.attr { font-style: normal; font-size: 7.9pt; letter-spacing: 0.4pt; text-trans
 .truth { background: var(--truth); border: 1.2pt solid var(--red); padding: 5pt 7pt 2pt; margin: 6pt 0 9pt; text-align: left; break-inside: avoid; }
 .truth::before { content: "The truth"; display: block; font-family: "Uncial", "EBG"; color: var(--red); font-size: 11pt; margin-bottom: 2pt; }
 .truth p { margin: 0 0 4pt; font-size: 9.4pt; }
+.answers { background: var(--truth); border: 1.2pt solid var(--red); padding: 5pt 7pt 2pt; margin: 6pt 0 9pt; text-align: left; break-inside: avoid; }
+.answers::before { content: "The answers"; display: block; font-family: "Uncial", "EBG"; color: var(--red); font-size: 11pt; margin-bottom: 2pt; }
+.answers p { margin: 0 0 4pt; font-size: 9.4pt; }
+.answers ol { margin: 0 0 3pt; padding-left: 13pt; font-size: 9.4pt; }
+.answers li { margin-bottom: 3pt; }
 /* behind the curtain: designers' notes, never canon */
 .curtain { border-top: 0.6pt solid var(--curtain); border-bottom: 0.6pt solid var(--curtain); padding: 3pt 0 1pt; margin: 6pt 0 8pt; font-size: 8.4pt; color: #3d362f; text-align: left; break-inside: avoid; }
 .curtain::before { content: "Behind the curtain"; display: block; font-size: 7.9pt; letter-spacing: 0.6pt; text-transform: uppercase; color: var(--curtain); margin-bottom: 1pt; }

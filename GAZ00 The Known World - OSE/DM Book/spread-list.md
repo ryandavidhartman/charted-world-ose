@@ -219,3 +219,11 @@ box except where canon has already decided.
 3. **The crown and the sword**: the Working keeps only the crown and
    points to IV.2, *Aelrhyn's blade*, which owns the sword (done in
    `dmkit/prototype.md`).
+
+## Decided (2026-11-08)
+
+4. **Part V format**: Hesper sets out the evidence and her own guesses in
+   her voice; then a boxed panel, *The answers* (styled like the truth
+   box, class `answers`), gives the referee each option plainly: what is
+   true if chosen, and how it plays. V.4 keeps its truth box (Ptah).
+5. **V.1 answers**: a Veyrecourt vault, or Ulzhai-Khan's tower.
