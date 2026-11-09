@@ -619,9 +619,15 @@ belongs on the Ysari spread.
    a true translation and vanished, now in the secrets register and the
    decision log) is drafted, illustrated and committed (8 pages so far;
    `dm74_opener_book` is cropped at 15% to keep both faces).
-   **Stopped for the night 2026-11-07.** Next is IV.5 *The Lost Valley*
-   (the Sabuti temple-city), then IV.6–IV.8, then Part V. Next free art
-   number is dm76. Renders now usually arrive as PNG (sometimes with a
+   IV.5 *The Lost Valley* (2026-11-08) is drafted: Khaemthot asks Hesper,
+   for the queen's collection, for a page from the Sabuti temple-city
+   (the profile's Part IV beat); she buys a black stone tablet from the
+   valley's human rebels in 998 and sees the city from a ridge; the queen
+   keeps it. Decided: the temple keeps the Sabuti's eyewitness record of
+   Nekhara's fall and the faceless pharaoh (V.2 stays open); its rites are
+   only hinted, in a seed. In the secrets register and the decision log.
+   New name: Ronan. Art `dm76_opener_valley` and `dm77_spot_jackal_post`
+   rendered and placed 2026-11-08; it fits two pages (10 pages so far). Then IV.6–IV.8, then Part V. Next free art number is dm78. Renders now usually arrive as PNG (sometimes with a
    doubled dot, `name..png`): convert to a quality-95 JPEG of the right
    name in `images/`, delete the PNG, then run `prepare_images.py`.
    Earlier, on 2026-11-01, three open questions were settled: the fate of the

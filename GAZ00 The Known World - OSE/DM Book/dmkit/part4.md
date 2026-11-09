@@ -256,3 +256,94 @@ The Necronomicon and Alhazred come from H. P. Lovecraft, by way of the Cthulhu M
 - A sage asks the party to check a list of every known copy of the book against the temples that claim to have burned them. Two of the claims are lies.
 </div>
 </div>
+
+## The Lost Valley
+
+<!-- opener: dm76_opener_valley.jpg -->
+<!-- spot: the-ridge dm77_spot_jackal_post.jpg -->
+
+<div class="epigraph" markdown="1">
+Do not say their name in the passes. They have good ears, and they have been listening for two thousand years.
+
+Ronan, a shepherd of the Valdren hills who guides travelers north, 998 AC. Two silver pieces a day, and he would not take the second until we were down again.
+{: .attr }
+</div>
+
+This is the one place in my ledger I have only looked at. I have stood on a ridge above it and seen its lamps, and I came down again. I am told that makes me luckier than most.
+
+### The queen's errand
+
+I went because I was asked, and by the one man I have never refused.
+
+<div class="letter" markdown="1">
+Edrenne, Floodmoon 998
+{: .dateline }
+
+My friend of the sea: the queen has asked me a question I cannot answer, and so I pass it to you. In the mountains north of Valdren, she says, the jackal-folk who served our gods still keep a temple, and in it books older than any in this library. She would give a great deal for a single page, for her collection. I have told her you are a merchant, not a thief. She smiled, and said that she had never known the difference to matter.
+</div>
+
+### The way up
+
+The **Sabuti** went home to their valley two thousand years ago, when the gnolls came, and they shut the way behind them; *The Song of the Hound* tells it. The valley lies somewhere in the Black Peak Mountains, a week's walk north of Glasshaven, and no map I have bought shows it. The hill folk know roughly where it is, the way you know where a hornets' nest is: well enough to keep away.
+
+Ronan took me up in Seedmoon, when the passes open. He was a cheerful man in the lowlands and a silent one above the tree line. On the sixth day we passed a post of black bronze, taller than a man, with a jackal's head on top of it, turned to watch the road. It had not rusted at all. He walked past it without looking up, and so did I.
+
+### The people inside
+
+The valley is not empty of humans. When the Sabuti fled, they took some of the Tuath with them, to work their fields, and the children of those Tuath worked them for nine hundred years. Then, about a century before Aurelion's first crown, they rose. They have been at war with their old masters ever since: eleven hundred years of raids, and neither side has won.
+
+We met them on the seventh day: a dozen men and women in hides and old bronze, lean as wolves, who came out of the rocks with spears and decided, after some talk, that we were worth more alive. They had never seen a sea coat. They had a great deal to sell, all of it taken from the dead.
+
+<div class="voice" markdown="1">
+They do not die well and they do not die often. When one does, we take everything he carries, because they will come for the body before dawn, and they always come.
+
+A woman of the valley, at a fire on the north slope, 998 AC. She was their headwoman, I think, though no one said so.
+{: .attr }
+</div>
+
+For six good steel knives and my second-best boots, I bought a tablet of black stone the size of my hand, written close on both sides in the old script of Nekhara. She said it came from a priest. I did not ask how.
+
+### The ridge
+
+On the last morning Ronan took me to a ridge where the valley opens, and I saw it. The temple-city is cut into the face of the mountain at its head: terrace on terrace of pale stone, colonnades, stairs, great doors, and at the top a gate between two jackals carved a hundred feet high. Lamps burned on every terrace in full daylight. Tall figures walked between them, very slowly, in white. And over it all, carried up to us on the wind, came singing, in no tongue I knew, the same few notes over and over, as steady as a tide.
+
+I have seen Aurelion and the towers of Caelanthe. I have never seen anything so old that still looked so cared for. We went down before noon, and Ronan did not speak until we reached the black post.
+
+### What the queen thought
+
+I sent the tablet to Edrenne on the next ship. The answer came quickly.
+
+<div class="letter" markdown="1">
+Edrenne, Haymoon 998
+{: .dateline }
+
+My friend of the sea: the queen opened your parcel before I did, and read it before I could; she reads the old script better than I, though she will not say where she learned it. She was more pleased than I have ever seen her. She keeps it in her own rooms, and asks whether you could get more. I saw only one line before she took it away. It was a list of temples, and the date beside each was the day it burned.
+</div>
+
+I wrote back that I had no more boots to spare. It was meant as a joke. I do not think it was taken as one.
+
+<div class="truth" markdown="1">
+**The Sabuti wrote down the forgetting.** They were never Nekharans, so the forgetting of 500 BC did not take their memory, and their priests recorded Nekhara's fall as it happened. Their temple-city keeps the only eyewitness account of it, and of the faceless pharaoh. Hesper's tablet was a page of that record, and the queen now has it. Who the pharaoh was is the question of *The Night Spider's master*.
+</div>
+
+<div class="curtain" markdown="1">
+The Sabuti are the Hutaakans of GAZ1, *The Grand Duchy of Karameikos*, and their valley and its long war come from adventure B10, *Night's Dark Terror*. Their god Pflarr is here Anubis, whom they call Inpu.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** The Sabuti priests know what their record holds. The queen of Amaret has one page of it. Everyone else knows only that the valley is there.
+
+**Who would kill to keep it.** The Sabuti, to keep their valley shut; the Night Spider, to have the record, or to end it.
+
+**Echoes.** Valdren (the Tuath, *The Song of the Hound*); Amaret (the queen, the library); the fall of Nekhara (*The Forgetting*).
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- The valley's headwoman sends word down to Glasshaven: strangers from the east have come to buy more pages, and they pay in gold.
+- A Sabuti priest, far from home, asks the party to bring back a page stolen from the temple. He will not say what it says.
+- A valley raider swears the temple keeps a rite for every god of Nekhara, and that one shrine there has stood shut and unswept for fifteen hundred years. He wants to know whose it is.
+</div>
+</div>
