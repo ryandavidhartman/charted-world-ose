@@ -352,7 +352,7 @@ The world's great hidden truths, region by region. Each regional DM's Book expan
 | Caelanthe | Kakatal's forbidden fire-worship survives in secret cellar shrines, even in noble houses. | Kakatal's hidden followers |
 | Amaret, the Sabuti | What Nekhara was, and why it was erased: Nyarlathotep taught it to forget. | Amaret's priests; the Sabuti |
 | Amaret, the Sabuti | The Sabuti, whom the forgetting never touched, recorded Nekhara's fall as it happened; their temple-city in the Lost Valley keeps the only eyewitness account of it and of the faceless pharaoh. Queen Aketheti has one page of it (bought by Hesper Cadwell, 998 AC). | The Sabuti priests; the queen |
-| Amaret | Pharaoh Nebkharu XXIII secretly serves Set, whom his hidden cult calls "the Night Spider"; Queen Aketheti, who speaks for him, is Set's centuries-old daughter, a vampire and giant spider in human form. | The pharaoh, the queen and a few of the cult |
+| Amaret | Pharaoh Nebkharu XXIII secretly serves Set, whom his hidden cult calls "the Night Spider"; Queen Aketheti, who speaks for him, is Set's centuries-old daughter, a vampire and giant spider in human form; the cult's name comes from her, not from Set. | The pharaoh, the queen and a few of the cult |
 | Amaret | Whether the power behind the Night Spider cult is truly Set, or Nyarlathotep wearing his face, is unknown; the last Nekharan kingdom is sliding toward the darkness that doomed Nekhara. | No one |
 | The far future | The Master of the Desert Nomads will be Nyarlathotep's high priest. | — |
 

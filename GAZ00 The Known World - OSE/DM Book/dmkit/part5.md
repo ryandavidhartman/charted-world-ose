@@ -88,3 +88,98 @@ The Elder Sign comes from August Derleth's additions to Lovecraft's Mythos, by w
 - A Veyrecourt prince offers the party a fortune to carry a small sealed box into the Reach and leave it at a place on a map.
 </div>
 </div>
+
+## The Night Spider's Master
+
+<!-- opener: dm86_opener_night_temple.jpg 10% -->
+<!-- spot: the-snake-on-the-quay dm87_spot_snake_quay.jpg -->
+
+<div class="epigraph" markdown="1">
+Set has the head of a beast no one has ever seen, and the heart of a man who killed his brother. He has never once had eight legs.
+
+Ankhesi, a priestess of Bast, in exile on Brinehold quay, 1000 AC.
+{: .attr }
+</div>
+
+This is the one mystery in my ledger I did not go looking for. It came to me by post, a letter at a time.
+
+### A forbidden god
+
+Any Amareti will tell you three things about **Set**: he murdered his brother, he is the god of night and betrayal, and his worship has been forbidden in Amaret for longer than anyone remembers. So when Khaemthot wrote, in Frostmoon 999, that the pharaoh had "restored the night rites in the old temple of Set", I read it three times. In thirty years he had never written Set's name without a curse after it.
+
+### A spider for a jackal
+
+Ankhesi keeps cats and a shrine to their goddess above a chandler's on Brinehold quay. She left Edrenne in 997, because of the cats.
+
+<div class="voice" markdown="1">
+The palace kept a hundred cats, for Bast's sake. In one month they left it, every one, and would not be carried back. When the cats leave a house, we say, the goddess has seen something in it she cannot fight.
+
+They call him the Night Spider in the palace now. Ask yourself who gives a jackal eight legs.
+
+Ankhesi, 1000 AC. She would take no money, only my promise to feed her cats if she did not come back from the market. She did.
+{: .attr }
+</div>
+
+### The snake on the quay
+
+My second witness was one of my own captains, who lay in Edrenne harbor in 999 waiting on a cargo of papyrus.
+
+<div class="voice" markdown="1">
+Middle watch, a closed litter came down to the palace stair with eight men round it in black armor, scaled like a fish. One of them saw me at the rail and looked at me a good while. Then he went down the steps into the water, and what went under was a snake as long as my boat.
+
+Captain Wenna Thorne, of the Compact, 999 AC. She has not taken an eastern cargo since.
+{: .attr }
+</div>
+
+### The queen's reading
+
+Then I laid every letter Khaemthot has sent since the queen began to read them on my table, in order. One at a time, they are the letters of a happy old man. Together, they are a list of what the queen wanted: everything on the last pharaohs of Nekhara, whose faces the sculptors could not see (*The Forgetting*), and the Sabuti's page, a list of temples and the dates they burned (*The Lost Valley*). And she reads the old script better than he does.
+
+I asked him, carefully, since she reads what I write, what hymns they sing in the night temple.
+
+<div class="letter" markdown="1">
+Edrenne, Thawmoon 1000
+{: .dateline }
+
+My friend of the sea: you have become a scholar at last, and I am too pleased to scold you for it. The hymns are Set's, and very old. The queen taught them to the priests herself, from memory. I have seen their like only once, on a shelf from the reign of the last pharaohs, and I thought no one living could read them.
+
+She says the god prefers the old words. She says he has been a long time without them.
+</div>
+
+### My guesses
+
+I think it is Set: a god of betrayal, starved for fifteen centuries, who has found a pharaoh to feed him. I know that bargain; I make it with hungry men every week. And the snake on the quay was his, by every story Amaret tells.
+
+But I have seen a statue with no face. Something wore a pharaoh once. I do not know why it could not wear a god.
+
+I would rather it were Set. A god who bargains can be outbid. I have not yet written any of this to Khaemthot, and I do not know how to begin.
+
+<div class="answers" markdown="1">
+Canon leaves the power behind the Night Spider open; the evidence fits all three answers. Either way, the pharaoh serves it, and Queen Aketheti is Set's centuries-old daughter, a vampire and giant spider in human form; the cult is named for her.
+
+1. **Set, truly.** The most willing of his starved pantheon to bargain, Set has found a pharaoh to feed him, and the Minions on the quay are his. The queen studies Nekhara's fall to learn how a people is taught to forget, so that Amaret will forget Ra and the rest, and remember only her father.
+2. **Nyarlathotep, wearing his face.** The Messenger that wore the faceless pharaoh now wears a god; the queen's hymns are from its own reign. Set is a starved husk whose name and Minions it borrows. The queen gathers the Sabuti record, the only eyewitness account of that face, so that it will not survive. Whether she knows whom she prays to is the referee's choice.
+3. **Both.** Set sold himself to the Messenger long ago, and is now the mask it wears by consent. Prayers to Set feed him, and through him it; neither would say which is master.
+</div>
+
+<div class="curtain" markdown="1">
+In *Dawn of the Emperors*, Thothia's Night Spider is an Immortal of its own; here the name is the hidden cult's for Set, as *Deities & Demigods* gives him. The question of Nyarlathotep wearing a god's face is ours.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** The pharaoh and the queen know whom they serve, if they know it at all. A few of the cult. Bast's cats, perhaps.
+
+**Who would kill to keep it.** The Night Spider's cult, to keep it hidden; the queen, to keep the Sabuti record from ever being read.
+
+**Echoes.** Amaret (the pharaoh, the queen, *The Empires of the East*); the fall of Nekhara (*The Forgetting*); the Sabuti (*The Lost Valley*); the Messenger's other faces (*When a Prayer Reaches the Wrong Ear*).
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- A priestess of Bast hires the party to carry a basket of kittens into the palace at Edrenne and let them go. She will pay double if one stays.
+- A Caelanthine magistrate hears that Amaret's pharaoh worships a forbidden god, and wants proof he can send to the empress.
+- A sculptor in Edrenne, carving a new statue of Set for the night temple, cannot finish the face, and begs the party to look at it and tell him what they see.
+</div>
+</div>

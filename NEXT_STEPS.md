@@ -673,10 +673,21 @@ belongs on the Ysari spread.
    names. Art `dm84_opener_auction` and
    `dm85_spot_star_stone` rendered and placed 2026-11-08; it fits two
    pages.
-   **Stopped for the night 2026-11-08.** V.1 is committed (049ab53).
-   Next is V.2 *The Night Spider's master* (Set, or Nyarlathotep wearing
-   his face?), then V.3–V.5, in the new format. Next free art number is
-   dm86. Renders may land in `images/` (PNG or JPEG, sometimes with a
+   V.1 is committed (049ab53).
+   V.2 *The Night Spider's Master* (2026-11-10) is drafted: Hesper sees
+   it only by laying Khaemthot's letters out in order. Evidence: the
+   Frostmoon 999 letter on Set's restored night rites; Ankhesi, an exiled
+   priestess of Bast (the palace cats left in 997; "who gives a jackal
+   eight legs?"); captain Wenna Thorne's Minion of Set turning snake on
+   the palace stair (999); a new letter (Thawmoon 1000): the queen taught
+   the priests Set's hymns from memory, in a form seen only on a shelf
+   from the last pharaohs' reign. Answers: Set; Nyarlathotep wearing his
+   face; both. Decided: the cult is named for the queen (secrets register,
+   decision log). Art `dm86_opener_night_temple` (cropped
+   at 10% to keep the spider shadow and the god's statue) and
+   `dm87_spot_snake_quay` rendered and placed 2026-11-10; it fits two
+   pages.
+   Then V.3–V.5. Next free art number is dm88. Renders may land in `images/` (PNG or JPEG, sometimes with a
    doubled dot) or in `C:\Users\RyanD\Downloads`. Next free art number is dm86. Renders now usually arrive as PNG (sometimes with a
    doubled dot, `name..png`): convert to a quality-95 JPEG of the right
    name in `images/`, delete the PNG, then run `prepare_images.py`.
