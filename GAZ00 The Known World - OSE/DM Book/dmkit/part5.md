@@ -183,3 +183,94 @@ In *Dawn of the Emperors*, Thothia's Night Spider is an Immortal of its own; her
 - A sculptor in Edrenne, carving a new statue of Set for the night temple, cannot finish the face, and begs the party to look at it and tell him what they see.
 </div>
 </div>
+
+## How Long the Binding Holds
+
+<!-- opener: dm88_opener_loss_book.jpg 15% -->
+<!-- spot: three-wardens dm89_spot_tally_wall.jpg -->
+
+<div class="epigraph" markdown="1">
+The sea is no deeper than it was. It is closer.
+
+Nalani, a kahuna of Kanaloa, by word of mouth, 999 AC.
+{: .attr }
+</div>
+
+In *The Binding* I told how the gods locked away what they could not kill, and set us to watch the doors. Every priest I have asked says the locks still hold. None of them has told me how they know. So I did what a merchant does when every clerk swears the cargo is sound: I went and looked at the books.
+
+### The loss book
+
+The underwriters of Brinehold, who insure every ship of the Compact, keep a loss book: every hull lost since the Compact began, with the date, the place and the cause. Most causes are dull, and that is the point of underwriting. Storm, reef, fire, pirates, a captain who drank. A few are not, and the clerks enter those as *cause unknown*.
+
+Oswin Marrable, who keeps the book now, let me read it for a week in 998, for the price of a share in my next southern voyage. I counted the unknowns south of Corallis, decade by decade. A century ago there was perhaps one in ten years. In the last ten years there have been eleven, and all but two went down in a dead calm.
+
+<div class="voice" markdown="1">
+We have raised the premium on the southern run three times since your father's day. I tell the captains it is the pirates. It is not the pirates. I do not know what it is, and that is the only thing an underwriter is not allowed to say.
+
+Oswin Marrable, underwriter, at the Brinehold exchange, 998 AC. My share in the voyage went down with the ship, in a calm, in 999.
+{: .attr }
+</div>
+
+### Three wardens
+
+Doctrine among priests is that the gods set wardens at the doors, and that a few still keep their watch without always knowing why. I knew three: the kahuna of Kanaloa on the southern sea, the druids of Valdren in the forest's deep places, and the dwarves of Deepcairn at the roots of the mountains. In 999 I put the same question to each of them, as I would ask three ports for the price of the same cargo. Is it getting worse?
+
+The kahuna Nalani sent her answer with a Corallian captain, by word of mouth, since she will not trust the thing to paper. It is the line at the top of this page.
+
+<div class="voice" markdown="1">
+There are hollows in the old forest where no bird sings. There always were. My teacher knew eleven of them. I know nineteen.
+
+The druid of Valdren who wanted nothing, 999 AC. He still wants nothing.
+{: .attr }
+</div>
+
+<div class="voice" markdown="1">
+We listen to the rock. Every watch-hall keeps a tally on its wall, a mark for every tremor felt in the deep. My grandfather's wall has four hundred marks for his whole life. Mine has four hundred for the last twelve years, and most of them come from under the Reach.
+
+A watch-priest of Deepcairn, by letter, 999 AC. He asked that the Compact tell no one, and the Compact is not telling anyone. I am.
+{: .attr }
+</div>
+
+Three ports, three prices, one direction.
+
+### When the stars are right
+
+Every sorcerer who has tried to sell me a forbidden book has told me the same thing, in the same knowing whisper: that the great rites of the things below work only "when the stars are right". I used to think it was a salesman's phrase, like "the last one in the kingdom". I asked my own sailing master, who has kept the stars for me for twenty years, whether they were ever right, and right for what.
+
+He said he did not know what I meant. Then he said that he had stopped looking at certain stars in the south, a few years ago, because he did not like the way they looked back.
+
+### My guess
+
+I think the south will go first. My loss book says so, and my sailing master says so, and Nalani says so. But I sail the south, and I insure the south, and I read the south's books. A dwarf counting tremors under the Reach thinks it will be the Reach; a druid counting silent hollows thinks it will be the forest. We each measure the door we stand beside.
+
+What I am sure of is this: all three of them are counting, and all three counts are going up.
+
+<div class="answers" markdown="1">
+Canon says only that in 1000 AC the Binding is weakening, as cult rites fray it (*Gods of the Known World*, The Unmade). How fast, and what fails first, is the referee's. Choose one.
+
+1. **The Black Goat's prison first.** Its Elder Sign is already gone (*The Missing Seal*), and the dwarves' tremors are its spawn testing the lesser seals. The rising comes with the orc war of the Shattered Reach, around 1020 AC, and Durgash, whose ambitions it already feeds in dreams (*The Broken Middle*), is its herald, whether he knows it or not.
+2. **The drowned city first.** The cult of the southern villages performs the great rites, and the loss book counts its practice. When the stars are right, at a time the referee chooses, the drowned one sends an aspect into the world, or the city itself rises from the Sea of Ashmaw.
+3. **Slowly, everywhere.** No prison breaks in this generation. The Binding frays a little more each year, aspects and servants slip through more often, and every warden's count keeps rising. The Unmade can wait; they were here first.
+</div>
+
+<div class="curtain" markdown="1">
+"When the stars are right" comes from H. P. Lovecraft's *The Call of Cthulhu*. The loss book, the tremor-walls and the silent hollows are ours.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** The cults' inner circles; a few wardens, each about their own door; the underwriters of Brinehold, without knowing what they know.
+
+**Who would kill to keep it.** The cults, to keep the wardens counting alone.
+
+**Echoes.** The Binding (*The Binding*, *The Watch No One Remembers*); the Shattered Reach (*The Day the Ground Opened*, *The Missing Seal*); the drowned one (*The Drowned Dreamer*); Deepcairn and Valdren (*The North*, *The Southern Coast*).
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- The Brinehold underwriters hire the party to sail the southern run as guards, and to find out what *cause unknown* means. The premium is very high.
+- A Deepcairn watch-hall has gone silent. The last tally on its wall was made three days after the last dwarf left.
+- A sailing master offers to sell the party a chart of the southern stars, with certain stars inked out.
+</div>
+</div>

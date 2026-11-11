@@ -687,7 +687,22 @@ belongs on the Ysari spread.
    at 10% to keep the spider shadow and the god's statue) and
    `dm87_spot_snake_quay` rendered and placed 2026-11-10; it fits two
    pages.
-   Then V.3–V.5. Next free art number is dm88. Renders may land in `images/` (PNG or JPEG, sometimes with a
+   Committed (a7f45c7).
+   V.3 *How Long the Binding Holds* (2026-11-10) is drafted: Hesper
+   measures the Binding as a merchant would. The Brinehold underwriters'
+   loss book (keeper Oswin Marrable) shows *cause unknown* losses south
+   of Corallis rising from one a decade to eleven in ten years, most in
+   dead calms; she asks the three canon wardens (Nalani; the druid of
+   Valdren from *The Binding*; a Deepcairn watch-priest whose tremor
+   tally is mostly from under the Reach), and each count is rising; her
+   sailing master no longer looks at certain southern stars. Answers:
+   the Black Goat's prison first (with the orc war around 1020, Durgash
+   its herald); the drowned city first; slowly, everywhere. No new canon.
+   New name: Oswin Marrable. Art `dm88_opener_loss_book` (cropped at
+   15% to keep both faces and the lights on the water) and
+   `dm89_spot_tally_wall` rendered and placed 2026-11-10; it fits two
+   pages.
+   Then V.4–V.5. Next free art number is dm90. Renders may land in `images/` (PNG or JPEG, sometimes with a
    doubled dot) or in `C:\Users\RyanD\Downloads`. Next free art number is dm86. Renders now usually arrive as PNG (sometimes with a
    doubled dot, `name..png`): convert to a quality-95 JPEG of the right
    name in `images/`, delete the PNG, then run `prepare_images.py`.
