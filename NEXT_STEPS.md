@@ -701,8 +701,22 @@ belongs on the Ysari spread.
    New name: Oswin Marrable. Art `dm88_opener_loss_book` (cropped at
    15% to keep both faces and the lights on the water) and
    `dm89_spot_tally_wall` rendered and placed 2026-11-10; it fits two
-   pages.
-   Then V.4–V.5. Next free art number is dm90. Renders may land in `images/` (PNG or JPEG, sometimes with a
+   pages. Committed (9e3bd70).
+   V.4 *The God with No Name* (2026-11-10) is drafted: Hesper breaks
+   her preface's promise. What Maldredists know of their god; her climb
+   of Cinderholm's mountain in 999 to the summit shrine, whose Nekharan
+   lintel has its name chiseled out; Khaemthot's 985 letter (the line
+   naming Maldred's god is cut from Amaret's copy of the colony's
+   ship-lists); an outer-isles cleric's dream of a small green man
+   wrapped in white who offers a key (Ptah as Amaret paints him); her
+   three guesses (a sea god; Maldred himself; one of Nekhara's gods,
+   all forty-one of which she has prayed to once by name). Truth box:
+   Ptah; Maldred dead beneath the mountain, soul with Osiris. Decided:
+   the edict reached the colony; the summit shrine (decision log). No
+   new names. Art `dm90_opener_summit_shrine` (cropped
+   at 0%, the top edge, to keep the chiseled panel) and `dm91_spot_key`
+   rendered and placed 2026-11-10; it fits two pages.
+   Then V.5. Next free art number is dm92. Renders may land in `images/` (PNG or JPEG, sometimes with a
    doubled dot) or in `C:\Users\RyanD\Downloads`. Next free art number is dm86. Renders now usually arrive as PNG (sometimes with a
    doubled dot, `name..png`): convert to a quality-95 JPEG of the right
    name in `images/`, delete the PNG, then run `prepare_images.py`.

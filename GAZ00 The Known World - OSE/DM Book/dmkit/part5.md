@@ -274,3 +274,91 @@ Canon says only that in 1000 AC the Binding is weakening, as cult rites fray it 
 - A sailing master offers to sell the party a chart of the southern stars, with certain stars inked out.
 </div>
 </div>
+
+## The God with No Name
+
+<!-- opener: dm90_opener_summit_shrine.jpg 0% -->
+<!-- spot: the-dream-of-the-key dm91_spot_key.jpg -->
+
+<div class="epigraph" markdown="1">
+To you whose name we have lost, who have not lost ours.
+
+The opening of every Maldredist prayer, as my mother taught it to me.
+{: .attr }
+</div>
+
+I said in my preface that I would speak of my own faith once and not again, and I have kept that promise, nearly, for the length of a book. I am breaking it now. This is the question I began the ledger to answer, and a ledger that leaves out its own purpose is not honest either.
+
+### What we know of him
+
+We are **Maldredists**, a small faith of the poorer isles of the Compact. A prophet named **Maldred** brought our ancestors over the water, some eleven hundred years before Aurelion's first crown, and founded a town on Cinderholm; then he climbed the mountain of the isle and did not come down, promising to return. I told his story, and my mother's, in *The River Kings*. Our clerics pray to the god he taught us, and the god answers them, with real spells, as he has for two thousand years. That is the one thing about him no Maldredist doubts.
+
+What he asks is plain enough: work, charity to the poor, patience until Maldred returns. He forbids idleness and cruelty. His sign is a ship's wheel. He keeps no hell and promises no paradise; we simply commend our dead to him and trust him to keep good records. He is, in short, a god for a people who build boats and mend them, and I have never needed him to be more.
+
+But we do not know his name. Somewhere in the centuries after Maldred it was lost, and no Maldredist alive can tell you how.
+
+### The cut stone
+
+Every Maldredist means to climb Cinderholm's mountain once, to the place where Maldred was last seen. I put it off for fifty years, as one does, and went in 999. It is a hard day's climb through black rock and old ash, and the mountain is still warm underfoot in places.
+
+At the top is a little shrine, older than anything else in my islands: a doorway of fitted stone, with no door, opening onto nothing but the crater's edge. Over it is a lintel, carved in a style I did not know as a girl and know now, from Khaemthot's drawings, as Nekharan. In the middle of the lintel is a panel where something was written, and it has been cut away: not broken, not weathered, but chiseled out, carefully and completely, by someone who took a long time over it.
+
+I had seen that kind of chiseling once before, on a stone from the Nekharan desert (*The Forgetting*). I sat down on the warm rock for a long while.
+
+<div class="letter" markdown="1">
+Edrenne, Seedmoon 985
+{: .dateline }
+
+My friend of the sea: yes, we have the record of Maldred's colony; the ship-lists of that reign are very complete. Your prophet's name is in them, and the names of his ships, and the number of his settlers. The line that should name the god he served has been cut from the copy, as was done to every copy of every record in the forgetting. I am sorry. I have looked at that empty line more often than I will tell you.
+</div>
+
+So the forgetting reached even us, on our islands, six hundred years after Maldred: someone cut the name, as the edict ordered, and someone else went on praying anyway. I would like to think those were the same people.
+
+### The dream of the key
+
+In 997 a cleric of my faith on one of the poorer isles, an old woman who mends nets and heals fevers, told me she had dreamed the same dream for a month.
+
+<div class="voice" markdown="1">
+A little man, green as new bronze, wrapped tight in white like a sick man, with a close cap on his head. He held out a key. I was afraid to take it, and he was patient with me, the way he is. I woke before I did.
+
+A Maldredist cleric of the outer isles, 997 AC. She would not take money for it; she asked me to pray, which I did.
+{: .attr }
+</div>
+
+I have never seen a picture of our god. We have none.
+
+### My three guesses
+
+**A god of the sea.** He brought us over the water, and his sign is a ship's wheel. But every sea god I know of has a name, and a temple, and no reason to hide.
+
+**Maldred himself.** A prophet who promised to return, prayed to for two thousand years: I told in *Raised by Prayer* how that can make a god. But our clerics' spells came from the first year, before anyone prayed to Maldred, and he never once asked to be worshipped.
+
+**One of Nekhara's gods.** Khaemthot once sent me, at my asking, the names of every god Amaret still keeps: forty-one of them. I have prayed to each of them by name, once, in order, on forty-one nights. Nothing was different on any of them. I do not know whether that means he is none of them, or that he answered every night as he always does, and I did not know what to listen for.
+
+Khaemthot writes that he is very close to something. I have not let myself hope. I am out of practice, after thirty years.
+
+<div class="truth" markdown="1">
+**The god with no name is Ptah,** the Opener of the Ways, Nekhara's god of craft and of new roads and new lands. Maldred was his agent. In 500 BC the edict reached the colony, and its priests cut Ptah's name from every stone as ordered, but kept his teaching. Maldredist clerics count as his clerics, and their prayers are much of what keeps him alive. Maldred is dead, entombed in the Nekharan rite beneath the mountain of Cinderholm, his soul with Osiris; he will not return. Hesper never learns the name.
+</div>
+
+<div class="curtain" markdown="1">
+The Maldredists are GAZ9's Minrothists, and Maldred is its prophet Minroth. Ptah, and his look in Amaret's temples, come from *Deities & Demigods*.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** No one living, unless Khaemthot has found it; any Amareti priest who saw the cleric's dream would know the face.
+
+**Who would kill to keep it.** The Night Spider, which wants Nekhara's gods forgotten; the drowned one's cult in the same isles, which would rather the poor prayed to nothing.
+
+**Echoes.** Saltmere (the poorer isles, Cinderholm, *The Southern Coast*); Amaret (the gods it keeps, Khaemthot's letters); the fall of Nekhara (*The Forgetting*); how gods are made and die (*Raised by Prayer*, *How a God Is Made, and How One Dies*).
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- An Amareti stonemason working in Brinehold sees a Maldredist cleric's holy symbol and goes white. He asks where she learned the hand-sign she makes over it.
+- A Maldredist cleric hires the party to climb Cinderholm's mountain with her, find the door beneath the shrine that her dreams describe, and open it.
+- An ancient Nekharan builder's square, found in a Saltmere wreck, opens a door no tool can force.
+</div>
+</div>
