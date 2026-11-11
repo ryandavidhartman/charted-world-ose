@@ -758,7 +758,21 @@ belongs on the Ysari spread.
    `<!-- spot: end file -->` for a spot after a spread's last text.
    Art `dm95_spot_padlocked_ledger` and `dm96_opener_tavern` rendered
    and placed 2026-11-10, then `dm94_opener_strongbox` (cropped at 25%
-   to keep the moon in the window); Part VI is 8 pages with all its art. Next free art number is dm97. Renders may land in `images/` (PNG or JPEG, sometimes with a
+   to keep the moon in the window); Part VI is 8 pages with all its art.
+   Part VI committed (3912fa6).
+   **Part VII (2026-11-10):** drafted in `dmkit/part7.md`, built from
+   the old `dm.md` as planned (confirmed with the user: the gods-by-
+   region table stays in the DM's Book, per the 2026-10-27 decision).
+   *The Gods by Region* (full width): a short intro, the principles not
+   told in Part I (demons, alignment, naming) plus the two Unmade table
+   rules (speaking a name, warning signs), and the region table.
+   *Rules of the Known World*: unchanged but for a one-line intro (to
+   carry the drop cap); links now styled red (`style.css`). The NPC shaman
+   classes moved, as planned, to Appendix D, begun in
+   `dmkit/appendices.md`. Decided: an opener for each chapter and an
+   ink spot after the gods table. 4 pages. Art `dm97_opener_temples`,
+   `dm98_spot_wayside_shrine` and `dm99_opener_campfire` await
+   rendering. Next free art number is dm100. Next free art number is dm97. Renders may land in `images/` (PNG or JPEG, sometimes with a
    doubled dot) or in `C:\Users\RyanD\Downloads`. Next free art number is dm86. Renders now usually arrive as PNG (sometimes with a
    doubled dot, `name..png`): convert to a quality-95 JPEG of the right
    name in `images/`, delete the PNG, then run `prepare_images.py`.

@@ -202,6 +202,12 @@ No narrator. **The Secrets Register**, entries by region, each with who
 knows, how it might come out, and where it is told; then **Rumors**, a
 d100 table marked T/F/P with the spread each points to.
 
+## Part VII: Rules (4 pages, drafted 2026-11-10)
+
+*The Gods by Region* (principles not in Part I, the Unmade's table
+rules, the region table) and *Rules of the Known World* (unchanged). The
+NPC shaman classes go to Appendix D (`dmkit/appendices.md`).
+
 ## Where the old book's content goes
 
 | Current section | New home |
