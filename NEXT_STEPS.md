@@ -735,7 +735,30 @@ belongs on the Ysari spread.
    pages. Part V is finished at 10 pages, its planned length. Next free art number is dm94.
    Decided (2026-11-10): at final layout, add a nearly blank cream page
    after V.5, before Part VI, with one empty ruled line: the ledger's
-   last page, left blank for the name. Renders may land in `images/` (PNG or JPEG, sometimes with a
+   last page, left blank for the name.
+   V.5 committed (5cc7201); Part V is finished.
+   **Part VI, for the referee (2026-11-10):** drafted in
+   `dmkit/part6.md` (`python3 build_prototype.py part6.md`), no narrator.
+   Decided: the register is entries by region (at-a-glance order), each
+   secret followed by a small detail line (`p.meta` in `style.css`):
+   who knows, how it might come out, and the spread that tells it
+   (titles now; page numbers at final layout); the register was audited
+   against every truth and answers box in Parts I–V, adding the secrets
+   those spreads created (the beastmen's origin, Aelrhyn under the ice,
+   the plague, the wardens, the starved gods, the Deep One villages, the
+   Maldred slaving cult, Tiamat and Bahamut, Grokhar, the Xocani and
+   Itzaran, the Mistveil gods, Khaemthot and the mason's stone). Secrets
+   with no spread (Dún Lavv under Kestrel, the Iron Ring, the Voice of
+   the Founders, Livia, Caelanthe's fire door) point to their regional
+   DM's Books. Then a full-width d100 rumor table, each rumor marked
+   T/F/P (53/27/20) with the spread it points to. 8 pages (register
+   5, rumors 3, with art). Decided: an opener for each section and an
+   ink spot for the register (the rumor table fills its three pages
+   exactly, so its spot was dropped). `build_prototype.py` gained
+   `<!-- spot: end file -->` for a spot after a spread's last text.
+   Art `dm95_spot_padlocked_ledger` and `dm96_opener_tavern` rendered
+   and placed 2026-11-10, then `dm94_opener_strongbox` (cropped at 25%
+   to keep the moon in the window); Part VI is 8 pages with all its art. Next free art number is dm97. Renders may land in `images/` (PNG or JPEG, sometimes with a
    doubled dot) or in `C:\Users\RyanD\Downloads`. Next free art number is dm86. Renders now usually arrive as PNG (sometimes with a
    doubled dot, `name..png`): convert to a quality-95 JPEG of the right
    name in `images/`, delete the PNG, then run `prepare_images.py`.

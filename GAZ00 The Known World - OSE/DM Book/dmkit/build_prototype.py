@@ -5,7 +5,7 @@ Uses the book's own style.css, fonts and img/; the voice boxes are
 <div class="..." markdown="1"> blocks (md_in_html), attribution lines {: .attr }.
 Each ## heading starts a new spread. Art goes in comments right after the ##:
 <!-- opener: dm02_opener_ysmorath.jpg -->  under the title (add top/bottom/30% to move the crop)
-<!-- spot: a-journal-from-brinehold dm05_spot_sleeper.jpg -->  before that ### id
+<!-- spot: a-journal-from-brinehold dm05_spot_sleeper.jpg -->  before that ### id (or 'end': after the spread's last text)
 <!-- wide -->  anywhere in a spread: no columns (for a rules-text page such as a wide table)
 """
 import re, sys, markdown
@@ -27,7 +27,10 @@ for part in re.split(r'(?=<h2[^>]*>)', body)[1:]:
     pos = f' style="object-position: center {m.group(2)}"' if m and m.group(2) else ''
     opener = f'<figure class="opener"><img src="img/{m.group(1)}"{pos}></figure>' if m else ''
     for h3, img in re.findall(r'<!-- spot: (\S+) (\S+) -->', rest):
-        rest = rest.replace(f'<h3 id="{h3}">', f'<figure class="spot"><img src="img/{img}"></figure><h3 id="{h3}">', 1)
+        if h3 == 'end':  # <!-- spot: end file --> closes the spread with the spot
+            rest = re.sub(r'(\s*(<div class="ledger">.*?</div>\s*)?)$', f'<figure class="spot"><img src="img/{img}"></figure>\\1', rest, count=1, flags=re.S)
+        else:
+            rest = rest.replace(f'<h3 id="{h3}">', f'<figure class="spot"><img src="img/{img}"></figure><h3 id="{h3}">', 1)
     rest = re.sub(r'<!-- (opener|spot): .*? -->\s*', '', rest)
     # the ledger strip closes the spread below both columns (column-span trips WeasyPrint)
     ledger = re.search(r'<div class="ledger">.*?</div>\s*$', rest, flags=re.S)

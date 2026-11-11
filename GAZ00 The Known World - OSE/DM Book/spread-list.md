@@ -196,6 +196,12 @@ box except where canon has already decided.
    for Edrenne; a nearly blank page with one ruled line follows it at
    final layout, the ledger's last page left blank for the name.
 
+## Part VI: For the referee (8 pages, drafted 2026-11-10)
+
+No narrator. **The Secrets Register**, entries by region, each with who
+knows, how it might come out, and where it is told; then **Rumors**, a
+d100 table marked T/F/P with the spread each points to.
+
 ## Where the old book's content goes
 
 | Current section | New home |
