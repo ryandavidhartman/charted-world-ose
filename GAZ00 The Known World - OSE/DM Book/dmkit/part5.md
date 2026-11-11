@@ -362,3 +362,90 @@ The Maldredists are GAZ9's Minrothists, and Maldred is its prophet Minroth. Ptah
 - An ancient Nekharan builder's square, found in a Saltmere wreck, opens a door no tool can force.
 </div>
 </div>
+
+## The Letter That Never Came
+
+<!-- opener: dm92_opener_lower_archive.jpg 8% -->
+<!-- spot: the-queen-writes dm93_spot_sea_chest.jpg -->
+
+<div class="epigraph" markdown="1">
+Write it down, then. Nothing written is ever wholly lost.
+
+Khaemthot, in the letter that began this book, Bloommoon 999.
+{: .attr }
+</div>
+
+This is the last question in my ledger, and the only one I would give everything else in it to have answered.
+
+### Thirty years of post
+
+Khaemthot has written to me every month or two since 970 AC, wherever I was: to Brinehold, to Corallis, to a dozen harbors where my ships put in, once to a prison in Aurelion (a misunderstanding about customs). In thirty years there has never been a gap of more than three months. I keep his letters in a sea chest in my cabin, in order, a little over two hundred of them. You have read some in this book. The last is below.
+
+<div class="letter" markdown="1">
+Edrenne, Bloommoon 1000
+{: .dateline }
+
+My friend of the sea: I have found it. On the shelf I wrote of, among the builders' tallies of your prophet's colony, there is one stone the edict missed: a mason's mark, cut by a man who could not bring himself to leave his god's name off his own work. I have read it. I have sat with it all night.
+
+I will not write it here. You told me to write the name down first, and I will; but not in a letter that is read in this palace before it is read by you. I will find another way to send it, and a better hand to carry it. Be patient a little longer. You have been patient for thirty years; I am ashamed to ask for more.
+
+The queen does not know what I found. I am almost sure of it.
+</div>
+
+### The silence
+
+Nothing came in Seedmoon, or in Brightmoon. In Haymoon one of my captains lay in Edrenne harbor, and I had asked her to call at the temple of Thoth with a parcel of paper and ink, which he always runs short of.
+
+<div class="voice" markdown="1">
+A novice took the parcel at the door. She said the master was at his work in the lower archive, and could not be disturbed, and would write. She said it like a lesson. I asked if he was well, and she looked over her shoulder before she said yes.
+
+My captain, on her return from Edrenne, 1000 AC.
+{: .attr }
+</div>
+
+### The queen writes
+
+In Embermoon a letter came, sealed with the pharaoh's seal, in a hand I did not know: very fine, very old in its style, and perfectly steady.
+
+<div class="voice" markdown="1">
+Our scribe is well, and much occupied, and asks me to tell you so. He is so close now to what he has been seeking. I have told him he must not tire himself with letters until it is done. I hope you will forgive us both. I have so enjoyed your hand, all these years. I look forward to meeting you.
+
+Aketheti, Queen of Amaret, Embermoon 1000. I have not answered it.
+{: .attr }
+</div>
+
+I did not tell her I was coming. I had not decided it until I read that last line.
+
+### What I mean to do
+
+I wrote in *The Empires of the East* that in thirty years of letters I had never once sailed to Edrenne, and that I meant to go this year. I sail on the first fair wind of Windmoon, with a cargo of paper and ink, and this ledger, which I will leave with my factor in Brinehold in case I am delayed.
+
+I do not know which of these three things I will find: that a letter was taken, that my friend has changed, or that he is hiding somewhere with a stone in his pocket, waiting for a better hand. I know which I am praying for. I do not know, yet, the name to pray to.
+
+He told me to write that one down first. I have left the last page of this ledger blank for it.
+
+<div class="answers" markdown="1">
+Canon leaves Khaemthot's fate open. Choose one; the evidence above fits all three. Whatever you choose, the name on the mason's stone is **Ptah** (*The God with No Name*), and Hesper sails for Edrenne in Windmoon 1000; whether she arrives, and what she finds, is yours.
+
+1. **The letter was taken.** The queen read the Bloommoon letter after all, and stopped the next on her order, with Khaemthot. He is alive in the lower archive, a prisoner of his own work; the queen wants the stone, or wants it destroyed, and wants to meet the woman who has been looking for that name.
+2. **He was turned.** The queen's patience did its work. Khaemthot serves the Night Spider now, and wrote nothing more because there was nothing he could write to an old friend. The stone is in the queen's rooms beside the Sabuti page. He may still be fond of Hesper; that is the worst of it.
+3. **He is hiding.** Khaemthot fled the palace with the mason's stone the night he wrote, and is hiding in Edrenne or beyond it. The letter with the name, in "a better hand", is still at sea, or waiting in a harbor for someone to carry it. The queen's note is a lie to draw Hesper in, because the queen does not know where he is either.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** The queen, perhaps; Khaemthot, if he lives; the novice at the temple door.
+
+**Who would kill to keep it.** The Night Spider, to keep a Nekharan god's name from being spoken again; the queen, to keep her scribe.
+
+**Echoes.** Amaret (the queen, the library, *The Empires of the East*, *The Night Spider's Master*); Saltmere (Hesper, the Maldredists, *The God with No Name*); the fall of Nekhara (*The Forgetting*); the Sabuti page (*The Lost Valley*).
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- A Saltmere factor in Brinehold hires the party to carry a merchant-captain's ledger to Edrenne, in case she is delayed. She has not been heard from since she sailed.
+- An Amareti monk in a harbor far from Edrenne carries a sealed letter addressed to "my friend of the sea", and will give it only to someone who can say whom it is for.
+- A small gray stone with a mason's mark on it is offered for sale in a Callowmere market. The seller wants it gone quickly, and will not say why.
+</div>
+</div>

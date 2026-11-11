@@ -192,7 +192,9 @@ box except where canon has already decided.
 5. **The letter that never came** (2 pp). *Khaemthot's last letter,* and
    why it stopped. Closes the book. (Set up in III.5, 2026-11-07: Hesper
    has never sailed to Edrenne and says "I mean to go this year"; Part V
-   can pay that off or leave it hanging.)
+   can pay that off or leave it hanging.) Decided 2026-11-10: Hesper sails
+   for Edrenne; a nearly blank page with one ruled line follows it at
+   final layout, the ledger's last page left blank for the name.
 
 ## Where the old book's content goes
 

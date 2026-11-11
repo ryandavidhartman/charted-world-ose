@@ -715,8 +715,27 @@ belongs on the Ysari spread.
    the edict reached the colony; the summit shrine (decision log). No
    new names. Art `dm90_opener_summit_shrine` (cropped
    at 0%, the top edge, to keep the chiseled panel) and `dm91_spot_key`
-   rendered and placed 2026-11-10; it fits two pages.
-   Then V.5. Next free art number is dm92. Renders may land in `images/` (PNG or JPEG, sometimes with a
+   rendered and placed 2026-11-10; it fits two pages. Committed
+   (0ed534b).
+   V.5 *The Letter That Never Came* (2026-11-10) is drafted and closes
+   the narrated book. Epigraph echoes the preface letter ("Write it
+   down, then"). Khaemthot's last letter (Bloommoon 1000): he found the
+   name on a mason's mark the edict missed, and will send it another
+   way, not in a letter read in the palace. Silence; Hesper's captain
+   is told at the temple door he is at work in the lower archive
+   (Haymoon); the queen writes in Embermoon that he is well and much
+   occupied, and that she looks forward to meeting Hesper. Hesper sails
+   for Edrenne in Windmoon 1000 (paying off III.5), leaving the ledger
+   with her factor; she has left its last page blank for the name.
+   Answers: the letter was taken; he was turned; he is hiding and the
+   letter is still at sea. Decision log updated. No new names. Art
+   `dm92_opener_lower_archive` (cropped at 8% to keep the queen's face
+   and leave out a faint scrawl in the render's top-left corner) and
+   `dm93_spot_sea_chest` rendered and placed 2026-11-10; it fits two
+   pages. Part V is finished at 10 pages, its planned length. Next free art number is dm94.
+   Decided (2026-11-10): at final layout, add a nearly blank cream page
+   after V.5, before Part VI, with one empty ruled line: the ledger's
+   last page, left blank for the name. Renders may land in `images/` (PNG or JPEG, sometimes with a
    doubled dot) or in `C:\Users\RyanD\Downloads`. Next free art number is dm86. Renders now usually arrive as PNG (sometimes with a
    doubled dot, `name..png`): convert to a quality-95 JPEG of the right
    name in `images/`, delete the PNG, then run `prepare_images.py`.
