@@ -102,7 +102,7 @@ kit's own `CLAUDE.md`, with a `prepare_images.py` script in each kit folder):
   page early in the book, captioned "The Charted World, 1000 AC." Since
   2026-10-27 these are the project's own maps from `planning/experimental/`:
   the Player's Guide uses `New World Stylized 4x.jpg` (a 4× Real-ESRGAN upscale of `New World Stylized.jpg`) resized to 3000px wide, and the DM's
-  Book uses the labeled `New World Hex.png`, converted to a 2400px JPEG.
+  Book uses `New World Hex (Charted).png` (the labeled `New World Hex.png` with its legend title and "Broken Land" key repainted, 2026-11-13), converted to a 2400px JPEG.
   Don't recrop or reprocess them.
 - Covers and frontispieces are used unchanged in every book.
 

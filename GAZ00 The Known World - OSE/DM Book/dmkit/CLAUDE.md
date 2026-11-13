@@ -52,7 +52,8 @@ How the build works (the docstring at the top of `build.py` has the markers):
   full-page painting on the left (`dmNNN_divider_*.jpg`; until it exists, a
   dark page with the title in a band) and a title page listing the Part's
   spreads on the right. Part III's painting is the map (`img/map.jpg`, the
-  labeled hex map as a 2400px JPEG).
+  labeled hex map, `planning/experimental/New World Hex (Charted).png`,
+  as a 2400px JPEG).
 - **Page references:** italic text that exactly matches a spread title
   (any case) gets "(p. N)", except a spread naming itself and anything in a
   quoted voice, letter or epigraph. Explicit `[links](#id)` get one too.

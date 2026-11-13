@@ -851,8 +851,11 @@ belongs on the Ysari spread.
    "Known World" as internal labels. Three DM's Book spreads were
    retitled (*The Black Weaver's Master*, *The Dream of the Green
    Sands*, *The Sealed Glen*). All three PDFs rebuilt (DM's Book still
-   149 pp). Open: the DM's hex map legend still reads "THE CONTINENTAL
-   MAP M-1" and "Broken Land" (TSR's).
+   149 pp). The DM's hex map legend read "THE CONTINENTAL MAP M-1" and
+   "Broken Land" (TSR's); repainted 2026-11-13 as "THE CHARTED WORLD" and
+   "Badlands" in `planning/experimental/New World Hex (Charted).png`
+   (URW Bookman, matched to the original lettering), which now feeds
+   `img/map.jpg`; the original PNG is untouched.
    **Pick up here:** item 9 (below). Renders may land in
    `images/` or in `C:\Users\RyanD\Downloads`, usually as PNG
    (sometimes with a doubled dot, `name..png`) with a `:Zone.Identifier`
