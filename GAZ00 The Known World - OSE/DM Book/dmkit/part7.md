@@ -41,7 +41,7 @@ Which powers each people honors, for quick reference. *Gods of the Known World*,
 
 ## Rules of the Known World
 
-<!-- opener: dm99_opener_campfire.jpg -->
+<!-- opener: dm99_opener_campfire.jpg 30% -->
 
 The house rules that hold across the whole Known World. Each regional book adds its own land's rules on top of these.
 

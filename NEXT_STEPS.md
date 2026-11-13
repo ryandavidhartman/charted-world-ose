@@ -771,26 +771,20 @@ belongs on the Ysari spread.
    classes moved, as planned, to Appendix D, begun in
    `dmkit/appendices.md`. Decided: an opener for each chapter and an
    ink spot after the gods table. 4 pages. Art `dm97_opener_temples`,
-   `dm98_spot_wayside_shrine` and `dm99_opener_campfire` await
-   rendering. Next free art number is dm100.
-   **Stopped for the night 2026-11-10 (user out of image renders).**
-   Part VII is drafted but not committed. Pick up here: the user renders
-   `dm97_opener_temples`, `dm98_spot_wayside_shrine` and
-   `dm99_opener_campfire` (prompts at the end of
-   `DM Book/The_Known_World_DMs_Book_Art_Prompts.txt`); place them
-   (renders arrive in `images/` as PNG or JPEG, often with a
-   `:Zone.Identifier` file to delete; convert PNG to quality-95 JPEG,
-   run `prepare_images.py`, check each opener's crop and shift it with
-   `<!-- opener: file NN% -->` if a face or the subject is cut), check
-   that `part7.pdf` is still 4 pages, then commit Part VII. After that:
-   the appendices (`dmkit/appendices.md`, Appendix D begun: A condensed
-   timeline, B full timeline, C calendar, D NPC shaman classes), the
-   blank "page for the name" after V.5, the index (absorbing *Names to
-   know*), and folding `build_prototype.py` into `build.py` (step 4
-   below) for the final layout with page-numbered cross-references. Next free art number is dm97. Renders may land in `images/` (PNG or JPEG, sometimes with a
-   doubled dot) or in `C:\Users\RyanD\Downloads`. Next free art number is dm86. Renders now usually arrive as PNG (sometimes with a
-   doubled dot, `name..png`): convert to a quality-95 JPEG of the right
-   name in `images/`, delete the PNG, then run `prepare_images.py`.
+   `dm98_spot_wayside_shrine` and `dm99_opener_campfire` rendered and
+   placed 2026-11-12 (campfire opener shifted to 30% so every head and
+   the fire both show); still 4 pages. Next free art number is dm100.
+   **Pick up here (after Part VII is committed):** the appendices
+   (`dmkit/appendices.md`, Appendix D begun: A condensed timeline, B full
+   timeline, C calendar, D NPC shaman classes), the blank "page for the
+   name" after V.5, the index (absorbing *Names to know*), and folding
+   `build_prototype.py` into `build.py` (step 4 below) for the final
+   layout with page-numbered cross-references. Renders may land in
+   `images/` or in `C:\Users\RyanD\Downloads`, usually as PNG
+   (sometimes with a doubled dot, `name..png`) with a `:Zone.Identifier`
+   file to delete: convert to a quality-95 JPEG of the right name in
+   `images/`, delete the PNG, run `prepare_images.py`, and check each
+   opener's crop (`<!-- opener: file NN% -->`).
    Earlier, on 2026-11-01, three open questions were settled: the fate of the
    elves who stayed in Pyrrhenna stays open (II.2's seed softened to a
    whaler's unproven rumor); Khaemthot's reason for Amaret's survival
