@@ -137,3 +137,7 @@ section.spread p.meta { text-align: left; font-size: 8.8pt; line-height: 1.3; co
 section.spread p.meta strong { color: var(--red); font-weight: normal; font-variant: small-caps; letter-spacing: 0.3pt; }
 section.spread .cols > p.meta:first-of-type::first-letter { font-size: inherit; }
 section.spread a { color: var(--red); text-decoration: none; }
+/* Appendix A: the timeline in brief, as dated entries */
+.brief p { text-align: left; font-size: 9pt; line-height: 1.25; margin: 0 0 2.6pt; padding-left: 1em; text-indent: -1em; hyphens: auto; }
+.brief p .d { color: var(--red); font-weight: bold; font-variant: small-caps; margin-right: 2pt; }
+h3.tl { text-align: left; }

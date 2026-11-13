@@ -773,11 +773,22 @@ belongs on the Ysari spread.
    ink spot after the gods table. 4 pages. Art `dm97_opener_temples`,
    `dm98_spot_wayside_shrine` and `dm99_opener_campfire` rendered and
    placed 2026-11-12 (campfire opener shifted to 30% so every head and
-   the fire both show); still 4 pages. Next free art number is dm100.
-   **Pick up here (after Part VII is committed):** the appendices
-   (`dmkit/appendices.md`, Appendix D begun: A condensed timeline, B full
-   timeline, C calendar, D NPC shaman classes), the blank "page for the
-   name" after V.5, the index (absorbing *Names to know*), and folding
+   the fire both show); still 4 pages.
+   Part VII committed 2026-11-12 (79e7ec3).
+   **Appendices drafted 2026-11-12** (`dmkit/appendices.md`, 15 pp with
+   art): A, *The Timeline in Brief* (new; 2 pp, about 75 dated entries in
+   a compact red-date format, `.brief` and `h3.tl` in `style.css`; it is
+   the one copied into every regional DM's Book, so it points to "Appendix
+   B of *The Known World DM's Book*" by name); B, *The Full Timeline*
+   (moved unchanged from `dm.md`; already matches Parts I–VII); C, *The
+   Calendar*; D, *NPC Shaman Classes*. Decided: A about 2 pages; an opener
+   for each appendix. Every Part II "Elsewhere in this age" item has an
+   entry in A. Art `dm100_opener_frieze`, `dm101_opener_chroniclers`,
+   `dm102_opener_calendar`, `dm103_opener_shamans` rendered and placed
+   2026-11-12 (crops shifted: frieze 20%, chroniclers 30%, shamans 0% to
+   keep the crystal star). Next free art number is dm104.
+   **Pick up here (after the appendices are committed):** the blank
+   "page for the name" after V.5, the index (absorbing *Names to know*), and folding
    `build_prototype.py` into `build.py` (step 4 below) for the final
    layout with page-numbered cross-references. Renders may land in
    `images/` or in `C:\Users\RyanD\Downloads`, usually as PNG
