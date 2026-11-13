@@ -50,7 +50,8 @@ Shaman class, the DM's Book usability review, the rules/consistency pass,
 smoothing the god entries, the DM's Book's deferred items, the name
 changeover and the consistency check across the three GAZ00 books; 8–11,
 added 2026-10-29, are a quality pass on each GAZ00 book and a deep
-proofread; order revised 2026-10-27 and 2026-10-29).
+proofread, and 8, the DM's Book rework, was done 2026-11-12; order revised
+2026-10-27 and 2026-10-29).
 
 The gazetteer numbers and TSR titles in the first column are internal
 labels only. Every book uses the new names, which

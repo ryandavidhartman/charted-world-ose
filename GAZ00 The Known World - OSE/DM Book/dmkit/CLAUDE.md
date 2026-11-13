@@ -15,8 +15,11 @@ house style and conventions; this file covers what's specific to this book.
   `appendices.md` (A–D). Edit these, then rebuild. The book was rebuilt
   this way in NEXT_STEPS item 8 (2026-10-29 to 2026-11-12); see
   `../spread-list.md` and `../narrator-profile.md` for its plan and voices.
-- `dm.md`: the **old** book's text, kept as an archive until the index
-  absorbs its *Names to know* chapter. It no longer reaches the PDF.
+- `index.md`: the index, a glossed who's who: one line per entry (term,
+  names to look for, gloss, optional home spread). The build finds the
+  pages.
+- `dm.md`: the **old** book's text, an archive only (its *Names to know*
+  glossary now lives in the index). It no longer reaches the PDF.
 - `build.py`, `style.css`: build the whole book into
   `The_Known_World_DMs_Book.pdf`. `build_prototype.py` builds one file or a
   few into `<file>.pdf` (quicker for checking a single Part).
@@ -31,7 +34,7 @@ house style and conventions; this file covers what's specific to this book.
 
 ```
 pip install weasyprint markdown
-python3 build.py              # whole book, about a minute
+python3 build.py              # whole book with its index, about 2.5 minutes
 python3 build_prototype.py part3.md   # one Part, to part3.pdf
 ```
 
@@ -54,7 +57,16 @@ How the build works (the docstring at the top of `build.py` has the markers):
   (any case) gets "(p. N)", except a spread naming itself and anything in a
   quoted voice, letter or epigraph. Explicit `[links](#id)` get one too.
 - The contents page lists the front matter, each Part with its spreads,
-  and the appendices.
+  the appendices and the index.
+- **The index** (`index.md`) is built in two passes: every paragraph,
+  list item and table cell gets an id, the build notes which entries each
+  one mentions, lays the book out, reads off the page each starts on, and
+  lays it out again with the index filled in at the back (so no earlier
+  page moves). Ids rather than inserted anchors, because an extra inline
+  element can shift line breaks. A mention in a paragraph that crosses a
+  page break counts for the page it starts on. An entry's home spread is
+  always listed, in bold. An entry that matches no page is reported when
+  building. The whole build takes about two and a half minutes.
 
 ## Preparing new images
 

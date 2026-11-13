@@ -97,7 +97,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** no one. **Might come out:** a Hound cleric's spell fails on the one night the Dagda will not fight. **Told in:** *When a Prayer Reaches the Wrong Ear*; *The Southern Coast*.
 {: .meta }
 
-**Dún Lavv lies beneath Kestrel.** The Hound's lost city is under the duke's own capital.
+**Dún Lavv lies beneath Kestrel.** The Hound's lost city is under Baron Rowan Kestrel's town.
 
 **Who knows:** the druids' eldest. **Might come out:** a cellar collapse in Kestrel opens onto carved stone. **Told in:** the Valdren DM's Book; the city is first named in *The Song of the Hound*.
 {: .meta }

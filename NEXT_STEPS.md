@@ -295,7 +295,7 @@ entries (they agree). Fixed:
 - **Player's Guide:** the clan shaman no longer gives Shakak shamans (the
   Gods book says no one prays to him).
 
-## 8. DM's Book rework (in progress; steps 1–2 done 2026-10-29, prototype revised and length rule decided 2026-10-30; spread list drafted 2026-10-30; writing Part I)
+## 8. DM's Book rework (done 2026-11-12: written, illustrated, laid out and indexed; begun 2026-10-29)
 
 The weakest of the three books: hard to follow and, worse, boring.
 
@@ -826,8 +826,18 @@ belongs on the Ysari spread.
    book stays 145 pp with no blank filler pages left (only the intended
    pair after V.5). All art for item 8 is in. Next free art number is
    dm114.
-   **Pick up here:** the index (absorbing `dm.md`'s *Names to know*),
-   using the final page numbers. Renders may land in
+   **The index (2026-11-12):** decided, a fully glossed who's who.
+   `dmkit/index.md` holds 205 entries (people, peoples, places, powers,
+   orders, relics), each with a one-line gloss drawn from the book's own
+   text, and absorbs all 19 *Names to know* entries; `dm.md` is now an
+   archive only. `build.py` finds each entry's pages in two layout passes
+   (block ids, so line breaks never move) and bolds the home spread. The
+   index is 4 pages; the book is 149 pp. While indexing, fixed a slip in
+   Part VI: Kestrel is Baron Rowan Kestrel's town, not "the duke's own
+   capital" (that is Glasshaven).
+   **Item 8 is complete** once this is committed: every Part, the
+   appendices, the art, the final layout and the index.
+   **Pick up here:** item 9 (below). Renders may land in
    `images/` or in `C:\Users\RyanD\Downloads`, usually as PNG
    (sometimes with a doubled dot, `name..png`) with a `:Zone.Identifier`
    file to delete: convert to a quality-95 JPEG of the right name in

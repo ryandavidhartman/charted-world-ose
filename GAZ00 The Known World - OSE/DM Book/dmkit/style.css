@@ -176,3 +176,11 @@ section.mappage.divider-map { break-before: left; }
 @page plate { @top-left { content: none } @top-right { content: none } @bottom-left { content: none } }
 section.plate { page: plate; break-before: page; height: 9.3in; display: flex; align-items: center; justify-content: center; }
 section.plate img { max-width: 100%; max-height: 8.9in; display: block; margin: auto; }
+/* The index: a glossed who's who in three columns */
+section.index { break-before: left; }
+section.index .ix-intro { font-style: italic; font-size: 9pt; margin: 0 0 8pt; }
+.ix-cols { columns: 3; column-gap: 14pt; column-rule: 0.4pt solid var(--rule); }
+h3.ix-letter { font-family: "Uncial", "EBG"; color: var(--red); font-size: 12pt; margin: 6pt 0 2pt; break-after: avoid; border-bottom: none; }
+p.ix-entry { font-size: 7.6pt; line-height: 1.22; text-align: left; margin: 0 0 3pt; padding-left: 0.8em; text-indent: -0.8em; hyphens: auto; break-inside: avoid; }
+p.ix-entry .ix-term { font-weight: bold; color: var(--ink); }
+p.ix-entry .ix-pages { white-space: normal; color: #4a3d30; }
