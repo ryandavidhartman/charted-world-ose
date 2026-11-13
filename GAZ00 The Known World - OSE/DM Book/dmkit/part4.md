@@ -6,7 +6,7 @@
 <div class="epigraph" markdown="1">
 Fire in the keel, the sea beneath it, and the gods between the two.
 
-A shipwrights' toast of Corallis, heard in a Honor Island tavern, 990 AC. Three rounds, and I was not allowed to pay for the last.
+A shipwrights' toast of Corallis, heard in a Starwatch Isle tavern, 990 AC. Three rounds, and I was not allowed to pay for the last.
 {: .attr }
 </div>
 
@@ -21,12 +21,12 @@ A Vesthavn harpooner, before the harbor-reeve at Brinehold, 988 AC. His statemen
 
 ### A journal from Brinehold
 
-In 993 AC a man in Brinehold sold me a journal he said he had found. I did not ask where. It belonged to an astronomer of the Observatory on **Honor Island**, in Corallis, where scholars spend their nights on the mountain watching the sky; and somewhere around its middle, it stops being about the sky.
+In 993 AC a man in Brinehold sold me a journal he said he had found. I did not ask where. It belonged to an astronomer of the Observatory on **Starwatch Isle**, in Corallis, where scholars spend their nights on the mountain watching the sky; and somewhere around its middle, it stops being about the sky.
 
 <div class="voice" markdown="1">
 Third night of the dreams. The hull again, the same hull, but this time I saw how the beast sits in the keel: not chained, but sung into the wood. I woke with the drawing already on my desk, in my own hand. The Master took it from me before breakfast, and thanked me.
 
-The journal of an astronomer of Honor Island's Observatory. The Corallians will want it back, which is one more reason to print it.
+The journal of an astronomer of Starwatch Isle's Observatory. The Corallians will want it back, which is one more reason to print it.
 {: .attr }
 </div>
 
@@ -46,11 +46,11 @@ A merchant asks one question of any shipyard: who is paying for the ships? A fle
 
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
-**Who knows.** Honor Island's Master knows the designs come from dreams, but not whose. No one living knows that the Ysari survive.
+**Who knows.** Starwatch Isle's Master knows the designs come from dreams, but not whose. No one living knows that the Ysari survive.
 
-**Who would kill to keep it.** Honor Island's masters, for the secret of their ships; Corallis, for its navy.
+**Who would kill to keep it.** Starwatch Isle's masters, for the secret of their ships; Corallis, for its navy.
 
-**Echoes.** Corallis (the dragon ships, the Observatory); the Northern Reaches (the lamps under the ice); Aurelion (its losses to the fire-ships).
+**Echoes.** Corallis (the dragon ships, the Observatory); the Fjordlands (the lamps under the ice); Aurelion (its losses to the fire-ships).
 
 </div>
 <div class="lcol" markdown="1">
@@ -121,7 +121,7 @@ The hungry sword nods to Elric's Stormbringer, but it is not a copy: it does not
 
 **Who would kill to keep it.** Its bearer, whoever that is now. Any Morathine house, to bring it home. Caelanthe, to see it destroyed.
 
-**Echoes.** Veyrecourt (the Morathine, the prince's fake); Saltmere (Brinehold quay); the Northern Reaches (the first fake); Caelanthe (the second).
+**Echoes.** Veyrecourt (the Morathine, the prince's fake); Saltmere (Brinehold quay); the Fjordlands (the first fake); Caelanthe (the second).
 
 </div>
 <div class="lcol" markdown="1">
@@ -182,7 +182,7 @@ I did not sell. I had seen what the first two fragments made. The page is in my 
 
 **Who would kill to keep it.** A prince who has found a fragment that works. Any vampire old enough to suspect what it is.
 
-**Echoes.** Valdren (its vampire-haunted woods); Saltmere (the Maldred trading houses); Sylvaine (Vellodrin's scar); Veyrecourt (the princes' collections, the Morathine); Qasirah (another ruler's road to forever, *The Dream of the Desert Garden*).
+**Echoes.** Valdren (its vampire-haunted woods); Saltmere (the Maldred trading houses); Sylvaine (Vellodrin's scar); Veyrecourt (the princes' collections, the Morathine); Qasirah (another ruler's road to forever, *The Dream of the Green Sands*).
 
 </div>
 <div class="lcol" markdown="1">
@@ -232,7 +232,7 @@ Osric Pell's clerk, Callowmere, 991 AC. I paid him a month's wages, which was wh
 On the morning of the tenth, the watch found what was left of him in the street outside his house. No one had heard a thing. The watch blamed dogs. His heirs searched the house from cellar to roof, and the book was not in it.
 
 <div class="truth" markdown="1">
-**The book was a true translation.** It was one of the few copies of the Necronomicon to survive the burnings, and it vanished the night Osric Pell died. Where it is now is the referee's to decide. Its contents and what reading it does are in *Gods of the Known World*.
+**The book was a true translation.** It was one of the few copies of the Necronomicon to survive the burnings, and it vanished the night Osric Pell died. Where it is now is the referee's to decide. Its contents and what reading it does are in *Gods of the Charted World*.
 </div>
 
 <div class="curtain" markdown="1">
@@ -257,7 +257,7 @@ The Necronomicon and Alhazred come from H. P. Lovecraft, by way of the Cthulhu M
 </div>
 </div>
 
-## The Lost Valley
+## The Sealed Glen
 
 <!-- opener: dm76_opener_valley.jpg -->
 <!-- spot: the-ridge dm77_spot_jackal_post.jpg -->
@@ -284,7 +284,7 @@ My friend of the sea: the queen has asked me a question I cannot answer, and so 
 
 ### The way up
 
-The **Sabuti** went home to their valley two thousand years ago, when the gnolls came, and they shut the way behind them; *The Song of the Hound* tells it. The valley lies somewhere in the Black Peak Mountains, a week's walk north of Glasshaven, and no map I have bought shows it. The hill folk know roughly where it is, the way you know where a hornets' nest is: well enough to keep away.
+The **Sabuti** went home to their valley two thousand years ago, when the gnolls came, and they shut the way behind them; *The Song of the Hound* tells it. The valley lies somewhere in the Corrach Mountains, a week's walk north of Glasshaven, and no map I have bought shows it. The hill folk know roughly where it is, the way you know where a hornets' nest is: well enough to keep away.
 
 Ronan took me up in Seedmoon, when the passes open. He was a cheerful man in the lowlands and a silent one above the tree line. On the sixth day we passed a post of black bronze, taller than a man, with a jackal's head on top of it, turned to watch the road. It had not rusted at all. He walked past it without looking up, and so did I.
 
@@ -323,7 +323,7 @@ My friend of the sea: the queen opened your parcel before I did, and read it bef
 I wrote back that I had no more boots to spare. It was meant as a joke. I do not think it was taken as one.
 
 <div class="truth" markdown="1">
-**The Sabuti wrote down the forgetting.** They were never Nekharans, so the forgetting of 500 BC did not take their memory, and their priests recorded Nekhara's fall as it happened. Their temple-city keeps the only eyewitness account of it, and of the faceless pharaoh. Hesper's tablet was a page of that record, and the queen now has it. Who the pharaoh was is the question of *The Night Spider's master*.
+**The Sabuti wrote down the forgetting.** They were never Nekharans, so the forgetting of 500 BC did not take their memory, and their priests recorded Nekhara's fall as it happened. Their temple-city keeps the only eyewitness account of it, and of the faceless pharaoh. Hesper's tablet was a page of that record, and the queen now has it. Who the pharaoh was is the question of *The Black Weaver's master*.
 </div>
 
 <div class="curtain" markdown="1">
@@ -334,7 +334,7 @@ The Sabuti are the Hutaakans of GAZ1, *The Grand Duchy of Karameikos*, and their
 <div class="lcol" markdown="1">
 **Who knows.** The Sabuti priests know what their record holds. The queen of Amaret has one page of it. Everyone else knows only that the valley is there.
 
-**Who would kill to keep it.** The Sabuti, to keep their valley shut; the Night Spider, to have the record, or to end it.
+**Who would kill to keep it.** The Sabuti, to keep their valley shut; the Black Weaver, to have the record, or to end it.
 
 **Echoes.** Valdren (the Tuath, *The Song of the Hound*); Amaret (the queen, the library); the fall of Nekhara (*The Forgetting*).
 
@@ -401,7 +401,7 @@ I told her, when she had finished, that I was sorry for her village, and that th
 I have not been home since.
 
 <div class="truth" markdown="1">
-**Some fishing villages trade with the Deep Ones.** From Corallis to the poorer isles of Saltmere, a few villages give brides to the fish-folk of the drowned one in return for gold and good catches. Their children look human until about the age of twenty-one; then they begin to change, and at last go down to the sea. These villages, quiet and prosperous, are the heart of the drowned one's cult. The Deep Ones are in *Gods of the Known World*.
+**Some fishing villages trade with the Deep Ones.** From Corallis to the poorer isles of Saltmere, a few villages give brides to the fish-folk of the drowned one in return for gold and good catches. Their children look human until about the age of twenty-one; then they begin to change, and at last go down to the sea. These villages, quiet and prosperous, are the heart of the drowned one's cult. The Deep Ones are in *Gods of the Charted World*.
 </div>
 
 <div class="curtain" markdown="1">
@@ -468,7 +468,7 @@ The next morning the wind rose again, and the caravan ran from it, and when it d
 Tariq spent the rest of his life looking for it. Every spring he went into the deep desert with two camels and came out in the autumn with nothing, and every winter he drew a map of where it had been. He drew thirty of them before he died in 985. No two put the city in the same place. His son sold me all thirty for the price of one good camel, and they hang in my counting-house now, side by side, and I have spent more evenings than I will admit trying to make them agree.
 
 <div class="truth" markdown="1">
-**The city was real, and so was the sleeper.** The Great Race were the masters of the world in the godless age, before the gods were born. When their civilization fell, some of them froze themselves in time, and their buried cities lie beneath Qasirah's deep desert, where the moving sands hide and uncover them. A mortal who frees one may be rewarded with knowledge no living sage has. Whether they have any bond with the Unmade is unknown. They are in *Gods of the Known World*.
+**The city was real, and so was the sleeper.** The Great Race were the masters of the world in the godless age, before the gods were born. When their civilization fell, some of them froze themselves in time, and their buried cities lie beneath Qasirah's deep desert, where the moving sands hide and uncover them. A mortal who frees one may be rewarded with knowledge no living sage has. Whether they have any bond with the Unmade is unknown. They are in *Gods of the Charted World*.
 </div>
 
 <div class="curtain" markdown="1">
@@ -481,7 +481,7 @@ The Great Race come from H. P. Lovecraft's *The Shadow out of Time*, by way of *
 
 **Who would kill to keep it.** No one yet. Anyone who learns what a sleeper might teach.
 
-**Echoes.** Qasirah (the deep desert, the Sahruni, *The Dream of the Desert Garden*); Nekhara's ruins in the same sand (*The River Kings*); the godless age (*The Pale Lords*).
+**Echoes.** Qasirah (the deep desert, the Sahruni, *The Dream of the Green Sands*); Nekhara's ruins in the same sand (*The River Kings*); the godless age (*The Pale Lords*).
 
 </div>
 <div class="lcol" markdown="1">
@@ -489,7 +489,7 @@ The Great Race come from H. P. Lovecraft's *The Shadow out of Time*, by way of *
 
 - A caravan comes out of the deep desert a day early and one camel short. Its guide has not stopped drawing a city since.
 - Tariq's son is selling copies of the maps again. His new buyer pays twice what Hesper did and asks for the originals.
-- The Preceptors' new teacher has asked their college for every map of the deep desert in its library.
+- The Ulema's new teacher has asked their college for every map of the deep desert in its library.
 </div>
 </div>
 
@@ -546,7 +546,7 @@ The Xocani are GAZ14's Azcans. The pampered year comes from the Aztec festival o
 
 **Who would kill to keep it.** The priesthood and its undying high priest.
 
-**Echoes.** Tavoruk (*The King Who Became a God*); the Mistveil Isles (*Beyond the Map's Edge*); the Shattered Reach (the obsidian Blue Knife).
+**Echoes.** Tavoruk (*The King Who Became a God*); the Mistveil Isles (*Beyond the Map's Edge*); the Shattered Reach (the Obsidian Fang).
 
 </div>
 <div class="lcol" markdown="1">

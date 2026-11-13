@@ -412,3 +412,152 @@ begin on the 1st of months 3, 6, 9 and 12.
 | Nytdain | Nightsday |
 | Loshdain | Starsday |
 | Soladain | Sunsday |
+
+## G. Approved 2026-11-12: TSR leftovers found by audit
+
+Found by checking every capitalized name in the three GAZ00 books against
+the text of the original Gazetteers and *Dawn of the Emperors* (GAZ7 and
+GAZ10 are image-only scans, so their names were checked by hand). The user
+decided 2026-11-12: rename every **distinctive** TSR name, including the
+descriptive ones Section D had kept, in all three books and the planning
+docs (approved and applied 2026-11-13); plain phrases any setting would use (Senate, Grand Council, Golden
+Age, Dark Years, Great Khan, War of Succession, Tree of Life, Sheriffs,
+Plane of Fire) stay. Real-world and D&DG names stay (Ctesiphon,
+Quauhnahuac, End of the Fifth Sun, Averoigne, Labelas Enoreth). *Behind the
+curtain* notes and "Replaces X" notes keep the TSR names they cite.
+
+**The setting: the Known World → the Charted World** (decided 2026-11-12;
+the 2026-10-27 decision Mystara → the Known World is superseded, since
+"the Known World" is itself TSR's term). Every book title, cover, running
+head and caption changes: *Gods of the Charted World*, *A Ledger of the
+Charted World*. Folder names, file names and the Drive folder keep "Known
+World" for now; they are internal labels, like the GAZ numbers. Section D's
+"kept as-is" list is superseded wherever this section renames a name.
+
+### Regions
+| Original | Proposed |
+|---|---|
+| the Northern Reaches | the Fjordlands |
+| Sea of Dawn | the Sunrise Sea |
+
+### Valdren (GAZ1)
+| Original | Proposed |
+|---|---|
+| Black Eagle Barony (Black Eagle) | the Iron Crow Barony (Iron Crow) |
+| Fort Doom | Gallowkeep |
+| Black Peak Mountains | the Corrach Mountains |
+| the Lost Valley | the Sealed Glen |
+| Highforge (gnome town) | Brasshollow |
+| the Iron Ring | the Gilded Chain |
+| the Order of the Griffon | the Order of the Grey Lantern |
+| Dún Lavv (from GAZ1's Lavv) | Dún Laoch ("fort of the hero") |
+| Olliver (PG name table) | Theron |
+
+### Corallis (GAZ4)
+| Original | Proposed |
+|---|---|
+| Honor Island | Starwatch Isle |
+| Academy of Naval Science | the Admiralty College |
+
+### Qasirah (GAZ2)
+| Original | Proposed |
+|---|---|
+| the Preceptors; Council of (the) Preceptors | the Ulema; Council of the Ulema |
+| the Kin | the Nasab ("lineage") |
+| Eternal University | the House of Wisdom |
+| Dream of the Desert Garden | the Dream of the Green Sands |
+| Path of the Dynast | the Undying Road |
+| Master of the Desert Nomads | the Veiled Master |
+| Suleiman (Al-Sahir's given name) | Idris |
+
+### Veyrecourt (GAZ3)
+| Original | Proposed |
+|---|---|
+| Great School of Magic | the Arcanum of Veyre |
+| Years of Infamy | the Years of Shame |
+| Forty Years War | the Long Occupation |
+| Ten Thousand Fists (of Khan) | the Hidden Hand (of the Khan) |
+| Followers of the Air / of the Fire | the Windborn / the Flamebound |
+| the Shepherds (keepers of the Halls of the Founders) | the Keepers |
+
+### The Five Hollows (GAZ8)
+| Original | Proposed |
+|---|---|
+| Hindon | Brackenford |
+| Elderhall | the Moothall |
+| Blackflame (Battle of Blackflame) | Shadowfire (Battle of Shadowfire) |
+| Fools' Ford | Muddlesford |
+| the Gentle Folk | the Quiet Folk |
+| Clanstrife | the Kinbreaking |
+| Orcstrife | the Tusk Feud |
+| Time of Torment | the Long Yoke |
+| Quickhand (PG leftover of Malf Quickhand) | Quickfinger (Section E) |
+
+### Saltmere (GAZ9)
+| Original | Proposed |
+|---|---|
+| Silver Purge | the Harrowing of Greyholm |
+| Isolation Act | the Closed Harbor Edict |
+| Open Isle | Bramble Isle |
+| Fortress Island | Anvil Isle |
+| Seahome (water elves' port) | Tidehaven |
+| Verdon (forest elves' port) | Greenquay |
+| Cove Haven | Wrecker's Cove |
+| North Isle | Northholm |
+| Stronghold (dwarves' port) | Hammerhold |
+| the Great Uniter / the Second Uniter | the Great Founder / the Second Founder |
+| Ocean Path (Gods-book leftover) | Merellis (Section E) |
+| Rigging Combat (skill) | Shipboard Fighting |
+
+### Callowmere (GAZ11)
+| Original | Proposed |
+|---|---|
+| Ansel (first king) | Aldric |
+| Eastwind Kings | the Dawnmere Kings |
+| Aden I | Rowland I |
+| Santhral II (last Callow King) | Aldous II |
+| the Great Merger | the Great Charter |
+| the Elfwar | the Greenwood War |
+
+### Torghul (GAZ12)
+| Original | Proposed |
+|---|---|
+| Golden Court | the Sky Court |
+| Land of Black Sand | the Glass Steppe |
+| the Keshak | the Kheshig (the real Mongol guard) |
+| Overland Trade Route | the Steppe Road |
+| Baka (first khan) | Bayan |
+| Chibai Khan | Arslan Khan |
+| Muhuli Khan | Toghan Khan |
+
+### Shadow elves (GAZ13) and the ancients
+| Original | Proposed |
+|---|---|
+| Tarasfir (first king) | Ivrandor |
+| City of the Stars | Starhollow |
+| the Lands Below | the Deeps |
+| Borean Valley | the Frostmere Valley |
+| Blue Knife (Quest for a Blue Knife) | the Obsidian Fang (Quest for the Obsidian Fang) |
+| Returnists (GAZ5) | the Homeward |
+| Treewalking (skill) | Tree-running |
+
+### Tavoruk (GAZ14)
+| Original | Proposed |
+|---|---|
+| Tiger Clan; Kesh Tigerstripes | Jaguar Clan; Kesh Jaguarclaw |
+| Horse Clan | Stallion Clan |
+| Turtle Clan; Yaelu Turtlerider | Tortoise Clan; Yaelu Shellbearer |
+| Bear Clan | Cave Bear Clan |
+| Elk Clan (PG clan list) | Antelope Clan |
+| Running Elk (Mahmatti's epithet, PG name table) | Far Walker |
+| Red Orcs | the Painted Orcs |
+
+### Aurelion, Caelanthe and Amaret (Dawn of the Emperors)
+| Original | Proposed |
+|---|---|
+| Thrainkell Torson (Galerius's birth name) | Hallvard Thorsson |
+| Storm Soldiers | the Thunder Guard |
+| Order of the White Drake | the Order of the Silver Wyvern |
+| the Hinterlands | the Southern Wilds |
+| the Night Spider (Amaret's hidden cult) | the Black Weaver |
+| Aketheti (queen of Amaret) | Tiyanet |

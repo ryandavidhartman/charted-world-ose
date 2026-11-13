@@ -1,31 +1,31 @@
-## The Known World at a Glance
+## The Charted World at a Glance
 
 <!-- wide -->
 
-The nations of the Known World in 1000 AC, for quick reference. The spreads that follow give each of them half a page in Hesper's hand; the regional books give each a book of its own. The full map follows this page.
+The nations of the Charted World in 1000 AC, for quick reference. The spreads that follow give each of them half a page in Hesper's hand; the regional books give each a book of its own. The full map follows this page.
 
 | Nation | Government in 1000 AC | Faith | In brief |
 | --- | --- | --- | --- |
-| **March of Valdren** | Duke Aurek Valdren III | The Old Faith of the Tuath (the Celtic gods); the Aurelians' Greek gods and the Mysteries of Hades | A Celtic land being remade by the empire, its two peoples uneasy; vampire-haunted woods and the Black Eagle Barony. |
+| **March of Valdren** | Duke Aurek Valdren III | The Old Faith of the Tuath (the Celtic gods); the Aurelians' Greek gods and the Mysteries of Hades | A Celtic land being remade by the empire, its two peoples uneasy; vampire-haunted woods and the Iron Crow Barony. |
 | **The Five Hollows** | Council of the five Sheriffs | Yondalla | The halfling homeland, won back from orcs and dwarves in three Risings. |
-| **Kingdom of Corallis** | Fire-King and Fire-Queen, chosen yearly by the Trial of the Fire Mountain, with the Tribunal | The akua of the isles; settlers' imported gods | A free island realm of convicts' heirs and privateers; Honor Island's dragon ships. |
+| **Kingdom of Corallis** | Fire-King and Fire-Queen, chosen yearly by the Trial of the Fire Mountain, with the Tribunal | The akua of the isles; settlers' imported gods | A free island realm of convicts' heirs and privateers; Starwatch Isle's dragon ships. |
 | **Saltmere Compact** | Ruling guild master Oren Ventrel | The Greek gods (Poseidon and Hermes); the elven and dwarven beliefs; Maldredism | An island trading federation of guilds, merchant-princes and secret privateers. |
 | **Republic of Callowmere** | Merchants' Council; Chancellor Benedict Marrow | The Nehwon gods, and a marketplace of every faith | A merchant republic of every creed, where dark cults hide most easily. |
 | **Elves of Sylvaine** | King Iriel | The elven gods, Rillifane and Corellon above all | The elven forest kingdom of the Tree of Life, with a guilty kinship to the Ysari. |
 | **The Clans of Tavoruk** | Clan chiefs on the Tavoruk Plateau | The gods of the clans; Tavoruk; Quetzalcoatl's old laws | The Children of Tavoruk, descendants of the southern Xocani and Tolmani. |
-| **Emirates of Qasirah** | Sultan Nasir al-Hakim, of the Preceptors faction, over the emirates | The gods of the Oasis Cities, challenged by the Path of the Lamp | Desert realm of Al-Sahir's emirates and the Dream of the Desert Garden; Nekhara's forgotten heirs. |
+| **Emirates of Qasirah** | Sultan Nasir al-Hakim, of the Ulema faction, over the emirates | The gods of the Oasis Cities, challenged by the Path of the Lamp | Desert realm of Al-Sahir's emirates and the Dream of the Green Sands; Nekhara's forgotten heirs. |
 | **The Shattered Reach** | King Durgash and his Legion | The humanoid gods, Gruumsh above all | A canyon maze carved when Shub-Niggurath's seal cracked, crowded with humanoid tribes; Ulzhai-Khan's lich lurks here. |
 | **The Shadow Elves** | King Ilthenor | Aelvorn, the Light Below, their own god | Elves of the deep caverns beneath the Shattered Reach, survivors of Lolth's betrayal. |
 | **Principalities of Veyrecourt** | Council of wizard-princes | Clerics outlawed; pacts with the Lords of Law and Chaos; the Halls of the Founders | A decadent magocracy walking Ys-Morath's road; home of the Morathine. |
 | **Torghul Khanate** | Orghai Khan, Khan of Khans | Tengri, the Eternal Blue Sky, and the spirits | Horse clans newly united, turning their aggression outward. |
 | **Dwarves of Deepcairn** | King Thorvast XV | Moradin and the dwarven gods | The dwarven kingdom, 1492 years since Stonegate Pass. |
-| **The Northern Reaches** | King Sigurd Ragnvaldsson of Vesthavn; King Ulfar Ironbrow of Austrheim; the Sundvik jarls' Hjartar League | The Norse gods | Vesthavn trades, Austrheim raids, Sundvik feuds. Their Ragnarok remembers the War of the Gods. |
+| **The Fjordlands** | King Sigurd Ragnvaldsson of Vesthavn; King Ulfar Ironbrow of Austrheim; the Sundvik jarls' Hjartar League | The Norse gods | Vesthavn trades, Austrheim raids, Sundvik feuds. Their Ragnarok remembers the War of the Gods. |
 | **The Skaldmark Freeholds** | Free farmers' holds, with no king | The Norse gods | The Northmen's kin to the north; they held off Tolugai Khan's Torghul horde (919–926 AC). |
 | **Empire of Aurelion** | Emperor Galerius I, with the Senate | The Greek gods, carried from Thessara | The old empire to the east, celebrating its millennium. |
 | **Empire of Caelanthe** | Empress Seraphine the Wise, with the Grand Council | The Lords of Law and the elemental lords | A native sorcerous empire of Law, Ys-Morath's opposite and Aurelion's rival. |
 | **Amaret** | Pharaoh Nebkharu XXIII, under Caelanthine rule | Nekhara's Egyptian gods, kept alive by Amaret's memory | The one Nekharan colony spared, now a Caelanthine subject kingdom on the Isle of Daybreak; keeper of a faith the world forgot. |
 | **Kesaria** | — | Gods of the south-west (Indian-based) | A minor neighbor beyond Callowmere. |
-| **Kharesh** | Theocracy | — | Home, in time, of the Master of the Desert Nomads, Nyarlathotep's high priest. |
+| **Kharesh** | Theocracy | — | Home, in time, of the Veiled Master, Nyarlathotep's high priest. |
 | **The Mistveil Isles** | — | The southern gods | Islands a thousand miles out to sea, known to the mainland mostly through myth. |
 
 **Beyond the map.** The ruins of Ys-Morath lie under the northern ice. The southern jungles hold what remains of the Xocani empire. Far beneath the Sea of Ashmaw, Cthulhu dreams.
@@ -48,7 +48,7 @@ Valdren is an old land with a new duke, and you can see the join from the harbor
 
 There are two peoples in Valdren, and they do not marry much. The Aurelians run the towns and the courts. The Tuath, who were here first, farm the valleys, keep the groves, and wait. Some wait for the Aurelians to leave. Some, the **Cult of the Hound**, believe their old champion has come back in the duke himself, which the duke finds very useful and I find very funny.
 
-Do not travel the woods at night. I am told the vampires are worst in the east; I have not checked. And give the **Black Eagle Barony** a wide berth. Its baron is the only man I have ever refused to sell to, and I am not a fussy woman.
+Do not travel the woods at night. I am told the vampires are worst in the east; I have not checked. And give the **Iron Crow Barony** a wide berth. Its baron is the only man I have ever refused to sell to, and I am not a fussy woman.
 
 <div class="truth" markdown="1">
 **The Cult of the Hound's spells are real.** They do not come from Cú Chulainn, who has not returned in the duke. They come from the Dagda, in his warlike aspect.
@@ -58,7 +58,7 @@ Do not travel the woods at night. I am told the vampires are worst in the east; 
 
 The halflings took their homeland back three times, from orcs and from dwarves, and they intend to keep it. Five sheriffs rule it, and the rest of the halflings rule the sheriffs. They brew the best ale on the coast and sail the ugliest ships, round little hulls that human sailors call wallowing turtles, until they meet one in a storm.
 
-In 989 the Black Eagle's baron sent an army into the Hollows after Tuath refugees. The halflings wiped it out at a place now called Fools' Ford, and sent the dead back to his fortress in crates, stenciled *fresh meat for the Baron*. He sent two more. Then he stopped. I bought the stencil from a sheriff's clerk for three silver pieces, and it hangs in my counting-house still.
+In 989 the Iron Crow's baron sent an army into the Hollows after Tuath refugees. The halflings wiped it out at a place now called Muddlesford, and sent the dead back to his fortress in crates, stenciled *fresh meat for the Baron*. He sent two more. Then he stopped. I bought the stencil from a sheriff's clerk for three silver pieces, and it hangs in my counting-house still.
 
 The Hollows are restless this year. The sheriffs will not say why, which in my experience means they do not know yet.
 
@@ -68,7 +68,7 @@ I will try to be fair to Corallis, and you may judge how well I manage.
 
 It was an Aurelian prison, and the prisoners took it, and they have been taking things ever since; its privateers have robbed me twice, once at sea and once in its harbor dues. It chooses a **Fire-King and Fire-Queen** every year by a sacred ordeal on the slopes of its fire-goddess's volcano. Since 935 any outsider who swears to the kingdom may try, and some do, and a few come down.
 
-Its wizards on Honor Island have built ships that look like the dragon ships of the old Pale Lords and breathe fire like them, and I will admit that I have never seen anything so beautiful afloat. Its kahuna keep fires burning on the headlands at night, against something out at sea. I asked one what. She told me nothing, and charged me nothing for it, which is the most honest dealing I have ever had in Corallis.
+Its wizards on Starwatch Isle have built ships that look like the dragon ships of the old Pale Lords and breathe fire like them, and I will admit that I have never seen anything so beautiful afloat. Its kahuna keep fires burning on the headlands at night, against something out at sea. I asked one what. She told me nothing, and charged me nothing for it, which is the most honest dealing I have ever had in Corallis.
 
 ### Saltmere
 
@@ -87,7 +87,7 @@ And for ninety years, from 360 AC, the Maldred trading houses carried slaves: fo
 **Seeds.**
 
 - **Valdren.** A Tuath woman of the Cult of the Hound asks the party to carry the duke a gift: a spear, very old, that she says is his by right.
-- **The Five Hollows.** A sheriff hires the party to find out why the Black Eagle's scouts have been seen at Fools' Ford again, counting graves.
+- **The Five Hollows.** A sheriff hires the party to find out why the Iron Crow's scouts have been seen at Muddlesford again, counting graves.
 
 </div>
 <div class="lcol" markdown="1">
@@ -138,12 +138,12 @@ I have traded at the foot of the cliffs, for horses, hides and turquoise, and on
 
 ### Qasirah
 
-I have told the Emirates' story in *The Dream of the Desert Garden*. Here is what a trader sees now.
+I have told the Emirates' story in *The Dream of the Green Sands*. Here is what a trader sees now.
 
-The sultan rules with the Preceptors, its council of the wise, and their courts are the strictest anywhere I trade. I approve. A contract made in Al-Qasir is kept, and a cheat is caught, and in recent years the judges have grown stricter still, under a new teacher at their college whom everyone praises. Meanwhile the temples charge for water at the springs, and in the markets the lampkeepers of the Path of the Lamp preach that water should be free, which is a very attractive doctrine to anyone who is not selling water.
+The sultan rules with the Ulema, its council of the wise, and their courts are the strictest anywhere I trade. I approve. A contract made in Al-Qasir is kept, and a cheat is caught, and in recent years the judges have grown stricter still, under a new teacher at their college whom everyone praises. Meanwhile the temples charge for water at the springs, and in the markets the lampkeepers of the Path of the Lamp preach that water should be free, which is a very attractive doctrine to anyone who is not selling water.
 
 <div class="truth" markdown="1">
-**The new teacher is Nyarlathotep.** Behind a kind face, it is turning the Preceptors' judges toward merciless zeal, one pupil at a time (see *When a prayer reaches the wrong ear*). No one in Qasirah suspects it.
+**The new teacher is Nyarlathotep.** Behind a kind face, it is turning the Ulema's judges toward merciless zeal, one pupil at a time (see *When a prayer reaches the wrong ear*). No one in Qasirah suspects it.
 </div>
 
 <div class="ledger" markdown="1">
@@ -200,10 +200,10 @@ The Morathine, the fire-keepers, still hold one principality and still think the
 
 In 990 I rode east to buy horses on the steppe, and came home with nine, a saddle I still cannot sit in, and a healthy respect for the Torghul. For a thousand years their clans fought one another as hard as they fought anyone else. Then a khan named **Orghai** made them one, in twelve years, by being better at it than anyone. In 996 they proclaimed him Khan of Khans.
 
-He welcomes foreigners at his Golden Court now, and asks a great many questions about their neighbors' walls. The Torghul pray to the Eternal Blue Sky and to the spirits, and they hate Veyrecourt for hanging their shamans. Veyrecourt has an underground, the **Ten Thousand Fists**, who smuggle clerics and shamans across its borders to break the wizards' rule; I have carried one of their passengers myself, in a barrel of salt fish, and asked no questions.
+He welcomes foreigners at his Sky Court now, and asks a great many questions about their neighbors' walls. The Torghul pray to the Eternal Blue Sky and to the spirits, and they hate Veyrecourt for hanging their shamans. Veyrecourt has an underground, the **Hidden Hand**, who smuggle clerics and shamans across its borders to break the wizards' rule; I have carried one of their passengers myself, in a barrel of salt fish, and asked no questions.
 
 <div class="truth" markdown="1">
-**The Ten Thousand Fists are Torghul's.** The underground is sponsored by the Khanate, which wants Veyrecourt's wizards broken. Only the Fists' inner circle knows.
+**The Hidden Hand are Torghul's.** The underground is sponsored by the Khanate, which wants Veyrecourt's wizards broken. Only the Fists' inner circle knows.
 </div>
 
 <div class="ledger" markdown="1">
@@ -217,7 +217,7 @@ He welcomes foreigners at his Golden Court now, and asks a great many questions 
 <div class="lcol" markdown="1">
 <p>&nbsp;</p>
 
-- **Veyrecourt.** A Shepherd of the Halls receives a vision that no prince paid for. It names the party.
+- **Veyrecourt.** A Keeper of the Halls receives a vision that no prince paid for. It names the party.
 - **The Torghul Khanate.** A Fists smuggler hires the party to get a priest across the Veyrecourt border. The priest is a Torghul shaman, and he is carrying a map of the passes.
 </div>
 </div>
@@ -238,13 +238,13 @@ A Vesthavn harbor-master, welcoming my first ship, 981 AC. He said it to every c
 
 The dwarves of Deepcairn count their years from a battle: Stonegate Pass, where they broke a great horde fourteen hundred and ninety-two years ago, and have kept their mountains ever since. Their king is **Thorvast XV**, and every king before him is carved in the hall where he sits, and there is room on the wall for a great many more.
 
-I have done business with dwarves all my life, and they are the best bargainers I know: hard, fair, and exact to the last copper. A dwarf's word is worth more than most kings' seals. They make the finest steel in the world and charge for it accordingly, and they have not forgiven Veyrecourt for the Years of Infamy, and will not sell it so much as a nail. One of their halls keeps a lamp burning at the roots of the mountain for a guest no one wants; I sold it oil for years, and never asked who the guest was (see *The watch no one remembers*).
+I have done business with dwarves all my life, and they are the best bargainers I know: hard, fair, and exact to the last copper. A dwarf's word is worth more than most kings' seals. They make the finest steel in the world and charge for it accordingly, and they have not forgiven Veyrecourt for the Years of Shame, and will not sell it so much as a nail. One of their halls keeps a lamp burning at the roots of the mountain for a guest no one wants; I sold it oil for years, and never asked who the guest was (see *The watch no one remembers*).
 
 <div class="truth" markdown="1">
 **Not every dwarf keeps faith.** A hidden cult of Abbathor, the dwarves' god of greed, survives among Deepcairn's own people, its clerics keeping their faith secret. It is a ready source of villains.
 </div>
 
-### The Northern Reaches
+### The Fjordlands
 
 Three kingdoms share the cold coasts, and they could not be more different if they tried. **Vesthavn** trades: it is modern, orderly, and keeps an enchanted crown, the Sonora, in its treasury, which it shows to visitors and never lets them touch. **Austrheim** raids, as its grandfathers did, and is Aurelion's ally, which keeps it in silver and the empire's enemies awake. **Sundvik** feuds: its jarls made a league fifty years ago and have been fighting over who leads it ever since.
 
@@ -272,13 +272,13 @@ A freeholder of the Skaldmark, aboard my ship as far as Vesthavn, 989 AC. He pai
 **Seeds.**
 
 - **Deepcairn.** A dwarven guild master offers the party a contract so generous it can only be a test of their honesty. It is not a test.
-- **The Northern Reaches.** A Vesthavn treasurer asks the party, quietly, to find out why the Sonora has grown warm to the touch.
+- **The Fjordlands.** A Vesthavn treasurer asks the party, quietly, to find out why the Sonora has grown warm to the touch.
 
 </div>
 <div class="lcol" markdown="1">
 <p>&nbsp;</p>
 
-- **The Skaldmark Freeholds.** A Torghul envoy from Orghai Khan's Golden Court asks the freeholders for the old khan's helmet back, politely, once.
+- **The Skaldmark Freeholds.** A Torghul envoy from Orghai Khan's Sky Court asks the freeholders for the old khan's helmet back, politely, once.
 </div>
 </div>
 
@@ -298,10 +298,10 @@ A Saltmere pilot of the eastern strait, 984 AC. He had piloted for both, and bee
 
 Aurelion is the best port in the world, and I have never pretended otherwise. Its harbor takes a hundred ships at once, its courts enforce a contract, and its Senate argues so loudly that you can hear the price of grain change from the quay. Every free subject of the empire has been a citizen for nearly a thousand years, which is why the empire is still here; its first emperor's widow saw to that. Its gods came with its people across the sea, and they are a cheerful, quarrelsome family who look very like the Senate.
 
-It has its ugly side. There is a brotherhood, the **Storm Soldiers**, that holds the creed the Hollenfelders rose for seven centuries ago: that the conquered should be slaves, not citizens, and that some peoples were born to serve. They are louder this year than I have known them. I find them frightening, and I am not the only captain who now keeps her halfling crew aboard in Aurelion.
+It has its ugly side. There is a brotherhood, the **Thunder Guard**, that holds the creed the Hollenfelders rose for seven centuries ago: that the conquered should be slaves, not citizens, and that some peoples were born to serve. They are louder this year than I have known them. I find them frightening, and I am not the only captain who now keeps her halfling crew aboard in Aurelion.
 
 <div class="truth" markdown="1">
-**The creed has a teacher.** The Hollenfelder creed of purity and enslavement, and the Storm Soldiers who spread it, have been fed for centuries by Nyarlathotep, wearing the faces of Hollenfelder preachers. No one suspects it.
+**The creed has a teacher.** The Hollenfelder creed of purity and enslavement, and the Thunder Guard who spread it, have been fed for centuries by Nyarlathotep, wearing the faces of Hollenfelder preachers. No one suspects it.
 </div>
 
 ### Caelanthe
@@ -333,14 +333,14 @@ My friend of the sea: you ask after our pharaoh. He is the most devout in a cent
 </div>
 
 <div class="truth" markdown="1">
-**The pharaoh serves the Night Spider.** Nebkharu XXIII secretly serves Set, god of evil and the night, whom his hidden cult calls the Night Spider. What his queen is, and whether the power behind the cult is truly Set, is the subject of *The Night Spider's master*.
+**The pharaoh serves the Black Weaver.** Nebkharu XXIII secretly serves Set, god of evil and the night, whom his hidden cult calls the Black Weaver. What his queen is, and whether the power behind the cult is truly Set, is the subject of *The Black Weaver's master*.
 </div>
 
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
 **Seeds.**
 
-- **Aurelion.** A Storm Soldier officer offers the party good pay to escort a "shipment of labor" across the empire. The shipment is chained.
+- **Aurelion.** A Thunder Guard officer offers the party good pay to escort a "shipment of labor" across the empire. The shipment is chained.
 - **Caelanthe.** A Caelanthine lord's steward hires the party to clear his master's cellar of rats. The rats are not the problem.
 
 </div>

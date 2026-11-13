@@ -1,4 +1,4 @@
-"""Build The Known World — DM's Book PDF (the reworked book, NEXT_STEPS item 8).
+"""Build The Charted World — DM's Book PDF (the reworked book, NEXT_STEPS item 8).
 Usage: python3 build.py  ->  The_Known_World_DMs_Book.pdf  (copy it up to ../ to ship)
 Needs: pip install weasyprint markdown
 
@@ -27,15 +27,15 @@ FRONT = 'front.md'
 PARTS = [  # file, number, title, subtitle, divider art
     ('part1.md', 'I', 'The World Beyond the World', 'The Maker, the Unmade, and the gods that prayer made', 'dm104_divider_beyond'),
     ('part2.md', 'II', 'The Ages', 'The history of the world, told once, from Ys-Morath to the year of the thousand', 'dm105_divider_ages'),
-    ('part3.md', 'III', 'The Lands', 'Every nation of the Known World in 1000 AC', 'map'),   # the map is Part III's painting
+    ('part3.md', 'III', 'The Lands', 'Every nation of the Charted World in 1000 AC', 'map'),   # the map is Part III's painting
     ('part4.md', 'IV', 'Relics and Lost Places', 'What the ages left behind, and where it lies', 'dm106_divider_relics'),
     ('part5.md', 'V', 'Mysteries', 'Questions without answers, and answers for the referee', 'dm107_divider_mysteries'),
     ('part6.md', 'VI', 'For the Referee', 'The secrets register and the rumor table', 'dm108_divider_referee'),
-    ('part7.md', 'VII', 'Rules', 'The gods by region and the house rules of the Known World', 'dm109_divider_rules'),
+    ('part7.md', 'VII', 'Rules', 'The gods by region and the house rules of the Charted World', 'dm109_divider_rules'),
 ]
 BACK = 'appendices.md'
 MAP = ('<section class="mappage divider-map" id="part-{num}"><figure><img src="img/map.jpg">'
-       '<figcaption>The Known World, 1000 AC.</figcaption></figure></section>')
+       '<figcaption>The Charted World, 1000 AC.</figcaption></figure></section>')
 
 def slug(value, separator='-'):
     v = re.sub(r'[^\w\s-]', '', value.lower()).strip()
@@ -221,13 +221,13 @@ toc.append(('<li class="toc-part"><a href="#index">Index</a>', None))
 toc_html = ''.join(head + (f'<ul>{"".join(subs)}</ul>' if subs else '') + '</li>' for head, subs in toc)
 css = open('style.css', encoding='utf-8').read()
 def document(index_body):
-    return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>The Known World — DM's Book</title><style>{css}</style></head><body>
+    return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>The Charted World — DM's Book</title><style>{css}</style></head><body>
 <section class="cover">
   <div class="frame">
-    <div class="series">The Known World</div>
+    <div class="series">The Charted World</div>
     <div class="subtitle">Dungeon Master’s Book</div>
     <div class="bottom">
-      <div class="tagline">A Ledger of the Known World</div>
+      <div class="tagline">A Ledger of the Charted World</div>
       <div class="blurb">The world beyond the world, its ages, lands, relics, mysteries and secrets, in the year 1000 AC.</div>
     </div>
   </div>

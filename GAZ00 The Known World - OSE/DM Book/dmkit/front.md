@@ -1,8 +1,8 @@
 ## How to Read This Book
 
-This book is optional. Nothing in it is needed to run a game in the Known World; the regional books do that. It is for referees who want to go deeper: into what lies beneath the world, how its ages unfolded, and what its peoples have forgotten or never knew.
+This book is optional. Nothing in it is needed to run a game in the Charted World; the regional books do that. It is for referees who want to go deeper: into what lies beneath the world, how its ages unfolded, and what its peoples have forgotten or never knew.
 
-Most of it is told in character, as ***A Ledger of the Known World***: thirty years of lore gathered by **Hesper Cadwell**, a merchant-prince of the Saltmere Compact, and written up at her counting-house in Brinehold in 1000 AC. She is well traveled, curious and usually right. Where she is wrong, the book says so.
+Most of it is told in character, as ***A Ledger of the Charted World***: thirty years of lore gathered by **Hesper Cadwell**, a merchant-prince of the Saltmere Compact, and written up at her counting-house in Brinehold in 1000 AC. She is well traveled, curious and usually right. Where she is wrong, the book says so.
 
 ### The voices
 
@@ -74,7 +74,7 @@ I have bought a great many things in thirty years at sea: pepper, amber, Deepcai
 
 You may wonder why a Saltmere trader should be the one to sell the world its own history. The answer is that we were the only ones going everywhere.
 
-For a hundred years, from 890 AC until Guild Master Oren Ventrel repealed it, the Isolation Act kept foreigners out of the Saltmere isles. It did not keep Saltmerers in. Our ships went to every port in the Known World and to some beyond it, and in every port someone wanted something, and in every port someone had a story to sell. I bought them as I bought pepper: by weight, by quality, and with an eye for forgeries.
+For a hundred years, from 890 AC until Guild Master Oren Ventrel repealed it, the Closed Harbor Edict kept foreigners out of the Saltmere isles. It did not keep Saltmerers in. Our ships went to every port in the Charted World and to some beyond it, and in every port someone wanted something, and in every port someone had a story to sell. I bought them as I bought pepper: by weight, by quality, and with an eye for forgeries.
 
 Now our harbors are open, and my own people know almost nothing of the world they are sailing into. That is my public reason for writing. Knowledge is a cargo like any other, and I mean to sell this one.
 

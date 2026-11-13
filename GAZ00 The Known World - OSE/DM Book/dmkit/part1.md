@@ -67,7 +67,7 @@ The priest was right. The gods won the world rather than making it, and they kno
 </div>
 
 <div class="curtain" markdown="1">
-The Maker stands where TSR's Known World put its Immortals and their source of power. Whether it is the one true god or a lesser maker of matter is left open on purpose. Referees who prefer the official Immortals will find a way to keep them in *Gods of the Known World*.
+The Maker stands where TSR's Known World put its Immortals and their source of power. Whether it is the one true god or a lesser maker of matter is left open on purpose. Referees who prefer the official Immortals will find a way to keep them in *Gods of the Charted World*.
 </div>
 
 <div class="ledger" markdown="1">
@@ -157,7 +157,7 @@ The names Hesper will not write, for the referee:
 | The Center of All Things | Azathoth |
 | The Messenger, the one of many faces | Nyarlathotep |
 
-Their statistics, cults and servant races are in *Gods of the Known World*, under *The Unmade*.
+Their statistics, cults and servant races are in *Gods of the Charted World*, under *The Unmade*.
 </div>
 
 <div class="curtain" markdown="1">
@@ -170,7 +170,7 @@ The Unmade are the Cthulhu Mythos of *Deities & Demigods*, recast: not visitors 
 
 **Who would kill to keep it.** The cults, who would rather their masters' names stayed theirs; and the Unmade themselves, who hear.
 
-**Echoes.** Corallis (the kahuna of Kanaloa); the Northern Reaches (the circles of the King); every coast with a cult.
+**Echoes.** Corallis (the kahuna of Kanaloa); the Fjordlands (the circles of the King); every coast with a cult.
 
 </div>
 <div class="lcol" markdown="1">
@@ -372,7 +372,7 @@ The watches I wrote of in *The watch no one remembers* were set over these seals
 
 **Who would kill to keep it.** The cults, who want the seals forgotten; temples that would rather not admit their gods are younger than the world.
 
-**Echoes.** The Shattered Reach (the broken prison); Corallis and Saltmere (the drowned one, the Isle of Ashmaw); the Northern Reaches (the wind that walks); Veyrecourt (wizards who study the gate); every land's creation myth.
+**Echoes.** The Shattered Reach (the broken prison); Corallis and Saltmere (the drowned one, the Isle of Ashmaw); the Fjordlands (the wind that walks); Veyrecourt (wizards who study the gate); every land's creation myth.
 
 </div>
 <div class="lcol" markdown="1">
@@ -412,7 +412,7 @@ That is the whole secret of the gods, as far as I can tell, and it explains more
 I did not take the priest's word for it. Over the years I asked every cleric I carried as a passenger the same question: can you pray up your strongest spells here, as easily as at home? The answers were remarkably consistent, for clerics. At home, yes. In a city with a temple of their own, yes, so long as they stayed near it. At sea, or in a land where no one knew their god, only the small prayers came. A priest of Thor told me, in some disgust, that four days out of Vesthavn he could barely mend a cut.
 
 <div class="truth" markdown="1">
-**This is a rule as well as lore.** Where most people honor a god, its clerics regain spells normally. Where it has only a temple or a community, they regain spells normally within a mile of a temple, and only 1st- to 3rd-level spells elsewhere. Where no one honors it, only 1st and 2nd. See *Where the gods are strong* in *Gods of the Known World*.
+**This is a rule as well as lore.** Where most people honor a god, its clerics regain spells normally. Where it has only a temple or a community, they regain spells normally within a mile of a temple, and only 1st- to 3rd-level spells elsewhere. Where no one honors it, only 1st and 2nd. See *Where the gods are strong* in *Gods of the Charted World*.
 </div>
 
 ### Gods go where their people go
@@ -466,7 +466,7 @@ I did not answer that letter for some months.
 <div class="epigraph" markdown="1">
 He died, and we would not let him go. So he did not go.
 
-A Red Orc mercenary in Callowmere's pay, 985 AC, as his sergeant translated it for me. The sergeant charged me; the orc did not.
+A Painted Orc mercenary in Callowmere's pay, 985 AC, as his sergeant translated it for me. The sergeant charged me; the orc did not.
 {: .attr }
 </div>
 
@@ -476,12 +476,12 @@ I would have liked the clearest proof of it to be a saint, or a philosopher, or 
 
 ### The king who was not let go
 
-I met him, or rather his worshipper, on a caravan road outside Callowmere, where the Republic hires Red Orcs to guard its wagons from other orcs. He was enormous, painted red from brow to belt, and hung with feathers and a little bag on a cord that his sergeant told me was a gri-gri, and not to touch.
+I met him, or rather his worshipper, on a caravan road outside Callowmere, where the Republic hires Painted Orcs to guard its wagons from other orcs. He was enormous, painted red from brow to belt, and hung with feathers and a little bag on a cord that his sergeant told me was a gri-gri, and not to touch.
 
 <div class="voice" markdown="1">
 Grokhar came out of the dead north, out of the ice, with nothing. The gri-gri floated before him, and he followed it south for steel, and he found it. When he died the tribe would not let him go. We sang him up. Now he rides in front of us, and when we must move or die, he sends the gri-gri again.
 
-The same Red Orc, 985 AC. He would not say more with his god's name in the air.
+The same Painted Orc, 985 AC. He would not say more with his god's name in the air.
 {: .attr }
 </div>
 
@@ -494,7 +494,7 @@ I did not want the first ascension I could prove to belong to an orc. The eviden
 Not every god welcomes a new arrival. The shamans of Gruumsh, the one-eyed god of the orcs, call Grokhar an upstart and a usurper, and in the Shattered Reach the two cults feud inside King Durgash's own army. That, more than anything, convinced me Grokhar was real. No one feuds with a story.
 
 <div class="truth" markdown="1">
-**Grokhar is a god.** He was a mortal orc king, dead in 1263 BC, raised to a demigod by his tribe's prayers; the tribe became the Red Orcs. He is the only humanoid god known to have been raised by worship. Once in a generation, when his people must move or die, he truly does send a floating gri-gri to lead them, and it always points toward plunder.
+**Grokhar is a god.** He was a mortal orc king, dead in 1263 BC, raised to a demigod by his tribe's prayers; the tribe became the Painted Orcs. He is the only humanoid god known to have been raised by worship. Once in a generation, when his people must move or die, he truly does send a floating gri-gri to lead them, and it always points toward plunder.
 </div>
 
 ### How it is done
@@ -509,7 +509,7 @@ Cú Chulainn and Tavoruk were truly raised by prayer. The elves' Thalorien and S
 
 ### The next one
 
-There may be another on the way. In Qasirah, the man who forged the emirates walked into the deep desert a century ago, seeking a road around death, and his followers have been praying for him ever since. I tell his story in *The Dream of the Desert Garden*. When I mentioned it to my friend in Edrenne, his answer was not what I expected.
+There may be another on the way. In Qasirah, the man who forged the emirates walked into the deep desert a century ago, seeking a road around death, and his followers have been praying for him ever since. I tell his story in *The Dream of the Green Sands*. When I mentioned it to my friend in Edrenne, his answer was not what I expected.
 
 <div class="letter" markdown="1">
 Edrenne, Harvestmoon 987
@@ -532,7 +532,7 @@ You know how that story ends. I would rather your desert king stayed lost.
 <div class="lcol" markdown="1">
 **Seeds.**
 
-- A floating gri-gri appears over a Red Orc camp, and points straight at the party's home town.
+- A floating gri-gri appears over a Painted Orc camp, and points straight at the party's home town.
 - A dying hero's followers ask the party to carry his story to every village in the land, before he is forgotten.
 - A prince builds a temple to himself and pays a congregation to pray in it. Something answers, and it is not him.
 </div>
@@ -554,19 +554,19 @@ A prayer, it seems to me, is a letter sent without a seal. You know to whom you 
 
 ### The hero who answered
 
-The clearest of them I heard on the Tavoruk Plateau, at a horse-fair, from an elder of the Horse Clan, who told it to the young herders as a warning and let me listen.
+The clearest of them I heard on the Tavoruk Plateau, at a horse-fair, from an elder of the Stallion Clan, who told it to the young herders as a warning and let me listen.
 
 <div class="voice" markdown="1">
-Long ago our priests prayed to Qagwaaz, who runs down the wild horses for sport and is first into every fight. And Qagwaaz answered. He came to them in dreams, with his club and his laugh, and told them where the buffalo would be, and they were there. He told them which clans would make good friends, and they made friends. And at the end he told them whom to kneel to, and they knelt. That is how the Horse Clan came to serve the jaguar, for a while. We do not tell this story because we are proud of it.
+Long ago our priests prayed to Qagwaaz, who runs down the wild horses for sport and is first into every fight. And Qagwaaz answered. He came to them in dreams, with his club and his laugh, and told them where the buffalo would be, and they were there. He told them which clans would make good friends, and they made friends. And at the end he told them whom to kneel to, and they knelt. That is how the Stallion Clan came to serve the jaguar, for a while. We do not tell this story because we are proud of it.
 
-An elder of the Horse Clan, at a horse-fair on the Plateau, 992 AC.
+An elder of the Stallion Clan, at a horse-fair on the Plateau, 992 AC.
 {: .attr }
 </div>
 
 The jaguar is the sign of the southern god of treachery, whom the Tavoruk name only when they must. The elder did not say how the clan found its way back, and I did not ask; there were young people listening, and it was not my story.
 
 <div class="truth" markdown="1">
-**It was never Qagwaaz.** In 1259 BC Tezcatlipoca's priests spoke to the Horse Clan's priests wearing their hero's face, and led them into alliance with their god. Tezcatlipoca delights in wearing other faces; his undying high priest still remembers the trick fondly.
+**It was never Qagwaaz.** In 1259 BC Tezcatlipoca's priests spoke to the Stallion Clan's priests wearing their hero's face, and led them into alliance with their god. Tezcatlipoca delights in wearing other faces; his undying high priest still remembers the trick fondly.
 </div>
 
 ### The god who answered kindly
@@ -595,11 +595,11 @@ That is the question I have been left with, and I have put it to priests of six 
 
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
-**Who knows.** The Horse Clan's elders know they were deceived, though not by whom. Almost no one knows what answers the Cult of the Hound. No one knows the faces the Messenger wears.
+**Who knows.** The Stallion Clan's elders know they were deceived, though not by whom. Almost no one knows what answers the Cult of the Hound. No one knows the faces the Messenger wears.
 
 **Who would kill to keep it.** The Cult of the Hound, whose faith rests on the Duke; Tezcatlipoca's priesthood; whatever wears the faces.
 
-**Echoes.** The Clans of Tavoruk (the Horse Clan); Valdren (the Cult of the Hound); Qasirah and Aurelion (faces the Messenger wears); Amaret (perhaps one more).
+**Echoes.** The Clans of Tavoruk (the Stallion Clan); Valdren (the Cult of the Hound); Qasirah and Aurelion (faces the Messenger wears); Amaret (perhaps one more).
 
 </div>
 <div class="lcol" markdown="1">
@@ -637,7 +637,7 @@ An initiate of the Mysteries of Hades, near Kestrel, 989 AC. She died that winte
 </div>
 
 <div class="truth" markdown="1">
-**The dead have one land and many lords.** The Land of the Dead is ruled jointly by a council of gods, one for each great human people: Hades, Osiris, Hel and their peers. The dead go to the gods of the faith they followed in life; elves pass to their own god, dwarves to Moradin's forge, halflings to Yondalla. The Unmade claim the souls of those who served them. *Gods of the Known World* names every Lord under *The Lords of Death*.
+**The dead have one land and many lords.** The Land of the Dead is ruled jointly by a council of gods, one for each great human people: Hades, Osiris, Hel and their peers. The dead go to the gods of the faith they followed in life; elves pass to their own god, dwarves to Moradin's forge, halflings to Yondalla. The Unmade claim the souls of those who served them. *Gods of the Charted World* names every Lord under *The Lords of Death*.
 </div>
 
 ### The gray stranger
@@ -716,7 +716,7 @@ A kobold priest of Tiamat, in a Callowmere gaol, 993 AC. The gaoler let me in fo
 
 The second is **Bahamut**, the king of the good dragons, platinum-scaled and patient, who is said to walk the world in disguise to see how it fares. The traveler's tale is always the same: a kindly old man, met on a lonely road, with seven golden canaries in a cage.
 
-I have a story of my own, and I tell it here for the first time. In 980 AC, out of Brinehold, I carried a passenger of that very description: old, courteous, paying in coin I could not identify, with a cage of seven yellow birds that never once sang. He asked me, over the whole voyage, a great many questions about Corallis and the shipyards of Honor Island. I took him for an Aurelian spy and answered as little as I could. He thanked me as he left, and said that I was right to be careful, and that I would make a good scholar if I ever stopped being a merchant.
+I have a story of my own, and I tell it here for the first time. In 980 AC, out of Brinehold, I carried a passenger of that very description: old, courteous, paying in coin I could not identify, with a cage of seven yellow birds that never once sang. He asked me, over the whole voyage, a great many questions about Corallis and the shipyards of Starwatch Isle. I took him for an Aurelian spy and answered as little as I could. He thanked me as he left, and said that I was right to be careful, and that I would make a good scholar if I ever stopped being a merchant.
 
 I was offended for a week. I have thought about it every year since.
 
@@ -726,23 +726,23 @@ I was offended for a week. I have thought about it every year since.
 
 ### What they watch
 
-Here is the thing on which the two of them agree. Both are watching Honor Island.
+Here is the thing on which the two of them agree. Both are watching Starwatch Isle.
 
 The Corallians have spent three centuries building dragon-prowed fire-ships from old fragments of northern shipcraft. They do not bind dragons in them; no one alive can. But they are built to the Pale Lords' designs, and to a dragon, that is enough. Every Saltmere captain has a story of a Corallian dragon ship shadowed by something high up in the clouds.
 
 I will be honest, since this ledger is meant to be. I do not love Corallis, and for years I took a certain quiet satisfaction in the thought of its fleet being watched by dragons. I take less now. A dragon that is watching for the Pale Lords' ships is watching for the Pale Lords. And I have come to believe, as you will read in *What the ice kept*, that there is something under the northern ice for them to find.
 
 <div class="truth" markdown="1">
-**Tiamat watches with fury, Bahamut warily.** Tiamat's children have struck at the dragon ships before and will again. Bahamut holds back while nothing bound burns in them, but he wants to know everything that happens in Honor Island's shipyards. And should the sleeping Ysari ever stir, Tiamat means to be there.
+**Tiamat watches with fury, Bahamut warily.** Tiamat's children have struck at the dragon ships before and will again. Bahamut holds back while nothing bound burns in them, but he wants to know everything that happens in Starwatch Isle's shipyards. And should the sleeping Ysari ever stir, Tiamat means to be there.
 </div>
 
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
 **Who knows.** Every dragon knows. Among mortals, a few sages, Tiamat's cults, and the knightly orders that take the platinum dragon as their badge.
 
-**Who would kill to keep it.** Tiamat's cults, who want any fragment of Ysari shipcraft destroyed; Honor Island, which wants its ships left alone.
+**Who would kill to keep it.** Tiamat's cults, who want any fragment of Ysari shipcraft destroyed; Starwatch Isle, which wants its ships left alone.
 
-**Echoes.** Corallis (the dragon ships); the Northern Reaches (the red dragon's question); Saltmere (the old man on the road).
+**Echoes.** Corallis (the dragon ships); the Fjordlands (the red dragon's question); Saltmere (the old man on the road).
 
 </div>
 <div class="lcol" markdown="1">
@@ -799,7 +799,7 @@ A net-fisher of Corallis, 988 AC.
 My own people leave the first fish of the season on the rock at the harbor mouth. I asked my father once whom it was for. He said it was for the rock.
 
 <div class="truth" markdown="1">
-**The spirits are real.** They are mostly Neutral, bargained with rather than worshipped, and a slight to one has consequences at the referee's discretion: a lame horse, a lost path, fouled water. Kept faith earns small help in return. Each regional book gives its land's spirits; *Gods of the Known World* gives the steppe's, the isles' and the desert's.
+**The spirits are real.** They are mostly Neutral, bargained with rather than worshipped, and a slight to one has consequences at the referee's discretion: a lame horse, a lost path, fouled water. Kept faith earns small help in return. Each regional book gives its land's spirits; *Gods of the Charted World* gives the steppe's, the isles' and the desert's.
 </div>
 
 ### The Thirteen

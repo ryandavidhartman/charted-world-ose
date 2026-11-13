@@ -835,8 +835,24 @@ belongs on the Ysari spread.
    index is 4 pages; the book is 149 pp. While indexing, fixed a slip in
    Part VI: Kestrel is Baron Rowan Kestrel's town, not "the duke's own
    capital" (that is Glasshaven).
-   **Item 8 is complete** once this is committed: every Part, the
+   **Item 8 is complete** (committed d981aed): every Part, the
    appendices, the art, the final layout and the index.
+   **TSR leftovers renamed (2026-11-12/13).** An audit of every name in
+   the three books against the text of the original Gazetteers found ~85
+   distinctive TSR names still in use (Honor Island, Black Eagle Barony,
+   Fort Doom, the Preceptors, the Night Spider, Tarasfir, Hindon...).
+   Decided: rename every distinctive one, including those Section D had
+   kept; keep plain phrases (Senate, Golden Age, Tree of Life). Applied
+   across all three books, the index and the planning docs from
+   `planning/name-mapping.md` Section G; curtain boxes and "Replaces X"
+   notes keep their TSR citations. **The setting is now the Charted
+   World** (the Known World is TSR's own term): book titles, covers,
+   running heads and captions changed; folder, file and Drive names keep
+   "Known World" as internal labels. Three DM's Book spreads were
+   retitled (*The Black Weaver's Master*, *The Dream of the Green
+   Sands*, *The Sealed Glen*). All three PDFs rebuilt (DM's Book still
+   149 pp). Open: the DM's hex map legend still reads "THE CONTINENTAL
+   MAP M-1" and "Broken Land" (TSR's).
    **Pick up here:** item 9 (below). Renders may land in
    `images/` or in `C:\Users\RyanD\Downloads`, usually as PNG
    (sometimes with a doubled dot, `name..png`) with a `:Zone.Identifier`

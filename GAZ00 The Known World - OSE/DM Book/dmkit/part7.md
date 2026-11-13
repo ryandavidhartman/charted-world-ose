@@ -5,23 +5,23 @@
 
 <!-- wide -->
 
-Which powers each people honors, for quick reference. *Gods of the Known World*, the referee's companion to this book, describes every one of them in full: statistics, powers and clerics, then nature, realm, worship, relationships, secrets and hooks. Each regional book adds a player-facing account of its own land's gods. How the gods came to be, and why they are strongest where they are honored, is told in Part I.
+Which powers each people honors, for quick reference. *Gods of the Charted World*, the referee's companion to this book, describes every one of them in full: statistics, powers and clerics, then nature, realm, worship, relationships, secrets and hooks. Each regional book adds a player-facing account of its own land's gods. How the gods came to be, and why they are strongest where they are honored, is told in Part I.
 
 ### Principles
 
 - **The Unmade and the demons.** Demons exist, as *Deities & Demigods* describes them (Lolth, Yeenoghu, Demogorgon and the like), but they are lesser powers. The great enemy is the Unmade, bound beneath the world by the gods and loosened by every rite their cults perform. They are the same everywhere, though cultures remember them in their own myths.
-- **Alignment.** Every god's OSE alignment is the one given in *Gods of the Known World*.
-- **Naming.** Gods keep the names *Gods of the Known World* gives them. Pantheons drawn from living traditions are presented as fictional cultures of the Known World and treated with respect.
+- **Alignment.** Every god's OSE alignment is the one given in *Gods of the Charted World*.
+- **Naming.** Gods keep the names *Gods of the Charted World* gives them. Pantheons drawn from living traditions are presented as fictional cultures of the Charted World and treated with respect.
 - **Speaking a name.** Speaking one of the Unmade's names aloud has a 5% chance of being heard (25% for Hastur). A power that hears its name sends something to kill the speaker.
 - **Warning signs.** Every natural creature senses the Unmade and their servants: birds scream, dogs howl and horses bolt 1–2 rounds before they arrive.
 
 ### The table
 
-| Region | Pantheon | Notable powers | In *Gods of the Known World* |
+| Region | Pantheon | Notable powers | In *Gods of the Charted World* |
 | --- | --- | --- | --- |
 | Valdren (the Tuath) | The Celtic gods | Dagda, Lugh, Brigit, Goibhnie, Arawn; the heroes Cú Chulainn and Scáthach | The Celtic Gods |
 | Valdren (Aurelians), Aurelion | The Greek gods | Zeus, Athena; Hades and the Mysteries | The Greek Gods |
-| Northern Reaches, Skaldmark | The Norse gods | Odin, Thor, Tyr, Loki, Hel | The Norse Gods |
+| Fjordlands, Skaldmark | The Norse gods | Odin, Thor, Tyr, Loki, Hel | The Norse Gods |
 | Amaret, the Sabuti (and fallen Nekhara) | The Egyptian gods | Ra, Osiris, Thoth, Ptah, Anubis (Inpu) | The Gods of Amaret |
 | Qasirah | The gods of the Oasis Cities; the Path of the Lamp | Bel, Yarhibol, Allat, Manat | The Oasis Cities and the Path of the Lamp |
 | Caelanthe | The Lords of Law and the elemental lords | Donblas the Justice Maker; Misha of the winds; Kakatal of fire, a heresy | The Lords of Law and Chaos |
@@ -39,11 +39,11 @@ Which powers each people honors, for quick reference. *Gods of the Known World*,
 | Halflings, gnomes | The Hollowfolk and gnomish gods | Yondalla; Garl Glittergold | Nonhumans' Deities |
 | Humanoids | The humanoid gods | Gruumsh, Maglubiyet, Kurtulmak; Grokhar | Nonhumans' Deities |
 
-## Rules of the Known World
+## Rules of the Charted World
 
 <!-- opener: dm99_opener_campfire.jpg 30% -->
 
-The house rules that hold across the whole Known World. Each regional book adds its own land's rules on top of these.
+The house rules that hold across the whole Charted World. Each regional book adds its own land's rules on top of these.
 
 ### Conversion principles
 
@@ -51,37 +51,37 @@ The house rules that hold across the whole Known World. Each regional book adds 
 - **Level cap.** OSE caps human classes at level 14. Gazetteer characters of higher level are capped at 14; their reputations stay as grand as ever. The greatest heroes of the world are mortal, and their legends are made in life.
 - **Add-on rules** from the gazetteers (special classes, magic schools, clan relics and the like) are handled one gazetteer at a time, as each region is reworked: converted to OSE, kept as an optional rule, or dropped.
 - **Mortal heroes.** A very few, honored widely and long enough after death, are raised up by their people's prayers, as Cú Chulainn and Tavoruk were; that is the work of generations, not of a campaign.
-- **Gods and the Unmade.** Statistics for every god, hero and Unmade power, and the house rules *Where the gods are strong* and *Madness*, are in *Gods of the Known World*.
+- **Gods and the Unmade.** Statistics for every god, hero and Unmade power, and the house rules *Where the gods are strong* and *Madness*, are in *Gods of the Charted World*.
 
 ### Skills
 
-The Known World uses OSE's own tools instead of the general skills system:
+The Charted World uses OSE's own tools instead of the general skills system:
 
 - **Ability checks** (an OSE optional rule) for most uncertain tasks.
 - **Secondary skills** (optional; *OSE Player's Book* p. 24) for a character's background trade.
 - **Gazetteer skills on NPCs** are flavor: an NPC "with Tracking" is simply good at tracking.
-- **Regional skills that matter** become racial traits, cultural or clan secondary skills, or short special rules: for example, Treewalking and Tracking for Sylvaine elves, the Sylvaine clans' signature skills, and Saltmere's naval rules such as Rigging Combat.
+- **Regional skills that matter** become racial traits, cultural or clan secondary skills, or short special rules: for example, Tree-running and Tracking for Sylvaine elves, the Sylvaine clans' signature skills, and Saltmere's naval rules such as Shipboard Fighting.
 - **Skills never replace class abilities.** A thief's own abilities are always better than any matching skill.
 
 ### Classes
 
 - **The Shaman**, a variant of the OSE druid, serves the Torghul steppe and the Tavoruk clans: see the Player's Guide, *Appendix: The Shaman*, for the class and its two playable versions. Shadow elves and humanoids have shamans of their own, described as NPC classes in [Appendix D](#appendix-d-npc-shaman-classes): [Shadow-elf shamans](#shadow-elf-shamans) and [Humanoid shamans](#humanoid-shamans).
 - **Druids** of the Tuath use the OSE druid class and keep the Old Faith's groves and *The Song of the Hound*.
-- **Kahuna** of Corallis use the cleric class, as *Gods of the Known World* describes under *The Akua of the Isles*, *Mana and kapu*.
+- **Kahuna** of Corallis use the cleric class, as *Gods of the Charted World* describes under *The Akua of the Isles*, *Mana and kapu*.
 - **Other regional classes** from the gazetteers, such as Saltmere's merchant-princes, are decided as each region is reworked.
 
 ### Clerics and faith
 
 - **Every cleric serves a faith** and receives spells from its gods. A cleric of the Old Faith who prays to the Hound is answered by Cú Chulainn; a Maldredist is answered by Ptah without knowing it.
-- **Where the gods are strong.** A god's power, and its clerics' spells, depend on how many people honor it in the land (house rule in *Gods of the Known World*, *Using Deities in OSE*). In short: where most people honor the god, its clerics regain spells normally. Where it has only a temple or a community, they regain spells normally within 1 mile of a temple and only 1st–3rd-level spells elsewhere. Where no one honors it, they regain only 1st- and 2nd-level spells.
+- **Where the gods are strong.** A god's power, and its clerics' spells, depend on how many people honor it in the land (house rule in *Gods of the Charted World*, *Using Deities in OSE*). In short: where most people honor the god, its clerics regain spells normally. Where it has only a temple or a community, they regain spells normally within 1 mile of a temple and only 1st–3rd-level spells elsewhere. Where no one honors it, they regain only 1st- and 2nd-level spells.
 - **Cults of the Unmade** use the cleric class and draw spells from the cracks in the Binding, not from a god.
-- **Veyrecourt outlaws clerics**, and with them druids and shamans; discovered divine casters are executed. Its wizard-princes bargain with the Lords of Law and Chaos instead. Some clerics still slip in, smuggled by the Ten Thousand Fists: see Torghul in [the secrets register](#the-secrets-register).
+- **Veyrecourt outlaws clerics**, and with them druids and shamans; discovered divine casters are executed. Its wizard-princes bargain with the Lords of Law and Chaos instead. Some clerics still slip in, smuggled by the Hidden Hand: see Torghul in [the secrets register](#the-secrets-register).
 - **Folk magic,** such as the Tuath's charms, works unreliably at the referee's discretion, through the favor of the spirits and gods.
-- **Alignment.** A cleric's alignment should match their god's OSE alignment, as *Gods of the Known World* gives it, or at least not oppose it.
+- **Alignment.** A cleric's alignment should match their god's OSE alignment, as *Gods of the Charted World* gives it, or at least not oppose it.
 
 ### Names and languages
 
-- **Gods' names:** as *Gods of the Known World* gives them (see the naming principle under [Principles](#principles)).
-- **The Tuath** speak a Celtic tongue and use Celtic names for their places, clans and heroes: Dún Lavv, Dún Mara, Clann Mara. *Tuathia* and *Tuathians* are the Aurelians' names for the land and its people, and the imperial ones in official use.
+- **Gods' names:** as *Gods of the Charted World* gives them (see the naming principle under [Principles](#principles)).
+- **The Tuath** speak a Celtic tongue and use Celtic names for their places, clans and heroes: Dún Laoch, Dún Mara, Clann Mara. *Tuathia* and *Tuathians* are the Aurelians' names for the land and its people, and the imperial ones in official use.
 - **Alignment languages** (Lawful, Neutral, Chaotic) are used as in OSE.
 - **Each region** sets its own human tongues and dialects in its gazetteer.

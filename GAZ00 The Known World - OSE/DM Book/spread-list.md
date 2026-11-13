@@ -80,7 +80,7 @@ text, a sentence each, pointing to Appendix A), so nothing is lost.
 2. **The kin who never speak of it** (2 pp, 3000–1800 BC). *How the elves
    survived their kinship with the Ysari:* the southern homeland frozen as
    Ithaqua's debt, the split over Ysari arts, Thalorien leading the
-   Returnists north, the first Tree of Life.
+   Homeward north, the first Tree of Life.
 3. **The children of the slave-pens** (2 pp, 3000–2000 BC). *The beastmen
    who ran:* Ys-Morath's escaped slaves gathering at Grakmur under gods of
    their own. Elsewhere: Tengri born on the steppe; dwarves and gnomes move
@@ -117,7 +117,7 @@ text, a sentence each, pointing to Appendix A), so nothing is lost.
 11. **The war on heresy** (2 pp, 788–829 AC). *Caelanthe's war on the
     Morathine:* the conquest of Veyrecourt, Ulzhai-Khan's plague, and Lord
     Veyre's republic.
-12. **The Dream of the Desert Garden** (2 pp, 831–900 AC). *Al-Sahir:* the
+12. **The Dream of the Green Sands** (2 pp, 831–900 AC). *Al-Sahir:* the
     man who forged the emirates, walked into the deep desert seeking eternal
     life, and may yet be raised by his followers' prayers.
 13. **The gladiator emperor** (2 pp, 900–996 AC). *Galerius saves Aurelion
@@ -140,14 +140,14 @@ every other spread, so each entry runs a little under half a page (about
 opening's full-bleed map is added at the final layout (step 5), since
 `build.py` already places it and the draft build does not.
 
-- **Opening** (2 pp + the map). *The Known World at a glance* (the table,
+- **Opening** (2 pp + the map). *The Charted World at a glance* (the table,
   as rules text) and the full-bleed map.
 1. **The southern coast:** March of Valdren, the Five Hollows, Corallis,
    Saltmere.
 2. **The heartlands:** Callowmere, Sylvaine, the Clans of Tavoruk, Qasirah.
 3. **The broken middle:** the Shattered Reach, the shadow elves,
    Veyrecourt, the Torghul Khanate.
-4. **The north** (three, with art): Deepcairn, the Northern Reaches, the
+4. **The north** (three, with art): Deepcairn, the Fjordlands, the
    Skaldmark Freeholds.
 5. **The empires of the east** (three, with art): Aurelion, Caelanthe,
    Amaret.
@@ -165,8 +165,8 @@ opening's full-bleed map is added at the final layout (step 5), since
    Veyrecourt's wizard-princes.
 4. **A book I would not buy** (2 pp). *The Necronomicon,* as Hesper met it:
    offered once, refused, and what happened to the man who did buy it. Rules
-   stay in *Gods of the Known World*.
-5. **The Lost Valley** (2 pp). *The Sabuti temple-city,* which may hold
+   stay in *Gods of the Charted World*.
+5. **The Sealed Glen** (2 pp). *The Sabuti temple-city,* which may hold
    Nekharan lore even Amaret lacks.
 6. **The drowned dreamer** (2 pp). *Cthulhu under the Sea of Ashmaw,* as the
    kahuna of Corallis know it.
@@ -182,7 +182,7 @@ box except where canon has already decided.
 
 1. **The missing seal** (2 pp). *Where is the Elder Sign the Veyrecourt
    elves dug up?*
-2. **The Night Spider's master** (2 pp). *Is the power behind Amaret's
+2. **The Black Weaver's master** (2 pp). *Is the power behind Amaret's
    hidden cult Set, or Nyarlathotep wearing his face?*
 3. **How long the Binding holds** (2 pp). *How weak is it, and what breaks
    first?*
@@ -205,7 +205,7 @@ d100 table marked T/F/P with the spread each points to.
 ## Part VII: Rules (4 pages, drafted 2026-11-10)
 
 *The Gods by Region* (principles not in Part I, the Unmade's table
-rules, the region table) and *Rules of the Known World* (unchanged). The
+rules, the region table) and *Rules of the Charted World* (unchanged). The
 NPC shaman classes go to Appendix D (`dmkit/appendices.md`).
 
 ## Where the old book's content goes
@@ -213,14 +213,14 @@ NPC shaman classes go to Appendix D (`dmkit/appendices.md`).
 | Current section | New home |
 |---|---|
 | For the referee | How to read this book; Hesper's preface |
-| The Known World at a glance | Part III opening |
+| The Charted World at a glance | Part III opening |
 | The shape of history | Part II (one spread per age) and the Appendix A timeline |
 | Ys-Morath and the Ysari | II.1; II.2; IV.1–3; I.9 (the dragons); II.11 (Caelanthe) |
 | Nekhara and its legacy | II.7; II.8; III (Amaret, Qasirah); IV.5; V.2; V.4 |
 | The cosmology: principles | I.1–7; demons, alignment and naming go to Part VII |
 | The gods by region | Part VII, with *Clerics and faith* |
 | The Unmade, Lords of Death, dragon powers, spirits | I.2–4, I.8, I.9, I.10 |
-| Rules of the Known World | Part VII, unchanged |
+| Rules of the Charted World | Part VII, unchanged |
 | The secrets register | Part VI, extended |
 | Names to know | The index |
 

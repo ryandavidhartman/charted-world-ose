@@ -1,38 +1,38 @@
-# The Known World — Player's Guide
+# The Charted World — Player's Guide
 
 Oct 11, 2026 · @Someone
 
-## Welcome to the Known World
+## Welcome to the Charted World
 
-This primer is the common ground of every campaign set in the Known World in the year **1000 AC**. It tells what any traveled, well-read person of the age knows: the nations and who rules them, the gods each people honors, the coins in a purse and the tongues on the road, the calendar, and the history the scholars teach.
+This primer is the common ground of every campaign set in the Charted World in the year **1000 AC**. It tells what any traveled, well-read person of the age knows: the nations and who rules them, the gods each people honors, the coins in a purse and the tongues on the road, the calendar, and the history the scholars teach.
 
 It is the world as its people believe it. Some of what they believe is true, some is half-true, and some is simply wrong; finding out which is part of the adventure.
 
-**How to use this book.** Start with [Making a character of the Known World](#making-a-character-of-the-known-world): it walks you through your character step by step and points you to the pages your character would know. The chapters after it describe the world your character grew up in. Most open with a shaded box of questions *for your character*: optional prompts for your backstory, not rules. The background tables, a worked example and a blank background sheet are at the back of the book. Your DM may also have a regional *Player's Guide* for your homeland, which goes deeper.
+**How to use this book.** Start with [Making a character of the Charted World](#making-a-character-of-the-charted-world): it walks you through your character step by step and points you to the pages your character would know. The chapters after it describe the world your character grew up in. Most open with a shaded box of questions *for your character*: optional prompts for your backstory, not rules. The background tables, a worked example and a blank background sheet are at the back of the book. Your DM may also have a regional *Player's Guide* for your homeland, which goes deeper.
 
 ### The map
 
-The map of the Known World follows this page. Caelanthe, and Amaret on the Isle of Daybreak, lie beyond its eastern edge, across the Sea of Dawn; Kesaria and Kharesh lie beyond its western edge.
+The map of the Charted World follows this page. Caelanthe, and Amaret on the Isle of Daybreak, lie beyond its eastern edge, across the Sunrise Sea; Kesaria and Kharesh lie beyond its western edge.
 
-&#91;image: The Known World, 1000 AC.\]
+&#91;image: The Charted World, 1000 AC.\]
 
-## Making a character of the Known World
+## Making a character of the Charted World
 
 This chapter tells you about yourself: where you were born, what your class means there, and which god you serve. Use it alongside the Old-School Essentials rules; nothing here replaces them.
 
 ### Making a character at a glance
 
-**Core steps.** These are the steps of the Old-School Essentials rules, with notes for the Known World.
+**Core steps.** These are the steps of the Old-School Essentials rules, with notes for the Charted World.
 
 1. **Roll your ability scores:** 3d6 for each, in order, as the rules describe.
 2. **Choose your homeland** from the entries below, and find it on [The map](#the-map).
-3. **Choose your class.** [Classes in the Known World](#classes-in-the-known-world) tells you where each class trains and where it is welcome, and [How strangers are treated](#how-strangers-are-treated) tells you how each land treats spellcasters, clerics and demihumans. Then adjust your ability scores, roll your hit points, and note your saving throws and attack values, as the rules describe.
-4. **Choose your alignment and faith.** A cleric must serve a god whose alignment does not oppose their own (Lawful and Chaotic oppose each other; Neutral opposes neither) and keep any rule its faith sets: some gods take only druids, or only clerics of their own alignment, and the lampkeepers of Qasirah serve the Lamp, not a god. Anyone else may honor a god or none. Your homeland's chief faith is in the [Homeland lookup](#homeland-lookup); the gods, their alignments and what they ask of their clerics are in [The gods of the Known World](#the-gods-of-the-known-world).
+3. **Choose your class.** [Classes in the Charted World](#classes-in-the-charted-world) tells you where each class trains and where it is welcome, and [How strangers are treated](#how-strangers-are-treated) tells you how each land treats spellcasters, clerics and demihumans. Then adjust your ability scores, roll your hit points, and note your saving throws and attack values, as the rules describe.
+4. **Choose your alignment and faith.** A cleric must serve a god whose alignment does not oppose their own (Lawful and Chaotic oppose each other; Neutral opposes neither) and keep any rule its faith sets: some gods take only druids, or only clerics of their own alignment, and the lampkeepers of Qasirah serve the Lamp, not a god. Anyone else may honor a god or none. Your homeland's chief faith is in the [Homeland lookup](#homeland-lookup); the gods, their alignments and what they ask of their clerics are in [The gods of the Charted World](#the-gods-of-the-charted-world).
 5. **Note your languages:** Aurelian (the common tongue), your alignment language, your homeland's native tongue from the same lookup table, and any extra languages your Intelligence allows, as the rules describe. Demihumans speak the languages their class gives them.
 6. **Buy your equipment** with 3d6 × 10 gold pieces, and note your Armor Class.
-7. **Choose your name** from [Names of the Known World](#names-of-the-known-world).
+7. **Choose your name** from [Names of the Charted World](#names-of-the-charted-world).
 
-**Known World background (optional, about ten minutes).** Roll or choose on the [Background tables](#background-tables) at the back of the book:
+**Charted World background (optional, about ten minutes).** Roll or choose on the [Background tables](#background-tables) at the back of the book:
 
 8. **Your trade, family, a debt or bond, and a keepsake (1d20, 1d12, 1d12 and 1d20).**
 9. **Your family's story:** roll 1d4 for an event from your homeland's past, then 1d6 for what your ancestor did in it.
@@ -40,9 +40,9 @@ This chapter tells you about yourself: where you were born, what your class mean
 11. **What you've heard:** roll 1d20 for something your character believes.
 12. **A favorite oath** from [Sayings, oaths and curses](#sayings-oaths-and-curses), and, if your DM uses the optional rule, [A gift from home](#a-gift-from-home).
 
-Write the results on the [Known World background sheet](#known-world-background-sheet). [A worked example](#a-worked-example) shows a character made this way, start to finish.
+Write the results on the [Charted World background sheet](#charted-world-background-sheet). [A worked example](#a-worked-example) shows a character made this way, start to finish.
 
-### Homelands of the Known World
+### Homelands of the Charted World
 
 Each entry tells you how your people see themselves, which classes are common among them, what strangers assume about you, why you might take up adventuring, and what you carry from home. Your native tongue and faith are in the [Homeland lookup](#homeland-lookup) that follows the entries.
 
@@ -78,7 +78,7 @@ Each entry tells you how your people see themselves, which classes are common am
 
 - **Common classes:** magic-users, fighters in a prince's service, thieves; elves of the principality of Elowan.
 - **Others assume** that you deal with demons, that you hate priests, and that you are richer than you look.
-- **Why adventure?** You want admission to the Great School of Magic. You are a younger child of a noble house. You secretly serve a god, and had to leave.
+- **Why adventure?** You want admission to the Arcanum of Veyre. You are a younger child of a noble house. You secretly serve a god, and had to leave.
 - **From home:** a fine set of clothes in last year's fashion.
 
 **The Republic of Callowmere.** You come from the merchant republic, where money is the measure of a person and everything has a price. Callowmere's roads and river-barges carry trade from every land, and every faith keeps a temple in its cities. You learned to count before you learned to read.
@@ -102,7 +102,7 @@ Each entry tells you how your people see themselves, which classes are common am
 - **Why adventure?** Your clan lost its herds. You are sent to see the world the Great Khan means to ride against. A spirit told you to go.
 - **From home:** a short composite bow, or a felt charm against evil spirits.
 
-**The Northern Reaches.** You come from the fjords. Choose your realm: **Vesthavn**, whose king trades and keeps the peace with Aurelion; **Austrheim**, whose king still sends out the raiding ships; or **Sundvik**, whose jarls feud without end and unite only against outsiders. Your people honor courage, oaths, open hands and a good death. The skalds will remember you, or they will not.
+**The Fjordlands.** You come from the fjords. Choose your realm: **Vesthavn**, whose king trades and keeps the peace with Aurelion; **Austrheim**, whose king still sends out the raiding ships; or **Sundvik**, whose jarls feud without end and unite only against outsiders. Your people honor courage, oaths, open hands and a good death. The skalds will remember you, or they will not.
 
 - **Common classes:** fighters (and barbarians, if your DM uses them), clerics of the Norse gods, thieves; dwarves of the mountains nearby.
 - **Others assume** that you are a raider, a drunkard and a danger to anyone with a monastery.
@@ -123,7 +123,7 @@ Each entry tells you how your people see themselves, which classes are common am
 - **Why adventure?** Your guild wants eyes abroad. You were thrown out of your guild. You want to found a new guild with your own trade.
 - **From home:** your guild's signet, which opens doors (and starts fights) in every port.
 
-**The Clans of Tavoruk.** You are a Child of Tavoruk, of the Bear, Elk, Horse, Turtle or Tiger clan, from the high plateau few outsiders ever climb. Your people remember Tavoruk, who led them there and became a god, and they keep his laws. You know the land, the animals and the spirits, and you know your clan's deeds by heart.
+**The Clans of Tavoruk.** You are a Child of Tavoruk, of the Cave Bear, Antelope, Stallion, Tortoise or Jaguar clan, from the high plateau few outsiders ever climb. Your people remember Tavoruk, who led them there and became a god, and they keep his laws. You know the land, the animals and the spirits, and you know your clan's deeds by heart.
 
 - **Common classes:** fighters, shamans of the clan gods (see [Appendix: The Shaman](#appendix-the-shaman)), thieves (rarely); rangers, if your DM uses them.
 - **Others assume** that you are simple, and that you can track anything.
@@ -162,7 +162,7 @@ Each entry tells you how your people see themselves, which classes are common am
 
 ### Homeland lookup
 
-Your homeland's native tongue and its chief faith. Names and oaths for each people are in [Names of the Known World](#names-of-the-known-world) and [Coins and tongues](#coins-and-tongues).
+Your homeland's native tongue and its chief faith. Names and oaths for each people are in [Names of the Charted World](#names-of-the-charted-world) and [Coins and tongues](#coins-and-tongues).
 
 | Homeland | Native tongue | Chief faith |
 | --- | --- | --- |
@@ -174,7 +174,7 @@ Your homeland's native tongue and its chief faith. Names and oaths for each peop
 | **Callowmere** | None beyond Aurelian | The gods of the city, and every faith |
 | **Qasirah** | Qasiri | The gods of the Oasis Cities; the Path of the Lamp |
 | **Torghul** | Torghul | The Eternal Sky |
-| **The Northern Reaches** | Northern | The Norse gods |
+| **The Fjordlands** | Northern | The Norse gods |
 | **Corallis** | Wailani, if you are Wailani; otherwise none beyond Aurelian | The akua; the settlers' gods |
 | **Saltmere** | None beyond Aurelian (elf and dwarf families speak their own) | The Aurelian gods; Maldredism |
 | **The Tavoruk clans** | The clans' tongue | The gods of the clans |
@@ -183,33 +183,33 @@ Your homeland's native tongue and its chief faith. Names and oaths for each peop
 | **Deepcairn** | As the dwarf class | The dwarven gods |
 | **The Five Hollows** | As the halfling class | Yondalla |
 
-### Classes in the Known World
+### Classes in the Charted World
 
 **Clerics** serve one god or faith, whose temple trained them. They are welcome almost everywhere, though a cleric of a foreign god may be watched. In **Veyrecourt**, any cleric is put to death if discovered. In Torghul and the Tavoruk clans, priests are shamans, who speak to spirits as well as gods; they use the Shaman class, a variant of the druid (see [Appendix: The Shaman](#appendix-the-shaman)). In Qasirah, the Path of the Lamp's lampkeepers have the powers of clerics, though they teach that the gods are powers, not masters.
 
 **Fighters** are found everywhere: Aurelian legionaries, Northern huscarls, Torghul horse archers, Callowmerian caravan guards, Corallis marines, Qasiri desert riders, Veyrean princes' household troops and mercenaries of every land. A fighter who has served in an army can say which, and who still remembers them.
 
-**Magic-users** learn from a master, in a guild, or at a great school. Veyrecourt's Great School of Magic and the tutors of Caelanthe are the most famous. Aurelion, Callowmere and Glasshaven have wizards' guilds, and Amaret has its temple scholars. Magic-users are rulers in Veyrecourt and Caelanthe. In Qasirah they are distrusted, and in Torghul and among the Tavoruk clans they are feared.
+**Magic-users** learn from a master, in a guild, or at a great school. Veyrecourt's Arcanum of Veyre and the tutors of Caelanthe are the most famous. Aurelion, Callowmere and Glasshaven have wizards' guilds, and Amaret has its temple scholars. Magic-users are rulers in Veyrecourt and Caelanthe. In Qasirah they are distrusted, and in Torghul and among the Tavoruk clans they are feared.
 
 **Thieves** have guilds in every great city: Aurelion, Callowmere, Glasshaven, the ports of Saltmere and Corallis. Most guilds charge dues and do not welcome rivals. Thieves outside the cities are poachers, smugglers, scouts and tomb robbers.
 
-**Dwarves** come from Deepcairn, or from dwarf families in Callowmere, the Northern Reaches or the Saltmere Compact. In Veyrecourt, a dwarf is unwelcome and may be in danger.
+**Dwarves** come from Deepcairn, or from dwarf families in Callowmere, the Fjordlands or the Saltmere Compact. In Veyrecourt, a dwarf is unwelcome and may be in danger.
 
 **Elves** come from Sylvaine, or from the elf clans of Valdren (the Larrani and the Ithiel), Veyrecourt's Elowan, and the Saltmere Compact.
 
 **Halflings** come from the Five Hollows, or from halfling families in Callowmere, Valdren, Corallis and the Saltmere Compact.
 
-**Advanced classes.** If your DM uses the Advanced rules, these fit the Known World best:
+**Advanced classes.** If your DM uses the Advanced rules, these fit the Charted World best:
 
 | Class or race | Where it fits |
 | --- | --- |
 | Acrobat, assassin | Any great city; Aurelion's arena and Veyrecourt's court are full of both |
-| Barbarian | The Northern Reaches, the Torghul steppe, the far north |
+| Barbarian | The Fjordlands, the Torghul steppe, the far north |
 | Bard | The Tuath (the bards of the Old Faith), the Northern skalds, Aurelion, Callowmere |
 | Druid | The Tuath groves of Valdren, the elves, the Tavoruk clans |
 | Illusionist | Caelanthe, Veyrecourt |
 | Knight | Aurelion, Valdren's Aurelian lords, Caelanthe, Callowmere |
-| Paladin | Aurelion (Athena), the Northern Reaches (Tyr), Caelanthe (Donblas), Qasirah (Allat) |
+| Paladin | Aurelion (Athena), the Fjordlands (Tyr), Caelanthe (Donblas), Qasirah (Allat) |
 | Ranger | Valdren's forests, Sylvaine, the Five Hollows, the Tavoruk clans |
 | Gnome | The hills of Valdren and Deepcairn |
 | Half-elf | Valdren, Callowmere, Veyrecourt, the Saltmere Compact |
@@ -220,18 +220,18 @@ Gnomes and half-elves use the homeland they grew up in. Ask your DM before playi
 
 > **For your character.** Find your homeland on the map. Which neighbor does your family trust, and which do they fear? Have you ever crossed the border?
 
-Seventeen realms make up the Known World and its near neighbors in 1000 AC.
+Seventeen realms make up the Charted World and its near neighbors in 1000 AC.
 
 | Nation | Ruled by in 1000 AC | In brief |
 | --- | --- | --- |
-| **March of Valdren** | Duke Aurek Valdren III | A young frontier march of two uneasy peoples, the native Tuath and their Aurelian rulers; haunted woods and the Black Eagle Barony. |
+| **March of Valdren** | Duke Aurek Valdren III | A young frontier march of two uneasy peoples, the native Tuath and their Aurelian rulers; haunted woods and the Iron Crow Barony. |
 | **Empire of Aurelion** | Emperor Galerius I, with the Senate | The old empire to the east, celebrating its thousandth year. |
 | **Empire of Caelanthe** | Empress Seraphine the Wise, with the Grand Council | An empire of sorcerers, Aurelion's ancient rival. |
 | **Principalities of Veyrecourt** | The Council of wizard-princes | A proud, decadent realm where only wizards may rule. |
 | **Republic of Callowmere** | The Merchants' Council and Chancellor Benedict Marrow | A merchant republic where every creed keeps a temple. |
 | **Emirates of Qasirah** | Sultan Nasir al-Hakim, over the emirates | A desert realm united by Al-Sahir, dreaming of a garden in the sand. |
 | **Torghul Khanate** | Orghai Khan, Khan of Khans | Horse clans newly united under one khan. |
-| **The Northern Reaches** | King Sigurd Ragnvaldsson of Vesthavn, King Ulfar Ironbrow of Austrheim; the Sundvik jarls' League | Vesthavn trades, Austrheim raids and Sundvik feuds. |
+| **The Fjordlands** | King Sigurd Ragnvaldsson of Vesthavn, King Ulfar Ironbrow of Austrheim; the Sundvik jarls' League | Vesthavn trades, Austrheim raids and Sundvik feuds. |
 | **Kingdom of Corallis** | A Fire-King and Fire-Queen, chosen each year by the Trial of the Fire Mountain, with the Tribunal | A free island kingdom of convicts' heirs, sailors and privateers. |
 | **Saltmere Compact** | Ruling guild master Oren Ventrel | An island trading federation of guilds and merchant-princes. |
 | **The Clans of Tavoruk** | Clan chiefs on the Tavoruk Plateau | The Children of Tavoruk, keepers of the plateau. |
@@ -257,7 +257,7 @@ How each land treats travelers. "Welcome" means you will be served and left alon
 | **Callowmere** | Welcome | Welcome | Welcome | Welcome |
 | **Qasirah** | Welcome as guests and traders | Watched | Watched, or trouble | Watched; preaching to the faithful is trouble |
 | **Torghul** | Guests by the law of hospitality; otherwise trouble | Watched | Feared | Watched |
-| **The Northern Reaches** | Guests by the law of hospitality | Welcome | Watched | Watched (in Austrheim, trouble) |
+| **The Fjordlands** | Guests by the law of hospitality | Welcome | Watched | Watched (in Austrheim, trouble) |
 | **Corallis** | Welcome; the islands live off visitors | Welcome | Welcome | Welcome |
 | **Saltmere** | Welcome in the ports since 991 AC | Welcome | Watched by the guilds | Welcome |
 | **The Tavoruk clans** | Rarely allowed onto the plateau | Watched | Feared | Watched |
@@ -266,7 +266,7 @@ How each land treats travelers. "Welcome" means you will be served and left alon
 | **Deepcairn** | Watched; kept to the trading towns | Dwarves welcome; others watched | Watched | Watched |
 | **The Five Hollows** | Welcome on the roads; watched off them | Welcome | Watched | Welcome |
 
-## The gods of the Known World
+## The gods of the Charted World
 
 > **For your character.** Which creation story were you raised on, and do you still believe it? Whose name do you swear by when things go wrong? If you are a cleric, what does your god ask of you that you find hardest?
 
@@ -280,7 +280,7 @@ A few sages go further. They argue that beneath all the myths there was a single
 
 ### The gods of each land
 
-Every people honors its own gods, and a cleric serves one faith. Alignments are given as Lawful (L), Neutral (N) or Chaotic (C); a cleric's alignment must not oppose their god's: Lawful and Chaotic oppose each other, and Neutral opposes neither. Some gods take only druids, or only clerics of their own alignment; the For clerics lines below say so where it matters. Your DM has the full story of every god in *Gods of the Known World*, a book for the referee alone; what your character knows is what the summaries below give, and what your temple has taught you. Each land's regional Player's Guide tells more of its own gods.
+Every people honors its own gods, and a cleric serves one faith. Alignments are given as Lawful (L), Neutral (N) or Chaotic (C); a cleric's alignment must not oppose their god's: Lawful and Chaotic oppose each other, and Neutral opposes neither. Some gods take only druids, or only clerics of their own alignment; the For clerics lines below say so where it matters. Your DM has the full story of every god in *Gods of the Charted World*, a book for the referee alone; what your character knows is what the summaries below give, and what your temple has taught you. Each land's regional Player's Guide tells more of its own gods.
 
 The lands are listed in the same order as the homelands. Under each, **For clerics** tells you what that faith asks of its priests.
 
@@ -347,7 +347,7 @@ Shamans speak for the people to the sky and the spirits.
 
 **For shamans.** *Asks:* keep the spirits content; honor the ancestors. *Forbids:* offending a spirit of hearth or place. *Holy symbol:* a drum hung with a felt or silver sky-disc. *Enemies:* Erlik Khan's cruel spirits.
 
-### The Northern Reaches: the Norse gods
+### The Fjordlands: the Norse gods
 
 - **Odin, the All-Father** (L): rulership, wisdom and the honored dead. **Frigga** (L): marriage and the household.
 - **Thor** (N): thunder, strength and the common folk; the giants' enemy.
@@ -371,9 +371,9 @@ The Wailani honor the akua through priests called kahuna: **Pele** (N) of the vo
 
 ### The Tavoruk clans: the gods of the clans
 
-**Raven** (N), the creator and trickster; **Snake-Man** (N), healing and renewal; **Coyote** (N), trickery; **Hastseltsi** (N), speed and horses; **Heng** (L), thunder and rain; **Hotoru** (N), the winds and crops; **Shakak** (C), winter and hunger; **Hastsezini** (C), fire; **Tobadzistsini** (C), war. The clans honor **Tavoruk** (L), who led them to the plateau and who they believe became a god, and **Quetzalcoatl, the Law-Giver** (L), behind him. Their heroes include **Yanauluha**, the First Priest, **Stoneribs** of the Bear Clan and **Qagwaaz** of the Horse Clan.
+**Raven** (N), the creator and trickster; **Snake-Man** (N), healing and renewal; **Coyote** (N), trickery; **Hastseltsi** (N), speed and horses; **Heng** (L), thunder and rain; **Hotoru** (N), the winds and crops; **Shakak** (C), winter and hunger; **Hastsezini** (C), fire; **Tobadzistsini** (C), war. The clans honor **Tavoruk** (L), who led them to the plateau and who they believe became a god, and **Quetzalcoatl, the Law-Giver** (L), behind him. Their heroes include **Yanauluha**, the First Priest, **Stoneribs** of the Cave Bear Clan and **Qagwaaz** of the Stallion Clan.
 
-**For shamans.** *Asks:* keep Tavoruk's laws; honor the animals and your clan. *Forbids:* wasteful killing; betraying the clan. *Holy symbol:* a drum painted with your clan's animal. *Enemies:* Shakak, Hastsezini and Tobadzistsini; the Tiger Clan's dark worship.
+**For shamans.** *Asks:* keep Tavoruk's laws; honor the animals and your clan. *Forbids:* wasteful killing; betraying the clan. *Holy symbol:* a drum painted with your clan's animal. *Enemies:* Shakak, Hastsezini and Tobadzistsini; the Jaguar Clan's dark worship.
 
 ### Amaret: its ancient gods
 
@@ -387,7 +387,7 @@ The Wailani honor the akua through priests called kahuna: **Pele** (N) of the vo
 - Dwarves: **Moradin, the Soul Forger** (L), maker of the dwarves; **Clanggedin** (L), battle; **Dumathoin** (N), the secrets beneath the mountains; **Abbathor** (C), greed.
 - Halflings: **Yondalla** (L), the Provider and Protector.
 - Gnomes: **Garl Glittergold** (L), humor and gemcutting.
-- Humanoids: **Gruumsh** (C), the one-eyed god of the orcs; **Maglubiyet** (C) of the goblins; **Kurtulmak** (C) of the kobolds; **Grokhar** (C), the Red Orcs' king, who they believe became a god.
+- Humanoids: **Gruumsh** (C), the one-eyed god of the orcs; **Maglubiyet** (C) of the goblins; **Kurtulmak** (C) of the kobolds; **Grokhar** (C), the Painted Orcs' king, who they believe became a god.
 
 **For clerics of the elven gods.** *Asks:* protect the forests and your kin. *Forbids:* harming the Tree of Life. *Holy symbol:* a silver leaf, or a crescent moon. *Enemies:* orcs; Lolth, the Spider Queen.
 
@@ -411,9 +411,9 @@ The Tolmani and the free peoples of the southern jungles honor **Quetzalcoatl, t
 
 > **For your character.** What is your favorite oath? Which tongue do you wish you spoke?
 
-**Coins.** Every nation mints its own coins, but across the Known World they are struck to the same three weights, matching Old-School Essentials' gold, silver and copper pieces: 1 gold piece (gp) = 10 silver pieces (sp) = 100 copper pieces (cp). Platinum and electrum coins exist but are rare. Foreign coins are accepted in every port, and money-changers will swap them for a small fee.
+**Coins.** Every nation mints its own coins, but across the Charted World they are struck to the same three weights, matching Old-School Essentials' gold, silver and copper pieces: 1 gold piece (gp) = 10 silver pieces (sp) = 100 copper pieces (cp). Platinum and electrum coins exist but are rare. Foreign coins are accepted in every port, and money-changers will swap them for a small fee.
 
-**Tongues.** **Aurelian** is the common tongue of trade and travel across the Known World; nearly every merchant, sailor and official speaks it, and it is the "Common" of the rules. Each people also keeps its own tongue:
+**Tongues.** **Aurelian** is the common tongue of trade and travel across the Charted World; nearly every merchant, sailor and official speaks it, and it is the "Common" of the rules. Each people also keeps its own tongue:
 
 - **Human tongues:** Aurelian; Caelanthine; the Tuath's Celtic tongue, which the Aurelians call Tuathian; the Northern tongue of the Reaches; Torghul; Qasiri; the Wailani tongue of Corallis; Amareti; the tongues of Veyrecourt's principalities, such as Averoignian and Morathine; the tongues of the Tavoruk clans; and the speech of distant lands.
 - **Demihuman tongues:** Elvish, Dwarvish, Gnomish and the halflings' own tongue, each with regional dialects.
@@ -436,13 +436,13 @@ You can tell where a traveler comes from by how they swear.
 | **Northmen** | "Thor's hammer!" "Odin's eye!" "May Hel have you in your bed" (a death without glory). | "Fire fell once; the skalds say it will again." "Never trust a calm sea." |
 | **Corallis** | "Pele keep me." "May Kanaloa drink you." | "The sea is free; the crown is won." |
 | **Saltmere** | "By the Guild!" "Maldred return!" "Short-weight" (a cheat). | "Every cargo has two prices: ours and theirs." "A guild forgets nothing." |
-| **The Tavoruk clans** | "Tavoruk sees." "By the four winds!" "Tiger-hearted" (a traitor). | "The plateau was raised for us; we keep it." "Walk softly; the animals are listening." |
+| **The Tavoruk clans** | "Tavoruk sees." "By the four winds!" "Jaguar-hearted" (a traitor). | "The plateau was raised for us; we keep it." "Walk softly; the animals are listening." |
 | **Amareti** | "By the Ankh!" "Thoth records it." "May your name be forgotten." | "Every name spoken lives." "The gods were old before the empire." |
 | **Elves** | "Corellon's bow!" "By the Tree." "Leaf-blighted" (rotten or doomed). | "A thousand years is a long time to hold a grudge, but not too long." |
 | **Dwarves** | "By the Forge!" "Moradin's hammer!" "Unfinished!" (a dwarf's harshest word for poor work). | "Remember Stonegate." "Stone forgets nothing, and neither do we." |
 | **Halflings** | "Yondalla's apron!" "Orc-bait" (a coward). | "A full larder is a full heart." "We rose three times; we can rise again." |
 
-## Names of the Known World
+## Names of the Charted World
 
 > **For your character.** What does your name say about your family? Do you have a nickname, and who gave it to you?
 
@@ -451,26 +451,26 @@ A name tells others where you were born and often who your family is. Use these 
 | People | How names work | Given names | Family names and epithets |
 | --- | --- | --- | --- |
 | **The Tuath** | A given name, then "mac" (son of) or "ní" (daughter of) and a parent's name, and the clan for formal occasions | Aodh, Bran, Cormac, Fergus, Brigid, Deirdre, Niamh, Siobhan | mac Fergusa, ní Bhriain; of Clann Mara |
-| **Aurelians** | Given name and family name, long and grand among the nobility | Aurek, Olliver, Livia, Cassian, Severina, Galerius | Valdren, Jorvane, Pelleran, Calvaris, Marcellan |
+| **Aurelians** | Given name and family name, long and grand among the nobility | Aurek, Theron, Livia, Cassian, Severina, Galerius | Valdren, Jorvane, Pelleran, Calvaris, Marcellan |
 | **Caelanthines** | A single given name for most; the great add a title or place | Seraphine, Corathen, Orlian, Caelas, Talmir, Lucenne | the Wise; of Caela; Emperor, Queen or Lord before the name |
 | **Veyreans** | Many peoples' names side by side; princes add their principality | Lucien, Kasimir, Agathe, Bogdan | de Maurival, Haalendoorn; Prince of Nouvelle Averoigne |
-| **Callowmerians** | Plain given name and family name, often a trade or a place | Benedict, Edmund, Rosalind, Vardon, Piers, Ansel | Marrow, Galloway, Mercer, Ashwell |
-| **Qasiri** | A given name, "ibn" (son of) or "bint" (daughter of) and the father's name, and often a tribe or place | Suleiman, Abdallah, Hamid, Yasmin, Fatima | ibn Hamid, al-Sahir, of the Makhrani (a Qasiri people) |
-| **Torghul** | A single name, with "Khan" for a chief and a clan or tribe for strangers | Orghai, Tolugai, Baka, Chibai, Muhuli | Khan; of the Merget; of the Borgai |
-| **Northmen** | A given name and a father's name: -son for sons, -dottir for daughters | Hakon, Ragnvald, Hrolf, Ingrid, Sigrid, Thrainkell | Torson, Haraldsdottir; epithets such as the Bold or the Just |
+| **Callowmerians** | Plain given name and family name, often a trade or a place | Benedict, Edmund, Rosalind, Vardon, Piers, Aldric | Marrow, Galloway, Mercer, Ashwell |
+| **Qasiri** | A given name, "ibn" (son of) or "bint" (daughter of) and the father's name, and often a tribe or place | Idris, Abdallah, Hamid, Yasmin, Fatima | ibn Hamid, al-Sahir, of the Makhrani (a Qasiri people) |
+| **Torghul** | A single name, with "Khan" for a chief and a clan or tribe for strangers | Orghai, Tolugai, Bayan, Arslan, Toghan | Khan; of the Merget; of the Borgai |
+| **Northmen** | A given name and a father's name: -son for sons, -dottir for daughters | Hakon, Ragnvald, Hrolf, Ingrid, Sigrid, Hallvard | Torson, Haraldsdottir; epithets such as the Bold or the Just |
 | **Corallis** | Wailani names, or the mixed names of settlers' descendants, with nicknames common | Haddon, Tobias, Mad Garrow, Black Heel | Grenlowe; a nickname earned in the Trial or at sea |
 | **Saltmere** | A given name and a family name, which is usually also the name of the family's guild-clan | Oren, Mirabel, Halric, Galen, Bram | Ventrel, Vasquel, Tarrow, Siveth, Vosk |
-| **The Tavoruk clans** | A given name and a name earned from an animal or deed | Tavoruk, Yanauluha, Kesh, Yaelu, Qagwaaz | Running Elk, Stoneribs, Tigerstripes, Turtlerider |
-| **Amareti** | Long, solemn names honoring the gods | Nebkharu, Aketheti | a number for kings: Nebkharu XXIII |
+| **The Tavoruk clans** | A given name and a name earned from an animal or deed | Tavoruk, Yanauluha, Kesh, Yaelu, Qagwaaz | Far Walker, Stoneribs, Jaguarclaw, Shellbearer |
+| **Amareti** | Long, solemn names honoring the gods | Nebkharu, Tiyanet | a number for kings: Nebkharu XXIII |
 | **Elves** | A flowing given name and a clan | Lethandrel, Iriel, Sorrindel, Alvendir, Elaria | of the Aerlinn, of the Larrani, Dawnbough |
 | **Dwarves** | A given name, the clan, and often a father's name | Thorvast, Durnhald, Hargal, Harbek, Brandar | Ironshield, Deepdelve; son of Thorvast |
-| **Halflings** | A given name and a homely family name | Gundo, Bram, Tamsin, Pip, Hollis | Quickhand, Burrowes, Thistlewick, the Clanless |
+| **Halflings** | A given name and a homely family name | Gundo, Bram, Tamsin, Pip, Hollis | Quickfinger, Burrowes, Thistlewick, the Clanless |
 
 ## The calendar
 
 > **For your character.** In which month were you born (see [Born under](#born-under))? What did your family do on New Year's Day, and who did you spend it with?
 
-Most of the Known World uses the **Aurelian calendar**, counting years **AC** (After Crowning, from the crowning of the first Emperor of Aurelion) and **BC** before it. The present year is 1000 AC.
+Most of the Charted World uses the **Aurelian calendar**, counting years **AC** (After Crowning, from the crowning of the first Emperor of Aurelion) and **BC** before it. The present year is 1000 AC.
 
 **The year** has twelve months of 28 days each, 336 days in all, with four seven-day weeks to the month. Match it to the real calendar month for month rather than day for day.
 
@@ -495,7 +495,7 @@ Seasons begin on the first of Thawmoon (spring), Brightmoon (summer), Harvestmoo
 
 **Other reckonings.** Some peoples keep their own count alongside the Aurelian. Deepcairn counts its years from the Battle of Stonegate Pass (1492 in 1000 AC); Saltmere counts its nationhood from 850 AC; and Caelanthe counts from the founding of its empire about 1000 BC, so 1000 AC is the Caelanthine year 2000.
 
-## The history of the Known World
+## The history of the Charted World
 
 > **For your character.** Find your family's event (see [Your family's story](#your-familys-story)). What does your family say happened, and what do you suspect really happened? Which of these legends do you believe?
 
@@ -512,21 +512,21 @@ Every northern people tells some version of the same tale. Long ago, before the 
 | c. 2800 BC | Elven lore tells that the elves' southern homeland was lost in the War of the Gods. A quarrel over dangerous magic divided the survivors, and Thalorien led those who rejected it on a long march north. |
 | c. 2500 BC | As the ice retreats, gnomes and dwarves settle the hills and mountains of the north. |
 | c. 2100 BC | Thalorien's people reach the Eldwood. The Ventrel and Vasquel clans break away and settle in what is now southern Valdren. |
-| c. 2000 BC | The Torghul arrive on the steppes. The first humans settle the coasts and islands of the Northern Reaches. The humanoid tribes, orcs, goblins, ogres, giants and trolls, spread across the wild lands. |
+| c. 2000 BC | The Torghul arrive on the steppes. The first humans settle the coasts and islands of the Fjordlands. The humanoid tribes, orcs, goblins, ogres, giants and trolls, spread across the wild lands. |
 | 1800 BC | Thalorien plants the first Tree of Life and passes from the world; the elves believe he became a god. The dwarves say that in the same age Moradin remade their people at his forge, to resist sorcery and corruption. |
 | c. 1750–1700 BC | Eruptions and earthquakes split land away from the southern coast, forming the islands of Corallis and Saltmere. The Wailani and the Ventrel elves are left on the new islands, and the Vasquel later sail to join them. |
 | 1725–1709 BC | King Gorvak raises the Great Horde of the humanoids and ravages Frostholm and the steppes, where the warlord Ulzhai-Khan joins him. Ulzhai-Khan betrays Gorvak at the Battle of Tsagaan (1709), and the horde splinters into the land that becomes the Shattered Reach. |
-| 1701–1681 BC | Faith in the Eternal Sky revives, and the Torghul turn on Ulzhai-Khan. He builds a fortress in the Shattered Reach and raids the borders of Veyrecourt and Torghul until 1688, when he disappears and is believed dead. Baka becomes the first Khan of all the Torghul; his poisoning (1681) begins the first War of Succession. |
-| 1700 BC | **A great cataclysm** tears the Shattered Reach into a maze of canyons, buries Gorvak's horde and scorches the steppes into the Land of Black Sand. The elves of Veyrecourt vanish. No one knows what caused it. |
-| 1675 BC | Qagwaaz tames horses and unites the tribes that become the Horse Clan. His people say he never truly died. |
+| 1701–1681 BC | Faith in the Eternal Sky revives, and the Torghul turn on Ulzhai-Khan. He builds a fortress in the Shattered Reach and raids the borders of Veyrecourt and Torghul until 1688, when he disappears and is believed dead. Bayan becomes the first Khan of all the Torghul; his poisoning (1681) begins the first War of Succession. |
+| 1700 BC | **A great cataclysm** tears the Shattered Reach into a maze of canyons, buries Gorvak's horde and scorches the steppes into the Glass Steppe. The elves of Veyrecourt vanish. No one knows what caused it. |
+| 1675 BC | Qagwaaz tames horses and unites the tribes that become the Stallion Clan. His people say he never truly died. |
 | c. 1500 BC | Tavoruk legend tells that the Xocani priests turned from Quetzalcoatl, the Law-Giver, to Tezcatlipoca, the Smoking Mirror, and only the ruler Tavotzin resisted. Driven out, he founded a hidden refuge in the caverns beneath the jungle, which the priests found and destroyed (1420 BC). |
 | c. 1500 BC | The Tuath, a bronze-working people, are living in what is now Valdren and spreading into Callowmere. |
-| 1485–1450 BC | Chibai Khan makes himself Lord of the Steppes. A second War of Succession follows his death. |
+| 1485–1450 BC | Arslan Khan makes himself Lord of the Steppes. A second War of Succession follows his death. |
 | c. 1400 BC | Tavotzin, now called Tavoruk, unites the scattered southern peoples as the Children of Tavoruk. The Tuath fall under the rule of the jackal-headed Sabuti. Durnhald finds the great cavern of Drunmor, and Thorvast I becomes the second king of the dwarves. |
-| c. 1300 BC | The halflings arrive at Fennerly and meet the Gentle Folk, a fading elven people. |
-| 1263–1254 BC | King Grokhar dies, and his orc tribe, the Red Orcs, worships him as its war god. The Red Orcs conquer the Tavoruk clans (1257), then split into three nations, one of which moves into the Shattered Reach. |
+| c. 1300 BC | The halflings arrive at Fennerly and meet the Quiet Folk, a fading elven people. |
+| 1263–1254 BC | King Grokhar dies, and his orc tribe, the Painted Orcs, worships him as its war god. The Painted Orcs conquer the Tavoruk clans (1257), then split into three nations, one of which moves into the Shattered Reach. |
 | c. 1100 BC | The Maldredists tell that Maldred led their ancestors to Cinderholm, in the isles that became Saltmere, and founded Maldred's Landing, then vanished from a volcanic peak on Cinderholm, promising to return. |
-| 1000 BC | **The Song of the Hound.** Gnolls invade the Tuath's lands, and the Sabuti abandon the Tuath. Cú Chulainn of Dún Lavv, Scáthach of Dún Scáith and the huntsman who will become the Master of the Hunt hold the Ford of the Bolga until the gnolls withdraw, but only a fifth of the Tuath survive. The Song says Lugh taught the Hound the arts of war, that he died bound to a standing stone so that he would die on his feet, and that the Tuath's gods raised him up to watch over them. |
+| 1000 BC | **The Song of the Hound.** Gnolls invade the Tuath's lands, and the Sabuti abandon the Tuath. Cú Chulainn of Dún Laoch, Scáthach of Dún Scáith and the huntsman who will become the Master of the Hunt hold the Ford of the Bolga until the gnolls withdraw, but only a fifth of the Tuath survive. The Song says Lugh taught the Hound the arts of war, that he died bound to a standing stone so that he would die on his feet, and that the Tuath's gods raised him up to watch over them. |
 | 1000 BC | Orcs conquer the halflings' lands. Other hordes march against the dwarves of King Brandar III. |
 | c. 1000 BC | The wizard Corathen becomes the first Emperor of Caelanthe. |
 
@@ -534,10 +534,10 @@ Every northern people tells some version of the same tale. Long ago, before the 
 
 | Date | Event |
 | --- | --- |
-| 965–912 BC | The halflings rise against the orcs (965) and found Hindon. The orcs return (938), dwarves under Hargal Stonemantle take the land (929), and in the Second Rising (912) the halflings free themselves again. |
+| 965–912 BC | The halflings rise against the orcs (965) and found Brackenford. The orcs return (938), dwarves under Hargal Stonemantle take the land (929), and in the Second Rising (912) the halflings free themselves again. |
 | 811–784 BC | The halfling lords fall to feuding, and the orcs enslave the halflings under the orc-king Ghurzak. |
-| c. 800 BC | Tavoruk returns, breaks the Red Orcs and raises the Tavoruk Plateau by the power of Quetzalcoatl, the Law-Giver. He then passes from the world, and his people believe he became a god. The Shaela elves settle in Caelanthe. The followers of Sorrindel settle Sylvaine, and Callowmere's human clans build their first towns. |
-| c. 795 BC | Kesh Tigerstripes turns the Tiger Clan to the worship of Tezcatlipoca. Stoneribs of the Bear Clan dies fighting him, and the clans say he still wanders the plateau, testing their champions. |
+| c. 800 BC | Tavoruk returns, breaks the Painted Orcs and raises the Tavoruk Plateau by the power of Quetzalcoatl, the Law-Giver. He then passes from the world, and his people believe he became a god. The Shaela elves settle in Caelanthe. The followers of Sorrindel settle Sylvaine, and Callowmere's human clans build their first towns. |
+| c. 795 BC | Kesh Jaguarclaw turns the Jaguar Clan to the worship of Tezcatlipoca. Stoneribs of the Cave Bear Clan dies fighting him, and the clans say he still wanders the plateau, testing their champions. |
 | 747–572 BC | The halflings win their Third Rising (744) and, in the Time of Heroes, take back their land. Gundo the Clanless becomes the first Sheriff (609), and at his death the land is divided into five Hollows under a Council of Sheriffs (572). |
 | 700 BC | Sorrindel is acclaimed king of Sylvaine. |
 | c. 500 BC | The Tuath, deep in a dark age, drift apart into clans; *The Song of the Hound*, kept by their druids, is their only shared bond. The desert nomads who will become the Sahruni take up the gods of the oasis cities. Caelanthe takes the old kingdom of Amaret, on the Isle of Daybreak, as a province. |
@@ -548,56 +548,56 @@ Every northern people tells some version of the same tale. Long ago, before the 
 | Date | Event |
 | --- | --- |
 | 493–492 BC | Queen Mozgra raises a new Great Horde and marches on the dwarves. The **Battle of Stonegate Pass** (492) destroys it and secures Deepcairn; the dwarves count their years from it. The routed hordes scatter south and west. |
-| 490 BC | Kobolds overrun the gnomes of the Northern Reaches and wipe them out. |
+| 490 BC | Kobolds overrun the gnomes of the Fjordlands and wipe them out. |
 | 475 BC | Dwarven explorers meet the desert nomads and open trade. |
 | 452 BC | Yanauluha, the First Priest of the Tavoruk clans, dies after an unnaturally long life; the clans believe he still watches over their priests. |
 | 350–250 BC | Sorrindel gives up Sylvaine's throne to follow Thalorien's path (350), and Alvendir becomes king. Sorrindel passes from the world (250); the elves believe he joined Thalorien among the gods. |
 | 192–190 BC | Caelanthe conquers the Aurelian tribes after a long and bitter struggle, and its wizards rule them for nearly two centuries. |
-| c. 100 BC | In the Lost Valley, descendants of the Tuath rise against the Sabuti, beginning a war that still goes on. |
+| c. 100 BC | In the Sealed Glen, descendants of the Tuath rise against the Sabuti, beginning a war that still goes on. |
 | 98 BC | The dwarves rebel against King Harbek and found the dwarven Senate. |
 | 50 BC | The Thessaran Empire of the far south collapses under tyranny, decadence and endless wars. Its learning and law pass to Aurelion. |
 | 2 BC | Cassian Marcellan and the general Andrion lead Aurelion in revolt and kill its Caelanthine rulers. |
-| **0 AC** | **The Crowning.** Caelanthe makes peace. Cassian, driven mad by Caelanthine magic, dies, and Andrion is crowned the first Emperor of Aurelion; a Deepcairn dwarf designs his palace. The Tuath begin to recover, the Larrani elves and Highforge gnomes settle among them, and halfling shipmasters open sea trade along the coasts. |
+| **0 AC** | **The Crowning.** Caelanthe makes peace. Cassian, driven mad by Caelanthine magic, dies, and Andrion is crowned the first Emperor of Aurelion; a Deepcairn dwarf designs his palace. The Tuath begin to recover, the Larrani elves and Brasshollow gnomes settle among them, and halfling shipmasters open sea trade along the coasts. |
 
 ### 0–500 AC
 
 | Date | Event |
 | --- | --- |
 | 20 AC | Andrion dies. His widow, **Livia the Justiciar**, holds the empire together, makes every free subject a citizen and founds the Senate. |
-| 21–88 AC | Ansel Callowmere declares himself king (21). Orcs end his line (88), and the elves of Sylvaine back Tobin Ashwell as the first of the Callow Kings. |
-| 100 AC | Muhuli Khan drives the Makhrani out of the steppes. Lethandrel becomes king of Sylvaine. |
+| 21–88 AC | Aldric Callowmere declares himself king (21). Orcs end his line (88), and the elves of Sylvaine back Tobin Ashwell as the first of the Callow Kings. |
+| 100 AC | Toghan Khan drives the Makhrani out of the steppes. Lethandrel becomes king of Sylvaine. |
 | 130 AC | Elves from beneath the earth, the shadow elves, ask Sylvaine for a home; King Lethandrel turns them away. |
 | 150–250 AC | Aurelian, then Caelanthine, colonies spread along Qasirah's coasts, driving the Sahruni into the desert. Caelanthines found New Caelanthe in the Saltmere isles. |
-| 276–300 AC | The humans and elves of the Saltmere isles meet and trade, clash over slaving (284) and make peace. The water elves found Seahome. |
+| 276–300 AC | The humans and elves of the Saltmere isles meet and trade, clash over slaving (284) and make peace. The water elves found Tidehaven. |
 | 293 AC | The last orc tribes are driven out of Callowmere. |
 | 313 AC | The Hollenfelders, who hold that conquered peoples should be slaves rather than citizens, rebel and besiege Aurelion. Emperor Basilius II defeats them and tears down the walls of Hollenfeld. |
 | 360 AC | Maldred traders carry slaves for Aurelion, and bring halfling slaves to the Saltmere isles. |
 | 395 AC | The **Morathine**, a proud people of wizards, come to Veyrecourt and settle it. They build Brael in 450. |
 | 400 AC | Dún Mara, the Tuath's chief town, grows into a trading port, and Aurelian clerics first write down *The Song of the Hound*. Traders bring lycanthropy and vampirism to the Tuath's woods and, by 410, to seaside kingdoms across the region. Austrheim's raiders range from Aurelion to Frostholm. |
-| 443–445 AC | **The Silver Purge:** elven and human expeditions cleanse Greyholm, in the Saltmere isles, of lycanthropes. |
-| 450 AC | Bram Quickfinger leads a halfling slave revolt; the freed halflings settle Open Isle. |
-| 475–488 AC | The forest elves found Verdon (475). Hakon the Bold unites Austrheim (478). Halric Tarrow founds the city of Brinehold (488). |
+| 443–445 AC | **The Harrowing of Greyholm:** elven and human expeditions cleanse Greyholm, in the Saltmere isles, of lycanthropes. |
+| 450 AC | Bram Quickfinger leads a halfling slave revolt; the freed halflings settle Bramble Isle. |
+| 475–488 AC | The forest elves found Greenquay (475). Hakon the Bold unites Austrheim (478). Halric Tarrow founds the city of Brinehold (488). |
 
 ### 500–900 AC
 
 | Date | Event |
 | --- | --- |
-| 500 AC | Aurelion and Caelanthe begin three centuries of on-and-off colonial wars in Qasirah, and Maldred traders grow rich carrying for both. Hakon's sons settle the Northern Reaches mainland. |
+| 500 AC | Aurelion and Caelanthe begin three centuries of on-and-off colonial wars in Qasirah, and Maldred traders grow rich carrying for both. Hakon's sons settle the Fjordlands mainland. |
 | 500–527 AC | Big Chief Slobbertusk unites the Shattered Reach, besieges Coldbridge and sacks it (523). Captured and then ransomed back (525–526), he is assassinated by adventurers in 527. |
 | 550 AC | The renegade wizard Vellodrin opens portals and brings an army of beast-men into Sylvaine. Sylvaine's wizards close the portals and drive out the Callowmerians who invaded behind him. |
 | 560 AC | Sylvaine and Callowmere together crush a shadow elf invasion. |
 | 570–602 AC | Halfling outcasts settle Corallis (570), and Aurelion builds prisons there. Aurelion seizes the islands and the halflings' ships (586), and the halflings turn to piracy. Mad Garrow's prisoners, with the Wailani, drive out the Aurelians and found the **Kingdom of Corallis** (600–602). |
 | 614 AC | Ragnvald the Just founds the Kingdom of Vesthavn. |
 | 645–662 AC | A Great Khan's invasion of Veyrecourt is broken at Ravenhorn Pass (645), and a Morathine invasion of Torghul is massacred on the steppes (662). |
-| 691–713 AC | Galen Vasquel founds the Saltmere Compact (691). Corallis's Honor Island wizards launch dragon-prowed fire-ships, which destroy an Aurelian patrol (713) and make Corallis a sea power. |
-| 700 AC | Iriel takes Sylvaine's throne. An orc horde is destroyed at the Battle of Blackflame in the Hollows. |
+| 691–713 AC | Galen Vasquel founds the Saltmere Compact (691). Corallis's Starwatch Isle wizards launch dragon-prowed fire-ships, which destroy an Aurelian patrol (713) and make Corallis a sea power. |
+| 700 AC | Iriel takes Sylvaine's throne. An orc horde is destroyed at the Battle of Shadowfire in the Hollows. |
 | 730–788 AC | Settlers pour into Veyrecourt and war with the Morathine. Caelanthe, which counts the Morathine's magic as heresy, sends the wizard Irzhaldan (786), who crushes them at Braestan (788) and makes Veyrecourt a Caelanthine dominion. |
-| 800 AC | Suleiman Al-Sahir is born. The Orcwars ravage the lands around the Shattered Reach. |
-| 802–803 AC | A plague out of the Shattered Reach sweeps Veyrecourt during a gold rush. The dwarves are blamed and hunted in the Years of Infamy, and have hated Veyreans ever since. |
+| 800 AC | Idris Al-Sahir is born. The Orcwars ravage the lands around the Shattered Reach. |
+| 802–803 AC | A plague out of the Shattered Reach sweeps Veyrecourt during a gold rush. The dwarves are blamed and hunted in the Years of Shame, and have hated Veyreans ever since. |
 | 825–831 AC | **Al-Sahir** unites the desert tribes, expels the Caelanthines (827) and the Aurelians (828–830), and founds the **Emirates of Qasirah** (831). |
 | 828–829 AC | Lord Veyre defeats Irzhaldan, and the dwarves are expelled from Veyrecourt. He founds the **Republic of Veyrecourt** (829). |
-| c. 835–860 AC | Al-Sahir makes a pilgrimage to the oldest oasis temples to seek the gods' favor. The Nashid is written, the Eternal University and the Council of Preceptors are founded (858), and Al-Sahir retires (860). |
-| 845–875 AC | Veyrecourt builds its Great School of Magic. From 858 only wizards may be nobles, and the republic becomes the Principalities of Veyrecourt, ruled by its wizard-princes. |
+| c. 835–860 AC | Al-Sahir makes a pilgrimage to the oldest oasis temples to seek the gods' favor. The Nashid is written, the House of Wisdom and the Council of the Ulema are founded (858), and Al-Sahir retires (860). |
+| 845–875 AC | Veyrecourt builds its Arcanum of Veyre. From 858 only wizards may be nobles, and the republic becomes the Principalities of Veyrecourt, ruled by its wizard-princes. |
 | 850 AC | Saltmere dates its nationhood from this year. It closes its borders in 890. |
 | 867 AC | Corallis begins choosing its Fire-King and Fire-Queen each year by the Trial of the Fire Mountain. |
 
@@ -607,20 +607,20 @@ Every northern people tells some version of the same tale. Long ago, before the 
 | --- | --- |
 | 900 AC | Aurelion conquers Dún Mara, renames it Glasshaven and claims the Tuath's lands as Tuathia. Al-Sahir's death is announced; his followers believe he won immortality. |
 | 919–926 AC | Tolugai Khan's Torghul Horde attacks the Skaldmark Freeholds, destroying Hjalvik, and Tolugai dies in the attempt (926). |
-| 927–934 AC | The Great Merger: Callowmere's merchant families create the Merchants' Council and the office of Chancellor. |
+| 927–934 AC | The Great Charter: Callowmere's merchant families create the Merchants' Council and the office of Chancellor. |
 | 959–962 AC | **War between Aurelion and Caelanthe.** Caelanthine forces storm Aurelion and kill Emperor Severinus V. The gladiator Galerius the Brave drives them out, marries the emperor's daughter and takes the throne as Galerius I. |
 | 970 AC | Aurek Valdren trades his family lands to the emperor for Tuathia, which becomes the **March of Valdren**. He puts down a revolt by Clann Mara, Dún Mara's old ruling clan. |
 | c. 970 AC | Rashid the Lampbearer preaches the **Path of the Lamp** in the markets of Al-Qasir and is exiled to the deep desert; his teaching spreads through the cities. |
 | 975 AC | King Durgash unites the Shattered Reach and creates the Legion. |
 | 984–996 AC | Orghai Khan unites the Torghul tribes and is proclaimed **Khan of Khans** (996). |
-| 985–992 AC | Empress Seraphine builds a fortress city at Caela in Frostholm and makes her son Lucenne its king (992). Galerius I begins conquering the Hinterlands of the southern continent (990). |
-| 989 AC | Baron von Raske of the Black Eagle Barony invades the Five Hollows and is beaten three times. |
+| 985–992 AC | Empress Seraphine builds a fortress city at Caela in Frostholm and makes her son Lucenne its king (992). Galerius I begins conquering the Southern Wilds of the southern continent (990). |
+| 989 AC | Baron von Raske of the Iron Crow Barony invades the Five Hollows and is beaten three times. |
 | 989–998 AC | Oren Ventrel becomes Saltmere's ruling guild master and reopens its borders (991). Assassins strike at him in 995 and 998. |
 | **1000 AC** | **The present.** Aurelion celebrates its thousandth year under Galerius I, and Caelanthe's Empress Seraphine watches; there has been no great war between them for forty years, and many believe one is due. Deepcairn counts 1,492 years since Stonegate Pass. Saltmere marks 150 years of nationhood. Orghai Khan turns Torghul strength outward. In the Five Hollows, trouble is stirring again. |
 
 ## Background tables
 
-Roll on these tables, or choose. They are meant to suggest a story, not to tie you down. The steps that use them are in [Making a character of the Known World](#making-a-character-of-the-known-world).
+Roll on these tables, or choose. They are meant to suggest a story, not to tie you down. The steps that use them are in [Making a character of the Charted World](#making-a-character-of-the-charted-world).
 
 ### Before you were an adventurer
 
@@ -690,7 +690,7 @@ Roll on these tables, or choose. They are meant to suggest a story, not to tie y
 
 ### Your family's story
 
-Every family in the Known World remembers something: a battle, a flight, a betrayal, a fortune made or lost. Roll 1d4 on your homeland's row, or choose, then roll 1d6 on *What your ancestor did*. You can read the event in [The history of the Known World](#the-history-of-the-known-world).
+Every family in the Charted World remembers something: a battle, a flight, a betrayal, a fortune made or lost. Roll 1d4 on your homeland's row, or choose, then roll 1d6 on *What your ancestor did*. You can read the event in [The history of the Charted World](#the-history-of-the-charted-world).
 
 | Homeland | 1 | 2 | 3 | 4 |
 | --- | --- | --- | --- | --- |
@@ -698,18 +698,18 @@ Every family in the Known World remembers something: a battle, a flight, a betra
 | **Valdren: the Aurelians** | The Hollenfelder rebellion (313 AC) | Aurelion takes Dún Mara (900 AC) | The war between Aurelion and Caelanthe (959–962 AC) | Duke Aurek's trade of his lands for Tuathia (970 AC) |
 | **Aurelion** | The revolt against Caelanthe and the Crowning (2 BC–0 AC) | Livia makes every free subject a citizen (20 AC) | The Hollenfelder rebellion (313 AC) | The war with Caelanthe, and Galerius the Brave (959–962 AC) |
 | **Caelanthe** | Corathen becomes the first emperor (c. 1000 BC) | The conquest of the Aurelian tribes (192–190 BC) | Irzhaldan's war on the Morathine (786–788 AC) | The fortress city of Caela (985–992 AC) |
-| **Veyrecourt** | The Morathine come to Veyrecourt (395 AC) | The settlers' wars (730–788 AC) | The plague and the Years of Infamy (802–803 AC) | Lord Veyre founds the republic (828–829 AC) |
-| **Callowmere** | Ansel Callowmere declares himself king (21 AC) | The last orcs driven out (293 AC) | Slobbertusk sacks Coldbridge (523 AC) | The Great Merger (927–934 AC) |
+| **Veyrecourt** | The Morathine come to Veyrecourt (395 AC) | The settlers' wars (730–788 AC) | The plague and the Years of Shame (802–803 AC) | Lord Veyre founds the republic (828–829 AC) |
+| **Callowmere** | Aldric Callowmere declares himself king (21 AC) | The last orcs driven out (293 AC) | Slobbertusk sacks Coldbridge (523 AC) | The Great Charter (927–934 AC) |
 | **Qasirah** | The colonies drive the Sahruni into the desert (150–250 AC) | Al-Sahir unites the tribes (825–831 AC) | Al-Sahir's pilgrimage (c. 835–860 AC) | Rashid the Lampbearer preaches (c. 970 AC) |
 | **Torghul** | The revolt against Ulzhai-Khan (1701–1681 BC) | The defeat at Ravenhorn Pass (645 AC) | Tolugai Khan's horde (919–926 AC) | Orghai becomes Khan of Khans (984–996 AC) |
-| **The Northern Reaches** | The first settlers on the coasts (c. 2000 BC) | Hakon the Bold unites Austrheim (478 AC) | Ragnvald the Just founds Vesthavn (614 AC) | Tolugai Khan's horde strikes the Skaldmark Freeholds, the Northmen's kin to the north (919–926 AC) |
-| **Corallis** | The land splits into islands (c. 1750–1700 BC) | The halfling outcasts and the Aurelian prisons (570–602 AC) | Honor Island's fire-ships (713 AC) | The first Trial of the Fire Mountain (867 AC) |
+| **The Fjordlands** | The first settlers on the coasts (c. 2000 BC) | Hakon the Bold unites Austrheim (478 AC) | Ragnvald the Just founds Vesthavn (614 AC) | Tolugai Khan's horde strikes the Skaldmark Freeholds, the Northmen's kin to the north (919–926 AC) |
+| **Corallis** | The land splits into islands (c. 1750–1700 BC) | The halfling outcasts and the Aurelian prisons (570–602 AC) | Starwatch Isle's fire-ships (713 AC) | The first Trial of the Fire Mountain (867 AC) |
 | **Saltmere** | Maldred leads the ancestors to the isles (c. 1100 BC) | Bram Quickfinger's slave revolt (450 AC) | Galen Vasquel founds the Saltmere Compact (691 AC) | The borders close (890 AC) and reopen (991 AC) |
-| **The Tavoruk clans** | Qagwaaz tames the horses (1675 BC) | The Red Orcs conquer the clans (1257 BC) | Tavoruk raises the plateau (c. 800 BC) | Kesh Tigerstripes turns the Tiger Clan (c. 795 BC) |
+| **The Tavoruk clans** | Qagwaaz tames the horses (1675 BC) | The Painted Orcs conquer the clans (1257 BC) | Tavoruk raises the plateau (c. 800 BC) | Kesh Jaguarclaw turns the Jaguar Clan (c. 795 BC) |
 | **Amaret** | A tomb opened that should have stayed shut | A priest who defied the Caelanthine governor | The war between Aurelion and Caelanthe (959–962 AC) | A family scroll older than Caelanthe itself |
 | **Sylvaine** | The long journey with Thalorien (c. 2800–2100 BC) | The first Tree of Life (1800 BC) | Vellodrin's beast-men (550 AC) | The shadow elf invasion (560 AC) |
-| **Deepcairn** | Moradin remakes the dwarves (1800 BC) | The Battle of Stonegate Pass (492 BC) | The founding of the Senate (98 BC) | The Years of Infamy and the expulsion from Veyrecourt (802–829 AC) |
-| **The Five Hollows** | The coming to Fennerly (c. 1300 BC) | The three Risings (965–744 BC) | The Battle of Blackflame (700 AC) | The Black Eagle's invasion (989 AC) |
+| **Deepcairn** | Moradin remakes the dwarves (1800 BC) | The Battle of Stonegate Pass (492 BC) | The founding of the Senate (98 BC) | The Years of Shame and the expulsion from Veyrecourt (802–829 AC) |
+| **The Five Hollows** | The coming to Fennerly (c. 1300 BC) | The three Risings (965–744 BC) | The Battle of Shadowfire (700 AC) | The Iron Crow's invasion (989 AC) |
 
 **What your ancestor did.**
 
@@ -752,7 +752,7 @@ Roll once. This is something your character has heard and believes. Some of thes
 | 3 | A dragon sleeps beneath the mountains of Deepcairn, and the dwarves pay it tribute. |
 | 4 | The wizard-princes of Veyrecourt trade in souls. |
 | 5 | The Hound will return when the Tuath are at their darkest hour, and that hour is near. |
-| 6 | The Baron of the Black Eagle has a vampire at his table. |
+| 6 | The Baron of the Iron Crow has a vampire at his table. |
 | 7 | The Great Khan of Torghul means to ride west, and Veyrecourt will be the first to burn. |
 | 8 | Elves never sleep; they only dream with their eyes open. |
 | 9 | Halflings are tougher than they look; three Risings prove it. |
@@ -778,7 +778,7 @@ Here is one character made with this book, step by step.
 
 **1. Ability scores.** Rolling 3d6 in order gives Strength 11, Intelligence 9, Wisdom 15, Dexterity 10, Constitution 13 and Charisma 12.
 
-**2. Homeland.** The player wants a character with deep roots in the land, and chooses **Valdren: the Tuath**, from the hills, where the clans still sing of Dún Lavv, the Hound's lost city. They find Valdren on the map, on the south coast.
+**2. Homeland.** The player wants a character with deep roots in the land, and chooses **Valdren: the Tuath**, from the hills, where the clans still sing of Dún Laoch, the Hound's lost city. They find Valdren on the map, on the south coast.
 
 **3. Class.** With a good Wisdom, a cleric. Following the rules, the player trades 2 points of Strength for 1 of Wisdom (Strength 9, Wisdom 16), and rolls a 5 on her hit die; with Constitution 13 (+1) she has 6 hit points.
 
@@ -802,18 +802,18 @@ Here is one character made with this book, step by step.
 
 Siobhan is ready to play: a young healer-priestess who has left the hills with a hearth-stone in her pack, a feud her own family started, a second sight she will not talk about, and the conviction that the Hound is coming.
 
-## Known World background sheet
+## Charted World background sheet
 
 Copy this onto your character sheet, or photocopy it. The second column tells you where each answer comes from.
 
 |  | Where to find it | Your character |
 | --- | --- | --- |
-| **Name** | [Names of the Known World](#names-of-the-known-world) |  |
-| **Homeland** | [Homelands of the Known World](#homelands-of-the-known-world) |  |
+| **Name** | [Names of the Charted World](#names-of-the-charted-world) |  |
+| **Homeland** | [Homelands of the Charted World](#homelands-of-the-charted-world) |  |
 | **Alignment** | [Making a character at a glance](#making-a-character-at-a-glance) |  |
 | **Native tongue** | [Homeland lookup](#homeland-lookup) |  |
 | **Other languages** | [Making a character at a glance](#making-a-character-at-a-glance) |  |
-| **Faith** | [Homeland lookup](#homeland-lookup); [The gods of the Known World](#the-gods-of-the-known-world) |  |
+| **Faith** | [Homeland lookup](#homeland-lookup); [The gods of the Charted World](#the-gods-of-the-charted-world) |  |
 | **Trade** | [Before you were an adventurer](#before-you-were-an-adventurer) |  |
 | **Your family** | [Before you were an adventurer](#before-you-were-an-adventurer) |  |
 | **Debt or bond** | [Before you were an adventurer](#before-you-were-an-adventurer) |  |

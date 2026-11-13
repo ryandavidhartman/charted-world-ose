@@ -1,10 +1,10 @@
-# The Known World (GAZ00, OSE)
+# The Charted World (GAZ00, OSE)
 
 GAZ00 is one of 17 units in the full project (see `../CLAUDE.md` at the repo
 root for the whole scope and status of the other sixteen) — the only one that
 isn't a conversion of an original TSR Gazetteer. It's new material covering
 what's common to the whole campaign: a three-book PDF series for an
-Old-School Essentials (OSE) take on the Known World (Mystara), set in 1000
+Old-School Essentials (OSE) take on the Charted World (Mystara), set in 1000
 AC. Each book is a self-contained Python/WeasyPrint build in its own kit
 folder, with its own `CLAUDE.md` for the details specific to that book.
 
@@ -14,7 +14,7 @@ folder, with its own `CLAUDE.md` for the details specific to that book.
 |---|---|---|
 | Player's Guide | `Player Book/pgkit/` | `Player Book/The_Known_World_Players_Guide.pdf` |
 | DM's Book | `DM Book/dmkit/` | `DM Book/The_Known_World_DMs_Book.pdf` |
-| Gods of the Known World | `gods/source/` | `gods/Gods_of_the_Known_World.pdf` |
+| Gods of the Charted World | `gods/source/` | `gods/Gods_of_the_Known_World.pdf` |
 
 Open a kit folder to work on that book — its `CLAUDE.md` there has the chapter
 list, image maps, and open items. This file only covers what's shared across all
@@ -76,7 +76,7 @@ copy it again.
 
 - Page: cream `#fbf6ea`, dark red `#8b1a1a` Uncial headings, EB Garamond body,
   two columns.
-- Header: "The Known World" (series name) at top left, chapter title at top
+- Header: "The Charted World" (series name) at top left, chapter title at top
   right. Footer: the individual book's title (not the series name) and the page
   number.
 - `style.css` is forked per book from a common base — each adds its own footer
@@ -99,7 +99,7 @@ kit's own `CLAUDE.md`, with a `prepare_images.py` script in each kit folder):
 - Raw/original renders live in each book's own `images/` folder next to its kit
   folder (e.g. `DM Book/images/`), one level up from `img/`.
 - The DM's Book and Player's Guide both place `img/map.jpg` as a full-bleed
-  page early in the book, captioned "The Known World, 1000 AC." Since
+  page early in the book, captioned "The Charted World, 1000 AC." Since
   2026-10-27 these are the project's own maps from `planning/experimental/`:
   the Player's Guide uses `New World Stylized 4x.jpg` (a 4× Real-ESRGAN upscale of `New World Stylized.jpg`) resized to 3000px wide, and the DM's
   Book uses the labeled `New World Hex.png`, converted to a 2400px JPEG.

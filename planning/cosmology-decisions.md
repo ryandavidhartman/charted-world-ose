@@ -10,7 +10,7 @@ Design decisions, 2026-10-16/17. All are now applied in the Gods book, the Campa
 - **The Maker** made the world and its peoples (c. 6000 BC), then fell silent. Its nature (ultimate god vs demiurge) is deliberately left open.
 - **The Unmade** slept beneath the world's foundations. **The Cthulhu Mythos beings are the Unmade.**
 - **The godless age (6000–3000 BC):** no gods existed. The Ysari bargained with the only powers there were, the sleeping Unmade.
-- **Gods are born from mortal prayer** (3000 BC onward). Their power follows their worshippers; they travel with their peoples; a forgotten god dies; mortals can be raised by worship (Tavoruk and Cú Chulainn confirmed; Grokhar raised by the Red Orcs; Al-Sahir might yet be).
+- **Gods are born from mortal prayer** (3000 BC onward). Their power follows their worshippers; they travel with their peoples; a forgotten god dies; mortals can be raised by worship (Tavoruk and Cú Chulainn confirmed; Grokhar raised by the Painted Orcs; Al-Sahir might yet be).
 - **The War of the Gods (3000 BC)** replaces the Great Rain of Fire. Every creation myth is one people's memory of it.
 - **The Binding:** the gods sealed the Unmade with Elder Signs but could not destroy them. In 1000 AC the Binding is weakening.
 
@@ -22,7 +22,7 @@ Design decisions, 2026-10-16/17. All are now applied in the Gods book, the Campa
 - Phranax (Ulzhai-Khan's lich patron) → **Hastur**.
 - Thanatos (Hollenfelder creed) and the corrupter of Nekhara → **Nyarlathotep**.
 - Bethgor (Maldred slave cult) → **Cthulhu's cult**. Drazoggoth → **Gruumsh** (a god).
-- **Sillith is split three ways:** **Tezcatlipoca** (a god: Xocani corruption, Itzaran, the Tiger Clan, Gorzhul's Blue Knife); **Lolth** (a god: the underground elves and the Umbreth betrayal); **Nyarlathotep** (Nekhara, the Hollenfelders, the Master of the Desert Nomads).
+- **Sillith is split three ways:** **Tezcatlipoca** (a god: Xocani corruption, Itzaran, the Jaguar Clan, Gorzhul's Obsidian Fang); **Lolth** (a god: the underground elves and the Umbreth betrayal); **Nyarlathotep** (Nekhara, the Hollenfelders, the Veiled Master).
 
 ## The Tuath: Valdren as Celts vs Rome (decided 2026-10-16)
 - The Traldar are fully Celtic. **Tuath** is their self-name; *Tuathia/Tuathians* are Aurelian exonyms. Valdren is the Celts-vs-Rome story.
@@ -33,14 +33,14 @@ Design decisions, 2026-10-16/17. All are now applied in the Gods book, the Campa
 
 ## New Gods book entries (2026-10-17)
 - **Aelvorn**, the Light Below: lesser god, Neutral, born 1104 BC of the shadow elves' prayers; his shamans (max 9th level) choose the kings and teach that he is older than the sun.
-- **Grokhar**, the Red King: demigod, Chaotic, the Red Orcs' king (d. 1263 BC) raised by their worship; feuds with Gruumsh's cult.
+- **Grokhar**, the Red King: demigod, Chaotic, the Painted Orcs' king (d. 1263 BC) raised by their worship; feuds with Gruumsh's cult.
 
 ## The Gods of Amaret (2026-10-17)
 - New Gods book chapter, placed after the Oasis Cities. **Veiled**: it never names Nekhara or Nyarlathotep; Amaret's gods came from "a lost homeland whose people forgot them" (the DM's Book holds the secret).
 - All 17 D&DG Egyptian gods get full entries, plus Apep, Minions of Set, Flame Snakes, the Phoenix and the True Ankh.
 - **Starved gods rule:** each counts one tier below its D&DG rank (hp ×¾, spell immunity −25); Apshai stays a demigod at ¾ hp. **Anubis is at full strength** because the Sabuti never stopped worshipping him as Inpu. A god regains its tier if new temples flourish for a generation.
 - Alignments follow the DM's Book list (Ra, Isis, Thoth, Geb, Nephthys, Seker, Anhur, Bast, Bes, Apshai Neutral; Osiris, Horus, Ptah, Anubis, Shu, Tefnut Lawful; Set Chaotic).
-- Set's worship is outlawed in Amaret; the Gods book only hints at a hidden cult among the highest families (the Night Spider secret stays in the DM's Book).
+- Set's worship is outlawed in Amaret; the Gods book only hints at a hidden cult among the highest families (the Black Weaver secret stays in the DM's Book).
 
 ## Other hero and god swaps (Gods book wins, including alignments)
 - Tavoruk: Mahmatti → **Yanauluha**, Hattani → **Stoneribs**, Tahkati → **Qagwaaz**; patron Quetzalcoatl.

@@ -1,6 +1,6 @@
-# Gods of the Known World
+# Gods of the Charted World
 
-A *Deities & Demigods*-style book for the Known World (Mystara), with every god converted to Old-School Essentials (OSE). It is **referee-only**: since 2026-10-27 each god's entry also carries the campaign write-up (nature, appearance, realm, worship, relationships, secrets, hooks) that used to be in the DM's Book, and the book has chapters for the Lords of Death and the Dragon Powers. Players get the player-facing version in each regional Player's Guide. It is one book in the *Known World* series of PDFs — see the series-wide `CLAUDE.md` two levels up (`GAZ00 The Known World - OSE/CLAUDE.md`) for shared house style and conventions across all three books.
+A *Deities & Demigods*-style book for the Charted World (Mystara), with every god converted to Old-School Essentials (OSE). It is **referee-only**: since 2026-10-27 each god's entry also carries the campaign write-up (nature, appearance, realm, worship, relationships, secrets, hooks) that used to be in the DM's Book, and the book has chapters for the Lords of Death and the Dragon Powers. Players get the player-facing version in each regional Player's Guide. It is one book in the *Charted World* series of PDFs — see the series-wide `CLAUDE.md` two levels up (`GAZ00 The Known World - OSE/CLAUDE.md`) for shared house style and conventions across all three books.
 
 ## Files in this folder
 
@@ -20,7 +20,7 @@ python build.py
 WeasyPrint needs the Pango/GTK libraries. On Windows, install them as the WeasyPrint documentation describes (for example through MSYS2), or run the build under WSL.
 
 How the build works:
-- Each `##` heading is a chapter. Every chapter starts a new page except the Introduction and Pantheons of the Known World.
+- Each `##` heading is a chapter. Every chapter starts a new page except the Introduction and Pantheons of the Charted World.
 - Stat blocks are found automatically and boxed: the name line ("**Name** (Title) · *Tier* · Alignment"), the AC line, the ability-score line (starting "**S**"), and the "Casts as" line.
 - Tables with 6 or more columns span the full page; others sit in a column.
 - Chapter openers are matched by a keyword in the chapter title (the `openers` map in `build.py`). Spot illustrations go just before a matching `###` heading (the `spots` map). A new image needs an entry in one of these maps.
@@ -36,7 +36,7 @@ Save the original with its numbered file name into `../images/`, then run `pytho
 ## House style
 
 - Page: cream #fbf6ea, dark red #8b1a1a Uncial headings, EB Garamond body, two columns.
-- Header: "The Known World" at the top left, chapter title at the top right. Footer: "Gods of the Known World" and the page number.
+- Header: "The Charted World" at the top left, chapter title at the top right. Footer: "Gods of the Charted World" and the page number.
 - American spelling throughout ("honor", "armor") — the book briefly used British spelling after its first export, but the current `gods.md` is already converted and matches the rest of the series.
 
 ## Conversion rules (AD&D to OSE)
@@ -47,7 +47,7 @@ Save the original with its numbered file name into `../images/`, then run `pytho
 - Magic resistance becomes spell immunity, capped at 90%.
 - Alignment: LG, LN, and NG become Lawful; N, CN, and CG become Neutral; every evil god becomes Chaotic.
 - Monster THAC0 follows the OSE monster attack table by HD.
-- Descriptions are rewritten in our own words, never copied from the book, and tie each god to its Known World region.
+- Descriptions are rewritten in our own words, never copied from the book, and tie each god to its Charted World region.
 - New pantheons go just before the Quick Reference, and every god also gets a Quick Reference row.
 
 ## Decisions already made
@@ -58,7 +58,7 @@ Save the original with its numbered file name into `../images/`, then run `pytho
 - The thirteen lesser lords of Chaos have invented stats and pacts.
 - **Label anything not from *Deities & Demigods*** as new, invented, or a suggested house rule.
 - Real faiths (Hawaiian, Tengri, Native, Aztec and Maya) are treated respectfully; the book's darkest details (such as Tlaloc's child sacrifices) are left out.
-- The user's other *Known World* books were shared for **style only**; ignore their content about gods.
+- The user's other *Charted World* books were shared for **style only**; ignore their content about gods.
 - The `24_spot_gruumsh` image stays as it is; don't redo it (decided 2026-10-27).
 
 ## Open items

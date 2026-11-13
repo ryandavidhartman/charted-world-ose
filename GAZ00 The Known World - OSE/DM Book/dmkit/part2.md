@@ -151,7 +151,7 @@ Aelrhyn is a deliberate nod to Michael Moorcock's Elric: the last emperor of a c
 
 **Who would kill to keep it.** The Morathine houses; some elves, for shame.
 
-**Echoes.** Veyrecourt (the Morathine); Sylvaine (the kinship); the Northern Reaches (the end of the world, still to come); Caelanthe (its war on fire-sorcery).
+**Echoes.** Veyrecourt (the Morathine); Sylvaine (the kinship); the Fjordlands (the end of the world, still to come); Caelanthe (its war on fire-sorcery).
 
 </div>
 <div class="lcol" markdown="1">
@@ -182,12 +182,12 @@ What I did not know, until I was past forty, was that the elves have been runnin
 
 ### The long walk
 
-Every elf on the isles can sing the walking-song. It tells of a homeland far to the south, warm and green, and of a winter that came out of a clear sky and did not end. It tells of the survivors gathering in a new land, which the song calls **Pyrrhenna**, and of how they did not stay. A prince named **Thalorien** led them north, on foot and by sea, for seven hundred years, until they came to forests where no winter could follow. The elves who walked with him are called **the Returnists**, and they are the grandparents of nearly every elf you will ever meet.
+Every elf on the isles can sing the walking-song. It tells of a homeland far to the south, warm and green, and of a winter that came out of a clear sky and did not end. It tells of the survivors gathering in a new land, which the song calls **Pyrrhenna**, and of how they did not stay. A prince named **Thalorien** led them north, on foot and by sea, for seven hundred years, until they came to forests where no winter could follow. The elves who walked with him are called **the Homeward**, and they are the grandparents of nearly every elf you will ever meet.
 
 It is a fine song. I have heard it sung by firelight and wept like a fool. But I am a trader, and I read songs the way I read a ship's manifest. A manifest tells you what a ship carries, and if you know ships, it also tells you what the ship is not admitting to carrying. The walking-song says where the elves went. It never says why the winter came.
 
 <div class="voice" markdown="1">
-Returnists. Returning, my lady, not going. You go to a place. You return to what you were.
+Homeward. Not home to a place, my lady: we left the place. Home to what we were.
 
 An elf of the isles, explaining the word to a child (not me), 983 AC. Overheard on the quay, and so free.
 {: .attr }
@@ -232,7 +232,7 @@ Thalorien's road ended in a forest far to the west, and there, the elves say, he
 Every elven clan has kept a Tree since. I have seen the one on my own isles, from a respectful distance: vast, silver-barked, and guarded more carefully than any treasury in Brinehold. Outsiders call it the elves' great wonder. I have come to think it is something else as well. It is what a people plants when it means to stay where it is, and keep its hands clean, and never borrow from the cold again.
 
 <div class="curtain" markdown="1">
-Thalorien and the Returnists stand where TSR's Ilsundal led the elves north from Vulcania (Pyrrhenna here); the original split between magic and technology becomes a split over Ysari sorcery.
+Thalorien and the Homeward stand where TSR's Ilsundal led the elves north from Vulcania (Pyrrhenna here); the original split between magic and technology becomes a split over Ysari sorcery.
 </div>
 
 <div class="ledger" markdown="1">
@@ -241,7 +241,7 @@ Thalorien and the Returnists stand where TSR's Ilsundal led the elves north from
 
 **Who would kill to keep it.** Few would kill; many would lie. An elf who tells it may lose kin and friends.
 
-**Echoes.** Sylvaine (the Tree of Life, Thalorien); Saltmere (its two old clans); the Northern Reaches (the cold that collects); Veyrecourt (elves who later settled its frozen valleys).
+**Echoes.** Sylvaine (the Tree of Life, Thalorien); Saltmere (its two old clans); the Fjordlands (the cold that collects); Veyrecourt (elves who later settled its frozen valleys).
 
 </div>
 <div class="lcol" markdown="1">
@@ -317,7 +317,7 @@ The same teller, 992 AC. The ending, thrown in.
 What came after is told in *The day the ground opened*. I will say only this here. The elves walked away from the Pale Lords, and the beastmen ran, and both peoples have made their own gods and their own songs about it since. Neither would thank me for saying they have anything in common. I have never said it to either, and I am saying it now only because I have been paid in advance.
 
 <div class="curtain" markdown="1">
-The Running follows GAZ10's humanoid history (Hyborea, Urzud), here the Rimewastes and Grakmur. He-Who-Watches is the orcs' own name for Gruumsh in *Gods of the Known World*; the reading of it as a sentry is ours.
+The Running follows GAZ10's humanoid history (Hyborea, Urzud), here the Rimewastes and Grakmur. He-Who-Watches is the orcs' own name for Gruumsh in *Gods of the Charted World*; the reading of it as a sentry is ours.
 </div>
 
 <div class="ledger" markdown="1">
@@ -326,7 +326,7 @@ The Running follows GAZ10's humanoid history (Hyborea, Urzud), here the Rimewast
 
 **Who would kill to keep it.** No one. The tribes would rather it were better known.
 
-**Echoes.** The Shattered Reach (Grakmur, the tribes, their gods); the Northern Reaches (the white-pelted breeds); Callowmere (its orc mercenaries).
+**Echoes.** The Shattered Reach (Grakmur, the tribes, their gods); the Fjordlands (the white-pelted breeds); Callowmere (its orc mercenaries).
 
 **Elsewhere in this age.** On the steppe, the herders' prayers raise the Eternal Sky. Dwarves and gnomes move into the northern hills as the ice draws back. In the southern jungles, the Xocani crush the Tolmani. See Appendix A.
 
@@ -360,7 +360,7 @@ There is no other way to say it. The Reach is a maze of canyons, hundreds of fee
 
 The orcs who live down there tell a story about how it happened, and so, from the other side, do the Torghul. The two stories meet in the middle, which is more than most pairs of stories do.
 
-Some seventeen centuries before Aurelion's first crown, a warlord named **Gorvak** came out of Grakmur, the beastmen's old town, with the largest army the tribes had ever put together: **the Great Horde**. It marched east for fifteen years, burning as it went, on what the orcs still call the Quest for a Blue Knife. What the knife was, or why Gorvak wanted it, no orc has ever been able to tell me. I suspect Gorvak did not know either. A horde needs a reason to keep marching more than it needs a good one.
+Some seventeen centuries before Aurelion's first crown, a warlord named **Gorvak** came out of Grakmur, the beastmen's old town, with the largest army the tribes had ever put together: **the Great Horde**. It marched east for fifteen years, burning as it went, on what the orcs still call the Quest for the Obsidian Fang. What the knife was, or why Gorvak wanted it, no orc has ever been able to tell me. I suspect Gorvak did not know either. A horde needs a reason to keep marching more than it needs a good one.
 
 On the steppe, the Horde found an ally: a human warlord called **Ulzhai-Khan**, who brought his riders over to Gorvak, helped him enslave the Torghul clans, and then, at the decisive battle, changed sides again and betrayed him. The Horde broke. Gorvak and what was left of it fled west into the broken hills that would become the Reach.
 
@@ -375,7 +375,7 @@ The Torghul shaman of the mare, 990 AC. He was looking at me when he said it.
 
 Then, in one day, the ground opened.
 
-The orcs' account is short: the earth split, something came up out of it, and the Horde went down. The Torghul account is longer, because they were far enough away to watch. Fire and black smoke rose from the west and the sky went dark, and when the ash came down at last, the grassland at the steppe's western edge had been burned to glass and black grit, and has never grown back. The Torghul call it **the Land of Black Sand**; I crossed a corner of it, and my horse would not drink from any water we found there.
+The orcs' account is short: the earth split, something came up out of it, and the Horde went down. The Torghul account is longer, because they were far enough away to watch. Fire and black smoke rose from the west and the sky went dark, and when the ash came down at last, the grassland at the steppe's western edge had been burned to glass and black grit, and has never grown back. The Torghul call it **the Glass Steppe**; I crossed a corner of it, and my horse would not drink from any water we found there.
 
 Nobody I have met knows what caused it. The sages offer a falling star, an earthquake, the anger of the orcs' gods or of the Torghul's. There is one more story, and I give it for what I paid for it, which was very little. In the same year, the elves who had lived in the frozen valleys of what is now Veyrecourt vanished, all of them, at once. A Veyrecourt wizard told me the elves had been digging in the hills for treasure, and found some.
 
@@ -410,16 +410,16 @@ The day the ground opened replaces GAZ10's and GAZ13's Blackmoor device and the 
 
 **Who would kill to keep it.** Ulzhai-Khan; whoever now holds the stolen Elder Sign.
 
-**Echoes.** The Shattered Reach (the canyons, the tribes, the lich); the Torghul Khanate (the Land of Black Sand, the traitor-khan); Veyrecourt (its vanished elves); the shadow elves.
+**Echoes.** The Shattered Reach (the canyons, the tribes, the lich); the Torghul Khanate (the Glass Steppe, the traitor-khan); Veyrecourt (its vanished elves); the shadow elves.
 
-**Elsewhere in this age.** The dwarves say Moradin remade them at his forge, to resist sorcery. Giants, trolls and gnolls are driven south into the Northern Reaches. In the southern grasslands, Qagwaaz tames the first horses. See Appendix A.
+**Elsewhere in this age.** The dwarves say Moradin remade them at his forge, to resist sorcery. Giants, trolls and gnolls are driven south into the Fjordlands. In the southern grasslands, Qagwaaz tames the first horses. See Appendix A.
 
 </div>
 <div class="lcol" markdown="1">
 **Seeds.**
 
 - A Veyrecourt antiquary offers the party a small gray five-pointed stone, "elven work, from the hills". It is warm.
-- A Torghul herder pays the party to find his son, who went into the Land of Black Sand after a glint of something and has not come back.
+- A Torghul herder pays the party to find his son, who went into the Glass Steppe after a glint of something and has not come back.
 - The light in the canyon tower has gone out, for the first time in anyone's memory.
 </div>
 </div>
@@ -474,7 +474,7 @@ I have heard many gods described by people who were angry with them. I have neve
 
 The survivors fled deeper still, into tunnels no one had ever walked. And there, by the exile's account, they did what everyone in this ledger does in the end: they prayed, to no one, for a very long time. Nearly two hundred years, she said. The hymns of those years have no god's name in them, only the word *light*.
 
-At last they came to a vast cavern, its roof set with crystals that shine like a night sky, and they called it **the City of the Stars**. There, the exile said, a light answered them, cold and patient and their own, and they named it **Aelvorn**, the Light Below. His shamans have chosen the shadow elves' kings ever since, and have taught that Aelvorn is older than the sun.
+At last they came to a vast cavern, its roof set with crystals that shine like a night sky, and they called it **Starhollow**. There, the exile said, a light answered them, cold and patient and their own, and they named it **Aelvorn**, the Light Below. His shamans have chosen the shadow elves' kings ever since, and have taught that Aelvorn is older than the sun.
 
 <div class="voice" markdown="1">
 Aelvorn was before the sun, and will be after it, and he has never left us in the dark. Whoever says he came late is a liar, or a surface elf.
@@ -486,7 +486,7 @@ From a hymn of Aelvorn, as the exile recited it, 994 AC. She smiled when she sai
 I have put her two accounts side by side, as I have learned to: two hundred years of praying to no one, and a god who never left them. Both cannot be true. The exile knew it, I think. It may be why she is an exile.
 
 <div class="truth" markdown="1">
-**Aelvorn was born of the shadow elves' prayers** in the City of the Stars, in 1104 BC, as every people's gods are born. He is no older than that. Only his eldest shamans know it, and they guard the secret closely; the rest of his people believe the hymn.
+**Aelvorn was born of the shadow elves' prayers** in Starhollow, in 1104 BC, as every people's gods are born. He is no older than that. Only his eldest shamans know it, and they guard the secret closely; the rest of his people believe the hymn.
 </div>
 
 <div class="curtain" markdown="1">
@@ -499,7 +499,7 @@ The shadow elves' history follows GAZ13, with Lolth in place of the original's b
 
 **Who would kill to keep it.** Aelvorn's shamans, whose right to choose kings rests on the hymn.
 
-**Echoes.** The shadow elves (Aelvorn, the City of the Stars, Umbreth's ruins); the Shattered Reach (the caverns beneath it); Sylvaine (the shadow elves' long envy); Veyrecourt (its vanished elves).
+**Echoes.** The shadow elves (Aelvorn, Starhollow, Umbreth's ruins); the Shattered Reach (the caverns beneath it); Sylvaine (the shadow elves' long envy); Veyrecourt (its vanished elves).
 
 **Elsewhere in this age.** After their first khan is poisoned, the Torghul split into hundreds of clans. Halflings come to the Five Hollows and meet a fading elven folk. See Appendix A.
 
@@ -507,7 +507,7 @@ The shadow elves' history follows GAZ13, with Lolth in place of the original's b
 <div class="lcol" markdown="1">
 **Seeds.**
 
-- The exile hires the party to carry a letter down into the Reach, to someone in the City of the Stars. She will not say who; she weeps when she seals it.
+- The exile hires the party to carry a letter down into the Reach, to someone in Starhollow. She will not say who; she weeps when she seals it.
 - Explorers find Umbreth's ruins under a crust of black rock, and a temple at their heart without a single cobweb in it.
 - A pale, hooded buyer at a market asks the party what color the sea is, and pays in crystals that hum faintly at night.
 </div>
@@ -550,7 +550,7 @@ They drove him out. He hid with his last companions in caverns under the jungle 
 
 The Law-Giver had not forgotten the one ruler who refused to kneel. Tavoruk lived, the priest said, as no mortal lives: for centuries, unaging, the god's favor on him like a cloak. The clans count it as a gift. The story they tell about it is not a happy one.
 
-He loved a woman of the Turtle Clan, and she loved him, and he would not marry her, because he would still be young when she was old, and young when she was dead. So he set down his laws for the clans, the **Words of Tavoruk**, named their chiefs, and went away to see the world. He was gone, the priest said, for more than four hundred years.
+He loved a woman of the Tortoise Clan, and she loved him, and he would not marry her, because he would still be young when she was old, and young when she was dead. So he set down his laws for the clans, the **Words of Tavoruk**, named their chiefs, and went away to see the world. He was gone, the priest said, for more than four hundred years.
 
 <div class="voice" markdown="1">
 She waited, and grew old waiting, and when she died, she asked to be buried facing the road.
@@ -586,7 +586,7 @@ Tavoruk is GAZ14's Atruaghin, and Itzaran stands in for Atziann, who became the 
 <div class="lcol" markdown="1">
 **Who knows.** Every clan knows Tavoruk's story. A few clan priests know of the pale stranger; no one outside the clans does, and only Tezcatlipoca's priests know his name.
 
-**Who would kill to keep it.** Itzaran, who likes his disguises; the Tiger Clan, which wears his god's jaguar.
+**Who would kill to keep it.** Itzaran, who likes his disguises; the Jaguar Clan, which wears his god's jaguar.
 
 **Echoes.** The Clans of Tavoruk (the Words, the Plateau, the clans' faith); the southern jungles (the Xocani ruins); the shadow elves and Veyrecourt (the vanished elves).
 
@@ -596,7 +596,7 @@ Tavoruk is GAZ14's Atruaghin, and Itzaran stands in for Atziann, who became the 
 <div class="lcol" markdown="1">
 **Seeds.**
 
-- A clan priest asks the party to find the grave of the woman of the Turtle Clan, which faces a road no one has used in two thousand years.
+- A clan priest asks the party to find the grave of the woman of the Tortoise Clan, which faces a road no one has used in two thousand years.
 - A pale, long-eared traveler in a southern port pays very kindly for a stranger's company, and asks nothing of him at all.
 - Hesper's ledger reaches the Plateau. A clan priest is found dead in his tent, with an obsidian mirror laid on his chest.
 </div>
@@ -636,7 +636,7 @@ My friend of the sea: the stone you sent me reads, "I am the river's son. My nam
 
 ### The jackal-folk
 
-Nekhara's gods were served by more than humans. In the mountains to the west lived the **Sabuti**: tall, jackal-headed, devout, and very old, who served the gods of Nekhara as priests and soldiers, though they were never Nekharans themselves. Where the empire wanted a subject people taught to worship, it sent the Sabuti; and so, some twenty-four centuries ago, the Sabuti came to the Tuath of what is now Valdren, made them their subjects, and built them temples to Nekhara's gods. How the Sabuti abandoned them, and what answered instead, is told in *The Song of the Hound*. The Sabuti themselves still keep a hidden valley; I tell that in *The Lost Valley*.
+Nekhara's gods were served by more than humans. In the mountains to the west lived the **Sabuti**: tall, jackal-headed, devout, and very old, who served the gods of Nekhara as priests and soldiers, though they were never Nekharans themselves. Where the empire wanted a subject people taught to worship, it sent the Sabuti; and so, some twenty-four centuries ago, the Sabuti came to the Tuath of what is now Valdren, made them their subjects, and built them temples to Nekhara's gods. How the Sabuti abandoned them, and what answered instead, is told in *The Song of the Hound*. The Sabuti themselves still keep a hidden valley; I tell that in *The Sealed Glen*.
 
 ### The empire at its height
 
@@ -731,9 +731,9 @@ The Forgetting replaces Nithia's erasure by the Immortals. Nyarlathotep's pharao
 
 **Who would kill to keep it.** Whatever wore the pharaoh's face, and those who serve it still; some say there are servants in Amaret.
 
-**Echoes.** Amaret (its gods, its library, its pharaoh); Qasirah (the Sahruni, the ruins); Valdren (the Tuath, the Sabuti); Saltmere (Maldred's people); the Northern Reaches (slaves twice over).
+**Echoes.** Amaret (its gods, its library, its pharaoh); Qasirah (the Sahruni, the ruins); Valdren (the Tuath, the Sabuti); Saltmere (Maldred's people); the Fjordlands (slaves twice over).
 
-**Elsewhere in this age.** The descendants of Gorvak's Horde find the Rock of Gorzhul, and his Blue Knife turns out to be the obsidian dagger in its temple of the Smoking Mirror. Caelanthe conquers the lands around its home. In the south, the Thessaran civilization spreads. See Appendix A.
+**Elsewhere in this age.** The descendants of Gorvak's Horde find the Rock of Gorzhul, and his Obsidian Fang turns out to be the sacrificial dagger in its temple of the Smoking Mirror. Caelanthe conquers the lands around its home. In the south, the Thessaran civilization spreads. See Appendix A.
 
 </div>
 <div class="lcol" markdown="1">
@@ -793,11 +793,11 @@ The druid, in the morning, 983 AC. He did not ask me to stay another night.
 
 ### The ford
 
-The heart of the Song is a single fight. The gnolls drove the Tuath back until there was nowhere left to go but across a river, at a place called **the Ford of the Bolga**, and three people held it while the rest crossed: the warrior-queen **Scáthach**, a huntsman whom the Song does not name, and the champion **Cú Chulainn** of Dún Lavv, called the Hound. The god of every skill had taught him war, the Song says, and the smith-god had forged his arms.
+The heart of the Song is a single fight. The gnolls drove the Tuath back until there was nowhere left to go but across a river, at a place called **the Ford of the Bolga**, and three people held it while the rest crossed: the warrior-queen **Scáthach**, a huntsman whom the Song does not name, and the champion **Cú Chulainn** of Dún Laoch, called the Hound. The god of every skill had taught him war, the Song says, and the smith-god had forged his arms.
 
 They held for days. At the end the Hound met the gnolls' king, a wolf-headed giant, alone in the ford, and killed him, and took his own death-wound doing it. He would not fall. He tied himself to a standing stone at the water's edge with his own belt, so that he would die on his feet, facing them, and the horde, seeing him there, dared not cross. Not until a raven came down out of the sky and settled on his shoulder did they know that he was dead; and by then they had spent themselves on the ford, and they turned back.
 
-Only one Tuath in five lived through that war. The Song calls what they lost the Golden Age, and Dún Lavv, the Hound's city, has never been found.
+Only one Tuath in five lived through that war. The Song calls what they lost the Golden Age, and Dún Laoch, the Hound's city, has never been found.
 
 ### Two Songs
 
@@ -817,7 +817,7 @@ The rest of the Hound's story, after the raven, is told in *Raised by prayer*; w
 
 **Who would kill to keep it.** No one. The Cult of the Hound would rather the Song were read their way.
 
-**Echoes.** Valdren (the Song, the druids, the Cult of the Hound); the Sabuti's valley (*The Lost Valley*); Callowmere (whose humans fled north before the gnolls).
+**Echoes.** Valdren (the Song, the druids, the Cult of the Hound); the Sabuti's valley (*The Sealed Glen*); Callowmere (whose humans fled north before the gnolls).
 
 **Elsewhere in this age.** The same wave of beastmen sends orcs and goblins against the dwarves, and orcs of the Shattered Reach take the land that will be the Five Hollows. See Appendix A.
 
@@ -826,7 +826,7 @@ The rest of the Hound's story, after the raven, is told in *Raised by prayer*; w
 **Seeds.**
 
 - Quarrymen in the hills are cutting up a standing stone by a river. The marks of a belt are worn into it at chest height.
-- A druid hires the party to find Dún Lavv, and asks them to sing the Song's last verse at its gate, if they find one.
+- A druid hires the party to find Dún Laoch, and asks them to sing the Song's last verse at its gate, if they find one.
 - A gnoll chieftain who claims descent from the wolf-headed king wants his ancestor's skull back from a Tuath barrow, and will pay in Tuath captives.
 </div>
 </div>
@@ -843,7 +843,7 @@ The legend on a gold coin of Aurelion's first emperor, which I keep on my desk. 
 {: .attr }
 </div>
 
-Every date in this ledger has two letters after it, and I have written them so often that I stopped seeing them years ago. AC: After the Crowning. Nearly the whole Known World counts its years from the morning a man named Andrion put a crown on his own head in the city of Aurelion, a thousand years ago this year. This is the story of that morning, and how close the world came to counting from somewhere else.
+Every date in this ledger has two letters after it, and I have written them so often that I stopped seeing them years ago. AC: After the Crowning. Nearly the whole Charted World counts its years from the morning a man named Andrion put a crown on his own head in the city of Aurelion, a thousand years ago this year. This is the story of that morning, and how close the world came to counting from somewhere else.
 
 ### Pirates
 
@@ -940,7 +940,7 @@ I have tried to imagine thirty-four centuries of anything. My family has fished 
 <div class="voice" markdown="1">
 North of the last land, where nothing lives, there were fires on the ice. They did not move and they did not go out, and the whales would not swim near them. Then one winter they were gone, and no saga says where.
 
-A skald of the Northern Reaches, in a Saltmere harbor tavern, 977 AC. A round of drinks; he sang it twice.
+A skald of the Fjordlands, in a Saltmere harbor tavern, 977 AC. A round of drinks; he sang it twice.
 {: .attr }
 </div>
 
@@ -992,9 +992,9 @@ The Morathine replace GAZ3's Flaems, who were an Alphatian faction from another 
 
 **Who would kill to keep it.** A Morathine house whose pact would not bear looking at; and Caelanthe, to prove it.
 
-**Echoes.** Veyrecourt (the Morathine, the Haalendoorn, Brael); Caelanthe (its loathing of fire-sorcery); the Torghul Khanate (the raid of 585 AC); the Northern Reaches (the fires on the ice).
+**Echoes.** Veyrecourt (the Morathine, the Haalendoorn, Brael); Caelanthe (its loathing of fire-sorcery); the Torghul Khanate (the raid of 585 AC); the Fjordlands (the fires on the ice).
 
-**Elsewhere in this age.** Callowmere is ruled by kings. The Hollenfelders, who would rather enslave conquered peoples than make citizens of them, rise against Aurelion in 313 AC and are broken. From 400 AC traders carry lycanthropy and vampirism along the coasts, until the Silver Purge. In 600 AC Corallis, an Aurelian prison colony, which explains a great deal, drives out its jailers and makes itself a kingdom. See Appendix A.
+**Elsewhere in this age.** Callowmere is ruled by kings. The Hollenfelders, who would rather enslave conquered peoples than make citizens of them, rise against Aurelion in 313 AC and are broken. From 400 AC traders carry lycanthropy and vampirism along the coasts, until the Harrowing of Greyholm. In 600 AC Corallis, an Aurelian prison colony, which explains a great deal, drives out its jailers and makes itself a kingdom. See Appendix A.
 
 </div>
 <div class="lcol" markdown="1">
@@ -1043,9 +1043,9 @@ A magistrate of Caelanthe, in Caela, 993 AC. Over tea, unasked; she seemed sorry
 
 ### Forty years
 
-The elves declared themselves free at once. The Morathine rose, and the Aurelian settlers, who had fought them five years before, rose beside them; there is nothing like a foreign wizard to make the Pale Ones look like family. The war that followed lasted forty years, and Veyreans still call it the Forty Years War, as if there had only ever been one.
+The elves declared themselves free at once. The Morathine rose, and the Aurelian settlers, who had fought them five years before, rose beside them; there is nothing like a foreign wizard to make the Pale Ones look like family. The war that followed lasted forty years, and Veyreans still call it the Long Occupation, as if there had only ever been one.
 
-In 802, in the middle of it, gold was found in the mountains, and dwarves came over the passes to dig for it in armed bands that answered to no one. That same year a plague struck. More than half of Veyrecourt fell sick, and the dwarves did not. The settlers drew the obvious conclusion, and hunted the dwarves down, for years, until most of them had fled. The dwarves call those years the **Years of Infamy**, and have not forgiven Veyrecourt since.
+In 802, in the middle of it, gold was found in the mountains, and dwarves came over the passes to dig for it in armed bands that answered to no one. That same year a plague struck. More than half of Veyrecourt fell sick, and the dwarves did not. The settlers drew the obvious conclusion, and hunted the dwarves down, for years, until most of them had fled. The dwarves call those years the **Years of Shame**, and have not forgiven Veyrecourt since.
 
 <div class="truth" markdown="1">
 **The plague came out of the Shattered Reach.** **Ulzhai-Khan**, Hastur's lich, loosed it in the King's name, and the gold rush only carried it. The dwarves resisted it because they are dwarves. In 1000 AC no one in Veyrecourt or Deepcairn knows where it came from, and Ulzhai-Khan's agents are looking for another.
@@ -1055,7 +1055,7 @@ In 802, in the middle of it, gold was found in the mountains, and dwarves came o
 
 It was during one of the dwarf-hunts, of all things, that a war hero of Aurelian blood named **Lord Veyre** caught Irzhaldan in an ambush, in 828, and took him. With their wizard gone the Caelanthines surrendered the council, and their army was disbanded. The next year Lord Veyre founded the Republic of Veyrecourt, with a voice for every people in it, and Brael was renamed **Veyre** in his honor.
 
-Every people but one. The same year Veyre was won, the last dwarves were expelled. Some went to Callowmere. The rest sailed for the Saltmere Isles on Guild ships, and settled on **Fortress Island**, where their great-grandchildren still live. I looked up the passage in the Guild's ledgers for 828. We charged them full fare.
+Every people but one. The same year Veyre was won, the last dwarves were expelled. Some went to Callowmere. The rest sailed for the Saltmere Isles on Guild ships, and settled on **Anvil Isle**, where their great-grandchildren still live. I looked up the passage in the Guild's ledgers for 828. We charged them full fare.
 
 <div class="letter" markdown="1">
 Edrenne, Leafmoon 994
@@ -1074,7 +1074,7 @@ Irzhaldan is GAZ3's Halzunthram, whose Alphatian protectorate was colonial; here
 
 **Who would kill to keep it.** Ulzhai-Khan, for his plague. Any Morathine house that Irzhaldan's war-notes name.
 
-**Echoes.** Veyrecourt (Irzhaldan, Lord Veyre, the republic); Caelanthe (its fear of fire); Deepcairn and Saltmere (the Years of Infamy, Fortress Island); Callowmere (the dwarves who stayed); the Shattered Reach (the plague).
+**Echoes.** Veyrecourt (Irzhaldan, Lord Veyre, the republic); Caelanthe (its fear of fire); Deepcairn and Saltmere (the Years of Shame, Anvil Isle); Callowmere (the dwarves who stayed); the Shattered Reach (the plague).
 
 **Elsewhere in this age.** In Corallis the merchants rise, force the Council of Lords to let the people elect their king and queen, and form a Council of Citizens in 790. In 800 the orcs of the Reach, starving, pour out in the Orcwars, and caravans are plundered as a matter of course. See Appendix A.
 
@@ -1083,12 +1083,12 @@ Irzhaldan is GAZ3's Halzunthram, whose Alphatian protectorate was colonial; here
 **Seeds.**
 
 - Irzhaldan's war-notes, a list of the Morathine houses he believed still bargained knowingly with the fire, turn up in a Veyre auction. Three houses bid; one hires the party to make sure no one wins.
-- A Fortress Island dwarf hires the party to bring home the bones of a great-grandmother killed in the Years of Infamy, from a Veyrecourt valley where dwarves are still not welcome.
+- A Anvil Isle dwarf hires the party to bring home the bones of a great-grandmother killed in the Years of Shame, from a Veyrecourt valley where dwarves are still not welcome.
 - Prospectors in the old gold country open a sealed miners' cache. In it is a jar marked with a sign no one can read, and the first of them has begun to cough.
 </div>
 </div>
 
-## The Dream of the Desert Garden
+## The Dream of the Green Sands
 
 <!-- opener: dm51_opener_garden.jpg -->
 <!-- spot: into-the-deep-desert dm52_spot_footprints.jpg -->
@@ -1100,7 +1100,7 @@ From the Nashid. Recited to me by a well-digger in Al-Qasir, 979 AC, who would t
 {: .attr }
 </div>
 
-Qasirah buys copper pipe from me, and has for twenty years. It buys more than any nation in the world, and it does not need most of it yet. Every length goes into the **Dream of the Desert Garden**: a plan to turn a desert the size of three kingdoms into farmland, which the Qasiri expect to finish in about a thousand years. They are the only customers I have ever had who pay for a cargo their grandchildren will unload.
+Qasirah buys copper pipe from me, and has for twenty years. It buys more than any nation in the world, and it does not need most of it yet. Every length goes into the **Dream of the Green Sands**: a plan to turn a desert the size of three kingdoms into farmland, which the Qasiri expect to finish in about a thousand years. They are the only customers I have ever had who pay for a cargo their grandchildren will unload.
 
 The man who sold them the Dream is the subject of this spread. So is the question of whether he is dead.
 
@@ -1123,19 +1123,19 @@ A caravan master of Al-Qasir, 984 AC. Thrown in with a camel I did not want, and
 {: .attr }
 </div>
 
-### The Path of the Dynast
+### The Undying Road
 
-Then, having won everything, he went looking for more time. In about 835 he made a pilgrimage to the oldest temples of the oasis gods to ask their favor for his people, and he came home asking a different question. A man who has planted a thousand-year garden, I suppose, wants to see it grow. The Qasiri call his search the **Path of the Dynast**: the road of a ruler who will not leave his people.
+Then, having won everything, he went looking for more time. In about 835 he made a pilgrimage to the oldest temples of the oasis gods to ask their favor for his people, and he came home asking a different question. A man who has planted a thousand-year garden, I suppose, wants to see it grow. The Qasiri call his search the **Undying Road**: the road of a ruler who will not leave his people.
 
-Twenty years later came the **Nashid**, the book of his journey, which every Qasiri child knows by heart. It is so full of djinn and wonders that only a fool reads it as a ship's log, and only a worse fool reads it as a fable. In 858 he founded the **Preceptors**, a council of the wise, to rule after him. In 860 he left public life, and for forty years no one outside his household saw him.
+Twenty years later came the **Nashid**, the book of his journey, which every Qasiri child knows by heart. It is so full of djinn and wonders that only a fool reads it as a ship's log, and only a worse fool reads it as a fable. In 858 he founded the **Ulema**, a council of the wise, to rule after him. In 860 he left public life, and for forty years no one outside his household saw him.
 
 ### Into the deep desert
 
-In 900 AC the Preceptors announced that Al-Sahir had died quietly among his family. Qasirah mourned for a year. Then it began to pray to him, which the Qasiri insist is not the same thing as worship, and which I cannot tell apart from it.
+In 900 AC the Ulema announced that Al-Sahir had died quietly among his family. Qasirah mourned for a year. Then it began to pray to him, which the Qasiri insist is not the same thing as worship, and which I cannot tell apart from it.
 
 In Al-Qasir I asked who had washed the body. I asked for three seasons and paid well, and no one could tell me. A death has witnesses: a priest, a washer, a gravedigger who drinks. Al-Sahir's had none that I could buy. What everyone could give me, for nothing, was the saying: *Al-Sahir walked further than we will.*
 
-His blood relations, who call themselves the **Kin**, hold that the throne should pass through his family. The Preceptors hold that he left it to the wisest, and the Preceptors have it. If he is alive, it is still his to give. No one in Al-Qasir says so aloud.
+His blood relations, who call themselves the **Nasab**, hold that the throne should pass through his family. The Ulema hold that he left it to the wisest, and the Ulema have it. If he is alive, it is still his to give. No one in Al-Qasir says so aloud.
 
 <div class="letter" markdown="1">
 Edrenne, Windmoon 996
@@ -1145,7 +1145,7 @@ My friend of the sea: you ask whether a people can pray a man into a god. My tem
 </div>
 
 <div class="truth" markdown="1">
-**Al-Sahir is alive.** He walked into the deep desert in 900 AC, still on the Path of the Dynast, and he is there yet: no longer simply mortal, and not a god. His people's prayers may raise him, as Tavoruk's people raised Tavoruk (see *The king who became a god*). Whether they do is the referee's call.
+**Al-Sahir is alive.** He walked into the deep desert in 900 AC, still on the Undying Road, and he is there yet: no longer simply mortal, and not a god. His people's prayers may raise him, as Tavoruk's people raised Tavoruk (see *The king who became a god*). Whether they do is the referee's call.
 </div>
 
 <div class="curtain" markdown="1">
@@ -1156,9 +1156,9 @@ Al-Sahir is GAZ2's Al-Kalim, and the Nashid is its Nahmeh. His pilgrimage to the
 <div class="lcol" markdown="1">
 **Who knows.** Al-Sahir himself, and no one in Qasirah. Manat, the goddess who keeps Qasirah's dead, knows only that his soul has been overdue since 900 AC.
 
-**Who would kill to keep it.** The Preceptors' hard men, since proof that he lives would reopen the succession to the Kin. The Kin would kill as readily to find that proof.
+**Who would kill to keep it.** The Ulema's hard men, since proof that he lives would reopen the succession to the Nasab. The Nasab would kill as readily to find that proof.
 
-**Echoes.** Qasirah (the Dream, the Nashid, the Preceptors and the Kin); the Oasis gods (Manat's overdue soul); the Clans of Tavoruk (a king raised by prayer); Ys-Morath (another ruler who would not die).
+**Echoes.** Qasirah (the Dream, the Nashid, the Ulema and the Nasab); the Oasis gods (Manat's overdue soul); the Clans of Tavoruk (a king raised by prayer); Ys-Morath (another ruler who would not die).
 
 **Elsewhere in this age.** In 850 Saltmere's guilds make themselves a nation, and in 890 they shut its doors to foreigners for a century. In 858 Veyrecourt decides that only wizards may be nobles, and expels the rest the next year. In 867 Corallis begins choosing its king and queen by sending them up a volcano, which is one way to do it. See Appendix&nbsp;A.
 
@@ -1166,8 +1166,8 @@ Al-Sahir is GAZ2's Al-Kalim, and the Nashid is its Nahmeh. His pilgrimage to the
 <div class="lcol" markdown="1">
 **Seeds.**
 
-- A Kin envoy hires the party to find a caravan guide who swears that last summer, at a dry well no map shows, he watered an old man who knew his grandfather's name.
-- The Preceptors have a new copy of the Nashid made from the oldest manuscript they hold. It has a chapter no other copy has, in a fresh hand, that follows the Path past the year 900.
+- A Nasab envoy hires the party to find a caravan guide who swears that last summer, at a dry well no map shows, he watered an old man who knew his grandfather's name.
+- The Ulema have a new copy of the Nashid made from the oldest manuscript they hold. It has a chapter no other copy has, in a fresh hand, that follows the Path past the year 900.
 - Diggers on a new canal for the Dream break into a Nekharan tomb. Its walls show the garden Al-Sahir described, already planted.
 </div>
 </div>
@@ -1188,7 +1188,7 @@ This year Aurelion turns a thousand, and the man who will stand on the palace st
 
 ### The favorite of the arena
 
-His mother was Aurelian and his father a Northman, and he was born in 938 AC in a cold colony in the far north, where his father built ships. His name was **Thrainkell Torson**, and he had no patience for building ships. At eighteen he came south to fight in the arena, because it was the fastest way he knew to be rich and famous, and it worked. The crowds could not say *Thrainkell*, so they called him Galerius instead. Within two years they could not stop saying it.
+His mother was Aurelian and his father a Northman, and he was born in 938 AC in a cold colony in the far north, where his father built ships. His name was **Hallvard Thorsson**, and he had no patience for building ships. At eighteen he came south to fight in the arena, because it was the fastest way he knew to be rich and famous, and it worked. The crowds could not say *Hallvard*, so they called him Galerius instead. Within two years they could not stop saying it.
 
 ### The storming
 
@@ -1215,7 +1215,7 @@ In the burning palace Galerius found the old emperor's youngest daughter, **Seve
 
 ### The emperor
 
-He did not stop to enjoy it. He had the generals who would not obey a gladiator killed until the army was his. He had every knight he could find of the **Order of the White Drake**, whom he called Caelanthe's friends inside the walls, put to death. Within two years he had taken back the cities on the Isle of Daybreak. His own birthplace in the north took the chance to declare itself free of Aurelion, and it is free still; I do not think he has forgiven it.
+He did not stop to enjoy it. He had the generals who would not obey a gladiator killed until the army was his. He had every knight he could find of the **Order of the Silver Wyvern**, whom he called Caelanthe's friends inside the walls, put to death. Within two years he had taken back the cities on the Isle of Daybreak. His own birthplace in the north took the chance to declare itself free of Aurelion, and it is free still; I do not think he has forgiven it.
 
 In 990 he turned south, to the wild lands across the sea from Aurelion, and has been conquering them tribe by tribe ever since. He is sixty-two this year and looks forty. I know how; I have sold the potions.
 
@@ -1238,7 +1238,7 @@ Galerius is Thincol the Brave of *Dawn of the Emperors*, Severina is Gabriela, a
 
 **Who would kill to keep it.** No one, quite. Galerius would ruin anyone who made a song of it, if it ever touched his children's claim.
 
-**Echoes.** Aurelion (Galerius, Severina, the millennium); Caelanthe (the war of 959–962, and the knights of the White Drake); the far north (his birthplace, free of Aurelion since 960); *The first crown* (Aurelion's first emperor also took the throne by blood).
+**Echoes.** Aurelion (Galerius, Severina, the millennium); Caelanthe (the war of 959–962, and the knights of the Silver Wyvern); the far north (his birthplace, free of Aurelion since 960); *The first crown* (Aurelion's first emperor also took the throne by blood).
 
 **Elsewhere in this age.** In 900 Aurelion takes the Tuath's trade town of Dún Mara and calls their land a protectorate. From 927 Callowmere's great merchant families make themselves a republic, and run it as a firm. In about 970 a water-carrier of Qasirah begins preaching the Path of the Lamp. In 975 King Durgash unites the Shattered Reach under one law, and in 996 Orghai is proclaimed Khan of Khans on the steppe. See Appendix&nbsp;A.
 
@@ -1276,11 +1276,11 @@ Aurelion means to celebrate all year, and it can afford to. Every Saltmere ship 
 
 Galerius in Aurelion and **Seraphine** the Wise in Caelanthe have not fought a real war for forty years. They squabble over the islands between them and the cold lands in the north, and everyone in every port tells me that a war is due. On the steppe, **Orghai Khan** has made the clans one people and is looking over his borders to see what is there. In the Shattered Reach, King Durgash has given the orcs a law and an army. In Qasirah the lamps of a new faith are being lit at dusk outside the old temples. In the Tuath's old land, an Aurelian duke is building roads.
 
-I do not believe in the war. I have watched trade do what no god and no emperor could: it has made the Known World too useful to itself to burn. Aurelion's grain comes in Caelanthine hulls, and Caelanthe's lords drink Aurelian wine, and neither of them will cut off the other's supper. A war is due, they tell me. So is my pension.
+I do not believe in the war. I have watched trade do what no god and no emperor could: it has made the Charted World too useful to itself to burn. Aurelion's grain comes in Caelanthine hulls, and Caelanthe's lords drink Aurelian wine, and neither of them will cut off the other's supper. A war is due, they tell me. So is my pension.
 
 ### A hundred and fifty years
 
-My own people are newer at this than anyone. For a century the Isolation Act kept foreigners out of our isles, and nine years ago it was repealed, and now our harbors are full of strangers and my people are sailing out into a world they know nothing about. That is why I wrote this. It is a hundred and fifty years since our guilds made a nation of a scatter of islands and a great many grudges, and I think we have done well, and I think we are about to find out how big the world is.
+My own people are newer at this than anyone. For a century the Closed Harbor Edict kept foreigners out of our isles, and nine years ago it was repealed, and now our harbors are full of strangers and my people are sailing out into a world they know nothing about. That is why I wrote this. It is a hundred and fifty years since our guilds made a nation of a scatter of islands and a great many grudges, and I think we have done well, and I think we are about to find out how big the world is.
 
 <div class="voice" markdown="1">
 The drowned one turns over in his sleep. You can feel it in the swell, madam, when there is no wind. My father felt it once. I have felt it three times this year.
@@ -1305,11 +1305,11 @@ I have found, in the lower archive, a shelf that I think will interest you more 
 </div>
 
 <div class="truth" markdown="1">
-**What may come.** Hesper's peace is less safe than she thinks. Some futures are already in motion: war between humans and orcs in the Shattered Reach around 1020 AC; the Kin rising in Qasirah around 1050 AC; Vesthavn's crown fought over around 1150 AC; and in 1200 AC the war of the Master of the Desert Nomads, Nyarlathotep's high priest, against Callowmere. None of it is fixed.
+**What may come.** Hesper's peace is less safe than she thinks. Some futures are already in motion: war between humans and orcs in the Shattered Reach around 1020 AC; the Nasab rising in Qasirah around 1050 AC; Vesthavn's crown fought over around 1150 AC; and in 1200 AC the war of the Veiled Master, Nyarlathotep's high priest, against Callowmere. None of it is fixed.
 </div>
 
 <div class="curtain" markdown="1">
-1000 AC is the year the original Gazetteers share as their present. The futures in the truth box come from GAZ2, GAZ7 and GAZ10, and from modules X4, X5 and X10; the Master of the Desert Nomads is theirs; making him Nyarlathotep's priest is ours.
+1000 AC is the year the original Gazetteers share as their present. The futures in the truth box come from GAZ2, GAZ7 and GAZ10, and from modules X4, X5 and X10; the Master of the Desert Nomads is theirs; calling him the Veiled Master and making him Nyarlathotep's priest are ours.
 </div>
 
 <div class="ledger" markdown="1">

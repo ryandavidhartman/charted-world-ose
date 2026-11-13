@@ -10,7 +10,7 @@
   size: letter;
   margin: 0.85in 0.7in 0.8in 0.7in;
   background: var(--paper);
-  @top-left { content: "The Known World"; font-family: "Uncial", "EBG"; color: var(--red); font-size: 10pt; vertical-align: bottom; padding-bottom: 6pt; }
+  @top-left { content: "The Charted World"; font-family: "Uncial", "EBG"; color: var(--red); font-size: 10pt; vertical-align: bottom; padding-bottom: 6pt; }
   @top-right { content: string(chap); font-family: "EBG"; font-style: italic; color: var(--ink); font-size: 9pt; vertical-align: bottom; padding-bottom: 6pt; }
   @bottom-left { content: "DM\2019s Book"; font-family: "EBG"; font-style: italic; color: var(--ink); font-size: 9pt; vertical-align: top; padding-top: 8pt; }
   @bottom-center { content: counter(page); font-family: "EBG"; color: var(--ink); font-size: 9pt; vertical-align: top; padding-top: 8pt; }

@@ -2,7 +2,7 @@ import re, markdown, html
 from weasyprint import HTML
 md = open('gods.md', encoding='utf-8').read()
 # drop doc title and date line
-md = re.sub(r'\A# Gods of the Known World\n\n[^\n]*\n', '', md)
+md = re.sub(r'\A# Gods of the Charted World\n\n[^\n]*\n', '', md)
 body = markdown.markdown(md, extensions=['tables', 'sane_lists'])
 
 def classify(p):
@@ -68,19 +68,19 @@ for i in range(1, len(chunks), 2):
     cid = f'ch{len(chapters)+1}'
     toc.append(f'<li><a href="#{cid}">{title}</a></li>')
     inner = re.sub(r'(<table class="wide">.*?</table>)', r'</div>\1<div class="cols">', chunks[i+1], flags=re.S)
-    brk = '' if title in ('Introduction','Pantheons of the Known World') else ' newpage'
+    brk = '' if title in ('Introduction','Pantheons of the Charted World') else ' newpage'
     op = next((f for k, f in openers.items() if k in title), None)
     fig = f'<figure class="opener"><img src="img/{op}.jpg"></figure>' if op else ''
     chapters.append(f'<section class="chapter{brk}"><h2 id="{cid}">{title}</h2>{fig}<div class="cols">{inner}</div></section>')
 
 css = open('style.css').read()
-doc = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Gods of the Known World</title><style>{css}</style></head><body>
+doc = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Gods of the Charted World</title><style>{css}</style></head><body>
 <section class="cover">
   <div class="frame">
-    <div class="series">The Known World</div>
-    <div class="subtitle">Gods of the Known World</div>
+    <div class="series">The Charted World</div>
+    <div class="subtitle">Gods of the Charted World</div>
     <div class="bottom">
-      <div class="tagline">A Pantheon of the Known World</div>
+      <div class="tagline">A Pantheon of the Charted World</div>
       <div class="blurb">The gods, demigods, heroes and holy beasts of every land, with stats for Old-School Essentials.</div>
     </div>
   </div>

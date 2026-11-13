@@ -1,10 +1,10 @@
-# The Known World — DM's Book
+# The Charted World — DM's Book
 
-Referee-facing book in the *Known World* series: history, cosmology, the Unmade,
+Referee-facing book in the *Charted World* series: history, cosmology, the Unmade,
 and the secrets register common to every land. Since 2026-10-27 its Cosmology
 chapter keeps only the principles and the gods-by-region table, with short
 pointers for the Unmade, the Lords of Death and the dragon powers; every
-god's full write-up lives in *Gods of the Known World*. See the series-wide
+god's full write-up lives in *Gods of the Charted World*. See the series-wide
 `CLAUDE.md` one level up (`GAZ00 The Known World - OSE/CLAUDE.md`) for shared
 house style and conventions; this file covers what's specific to this book.
 

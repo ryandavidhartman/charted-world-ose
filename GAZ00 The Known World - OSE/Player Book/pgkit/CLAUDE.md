@@ -1,6 +1,6 @@
-# The Known World — Player's Guide
+# The Charted World — Player's Guide
 
-Player-facing book in the *Known World* series: character creation, the nations
+Player-facing book in the *Charted World* series: character creation, the nations
 at a glance, the gods, coinage and tongues, the calendar, history, and
 background tables. See the series-wide `CLAUDE.md` one level up
 (`GAZ00 The Known World - OSE/CLAUDE.md`) for shared house style and
@@ -30,11 +30,11 @@ After a successful build, copy `The_Known_World_Players_Guide.pdf` up to
 
 How the build works (more involved than the other two books' builds):
 - Each `##` heading is a chapter and starts a new page, except "Names of the
-  Known World" and "The calendar", which follow straight on from the chapter
+  Charted World" and "The calendar", which follow straight on from the chapter
   before them.
 - The table of contents nests `###` subheadings under a fixed list of chapters
   (`TOC_SUBS` in `build.py`): Making a character, The nations at a glance, The
-  gods of the Known World, Coins and tongues, Background tables.
+  gods of the Charted World, Coins and tongues, Background tables.
 - In-book links (`[text](#slug)`) get a `xref` CSS class so WeasyPrint can
   resolve them to page numbers.
 - A bold, short paragraph directly above a table becomes that table's caption,
@@ -49,7 +49,7 @@ How the build works (more involved than the other two books' builds):
   A new image needs an entry in one of these.
 - `img/map.jpg` (`planning/experimental/New World Stylized 4x.jpg`, resized to 3000px wide)
   is inserted as a full-bleed page right after "Welcome to the
-  Known World", and is the target of the in-book "the map" cross-reference.
+  Charted World", and is the target of the in-book "the map" cross-reference.
 
 ## Preparing new images
 

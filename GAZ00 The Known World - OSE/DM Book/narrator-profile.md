@@ -20,8 +20,8 @@ ships' logs, sermons, interrogations) speak for themselves in quotation;
 and the merchant's oldest friend, a scribe of Thoth in Amaret, answers
 from the letters they have exchanged for three decades.
 
-In-world title: ***A Ledger of the Known World***, with the
-book's real title, *The Known World — DM's Book*, unchanged on the cover.
+In-world title: ***A Ledger of the Charted World***, with the
+book's real title, *The Charted World — DM's Book*, unchanged on the cover.
 
 ## The merchant: Hesper Cadwell
 
@@ -55,8 +55,8 @@ on. Prompts give her age for the scene (born c. 945 AC).
   and then never again directly; the reader sees it in what she lingers on.
 
 **How she got her lore.** Saltmere ships went everywhere even in the
-closed years (890–991 AC): the Isolation Act kept foreigners out, not
-Saltmerers in. She traded in every port of the Known World and some beyond
+closed years (890–991 AC): the Closed Harbor Edict kept foreigners out, not
+Saltmerers in. She traded in every port of the Charted World and some beyond
 it, and paid for stories the way she paid for pepper. This is her great
 gift to clarity: **every quoted source says where it came from and what it
 cost**, so the reader always knows who is speaking.
@@ -136,15 +136,15 @@ deepest history is told well.
 
 **His danger** (never stated by either narrator; shown, then made plain to
 the referee in truth boxes):
-- In the 990s, **Queen Aketheti**, who speaks for Pharaoh Nebkharu XXIII,
+- In the 990s, **Queen Tiyanet**, who speaks for Pharaoh Nebkharu XXIII,
   takes an interest in his work and opens the sealed archives to him. She
   wants everything on Nekhara's last pharaohs, the ones Nyarlathotep wore.
 - His letters grow warmer toward her and stranger: he works at night now,
   the queen's patience is endless, the archive is cold, there are webs in
   the high stacks that the servants are told not to sweep.
-- The secrets register already says Aketheti is Set's centuries-old
+- The secrets register already says Tiyanet is Set's centuries-old
   daughter, a vampire and giant spider in human form, and that whether the
-  power behind the Night Spider is Set or Nyarlathotep is unknown. The
+  power behind the Black Weaver is Set or Nyarlathotep is unknown. The
   letters change none of that; they let the reader watch it close around
   someone they like.
 
@@ -282,6 +282,6 @@ These show the voices; they are not final book text.
 ## Decided (2026-10-29)
 
 The user approved the profile as written: the names (Hesper Cadwell,
-Khaemthot, Edrenne, *A Ledger of the Known World*), Hesper's voice, and the
+Khaemthot, Edrenne, *A Ledger of the Charted World*), Hesper's voice, and the
 ending (the scribe's story stays a Mystery the referee answers; only the
 god's name, Ptah, is confirmed).

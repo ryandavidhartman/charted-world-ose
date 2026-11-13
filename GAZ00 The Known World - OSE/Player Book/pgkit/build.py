@@ -1,4 +1,4 @@
-"""Build The Known World — Player's Guide PDF.
+"""Build The Charted World — Player's Guide PDF.
 Usage: export the Player's Guide doc tab as markdown to pg.md, then: python3 build.py
 Needs: pip install weasyprint markdown
 """
@@ -20,7 +20,7 @@ body = re.sub(r'<a href="#([^"]+)">', r'<a class="xref" href="#\1">', body)
 # a bold caption paragraph directly above a table becomes the table's caption (keeps them together)
 body = re.sub(r'<p>(<strong>[^<]{1,60}</strong>[^<]{0,80})</p>\s*<table>', r'<table><caption>\1</caption>', body)
 # ordered lists keep their starting number
-body = re.sub(r'<p><strong>Known World background(.*?)</p>\s*<ol>', r'<p><strong>Known World background\1</p><ol start="8">', body, flags=re.S)
+body = re.sub(r'<p><strong>Charted World background(.*?)</p>\s*<ol>', r'<p><strong>Charted World background\1</p><ol start="8">', body, flags=re.S)
 # the map link goes to the map page itself
 body = body.replace('<h3 id="the-map">', '<h3 id="the-map-note">')
 # short tables (not the history) are kept whole
@@ -53,21 +53,21 @@ def keep(m):
 body = re.sub(r'<table class="[^"]*">.*?</table>', keep, body, flags=re.S)
 
 MAP = ('<section class="mappage" id="the-map"><figure><img src="img/map.jpg">'
-       '<figcaption>The Known World, 1000 AC.</figcaption>'
+       '<figcaption>The Charted World, 1000 AC.</figcaption>'
        '</figure></section>')
-SAME_PAGE = ('Names of the Known World', 'The calendar')   # chapters that follow on without a page break
+SAME_PAGE = ('Names of the Charted World', 'The calendar')   # chapters that follow on without a page break
 
 # art: spots before an h3, spots at the start of a chapter, openers under a chapter title
 SPOTS_H3 = {}
 SPOTS_H2 = {'Coins and tongues':'pg04_spot_market','The calendar':'pg05_spot_festival'}
-OPENERS = {'Welcome to the Known World':'pg01_opener_welcome','The gods of the Known World':'pg02_opener_gods','The history of the Known World':'pg03_opener_history'}
+OPENERS = {'Welcome to the Charted World':'pg01_opener_welcome','The gods of the Charted World':'pg02_opener_gods','The history of the Charted World':'pg03_opener_history'}
 def fig(cls, f): return f'<figure class="{cls}"><img src="img/{f}.jpg"></figure>' if os.path.exists(f'img/{f}.jpg') else ''
 for h, f in SPOTS_H3.items():
     tag = f'<h3>{h}</h3>'
     assert tag in body, h
     body = body.replace(tag, fig('spot', f) + tag, 1)
 
-TOC_SUBS = ('Making a character of the Known World', 'The nations at a glance', 'The gods of the Known World', 'Coins and tongues', 'Background tables', 'Appendix: The Shaman')
+TOC_SUBS = ('Making a character of the Charted World', 'The nations at a glance', 'The gods of the Charted World', 'Coins and tongues', 'Background tables', 'Appendix: The Shaman')
 chunks = re.split(r'(<h2[^>]*>.*?</h2>)', body)
 chapters, toc = [], []
 for i in range(1, len(chunks), 2):
@@ -78,24 +78,24 @@ for i in range(1, len(chunks), 2):
         subs = '<ul>' + ''.join(f'<li><a href="#{a}">{re.sub(r"<[^>]+>", "", t)}</a></li>' for a, t in re.findall(r'<h3 id="([^"]+)">(.*?)</h3>', chunks[i+1])) + '</ul>'
     toc.append(f'<li><a href="#{cid}">{title}</a>{subs}</li>')
     inner = re.sub(r'((?:<h3[^>]*>(?:(?!</h3>).)*</h3>\s*)?(?:<p[^>]*>(?:(?!</p>|<table).){0,700}</p>\s*)?<table class="wide[^"]*">.*?</table>)', lambda m: '</div><div class="block' + (' keepblock' if 'keep' in re.search(r'<table class="([^"]*)"', m.group(1)).group(1) else '') + '">' + m.group(1) + '</div><div class="cols">', chunks[i+1], flags=re.S)
-    if title == 'Known World background sheet':
+    if title == 'Charted World background sheet':
         inner = '</div><div class="sheet">' + re.sub(r'</?div[^>]*>', '', inner) + '</div><div class="cols">'
     inner = inner.replace('<div class="cols"></div>', '')
     brk = '' if title in SAME_PAGE else ' newpage'
     top = fig('opener', OPENERS[title]) if title in OPENERS else ''
     first = fig('spot', SPOTS_H2[title]) if title in SPOTS_H2 else ''
     chapters.append(f'<section class="chapter{brk}"><h2 id="{cid}">{title}</h2>{top}<div class="cols">{first}{inner}</div></section>')
-    if title == 'Welcome to the Known World' and os.path.exists('img/map.jpg'):
+    if title == 'Welcome to the Charted World' and os.path.exists('img/map.jpg'):
         chapters.append(MAP)
 
 css = open('style.css', encoding='utf-8').read()
-doc = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>The Known World — Player's Guide</title><style>{css}</style></head><body>
+doc = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>The Charted World — Player's Guide</title><style>{css}</style></head><body>
 <section class="cover">
   <div class="frame">
-    <div class="series">The Known World</div>
+    <div class="series">The Charted World</div>
     <div class="subtitle">Player’s Guide</div>
     <div class="bottom">
-      <div class="tagline">A Gazetteer of the Known World</div>
+      <div class="tagline">A Gazetteer of the Charted World</div>
       <div class="blurb">The nations, gods, tongues and history every traveler knows, in the year 1000 AC.</div>
     </div>
   </div>

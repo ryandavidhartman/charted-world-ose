@@ -1,4 +1,4 @@
-# The index: a who's who of the Known World
+# The index: a who's who of the Charted World
 #
 # One entry per line:   Term | names to look for | gloss | home spread (optional)
 # - "names to look for" are separated by ";" and matched case-sensitively as whole
@@ -11,10 +11,10 @@
 Aelrhyn the White | Aelrhyn | The 412th and last Emperor of Ys-Morath, whose Working sealed his empire under the ice; he sits there still, crowned. | The Working of the Unending Crown
 Aelrhyn's blade | Aelrhyn's blade; Aelrhyn's Blade | The emperor's own sword, bound with a fragment of Cthuga's fire and flung across the world in 3000 BC. It still burns. | Aelrhyn's Blade
 Aelvorn | Aelvorn | The Light Below: the shadow elves' own god, born of their prayers in the dark (1104 BC). His shamans choose their kings. | A God Made in the Dark
-Aketheti | Aketheti | Young queen of Amaret: in truth Set's centuries-old daughter, part vampire and part giant spider. | The Night Spider's Master
+Tiyanet | Tiyanet | Young queen of Amaret: in truth Set's centuries-old daughter, part vampire and part giant spider. | The Black Weaver's Master
 Akua | akua | The gods of Corallis's islands, served by the kahuna.
 Al-Qasir | Al-Qasir | Capital of the Emirates of Qasirah: once a mud-walled village with one good well.
-Al-Sahir | Al-Sahir | Founder of the Emirates of Qasirah (831 AC). His death was announced in 900 AC; in truth he walks the Path of the Dynast still. | The Dream of the Desert Garden
+Al-Sahir | Al-Sahir | Founder of the Emirates of Qasirah (831 AC). His death was announced in 900 AC; in truth he walks the Undying Road still. | The Dream of the Green Sands
 Amaret | Amaret | The one Nekharan colony spared, on the Isle of Daybreak: a Caelanthine subject kingdom that still keeps Nekhara's gods.
 Andrion I | Andrion | General who killed his partner Cassian and was crowned the first Emperor of Aurelion in 0 AC. | The First Crown
 Ankhesi | Ankhesi | Priestess of Bast in exile on Brinehold quay; she left Edrenne in 997 AC, when the palace cats did.
@@ -22,17 +22,17 @@ Anubis | Anubis; Inpu | Nekharan god of the dead's passage; the only one of Amar
 Artificer | Artificer | Kesaria's own creator-god, whose story differs from every other land's.
 Aurek Valdren III | Aurek | Duke of the March of Valdren since 970 AC. Some Tuath believe Cú Chulainn lives again in him.
 Aurelion, Empire of | Aurelion; Aurelian; Aurelians | The old empire to the east, founded by refugees from Thessara. It crowned its first emperor in 0 AC and keeps its millennium in 1000 AC. | The Empires of the East
-Austrheim | Austrheim | The raiding kingdom of the Northern Reaches, and Aurelion's ally.
+Austrheim | Austrheim | The raiding kingdom of the Fjordlands, and Aurelion's ally.
 Azathoth | Azathoth; Center of All Things | The Center of All Things: the one Unmade that never rose at all.
 Bahamut | Bahamut | King of the good dragons, who is said to walk the world in disguise to see how it fares. | The Dragons' Grudge
-Baka | Baka | First Khan of all the Torghul (1688 BC), poisoned in 1681 BC; the clans split apart after him.
+Bayan | Bayan | First Khan of all the Torghul (1688 BC), poisoned in 1681 BC; the clans split apart after him.
 Bast | Bast | Nekharan cat-goddess, honored in Amaret.
 Benedict Marrow | Benedict Marrow | Chancellor of Callowmere since 988 AC.
 Binding, the | Binding | The gods' sealing of the Unmade under Elder Signs at the end of the War of the Gods (3000 BC). In 1000 AC it is weakening. | The Binding
-Black Eagle Barony | Black Eagle | Baron Konrad von Raske's barony in Valdren (970 AC). He seized Hallek, renamed it Fort Doom, and lost three armies in the Five Hollows (989 AC).
+Iron Crow Barony | Iron Crow | Baron Konrad von Raske's barony in Valdren (970 AC). He seized Hallek, renamed it Gallowkeep, and lost three armies in the Five Hollows (989 AC).
 Black Goat of the Woods | | See Shub-Niggurath.
-Black Peak Mountains | Black Peak | Mountains north of Glasshaven, home of the Sabuti and the Lost Valley.
-Blue Knife | Blue Knife | The prize of Gorvak's quest: Tezcatlipoca's obsidian dagger, found in the Rock of Gorzhul (1190 BC).
+Corrach Mountains | Corrach | Mountains north of Glasshaven, home of the Sabuti and the Sealed Glen.
+Obsidian Fang | Obsidian Fang | The prize of Gorvak's quest: Tezcatlipoca's obsidian dagger, found in the Rock of Gorzhul (1190 BC).
 Brael | Brael | The Morathine city of Veyrecourt (450 AC).
 Brinehold | Brinehold | Saltmere's chief port and exchange, founded by Halric Tarrow (488 AC); Hesper's counting-house is here.
 Caela | Caela | Caelanthe's fortress city in Frostholm, built on the ruins of Cape Caela; seat of King Lucenne.
@@ -52,8 +52,8 @@ Cult of the Hound | Cult of the Hound | Tuath who believe Cú Chulainn lives aga
 Dagda | Dagda | Father of the Celtic gods of the Tuath.
 Deep Ones | Deep Ones | The fish-folk of the drowned one, who take brides from poor coastal villages in return for gold.
 Deepcairn | Deepcairn | The dwarven kingdom, made safe at Stonegate Pass (492 BC) and ruled by King Thorvast XV.
-Dream of the Desert Garden | Dream of the Desert Garden; Desert Garden | Al-Sahir's dream of turning Qasirah's sands into a garden, the emirates' shared purpose. | The Dream of the Desert Garden
-Dún Lavv | Dún Lavv | Cú Chulainn's lost city, never found: it lies beneath Kestrel.
+Dream of the Green Sands | Dream of the Green Sands; Green Sands | Al-Sahir's dream of turning Qasirah's sands into a garden, the emirates' shared purpose. | The Dream of the Green Sands
+Dún Laoch | Dún Laoch | Cú Chulainn's lost city, never found: it lies beneath Kestrel.
 Dún Mara | Dún Mara | The Tuath trade town that Aurelion took in 900 AC and renamed Glasshaven.
 Durgash | Durgash | King of the Shattered Reach since 975 AC, with his Legion and his Code of Conduct.
 Edrenne | Edrenne | Capital of Amaret, where Khaemthot keeps Thoth's library.
@@ -64,37 +64,37 @@ Eternal Sky | Eternal Sky; Eternal Blue Sky; Tengri | Tengri, the Torghul's grea
 Five Hollows | Five Hollows; Hollows | The halfling homeland, won back from orcs and dwarves in three Risings and governed by five Sheriffs.
 Ford of the Bolga | Ford of the Bolga | Where Cú Chulainn, Scáthach and a nameless huntsman held off the gnolls while the Tuath crossed.
 Forgetting, the | Forgetting | How Nyarlathotep taught Nekhara to forget its gods, until they starved (500 BC). | The Forgetting
-Fort Doom | Fort Doom | Baron von Raske's seat in Valdren, once Hallek.
+Gallowkeep | Gallowkeep | Baron von Raske's seat in Valdren, once Hallek.
 Frostholm | Frostholm | Northern land where Aurelion and Caelanthe squabble.
-Galen Vasquel | Galen Vasquel | The Second Uniter, who founded the Saltmere Compact (691 AC) and was assassinated in 700 AC.
-Galerius I | Galerius; Thrainkell | Emperor of Aurelion: Thrainkell Torson, a gladiator who drove the Caelanthines out in 960 AC and took the throne. | The Gladiator Emperor
-Gentle Folk | Gentle Folk | A fading elven race the halflings met in the Five Hollows; gone by 1000 BC.
+Galen Vasquel | Galen Vasquel | The Second Founder, who founded the Saltmere Compact (691 AC) and was assassinated in 700 AC.
+Galerius I | Galerius; Hallvard | Emperor of Aurelion: Hallvard Thorsson, a gladiator who drove the Caelanthines out in 960 AC and took the throne. | The Gladiator Emperor
+Quiet Folk | Quiet Folk | A fading elven race the halflings met in the Five Hollows; gone by 1000 BC.
 Glasshaven | Glasshaven | Capital of the March of Valdren, once the Tuath town of Dún Mara.
-Golden Court | Golden Court | Orghai Khan's court, where foreigners are now welcome.
-Gorvak | Gorvak | Gruumsh's champion, who led the Great Horde east on the Quest for a Blue Knife (1725 BC). | The Day the Ground Opened
+Sky Court | Sky Court | Orghai Khan's court, where foreigners are now welcome.
+Gorvak | Gorvak | Gruumsh's champion, who led the Great Horde east on the Quest for the Obsidian Fang (1725 BC). | The Day the Ground Opened
 Grakmur | Grakmur | Where the runaway beastmen gathered in 2400 BC, on the edge of fallen Ys-Morath.
 Grand Council | Grand Council | Caelanthe's council of master wizards, which rules beside the emperor and once deposed one (2 BC).
 Great Horde | Great Horde | Gorvak's horde, buried when the Shattered Reach opened (1700 BC). Queen Mozgra raised another, broken at Stonegate Pass.
 Great Race | Great Race | Masters of the world in the godless age; some froze themselves to wait out their fall.
-Grokhar | Grokhar | King of the Red Orcs, raised by his tribe's prayers as their own god of war (1263 BC).
+Grokhar | Grokhar | King of the Painted Orcs, raised by his tribe's prayers as their own god of war (1263 BC).
 Gruumsh | Gruumsh | One-eyed chief god of the orcs.
 Haalendoorn | Haalendoorn | The old Morathine house that holds Veyrecourt's one Morathine principality.
 Hades | Hades | Aurelian god of the dead, served in Valdren by the Mysteries of Hades.
-Halls of the Founders | Halls of the Founders | Veyrecourt's official cult of its mummified founder-wizards, kept by wizards called Shepherds; it grants no spells.
-Halric Tarrow | Halric Tarrow | The Great Uniter, who founded Brinehold (488 AC).
+Halls of the Founders | Halls of the Founders | Veyrecourt's official cult of its mummified founder-wizards, kept by wizards called Keepers; it grants no spells.
+Halric Tarrow | Halric Tarrow | The Great Founder, who founded Brinehold (488 AC).
 Hastur | Hastur | The Unspeakable, cast out beyond the stars; Ulzhai-Khan is its lich.
 Hel | Hel | Norse goddess of the dead.
-Hesper Cadwell | Hesper | Saltmere merchant-prince, born c. 945 AC, who narrates this book: *A Ledger of the Known World*. | To Whoever Buys This Ledger
+Hesper Cadwell | Hesper | Saltmere merchant-prince, born c. 945 AC, who narrates this book: *A Ledger of the Charted World*. | To Whoever Buys This Ledger
 Hjalvik | Hjalvik | Skaldmark town destroyed when Tolugai Khan died at its walls (926 AC).
 Hjartar League | Hjartar League | The Sundvik jarls' alliance (950 AC).
 Hollenfelders | Hollenfelder; Hollenfelders | One of the three tribes that founded Aurelion. Their creed would make conquered peoples slaves; they rebelled in 313 AC.
 Hollowfolk | Hollowfolk | The halflings of the Five Hollows.
-Honor Island | Honor Island | Corallis's isle of wizards and of the Observatory, where the dragon ships are built.
+Starwatch Isle | Starwatch Isle | Corallis's isle of wizards and of the Observatory, where the dragon ships are built.
 Hound, the | | See Cú Chulainn.
 Ilthenor | Ilthenor | King of the shadow elves, crowned at Aelvorn's temple in 582 AC.
 Ilvarethi | Ilvarethi | The elves' word for the Ysari: "the elder-blooded."
 Iriel | Iriel | King of Sylvaine since 700 AC, a former adventurer.
-Iron Ring | Iron Ring | A criminal ring in Valdren with a hidden master.
+Gilded Chain | Gilded Chain | A criminal ring in Valdren with a hidden master.
 Irzhaldan | Irzhaldan | Caelanthine wizard who crushed the Morathine (788 AC) and held Veyrecourt until Lord Veyre ambushed him (828 AC).
 Isle of Ashmaw | Isle of Ashmaw | Island whose volcano keeps Cthuga's door, the Palace of Fire.
 Isle of Daybreak | Isle of Daybreak | Island contested by Aurelion and Caelanthe, and home of Amaret.
@@ -106,15 +106,15 @@ Kanaloa | Kanaloa | Corallis's god of the deep sea, who sits upon the door of th
 Kesaria | Kesaria; Kesari | A minor realm beyond Callowmere, with gods of its own.
 Kestrel | Kestrel | Baron Rowan Kestrel's town in Valdren.
 Khaemthot | Khaemthot | Scribe of Thoth in Edrenne and Hesper's correspondent for thirty years. His fate is the referee's to choose. | The Letter That Never Came
-Kharesh | Kharesh | Priest-ruled land beyond the western desert; home, in time, of the Master of the Desert Nomads.
-Kin | Kin | The Qasiri faction that traces Al-Sahir's succession by blood; rivals of the Preceptors.
-Land of Black Sand | Land of Black Sand | The steppe's western edge, burned to glass and black grit; nothing grows there, and no one knows why.
+Kharesh | Kharesh | Priest-ruled land beyond the western desert; home, in time, of the Veiled Master.
+Nasab | Nasab | The Qasiri faction that traces Al-Sahir's succession by blood; rivals of the Ulema.
+Glass Steppe | Glass Steppe | The steppe's western edge, burned to glass and black grit; nothing grows there, and no one knows why.
 Lethandrel | Lethandrel | King of Sylvaine from 100 AC, who turned the shadow elves away.
 Livia the Justiciar | Livia | Andrion's widow, who made every free subject an Aurelian citizen (20 AC); secretly a wizard.
 Lolth | Lolth | The Spider Queen, who drowned Umbreth in lava (1290 BC).
 Lords of Death | Lords of Death | The council of gods that rules the Land of the Dead together, one for each great people. | The Council of the Dead
 Lords of Law and Chaos | Lords of Law; lords of Chaos; Lords of Law and Chaos | The powers with whom Veyrecourt's wizard-princes make pacts; Caelanthe honors the Lords of Law.
-Lost Valley | Lost Valley | Hidden valley of the Black Peak Mountains, where the Tuath's descendants still war with the Sabuti. | The Lost Valley
+Sealed Glen | Sealed Glen | Hidden valley of the Corrach Mountains, where the Tuath's descendants still war with the Sabuti. | The Sealed Glen
 Maker, the | Maker | Raised the world and its first peoples, then fell silent. | The Silence of the Maker
 Maldred | Maldred | Agent of Ptah, who led the Nekharans to Cinderholm (1100 BC) and lies entombed there. | The God with No Name
 Maldredism | Maldredist; Maldredists; Maldredism | Saltmere's faith in a god it cannot name, who is Ptah. | The God with No Name
@@ -127,13 +127,13 @@ Morathine | Morathine | Veyrecourt's fire-sorcerers: heirs of Ys-Morath's sorcer
 Mysteries of Hades | Mysteries of Hades | The Aurelian mystery faith of Hades in Valdren, with graded initiations and a war on the undead.
 Nalani | Nalani | A kahuna of Kanaloa, saved from the sea by Hesper's crew in 993 AC.
 Nashid | Nashid | The sayings of Qasirah's faith, composed c. 855 AC.
-Nebkharu XXIII | Nebkharu | Pharaoh of Amaret, who secretly serves the Night Spider.
+Nebkharu XXIII | Nebkharu | Pharaoh of Amaret, who secretly serves the Black Weaver.
 Necronomicon | Necronomicon | The book of the Unmade. A true copy vanished the night Osric Pell died. | A Book I Would Not Buy
 Nekhara | Nekhara; Nekharan; Nekharans | The river empire of 2000–500 BC, taught to forget its gods and erased. | The River Kings
-Night Spider | Night Spider | The god of Amaret's hidden cult: Set, or something wearing his face. | The Night Spider's Master
-Northern Reaches | Northern Reaches | The Northmen's lands: Vesthavn, Austrheim and the Sundvik jarldoms.
+Black Weaver | Black Weaver | The god of Amaret's hidden cult: Set, or something wearing his face. | The Black Weaver's Master
+Fjordlands | Fjordlands | The Northmen's lands: Vesthavn, Austrheim and the Sundvik jarldoms.
 Nyarlathotep | Nyarlathotep; Messenger | The Messenger, the one of many faces: the Unmade that slipped away from the War of the Gods and walks free.
-Observatory | Observatory | Honor Island's house of astronomers, who watch the sky from the mountain.
+Observatory | Observatory | Starwatch Isle's house of astronomers, who watch the sky from the mountain.
 Odin | Odin | Chief of the Norse gods.
 Old Faith | Old Faith | The Tuath's faith in the Celtic gods, kept by the druids.
 Orcwars | Orcwars | The starving hordes' ravaging of their neighbors (800 AC).
@@ -142,25 +142,25 @@ Oren Ventrel | Oren Ventrel | Saltmere's ruling guild master since 989 AC, who r
 Osiris | Osiris | Nekharan god of the dead, honored in Amaret.
 Osric Pell | Osric Pell | Callowmere moneylender who bought the Necronomicon in 991 AC and died for it. | A Book I Would Not Buy
 Oswin Marrable | Oswin Marrable | Underwriter at the Brinehold exchange, keeper of the book of ships lost.
-Path of the Dynast | Path of the Dynast | Al-Sahir's search for eternal life.
+Undying Road | Undying Road | Al-Sahir's search for eternal life.
 Path of the Lamp | Path of the Lamp; Lampkeeper | Qasirah's new faith, preached by Rashid the Lampbearer: the gods are powers, not masters.
 Pele | Pele | Goddess of Corallis's fire mountain.
-Preceptors | Preceptors | Qasirah's council of scholars, which traces Al-Sahir's succession through the wisest; the sultans are of their faction.
+Ulema | Ulema | Qasirah's council of scholars, which traces Al-Sahir's succession through the wisest; the sultans are of their faction.
 Ptah | Ptah | The Opener of the Ways: the Nekharan god whom the Maldredists pray to without knowing his name. | The God with No Name
 Pyrrhenna | Pyrrhenna | The land where the southern elves gathered after their homeland froze; not all of them left it.
-Qagwaaz | Qagwaaz | Tamer of the first horses and founder of the Horse Clan of Tavoruk (1675 BC).
+Qagwaaz | Qagwaaz | Tamer of the first horses and founder of the Stallion Clan of Tavoruk (1675 BC).
 Qasirah, Emirates of | Qasirah; Qasiri | Desert realm of Al-Sahir's emirates: Nekhara's forgotten heirs.
 Quetzalcoatl | Quetzalcoatl | The Law-Giver: the southern god whose favor gave Tavoruk his long life.
 Ragnvald the Just | Ragnvald | Founder of the Kingdom of Vesthavn (614 AC).
 Rashid the Lampbearer | Rashid | Water-carrier who preached the Path of the Lamp (c. 970 AC) and vanished into the desert.
-Red Orcs | Red Orc; Red Orcs | Grokhar's tribe, who raised their king as a god.
-Returnists | Returnists | The elves who followed Thalorien north: "returning, not going."
+Painted Orcs | Painted Orc; Painted Orcs | Grokhar's tribe, who raised their king as a god.
+Homeward | Homeward | The elves who followed Thalorien north, turning from the Ysari arts: "home to what we were."
 Rillifane | Rillifane | Elven god of nature, under whose blessing the first Tree of Life was planted.
 Rimewastes | Rimewastes | Frozen north where the runaway beastmen fled their hunters.
-Rock of Gorzhul | Gorzhul | Temple-rock in the Shattered Reach where the Blue Knife was found; it sank into the earth in 500 BC.
+Rock of Gorzhul | Gorzhul | Temple-rock in the Shattered Reach where the Obsidian Fang was found; it sank into the earth in 500 BC.
 Ronan | Ronan | Shepherd of the Valdren hills who guides travelers north; he took Hesper up into the passes.
 Running, the | Running | The beastmen's song of their escape from Ys-Morath's pens. | The Children of the Slave-Pens
-Sabuti | Sabuti | Jackal-headed people of the Black Peak Mountains, who still serve Nekhara's gods. | The Lost Valley
+Sabuti | Sabuti | Jackal-headed people of the Corrach Mountains, who still serve Nekhara's gods. | The Sealed Glen
 Sahruni | Sahruni | The desert nomads of Qasirah, descended from Nekhara's people.
 Saltmere Compact | Saltmere; Saltmerer; Saltmerers | Island trading federation of guilds and merchant-princes (691 AC), and Hesper's home.
 Scáthach | Scáthach | Warrior-queen who held the Ford of the Bolga beside Cú Chulainn.
@@ -170,23 +170,23 @@ Set | Set | Nekharan god of evil and the night, served by the pharaoh's hidden c
 Severina | Severina | Empress of Aurelion, Severinus V's daughter, married to Galerius for her claim.
 Shadow elves | shadow elves; shadow elf; Shadow Elves | Elves of the caverns beneath the Shattered Reach, survivors of Lolth's betrayal. | A God Made in the Dark
 Shattered Reach | Shattered Reach | Canyon maze carved when Shub-Niggurath's seal cracked (1700 BC), crowded with humanoid tribes. | The Day the Ground Opened
-Shepherds | | See Halls of the Founders.
+Keepers | | See Halls of the Founders.
 Shub-Niggurath | Shub-Niggurath; Black Goat | The Black Goat of the Woods, the spawning Unmade, chained in the caverns beneath the Shattered Reach.
-Silver Purge | Silver Purge | The cleansing of Greyholm's lycanthropes (443–445 AC).
+Harrowing of Greyholm | Harrowing of Greyholm | The cleansing of Greyholm's lycanthropes (443–445 AC).
 Skaldmark Freeholds | Skaldmark | Free farmers' holds to the north, with no king, that held off the Torghul (919–926 AC).
 Slobbertusk | Slobbertusk | Big Chief who united the Shattered Reach (500 AC) and sacked Coldbridge.
 Song of the Hound | Song of the Hound | The Tuath's epic of Cú Chulainn, kept by the druids. | The Song of the Hound
 Sonora | Sonora | Vesthavn's enchanted crown.
 Sorrindel | Sorrindel | Elf-lord who founded Sylvaine and passed from the world (250 BC).
 Stonegate Pass | Stonegate | The dwarves' victory over Mozgra's horde (492 BC), year 0 of their count.
-Storm Soldiers | Storm Soldiers | The Aurelian movement that carries the Hollenfelder creed into 1000 AC.
-Sundvik | Sundvik | The feuding jarldoms of the Northern Reaches.
+Thunder Guard | Thunder Guard | The Aurelian movement that carries the Hollenfelder creed into 1000 AC.
+Sundvik | Sundvik | The feuding jarldoms of the Fjordlands.
 Sylvaine | Sylvaine | The elven forest kingdom of the Tree of Life.
 Tam Fenwick | Tam Fenwick | Ship's boy of Hesper's who drew the eye of the men in black; master of his own ship now.
-Tarasfir | Tarasfir | First King of the Shadow Elves (1040 BC).
+Ivrandor | Ivrandor | First King of the Shadow Elves (1040 BC).
 Tariq | Tariq | Sahruni guide whose caravan woke in a city that was not there before.
 Tavoruk | Tavoruk; Tavotzin | Tavotzin, the Xocani ruler who united his people as the Children of Tavoruk and was raised by their prayers. | The King Who Became a God
-Ten Thousand Fists | Ten Thousand Fists | Underground sect in Veyrecourt, sponsored by Torghul, that smuggles in shamans and clerics.
+Hidden Hand | Hidden Hand | Underground sect in Veyrecourt, sponsored by Torghul, that smuggles in shamans and clerics.
 Tezcatlipoca | Tezcatlipoca; Smoking Mirror | The Smoking Mirror: the Xocani god of treachery and night. | The Jungle Empire
 Thalorien | Thalorien | Prince who led the elves north from Pyrrhenna and planted the first Tree of Life. | The Kin Who Never Speak of It
 Thessara | Thessara; Thessaran | Southern empire the Aurelians fled; it destroyed itself in 50 BC.
@@ -208,10 +208,10 @@ Unending Crown | Unending Crown | Aelrhyn's crown, the greatest artifact in the 
 Unmade, the | Unmade | The powers beneath the world from before the gods: bound, but not destroyed. | The Things That Were Never Made
 Valdren, March of | Valdren | A Celtic land being remade by Aurelion, ruled by Duke Aurek.
 Vellodrin | Vellodrin | Renegade wizard whose beast-man army invaded Sylvaine for an Ysari ritual (550 AC).
-Vesthavn | Vesthavn | Trading kingdom of the Northern Reaches, founded by Ragnvald the Just (614 AC).
+Vesthavn | Vesthavn | Trading kingdom of the Fjordlands, founded by Ragnvald the Just (614 AC).
 Veyre, Lord | Lord Veyre | Founder of the Republic of Veyrecourt (829 AC).
 Veyrecourt | Veyrecourt; Veyrean; Veyreans | Principalities of wizard-princes, walking Ys-Morath's road. | The War on Heresy
-Voice of the Founders | Voice of the Founders | The hidden cabal of wizard-princes whose visions reach the Shepherds.
+Voice of the Founders | Voice of the Founders | The hidden cabal of wizard-princes whose visions reach the Keepers.
 War of the Gods | War of the Gods | The newborn gods' war on the waking Unmade (3000 BC). | The Binding
 Working of the Unending Crown | Working of the Unending Crown | Aelrhyn's attempt to wall Ys-Morath off from time, which woke the Unmade (3000 BC). | The Working of the Unending Crown
 Xocani | Xocani | The southern jungle empire, turned from within by Tezcatlipoca. | The Jungle Empire

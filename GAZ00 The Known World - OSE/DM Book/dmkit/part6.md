@@ -4,7 +4,7 @@
 <!-- spot: the-far-future dm95_spot_padlocked_ledger.jpg -->
 <!-- plate: dm111_plate_eavesdropper.jpg -->
 
-The world's hidden truths, for the referee, region by region in the order of *The Known World at a Glance*. Each entry gives the secret, then **who knows** it, how it **might come out** in play, and where this book **tells** it. Where a secret has no spread of its own, its region's DM's Book tells it in full.
+The world's hidden truths, for the referee, region by region in the order of *The Charted World at a Glance*. Each entry gives the secret, then **who knows** it, how it **might come out** in play, and where this book **tells** it. Where a secret has no spread of its own, its region's DM's Book tells it in full.
 
 Nothing here is meant to come out all at once. A secret is worth most while the players are still guessing.
 
@@ -97,12 +97,12 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** no one. **Might come out:** a Hound cleric's spell fails on the one night the Dagda will not fight. **Told in:** *When a Prayer Reaches the Wrong Ear*; *The Southern Coast*.
 {: .meta }
 
-**Dún Lavv lies beneath Kestrel.** The Hound's lost city is under Baron Rowan Kestrel's town.
+**Dún Laoch lies beneath Kestrel.** The Hound's lost city is under Baron Rowan Kestrel's town.
 
 **Who knows:** the druids' eldest. **Might come out:** a cellar collapse in Kestrel opens onto carved stone. **Told in:** the Valdren DM's Book; the city is first named in *The Song of the Hound*.
 {: .meta }
 
-**The Iron Ring has a hidden master.** He belongs to one of Hastur's circles.
+**The Gilded Chain has a hidden master.** He belongs to one of Hastur's circles.
 
 **Who knows:** the master alone. **Told in:** the Valdren DM's Book.
 {: .meta }
@@ -119,14 +119,14 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** the kahuna; the villages, who say nothing. **Might come out:** golden tiaras of strange work in a market; a young man who stops sleeping. **Told in:** *The Drowned Dreamer*.
 {: .meta }
 
-**The dragon ships are dreamed.** Honor Island's ship designs come from the dreams of the sleeping Ysari, who want a fleet ready when they wake.
+**The dragon ships are dreamed.** Starwatch Isle's ship designs come from the dreams of the sleeping Ysari, who want a fleet ready when they wake.
 
 **Who knows:** no one. **Might come out:** the Observatory's newest plans match an Ysari carving. **Told in:** *What the Ice Kept*.
 {: .meta }
 
 **Two dragon gods watch the shipyards.** Tiamat's children have struck at the dragon ships before and will again; Bahamut holds back, but wants to know everything that happens there.
 
-**Who knows:** the dragons. **Might come out:** a good dragon in human shape asks the party to take work in Honor Island's yards. **Told in:** *The Dragons' Grudge*.
+**Who knows:** the dragons. **Might come out:** a good dragon in human shape asks the party to take work in Starwatch Isle's yards. **Told in:** *The Dragons' Grudge*.
 {: .meta }
 
 ### Saltmere Compact
@@ -162,7 +162,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 ### The Clans of Tavoruk
 
-**It was never Qagwaaz.** In 1259 BC Tezcatlipoca's priests wore the Horse Clan's hero's face and led its priests into alliance with their god.
+**It was never Qagwaaz.** In 1259 BC Tezcatlipoca's priests wore the Stallion Clan's hero's face and led its priests into alliance with their god.
 
 **Who knows:** Itzaran, who remembers it fondly. **Told in:** *When a Prayer Reaches the Wrong Ear*.
 {: .meta }
@@ -176,10 +176,10 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 **Al-Sahir lives.** He walked into the deep desert in 900 AC and is there yet, no longer simply mortal; his followers' prayers may raise him.
 
-**Who knows:** no one in Qasirah. **Might come out:** a caravan sees a garden where there is no oasis. **Told in:** *The Dream of the Desert Garden*.
+**Who knows:** no one in Qasirah. **Might come out:** a caravan sees a garden where there is no oasis. **Told in:** *The Dream of the Green Sands*.
 {: .meta }
 
-**The kind teacher is Nyarlathotep.** It is turning the Preceptors' judges toward merciless zeal, one pupil at a time.
+**The kind teacher is Nyarlathotep.** It is turning the Ulema's judges toward merciless zeal, one pupil at a time.
 
 **Who knows:** no one. **Might come out:** three judges, trained by the same teacher, hand down the same cruel sentence in the same words. **Told in:** *The Heartlands*.
 {: .meta }
@@ -211,9 +211,9 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** no one. **Might come out:** Durgash's battle plans match a dream his shaman had. **Told in:** *The Broken Middle*.
 {: .meta }
 
-**Grokhar is a god.** An orc king raised by his tribe's prayers, he sends a floating gri-gri once a generation to lead the Red Orcs, and it always points toward plunder.
+**Grokhar is a god.** An orc king raised by his tribe's prayers, he sends a floating gri-gri once a generation to lead the Painted Orcs, and it always points toward plunder.
 
-**Who knows:** the Red Orcs, who say so freely; no one believes them. **Told in:** *Raised by Prayer*.
+**Who knows:** the Painted Orcs, who say so freely; no one believes them. **Told in:** *Raised by Prayer*.
 {: .meta }
 
 ### The Shadow Elves
@@ -237,7 +237,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 ### Torghul Khanate
 
-**The Ten Thousand Fists are Torghul's.** The underground that smuggles shamans and clerics into Veyrecourt is sponsored by the Khanate.
+**The Hidden Hand are Torghul's.** The underground that smuggles shamans and clerics into Veyrecourt is sponsored by the Khanate.
 
 **Who knows:** the Fists' inner circle. **Told in:** *The Broken Middle*.
 {: .meta }
@@ -249,7 +249,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** Abbathor's clerics. **Told in:** *The North*.
 {: .meta }
 
-### The Northern Reaches
+### The Fjordlands
 
 **Ragnarok is a memory.** It is the Northmen's garbled memory of Ys-Morath's fall and the War of the Gods, sung forward as prophecy.
 
@@ -273,7 +273,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** Severina, her children, the palace servants. **Told in:** *The Gladiator Emperor*.
 {: .meta }
 
-**The Hollenfelder creed has a teacher.** Nyarlathotep, wearing hate-preachers' faces, has fed it for centuries, and the Storm Soldiers spread it.
+**The Hollenfelder creed has a teacher.** Nyarlathotep, wearing hate-preachers' faces, has fed it for centuries, and the Thunder Guard spread it.
 
 **Who knows:** no one. **Told in:** *The Empires of the East*.
 {: .meta }
@@ -297,14 +297,14 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** Amaret's priests; the Sabuti. **Told in:** *The Forgetting*.
 {: .meta }
 
-**The Sabuti wrote down the forgetting.** Their temple-city in the Lost Valley keeps the only eyewitness account of Nekhara's fall and the faceless pharaoh. Queen Aketheti has one page of it.
+**The Sabuti wrote down the forgetting.** Their temple-city in the Sealed Glen keeps the only eyewitness account of Nekhara's fall and the faceless pharaoh. Queen Tiyanet has one page of it.
 
-**Who knows:** the Sabuti priests; the queen. **Told in:** *The Lost Valley*.
+**Who knows:** the Sabuti priests; the queen. **Told in:** *The Sealed Glen*.
 {: .meta }
 
-**The pharaoh serves the Night Spider.** Nebkharu XXIII secretly serves Set, whose hidden cult calls him the Night Spider. Queen Aketheti, who speaks for him, is Set's centuries-old daughter, a vampire and giant spider in human form, and the cult is named for her. Whether the power behind it is Set, Nyarlathotep wearing his face, or both, is the referee's.
+**The pharaoh serves the Black Weaver.** Nebkharu XXIII secretly serves Set, whose hidden cult calls him the Black Weaver. Queen Tiyanet, who speaks for him, is Set's centuries-old daughter, a vampire and giant spider in human form, and the cult is named for her. Whether the power behind it is Set, Nyarlathotep wearing his face, or both, is the referee's.
 
-**Who knows:** the pharaoh, the queen, a few of the cult. **Might come out:** the palace cats leave; a Minion of Set on the palace stair. **Told in:** *The Empires of the East*; *The Night Spider's Master*.
+**Who knows:** the pharaoh, the queen, a few of the cult. **Might come out:** the palace cats leave; a Minion of Set on the palace stair. **Told in:** *The Empires of the East*; *The Black Weaver's Master*.
 {: .meta }
 
 **Khaemthot found the name.** In 1000 AC the scribe found Ptah's name on a mason's mark the edict missed. His last letter promised to send it another way. Whether the queen took it, turned him, or he is hiding with the stone is the referee's. Hesper Cadwell sails for Edrenne in Windmoon 1000.
@@ -326,7 +326,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 ### The far future
 
-**What may come.** War between humans and orcs in the Shattered Reach around 1020 AC; the Kin rising in Qasirah around 1050; Vesthavn's crown fought over around 1150; in 1200 the Master of the Desert Nomads, Nyarlathotep's high priest, against Callowmere. None of it is fixed.
+**What may come.** War between humans and orcs in the Shattered Reach around 1020 AC; the Nasab rising in Qasirah around 1050; Vesthavn's crown fought over around 1150; in 1200 the Veiled Master, Nyarlathotep's high priest, against Callowmere. None of it is fixed.
 
 **Told in:** *The Year of the Thousand*.
 {: .meta }
@@ -356,7 +356,7 @@ When the characters ask around in a tavern, a temple or a harbor, roll d100 for 
 | 10 | A priest who goes abroad loses all his spells. | P | *How a God Is Made, and How One Dies* |
 | 11 | A hero can become a god, if enough people pray to him for long enough. | T | *Raised by Prayer* |
 | 12 | The Hound has come back in Duke Aurek. | F | *When a Prayer Reaches the Wrong Ear* |
-| 13 | The Red Orcs follow a floating charm, and it always leads them to plunder. | T | *Raised by Prayer* |
+| 13 | The Painted Orcs follow a floating charm, and it always leads them to plunder. | T | *Raised by Prayer* |
 | 14 | Sometimes a prayer is answered by a different god than the one prayed to. | T | *When a Prayer Reaches the Wrong Ear* |
 | 15 | Every people's dead go to a different land. | F | *The Council of the Dead* |
 | 16 | Death keeps a ledger, and never loses a name. | T | *The Council of the Dead* |
@@ -387,21 +387,21 @@ When the characters ask around in a tavern, a temple or a harbor, roll d100 for 
 | 41 | The fire-wizards of Veyrecourt get their fire from a demon. | P | *The Fire-keepers Come South* |
 | 42 | The great plague came out of the Shattered Reach. | T | *The War on Heresy* |
 | 43 | The dwarves brought the plague. | F | *The War on Heresy* |
-| 44 | Al-Sahir died in the desert. | F | *The Dream of the Desert Garden* |
-| 45 | Al-Sahir will come back from the desert a god. | P | *The Dream of the Desert Garden* |
+| 44 | Al-Sahir died in the desert. | F | *The Dream of the Green Sands* |
+| 45 | Al-Sahir will come back from the desert a god. | P | *The Dream of the Green Sands* |
 | 46 | The emperor married the empress for love. | F | *The Gladiator Emperor* |
 | 47 | The empress hid in her maid's clothes the night the palace fell. | T | *The Gladiator Emperor* |
 | 48 | The Fire-King of Corallis is chosen by the volcano itself. | P | *The Southern Coast* |
 | 49 | The old Saltmere slave ships sold their sick to the fish-men. | T | *The Southern Coast* |
 | 50 | The Cult of the Hound's priests cast real spells. | T | *The Southern Coast* |
 | 51 | Callowmere lets anyone worship anything, and something has noticed. | T | *The Heartlands* |
-| 52 | The Preceptors' new teacher is a saint. | F | *The Heartlands* |
+| 52 | The Ulema's new teacher is a saint. | F | *The Heartlands* |
 | 53 | King Durgash is cleverer than any orc has a right to be. | P | *The Broken Middle* |
-| 54 | The Ten Thousand Fists are paid in Torghul gold. | T | *The Broken Middle* |
+| 54 | The Hidden Hand are paid in Torghul gold. | T | *The Broken Middle* |
 | 55 | In Veyrecourt, only a wizard may be a noble. | T | *The Broken Middle* |
 | 56 | A dwarf god of greed has hidden priests in Deepcairn. | T | *The North* |
 | 57 | Ragnarok is coming. | F | *The North* |
-| 58 | The Storm Soldiers' creed was taught by a preacher with no shadow. | P | *The Empires of the East* |
+| 58 | The Thunder Guard's creed was taught by a preacher with no shadow. | P | *The Empires of the East* |
 | 59 | Caelanthe's nobles worship fire in their cellars. | T | *The Empires of the East* |
 | 60 | Amaret's pharaoh is the most devout in a century. | P | *The Empires of the East* |
 | 61 | The Mistveil gods came down from the stars. | F | *Beyond the Map's Edge* |
@@ -414,9 +414,9 @@ When the characters ask around in a tavern, a temple or a harbor, roll d100 for 
 | 68 | Veyrecourt's princes pay any price for the Pale Lords' writing. | T | *Fragments of Eternity* |
 | 69 | There is a book that kills whoever buys it. | P | *A Book I Would Not Buy* |
 | 70 | Every copy of the Necronomicon was burned. | F | *A Book I Would Not Buy* |
-| 71 | The jackal-folk still live in a hidden valley north of Valdren. | T | *The Lost Valley* |
-| 72 | The humans of the jackal valley have fought their masters for a thousand years. | T | *The Lost Valley* |
-| 73 | The queen of Amaret collects old Nekharan writings, and pays well. | T | *The Lost Valley* |
+| 71 | The jackal-folk still live in a hidden valley north of Valdren. | T | *The Sealed Glen* |
+| 72 | The humans of the jackal valley have fought their masters for a thousand years. | T | *The Sealed Glen* |
+| 73 | The queen of Amaret collects old Nekharan writings, and pays well. | T | *The Sealed Glen* |
 | 74 | Some fishing villages in the south marry their daughters to the sea. | T | *The Drowned Dreamer* |
 | 75 | A kahuna may never refuse help to anyone lost at sea. | T | *The Drowned Dreamer* |
 | 76 | Some young men of the south swim out to sea and never come back. | T | *The Drowned Dreamer* |
@@ -427,10 +427,10 @@ When the characters ask around in a tavern, a temple or a harbor, roll d100 for 
 | 81 | The Veyrecourt elves took something out of the Reach just before the ground opened. | T | *The Missing Seal* |
 | 82 | A Veyrecourt prince's heirs sold a warm stone star, and never found his body. | T | *The Missing Seal* |
 | 83 | The stone star from the Reach lies in a Veyrecourt vault. | P | *The Missing Seal* |
-| 84 | All the cats left the pharaoh's palace in a single month. | T | *The Night Spider's Master* |
-| 85 | The queen of Amaret is a spider. | T | *The Night Spider's Master* |
-| 86 | The Night Spider is a new god from across the sea. | F | *The Night Spider's Master* |
-| 87 | Men in black scale armor turn into snakes on the palace stair in Edrenne. | T | *The Night Spider's Master* |
+| 84 | All the cats left the pharaoh's palace in a single month. | T | *The Black Weaver's Master* |
+| 85 | The queen of Amaret is a spider. | T | *The Black Weaver's Master* |
+| 86 | The Black Weaver is a new god from across the sea. | F | *The Black Weaver's Master* |
+| 87 | Men in black scale armor turn into snakes on the palace stair in Edrenne. | T | *The Black Weaver's Master* |
 | 88 | The Brinehold underwriters have tripled the premium on the southern run. | P | *How Long the Binding Holds* |
 | 89 | Ships south of Corallis are going down in dead calms. | T | *How Long the Binding Holds* |
 | 90 | The dwarves count the earthquakes, and the count is rising. | T | *How Long the Binding Holds* |

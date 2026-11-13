@@ -89,7 +89,7 @@ The Elder Sign comes from August Derleth's additions to Lovecraft's Mythos, by w
 </div>
 </div>
 
-## The Night Spider's Master
+## The Black Weaver's Master
 
 <!-- opener: dm86_opener_night_temple.jpg 10% -->
 <!-- spot: the-snake-on-the-quay dm87_spot_snake_quay.jpg -->
@@ -114,7 +114,7 @@ Ankhesi keeps cats and a shrine to their goddess above a chandler's on Brinehold
 <div class="voice" markdown="1">
 The palace kept a hundred cats, for Bast's sake. In one month they left it, every one, and would not be carried back. When the cats leave a house, we say, the goddess has seen something in it she cannot fight.
 
-They call him the Night Spider in the palace now. Ask yourself who gives a jackal eight legs.
+They call him the Black Weaver in the palace now. Ask yourself who gives a jackal eight legs.
 
 Ankhesi, 1000 AC. She would take no money, only my promise to feed her cats if she did not come back from the market. She did.
 {: .attr }
@@ -133,7 +133,7 @@ Captain Wenna Thorne, of the Compact, 999 AC. She has not taken an eastern cargo
 
 ### The queen's reading
 
-Then I laid every letter Khaemthot has sent since the queen began to read them on my table, in order. One at a time, they are the letters of a happy old man. Together, they are a list of what the queen wanted: everything on the last pharaohs of Nekhara, whose faces the sculptors could not see (*The Forgetting*), and the Sabuti's page, a list of temples and the dates they burned (*The Lost Valley*). And she reads the old script better than he does.
+Then I laid every letter Khaemthot has sent since the queen began to read them on my table, in order. One at a time, they are the letters of a happy old man. Together, they are a list of what the queen wanted: everything on the last pharaohs of Nekhara, whose faces the sculptors could not see (*The Forgetting*), and the Sabuti's page, a list of temples and the dates they burned (*The Sealed Glen*). And she reads the old script better than he does.
 
 I asked him, carefully, since she reads what I write, what hymns they sing in the night temple.
 
@@ -155,7 +155,7 @@ But I have seen a statue with no face. Something wore a pharaoh once. I do not k
 I would rather it were Set. A god who bargains can be outbid. I have not yet written any of this to Khaemthot, and I do not know how to begin.
 
 <div class="answers" markdown="1">
-Canon leaves the power behind the Night Spider open; the evidence fits all three answers. Either way, the pharaoh serves it, and Queen Aketheti is Set's centuries-old daughter, a vampire and giant spider in human form; the cult is named for her.
+Canon leaves the power behind the Black Weaver open; the evidence fits all three answers. Either way, the pharaoh serves it, and Queen Tiyanet is Set's centuries-old daughter, a vampire and giant spider in human form; the cult is named for her.
 
 1. **Set, truly.** The most willing of his starved pantheon to bargain, Set has found a pharaoh to feed him, and the Minions on the quay are his. The queen studies Nekhara's fall to learn how a people is taught to forget, so that Amaret will forget Ra and the rest, and remember only her father.
 2. **Nyarlathotep, wearing his face.** The Messenger that wore the faceless pharaoh now wears a god; the queen's hymns are from its own reign. Set is a starved husk whose name and Minions it borrows. The queen gathers the Sabuti record, the only eyewitness account of that face, so that it will not survive. Whether she knows whom she prays to is the referee's choice.
@@ -163,16 +163,16 @@ Canon leaves the power behind the Night Spider open; the evidence fits all three
 </div>
 
 <div class="curtain" markdown="1">
-In *Dawn of the Emperors*, Thothia's Night Spider is an Immortal of its own; here the name is the hidden cult's for Set, as *Deities & Demigods* gives him. The question of Nyarlathotep wearing a god's face is ours.
+In *Dawn of the Emperors*, Thothia's Night Spider is an Immortal of its own; here the hidden cult's god, renamed the Black Weaver, is Set, as *Deities & Demigods* gives him. The question of Nyarlathotep wearing a god's face is ours.
 </div>
 
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
 **Who knows.** The pharaoh and the queen know whom they serve, if they know it at all. A few of the cult. Bast's cats, perhaps.
 
-**Who would kill to keep it.** The Night Spider's cult, to keep it hidden; the queen, to keep the Sabuti record from ever being read.
+**Who would kill to keep it.** The Black Weaver's cult, to keep it hidden; the queen, to keep the Sabuti record from ever being read.
 
-**Echoes.** Amaret (the pharaoh, the queen, *The Empires of the East*); the fall of Nekhara (*The Forgetting*); the Sabuti (*The Lost Valley*); the Messenger's other faces (*When a Prayer Reaches the Wrong Ear*).
+**Echoes.** Amaret (the pharaoh, the queen, *The Empires of the East*); the fall of Nekhara (*The Forgetting*); the Sabuti (*The Sealed Glen*); the Messenger's other faces (*When a Prayer Reaches the Wrong Ear*).
 
 </div>
 <div class="lcol" markdown="1">
@@ -246,7 +246,7 @@ I think the south will go first. My loss book says so, and my sailing master say
 What I am sure of is this: all three of them are counting, and all three counts are going up.
 
 <div class="answers" markdown="1">
-Canon says only that in 1000 AC the Binding is weakening, as cult rites fray it (*Gods of the Known World*, The Unmade). How fast, and what fails first, is the referee's. Choose one.
+Canon says only that in 1000 AC the Binding is weakening, as cult rites fray it (*Gods of the Charted World*, The Unmade). How fast, and what fails first, is the referee's. Choose one.
 
 1. **The Black Goat's prison first.** Its Elder Sign is already gone (*The Missing Seal*), and the dwarves' tremors are its spawn testing the lesser seals. The rising comes with the orc war of the Shattered Reach, around 1020 AC, and Durgash, whose ambitions it already feeds in dreams (*The Broken Middle*), is its herald, whether he knows it or not.
 2. **The drowned city first.** The cult of the southern villages performs the great rites, and the loss book counts its practice. When the stars are right, at a time the referee chooses, the drowned one sends an aspect into the world, or the city itself rises from the Sea of Ashmaw.
@@ -349,7 +349,7 @@ The Maldredists are GAZ9's Minrothists, and Maldred is its prophet Minroth. Ptah
 <div class="lcol" markdown="1">
 **Who knows.** No one living, unless Khaemthot has found it; any Amareti priest who saw the cleric's dream would know the face.
 
-**Who would kill to keep it.** The Night Spider, which wants Nekhara's gods forgotten; the drowned one's cult in the same isles, which would rather the poor prayed to nothing.
+**Who would kill to keep it.** The Black Weaver, which wants Nekhara's gods forgotten; the drowned one's cult in the same isles, which would rather the poor prayed to nothing.
 
 **Echoes.** Saltmere (the poorer isles, Cinderholm, *The Southern Coast*); Amaret (the gods it keeps, Khaemthot's letters); the fall of Nekhara (*The Forgetting*); how gods are made and die (*Raised by Prayer*, *How a God Is Made, and How One Dies*).
 
@@ -411,7 +411,7 @@ In Embermoon a letter came, sealed with the pharaoh's seal, in a hand I did not 
 <div class="voice" markdown="1">
 Our scribe is well, and much occupied, and asks me to tell you so. He is so close now to what he has been seeking. I have told him he must not tire himself with letters until it is done. I hope you will forgive us both. I have so enjoyed your hand, all these years. I look forward to meeting you.
 
-Aketheti, Queen of Amaret, Embermoon 1000. I have not answered it.
+Tiyanet, Queen of Amaret, Embermoon 1000. I have not answered it.
 {: .attr }
 </div>
 
@@ -429,7 +429,7 @@ He told me to write that one down first. I have left the last page of this ledge
 Canon leaves Khaemthot's fate open. Choose one; the evidence above fits all three. Whatever you choose, the name on the mason's stone is **Ptah** (*The God with No Name*), and Hesper sails for Edrenne in Windmoon 1000; whether she arrives, and what she finds, is yours.
 
 1. **The letter was taken.** The queen read the Bloommoon letter after all, and stopped the next on her order, with Khaemthot. He is alive in the lower archive, a prisoner of his own work; the queen wants the stone, or wants it destroyed, and wants to meet the woman who has been looking for that name.
-2. **He was turned.** The queen's patience did its work. Khaemthot serves the Night Spider now, and wrote nothing more because there was nothing he could write to an old friend. The stone is in the queen's rooms beside the Sabuti page. He may still be fond of Hesper; that is the worst of it.
+2. **He was turned.** The queen's patience did its work. Khaemthot serves the Black Weaver now, and wrote nothing more because there was nothing he could write to an old friend. The stone is in the queen's rooms beside the Sabuti page. He may still be fond of Hesper; that is the worst of it.
 3. **He is hiding.** Khaemthot fled the palace with the mason's stone the night he wrote, and is hiding in Edrenne or beyond it. The letter with the name, in "a better hand", is still at sea, or waiting in a harbor for someone to carry it. The queen's note is a lie to draw Hesper in, because the queen does not know where he is either.
 </div>
 
@@ -437,9 +437,9 @@ Canon leaves Khaemthot's fate open. Choose one; the evidence above fits all thre
 <div class="lcol" markdown="1">
 **Who knows.** The queen, perhaps; Khaemthot, if he lives; the novice at the temple door.
 
-**Who would kill to keep it.** The Night Spider, to keep a Nekharan god's name from being spoken again; the queen, to keep her scribe.
+**Who would kill to keep it.** The Black Weaver, to keep a Nekharan god's name from being spoken again; the queen, to keep her scribe.
 
-**Echoes.** Amaret (the queen, the library, *The Empires of the East*, *The Night Spider's Master*); Saltmere (Hesper, the Maldredists, *The God with No Name*); the fall of Nekhara (*The Forgetting*); the Sabuti page (*The Lost Valley*).
+**Echoes.** Amaret (the queen, the library, *The Empires of the East*, *The Black Weaver's Master*); Saltmere (Hesper, the Maldredists, *The God with No Name*); the fall of Nekhara (*The Forgetting*); the Sabuti page (*The Sealed Glen*).
 
 </div>
 <div class="lcol" markdown="1">
