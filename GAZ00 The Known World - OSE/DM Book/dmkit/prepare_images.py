@@ -33,6 +33,19 @@ def process_opener(name):
     im.save(f'{DST_DIR}/{out_name(name)}', 'JPEG', quality=92)
 
 
+def process_divider(name):
+    # a Part divider fills a whole letter page: centre-crop to 8.5:11
+    im = Image.open(f'{SRC_DIR}/{name}').convert('RGB')
+    w, h = im.size
+    if w * 11 > h * 8.5:  # too wide: crop the sides
+        tw = round(h * 8.5 / 11)
+        im = im.crop(((w - tw) // 2, 0, (w - tw) // 2 + tw, h))
+    else:  # too tall: crop top and bottom
+        th = round(w * 11 / 8.5)
+        im = im.crop((0, (h - th) // 2, w, (h - th) // 2 + th))
+    im.save(f'{DST_DIR}/{out_name(name)}', 'JPEG', quality=92)
+
+
 def process_spot(name):
     im = Image.open(f'{SRC_DIR}/{name}').convert('RGB')
     # lighten each channel by 255/232, capped at 255
@@ -55,11 +68,14 @@ def main(names):
         if '_opener_' in name:
             process_opener(name)
             print(f'opener: {name}')
+        elif '_divider_' in name:
+            process_divider(name)
+            print(f'divider: {name}')
         elif '_spot_' in name:
             process_spot(name)
             print(f'spot:   {name}')
         else:
-            print(f'skip (not opener/spot, copy unchanged if needed): {name}')
+            print(f'skip (not opener/divider/spot, copy unchanged if needed): {name}')
 
 
 if __name__ == '__main__':

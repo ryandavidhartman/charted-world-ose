@@ -10,13 +10,20 @@ house style and conventions; this file covers what's specific to this book.
 
 ## Files in this folder
 
-- `dm.md`: **the source text of the book.** Edit this, then rebuild. (It was
-  exported from a Claude Doc — see `README.txt` — which is now only an archive.)
-- `build.py`, `style.css`: turn `dm.md` into `The_Known_World_DMs_Book.pdf`.
+- **The source text**, in book order: `front.md` (How to Read This Book,
+  Hesper's preface), `part1.md` … `part7.md` (one file per Part), and
+  `appendices.md` (A–D). Edit these, then rebuild. The book was rebuilt
+  this way in NEXT_STEPS item 8 (2026-10-29 to 2026-11-12); see
+  `../spread-list.md` and `../narrator-profile.md` for its plan and voices.
+- `dm.md`: the **old** book's text, kept as an archive until the index
+  absorbs its *Names to know* chapter. It no longer reaches the PDF.
+- `build.py`, `style.css`: build the whole book into
+  `The_Known_World_DMs_Book.pdf`. `build_prototype.py` builds one file or a
+  few into `<file>.pdf` (quicker for checking a single Part).
 - `prepare_images.py`: processes a raw render from `../images/` into a
-  build-ready file in `img/` (series-wide rule, see the top-level `CLAUDE.md`).
-- `cover.jpg`, `img/`: the cover, the map, and the 8 prepared images.
-  `fonts/`: Uncial Antiqua and EB Garamond.
+  build-ready file in `img/` (openers, spots, and Part dividers).
+- `cover.jpg`, `img/`, `fonts/`: the cover, the map and the prepared art;
+  Uncial Antiqua and EB Garamond.
 - `../The_Known_World_DMs_Book_Art_Prompts.txt`: image prompts, one file name
   per line followed by its prompt.
 
@@ -24,35 +31,42 @@ house style and conventions; this file covers what's specific to this book.
 
 ```
 pip install weasyprint markdown
-python3 build.py
+python3 build.py              # whole book, about a minute
+python3 build_prototype.py part3.md   # one Part, to part3.pdf
 ```
 
 After a successful build, copy `The_Known_World_DMs_Book.pdf` up to
-`DM Book/The_Known_World_DMs_Book.pdf` — that copy is the shipped one.
+`DM Book/The_Known_World_DMs_Book.pdf`; that copy is the shipped one.
 
-How the build works:
-- Each `##` heading is a chapter and starts a new page, except "The Known World
-  at a glance", which follows straight on from the chapter before it.
-- Tables with 4+ columns, or with a long text column (3+ columns and an average
-  cell length over 90 characters), span both columns; others sit in one column.
-- Chapter openers are placed under the `##` title by an exact match in the
-  `OPENERS` dict in `build.py`. Spot illustrations go just before a matching
-  `###` heading (`SPOTS_H3`) or right after a chapter's `##` heading
-  (`SPOTS_H2`). A new image needs an entry in one of these.
-- `img/map.jpg` (the labeled hex map, `planning/experimental/New World
-  Hex.png` as a 2400px JPEG) is inserted as a full-bleed page right after "The Known World
-  at a glance".
+How the build works (the docstring at the top of `build.py` has the markers):
+- Each `##` heading is a **spread** and starts a new page. Art goes in
+  comments right after the `##`: `<!-- opener: file.jpg [NN%] -->`,
+  `<!-- spot: <h3-id or end> file.jpg -->`; `<!-- wide -->` drops the two
+  columns; `<!-- blank-page -->` adds the ledger's blank last leaf (V.5).
+- **Facing pages:** every spread but the first starts on a left-hand page;
+  where a Part runs odd, WeasyPrint adds a plain page (`@page :blank`).
+- **Parts:** each opens with a two-page divider (`PARTS` in `build.py`): a
+  full-page painting on the left (`dmNNN_divider_*.jpg`; until it exists, a
+  dark page with the title in a band) and a title page listing the Part's
+  spreads on the right. Part III's painting is the map (`img/map.jpg`, the
+  labeled hex map as a 2400px JPEG).
+- **Page references:** italic text that exactly matches a spread title
+  (any case) gets "(p. N)", except a spread naming itself and anything in a
+  quoted voice, letter or epigraph. Explicit `[links](#id)` get one too.
+- The contents page lists the front matter, each Part with its spreads,
+  and the appendices.
 
 ## Preparing new images
 
 Save the original with its numbered file name into `../images/`, then run
 `python3 prepare_images.py NN_opener_name.jpg NN_spot_name.jpg ...` to write
-the processed version into `img/` (crop openers to 2:1; lighten + cream-tint
-spots — see the top-level `CLAUDE.md` for the exact rule). A `.png` original
+the processed version into `img/` (crop openers to 2:1 and dividers to
+8.5:11; lighten + cream-tint spots — see the top-level `CLAUDE.md` for the
+exact rule). A `.png` original
 is fine: the prepared file is always written as a `.jpg` of the same name,
 which is what the markdown refers to. Don't pass the cover
-or `map.jpg` to the script; they're used unchanged. After processing, add the
-new file to `OPENERS`, `SPOTS_H2`, or `SPOTS_H3` in `build.py`.
+or `map.jpg` to the script; they're used unchanged. After processing, add its
+marker to the spread (openers and spots) or its name to `PARTS` (dividers).
 
 ## Open items
 

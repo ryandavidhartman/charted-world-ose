@@ -43,7 +43,7 @@ A Lampkeeper of Qasirah, preaching in the souk, 995 AC. I gave her a coin; she g
 
 If the Maker made the world and fell silent, then for a long while the world had no gods at all. The sages put it at three thousand years: from the Maker's silence to the night of fire and ice that every people still remembers. The peoples of that age raised cities, worked great magic and prayed, I suppose, as people do. Nothing answered.
 
-I have stood on a deck in a dead calm, with no wind, no current, and the sails hanging, and I think I understand those people a little. You can go mad in a calm. Some of them did worse than go mad: they learned to draw on whatever lay beneath the world, since nothing above it was listening. The north learned it best, and paid for it. That is told in *Ys-Morath*.
+I have stood on a deck in a dead calm, with no wind, no current, and the sails hanging, and I think I understand those people a little. You can go mad in a calm. Some of them did worse than go mad: they learned to draw on whatever lay beneath the world, since nothing above it was listening. The north learned it best, and paid for it. That is told in *The Pale Lords*.
 
 <div class="letter" markdown="1">
 Edrenne, Seedmoon 993

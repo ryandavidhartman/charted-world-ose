@@ -1,71 +1,141 @@
-"""Build The Known World — DM's Book PDF.
-Usage: export the DM's Book doc tab as markdown to dm.md, then: python3 build.py
+"""Build The Known World — DM's Book PDF (the reworked book, NEXT_STEPS item 8).
+Usage: python3 build.py  ->  The_Known_World_DMs_Book.pdf  (copy it up to ../ to ship)
 Needs: pip install weasyprint markdown
+
+Sources, in order: front.md, part1.md ... part7.md, appendices.md. Each ## heading
+is a spread and starts a new page. The voice boxes are <div class="..." markdown="1">
+blocks (md_in_html), attribution lines {: .attr }. Markers, right after a ##:
+<!-- opener: dm02_opener_ysmorath.jpg -->  under the title (add top/bottom/30% to move the crop)
+<!-- spot: a-journal-from-brinehold dm05_spot_sleeper.jpg -->  before that ### id ('end': after the last text)
+<!-- wide -->        anywhere in a spread: no columns (a rules-text page or a wide table)
+<!-- blank-page -->  anywhere in a spread: after it, a page left blank but for one ruled line
+Facing pages: every spread but the first starts on a left-hand page, so it lies open
+across two; the build adds a plain page where a Part runs odd. Each Part opens with a
+two-page divider (PARTS below): its painting on the left (used if img/ has it), and a
+title page listing the Part's spreads on the right.
+Italic text that exactly matches a spread title becomes a page reference, "(p. N)",
+except inside quoted voices, letters and epigraphs, which speak in-world.
+For a single file or a few, build_prototype.py is quicker.
 """
-import re, os, markdown
+import os, re, markdown
 from markdown.extensions.toc import TocExtension
 from weasyprint import HTML
 
-md = open('dm.md', encoding='utf-8').read()
-# drop the doc title and byline/date line
-md = re.sub(r'\A# [^\n]*\n\n[^\n]*\n', '', md)
-# drop any image the doc export carries (the map is placed by this script)
-md = re.sub(r'^!\[[^\]]*\]\([^)]*\)\s*$', '', md, flags=re.M)
+FRONT = 'front.md'
+PARTS = [  # file, number, title, subtitle, divider art
+    ('part1.md', 'I', 'The World Beyond the World', 'The Maker, the Unmade, and the gods that prayer made', 'dm104_divider_beyond'),
+    ('part2.md', 'II', 'The Ages', 'The history of the world, told once, from Ys-Morath to the year of the thousand', 'dm105_divider_ages'),
+    ('part3.md', 'III', 'The Lands', 'Every nation of the Known World in 1000 AC', 'map'),   # the map is Part III's painting
+    ('part4.md', 'IV', 'Relics and Lost Places', 'What the ages left behind, and where it lies', 'dm106_divider_relics'),
+    ('part5.md', 'V', 'Mysteries', 'Questions without answers, and answers for the referee', 'dm107_divider_mysteries'),
+    ('part6.md', 'VI', 'For the Referee', 'The secrets register and the rumor table', 'dm108_divider_referee'),
+    ('part7.md', 'VII', 'Rules', 'The gods by region and the house rules of the Known World', 'dm109_divider_rules'),
+]
+BACK = 'appendices.md'
+MAP = ('<section class="mappage divider-map" id="part-{num}"><figure><img src="img/map.jpg">'
+       '<figcaption>The Known World, 1000 AC.</figcaption></figure></section>')
+
 def slug(value, separator='-'):
     v = re.sub(r'[^\w\s-]', '', value.lower()).strip()
     return re.sub(r'\s+', separator, v)
-body = markdown.markdown(md, extensions=['tables', 'sane_lists', TocExtension(slugify=slug)])
-# in-book cross-references get a page number
-body = re.sub(r'<a href="#([^"]+)">', r'<a class="xref" href="#\1">', body)
 
-# wide tables: 4+ columns, or long-text tables, span both columns
-WIDE_AFTER = ('The secrets register',)
-def widen(m):
-    t = m.group(0)
-    ncol = len(re.findall(r'<th[ >]', t.split('</tr>')[0]))
-    rows = [re.findall(r'<td>(.*?)</td>', r, flags=re.S) for r in t.split('</tr>')[1:]]
-    rows = [r for r in rows if len(r) == ncol]
-    longest = max((sum(len(r[k]) for r in rows) / max(1, len(rows)) for k in range(ncol)), default=0)
-    cls = 'wide' if ncol >= 4 or (ncol >= 3 and longest > 90) else ''
-    return t.replace('<table>', f'<table class="{cls}">', 1)
-body = re.sub(r'<table>.*?</table>', widen, body, flags=re.S)
+def text(html):
+    return re.sub(r'<[^>]+>', '', html).strip()
 
-MAP = ('<section class="mappage"><figure><img src="img/map.jpg">'
-       '<figcaption>The Known World, 1000 AC.</figcaption>'
-       '</figure></section>')
-SAME_PAGE = ('The Known World at a glance',)   # chapters that follow on without a page break
+def first_h2(path):
+    return re.search(r'^## (.+)$', open(path, encoding='utf-8').read(), flags=re.M).group(1).strip()
 
-# art: spots before an h3, spots at the start of a chapter, openers under a chapter title
-SPOTS_H3 = {'What remains':'dm05_spot_sleeper','The Unmade':'dm06_spot_seal','The Lords of Death':'dm07_spot_lords'}
-SPOTS_H2 = {'The secrets register':'dm08_spot_secrets'}
-OPENERS = {'The shape of history':'dm01_opener_history','Ys-Morath and the Ysari':'dm02_opener_ysmorath','Nekhara and its legacy':'dm03_opener_nekhara','The cosmology':'dm04_opener_cosmology'}
-def fig(cls, f): return f'<figure class="{cls}"><img src="img/{f}.jpg"></figure>' if os.path.exists(f'img/{f}.jpg') else ''
-for h, f in SPOTS_H3.items():
-    tag = f'<h3 id="{slug(h)}">{h}</h3>'
-    assert tag in body, h
-    body = body.replace(tag, fig('spot', f) + tag, 1)
+# one markdown pass over the whole book, so every id is unique
+files = [FRONT] + [p[0] for p in PARTS] + [BACK]
+md = '\n\n'.join(open(f, encoding='utf-8').read() for f in files)
+body = markdown.markdown(md, extensions=['tables', 'sane_lists', 'attr_list', 'md_in_html', TocExtension(slugify=slug)])
+part_at = {first_h2(p[0]): p for p in PARTS}       # a Part's divider goes before its first spread
+back_at = first_h2(BACK)
 
-# chapters whose sections are listed on the contents page
-TOC_SKIP = ('For the referee', 'The Known World at a glance', 'The secrets register', 'Appendix B: The calendar')
-chunks = re.split(r'(<h2[^>]*>.*?</h2>)', body)
-chapters, toc = [], []
-for i in range(1, len(chunks), 2):
-    title = re.sub(r'<[^>]+>', '', chunks[i])
-    cid = re.search(r'id="([^"]+)"', chunks[i]).group(1)
-    subs = ''
-    if title not in TOC_SKIP:
-        subs = '<ul>' + ''.join(f'<li><a href="#{a}">{re.sub(r"<[^>]+>", "", t)}</a></li>' for a, t in re.findall(r'<h[34] id="([^"]+)">(.*?)</h[34]>', chunks[i+1])) + '</ul>'
-    toc.append(f'<li><a href="#{cid}">{title}</a>{subs}</li>')
-    # a wide table leaves the columns, taking its heading with it
-    inner = re.sub(r'((?:<h3[^>]*>(?:(?!</h3>).)*</h3>\s*)?<table class="wide">.*?</table>)', r'</div>\1<div class="cols">', chunks[i+1], flags=re.S)
-    inner = inner.replace('<div class="cols"></div>', '')
-    brk = '' if title in SAME_PAGE else ' newpage'
-    top = fig('opener', OPENERS[title]) if title in OPENERS else ''
-    first = fig('spot', SPOTS_H2[title]) if title in SPOTS_H2 else ''
-    chapters.append(f'<section class="chapter{brk}"><h2 id="{cid}">{title}</h2>{top}<div class="cols">{first}{inner}</div></section>')
-    if title == 'The Known World at a glance' and os.path.exists('img/map.jpg'):
-        chapters.append(MAP)
+def spread(h2, rest, facing=True):
+    """One ## spread, as build_prototype.py lays it out; facing: starts on a left-hand page."""
+    m = re.search(r'<!-- opener: (\S+)(?: (\S+))? -->', rest)
+    pos = f' style="object-position: center {m.group(2)}"' if m and m.group(2) else ''
+    opener = f'<figure class="opener"><img src="img/{m.group(1)}"{pos}></figure>' if m else ''
+    for h3, img in re.findall(r'<!-- spot: (\S+) (\S+) -->', rest):
+        if h3 == 'end':
+            rest = re.sub(r'(\s*(<div class="ledger">.*?</div>\s*)?)$', f'<figure class="spot"><img src="img/{img}"></figure>\\1', rest, count=1, flags=re.S)
+        else:
+            assert f'<h3 id="{h3}">' in rest, f'spot target #{h3} not found'
+            rest = rest.replace(f'<h3 id="{h3}">', f'<figure class="spot"><img src="img/{img}"></figure><h3 id="{h3}">', 1)
+    rest = re.sub(r'<!-- (opener|spot): .*? -->\s*', '', rest)
+    # the ledger strip closes the spread below both columns (column-span trips WeasyPrint)
+    ledger = re.search(r'<div class="ledger">.*?</div>\s*$', rest, flags=re.S)
+    strip = ledger.group(0) if ledger else ''
+    rest = rest[:ledger.start()] if ledger else rest
+    wide = '<!-- wide -->' in rest
+    blank = '<!-- blank-page -->' in rest
+    rest = rest.replace('<!-- wide -->', '').replace('<!-- blank-page -->', '')
+    inner = rest if wide else f'<div class="cols">{rest}</div>'
+    out = f'<section class="chapter newpage spread{" facing" if facing else ""}">{h2}{opener}{inner}{strip}</section>'
+    if blank:  # a right-hand page, like the last leaf of a book
+        out += '<section class="blankleaf"><div class="ruled"></div></section>'
+    return out
 
+def divider(num, title, sub, art):
+    img = f'img/{art}.jpg'
+    if art == 'map':
+        left = MAP.replace('{num}', slug(num))
+    bg = f' style="background-image: url({img})"' if os.path.exists(img) else ''
+    # the painting on a left-hand page; facing it, the Part's title page listing its spreads
+    if art != 'map':
+        # until the painting exists, a dark page carries the title in a band
+        band = '' if bg else (f'<div class="dv-band"><div class="dv-num">Part {num}</div>'
+                              f'<div class="dv-title">{title}</div><div class="dv-sub">{sub}</div></div>')
+        left = f'<section class="divider" id="part-{slug(num)}"{bg}>{band}</section>'
+    return (left + f'<section class="dvtitle"><div class="dv-num">Part {num}</div><h1 class="dv-title">{title}</h1>'
+            f'<div class="dv-sub">{sub}</div><ul class="dv-list">@@LIST-{num}@@</ul></section>')
+
+titles = {}        # spread title (lowercase) -> id, for page references
+sections, toc = [], []
+part_toc = None
+part_lists = {}    # Part number -> its spreads, for the divider's title page
+for chunk in re.split(r'(?=<h2[^>]*>)', body)[1:]:
+    h2, rest = re.match(r'\s*(<h2[^>]*>.*?</h2>)(.*)', chunk, flags=re.S).groups()
+    title, sid = text(h2), re.search(r'id="([^"]+)"', h2).group(1)
+    titles[title.lower()] = sid
+    if title in part_at:
+        _, num, ptitle, sub, art = part_at[title]
+        sections.append(divider(num, ptitle, sub, art))
+        part_toc = []
+        part_lists[num] = part_toc
+        toc.append((f'<li class="toc-part"><a href="#part-{slug(num)}">Part {num}: {ptitle}</a>', part_toc))
+    elif title == back_at:
+        part_toc = []
+        toc.append(('<li class="toc-part"><span>Appendices</span>', part_toc))
+    entry = f'<li><a href="#{sid}">{title}</a></li>'
+    if part_toc is None:
+        toc.append((f'<li class="toc-front"><a href="#{sid}">{title}</a>', None))
+    else:
+        part_toc.append(entry)
+    sections.append(spread(h2, rest, facing=bool(sections)))
+
+# page references: explicit [links], and italic text that is exactly a spread title
+def xrefs(html):
+    sid = re.search(r'<h2 id="([^"]+)"', html)
+    own = sid.group(1) if sid else None
+    html = re.sub(r'<a href="#', '<a class="xref" href="#', html)
+    # quoted voices speak in-world: no page numbers inside them
+    quoted = [m.span() for m in re.finditer(r'<div class="(?:voice|letter|epigraph)">.*?</div>', html, flags=re.S)]
+    def link(m):
+        t = text(m.group(1)).lower()
+        target = titles.get(t)
+        if not target or target == own or any(a <= m.start() < b for a, b in quoted):
+            return m.group(0)
+        before = html[:m.start()]
+        if before.rfind('<a ') > before.rfind('</a>'):   # already inside a link
+            return m.group(0)
+        return f'<a class="xref" href="#{target}">{m.group(0)}</a>'
+    return re.sub(r'<em>((?:(?!</em>).)+)</em>', link, html)
+sections = [xrefs(s) if 'class="chapter' in s else s for s in sections]
+
+sections = [re.sub(r'@@LIST-(\w+)@@', lambda m: ''.join(part_lists[m.group(1)]), s) for s in sections]
+toc_html = ''.join(head + (f'<ul>{"".join(subs)}</ul>' if subs else '') + '</li>' for head, subs in toc)
 css = open('style.css', encoding='utf-8').read()
 doc = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>The Known World — DM's Book</title><style>{css}</style></head><body>
 <section class="cover">
@@ -73,14 +143,14 @@ doc = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>The 
     <div class="series">The Known World</div>
     <div class="subtitle">Dungeon Master’s Book</div>
     <div class="bottom">
-      <div class="tagline">A Gazetteer of the Known World</div>
-      <div class="blurb">The history, gods, Unmade and secrets common to every land, in the year 1000 AC.</div>
+      <div class="tagline">A Ledger of the Known World</div>
+      <div class="blurb">The world beyond the world, its ages, lands, relics, mysteries and secrets, in the year 1000 AC.</div>
     </div>
   </div>
 </section>
-<section class="contents"><h2 class="toc-title">Contents</h2><ul class="toc">{''.join(toc)}</ul></section>
-{''.join(chapters)}
+<section class="contents"><h2 class="toc-title">Contents</h2><ul class="toc">{toc_html}</ul></section>
+{''.join(sections)}
 </body></html>'''
 open('dm.html', 'w', encoding='utf-8').write(doc)
 HTML('dm.html', base_url='.').write_pdf('The_Known_World_DMs_Book.pdf')
-print('ok')
+print('ok The_Known_World_DMs_Book.pdf')

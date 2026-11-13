@@ -793,10 +793,26 @@ belongs on the Ysari spread.
    with no running heads or folio, only one faint ruled line
    (`section.blankleaf`, `@page blankleaf` in `style.css`). Part V is now
    11 pages. Carry the marker over when the builders are merged.
-   **Pick up here:** fold `build_prototype.py` into `build.py` (step 4
-   below) for the final layout with page-numbered cross-references, then
-   the index (absorbing *Names to know*), which needs the final page
-   numbers. Renders may land in
+   **Final layout (2026-11-12):** `build.py` now builds the whole new book
+   (front.md, part1–7.md, appendices.md) into one PDF, shipped to `DM
+   Book/` (145 pp; `dm.md` is now an archive). Decided: a **two-page
+   divider** per Part (painting left, title page listing its spreads
+   right; Part III's painting is the map); **automatic page references**
+   for italic spread titles (230 of them; none inside quoted voices,
+   letters or epigraphs); **facing pages**: every spread starts on a
+   left-hand page. Fixed one dangling reference (*Ys-Morath* → *The Pale
+   Lords*, I.1). Cover tagline now *A Ledger of the Known World*. Divider
+   art `dm104_divider_beyond`, `dm105_divider_ages`,
+   `dm106_divider_relics`, `dm107_divider_mysteries` (Hesper at 55),
+   `dm108_divider_referee`, `dm109_divider_rules` awaits rendering
+   (portrait 3:4; prompts at the end of the art prompts file); until
+   then each shows a dark page with its title. Next free art number is
+   dm110. Four plain filler pages keep the rhythm: after *The Binding*
+   (3 pp), *The Secrets Register*, *Rumors*, and *The Calendar* (1 p).
+   **Pick up here:** the user renders dm104–109 (place with
+   `prepare_images.py`, which now crops `_divider_` files to 8.5:11);
+   decide whether the four filler pages get art; then the index
+   (absorbing `dm.md`'s *Names to know*), using the final page numbers. Renders may land in
    `images/` or in `C:\Users\RyanD\Downloads`, usually as PNG
    (sometimes with a doubled dot, `name..png`) with a `:Zone.Identifier`
    file to delete: convert to a quality-95 JPEG of the right name in
