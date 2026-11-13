@@ -820,11 +820,14 @@ belongs on the Ysari spread.
    `dm113_plate_astronomer` (The Calendar). Next free art number is dm114.
    Dividers dm104–109 rendered and placed 2026-11-12 (3:4, trimmed to
    8.5:11; dm106–109 are 896×1200, fine on screen but soft if printed).
-   dm109's banners carry lettering (GONDUL, SIGILS, MORADIN, SOLONOR,
-   CORELLON) and need a re-render or a fix.
-   **Pick up here:** dm109's lettering; the user renders plates
-   dm110–113; place them and check each; then the index (absorbing
-   `dm.md`'s *Names to know*), using the final page numbers. Renders may land in
+   dm109 re-rendered 2026-11-12 without the banner lettering (the first
+   render had god names on its banners). Plates dm110–113 rendered and
+   placed the same night; each fills the page its spread leaves, and the
+   book stays 145 pp with no blank filler pages left (only the intended
+   pair after V.5). All art for item 8 is in. Next free art number is
+   dm114.
+   **Pick up here:** the index (absorbing `dm.md`'s *Names to know*),
+   using the final page numbers. Renders may land in
    `images/` or in `C:\Users\RyanD\Downloads`, usually as PNG
    (sometimes with a doubled dot, `name..png`) with a `:Zone.Identifier`
    file to delete: convert to a quality-95 JPEG of the right name in
