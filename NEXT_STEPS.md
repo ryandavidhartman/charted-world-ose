@@ -807,12 +807,24 @@ belongs on the Ysari spread.
    `dm108_divider_referee`, `dm109_divider_rules` awaits rendering
    (portrait 3:4; prompts at the end of the art prompts file); until
    then each shows a dark page with its title. Next free art number is
-   dm110. Four plain filler pages keep the rhythm: after *The Binding*
+   dm110. Four filler pages keep the rhythm: after *The Binding*
    (3 pp), *The Secrets Register*, *Rumors*, and *The Calendar* (1 p).
-   **Pick up here:** the user renders dm104–109 (place with
-   `prepare_images.py`, which now crops `_divider_` files to 8.5:11);
-   decide whether the four filler pages get art; then the index
-   (absorbing `dm.md`'s *Names to know*), using the final page numbers. Renders may land in
+   Final layout committed (fc322fb).
+   **Plates (2026-11-12):** decided, the four filler pages get full-page
+   ink drawings. A `<!-- plate: file -->` marker in a spread puts one on
+   the page after it (skipped, leaving the page plain, until `img/` has
+   the file; `_plate_` files are prepared like spots); tested with a
+   stand-in, the book stays 145 pp. Markers placed for
+   `dm110_plate_war_of_gods` (The Binding), `dm111_plate_eavesdropper`
+   (The Secrets Register), `dm112_plate_quayside` (Rumors),
+   `dm113_plate_astronomer` (The Calendar). Next free art number is dm114.
+   Dividers dm104–109 rendered and placed 2026-11-12 (3:4, trimmed to
+   8.5:11; dm106–109 are 896×1200, fine on screen but soft if printed).
+   dm109's banners carry lettering (GONDUL, SIGILS, MORADIN, SOLONOR,
+   CORELLON) and need a re-render or a fix.
+   **Pick up here:** dm109's lettering; the user renders plates
+   dm110–113; place them and check each; then the index (absorbing
+   `dm.md`'s *Names to know*), using the final page numbers. Renders may land in
    `images/` or in `C:\Users\RyanD\Downloads`, usually as PNG
    (sometimes with a doubled dot, `name..png`) with a `:Zone.Identifier`
    file to delete: convert to a quality-95 JPEG of the right name in

@@ -172,3 +172,7 @@ ul.dv-list li { margin: 0 0 5pt; }
 ul.dv-list a { color: var(--ink); text-decoration: none; }
 ul.dv-list a::after { content: leader(". ") target-counter(attr(href), page); }
 section.mappage.divider-map { break-before: left; }
+/* Full-page ink plates, on the page an odd-length spread leaves */
+@page plate { @top-left { content: none } @top-right { content: none } @bottom-left { content: none } }
+section.plate { page: plate; break-before: page; height: 9.3in; display: flex; align-items: center; justify-content: center; }
+section.plate img { max-width: 100%; max-height: 8.9in; display: block; margin: auto; }

@@ -9,6 +9,8 @@ blocks (md_in_html), attribution lines {: .attr }. Markers, right after a ##:
 <!-- spot: a-journal-from-brinehold dm05_spot_sleeper.jpg -->  before that ### id ('end': after the last text)
 <!-- wide -->        anywhere in a spread: no columns (a rules-text page or a wide table)
 <!-- blank-page -->  anywhere in a spread: after it, a page left blank but for one ruled line
+<!-- plate: dm110_plate_x.jpg -->  anywhere in a spread: a full-page ink drawing on the page after
+  it (fills the page a spread of odd length leaves; skipped until img/ has the file)
 Facing pages: every spread but the first starts on a left-hand page, so it lies open
 across two; the build adds a plain page where a Part runs odd. Each Part opens with a
 two-page divider (PARTS below): its painting on the left (used if img/ has it), and a
@@ -70,9 +72,13 @@ def spread(h2, rest, facing=True):
     rest = rest[:ledger.start()] if ledger else rest
     wide = '<!-- wide -->' in rest
     blank = '<!-- blank-page -->' in rest
+    plate = re.search(r'<!-- plate: (\S+) -->', rest)
+    rest = re.sub(r'<!-- plate: \S+ -->', '', rest)
     rest = rest.replace('<!-- wide -->', '').replace('<!-- blank-page -->', '')
     inner = rest if wide else f'<div class="cols">{rest}</div>'
     out = f'<section class="chapter newpage spread{" facing" if facing else ""}">{h2}{opener}{inner}{strip}</section>'
+    if plate and os.path.exists(f'img/{plate.group(1)}'):
+        out += f'<section class="plate"><img src="img/{plate.group(1)}"></section>'
     if blank:  # a right-hand page, like the last leaf of a book
         out += '<section class="blankleaf"><div class="ruled"></div></section>'
     return out

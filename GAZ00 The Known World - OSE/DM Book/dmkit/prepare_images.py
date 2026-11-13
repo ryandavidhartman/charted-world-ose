@@ -71,7 +71,7 @@ def main(names):
         elif '_divider_' in name:
             process_divider(name)
             print(f'divider: {name}')
-        elif '_spot_' in name:
+        elif '_spot_' in name or '_plate_' in name:  # full-page plates are ink, like spots
             process_spot(name)
             print(f'spot:   {name}')
         else:

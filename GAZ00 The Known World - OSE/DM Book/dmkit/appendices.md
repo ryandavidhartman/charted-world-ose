@@ -493,6 +493,7 @@ The last century brings Aurelion's conquest of Tuathia, Callowmere's merchant re
 ## Appendix C: The Calendar
 
 <!-- opener: dm102_opener_calendar.jpg -->
+<!-- plate: dm113_plate_astronomer.jpg -->
 
 Most of the Known World uses the **Aurelian calendar**, counting years **AC** (After Crowning, from the crowning of the first Emperor of Aurelion) and **BC** before it. 1000 AC is the present.
 
