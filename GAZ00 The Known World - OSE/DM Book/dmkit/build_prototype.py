@@ -7,6 +7,8 @@ Each ## heading starts a new spread. Art goes in comments right after the ##:
 <!-- opener: dm02_opener_ysmorath.jpg -->  under the title (add top/bottom/30% to move the crop)
 <!-- spot: a-journal-from-brinehold dm05_spot_sleeper.jpg -->  before that ### id (or 'end': after the spread's last text)
 <!-- wide -->  anywhere in a spread: no columns (for a rules-text page such as a wide table)
+<!-- blank-page -->  anywhere in a spread: after it, a page left blank but for one ruled line
+  (the ledger's last page, after V.5)
 """
 import re, sys, markdown
 from markdown.extensions.toc import TocExtension
@@ -39,8 +41,12 @@ for part in re.split(r'(?=<h2[^>]*>)', body)[1:]:
     # <!-- wide --> sets a rules-text page full width, without the two columns
     wide = '<!-- wide -->' in rest
     rest = rest.replace('<!-- wide -->', '')
+    blank = '<!-- blank-page -->' in rest
+    rest = rest.replace('<!-- blank-page -->', '')
     body_html = rest if wide else f'<div class="cols">{rest}</div>'
     sections.append(f'<section class="chapter newpage spread">{h2}{opener}{body_html}{strip}</section>')
+    if blank:
+        sections.append('<section class="newpage blankleaf"><div class="ruled"></div></section>')
 css = open('style.css', encoding='utf-8').read()
 doc = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>{css}</style></head><body>
 {''.join(sections)}</body></html>'''

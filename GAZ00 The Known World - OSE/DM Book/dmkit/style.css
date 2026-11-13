@@ -141,3 +141,7 @@ section.spread a { color: var(--red); text-decoration: none; }
 .brief p { text-align: left; font-size: 9pt; line-height: 1.25; margin: 0 0 2.6pt; padding-left: 1em; text-indent: -1em; hyphens: auto; }
 .brief p .d { color: var(--red); font-weight: bold; font-variant: small-caps; margin-right: 2pt; }
 h3.tl { text-align: left; }
+/* The ledger's last page, after V.5: left blank for the name */
+@page blankleaf { @top-left { content: none } @top-right { content: none } @bottom-left { content: none } @bottom-center { content: none } }
+section.blankleaf { page: blankleaf; break-before: page; height: 9.3in; position: relative; }
+section.blankleaf .ruled { position: absolute; top: 62%; left: 22%; right: 22%; border-bottom: 0.6pt solid var(--ink); opacity: 0.55; }

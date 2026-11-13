@@ -787,10 +787,16 @@ belongs on the Ysari spread.
    `dm102_opener_calendar`, `dm103_opener_shamans` rendered and placed
    2026-11-12 (crops shifted: frieze 20%, chroniclers 30%, shamans 0% to
    keep the crystal star). Next free art number is dm104.
-   **Pick up here (after the appendices are committed):** the blank
-   "page for the name" after V.5, the index (absorbing *Names to know*), and folding
-   `build_prototype.py` into `build.py` (step 4 below) for the final
-   layout with page-numbered cross-references. Renders may land in
+   Appendices committed 2026-11-12 (015dc62).
+   **The ledger's last page** (2026-11-12): a `<!-- blank-page -->`
+   marker in V.5 makes `build_prototype.py` add a page after the spread
+   with no running heads or folio, only one faint ruled line
+   (`section.blankleaf`, `@page blankleaf` in `style.css`). Part V is now
+   11 pages. Carry the marker over when the builders are merged.
+   **Pick up here:** fold `build_prototype.py` into `build.py` (step 4
+   below) for the final layout with page-numbered cross-references, then
+   the index (absorbing *Names to know*), which needs the final page
+   numbers. Renders may land in
    `images/` or in `C:\Users\RyanD\Downloads`, usually as PNG
    (sometimes with a doubled dot, `name..png`) with a `:Zone.Identifier`
    file to delete: convert to a quality-95 JPEG of the right name in
