@@ -932,6 +932,20 @@ art: 193 pieces (portraits, 13 dividers, 2 openers), plus plates. The
 shipped `../Gods_of_the_Known_World.pdf` keeps the old layout; ship only
 once the art is in.
 
+**Step 2 decisions (2026-11-15):** greater-god portraits are **black ink**
+like the spots; prompts go **one Part at a time** (portraits and its
+divider; the user renders, then they're placed and checked) into
+`Gods_of_the_Known_World_Art_Prompts_4.txt`. Part I (Corallis) prompts
+written: 44_divider_corallis, 45–53 portraits (Kāne, Kanaloa, Kū, Lono
+landscape 4:3; Hina, Nāmaka, Hiʻiaka, Kamapuaʻa, Milu square). Pele and
+Māui reuse their spots. Next free number: 54.
+All 29 original ink spots (13–32, 34–36, 38–43) were re-rendered by the
+user and re-prepared 2026-11-15; the kit PDF was rebuilt without
+placeholders (198 pp, greater-god pages half empty until their portraits
+exist). The shipped `gods/Gods_of_the_Known_World.pdf` is still the old
+122-page layout: ask before shipping. **Next:** the user renders Part I
+(44–53), then place, check, and write Part II (Torghul).
+
 ## 10. Player's Guide polish (open, added 2026-10-29)
 
 The strongest book, so the lightest touch: carry over what items 8–9 teach
