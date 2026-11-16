@@ -876,13 +876,61 @@ belongs on the Ysari spread.
 4. Before the real book uses the spread markup, fold `build_prototype.py`'s
    handling (md_in_html, attr_list, the ledger strip) into `build.py`.
 
-## 9. Gods book: art and layout (open, added 2026-10-29)
+## 9. Gods book: art and layout (open, added 2026-10-29; planned 2026-11-15)
 
 - **More art:** count which entries have no illustration, then write an art
   list with prompts, in the same style as the existing art.
 - **Organization and layout:** how the pantheons are grouped and ordered;
   a layout within each entry (stat block, write-up, hooks) that is easy to
   scan; page flow and breaks.
+
+**Survey (2026-11-15).** 122 pp, ~80,000 words, 199 statted beings (63
+greater, ~88 lesser, ~33 demigods, 6 titans, ~17 heroes) plus creatures;
+median entry 224 words (about ¼ page). Art: frontispiece, 13 openers, 28
+spots, very uneven (Greek 32 entries/2 spots, Norse 25/2, Callowmere and
+Tavoruk 1 each; Lords of Death and Dragon Powers none). No dividers, plates
+or facing pages.
+
+**Decided (2026-11-15):**
+- **Order:** keep the current pantheon order; make the Quick Reference
+  match it.
+- **Full DM's Book system:** each pantheon is a **Part** with a two-page
+  divider (painting left, title page listing its gods right); the existing
+  2:1 openers stay on each chapter's first page; Parts start on a
+  left-hand page; full-page **plates** fill the gaps where a Part runs
+  short; automatic page references; a who's-who index.
+- **Lords of Death, Dragon Powers and the Unmade** share one Part (working
+  title *Powers Beyond the Lands*), one divider, each keeping or getting
+  its own opener.
+- **Greater gods (63) each start a new page** with a half-page portrait;
+  lesser gods, demigods, titans and heroes flow after them in two columns,
+  each with a column-width portrait kept with its stat block. Expect ~280 pp.
+- **Portraits for all 199 statted beings** (~170 new). Creatures and holy
+  beasts appear in plates, not portraits.
+
+**Steps:**
+1. Port the DM's Book build to the Gods book: Parts and placeholder
+   dividers, facing pages, greater-god page starts, portrait slots (with
+   placeholders), plates, page references, index. Build to see the real
+   page count and where plates are needed.
+2. Art list with prompts: portraits (half-page for greater gods, column for
+   the rest), dividers, plates sized to the gaps step 1 finds, openers for
+   the Lords of Death and the Dragon Powers.
+3. Render, prepare and place the art in batches.
+
+**Step 1 done (2026-11-15).** `build.py` rewritten (see the Gods kit's
+`CLAUDE.md`); `--draft` shows placeholders and reports plate gaps. Draft:
+242 pp, 198 statted beings (the Master Types section holds several
+demigods in one entry: give it a plate, not portraits). The first try at a
+4.3in square greater-god portrait left 44 of 63 greater-god pages a third
+or more empty, so it is now **full width, 5.3in tall (draw landscape,
+~4:3)**, which a median entry just fills. Column portraits 2.4in square.
+Blank pages before the next divider (plates): after Amaret, Nonhumans,
+Mistveil, the Lords of Death and the Dragon Powers (5; recheck once art is
+in). No openers yet for the Lords of Death and the Dragon Powers. Missing
+art: 193 pieces (portraits, 13 dividers, 2 openers), plus plates. The
+shipped `../Gods_of_the_Known_World.pdf` keeps the old layout; ship only
+once the art is in.
 
 ## 10. Player's Guide polish (open, added 2026-10-29)
 
