@@ -943,8 +943,12 @@ All 29 original ink spots (13–32, 34–36, 38–43) were re-rendered by the
 user and re-prepared 2026-11-15; the kit PDF was rebuilt without
 placeholders (198 pp, greater-god pages half empty until their portraits
 exist). The shipped `gods/Gods_of_the_Known_World.pdf` is still the old
-122-page layout: ask before shipping. **Next:** the user renders Part I
-(44–53), then place, check, and write Part II (Torghul).
+122-page layout: ask before shipping.
+**Part I placed (2026-11-17):** 44–53 rendered, prepared and built (kit
+PDF 200 pp; Part I is pp. 8–18, divider crop fine, greater-god pages now
+full). New cover (prompt saved in `_4`) and frontispiece rendered and
+placed the same day; cover title cut to 46pt to fit the frame. **Next:**
+write Part II (Torghul) prompts from number 54.
 
 ## 10. Player's Guide polish (open, added 2026-10-29)
 

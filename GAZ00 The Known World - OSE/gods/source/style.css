@@ -23,7 +23,7 @@ body { margin: 0; }
 
 .cover { page: cover; width: 8.5in; height: 11in; background: url(cover.jpg) center / cover no-repeat; position: relative; }
 .cover .frame { position: absolute; top: 0.3in; left: 0.3in; right: 0.3in; bottom: 0.3in; border: 1.2pt solid #c9a24a; }
-.cover .series { font-family: "Uncial"; color: #b3201c; font-size: 52pt; text-align: center; margin-top: 0.18in;
+.cover .series { font-family: "Uncial"; color: #b3201c; font-size: 46pt; text-align: center; margin-top: 0.18in;
   text-shadow: 0 0 6pt rgba(0,0,0,0.9), 0 0 2pt rgba(0,0,0,0.9); line-height: 1.1; }
 .cover .subtitle { font-family: "Uncial", "EBG"; color: #f6ead0; font-size: 22pt; text-align: center; margin-top: 0.04in;
   text-shadow: 0 0 6pt rgba(0,0,0,1), 0 0 3pt rgba(0,0,0,1); }
