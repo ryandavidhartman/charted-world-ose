@@ -947,8 +947,14 @@ exist). The shipped `gods/Gods_of_the_Known_World.pdf` is still the old
 **Part I placed (2026-11-17):** 44–53 rendered, prepared and built (kit
 PDF 200 pp; Part I is pp. 8–18, divider crop fine, greater-god pages now
 full). New cover (prompt saved in `_4`) and frontispiece rendered and
-placed the same day; cover title cut to 46pt to fit the frame. **Next:**
-write Part II (Torghul) prompts from number 54.
+placed the same day; cover title cut to 46pt to fit the frame. Part II (Torghul) prompts
+written: 54_divider_torghul, 55–61 portraits (Tengri, Etügen landscape;
+Ülgen, Umay, Kizagan, Kün Ana and Ay Ata, Geser square; Erlik Khan reuses
+spot 30). Next free number: 62. **Part II placed (2026-11-17):** kit PDF 202 pp,
+Part II pp. 20–29. Now that Part I has its art it ends on p. 18, so a
+sixth plate gap opened after Corallis (p. 19); plate gaps are now after
+Parts I, IV, V, X, the Lords of Death and the Dragon Powers. **Next:**
+write Part III (Qasirah) prompts from 62.
 
 ## 10. Player's Guide polish (open, added 2026-10-29)
 
