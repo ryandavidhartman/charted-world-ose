@@ -953,8 +953,11 @@ written: 54_divider_torghul, 55–61 portraits (Tengri, Etügen landscape;
 spot 30). Next free number: 62. **Part II placed (2026-11-17):** kit PDF 202 pp,
 Part II pp. 20–29. Now that Part I has its art it ends on p. 18, so a
 sixth plate gap opened after Corallis (p. 19); plate gaps are now after
-Parts I, IV, V, X, the Lords of Death and the Dragon Powers. **Next:**
-write Part III (Qasirah) prompts from 62.
+Parts I, IV, V, X, the Lords of Death and the Dragon Powers. Part III (Qasirah) prompts
+written: 62_divider_qasirah, 63–70 portraits (Bel, Baalshamin, Dushara
+landscape; Yarhibol, Aglibol, al-ʻUzza, Manat, Arsu and Azizu square;
+Allat reuses spot 21). Next free number: 71. **Next:** the user renders
+62–70, then place, check, and write Part IV (Amaret).
 
 ## 10. Player's Guide polish (open, added 2026-10-29)
 
