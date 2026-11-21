@@ -972,8 +972,18 @@ portrait. Next free number: 87. **Part IV placed (2026-11-20):** 71–86
 rendered, prepared and built (kit PDF 208 pp, Part IV pp. 42–57; divider
 and Ra's half-page fine). Part IV now ends on p. 57 with no blank after it,
 so the plate gap after Amaret closed: plate gaps are now after Parts I, V,
-X, the Lords of Death and the Dragon Powers. **Next:** write Part V
-(Nonhumans) prompts, starting at 87.
+X, the Lords of Death and the Dragon Powers. Part V (Nonhumans) prompts
+written (2026-11-20): 87_divider_nonhumans (a cross-section: the elves'
+tree of life above, the shadow elves' crystal cavern below its roots,
+Lolth's webs at the bottom), 88–108 portraits (Corellon Larethian, Garl
+Glittergold, Yondalla, Maglubiyet landscape; the rest square), plus
+109–110, landscape portraits for Moradin and Gruumsh that would replace
+spots 23–24 in their half-page frames, as Ra's did. **Rule (user,
+2026-11-20):** every greater god with an old spot gets a new landscape
+portrait in its own Part (Thor, Athena, Dagda, Raven, Quetzalcoatl still
+to come); the old spots stay in `images/`, unused.
+Aelvorn and Grokhar reuse spots 42–43. Next free number: 111. **Next:**
+the user renders 87–110, then place, check, and write Part VI (Norse).
 
 ## 10. Player's Guide polish (open, added 2026-10-29)
 
