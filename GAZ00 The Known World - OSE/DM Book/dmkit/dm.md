@@ -335,6 +335,7 @@ The world's great hidden truths, region by region. Each regional DM's Book expan
 | Sylvaine and the elves | The elves and the Ysari were one people; the southern elves were Ithaqua's debt. | Most elves, who never admit it to outsiders |
 | Deepcairn | Abbathor's cult survives among Deepcairn's own dwarves, its clerics keeping their faith hidden; it is a ready source of villains. | Abbathor's clerics |
 | Northern Reaches | Ragnarok is the memory of Ys-Morath's fall and the War of the Gods. | No one |
+| Northern Reaches | Surtur and Thrym, the fire and frost giants' lords, are Cthuga and Ithaqua; the giants are a mortal race descended from the Ysari's beastmen. Ragnarok, the battle they wait for, is the Binding failing. | No one |
 | Saltmere | Maldredism's god is Ptah; Maldred lies in a Nekharan tomb beneath Cinderholm. | No one |
 | Shattered Reach | The canyons were carved when the Veyrecourt elves cracked the Elder Sign over Shub-Niggurath's prison in 1700 BC; it still seethes in the caverns below. Where the stolen Sign is now, no one knows. | Ulzhai-Khan; perhaps Aelvorn's eldest shamans |
 | Shattered Reach | Ulzhai-Khan, whom the Torghul have believed dead since 1688 BC, lives on as Hastur's lich. | Ulzhai-Khan alone |
@@ -347,6 +348,7 @@ The world's great hidden truths, region by region. Each regional DM's Book expan
 | Aurelion | Andrion I murdered Cassian for the throne; the madness story is his lie. | A scholar who digs deep enough |
 | Aurelion | Livia the Justiciar, Andrion's widow, was Cassian's unrecognized half-sister and secretly a wizard. | A scholar who digs deep enough |
 | Aurelion | Galerius I has never loved Empress Severina: on the night of the storming (960 AC) he saw through her maid's disguise and talked her into marriage for her claim. She knows it. | Severina, her children and the palace servants |
+| Aurelion | The titans of the pit (Kronos, Coeus, Crius, Oceanus) and Atlas are Unmade; Prometheus and Epimetheus are gods born in the War of the Gods, called titans only for their age. | No one living; the gods |
 | Aurelion | The Hollenfelder creed of racial purity and enslavement, and the Storm Soldiers who spread it, are fed by Nyarlathotep, wearing the faces of Hollenfelder preachers. | No one |
 | Caelanthe | Fire-magic can open a door to Cthuga, as Caelanthe's priests claim. | No one for certain |
 | Caelanthe | Kakatal's forbidden fire-worship survives in secret cellar shrines, even in noble houses. | Kakatal's hidden followers |

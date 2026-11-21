@@ -996,8 +996,17 @@ Norns' well and Hel's gate, distinct from the fjord-and-bridge opener),
 his goat chariot over a Sundvik farmstead, replacing spot 13), 123–136
 square portraits for the lesser gods, the Norns, Surtur, Thrym and the
 three heroes. The creatures of the gods aren't statted and get no
-portraits (Fenris keeps spot 19). Next free number: 137. **Next:** the
-user renders 111–136, then place, check, and write Part VII (Greek).
+portraits (Fenris keeps spot 19). Committed (0cb97a3), with a redone
+99_portrait_grolantor. Part VII (Greek) prompts written (2026-11-21):
+137_divider_greek (the war of the gods against the titans, the titans
+half-formed as the Unmade; distinct from the Olympus opener), 138–147
+landscape portraits for the ten greater gods (Athena's new one with a
+legion and its general, replacing spot 25; Hades keeps his entry here),
+148–169 square portraits for the lesser gods, Prometheus, the six other
+titans, Heracles and the seven heroes. Creatures (Cerberus keeps spot 26)
+get none. Next free number: 170. **Next:** the user renders 111–169
+(Parts VI and VII), then place, check, and write Part VIII (Celtic; Dagda
+gets a landscape).
 
 ## 10. Player's Guide polish (open, added 2026-10-29)
 

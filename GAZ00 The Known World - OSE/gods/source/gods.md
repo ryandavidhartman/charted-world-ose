@@ -1830,7 +1830,7 @@ That end is **Ragnarok**, the last battle, when the gods will fight Loki and the
 
 **No healing.** Norse gods are warriors, and most will not heal. Clerics of the Norse gods cannot cast *cure* spells, except clerics of **Idun** and of **Odin**. Anyone Odin's clerics heal falls into a deep sleep for 1d10 days, during which nothing can wake them.
 
-**Others in Asgard.** The dwarves of Norse legend are troll-like smiths who hide underground and make the gods' treasures in exchange for favors. The **Einheriar** are the honored dead, chosen by the Valkyries, who fight and die on Odin's practice field each day and rise again each evening; all are 4th level or higher, and hundreds are 8th or higher. The giants of **Jotunheim** are crafty in war but easily fooled in peace, and the fire and frost giants of the mortal world look to Surtur and Thrym as their lords.
+**Others in Asgard.** The dwarves of Norse legend are troll-like smiths who hide underground and make the gods' treasures in exchange for favors. The **Einheriar** are the honored dead, chosen by the Valkyries, who fight and die on Odin's practice field each day and rise again each evening; all are 4th level or higher, and hundreds are 8th or higher. The giants of **Jotunheim** are crafty in war but easily fooled in peace, and the fire and frost giants of the mortal world look to Surtur and Thrym as their lords. In the Charted World the giants are a mortal race, not gods' kin: like the orcs, they descend from the beastmen the Ysari bred in the godless age, and their lords are Unmade (see *Surtur* and *Thrym*).
 
 ### Odin
 
@@ -2252,7 +2252,7 @@ Surtur is an immense fire giant with crackling flames for hair, who waits in Jot
 
 **Clerics.** Fire giant shamans rise no higher than 7th level. Their talisman is a severed head, usually human, cured and dipped in molten steel.
 
-**In the Charted World.** Worshipped by the fire giants.
+**In the Charted World.** Worshipped by the fire giants. Surtur is the face the fire giants and the Northmen give to **Cthuga**, the Living Flame, one of the Unmade (see *Cthuga*), and these stats are the aspect it sends among the giants. His long wait in Jotunheim is its Binding; the last battle he waits for is the day the Binding fails. The skalds do not know this. (This identification is new to this book.)
 
 ### Thrym
 
@@ -2270,7 +2270,7 @@ Thrym is the leader and god of the frost giants. Like Surtur, he waits for the d
 
 **Clerics.** Frost giant shamans rise no higher than 7th level. They often freeze living sacrifices in new ice to placate Thrym.
 
-**In the Charted World.** Worshipped by the frost giants who raid Sundvik.
+**In the Charted World.** Worshipped by the frost giants who raid Sundvik. Thrym is the face the frost giants give to **Ithaqua**, the Wind Walker, the Unmade that never slept (see *Ithaqua*): a giant king in white furs is a shape they can bear to look on, and these stats are that aspect. The Fimbulwinter the skalds dread before the last battle is its winter. (This identification is new to this book.)
 
 ### Heroes and servants of the gods
 
@@ -2424,7 +2424,7 @@ Fossergrim are enchanted beings that live in waterfalls and look like normal men
 
 The gods of Olympus are the state faith of the Empire of Aurelion. Their great temples stand beside the canal in the imperial capital, and the emperor rules with their blessing. The Saltmere Compact, long Aurelion's trading partner, shares the faith and favors Poseidon and Hermes above the rest. In Valdren, the Greek gods are the official faith of the realm, kept by the Aurelian nobility who came with Duke Aurek, while the native people keep the Celtic gods and the old ways.
 
-Many of the Greek gods are children of the **titans**, elder beings who ruled before mortals existed and needed no worship: the Unmade, as the Aurelians remember them. Their children gained their power from mortal worship and used it to overthrow the titans. Because they depend on mortals, the Greek gods share mortal faults: they are jealous, envious, petty, and quick to fly into a rage.
+Aurelian myth makes many of the Greek gods children of the **titans**, elder beings who ruled before mortals existed and needed no worship: the Unmade, as the Aurelians remember them. Not every being the myth calls a titan was one of them (see The titans, later in this chapter). The gods gained their power from mortal worship and used it to overthrow the titans. Because they depend on mortals, the Greek gods share mortal faults: they are jealous, envious, petty, and quick to fly into a rage.
 
 The titans, heroes such as Heracles and Odysseus, and creatures such as Cerberus and the Furies belong to Aurelian myth and adventure, not to the temples. Hades sits among *The Lords of Death*.
 
@@ -2800,7 +2800,7 @@ AC −2 \[21\], HD 24 (388 hp), Att 2 × fist (5d10), THAC0 4 \[+15\], MV 150' (
 
 **Casts as:** cleric 13, druid 13, magic-user 15; fights as ranger 16; thief 10; bard 10. **Spheres:** humanity, fire, the civilized arts, foresight. **Symbol:** a torch. **Worshippers:** good humans, healers, farmers, inventors. **Spell immunity:** 50%.
 
-Prometheus, brother of Atlas and Epimetheus, sided with the gods against the titans because he foresaw how the war would end. He made the first man and woman from clay and taught humanity the civilized arts: medicine, farming, and taming animals. He stole fire from the sun for mankind, and Zeus chained him to a mountain where a griffon-vulture tore out his liver each day. After thirty years Zeus relented and let Heracles free him. He is the only titan worshipped as a god.
+Prometheus, brother of Atlas and Epimetheus, sided with the gods against the titans because he foresaw how the war would end. He made the first man and woman from clay and taught humanity the civilized arts: medicine, farming, and taming animals. He stole fire from the sun for mankind, and Zeus chained him to a mountain where a griffon-vulture tore out his liver each day. After thirty years Zeus relented and let Heracles free him. He is the only titan worshipped as a god. In the Charted World he is no titan, but a god born in the War of the Gods from the prayers of the first people who begged for fire (see The titans, below).
 
 **Powers.** Prometheus can create any mortal creature from clay in 2 rounds. It serves him until it dies, though he usually frees it after a single task. He may reward a cleric's extraordinary service with a companion creature suited to the cleric's level.
 
@@ -2809,6 +2809,8 @@ Prometheus, brother of Atlas and Epimetheus, sided with the gods against the tit
 ### The titans
 
 The titans were overthrown by the Olympians and most are now imprisoned in the depths. They use the lesser god tier. They have no clerics, except Prometheus above.
+
+**In the Charted World.** The titans of the pit, Kronos, Coeus, Crius and Oceanus, are Unmade: the powers the Olympians fought in the War of the Gods, seen through Aurelian eyes, and bound behind the bronze wall. Atlas is Unmade too, and his Binding is the sky he holds up; he is free only while someone else takes its weight for a time. Prometheus and Epimetheus are not Unmade at all. They are gods, born of the first prayers of the War of the Gods, and the Aurelians call them titans only because they are older than Olympus. (These identifications are new to this book.)
 
 ### Kronos
 
@@ -2870,7 +2872,7 @@ AC −3 \[22\], HD 24 (345 hp), Att 2 × fist (9d10), THAC0 4 \[+15\], MV 240' (
 
 **Casts as:** cleric 10, druid 10, magic-user 15; fights as fighter 14. **Spell immunity:** 50%.
 
-Epimetheus is Prometheus's bumbling brother. He means well but is careless with his creations: anything he makes has a 45% chance of turning on him. He is fond of humanity.
+Epimetheus is Prometheus's bumbling brother. He means well but is careless with his creations: anything he makes has a 45% chance of turning on him. He is fond of humanity. Like his brother he is a god, not one of the Unmade, and the honors paid at Prometheus's shrines are what keep him alive (new to this book).
 
 **Powers.** If Epimetheus is watching when someone does something especially difficult (5% chance), he may reward them with a ball of clay. When it is thrown to the ground and the creature desired is named, it becomes any creature of 4 HD or fewer, which obeys its owner until death. There is a 60% chance it tries to kill its maker instead.
 
@@ -4855,7 +4857,7 @@ Two great dragons stand apart from the other gods, born of the prayers of dragon
 
 ## The Unmade (the Cthulhu Mythos)
 
-The Unmade are the powers that lay beneath the world before the gods were born: things of the drowned deep, the endless night, the killing ice, and the fire under the mountains. In *Deities & Demigods* they are the Old Ones of H. P. Lovecraft's stories and those of his friends, beings from beyond the stars who were locked away by forgotten elder gods. This book makes them the Unmade of the Charted World's own creation story (see In the Beginning). That identification is new to this book; their stats and most of their powers are the book's.
+The Unmade are the powers that lay beneath the world before the gods were born: things of the drowned deep, the endless night, the killing ice, and the fire under the mountains. In *Deities & Demigods* they are the Old Ones of H. P. Lovecraft's stories and those of his friends, beings from beyond the stars who were locked away by forgotten elder gods. This book makes them the Unmade of the Charted World's own creation story (see In the Beginning). That identification is new to this book; their stats and most of their powers are the book's. Some peoples know a few of the Unmade by other names: the Aurelians' titans of the pit, and the giants' Surtur and Thrym (see *Surtur* and *Thrym*, and The titans among the Greek gods).
 
 No land honors the Unmade. They are served by hidden cults, by the inhuman races that crawled up in their wake, and by sorcerers greedy enough to read the wrong books. Most folk in the Charted World have never heard their names, and that is as it should be.
 
@@ -4954,7 +4956,7 @@ Ithaqua is a huge shape of fog and blowing snow in the form of a man, with two b
 
 **Powers.** Ithaqua controls the weather at three times the normal range and effect. Its worshippers buy its favor with human sacrifices, which it carries off into the sky; years later the frozen bodies are found buried in snowdrifts far away. It hunts down and carries off anyone who sees it, annoys it, or meddles with its worshippers or with the stone altars it keeps in the northern forests. Sometimes its victims come back to earth alive, but they never live long, dying of strange and unnatural causes.
 
-**Clerics.** Ithaqua's shamans must be Chaotic. They are immune to natural cold and may cast *control weather* once per season. Northmen of Vesthavn and Skaldmark who hunt too far north tell stories of their altars, and the wiser ones turn back.
+**Clerics.** Ithaqua's shamans must be Chaotic. They are immune to natural cold and may cast *control weather* once per season. Northmen of Vesthavn and Skaldmark who hunt too far north tell stories of their altars, and the wiser ones turn back. The frost giants worship Ithaqua as **Thrym** (see *Thrym*).
 
 **In the Charted World.** The one Unmade that never slept, and Ys-Morath's lesser patron. When Aelrhyn's working failed in 3000 BC, Ithaqua kept its bargain of eternity by freezing the empire under the northern ice, and the edge of its winter gripped the world in an ice age. It collected the southern elves who owed it the same way. It still holds the sleeping Ysari in its frozen library: Cthuga claims their souls, but Ys-Morath never technically ended, so they are Ithaqua's. The Northmen's Fimbulwinter is a memory of its winter. In the frozen wastes beyond the Fjordlands it found people afraid enough to worship it, and it may have been the first of the Unmade to learn the gods' secret. It serves Hastur on missions of great importance.
 
@@ -4978,7 +4980,7 @@ Cthuga looks like a vast, burning amoeba 40 yards across, whose tentacles are to
 
 **Clerics.** Cthuga's cultists must be Chaotic. They are immune to normal fire and may cast *fireball* (as a magic-user of their level) once per day.
 
-**In the Charted World.** Ys-Morath's chief patron. In the godless age the Ysari's sorcerers reached into its sleep and learned to command its fire: power while the empire endured, every Ysari soul when it ended. When Aelrhyn tried to cheat it with the Working of the Unending Crown, it took its due at once in fire. It still claims the souls of the sleeping Ysari, a dispute with Ithaqua that has no end. The gods sealed it in the elemental realm of fire, but it keeps a door into the world: a Palace of Fire in the volcano at the heart of the Isle of Ashmaw. The Morathine's fire-arts are its gift, whether they know it or not, and its fire is the shadow over Veyrecourt's wizard-princes in 1000 AC.
+**In the Charted World.** Ys-Morath's chief patron. In the godless age the Ysari's sorcerers reached into its sleep and learned to command its fire: power while the empire endured, every Ysari soul when it ended. When Aelrhyn tried to cheat it with the Working of the Unending Crown, it took its due at once in fire. It still claims the souls of the sleeping Ysari, a dispute with Ithaqua that has no end. The gods sealed it in the elemental realm of fire, but it keeps a door into the world: a Palace of Fire in the volcano at the heart of the Isle of Ashmaw. The Morathine's fire-arts are its gift, whether they know it or not, and its fire is the shadow over Veyrecourt's wizard-princes in 1000 AC. The fire giants worship it as **Surtur** (see *Surtur*), and the skalds' Ragnarok remembers its fire.
 
 **Cults.** Pyromancers, fire-cultists, and wizards who want more than any lawful teacher will give them. Its cultists believe they have struck a fair bargain; none of them has.
 
