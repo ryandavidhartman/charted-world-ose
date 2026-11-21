@@ -988,8 +988,16 @@ Aelvorn and Grokhar reuse spots 42–43. Next free number: 111.
 (Kurtulmak, plus his cameo in 94) redrawn as the old-school dog-headed
 kobold, not the dragon-like kind. 87–110 rendered, prepared and built
 (draft Part V pp. 58–80, plate gap after it unchanged); Moradin and
-Gruumsh now use 109–110 instead of spots 23–24. **Next:** write Part VI
-(Norse) prompts, starting at 111, with Thor's new landscape portrait.
+Gruumsh now use 109–110 instead of spots 23–24. Committed (7a28ddf).
+Part VI (Norse) prompts written (2026-11-21): 111_divider_norse
+(Yggdrasil from the gods' halls down through a fjord farmstead to the
+Norns' well and Hel's gate, distinct from the fjord-and-bridge opener),
+112–122 landscape portraits for the eleven greater gods (Thor's new one in
+his goat chariot over a Sundvik farmstead, replacing spot 13), 123–136
+square portraits for the lesser gods, the Norns, Surtur, Thrym and the
+three heroes. The creatures of the gods aren't statted and get no
+portraits (Fenris keeps spot 19). Next free number: 137. **Next:** the
+user renders 111–136, then place, check, and write Part VII (Greek).
 
 ## 10. Player's Guide polish (open, added 2026-10-29)
 
