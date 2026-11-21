@@ -956,8 +956,10 @@ sixth plate gap opened after Corallis (p. 19); plate gaps are now after
 Parts I, IV, V, X, the Lords of Death and the Dragon Powers. Part III (Qasirah) prompts
 written: 62_divider_qasirah, 63–70 portraits (Bel, Baalshamin, Dushara
 landscape; Yarhibol, Aglibol, al-ʻUzza, Manat, Arsu and Azizu square;
-Allat reuses spot 21). Next free number: 71. **Next:** the user renders
-62–70, then place, check, and write Part IV (Amaret).
+Allat reuses spot 21). Next free number: 71. **Part III placed
+(2026-11-20):** 62–70 rendered, prepared and built (kit PDF 204 pp, Part
+III pp. 30–41; divider and greater-god crops fine; plate gaps unchanged).
+**Next:** write Part IV (Amaret) prompts, starting at 71.
 
 ## 10. Player's Guide polish (open, added 2026-10-29)
 
