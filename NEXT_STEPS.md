@@ -968,8 +968,12 @@ the pantheon's king: `MAJOR = {'Ra'}` in `build.py`, and 86_portrait_ra
 (landscape) replaces spot 38 once it exists (a new portrait now wins over a
 `PORTRAIT_ALIASES` spot). Anubis and Set reuse spots 39–40; Apep, the
 Minions of Set, flame snakes and the phoenix carry no tier and get no
-portrait. Next free number: 87. **Next:** the user renders 71–86, then
-place, check, and write Part V (Nonhumans).
+portrait. Next free number: 87. **Part IV placed (2026-11-20):** 71–86
+rendered, prepared and built (kit PDF 208 pp, Part IV pp. 42–57; divider
+and Ra's half-page fine). Part IV now ends on p. 57 with no blank after it,
+so the plate gap after Amaret closed: plate gaps are now after Parts I, V,
+X, the Lords of Death and the Dragon Powers. **Next:** write Part V
+(Nonhumans) prompts, starting at 87.
 
 ## 10. Player's Guide polish (open, added 2026-10-29)
 
