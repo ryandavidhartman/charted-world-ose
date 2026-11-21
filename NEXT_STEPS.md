@@ -959,7 +959,17 @@ landscape; Yarhibol, Aglibol, al-ʻUzza, Manat, Arsu and Azizu square;
 Allat reuses spot 21). Next free number: 71. **Part III placed
 (2026-11-20):** 62–70 rendered, prepared and built (kit PDF 204 pp, Part
 III pp. 30–41; divider and greater-god crops fine; plate gaps unchanged).
-**Next:** write Part IV (Amaret) prompts, starting at 71.
+Part IV (Amaret) prompts written (2026-11-20): 71_divider_amaret (Thoth's
+temple library by night, names chiselled away, a far-off phoenix), 72–85
+square portraits (Osiris, Isis, Horus, Thoth, Ptah, Bast, Nephthys, Seker,
+Shu, Tefnut, Geb, Anhur, Bes, Apshai). No greater gods here (the starved
+gods are a tier down), but the user chose to give Ra a half-page anyway, as
+the pantheon's king: `MAJOR = {'Ra'}` in `build.py`, and 86_portrait_ra
+(landscape) replaces spot 38 once it exists (a new portrait now wins over a
+`PORTRAIT_ALIASES` spot). Anubis and Set reuse spots 39–40; Apep, the
+Minions of Set, flame snakes and the phoenix carry no tier and get no
+portrait. Next free number: 87. **Next:** the user renders 71–86, then
+place, check, and write Part V (Nonhumans).
 
 ## 10. Player's Guide polish (open, added 2026-10-29)
 

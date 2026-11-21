@@ -15,7 +15,7 @@ god, Lesser god, Demigod, Titan, Hero) is a statted being and gets a portrait.
   then the stat block and write-up in two columns. A short group heading just before
   one (e.g. "Humanoid gods") moves to the new page with it.
 - Everyone else: a column-width portrait above the name and stat block, kept together.
-Portraits are found by name: img/NNN_portrait_<slug>.jpg (slug: ascii, lowercase,
+Portraits are found by name (a new portrait wins over an alias): img/NNN_portrait_<slug>.jpg (slug: ascii, lowercase,
 underscores), or an older spot named in PORTRAIT_ALIASES. Missing art is left out,
 or shown as a labeled box with --draft.
 
@@ -66,6 +66,7 @@ PORTRAIT_ALIASES = {  # older spots that already show the being
   'Ra': '38_spot_ra', 'Anubis': '39_spot_anubis', 'Set': '40_spot_set', 'Scáthach': '41_spot_scathach',
   'Aelvorn': '42_spot_aelvorn', 'Grokhar': '43_spot_grokhar', 'Cthulhu': '34_spot_cthulhu',
   'Nyarlathotep': '35_spot_nyarlathotep'}
+MAJOR = {'Ra'}  # laid out like a greater god (half-page portrait) despite a lower tier: Amaret's king
 TIER = re.compile(r'· <em>(Greater god|Lesser gods?|Demigods?|Titans?|Heroe?s?)\b')
 NO_SEARCH = {'Set', 'Death', 'Hate', 'Pan', 'Heng', 'Math', 'Tyche', 'Nike'}  # index: common words, home page only
 
@@ -137,7 +138,7 @@ def figure(cls, path, label):
     return f'<figure class="{cls} placeholder"><div>{label}</div></figure>' if DRAFT else ''
 
 def portrait(name, major):
-    path = f'img/{PORTRAIT_ALIASES[name]}.jpg' if name in PORTRAIT_ALIASES else find_img(name, 'portrait')
+    path = find_img(name, 'portrait') or (f'img/{PORTRAIT_ALIASES[name]}.jpg' if name in PORTRAIT_ALIASES else None)
     return figure('portrait major' if major else 'portrait', path,
                   f'{"half-page" if major else "column"} portrait: {name}')
 
@@ -157,7 +158,7 @@ def chapter_body(html, partnum):
             beings.append((name, sid, tier.group(1), title.group(1) if title else '', partnum))
             if name in SPOTS:   # an extra spot beside the portrait, at the entry's end
                 rest += f'<figure class="spot"><img src="img/{SPOTS[name]}.jpg"></figure>'
-            if tier.group(1) == 'Greater god':
+            if tier.group(1) == 'Greater god' or name in MAJOR:
                 lead = pending or ''
                 pending = None
                 out.append(f'</div><div class="major">{lead}{h3}{portrait(name, True)}</div><div class="cols">{rest}')
