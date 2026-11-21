@@ -982,8 +982,14 @@ spots 23–24 in their half-page frames, as Ra's did. **Rule (user,
 2026-11-20):** every greater god with an old spot gets a new landscape
 portrait in its own Part (Thor, Athena, Dagda, Raven, Quetzalcoatl still
 to come); the old spots stay in `images/`, unused.
-Aelvorn and Grokhar reuse spots 42–43. Next free number: 111. **Next:**
-the user renders 87–110, then place, check, and write Part VI (Norse).
+Aelvorn and Grokhar reuse spots 42–43. Next free number: 111.
+**Part V placed (2026-11-21):** before rendering, the user had 91
+(Corellon) redrawn as glade worship in a forest amphitheatre, and 97
+(Kurtulmak, plus his cameo in 94) redrawn as the old-school dog-headed
+kobold, not the dragon-like kind. 87–110 rendered, prepared and built
+(draft Part V pp. 58–80, plate gap after it unchanged); Moradin and
+Gruumsh now use 109–110 instead of spots 23–24. **Next:** write Part VI
+(Norse) prompts, starting at 111, with Thor's new landscape portrait.
 
 ## 10. Player's Guide polish (open, added 2026-10-29)
 
