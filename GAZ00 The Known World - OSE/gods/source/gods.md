@@ -3554,7 +3554,7 @@ AC 3 \[16\], HD 24 (320 hp), Att 2 × hand axe (2d6 +14) or knife (1d10 +14), TH
 
 Hastseltsi appears as a man, all his gear red. When he joins a tribal race, it is because he wants to race someone, in any way. He never shows his full power, always running just a little faster than his opponent. The horse-herders of the Tavoruk plateau race in his honor.
 
-**Powers.** Hastseltsi cannot be harmed by missiles or attacks from the air. His hand axe is +3, his throwing knife +2. His horse (AC 5 \[14\], HD 15, 70 hp, Att 2 × hoof (2d10) and 1 × bite (1d12)) always runs faster than whatever it races. His priests paint a powerful running horse on their lodges and shields.
+**Powers.** Hastseltsi always wins any race he enters, whether on foot or on his great maroon horse (AC 5 \[14\], HD 15, 70 hp, Att 2 × hoof (2d10) and 1 × bite (1d12)); on his own feet he can outrun a galloping horse. He cannot be harmed by missiles or attacks from the air. His hand axe is +3, his throwing knife +2. His priests paint a powerful running horse on their lodges and shields.
 
 **Clerics.** Any alignment. Favored weapon: hand axe.
 
