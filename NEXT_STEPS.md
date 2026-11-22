@@ -1004,9 +1004,13 @@ landscape portraits for the ten greater gods (Athena's new one with a
 legion and its general, replacing spot 25; Hades keeps his entry here),
 148–169 square portraits for the lesser gods, Prometheus, the six other
 titans, Heracles and the seven heroes. Creatures (Cerberus keeps spot 26)
-get none. Next free number: 170. **Next:** the user renders 111–169
-(Parts VI and VII), then place, check, and write Part VIII (Celtic; Dagda
-gets a landscape).
+get none. Next free number: 170. Committed (8f4c7fc) with the titans and
+giant-lords canon decision (see `planning/setting-decisions.md`,
+2026-11-21). **Parts VI and VII placed (2026-11-21):** 111–169 rendered,
+prepared and built (draft Part VI pp. 81–107, Part VII pp. 108–135; no
+new plate gaps); 159_portrait_crius followed the same evening. Thor and
+Athena now use 114 and 142 instead of spots 13 and 25. **Next:** write
+Part VIII (Celtic; Dagda gets a landscape), starting at 170.
 
 ## 10. Player's Guide polish (open, added 2026-10-29)
 
