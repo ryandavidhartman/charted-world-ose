@@ -1009,8 +1009,21 @@ giant-lords canon decision (see `planning/setting-decisions.md`,
 2026-11-21). **Parts VI and VII placed (2026-11-21):** 111–169 rendered,
 prepared and built (draft Part VI pp. 81–107, Part VII pp. 108–135; no
 new plate gaps); 159_portrait_crius followed the same evening. Thor and
-Athena now use 114 and 142 instead of spots 13 and 25. **Next:** write
-Part VIII (Celtic; Dagda gets a landscape), starting at 170.
+Athena now use 114 and 142 instead of spots 13 and 25. Committed
+(6b63b92). Part VIII (Celtic) prompts written (2026-11-21):
+170_divider_celtic (Dagda's storm above, Arawn's underworld below, a Tuath
+village between with an Aurelian road and temple at its edge; distinct
+from the druid-grove opener), 171–177 landscape portraits for the seven
+greater gods (Dagda's at his feast with the cauldron, replacing spot 29),
+178–184 square portraits for Brigit, Diancecht, Dunatis, Goibhnie, the
+Morrigan, Cú Chulainn (bound to the stone at the Ford) and Math.
+Scáthach keeps spot 41; the Wild Hunt keeps spot 18. Next free number:
+185. Before rendering, Nuada became the Silver Arm (made by Diancecht),
+in the book and in prompt 176 (see `planning/setting-decisions.md`).
+**Part VIII placed (2026-11-21):** 170–184 rendered, prepared and built
+(draft Part VIII pp. 136–153, no new plate gap); Dagda now uses 171
+instead of spot 29. **Next:** write Part IX (Tavoruk; Raven gets a
+landscape), starting at 185.
 
 ## 10. Player's Guide polish (open, added 2026-10-29)
 

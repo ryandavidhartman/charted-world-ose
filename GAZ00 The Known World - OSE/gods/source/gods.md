@@ -3220,17 +3220,17 @@ Manannan appears as a large red-bearded man in +5 armor of sea shells. Valdrenes
 
 ### Nuada
 
-**Nuada** (God of War, the Silver Hand) · *Greater god* · Neutral
+**Nuada** (God of War, the Silver Arm) · *Greater god* · Neutral
 
-AC −4 \[23\], HD 30 (390 hp), Att 2 × sword (2d8 +14) and 1 × silver hand (6d6), THAC0 2 \[+17\], MV 150' (50'), SV D2 W2 P2 B2 S2, ML 12, AL Neutral, XP —
+AC −4 \[23\], HD 30 (390 hp), Att 2 × sword (2d8 +14) and 1 × silver arm (6d6), THAC0 2 \[+17\], MV 150' (50'), SV D2 W2 P2 B2 S2, ML 12, AL Neutral, XP —
 
 **S** 25 **I** 22 **W** 19 **D** 25 **C** 25 **Ch** 24
 
-**Casts as:** druid 10; fights as ranger 20; assassin 12; bard 10. **Spheres:** war, warriors, kingship. **Symbol:** a silver hand on a black background. **Worshippers:** warriors. **Spell immunity:** 10%.
+**Casts as:** druid 10; fights as ranger 20; assassin 12; bard 10. **Spheres:** war, warriors, kingship. **Symbol:** a silver arm on a black background. **Worshippers:** warriors. **Spell immunity:** 10%.
 
-Nuada lost a hand in battle and wears one of silver in its place. He is the war god of the old ways, and the war leaders of the native Valdrenese still swear by his silver hand.
+Nuada lost his arm in battle, and Diancecht, the physician of the gods, made him a working arm of silver in its place (the arm and its maker are from Irish myth; the book gives him a silver hand). He is the war god of the old ways, and the war leaders of the native Valdrenese still swear by his silver arm.
 
-**Powers.** Any weapon Nuada holds gains +3 to hit and deals double damage. In battle he detaches his silver hand, which fights on its own like a *dancing sword*, dealing 6d6. He wears +4 studded leather and wields a +5 sword that fends off any three weapons used against him without hindering his own attacks. He is immune to all magical control.
+**Powers.** Any weapon Nuada holds gains +3 to hit and deals double damage. In battle he can loose his silver arm from his shoulder to fight on its own like a *dancing sword*, dealing 6d6. He wears +4 studded leather and wields a +5 sword that fends off any three weapons used against him without hindering his own attacks. He is immune to all magical control.
 
 **Clerics.** Druids only. Favored weapon: sword.
 
@@ -3298,7 +3298,7 @@ Diancecht appears as a young man. He comes whenever any Celtic god calls on him.
 
 **Clerics.** Druids and Lawful clerics. A Celtic cleric or druid of 12th level or higher has a 10% chance of summoning him by swearing to a year-long pilgrimage to heal all who suffer, even beings of opposite alignment. One who fails to keep the vow suffers his revenge.
 
-**In the Charted World.** Physician of the gods.
+**In the Charted World.** Physician of the gods. He made Nuada's silver arm, and the war leaders who swear by it honor him too.
 
 ### Dunatis
 
