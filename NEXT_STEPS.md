@@ -1022,8 +1022,19 @@ Scáthach keeps spot 41; the Wild Hunt keeps spot 18. Next free number:
 in the book and in prompt 176 (see `planning/setting-decisions.md`).
 **Part VIII placed (2026-11-21):** 170–184 rendered, prepared and built
 (draft Part VIII pp. 136–153, no new plate gap); Dagda now uses 171
-instead of spot 29. **Next:** write Part IX (Tavoruk; Raven gets a
-landscape), starting at 185.
+instead of spot 29. Committed (77e7c3a). Part IX (Tavoruk) prompts
+written (2026-11-21): 185_divider_tavoruk (the season-turning fire rite,
+spirit-animals rising in the smoke, Shakak far off; distinct from the
+plateau-and-thunderbird opener), 186–188 landscape portraits for Raven
+(replacing spot 27), Snake-Man and Shakak, 189–198 square portraits for
+the six lesser gods, Tavoruk and the three heroes; every prompt carries
+the fictional-culture, no-stereotype line. The Thunder Bird isn't statted
+and gets none. Next free number: 199. **Part IX placed (2026-11-21):** 185–198
+rendered, prepared and built (draft Part IX pp. 154–165, no new plate
+gap); Raven now uses 186 instead of spot 27. The divider's shaman wears a
+feathered headdress despite the prompt; the user chose to keep it.
+**Next:** write Part X (Mistveil Isles; Quetzalcoatl gets a landscape),
+starting at 199.
 
 ## 10. Player's Guide polish (open, added 2026-10-29)
 
