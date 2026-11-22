@@ -1033,8 +1033,16 @@ and gets none. Next free number: 199. **Part IX placed (2026-11-21):** 185–198
 rendered, prepared and built (draft Part IX pp. 154–165, no new plate
 gap); Raven now uses 186 instead of spot 27. The divider's shaman wears a
 feathered headdress despite the prompt; the user chose to keep it.
-**Next:** write Part X (Mistveil Isles; Quetzalcoatl gets a landscape),
-starting at 199.
+Committed (b464e60). Part X (Mistveil Isles) prompts written
+(2026-11-21): 199_divider_mistveil (four priests facing the four
+directions atop a pyramid as the sky opens onto the gods' parallel world;
+distinct from the pyramid-and-serpent opener), 200–206 landscape
+portraits for the seven greater gods (Quetzalcoatl's and
+Mictlantecuhtli's replace spots 16 and 31, extending the old-spot rule to
+Mictlantecuhtli), 207–212 square portraits for the five lesser gods and
+the Hero Twins. Every prompt ends "respectful, with no caricature and no
+gore". Next free number: 213. **Next:** the user renders 199–212, then
+place, check, and write Part XI (Veyrecourt).
 
 ## 10. Player's Guide polish (open, added 2026-10-29)
 
