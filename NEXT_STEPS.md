@@ -1047,7 +1047,23 @@ kneepads, hitting the ball with their hips, and their blowguns lie at the
 court's edge. **Part X placed (2026-11-22):** 199–212 rendered, prepared
 and built (draft Part X pp. 166–182, no new plate gap); Quetzalcoatl and
 Mictlantecuhtli now use 200 and 203 instead of spots 16 and 31.
-**Next:** write Part XI (Veyrecourt) prompts, from 213.
+Committed (7530ee1). Part XI (Veyrecourt) prompts written
+(2026-11-22): 213_divider_veyrecourt (a sky split between the realm of
+Law and the realm of Chaos, a lone wizard-prince on a peak between them;
+distinct from the summoning-circle opener), 214–216 landscape portraits
+for Arioch, Xiombarg and Donblas, 217–228 square portraits for the six
+lesser gods and the six Master Types. The thirteen lesser lords of Chaos
+share spot 17 and get none. Next free number: 229. **Next:** the user
+renders 213–228, then place, check, and write Part XII (Callowmere).
+**Part XI placed (2026-11-22):** 213–228 rendered, prepared and built
+(draft Part XI pp. 183–200). The six Master Types sat as bold paragraphs
+inside one section, which the build doesn't portrait; each now has its
+own `###` heading (the shared "In the Charted World" line moved into the
+section's intro), so the book has 204 statted beings, not 198. Part XI
+now ends on a blank page: a new plate gap, six in all (after I, V, X, XI,
+Lords of Death, Dragon Powers). The user kept Xiombarg's revealing
+portrait as rendered. **Next:** write Part XII (Callowmere) prompts,
+from 229.
 
 ## 10. Player's Guide polish (open, added 2026-10-29)
 

@@ -4008,7 +4008,7 @@ AC −2 \[21\], HD 30 (376 hp), Att 2 × battle axe (7d6 +14 + paralysis), THAC0
 
 **Casts as:** magic-user 25; fights as fighter 15; assassin 15. **Spheres:** Chaos, blood, souls. **Symbol:** the image of a slim young girl. **Worshippers:** the Chaotic. **Spell immunity:** 50%.
 
-In the mortal world, Xiombarg appears as a slim young girl who wields a great double-edged battle axe. Like Arioch, she craves blood and souls, and she may respond favorably to proper sacrifices.
+In the mortal world, Xiombarg appears as a slim young woman who wields a great double-edged battle axe. Like Arioch, she craves blood and souls, and she may respond favorably to proper sacrifices.
 
 **Powers.** Xiombarg changes shape at will and can be harmed only by +3 or better weapons. Her +4 axe glows with a light-blue radiance, and anyone it hits must save vs. paralysis or be paralyzed.
 
@@ -4198,6 +4198,10 @@ All thirteen are lesser gods with these shared traits: THAC0 4 \[+15\], saves D3
 
 These demigods rule the half-worlds of their beasts. All are worshipped by their own kind, and few by humans.
 
+**In the Charted World.** Minor powers honored by Caelanthine beast-tamers and familiar-keepers.
+
+### Fileet
+
 **Fileet** (Lady of the Birds) · *Demigod* · Neutral
 
 AC −2 \[21\], HD 19 (176 hp), Att 2 × wings (10d6) and 1 × beak (5d10), THAC0 6 \[+13\], MV 180' (60') / fly 960' (320'), SV D4 W4 P4 B4 S5, ML 12, AL Neutral, XP —
@@ -4205,6 +4209,8 @@ AC −2 \[21\], HD 19 (176 hp), Att 2 × wings (10d6) and 1 × beak (5d10), THAC
 **S** 23 **I** 23 **W** 23 **D** 25 **C** 20 **Ch** 23
 
 Fileet is a golden eagle 40' tall with a 120' wingspan. She can sense anything any bird sees, and usually calls 1d100 predatory birds to attack for her. She fights as a 15th-level fighter and a 15th-level bard. Spell immunity 50%.
+
+### Haaashastaak
 
 **Haaashastaak** (Master of All Lizardkind) · *Demigod* · Neutral
 
@@ -4214,6 +4220,8 @@ AC −3 \[22\], HD 19 (197 hp), Att 1 × bite (7d10, never misses), THAC0 6 \[+1
 
 Haaashastaak looks like a giant tyrannosaurus, 60' tall. He knows anything within the senses of any lizard. If a summoner has no means to send him back, he eats the summoner and vanishes; sending him back after that takes a *wish*. He fights as a 20th-level fighter. Spell immunity 75%.
 
+### Meerclar
+
 **Meerclar** (Mistress of Catkind) · *Demigod* · Neutral
 
 AC −2 \[21\], HD 19 (152 hp), Att 2 × claw (6d12) and 1 × bite (10d10), THAC0 6 \[+13\], MV 300' (100'), SV D4 W4 P4 B4 S5, ML 12, AL Neutral, XP —
@@ -4221,6 +4229,8 @@ AC −2 \[21\], HD 19 (152 hp), Att 2 × claw (6d12) and 1 × bite (10d10), THAC
 **S** 25 **I** 22 **W** 13 **D** 25 **C** 20 **Ch** 21
 
 Meerclar usually takes the form of a giant saber-toothed tigress. When summoned, she rarely comes in person, preferring to act through a cat in or near the area, and she can see through the eyes of any cat at any time. If forced to come herself, she tries to kill the caller. She casts spells as a 14th-level druid and fights as a 15th-level fighter. Spell immunity 50%.
+
+### Nnuuurrrr'c'c
 
 **Nnuuurrrr'c'c** (Master of the Insect Swarm, the King with Wings) · *Demigod* · Neutral
 
@@ -4230,6 +4240,8 @@ AC −2 \[21\], HD 19 (300 hp), Att 2 × proboscis (4d10 + poison), THAC0 6 \[+1
 
 This giant mosquito with a 140' wingspan fills nearly every being with horror; those of less than 8th level flee in fear (no save). It hates being summoned: there is a 55% chance it does what the summoner asks and then tries to kill them. Anyone hit by its proboscis must save vs. poison at −4 or die instantly, and takes 4d10 damage from blood drain even on a success. It fights as an 18th-level fighter. Spell immunity 15%.
 
+### Nuru-ah
+
 **Nuru-ah** (Master of Cattle) · *Demigod* · Neutral
 
 AC −2 \[21\], HD 19 (200 hp), Att none, THAC0 6 \[+13\], MV 150' (50'), SV D4 W4 P4 B4 S5, ML 12, AL Neutral, XP —
@@ -4237,6 +4249,8 @@ AC −2 \[21\], HD 19 (200 hp), Att none, THAC0 6 \[+13\], MV 150' (50'), SV D4 
 **S** 25 **I** 15 **W** 25 **D** 15 **C** 25 **Ch** 9
 
 Nuru-ah looks like a giant cow, 20' at the shoulder. It is completely peaceful, and its only purpose is to cure the sick and wounded: once per summoning, it can cure or raise any creature. No creature that is wounded or has lost hit points can bring itself to attack it. Spell immunity 90%.
+
+### Roofdrak
 
 **Roofdrak** (Master of All Dogs) · *Demigod* · Neutral
 
@@ -4246,7 +4260,6 @@ AC −2 \[21\], HD 19 (150 hp), Att 1 × lead mace (9d10), THAC0 6 \[+13\], MV 1
 
 Roofdrak looks like a giant wolfhound, 13' tall, who stands upright and has paws that can grip. He can sense anything within the senses of any dog, and in battle can summon 1d100 dire wolves to fight beside him. He fights as a 15th-level ranger and a 10th-level bard. Spell immunity 10%.
 
-**In the Charted World.** Minor powers honored by Caelanthine beast-tamers and familiar-keepers.
 
 ### Magic items
 
