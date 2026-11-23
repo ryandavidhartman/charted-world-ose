@@ -1041,8 +1041,13 @@ portraits for the seven greater gods (Quetzalcoatl's and
 Mictlantecuhtli's replace spots 16 and 31, extending the old-spot rule to
 Mictlantecuhtli), 207–212 square portraits for the five lesser gods and
 the Hero Twins. Every prompt ends "respectful, with no caricature and no
-gore". Next free number: 213. **Next:** the user renders 199–212, then
-place, check, and write Part XI (Veyrecourt).
+gore". Next free number: 213. Before rendering, prompt 212 was
+corrected (2026-11-22): the Twins play the ballgame with hip yokes and
+kneepads, hitting the ball with their hips, and their blowguns lie at the
+court's edge. **Part X placed (2026-11-22):** 199–212 rendered, prepared
+and built (draft Part X pp. 166–182, no new plate gap); Quetzalcoatl and
+Mictlantecuhtli now use 200 and 203 instead of spots 16 and 31.
+**Next:** write Part XI (Veyrecourt) prompts, from 213.
 
 ## 10. Player's Guide polish (open, added 2026-10-29)
 
