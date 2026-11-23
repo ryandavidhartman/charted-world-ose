@@ -382,6 +382,8 @@ Milu was once a chief who scorned the gods and was cast down to rule the underwo
 
 **Menehune.** AC 6 \[13\], HD 1, Att 1 × club (1d4), THAC0 19 \[0\], MV 120' (40'), SV D12 W13 P14 B15 S16, ML 7, AL Neutral, XP 10. Shy little craftsfolk who build fishponds, walls, and temples in a single night, then vanish at dawn. A work left unfinished at sunrise is never completed. They work for anyone who leaves an offering of shrimp and treats them with respect.
 
+<!-- plate: 252_plate_nightmarchers.jpg -->
+
 ## The Eternal Sky (Torghul Khanate)
 
 The Torghul worship the Eternal Blue Sky, **Tengri**, and his partner, the Earth Mother **Etügen**. Beneath them are the gods of the upper and lower worlds, the 99 lesser sky spirits, and countless spirits of land, water, and ancestors. The faith is drawn from Tengrism, the traditional religion of the Mongol and Turkic steppe peoples.
@@ -1813,6 +1815,8 @@ Only silver or +1 or better weapons can harm her. Cold, lightning, and gas attac
 **Clerics.** Female drow clerics with Wisdom 18 can rise as high as 14th level. The drow sacrifice both blood and treasure to her.
 
 **Other demon princes.** The book lists several *Monster Manual* and *Fiend Folio* beings as lesser gods with rare worshippers, including Demogorgon (worshipped by ixitxachitl), Juiblex, Orcus, and Yeenoghu. The fire giants follow Surtur and the frost giants Thrym, both found in the Norse pantheon.
+
+<!-- plate: 253_plate_nonhuman_faiths.jpg -->
 
 ## The Norse Gods (Skaldmark, Vesthavn, Austrheim, Sundvik)
 
@@ -3962,6 +3966,8 @@ These twin brothers are famed for their thirst for revenge. Their father was kil
 
 **Powers.** The twins are experts with the blowgun and can hit with poisoned darts up to 600' away (short range 150', medium 300'). In melee they fight with axes, but try hard not to be drawn into close combat. They resist cold and fire, subtracting 1 from every die of cold or fire damage they take.
 
+<!-- plate: 254_plate_lost_pyramid.jpg -->
+
 ## The Lords of Law and Chaos (Veyrecourt)
 
 Veyrecourt's princes and princesses are all powerful magic-users who care more for their research than for ruling. The powers of the Melnibonéan pantheon in *Deities & Demigods*, drawn from Michael Moorcock's Elric stories, suit them well: lords of Law and Chaos locked in an endless struggle, elemental rulers, and the Master Types who rule every kind of beast, all of whom a sorcerer can summon and bargain with.
@@ -4425,6 +4431,8 @@ Vampire trees attack with their leaves, releasing them to float down and attach 
 AC 2 \[17\], HD 15, Att 2 × claw (4d6) and 1 × beak (3d6), THAC0 9 \[+10\], MV 150' (50'), SV D4 W5 P6 B5 S8, ML 12, AL Neutral, XP by the OSE table, NA 3d4
 
 Created by an ancient race of sorcerers from the stuff of Chaos, these beasts have the body of a lion and the head and talons of a vulture. When summoned from their home plane by someone with the power to command them, they fight fiercely and never check morale. If summoned improperly, they try to kill the summoner and then return home. They are immune to fear. Spell immunity 25%.
+
+<!-- plate: 255_plate_creatures_of_law_and_chaos.jpg -->
 
 ## The Gods of Callowmere (Nehwon)
 

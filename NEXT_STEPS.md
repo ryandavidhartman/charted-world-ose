@@ -1089,7 +1089,20 @@ rendered, prepared and built; `--draft` now reports no missing art.
 Checking the PDF page by page shows only four blank pages, after Parts I,
 V, X and XI (pdf pp. 19, 81, 183, 201): the build's "blank page after"
 flags for the Lords of Death and the Dragon Powers are false, since it
-ignores chapters that start inside a Part. **Next:** the four plates.
+ignores chapters that start inside a Part. Committed (f15d174). Plate
+prompts written (2026-11-22), one per blank page, each drawn from the
+Part it closes: 252_plate_nightmarchers (after I), 253_plate_nonhuman_faiths
+(after V: stone giants, centaurs, lizard men, sea peoples),
+254_plate_lost_pyramid (after X) and 255_plate_creatures_of_law_and_chaos
+(after XI: Nihrain horse, clakars, vulture lions, Kelmain, Myyrrhn vs
+giant owls). Next free number: 256. **Plates placed (2026-11-22):** 252–255
+rendered, prepared and marked at the end of each Part's last chapter;
+they fill pdf pp. 19, 81, 183 and 201, facing the next divider (244 pp.,
+unchanged). 253 left out the sea-folk figure; the rest match. **Item 9's
+art is complete.** The `--draft` report now counts chapters inside a
+Part and plates as page starts, so it flags no false blank pages. The
+new 244-page PDF shipped to `gods/` (2026-11-22), replacing the old
+layout. **Next:** NEXT_STEPS item 10 (Player's Guide polish).
 
 ## 10. Player's Guide polish (open, added 2026-10-29)
 

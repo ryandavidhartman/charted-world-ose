@@ -183,7 +183,7 @@ sections, toc = [], []
 part_lists = {}
 current, zone = None, 'front'
 chapters = re.split(r'(?=<h2[^>]*>)', body)[1:]
-chapter_ends = []    # (end id, part number)
+chapter_ends = []    # (end id, part number, title, chapter id)
 for k, chunk in enumerate(chapters):
     h2, rest = re.match(r'\s*(<h2[^>]*>.*?</h2>)(.*)', chunk, flags=re.S).groups()
     title, cid = text(h2), re.search(r'id="([^"]+)"', h2).group(1)
@@ -223,13 +223,13 @@ for k, chunk in enumerate(chapters):
         cls = 'chapter' + (' newpage' if title == 'Introduction' else '')
     end = f'end-{cid}'
     sections.append(f'<section class="{cls}">{h2}{fig}<div class="cols">{inner}</div><div id="{end}"></div></section>')
-    chapter_ends.append((end, num, title))
+    chapter_ends.append((end, num, title, cid))
     if plate:
         path = f'img/{plate.group(1)}'
         if os.path.exists(path):
-            sections.append(f'<section class="plate"><img src="{path}"></section>')
+            sections.append(f'<section class="plate" id="plate-{cid}"><img src="{path}"></section>')
         elif DRAFT:
-            sections.append(f'<section class="plate placeholder"><div>plate: {plate.group(1)}</div></section>')
+            sections.append(f'<section class="plate placeholder" id="plate-{cid}"><div>plate: {plate.group(1)}</div></section>')
 
 for name, sid, tier, title, num in beings:
     titles.setdefault(name.lower(), sid)
@@ -362,8 +362,11 @@ print(f'ok Gods_of_the_Known_World.pdf, {len(doc.pages)} pages, {len(beings)} st
 if DRAFT:
     print(f'\nmissing art: {len(missing)}')
     print('\nwhere each Part chapter ends (a blank page before the next divider wants a plate):')
-    starts = sorted((p, a) for a, p in at.items() if a.startswith('part-') or a == 'quick-reference')
-    for end, num, title in chapter_ends:
+    # anything that begins a page: a Part divider, any chapter (also one inside a Part), a plate, the Quick Reference
+    chapter_ids = {c for *_, c in chapter_ends}
+    starts = sorted((p, a) for a, p in at.items()
+                    if a.startswith(('part-', 'plate-')) or a == 'quick-reference' or a in chapter_ids)
+    for end, num, title, _ in chapter_ends:
         if not num: continue
         e = at.get(end)
         nxt = min((p for p, a in starts if p > e), default=None)
