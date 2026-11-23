@@ -1102,7 +1102,11 @@ unchanged). 253 left out the sea-folk figure; the rest match. **Item 9's
 art is complete.** The `--draft` report now counts chapters inside a
 Part and plates as page starts, so it flags no false blank pages. The
 new 244-page PDF shipped to `gods/` (2026-11-22), replacing the old
-layout. **Next:** NEXT_STEPS item 10 (Player's Guide polish).
+layout. The Callowmere divider (229) was re-rendered (2026-11-22): the
+first render's thief had both arms on one side; the prompt now fixes the
+pose (skull raised in the near hand, far hand on the tiles) and the PDF
+was rebuilt and reshipped. **Next:** NEXT_STEPS item 10 (Player's Guide
+polish).
 
 ## 10. Player's Guide polish (open, added 2026-10-29)
 
