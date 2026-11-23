@@ -1076,8 +1076,20 @@ small pale messenger at his elbow. **Part XII placed (2026-11-22):**
 229–242 rendered, prepared and built (draft Part XII pp. 201–215, no new
 plate gap). Still missing (9): Part XIII's divider, the Lords of Death
 and Dragon Powers openers, and portraits for Hastur, Ithaqua, Cthuga,
-Shub-Niggurath, Yog-Sothoth and Azathoth. **Next:** write Part XIII
-(Powers Beyond the Lands) prompts, from 243.
+Shub-Niggurath, Yog-Sothoth and Azathoth. Committed (a9016e1). Part XIII (Powers Beyond the Lands) prompts
+written (2026-11-22): 243_divider_beyond (a traveler at the world's edge
+above the road to the twilight land, the two Dragon Powers circling, the
+bound Unmade beyond the stars), 244_opener_lords_of_death (the council of
+eight Lords in session, each drawn from its own entry, the Collector
+behind them), 245_opener_dragon_powers (Bahamut and Tiamat over a burned
+Ysari dragon ship), 246–251 portraits in book order: Hastur, Cthuga,
+Yog-Sothoth and Azathoth landscape; Ithaqua and Shub-Niggurath square.
+Next free number: 252. **Part XIII placed (2026-11-22):** 243–251
+rendered, prepared and built; `--draft` now reports no missing art.
+Checking the PDF page by page shows only four blank pages, after Parts I,
+V, X and XI (pdf pp. 19, 81, 183, 201): the build's "blank page after"
+flags for the Lords of Death and the Dragon Powers are false, since it
+ignores chapters that start inside a Part. **Next:** the four plates.
 
 ## 10. Player's Guide polish (open, added 2026-10-29)
 
