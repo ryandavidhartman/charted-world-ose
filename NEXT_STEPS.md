@@ -1062,8 +1062,22 @@ own `###` heading (the shared "In the Charted World" line moved into the
 section's intro), so the book has 204 statted beings, not 198. Part XI
 now ends on a blank page: a new plate gap, six in all (after I, V, X, XI,
 Lords of Death, Dragon Powers). The user kept Xiombarg's revealing
-portrait as rendered. **Next:** write Part XII (Callowmere) prompts,
-from 229.
+portrait as rendered, and her text now says "a slim young woman".
+Committed (f59c805). Part XII (Callowmere) prompts written (2026-11-22):
+229_divider_callowmere (Godsland's floating temple-islands over the
+night city, a thief on a rooftop looking up; distinct from the
+street-of-temples opener), 230–231 landscape portraits for Death and
+Kos, 232–242 square portraits for the six lesser gods and the five
+demigods. The Eyeless Witch keeps spot 20. Next free number: 243.
+Before rendering, prompt 230 was revised (2026-11-22): checked against
+D&DG (7' tall, cadaverous) and the messenger of Leiber's "The Bleak
+Shore", Death is bald with a domed white forehead, in black robes, his
+small pale messenger at his elbow. **Part XII placed (2026-11-22):**
+229–242 rendered, prepared and built (draft Part XII pp. 201–215, no new
+plate gap). Still missing (9): Part XIII's divider, the Lords of Death
+and Dragon Powers openers, and portraits for Hastur, Ithaqua, Cthuga,
+Shub-Niggurath, Yog-Sothoth and Azathoth. **Next:** write Part XIII
+(Powers Beyond the Lands) prompts, from 243.
 
 ## 10. Player's Guide polish (open, added 2026-10-29)
 
