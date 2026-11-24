@@ -918,7 +918,7 @@ Ra is the king of the gods and the sun itself. By day he sails across the sky in
 
 **Osiris** (Lord of the Dead and the Harvest) · *Lesser god* · Lawful
 
-AC −2 \[21\], HD 24 (300 hp), Att 2 × sceptre (3d10 +12), THAC0 4 \[+15\], MV 240' (80') / fly 480' (160'), SV D3 W3 P3 B3 S3, ML 12, AL Lawful, XP —
+AC −2 \[21\], HD 24 (300 hp), Att 2 × scepter (3d10 +12), THAC0 4 \[+15\], MV 240' (80') / fly 480' (160'), SV D3 W3 P3 B3 S3, ML 12, AL Lawful, XP —
 
 **S** 24 **I** 25 **W** 25 **D** 19 **C** 25 **Ch** 24
 
@@ -926,7 +926,7 @@ AC −2 \[21\], HD 24 (300 hp), Att 2 × sceptre (3d10 +12), THAC0 4 \[+15\], MV
 
 Osiris is the lord and protector of the dead and the god of the grain that dies and grows again. He was murdered by his brother Set and brought back by Isis's magic, and since then he has ruled the land beneath the world, where the dead are judged. He appears as a muscular man with green skin, wearing the white crown and carrying the crook and the flail. He is second only to Ra and rules in Ra's absence. Osiris sits among the gods of the dead of many peoples; the souls of the dead who honored the gods of Amaret come to his hall to be judged.
 
-**Powers.** Anyone who touches Osiris's body in battle must save vs. death or die. Plants and anything made from plants have no effect on him, and he can make any plant shrink or grow at will. He can change shape at will and can use any weapon, even one magically bound to its owner. He can raise the dead, no matter how long they have been dead. His crown shows him all invisible things and illusions for what they are, and cancels any spell of 4th level or lower cast at him (no save). His sceptre works as a *rod of cancellation* with unlimited charges and strikes for 3d10 +12. As a shrunken lesser god, he can be harmed only by +2 or better weapons.
+**Powers.** Anyone who touches Osiris's body in battle must save vs. death or die. Plants and anything made from plants have no effect on him, and he can make any plant shrink or grow at will. He can change shape at will and can use any weapon, even one magically bound to its owner. He can raise the dead, no matter how long they have been dead. His crown shows him all invisible things and illusions for what they are, and cancels any spell of 4th level or lower cast at him (no save). His scepter works as a *rod of cancellation* with unlimited charges and strikes for 3d10 +12. As a shrunken lesser god, he can be harmed only by +2 or better weapons.
 
 **Clerics.** Must be Lawful. Favored weapon: flail. Osiris watches his clerics closely: when one does a great deed for the faith, there is a 5% chance he grants them a *wish*.
 
@@ -988,7 +988,7 @@ When a Lawful mortal seeks righteous revenge, there is a 5% chance Horus helps b
 
 **Thoth** (Lord of Knowledge) · *Lesser god* · Neutral
 
-AC −4 \[23\], HD 24 (290 hp), Att 1 × sceptre (death at a touch), THAC0 4 \[+15\], MV 120' (40') / fly 240' (80'), SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
+AC −4 \[23\], HD 24 (290 hp), Att 1 × scepter (death at a touch), THAC0 4 \[+15\], MV 120' (40') / fly 240' (80'), SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
 
 **S** 20 **I** 25 **W** 25 **D** 20 **C** 24 **Ch** 18
 
@@ -996,7 +996,7 @@ AC −4 \[23\], HD 24 (290 hp), Att 1 × sceptre (death at a touch), THAC0 4 \[+
 
 Thoth was the teacher of the gods and knows everything that can be known, magic above all. He appears as a man with the head of an ibis, carrying a scribe's palette. He is Amaret's chief patron, and his temple libraries hold the kingdom's memory, including some of what the rest of the world forgot. Scholars from every land would give a great deal to read them.
 
-**Powers.** Thoth knows at once whenever new knowledge appears in the world: a new spell, a new device, a new discovery. His spells always deal the maximum possible damage (saves still apply). Once per round he can negate any magical or physical force he has met before, within 300'; since he has been attacked by a *fireball* in the past, fireballs simply fail near him. His sceptre delivers a *death spell* at a touch. He owns three books that hold all clerical, magical, and divine knowledge. They have been stolen several times, and the thieves always regretted it. As a shrunken lesser god, he can be harmed only by +2 or better weapons.
+**Powers.** Thoth knows at once whenever new knowledge appears in the world: a new spell, a new device, a new discovery. His spells always deal the maximum possible damage (saves still apply). Once per round he can negate any magical or physical force he has met before, within 300'; since he has been attacked by a *fireball* in the past, fireballs simply fail near him. His scepter delivers a *death spell* at a touch. He owns three books that hold all clerical, magical, and divine knowledge. They have been stolen several times, and the thieves always regretted it. As a shrunken lesser god, he can be harmed only by +2 or better weapons.
 
 **Clerics.** Any alignment. Favored weapon: staff. Every temple of Thoth keeps a library, and every one of his clerics must copy one book a year for it.
 
@@ -1014,13 +1014,13 @@ Thoth was the teacher of the gods and knows everything that can be known, magic 
 
 **Relationships.** Ptah's fellow in wisdom. He records the judgments in Osiris's realm.
 
-**Hooks.** A Veyrean wizard hires the adventurers to steal one scroll from an Amareti temple library. A scribe of Thoth has copied a text he was ordered to destroy. An Amareti library's catalogue lists a book that no longer exists anywhere.
+**Hooks.** A Veyrean wizard hires the adventurers to steal one scroll from an Amareti temple library. A scribe of Thoth has copied a text he was ordered to destroy. An Amareti library's catalog lists a book that no longer exists anywhere.
 
 ### Ptah
 
 **Ptah** (Opener of the Ways) · *Lesser god* · Lawful
 
-AC −4 \[23\], HD 24 (290 hp), Att 2 × Sceptre of the Gods (1d100 +9), THAC0 4 \[+15\], MV infinite, SV D3 W3 P3 B3 S3, ML 12, AL Lawful, XP —
+AC −4 \[23\], HD 24 (290 hp), Att 2 × Scepter of the Gods (1d100 +9), THAC0 4 \[+15\], MV infinite, SV D3 W3 P3 B3 S3, ML 12, AL Lawful, XP —
 
 **S** 21 **I** 25 **W** 25 **D** 18 **C** 23 **Ch** 20
 
@@ -1028,7 +1028,7 @@ AC −4 \[23\], HD 24 (290 hp), Att 2 × Sceptre of the Gods (1d100 +9), THAC0 4
 
 Amareti legend says Ptah shaped the world and made the other gods, though he is not really one of them and goes his own way. He appears as a small, bald man whose eyes reflect the stars, and he exudes a feeling of great power. He loves new ideas and well-made things. In Amaret he is honored by name. In the Saltmere Compact, the Maldredists receive his spells without knowing his name, because their prophet Maldred was his agent and the name was lost.
 
-**Powers.** Ptah's gaze can force one being per round out of this world, to any plane he chooses (save vs. spells at −6). He can teleport anywhere without error, and nothing limits how fast he can travel. He never wears armor and fights with the **Sceptre of the Gods**, which tells him his enemy's weaknesses, cancels one spell or magic item used against it each round, and strikes for 1d100 +9. As a shrunken lesser god, he can be harmed only by +2 or better weapons.
+**Powers.** Ptah's gaze can force one being per round out of this world, to any plane he chooses (save vs. spells at −6). He can teleport anywhere without error, and nothing limits how fast he can travel. He never wears armor and fights with the **Scepter of the Gods**, which tells him his enemy's weaknesses, cancels one spell or magic item used against it each round, and strikes for 1d100 +9. As a shrunken lesser god, he can be harmed only by +2 or better weapons.
 
 When a mortal creates a very useful device, there is a 5% chance Ptah rewards them with a **thet**, an amulet with 2d6 charges that either projects an *anti-magic shell* that does not stop its wearer's own spells, or makes the wearer ethereal once a week. The chance rises to 10% for his worshippers and 15% for his clerics.
 
@@ -1392,7 +1392,7 @@ Corellon is the ideal of the elves: a master of every art and craft, of music an
 
 **Powers.** Corellon's arrows never miss. The god's +5 sword, forged from a fallen star, always knows which opponent is most dangerous; any other creature that picks it up takes 10d10 damage. Corellon can be harmed only by +3 or better weapons.
 
-**Clerics.** Corellon's elven clerics rise no higher than 7th level and wear a blue crescent-moon talisman. The elves build no temples to Corellon. They worship in natural amphitheatres and forest glades.
+**Clerics.** Corellon's elven clerics rise no higher than 7th level and wear a blue crescent-moon talisman. The elves build no temples to Corellon. They worship in natural amphitheaters and forest glades.
 
 **Other elven gods.** The book names **Rillifane Rallathil** (below), **Labelas Enoreth**, god of long life, and **Hanali Celanil**, goddess of romantic love.
 
@@ -1532,7 +1532,7 @@ AC 2 \[17\], HD 30 (350 hp), Att 3 attacks every 2 rounds × weapon, THAC0 2 \[+
 
 Yondalla has two aspects. As the **Provider**, she makes barren things fertile, and she can make plants and animals grow as fast as she pleases. As the **Protector**, she wards off evil and gives halflings the strength to defend their homes, using her illusions to shield her people. Halflings keep one day a week as **safeday**, a day of rest and play in her honor. In the Five Hollows, the sheriffs' four great feasts each year are also holy days of Yondalla.
 
-**Powers.** Once per round, with a wave of her hand, Yondalla can wither a creature as if struck by three charges from a staff of withering: 1d4+1 damage, 10 years of ageing, and one limb shriveled and useless. There is no saving throw. She can be harmed only by +3 or better weapons.
+**Powers.** Once per round, with a wave of her hand, Yondalla can wither a creature as if struck by three charges from a staff of withering: 1d4+1 damage, 10 years of aging, and one limb shriveled and useless. There is no saving throw. She can be harmed only by +3 or better weapons.
 
 **Clerics.** Halfling clerics of Yondalla rise no higher than 5th level.
 
@@ -1884,7 +1884,7 @@ AC −4 \[23\], HD 30 (366 hp), Att by shape, THAC0 2 \[+17\], MV 150' (50'), SV
 
 Frigga controls all forms of weather and can see any place that a breeze blows through. As Odin's wife she is the patron of the household and of those seeking a match, and she spins flax into gold to make Odin's clothes. Her handmaidens are the Valkyries and a court of lesser goddesses including Fulla, Vara, Lofn, Vor, Gna, Eira, Hlin, Syn, Vjofn, and Snotra.
 
-**Powers.** In battle, Frigga changes shape to fight with each creature's powers, beginning with dragons and ending with birds. Her necklace of black opals charms anyone she chooses within her sight (save vs. spells); the charmed can do nothing but flatter her. Once a month there is a 1% chance she personally saves a worshipper who calls her name in mortal danger. She can be harmed only by +3 or better weapons, and has whatever other defences her current shape gives.
+**Powers.** In battle, Frigga changes shape to fight with each creature's powers, beginning with dragons and ending with birds. Her necklace of black opals charms anyone she chooses within her sight (save vs. spells); the charmed can do nothing but flatter her. Once a month there is a 1% chance she personally saves a worshipper who calls her name in mortal danger. She can be harmed only by +3 or better weapons, and has whatever other defenses her current shape gives.
 
 **Clerics.** Must be Lawful. Favored weapon: staff. In Skaldmark, every farmstead keeps a shrine to her by the hearth.
 
@@ -1916,7 +1916,7 @@ Thor is a huge red-bearded warrior in black and yellow, who rides the sky in a c
 
 **Associations.** Goats, iron, lightning and the hearth of a farmhouse.
 
-**In the Charted World.** The common folk's favorite god across the Reaches, and above all in Sundvik, whose farmsteads live in fear of the giant clans. A hammer amulet hangs at nearly every Sundvik throat, and every one of them is a prayer against giants. Austrheim's raiders carry them too.
+**In the Charted World.** The common folk's favorite god across the Fjordlands, and above all in Sundvik, whose farmsteads live in fear of the giant clans. A hammer amulet hangs at nearly every Sundvik throat, and every one of them is a prayer against giants. Austrheim's raiders carry them too.
 
 **Worship and cults.** Farmers, smiths and warriors honor him at seasonal feasts. A bride has a hammer laid in her lap to bless the marriage, and a new house is not lived in until someone strikes its doorpost with one.
 
@@ -4180,7 +4180,7 @@ All thirteen are lesser gods with these shared traits: THAC0 4 \[+15\], saves D3
 
 **Maluk** (Lord of Hunger) · AC −2 \[21\], HD 23 (200 hp), Att 1 × bite (5d10), MV 120' (40'). **Casts as:** cleric 16 (reversed spells only). Maluk is an enormous, bloated shape whose mouth never closes. He feeds on appetite itself: for food, wealth, or power. **Pact:** the prince never needs food or drink, and gains +2 Constitution while the pact holds. **Price:** each year, one cherished memory of someone they love, taken forever.
 
-**Stortor the Old** (Lord of Rot and Ages) · AC −2 \[21\], HD 24 (210 hp), Att 1 × touch (4d8 + ages victim 1d10 years), MV 60' (20'). **Casts as:** magic-user 20, druid 14 (reversed spells only). Stortor is older than most of the lords of Chaos and looks like a crumbling, mossy giant. He rules decay and the passing of years. **Pact:** the prince stops ageing. **Price:** something in the prince's domain withers each year: a harvest, a forest, or a family line.
+**Stortor the Old** (Lord of Rot and Ages) · AC −2 \[21\], HD 24 (210 hp), Att 1 × touch (4d8 + ages victim 1d10 years), MV 60' (20'). **Casts as:** magic-user 20, druid 14 (reversed spells only). Stortor is older than most of the lords of Chaos and looks like a crumbling, mossy giant. He rules decay and the passing of years. **Pact:** the prince stops aging. **Price:** something in the prince's domain withers each year: a harvest, a forest, or a family line.
 
 **Baloan** (Lord of Masks) · AC −4 \[23\], HD 20 (160 hp), Att 2 × dagger (2d8 + poison), MV 150' (50'). **Casts as:** illusionist 20. Baloan has no true face and wears a different mask every time he is seen. He rules disguise, deceit, and false identities. **Pact:** the prince can change their appearance at will, as *polymorph self* limited to humanoid forms. **Price:** the prince's true face fades; they cannot see their own reflection, and those who knew them begin to forget what they looked like.
 
@@ -4510,7 +4510,7 @@ AC −2 \[21\], HD 24 (311 hp), Att 2 × saber (3d10 +12) and 2 × dirk (1d10 +1
 
 **Casts as:** cleric 15, magic-user 12, illusionist 12; fights as fighter 20; assassin 10. **Spheres:** war, the East, warriors. **Symbol:** a flame with a sword in its midst. **Worshippers:** Neutral folk and eastern warriors. **Spell immunity:** 25%.
 
-The Red God is a massive dark-skinned man in red studded leather, carrying a bronze shield. He always wears a moustache and a pointed helm, and his boots and belt shine as brightly as if lit by *continual light*. He is very protective of his more important worshippers; when they are in foreign lands, he sometimes helps them in situations he would ignore in the East, by sending an 8th-level magic-user to their aid. Caravans from the eastern route bring his worship to Callowmere.
+The Red God is a massive dark-skinned man in red studded leather, carrying a bronze shield. He always wears a mustache and a pointed helm, and his boots and belt shine as brightly as if lit by *continual light*. He is very protective of his more important worshippers; when they are in foreign lands, he sometimes helps them in situations he would ignore in the East, by sending an 8th-level magic-user to their aid. Caravans from the eastern route bring his worship to Callowmere.
 
 **Powers.** The Red God wears a +4 *ring of protection*, a helm of telepathy and teleportation, and a *displacer cloak*. He fights with a +3 saber in his right hand and a +4 dirk in his left. The saber raises an *anti-magic shell* around him that does not limit his own spells.
 

@@ -1159,13 +1159,36 @@ epigraph under the opener, above any spot). Layout unchanged, 37 pp.
 **Item 10 is done.** Next: item 11, the deep proofread (note from the
 index: "Aurelion, Empire of" has an odd break after "crowned").
 
-## 11. Deep proofread of all three GAZ00 books (open, added 2026-10-29)
+## 11. Deep proofread of all three GAZ00 books (begun 2026-11-23; added 2026-10-29)
 
 Last, because items 8–10 change much of the text. Line by line through
 the DM's Book, *Gods of the Known World* and the Player's Guide: typos,
 grammar, awkward or unclear sentences, consistent style (American spelling,
 capitalization, italics, number formats), and layout faults in the built
 PDFs (bad breaks, widows, overflowing tables, misplaced art).
+
+Begun 2026-11-23. **Rules agreed:** typos, grammar, punctuation and
+consistency are fixed directly; any rewording of an awkward or unclear
+sentence is collected per book for the user's yes/no. Order: Player's
+Guide, DM's Book, Gods book, each read in order and committed when done,
+then its PDF checked page by page. **Scripted sweep (all three books):**
+six British spellings fixed (afterward, catalog, amphitheaters, aging ×2,
+defenses, mustache) and sceptre → scepter ×6 (including the Gods book's
+*Scepter of the Gods*). Kept by decision: "worshipper" (consistent
+throughout), "axe", the names Greyholm, Greyspines and the Grey Lantern
+(spelled so in name-mapping.md), and Hesper's "gaol" (her voice).
+
+**Player's Guide proofread done 2026-11-23.** Fixed: "the Reaches" →
+the Fjordlands (a missed rename; also once in the Gods book),
+Hollowfolk spelled one way, a **For clerics** label bolded, "The
+Saltmere Compact opened its ports … it has", Tavoruk Plateau
+capitalized, "(p. 52)", and the History epigraph's curly quotes.
+Approved rewrites: the fighters' "which one, and who there", the
+shamans' "secret tongue of their own people's shamans", and "the
+character's hit die". Layout: `###` headings were justified, stretching
+two-line headings; now left-aligned (`style.css`). Every page checked;
+37 pp. **Next:** the DM's Book.
+
 
 ## 12. March of Valdren (Karameikos) regional books (drafted pre-rename — not started)
 

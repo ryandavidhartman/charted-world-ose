@@ -94,7 +94,7 @@ a.xref::after { content: " (p.\a0" target-counter(attr(href), page) ")"; font-st
 ul.toc ul { list-style: none; padding: 0 0 0 14pt; margin: 4pt 0 0; font-size: 10pt; }
 ul.toc ul li { margin: 0 0 3pt; }
 caption { caption-side: top; text-align: left; font-weight: normal; padding: 0 0 3pt; }
-h3, h4 { break-after: avoid; }
+h3, h4 { break-after: avoid; text-align: left; hyphens: manual; }   /* no stretched or hyphenated headings in the justified columns */
 table { break-inside: auto; }
 tr { break-inside: avoid; }
 

@@ -158,7 +158,7 @@ Each entry tells you how your people see themselves, which classes are common am
 - **Why adventure?** To find a lost dwarf-hold, or a lost dwarf. To make your fortune and found your own line. To repay a debt your clan owes.
 - **From home:** a well-made tool of your clan's trade: a hammer, a pick or a set of chisels.
 
-**The Five Hollows: the halflings.** You are Hollowfolk, as halflings call themselves, from the land your people won back from orcs and dwarves in three Risings. You love food, comfort, family and a good joke, and you will fight like a cornered badger for any of them. Hollow folk are friendly, curious, and far tougher than they look.
+**The Five Hollows: the halflings.** You are Hollowfolk, as halflings call themselves, from the land your people won back from orcs and dwarves in three Risings. You love food, comfort, family and a good joke, and you will fight like a cornered badger for any of them. Hollowfolk are friendly, curious, and far tougher than they look.
 
 - **Common class:** halfling. Under the Advanced rules, halflings may also be other classes; thieves and fighters are common.
 - **Others assume** that you are harmless, which you are free to use.
@@ -194,7 +194,7 @@ Your homeland's native tongue and its chief faith. Names and oaths for each peop
 
 **Clerics** serve one god or faith, whose temple trained them. They are welcome almost everywhere, though a cleric of a foreign god may be watched. In **Veyrecourt**, any cleric is put to death if discovered. In Torghul and the Tavoruk clans, priests are shamans, who speak to spirits as well as gods; they use the Shaman class, a variant of the druid (see [Appendix: The Shaman](#appendix-the-shaman)). In Qasirah, the Path of the Lamp's lampkeepers have the powers of clerics, though they teach that the gods are powers, not masters.
 
-**Fighters** are found everywhere: Aurelian legionaries, Northern huscarls, Torghul horse archers, Callowmerian caravan guards, Corallis marines, Qasiri desert riders, Veyrean princes' household troops and mercenaries of every land. A fighter who has served in an army can say which, and who still remembers them.
+**Fighters** are found everywhere: Aurelian legionaries, Northern huscarls, Torghul horse archers, Callowmerian caravan guards, Corallis marines, Qasiri desert riders, Veyrean princes' household troops and mercenaries of every land. A fighter who served in an army can say which one, and who there still remembers them.
 
 **Magic-users** learn from a master, in a guild, or at a great school. Veyrecourt's Arcanum of Veyre and the tutors of Caelanthe are the most famous. Aurelion, Callowmere and Glasshaven have wizards' guilds, and Amaret has its temple scholars. Magic-users are rulers in Veyrecourt and Caelanthe. In Qasirah they are distrusted, and in Torghul and among the Tavoruk clans they are feared.
 
@@ -294,7 +294,7 @@ A few sages go further. They argue that beneath all the myths there was a single
 
 ### The gods of each land
 
-Every people honors its own gods, and a cleric serves one faith. Alignments are given as Lawful (L), Neutral (N) or Chaotic (C); a cleric's alignment must not oppose their god's: Lawful and Chaotic oppose each other, and Neutral opposes neither. Some gods take only druids, or only clerics of their own alignment; the For clerics lines below say so where it matters. Your DM has the full story of every god in *Gods of the Charted World*, a book for the referee alone; what your character knows is what the summaries below give, and what your temple has taught you. Each land's regional Player's Guide tells more of its own gods.
+Every people honors its own gods, and a cleric serves one faith. Alignments are given as Lawful (L), Neutral (N) or Chaotic (C); a cleric's alignment must not oppose their god's: Lawful and Chaotic oppose each other, and Neutral opposes neither. Some gods take only druids, or only clerics of their own alignment; the **For clerics** lines below say so where it matters. Your DM has the full story of every god in *Gods of the Charted World*, a book for the referee alone; what your character knows is what the summaries below give, and what your temple has taught you. Each land's regional Player's Guide tells more of its own gods.
 
 The lands are listed in the same order as the homelands. Under each, **For clerics** tells you what that faith asks of its priests.
 
@@ -424,7 +424,7 @@ The Tolmani and the free peoples of the southern jungles honor **Quetzalcoatl, t
 ## Coins and tongues
 
 <div class="epigraph" markdown="1">
-Every land swears its coin is honest. Weigh it anyway, and learn the word for “too much” before the word for “thank you.”
+Every land swears its coin is honest. Weigh it anyway, and learn the word for "too much" before the word for "thank you."
 
 Hesper Cadwell
 {: .attr }
@@ -436,7 +436,7 @@ Hesper Cadwell
 
 **Tongues.** **Aurelian** is the common tongue of trade and travel across the Charted World; nearly every merchant, sailor and official speaks it, and it is the "Common" of the rules. Each people also keeps its own tongue:
 
-- **Human tongues:** Aurelian; Caelanthine; the Tuath's Celtic tongue, which the Aurelians call Tuathian; the Northern tongue of the Reaches; Torghul; Qasiri; the Wailani tongue of Corallis; Amareti; the tongues of Veyrecourt's principalities, such as Averoignian and Morathine; the tongues of the Tavoruk clans; and the speech of distant lands.
+- **Human tongues:** Aurelian; Caelanthine; the Tuath's Celtic tongue, which the Aurelians call Tuathian; the Northern tongue of the Fjordlands; Torghul; Qasiri; the Wailani tongue of Corallis; Amareti; the tongues of Veyrecourt's principalities, such as Averoignian and Morathine; the tongues of the Tavoruk clans; and the speech of distant lands.
 - **Demihuman tongues:** Elvish, Dwarvish, Gnomish and the halflings' own tongue, each with regional dialects.
 - **Humanoid tongues:** the languages of the orcs, goblins, gnolls, ogres and other tribes of the Shattered Reach and the wild places.
 - **Alignment languages:** Lawful, Neutral and Chaotic, as in the rules.
@@ -519,7 +519,7 @@ Seasons begin on the first of Thawmoon (spring), Brightmoon (summer), Harvestmoo
 ## The history of the Charted World
 
 <div class="epigraph" markdown="1">
-Every people sold me its history, and every people’s was the oldest. I bought them all, and weighed them against each other.
+Every people sold me its history, and every people's was the oldest. I bought them all, and weighed them against each other.
 
 Hesper Cadwell
 {: .attr }
@@ -789,8 +789,8 @@ Roll once. This is something your character has heard and believes. Some of thes
 | 12 | Every hundred years, a fire falls from the sky somewhere in the world. |
 | 13 | The things the gods chained beneath the world are said to whisper to those who listen. |
 | 14 | Rashid the Lampbearer is not dead; he walks the desert still. |
-| 15 | The Saltmere Compact open their ports only because they have found something they want to sell. |
-| 16 | The Tavoruk plateau is hollow, and the clans live inside it. |
+| 15 | The Saltmere Compact opened its ports only because it has found something it wants to sell. |
+| 16 | The Tavoruk Plateau is hollow, and the clans live inside it. |
 | 17 | Sailors who go far enough west find a sea that has no bottom. |
 | 18 | The Emperor of Aurelion began as a gladiator, and still fights in the arena under a mask. |
 | 19 | There is a lost Caelanthine tower in the Shattered Reach, full of magic no one has claimed. |
@@ -808,7 +808,7 @@ Here is one character made with this book, step by step.
 
 **2. Homeland.** The player wants a character with deep roots in the land, and chooses **Valdren: the Tuath**, from the hills, where the clans still sing of Dún Laoch, the Hound's lost city. They find Valdren on the map, on the south coast.
 
-**3. Class.** With a good Wisdom, a cleric. Following the rules, the player trades 2 points of Strength for 1 of Wisdom (Strength 9, Wisdom 16), and rolls a 5 on her hit die; with Constitution 13 (+1) she has 6 hit points.
+**3. Class.** With a good Wisdom, a cleric. Following the rules, the player trades 2 points of Strength for 1 of Wisdom (Strength 9, Wisdom 16), and rolls a 5 for the character's hit die; with Constitution 13 (+1) she has 6 hit points.
 
 **4. Alignment and faith.** The Tuath's faith is the Old Faith, whose priests are mostly druids; but **Diancecht** (L), god of healing, takes clerics, and his clerics must be Lawful. The player chooses him and makes the character Lawful. In the hills, Diancecht's healers tend the sick, and she was raised to be one.
 
@@ -854,7 +854,7 @@ Copy this onto your character sheet, or photocopy it. The second column tells yo
 
 ## Appendix: The Shaman
 
-On the Torghul steppe and among the Clans of Tavoruk, the priests are shamans. A shaman serves a god, and speaks to the spirits of the sky, the land, the animals and the ancestors. The Shaman class is a variant of the druid in the *Old-School Essentials Player's Book* (p52). Use the druid's level progression table, with the changes below.
+On the Torghul steppe and among the Clans of Tavoruk, the priests are shamans. A shaman serves a god, and speaks to the spirits of the sky, the land, the animals and the ancestors. The Shaman class is a variant of the druid in the *Old-School Essentials Player's Book* (p. 52). Use the druid's level progression table, with the changes below.
 
 **Ability minimums:** none. **Prime requisite:** Wisdom. **Hit die type:** 1d6 (1d8 with the Advanced option), as the druid. **Combat aptitude:** semi-martial. **Maximum level:** 14. **Armor:** leather, wooden shields. **Weapons:** club, dagger, sling, spear and staff, as the druid, and your god's favored weapon. **Languages:** as for any character of your homeland. **Alignment:** any your god allows.
 
@@ -870,7 +870,7 @@ On the Torghul steppe and among the Clans of Tavoruk, the priests are shamans. A
 
 **Spirit journey.** At 7th level, at most once a month, a shaman can enter a trance for 1 turn and travel in spirit to the upper or lower world of their faith, to bargain for the soul of someone sick or newly dead. Your DM may run it as a short adventure. A successful bargain works as *cure disease* or *raise dead*; no shaman spell restores the dead. The spirits always ask a price.
 
-**The druid's other abilities.** A shaman keeps all of them, including shape change at 7th level (into the animals of their homeland), with three changes. *Pass without trace* and path-finding work in the shaman's home country: the steppe, or the clans' plateau. A shaman speaks their people's shamans' secret tongue, not the druids', and learns the tongues of their homeland's spirits and creatures. Shamans have no limit on numbers at 12th level and above.
+**The druid's other abilities.** A shaman keeps all of them, including shape change at 7th level (into the animals of their homeland), with three changes. *Pass without trace* and path-finding work in the shaman's home country: the steppe, or the clans' plateau. A shaman speaks the secret tongue of their own people's shamans, not the druids' tongue, and learns the tongues of their homeland's spirits and creatures. Shamans have no limit on numbers at 12th level and above.
 
 ### The Torghul shaman
 

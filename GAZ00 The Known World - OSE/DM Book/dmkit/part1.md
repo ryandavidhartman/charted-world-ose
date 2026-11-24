@@ -581,7 +581,7 @@ So either the Hound has returned in an Aurelian duke, which I doubt, having met 
 
 ### A thousand faces
 
-There is one more story, and I set it down only as a rumor. In more ports than I like, I have heard of a teacher, or a preacher, or a counselor to a prince, who is kind, and wise, and patient, and whose pupils grow harder and crueler under his teaching until they will do anything. The face is never the same twice. The stories never say where he goes afterwards.
+There is one more story, and I set it down only as a rumor. In more ports than I like, I have heard of a teacher, or a preacher, or a counselor to a prince, who is kind, and wise, and patient, and whose pupils grow harder and crueler under his teaching until they will do anything. The face is never the same twice. The stories never say where he goes afterward.
 
 I do not know what to make of it. But I have noticed that the sailors' tales of the one of many faces, the Messenger, the one that slipped away from the war, begin to sound very like it.
 
