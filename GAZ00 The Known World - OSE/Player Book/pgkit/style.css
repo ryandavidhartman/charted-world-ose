@@ -120,3 +120,11 @@ section.chapter table.wide td:first-child:not(:only-child) { }
 ul.toc li { margin: 0 0 4pt; }
 ul.toc ul { font-size: 9pt; margin: 2pt 0 0; columns: 2; column-gap: 18pt; }
 ul.toc ul li { margin: 0 0 1.5pt; }
+
+/* the index (forked from the DM's Book's) */
+section.index .ix-intro { font-style: italic; font-size: 9pt; margin: 0 0 8pt; }
+.ix-cols { columns: 3; column-gap: 14pt; column-rule: 0.4pt solid var(--rule); }
+h3.ix-letter { font-family: "Uncial", "EBG"; color: var(--red); font-size: 12pt; margin: 6pt 0 2pt; break-after: avoid; border-bottom: none; }
+p.ix-entry { font-size: 7.6pt; line-height: 1.22; text-align: left; margin: 0 0 3pt; padding-left: 0.8em; text-indent: -0.8em; hyphens: auto; break-inside: avoid; }
+p.ix-entry .ix-term { font-weight: bold; color: var(--ink); }
+p.ix-entry .ix-pages { white-space: normal; color: #4a3d30; }

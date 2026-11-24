@@ -11,6 +11,9 @@ conventions; this file covers what's specific to this book.
 - `pg.md`: **the source text of the book.** Edit this, then rebuild. (It was
   exported from a Claude Doc — see `README.txt` — which is now only an archive.)
 - `build.py`, `style.css`: turn `pg.md` into `The_Known_World_Players_Guide.pdf`.
+- `index.md`: the index, one line per entry (term | names to look for | gloss |
+  home heading). Glosses use only what this book tells players. The build
+  finds the pages; see the file's header for the format.
 - `prepare_images.py`: processes a raw render from `../images/` into a
   build-ready file in `img/` (series-wide rule, see the top-level `CLAUDE.md`).
 - `cover.jpg`, `img/`: the cover, the map, and the 18 prepared images
@@ -51,6 +54,12 @@ How the build works (more involved than the other two books' builds):
   `OPENERS` dict. Spot illustrations go right after a chapter's `##` heading
   (`SPOTS_H2`) or before the `###` heading whose text matches (`SPOTS_H3`).
   A new image needs an entry in one of these.
+- **The index** is built as in the DM's Book: every text block gets an id,
+  the book is laid out once to read off which page each mention starts on,
+  then laid out again with the index filled in at the back (so no earlier
+  page moves). An entry's home is any `##` or `###` heading's text; the page
+  it starts on prints in bold. The build stops if a home names no heading,
+  and prints any entry that matched no page. Takes about 40 seconds.
 - `img/map.jpg` (`planning/experimental/New World Stylized 4x.jpg`, resized to 3000px wide)
   is inserted as a full-bleed page right after "Welcome to the
   Charted World", and is the target of the in-book "the map" cross-reference.

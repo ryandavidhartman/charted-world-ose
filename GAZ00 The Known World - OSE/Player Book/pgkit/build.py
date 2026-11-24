@@ -2,7 +2,7 @@
 Usage: export the Player's Guide doc tab as markdown to pg.md, then: python3 build.py
 Needs: pip install weasyprint markdown
 """
-import re, os, markdown
+import re, os, unicodedata, markdown
 from weasyprint import HTML
 
 md = open('pg.md', encoding='utf-8').read()
@@ -100,8 +100,93 @@ for i in range(1, len(chunks), 2):
     if title == 'Welcome to the Charted World' and os.path.exists('img/map.jpg'):
         chapters.append(MAP)
 
+# ---- the index (index.md): a glossed index of what a traveler knows, with pages ----
+def read_index(path='index.md'):
+    entries = []
+    for line in open(path, encoding='utf-8'):
+        line = line.strip()
+        if not line or line.startswith('#'):
+            continue
+        f = [x.strip() for x in line.split('|')] + ['']
+        term, names, gloss, home = f[0], f[1], f[2], f[3]
+        if names == '-' or (not names and gloss.startswith('See ')):
+            names = []
+        else:
+            names = [n.strip() for n in names.split(';') if n.strip()] if names else [term]
+        entries.append({'term': term, 'names': names, 'gloss': gloss, 'home': home})
+    return entries
+ENTRIES = read_index()
+PATTERNS = [(k, re.compile(r'(?<![\w-])' + re.escape(n).replace(r'\ ', r'\s+') + r'(?![\w-])'))
+            for k, e in enumerate(ENTRIES) for n in e['names']]
+# every ## and ### heading, by its text, so an entry's home can name one
+HEADS = {re.sub(r'<[^>]+>', '', t).lower(): i for i, t in re.findall(r'<h[23] id="([^"]+)">(.*?)</h[23]>', ''.join(chapters))}
+for e in ENTRIES:
+    assert not e['home'] or e['home'].lower() in HEADS, ('index: no heading', e['home'])
+
+BLOCK = re.compile(r'<(p|li|td|th|h[1-4]|figcaption|caption)\b([^>]*)>')
+mentions = {}      # block id -> the index entries its text mentions
+def anchor_terms(html, sidx):
+    """Give every text block an id and note which index entries it mentions. (Ids, not
+    inserted anchors: an extra inline element can shift line breaks, an id cannot.)"""
+    parts = re.split(r'(<[^>]+>)', html)
+    current, n = None, 0
+    for j, part in enumerate(parts):
+        if j % 2:
+            m = BLOCK.match(part)
+            if m:
+                ident = re.search(r'\bid="([^"]+)"', m.group(2))
+                if ident:
+                    current = ident.group(1)
+                else:
+                    n += 1
+                    current = f'ixb-{sidx}-{n}'
+                    parts[j] = f'<{m.group(1)} id="{current}"{m.group(2)}>'
+            continue
+        if current and part.strip():
+            hits = {k for k, pat in PATTERNS if pat.search(part)}
+            if hits:
+                mentions.setdefault(current, set()).update(hits)
+    return ''.join(parts)
+chapters = [anchor_terms(c, i) if 'class="chapter' in c else c for i, c in enumerate(chapters)]
+
+def page_ranges(pages):
+    pages, out = sorted(set(pages)), []
+    for p in pages:
+        if out and p == out[-1][1] + 1:
+            out[-1][1] = p
+        else:
+            out.append([p, p])
+    return out
+
+def index_html(found, heads):
+    groups = {}
+    for k, e in enumerate(ENTRIES):
+        home = heads.get(HEADS.get(e['home'].lower(), ''))
+        pages = set(found.get(k, set()))
+        if home:  # the heading chiefly about the entry is always listed
+            pages.add(home)
+        if e['names'] and not pages:
+            print('index: no pages for', e['term'])
+        pg = []
+        for a, b in page_ranges(pages):
+            t = f'{a}' if a == b else f'{a}–{b}'
+            pg.append(f'<b>{t}</b>' if home and a <= home <= b else t)
+        key = re.sub(r'^(The |the )', '', e['term'])
+        key = unicodedata.normalize('NFKD', key).encode('ascii', 'ignore').decode()  # Ülgen files under U
+        groups.setdefault(key[0].upper(), []).append((key.lower(), e, ', '.join(pg)))
+    body = ''
+    for letter in sorted(groups):
+        body += f'<h3 class="ix-letter">{letter}</h3>'
+        for _, e, pg in sorted(groups[letter], key=lambda x: x[0]):
+            gloss = re.sub(r'\*([^*]+)\*', r'<em>\1</em>', e['gloss'])
+            pages = f' <span class="ix-pages">{pg}</span>' if pg else ''
+            body += f'<p class="ix-entry"><span class="ix-term">{e["term"]}.</span> {gloss}{pages}</p>'
+    return body
+
+toc.append('<li><a href="#index">Index</a></li>')
 css = open('style.css', encoding='utf-8').read()
-doc = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>The Charted World — Player's Guide</title><style>{css}</style></head><body>
+def document(index_body):
+    return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>The Charted World — Player's Guide</title><style>{css}</style></head><body>
 <section class="cover">
   <div class="frame">
     <div class="series">The Charted World</div>
@@ -114,7 +199,21 @@ doc = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>The 
 </section>
 <section class="contents"><h2 class="toc-title">Contents</h2><ul class="toc">{''.join(toc)}</ul></section>
 {''.join(chapters)}
+<section class="chapter newpage index"><h2 id="index">Index</h2>
+<p class="ix-intro">The lands, peoples, gods, figures and events of this book, with a word on each. Bold page numbers mark the section chiefly about the entry.</p>
+<div class="ix-cols">{index_body}</div></section>
 </body></html>'''
+
+# pass 1: lay the book out and see which page every mentioning block and heading starts on
+pages = HTML(string=document(''), base_url='.').render().pages
+found, heads = {}, {}
+for n, page in enumerate(pages, 1):
+    for name in page.anchors:
+        for k in mentions.get(name, ()):
+            found.setdefault(k, set()).add(n)
+        heads.setdefault(name, n)
+# pass 2: the same book, with the index filled in (it comes last, so no earlier page moves)
+doc = document(index_html(found, heads))
 open('pg.html', 'w', encoding='utf-8').write(doc)
-HTML('pg.html', base_url='.').write_pdf('The_Known_World_Players_Guide.pdf')
+HTML(string=doc, base_url='.').write_pdf('The_Known_World_Players_Guide.pdf')
 print('ok')

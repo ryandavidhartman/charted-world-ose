@@ -1141,6 +1141,13 @@ index or glossary, then the Hesper epigraphs. pg04 (market) and pg05
 (festival) re-rendered by the user the same day, as fading vignettes
 to match the new spots; layout unchanged.
 
+**Index done 2026-11-23** (`pgkit/index.md`, ~115 entries over pp. 36–37,
+book now 37 pp.): lands, places, peoples, figures, gods and faiths,
+events, and everyday terms, each glossed only from the Player's Guide's
+own text; the DM's Book index code, adapted (homes are `##`/`###`
+headings; `-` lists only the home page, for words such as the Aurelian
+tongue that appear everywhere). **Next:** the Hesper epigraphs.
+
 ## 11. Deep proofread of all three GAZ00 books (open, added 2026-10-29)
 
 Last, because items 8–10 change much of the text. Line by line through
