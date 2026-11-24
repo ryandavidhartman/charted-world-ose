@@ -13,7 +13,11 @@ conventions; this file covers what's specific to this book.
 - `build.py`, `style.css`: turn `pg.md` into `The_Known_World_Players_Guide.pdf`.
 - `prepare_images.py`: processes a raw render from `../images/` into a
   build-ready file in `img/` (series-wide rule, see the top-level `CLAUDE.md`).
-- `cover.jpg`, `img/`: the cover, the map, and the 5 prepared images.
+- `cover.jpg`, `img/`: the cover, the map, and the 18 prepared images
+  (pg01–16, pg18–19). pg17 (Livia before the Senate) was rendered but
+  left out: it pushed the history's last row onto a page of its own. Its raw
+  render stays in `../images/`, saved for the Empire of Aurelion (GAZ15)
+  Player's Guide.
   `fonts/`: Uncial Antiqua and EB Garamond.
 - `../The_Known_World_Players_Guide_Art_Prompts.txt`: image prompts, one file
   name per line followed by its prompt.
@@ -45,7 +49,7 @@ How the build works (more involved than the other two books' builds):
   stretch to full width or split awkwardly.
 - Chapter openers are placed under the `##` title by an exact match in the
   `OPENERS` dict. Spot illustrations go right after a chapter's `##` heading
-  (`SPOTS_H2`) or before a matching `###` heading (`SPOTS_H3`, currently empty).
+  (`SPOTS_H2`) or before the `###` heading whose text matches (`SPOTS_H3`).
   A new image needs an entry in one of these.
 - `img/map.jpg` (`planning/experimental/New World Stylized 4x.jpg`, resized to 3000px wide)
   is inserted as a full-bleed page right after "Welcome to the

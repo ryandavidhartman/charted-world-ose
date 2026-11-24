@@ -58,14 +58,26 @@ MAP = ('<section class="mappage" id="the-map"><figure><img src="img/map.jpg">'
 SAME_PAGE = ('Names of the Charted World', 'The calendar')   # chapters that follow on without a page break
 
 # art: spots before an h3, spots at the start of a chapter, openers under a chapter title
-SPOTS_H3 = {}
-SPOTS_H2 = {'Coins and tongues':'pg04_spot_market','The calendar':'pg05_spot_festival'}
-OPENERS = {'Welcome to the Charted World':'pg01_opener_welcome','The gods of the Charted World':'pg02_opener_gods','The history of the Charted World':'pg03_opener_history'}
+SPOTS_H3 = {
+    'Classes in the Charted World': 'pg10_spot_campfire_map',
+    'How strangers are treated': 'pg11_spot_gate_guard',
+    'Valdren: the Old Faith of the Tuath': 'pg12_spot_tuath_druid',
+    'The Fjordlands: the Norse gods': 'pg13_spot_norse_offering',
+    'The age of risings (1000–500 BC)': 'pg15_spot_halfling_rising',
+    'The road to the Crowning (500 BC–0 AC)': 'pg16_spot_stonegate_pass',
+    'A gift from home': 'pg18_spot_keepsake',
+}
+SPOTS_H2 = {'Coins and tongues':'pg04_spot_market','The calendar':'pg05_spot_festival',
+            'Names of the Charted World':'pg14_spot_naming','A worked example':'pg19_spot_tuath_cleric'}
+OPENERS = {'Welcome to the Charted World':'pg01_opener_welcome','The gods of the Charted World':'pg02_opener_gods','The history of the Charted World':'pg03_opener_history',
+           'Making a character of the Charted World':'pg06_opener_making_a_character','The nations at a glance':'pg07_opener_nations',
+           'Background tables':'pg08_opener_background_tables','Appendix: The Shaman':'pg09_opener_shaman'}
 def fig(cls, f): return f'<figure class="{cls}"><img src="img/{f}.jpg"></figure>' if os.path.exists(f'img/{f}.jpg') else ''
 for h, f in SPOTS_H3.items():
-    tag = f'<h3>{h}</h3>'
-    assert tag in body, h
-    body = body.replace(tag, fig('spot', f) + tag, 1)
+    # h3 tags carry an id from the toc extension, so match on the heading text
+    m = re.search(r'<h3[^>]*>' + re.escape(h) + '</h3>', body)
+    assert m, h
+    body = body[:m.start()] + fig('spot', f) + body[m.start():]
 
 TOC_SUBS = ('Making a character of the Charted World', 'The nations at a glance', 'The gods of the Charted World', 'Coins and tongues', 'Background tables', 'Appendix: The Shaman')
 chunks = re.split(r'(<h2[^>]*>.*?</h2>)', body)

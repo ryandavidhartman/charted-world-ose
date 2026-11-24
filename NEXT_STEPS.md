@@ -1127,7 +1127,19 @@ faults** (p. 33 holds only two lines; half-empty pages), fixed partly by
 where the art lands; **a short index/glossary** for players; and **one
 or two Hesper Cadwell epigraphs**, the book's own voice otherwise
 unchanged. No Parts or dividers: too short to need them. Opener prompts
-pg06–09 written 2026-11-23 (`Player Book/The_Known_World_Players_Guide_Art_Prompts.txt`).
+pg06–09 and spot prompts pg10–19 written 2026-11-23
+(`Player Book/The_Known_World_Players_Guide_Art_Prompts.txt`).
+
+**Art placed 2026-11-23.** All 14 rendered; 13 placed (book now 35 pp.,
+the two-line last page gone: the Shaman appendix ends half-way down
+p. 35). pg17 (Livia) left out, since it pushed the history's 1000 AC row
+onto a page of its own; saved for the Aurelion (GAZ15) Player's Guide.
+Kept as rendered, by decision: pg06's cleric wears a cross-in-circle
+pendant, and pg14's niche statue looks like a Madonna. `SPOTS_H3` in
+`build.py` never matched (headings carry ids); fixed. **Next:** the short
+index or glossary, then the Hesper epigraphs. pg04 (market) and pg05
+(festival) re-rendered by the user the same day, as fading vignettes
+to match the new spots; layout unchanged.
 
 ## 11. Deep proofread of all three GAZ00 books (open, added 2026-10-29)
 
