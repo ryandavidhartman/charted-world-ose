@@ -1108,7 +1108,7 @@ pose (skull raised in the near hand, far hand on the tiles) and the PDF
 was rebuilt and reshipped. **Next:** NEXT_STEPS item 10 (Player's Guide
 polish).
 
-## 10. Player's Guide polish (begun 2026-11-23; added 2026-10-29)
+## 10. Player's Guide polish (done 2026-11-23; added 2026-10-29)
 
 The strongest book, so the lightest touch: carry over what items 8–9 teach
 about layout and voice, so the three books read as a set.
@@ -1146,7 +1146,18 @@ book now 37 pp.): lands, places, peoples, figures, gods and faiths,
 events, and everyday terms, each glossed only from the Player's Guide's
 own text; the DM's Book index code, adapted (homes are `##`/`###`
 headings; `-` lists only the home page, for words such as the Aurelian
-tongue that appear everywhere). **Next:** the Hesper epigraphs.
+tongue that appear everywhere).
+
+**Hesper epigraphs done 2026-11-23**: four, under the titles of *Welcome*
+(full attribution: merchant-prince of Saltmere, *A Ledger of the Charted
+World*, 1000 AC), *The nations at a glance*, *Coins and tongues* and *The
+history* (attributed "Hesper Cadwell" alone). Player-safe lines in her
+trader's voice; the chapters keep the book's own voice. Same markup and
+style as the DM's Book's epigraphs (`<div class="epigraph" markdown="1">`,
+`{: .attr }`; the build now loads `attr_list` and `md_in_html` and puts an
+epigraph under the opener, above any spot). Layout unchanged, 37 pp.
+**Item 10 is done.** Next: item 11, the deep proofread (note from the
+index: "Aurelion, Empire of" has an odd break after "crowned").
 
 ## 11. Deep proofread of all three GAZ00 books (open, added 2026-10-29)
 

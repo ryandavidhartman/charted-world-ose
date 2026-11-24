@@ -4,6 +4,13 @@ Oct 11, 2026 · @Someone
 
 ## Welcome to the Charted World
 
+<div class="epigraph" markdown="1">
+I have traded in every port of the Charted World, and every one of them told me it stood at the center. None of them was right. All of them were worth the visit.
+
+Hesper Cadwell, merchant-prince of Saltmere, *A Ledger of the Charted World* (1000 AC)
+{: .attr }
+</div>
+
 This primer is the common ground of every campaign set in the Charted World in the year **1000 AC**. It tells what any traveled, well-read person of the age knows: the nations and who rules them, the gods each people honors, the coins in a purse and the tongues on the road, the calendar, and the history the scholars teach.
 
 It is the world as its people believe it. Some of what they believe is true, some is half-true, and some is simply wrong; finding out which is part of the adventure.
@@ -218,6 +225,13 @@ Gnomes and half-elves use the homeland they grew up in. Ask your DM before playi
 
 ## The nations at a glance
 
+<div class="epigraph" markdown="1">
+Veyrecourt sells nothing I want and buys everything I have.
+
+Hesper Cadwell
+{: .attr }
+</div>
+
 > **For your character.** Find your homeland on the map. Which neighbor does your family trust, and which do they fear? Have you ever crossed the border?
 
 Seventeen realms make up the Charted World and its near neighbors in 1000 AC.
@@ -409,6 +423,13 @@ The Tolmani and the free peoples of the southern jungles honor **Quetzalcoatl, t
 
 ## Coins and tongues
 
+<div class="epigraph" markdown="1">
+Every land swears its coin is honest. Weigh it anyway, and learn the word for “too much” before the word for “thank you.”
+
+Hesper Cadwell
+{: .attr }
+</div>
+
 > **For your character.** What is your favorite oath? Which tongue do you wish you spoke?
 
 **Coins.** Every nation mints its own coins, but across the Charted World they are struck to the same three weights, matching Old-School Essentials' gold, silver and copper pieces: 1 gold piece (gp) = 10 silver pieces (sp) = 100 copper pieces (cp). Platinum and electrum coins exist but are rare. Foreign coins are accepted in every port, and money-changers will swap them for a small fee.
@@ -496,6 +517,13 @@ Seasons begin on the first of Thawmoon (spring), Brightmoon (summer), Harvestmoo
 **Other reckonings.** Some peoples keep their own count alongside the Aurelian. Deepcairn counts its years from the Battle of Stonegate Pass (1492 in 1000 AC); Saltmere counts its nationhood from 850 AC; and Caelanthe counts from the founding of its empire about 1000 BC, so 1000 AC is the Caelanthine year 2000.
 
 ## The history of the Charted World
+
+<div class="epigraph" markdown="1">
+Every people sold me its history, and every people’s was the oldest. I bought them all, and weighed them against each other.
+
+Hesper Cadwell
+{: .attr }
+</div>
 
 > **For your character.** Find your family's event (see [Your family's story](#your-familys-story)). What does your family say happened, and what do you suspect really happened? Which of these legends do you believe?
 

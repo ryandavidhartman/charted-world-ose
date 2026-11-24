@@ -128,3 +128,8 @@ h3.ix-letter { font-family: "Uncial", "EBG"; color: var(--red); font-size: 12pt;
 p.ix-entry { font-size: 7.6pt; line-height: 1.22; text-align: left; margin: 0 0 3pt; padding-left: 0.8em; text-indent: -0.8em; hyphens: auto; break-inside: avoid; }
 p.ix-entry .ix-term { font-weight: bold; color: var(--ink); }
 p.ix-entry .ix-pages { white-space: normal; color: #4a3d30; }
+
+/* an in-world epigraph under the chapter title or opener (as in the DM's Book) */
+.epigraph { margin: 0 0.6in 10pt; text-align: center; font-style: italic; font-size: 10.5pt; }
+.epigraph p { margin: 0 0 2pt; }
+.epigraph p.attr { text-align: center; font-style: normal; font-size: 7.9pt; letter-spacing: 0.4pt; text-transform: uppercase; color: #5b4c3c; line-height: 1.25; margin-top: 3pt; }

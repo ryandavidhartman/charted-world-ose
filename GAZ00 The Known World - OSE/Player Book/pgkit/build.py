@@ -14,7 +14,7 @@ from markdown.extensions.toc import TocExtension
 def slug(value, separator='-'):
     v = re.sub(r'[^\w\s-]', '', value.lower()).strip()
     return re.sub(r'\s+', separator, v)
-body = markdown.markdown(md, extensions=['tables', 'sane_lists', TocExtension(slugify=slug)])
+body = markdown.markdown(md, extensions=['tables', 'sane_lists', 'attr_list', 'md_in_html', TocExtension(slugify=slug)])
 # in-book cross-references get a page number
 body = re.sub(r'<a href="#([^"]+)">', r'<a class="xref" href="#\1">', body)
 # a bold caption paragraph directly above a table becomes the table's caption (keeps them together)
@@ -96,6 +96,10 @@ for i in range(1, len(chunks), 2):
     brk = '' if title in SAME_PAGE else ' newpage'
     top = fig('opener', OPENERS[title]) if title in OPENERS else ''
     first = fig('spot', SPOTS_H2[title]) if title in SPOTS_H2 else ''
+    # an epigraph right after the ## goes under the opener, above any spot (as in the DM's Book)
+    ep = re.match(r'\s*(<div class="epigraph">.*?</div>)', inner, flags=re.S)
+    if ep:
+        top, inner = top + ep.group(1), inner[ep.end():]
     chapters.append(f'<section class="chapter{brk}"><h2 id="{cid}">{title}</h2>{top}<div class="cols">{first}{inner}</div></section>')
     if title == 'Welcome to the Charted World' and os.path.exists('img/map.jpg'):
         chapters.append(MAP)
