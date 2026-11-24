@@ -876,7 +876,7 @@ belongs on the Ysari spread.
 4. Before the real book uses the spread markup, fold `build_prototype.py`'s
    handling (md_in_html, attr_list, the ledger strip) into `build.py`.
 
-## 9. Gods book: art and layout (open, added 2026-10-29; planned 2026-11-15)
+## 9. Gods book: art and layout (done 2026-11-22; added 2026-10-29, planned 2026-11-15)
 
 - **More art:** count which entries have no illustration, then write an art
   list with prompts, in the same style as the existing art.
@@ -1098,7 +1098,7 @@ Part it closes: 252_plate_nightmarchers (after I), 253_plate_nonhuman_faiths
 giant owls). Next free number: 256. **Plates placed (2026-11-22):** 252–255
 rendered, prepared and marked at the end of each Part's last chapter;
 they fill pdf pp. 19, 81, 183 and 201, facing the next divider (244 pp.,
-unchanged). 253 left out the sea-folk figure; the rest match. **Item 9's
+unchanged). 253 left out the sea-folk figure (kept as is, 2026-11-23); the rest match. **Item 9's
 art is complete.** The `--draft` report now counts chapters inside a
 Part and plates as page starts, so it flags no false blank pages. The
 new 244-page PDF shipped to `gods/` (2026-11-22), replacing the old
@@ -1108,10 +1108,26 @@ pose (skull raised in the near hand, far hand on the tiles) and the PDF
 was rebuilt and reshipped. **Next:** NEXT_STEPS item 10 (Player's Guide
 polish).
 
-## 10. Player's Guide polish (open, added 2026-10-29)
+## 10. Player's Guide polish (begun 2026-11-23; added 2026-10-29)
 
 The strongest book, so the lightest touch: carry over what items 8–9 teach
 about layout and voice, so the three books read as a set.
+
+Planned 2026-11-23 (33 pp., 5 pieces of art, against ~115 and ~256 in the
+other books). Four parts, all approved: **more art** (openers pg06
+making a character, pg07 nations, pg08 background tables, pg09 Shaman;
+ink spots pg10 campfire map before *Classes*, pg11 gate guard before *How
+strangers are treated*, pg12 Tuath druid before *Valdren: the Old Faith*,
+pg13 Norse offering before *The Fjordlands*, pg14 naming register at
+*Names*, pg15 halfling rising before *The age of risings*, pg16 Stonegate
+Pass before *The road to the Crowning*, pg17 Livia and the Senate before
+*0–500 AC*, pg18 keepsake before *A gift from home*, pg19 the worked
+example's Tuath cleric of Diancecht at *A worked example*); **layout
+faults** (p. 33 holds only two lines; half-empty pages), fixed partly by
+where the art lands; **a short index/glossary** for players; and **one
+or two Hesper Cadwell epigraphs**, the book's own voice otherwise
+unchanged. No Parts or dividers: too short to need them. Opener prompts
+pg06–09 written 2026-11-23 (`Player Book/The_Known_World_Players_Guide_Art_Prompts.txt`).
 
 ## 11. Deep proofread of all three GAZ00 books (open, added 2026-10-29)
 
