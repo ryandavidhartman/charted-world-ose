@@ -70,4 +70,4 @@ Save the original with its numbered file name into `../images/`, then run `pytho
 
 ## Open items
 
-- A line-by-line prose proofread has not been done.
+- Line-by-line proofread done 2026-11-23 (NEXT_STEPS item 11).

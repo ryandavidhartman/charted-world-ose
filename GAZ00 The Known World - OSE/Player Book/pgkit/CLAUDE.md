@@ -75,6 +75,6 @@ new file to `OPENERS`, `SPOTS_H2`, or `SPOTS_H3` in `build.py`.
 
 ## Open items
 
-- No line-by-line prose proofread has been done.
+- Line-by-line proofread done 2026-11-23 (NEXT_STEPS item 11).
 - Cross-book consistency check: done 2026-10-29, two rounds (see
   `../../../NEXT_STEPS.md`, item 7).

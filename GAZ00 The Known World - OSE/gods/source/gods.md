@@ -22,7 +22,7 @@ For three thousand years after the Maker's silence, the peoples of the world liv
 
 Every creation myth in this book remembers that war, each from where its own people stood. The Northmen say Odin and his brothers slew the frost giant Ymir and built the world from his body. The Aurelians say the Olympians cast the titans down into the pit. The druids of Valdren sing of the gods breaking the one-eyed Fomorians, the Torghul tell how Ülgen drove his brother Erlik Khan down into the underworld, and the chants of Corallis tell of the akua rising out of Pō, the first night. None of these myths is wrong. Each is one witness's account of the same war.
 
-**The Binding.** The gods could not destroy the Unmade, so they bound them: chained beneath mountains, drowned under the sea, sealed in stone, or lulled into a dreaming sleep. The Shattered Reach are the ruin of one such prison. Not all the Unmade sleep soundly, and some never slept at all; a few learned the gods' secret and found mortals to worship them. They and their cults are described in **The Unmade (the Cthulhu Mythos)**.
+**The Binding.** The gods could not destroy the Unmade, so they bound them: chained beneath mountains, drowned under the sea, sealed in stone, or lulled into a dreaming sleep. The Shattered Reach is the ruin of one such prison. Not all the Unmade sleep soundly, and some never slept at all; a few learned the gods' secret and found mortals to worship them. They and their cults are described in **The Unmade (the Cthulhu Mythos)**.
 
 ### The Nature of the Gods
 
@@ -49,7 +49,6 @@ The gods in this book are not monsters to be slain. Their stats exist so the ref
 - **Pantheons of the Charted World** shows which gods each land honors.
 - **The pantheon chapters**, one for each land or people, give every god a stat block, a description, its powers, and notes for its clerics, along with the heroes, holy beasts, and magic items of its myths. Many chapters add rules and adventure hooks of their own, such as mana and kapu in Corallis or the Mandate of Heaven on the steppe.
 - **The Lords of Death** describes the council that rules the Land of the Dead, and **The Dragon Powers** the two great dragons, Tiamat and Bahamut.
-
 - **The Unmade** describes the powers the gods bound beneath the world, their cults, their servants, and the forbidden books that tell of them.
 - **The Quick Reference** lists every god by land, with tier, alignment, and spheres.
 - **The appendix** explains how the original AD&D stats were converted, for referees who want to convert more.
@@ -386,7 +385,7 @@ Milu was once a chief who scorned the gods and was cast down to rule the underwo
 
 ## The Eternal Sky (Torghul Khanate)
 
-The Torghul worship the Eternal Blue Sky, **Tengri**, and his partner, the Earth Mother **Etügen**. Beneath them are the gods of the upper and lower worlds, the 99 lesser sky spirits, and countless spirits of land, water, and ancestors. The faith is drawn from Tengrism, the traditional religion of the Mongol and Turkic steppe peoples.
+The Torghul worship the Eternal Blue Sky, **Tengri**, and his partner, the Earth Mother **Etügen**. Beneath them are the gods of the upper and lower worlds, the ninety-nine lesser sky spirits, and countless spirits of land, water, and ancestors. The faith is drawn from Tengrism, the traditional religion of the Mongol and Turkic steppe peoples.
 
 The Torghul build no temples. They worship under the open sky, at **ovoo** (stone cairns hung with blue cloth on hilltops and passes) and through their shamans.
 
@@ -394,9 +393,9 @@ The Torghul build no temples. They worship under the open sky, at **ovoo** (ston
 
 Torghul priests are shamans: **böö** if men, **udgan** if women. They use the **Shaman** class, a variant of the OSE druid that also serves the Tavoruk clans. The class and both playable versions are in the Player's Guide, *Appendix: The Shaman*: alignment as the god allows, the drum as holy symbol, turning spirits instead of undead, the spirit journey to Ülgen or Erlik Khan at 7th level (once a month), and the druid's spell list with a few spells swapped. The shadow-elf and humanoid shamans are NPC versions, in the DM's Book, *Rules of the Charted World*.
 
-### The 99 tenggeri
+### The ninety-nine tenggeri
 
-Tengri's court holds 99 lesser sky spirits, the **tenggeri**. The 55 of the western sky are kindly. The 44 of the eastern sky are hostile and bring storms, plague, and war. A shaman chooses one western tenger as a patron at 1st level. Chaotic shamans are said to serve the eastern tenggeri instead.
+Tengri's court holds ninety-nine lesser sky spirits, the **tenggeri**. The fifty-five of the western sky are kindly. The forty-four of the eastern sky are hostile and bring storms, plague, and war. A shaman chooses one western tenger as a patron at 1st level. Chaotic shamans are said to serve the eastern tenggeri instead.
 
 ### The Mandate of Heaven
 
@@ -582,11 +581,11 @@ Geser is a son of the western tenggeri, sent down to earth as a mortal child to 
 
 **Ezen (spirit-masters).** Every mountain, river, spring, and grove has a spirit master. Travelers who pass without an offering may find their horses lame, their water foul, or their path lost. Ezen use stats appropriate to the place: a spring's master might be a minor spirit of HD 3; a great mountain's, HD 15 or more.
 
-**Eastern tenger.** AC 2 \[17\], HD 10, Att 1 × lightning (3d8), THAC0 11 \[+8\], MV fly 240' (80'), SV D6 W7 P8 B8 S10, ML 10, AL Chaotic, XP 2,300. One of the 44 hostile spirits of the eastern sky, appearing as a dark storm cloud with burning eyes. Each brings a curse: drought, plague, or war between clans.
+**Eastern tenger.** AC 2 \[17\], HD 10, Att 1 × lightning (3d8), THAC0 11 \[+8\], MV fly 240' (80'), SV D6 W7 P8 B8 S10, ML 10, AL Chaotic, XP 2,300. One of the forty-four hostile spirits of the eastern sky, appearing as a dark storm cloud with burning eyes. Each brings a curse: drought, plague, or war between clans.
 
 **Albasty.** AC 5 \[14\], HD 5, Att 2 × claw (1d6) and special, THAC0 15 \[+4\], MV 120' (40'), SV D10 W11 P12 B13 S14, ML 8, AL Chaotic, XP 500. A hag-like demon that preys on women in childbirth and on newborns. It can become invisible at will, and any newborn it touches must save vs. death or sicken and die within a day. It fears iron and Umay's name: a yurt with an iron blade beneath the cradle is safe.
 
-**In the Charted World.** The tenggeri are the fifty-five kindly spirits of the western sky and the forty-four cruel spirits of the eastern sky. When an eastern spirit steals a soul, a shaman must ride below to Erlik Khan to bargain for it. Below them are the family dead, honored in every ger, and the spirits of mountains, rivers, springs and passes.
+**In the Charted World.** The tenggeri are the fifty-five kindly spirits of the western sky and the forty-four cruel spirits of the eastern sky. When an eastern spirit steals a soul, a shaman must ride below to Erlik Khan to bargain for it. Below them are the family dead, honored in every yurt, and the spirits of mountains, rivers, springs and passes.
 
 ## The Oasis Cities and the Path of the Lamp (Qasirah)
 
@@ -610,7 +609,7 @@ AC −5 \[24\], HD 28 (224 hp), Att 1 × thunderbolt (4d10), THAC0 2 \[+17\], MV
 
 Bel is the king of the gods and keeper of the order of the heavens. He defeated the chaos-serpent at the beginning of time, and the stars move in their courses at his command. His temple in Al-Qasir is the largest building in the city, and its priests read every caravan's fortune in the stars before it departs.
 
-**Powers.** Bel can read the fate of any mortal at a glance and can alter one roll of that mortal's per day. Any oath sworn in his temple is binding: an oathbreaker is struck as by *geas*.
+**Powers.** Bel can read the fate of any mortal at a glance and can alter one of that mortal's rolls per day. Any oath sworn in his temple is binding: an oathbreaker is struck as by *geas*.
 
 **Clerics.** Must be Lawful. Favored weapon: mace. Priests of Bel may cast *detect lie* in place of any 2nd-level spell. They usually serve with priests of Yarhibol and Aglibol, who stand at Bel's right and left hand.
 
@@ -690,7 +689,7 @@ AC −3 \[22\], HD 21 (168 hp), Att 1 × sun-spear (3d8 fire), THAC0 4 \[+15\], 
 
 **Casts as:** cleric (top row). **Spheres:** the sun, sacred springs, oracles, justice. **Symbol:** a radiant sun over flowing water. **Worshippers:** the oasis dwellers, water-sellers, those who seek oracles.
 
-Yarhibol is a sun god and the guardian of Al-Qasir's great spring. His priests speak his oracles at the spring's mouth, and they control its water. The toll they charge on that water has made them the richest and least loved priesthood in the city, and it is the Path of the Lamp's main target.
+Yarhibol is a sun god and the guardian of Al-Qasir's great spring. His priests speak his oracles at the spring's mouth, and they control its water.
 
 **Powers.** Yarhibol can make any spring flow or fail at will. Undead cannot enter direct sunlight within 1 mile of him.
 
@@ -817,7 +816,7 @@ The Path does not deny the old gods exist. It teaches that they are powers, not 
 
 **Lampkeepers.** The Path's teachers are called lampkeepers. They use the OSE cleric class, with these changes:
 
-- Lampkeepers draw their power from the Lamp itself, not from a god. Its followers say the Lamp is the Maker's own light; whether that is true, no one knows. In the official Charted World's cosmology, an Immortal of light may stand behind the movement, unknown to its followers.
+- Lampkeepers draw their power from the Lamp itself, not from a god. Its followers say the Lamp is the Maker's own light; whether that is true, no one knows. In the cosmology of TSR's official Known World, an Immortal of light may stand behind the movement, unknown to its followers.
 - A lampkeeper's holy symbol is their lamp. If its flame is ever used to light something stolen, they lose their spells until they atone.
 - Lampkeepers may never accept payment for healing or for water.
 - Lampkeepers turn undead and ghuls at +1 level.
@@ -1406,9 +1405,9 @@ Corellon is the ideal of the elves: a master of every art and craft, of music an
 
 **In the Charted World.** Elven lore says the elves sprang from the blood Corellon shed driving the Spider Queen, Lolth, from the sunlit world. The elves of Sylvaine believe that Thalorien and Sorrindel passed beyond the world to Corellon's side; whether their prayers truly raised them, even their priests cannot say. The shadow elves turned from Lolth to a god of their own, Aelvorn, and Corellon has never reached them in the dark.
 
-**Worship and cults.** Every elven clan; his clerics wear a blue crescent-moon talisman. Elven wizards honor him as the source of their art.
+**Worship and cults.** Every elven clan; Corellon's clerics wear a blue crescent-moon talisman. Elven wizards honor the god as the source of their art.
 
-**Relationships.** Chief of the elven gods. Lolth is his ancient enemy.
+**Relationships.** Chief of the elven gods. Lolth is Corellon's ancient enemy.
 
 **Hooks.** An elven bard's song, unsung for a thousand years, names the place where Corellon's blood first fell. A shadow elf priest and a Sylvaine cleric receive the same vision on the same night. A blue crescent-moon talisman found on a dead human makes an elf clan very uneasy.
 
@@ -1864,7 +1863,7 @@ His +3 bow fires ten +3 arrows per round. He wears +5 mail and a +5 helm. His **
 
 **Associations.** He is also shown as a spear or two ravens. Wolves, runes and the gallows.
 
-**In the Charted World.** The chief god of all three Northern kingdoms. The skalds sing of Ragnarok as a war still to come, and Odin's whole purpose is to be ready for it. Those who fall in battle may be chosen for Valhalla; the rest go to Hel, and the two have never agreed where the line falls. Rune-carvers say Odin won the runes for mortals, and every rune-stone in the Reaches is cut in his name.
+**In the Charted World.** The chief god of all three Northern kingdoms. The skalds sing of Ragnarok as a war still to come, and Odin's whole purpose is to be ready for it. Those who fall in battle may be chosen for Valhalla; the rest go to Hel, and the two have never agreed where the line falls. Rune-carvers say Odin won the runes for mortals, and every rune-stone in the Fjordlands is cut in his name.
 
 **Worship and cults.** Kings, jarls, skalds and rune-masters honor him most. There are few full-time priests: jarls make the great sacrifices themselves at the midwinter and midsummer feasts.
 
@@ -2400,7 +2399,7 @@ Fenris looks like a vast timber wolf, 50' at the shoulder. As Loki's son, he cou
 
 AC −3 \[22\], HD 16 (head 300 hp; body indestructible), Att 1 × bite (5d10 + poison) and 1 × constriction (10d10), THAC0 8 \[+11\], MV special, SV D4 W5 P6 B5 S8, ML 12, AL Chaotic, XP —
 
-Jormungandr is another of Loki's children. Odin threw him into the sea when he was young, and he grew until he circled the whole world and could bite his own tail. His writhing causes great storms. Thor has tried many times to kill him, but the Norns have foretold that he will not succeed until the last battle, when he will drown in the dying serpent's venom.
+Jormungandr is another of Loki's children. Odin threw him into the sea when he was young, and he grew until he circled the whole world and could bite his own tail. His writhing causes great storms. Thor has tried many times to kill him, but the Norns have foretold that he will not succeed until the last battle, when Thor will kill the serpent and drown in its dying venom.
 
 **Powers.** Jormungandr can bring his head anywhere along his body in one round. He regenerates all damage the round after it is dealt, so only 300 damage to his head in a single round can kill him. Anyone bitten must save vs. poison at −5 or die within two rounds. If he dies, everyone within 50' of his head must save vs. poison at −5 or die as he spews venom. His body can be cut, but every wound heals the next round. Spell immunity 90%.
 
@@ -3100,7 +3099,7 @@ Most Celtic clergy are druids. In OSE they use the druid class from the *OSE Pla
 
 **Cauldrons.** Every druid makes a personal cauldron at 1st level to catch the blood or sap of sacrifices. Once a druid reaches 10th level, their cauldron filled with blood works as a *crystal ball*.
 
-**The four festivals.** The great festivals are **Samhain** (1 November, the start of winter), **Imbolc** (1 February, the end of winter), **Beltane** (1 May, the spring planting), and **Lughnasadh** (1 August, the harvest). In the old faith, condemned criminals were sacrificed at each festival. Aurelian law in Valdren forbids this, and many groves now offer animals instead; whether some still keep the old rite in secret is a matter for the referee. Either way, the question of who has the right to put the condemned to death, the duke's magistrates or the druids, is a ready source of conflict.
+**The four festivals.** The great festivals are **Samhain** (1 Mistmoon, the start of winter), **Imbolc** (1 Floodmoon, the end of winter), **Beltane** (1 Seedmoon, the spring planting), and **Lughnasadh** (1 Embermoon, the harvest). In the old faith, condemned criminals were sacrificed at each festival. Aurelian law in Valdren forbids this, and many groves now offer animals instead; whether some still keep the old rite in secret is a matter for the referee. Either way, the question of who has the right to put the condemned to death, the duke's magistrates or the druids, is a ready source of conflict.
 
 ### Dagda
 
@@ -4012,7 +4011,7 @@ AC −2 \[21\], HD 30 (376 hp), Att 2 × battle axe (7d6 +14 + paralysis), THAC0
 
 **S** 25 **I** 23 **W** 22 **D** 25 **C** 24 **Ch** 25
 
-**Casts as:** magic-user 25; fights as fighter 15; assassin 15. **Spheres:** Chaos, blood, souls. **Symbol:** the image of a slim young girl. **Worshippers:** the Chaotic. **Spell immunity:** 50%.
+**Casts as:** magic-user 25; fights as fighter 15; assassin 15. **Spheres:** Chaos, blood, souls. **Symbol:** the image of a slim young woman. **Worshippers:** the Chaotic. **Spell immunity:** 50%.
 
 In the mortal world, Xiombarg appears as a slim young woman who wields a great double-edged battle axe. Like Arioch, she craves blood and souls, and she may respond favorably to proper sacrifices.
 
@@ -4350,7 +4349,7 @@ Created by a long-dead race of wizards, these beasts are half bird and half dog,
 
 ### Dragons of Melniboné
 
-These dragons come in many colors, but in nearly every way they are like red dragons. The Melnibonéans ride them as war steeds, and all their enemies fear them. Their breath weapon is a blast of highly volatile liquid that burns like Greek fire, with the same range, shape, and damage as a red dragon's. Their riders are reluctant to use them except in extreme emergencies, because after great exertion the dragons return to their caves and sleep for a number of years equal to their age category. A Veyrean prince with a sleeping dragon in the cellars is a fine secret.
+These dragons come in many colors, but in nearly every way they are like red dragons. The Ysari of Ys-Morath rode them as war steeds, and all their enemies feared them. Their breath weapon is a blast of highly volatile liquid that burns like Greek fire, with the same range, shape, and damage as a red dragon's. Their riders were reluctant to use them except in extreme emergencies, because after great exertion the dragons return to their caves and sleep for a number of years equal to their age category. A Veyrean prince with a sleeping dragon in the cellars is a fine secret.
 
 ### Elenoin
 
@@ -4476,7 +4475,7 @@ AC −5 \[24\], HD 30 (350 hp), Att up to 10 per round (see below), THAC0 2 \[+1
 
 **Casts as:** cleric 30, magic-user 30, illusionist 30; fights as fighter 30; assassin 15; bard 23. **Spheres:** death, the dying. **Symbol:** a death's head. **Worshippers:** people of every alignment. **Spell immunity:** 90%.
 
-Callowmere's priests call Death a minor death: he is responsible for all the dying in this world, and the Lords of Necessity, beings about whom very little is known, give him quotas to meet. (The Lords of Necessity are the Lords of Death, and the Shadowland is Callowmere's name for the Land of the Dead.) He appears as a man with a cadaverous skin and can know a being's entire past history at a glance. Callowmere's tales give him a huge fort in the heart of the Shadowland, a land of endless twilight where the dead rest beneath the earth until Death calls on them; in truth he has no realm of his own. Everything in this world is mortal, and even Death knows that he will die one day.
+Callowmere's priests call Death a minor death: he is responsible for all the dying in this world, and the Lords of Necessity, beings about whom very little is known, give him quotas to meet. (The Lords of Necessity are the Lords of Death, and the Shadowland is Callowmere's name for the Land of the Dead.) He appears as a man with cadaverous skin and can know a being's entire past history at a glance. Callowmere's tales give him a huge fort in the heart of the Shadowland, a land of endless twilight where the dead rest beneath the earth until Death calls on them; in truth he has no realm of his own. Everything in this world is mortal, and even Death knows that he will die one day.
 
 **Powers.** Death's sword slays anything it touches.
 
@@ -4582,7 +4581,7 @@ The Rat God is the form taken by all of humanity's fears of rats. It always walk
 
 **Clerics.** Must be Chaotic. Favored weapon: dagger.
 
-**In the Charted World.** Wererats across the Charted World, Veyre's above all, honor him.
+**In the Charted World.** Wererats across the Charted World, Veyre's above all, honor it.
 
 ### Tyaa
 
@@ -5017,13 +5016,13 @@ AC 4 \[15\], HD 24 (400 hp), Att 1 × tentacle (see below), THAC0 4 \[+15\], MV 
 
 **Casts as:** none; uses its mind as listed below. **Spheres:** spawning, monsters, corrupted fertility. **Symbol:** a black goat. **Worshippers:** humanoid shamans, witches of the deep woods. **Spell immunity:** 90%.
 
-Shub-Niggurath is a pool of gray, seething matter a hundred feet across, deep in caverns beneath the Shattered Reach. It never stops bubbling, and from its surface rise mouths, limbs, eyes, and whole living things. Each round, 1d100 small monsters crawl, flop, or flap out of it into the caverns above, and the pool grows mouths to eat those that fall back in. It is the prison the Introduction speaks of: the Shattered Reach are the scar of its binding, and some sages say the endless hordes of orcs and goblins that pour out of them are its distant children.
+Shub-Niggurath is a pool of gray, seething matter a hundred feet across, deep in caverns beneath the Shattered Reach. It never stops bubbling, and from its surface rise mouths, limbs, eyes, and whole living things. Each round, 1d100 small monsters crawl, flop, or flap out of it into the caverns above, and the pool grows mouths to eat those that fall back in. It is the prison the Introduction speaks of: the Shattered Reach is the scar of its binding, and some sages say the endless hordes of orcs and goblins that pour out of it are its distant children.
 
 **Powers.** Shub-Niggurath can be harmed only by +2 or better weapons. It is intelligent and senses thought, and it knows when enemies come within 1,000'. It then begins to make a defender each round, rolled on 1d6: 1 byakhee, 2 Deep One, 3 Great Race, 4 mi-go, 5 Primordial One, 6 shoggoth. Once per turn it lashes out with a huge tentacle at an enemy within 30'; a creature hit is dragged into the pool and becomes part of it unless it rolls d100 equal to or under its Strength score. It can strike this way and make monsters in the same round. Its body cannot leave the caverns, but its mind travels the world, working evil and aiding its worshippers.
 
 **Clerics.** Shub-Niggurath's priests must be Chaotic. They may cast *charm monster* once per day on a creature born of the pool.
 
-**In the Charted World.** The Ysari bred the first beastmen from its dreams (4500 BC), and it never meant them to serve Ys-Morath. In the Binding the gods chained it in caverns beneath what became the Shattered Reach, under an Elder Sign. In 1700 BC the Veyrecourt elves dug up the Sign as treasure; its spawn poured up, dissolved the land into a maze of canyons, buried Gorvak's horde, scorched the steppes into the Glass Steppe and drove the elves underground. The spawn sank back into the deep, but the Shattered Reach have bred monsters ever since. Its curse of lycanthropy spread along the coasts with traders around 400 AC, prompting the Harrowing of Greyholm (443–445 AC), and resurfaced in Saltmere in 980 AC. In 1000 AC it whispers in King Durgash's dreams; he does not know who is helping him.
+**In the Charted World.** The Ysari bred the first beastmen from its dreams (4500 BC), and it never meant them to serve Ys-Morath. In the Binding the gods chained it in caverns beneath what became the Shattered Reach, under an Elder Sign. In 1700 BC the Veyrecourt elves dug up the Sign as treasure; its spawn poured up, dissolved the land into a maze of canyons, buried Gorvak's horde, scorched the steppes into the Glass Steppe and drove the elves underground. The spawn sank back into the deep, but the Shattered Reach has bred monsters ever since. Its curse of lycanthropy spread along the coasts with traders around 400 AC, prompting the Harrowing of Greyholm (443–445 AC), and resurfaced in Saltmere in 980 AC. In 1000 AC it whispers in King Durgash's dreams; he does not know who is helping him.
 
 **Cults.** Lycanthrope packs, witches of the deep woods, and humanoid shamans in the canyon depths who have reached too deep.
 

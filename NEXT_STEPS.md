@@ -1159,7 +1159,7 @@ epigraph under the opener, above any spot). Layout unchanged, 37 pp.
 **Item 10 is done.** Next: item 11, the deep proofread (note from the
 index: "Aurelion, Empire of" has an odd break after "crowned").
 
-## 11. Deep proofread of all three GAZ00 books (begun 2026-11-23; added 2026-10-29)
+## 11. Deep proofread of all three GAZ00 books (done 2026-11-23; added 2026-10-29)
 
 Last, because items 8–10 change much of the text. Line by line through
 the DM's Book, *Gods of the Known World* and the Player's Guide: typos,
@@ -1206,6 +1206,24 @@ the sailors' "wind that walks". Approved rewrites: the dwarf's guard's
 attribution, the First Crown's doubled "two hundred years", and rumor 99's
 "merchant-prince". Two article slips in the Gods book fixed on the way (an
 Iron Crow officer, a Gilded Chain raid). **Next:** the Gods book.
+
+**Gods book proofread done 2026-11-23; item 11 is done, and with it
+GAZ00.** Fixed: the last missed renames ("the Reaches" in Odin's entry;
+"the official Charted World's cosmology", where the rename hit a phrase
+meaning TSR's Known World); the druids' festivals dated by real months,
+now 1 Mistmoon, Floodmoon, Seedmoon and Embermoon; Xiombarg's symbol
+"young woman" (her 2026-11-22 rewording had missed it); the Shattered
+Reach made singular (three places); Corellon's campaign write-up made
+gender-neutral to match its D&DG section; the tenggeri numbers spelled
+out and "ger" → "yurt"; the Rat God "it"; a split list in the
+introduction. Checked and kept: Elderwold (the mapped name for
+Canolbarth; the Eldwood is elsewhere) and the Isle of Ashmaw in the
+Mistveil Isles (it is TSR's Isle of Dread). Approved rewrites: Bel's
+"one of that mortal's rolls", Yarhibol's duplicated toll sentence cut,
+Jormungandr's "Thor will kill the serpent", and the Dragons of Melniboné
+ridden by the Ysari. Serial commas stay mixed across the books, by
+decision. All three PDFs rebuilt and checked page by page (PG 37, DM's
+Book 149, Gods 244 pp.) and shipped.
 
 
 ## 12. March of Valdren (Karameikos) regional books (drafted pre-rename — not started)
