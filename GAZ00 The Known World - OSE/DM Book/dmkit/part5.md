@@ -6,7 +6,7 @@
 <div class="epigraph" markdown="1">
 You do not own one of those. You keep it, until something comes for it.
 
-A dwarf's guard of Deepcairn, of an Elder Sign, 994 AC. I have quoted him before. I expect to quote him again.
+The guard of a Deepcairn dwarf, speaking of an Elder Sign, 994 AC. I have quoted him before. I expect to quote him again.
 {: .attr }
 </div>
 

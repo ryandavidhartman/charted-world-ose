@@ -32,7 +32,7 @@ Which powers each people honors, for quick reference. *Gods of the Charted World
 | Torghul | The Eternal Sky | Tengri, Etügen, Ülgen, Erlik Khan | The Eternal Sky |
 | Tavoruk clans | The gods of the clans | Raven, Heng, Hotoru; Tavoruk | The Gods of the Clans of Tavoruk |
 | Xocani, Tolmani, the Mistveil | The southern gods | Quetzalcoatl, Tezcatlipoca, Mictlantecuhtli | The Gods of the Mistveil Isles |
-| Kesaria | The gods of the south-west | The Storm King, the Judge of the Dead | The Lords of Death |
+| Kesaria | The gods of the southwest | The Storm King, the Judge of the Dead | The Lords of Death |
 | Elves | The elven gods | Corellon, Rillifane, Deep Sashelas | Nonhumans' Deities |
 | Shadow elves | Their own god | Aelvorn, the Light Below | Nonhumans' Deities |
 | Dwarves | The dwarven gods | Moradin, Clanggedin, Dumathoin, Abbathor | Nonhumans' Deities |

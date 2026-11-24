@@ -1187,7 +1187,25 @@ Approved rewrites: the fighters' "which one, and who there", the
 shamans' "secret tongue of their own people's shamans", and "the
 character's hit die". Layout: `###` headings were justified, stretching
 two-line headings; now left-aligned (`style.css`). Every page checked;
-37 pp. **Next:** the DM's Book.
+37 pp.
+
+**DM's Book proofread done 2026-11-23.** The text was very clean; fixed:
+missed renames ("the Reaches" once more; TSR's Ten Thousand Fists, left
+as "Fists" three times, now the Hidden Hand), and a check of all 355 old
+names in name-mapping.md found no others; two letters dated "Leafmoon",
+a month that doesn't exist (now Bloommoon 994 and Seedmoon 999); the
+Painted Orcs came "six winters", not a year, after Grokhar's death; Al-Sahir
+took the village of Al-Qasir, not "Qasirah"; Appendix A no longer calls
+Appendix B part of another book; Osric Pell bought the book in 990, not
+991; the Nashid's index gloss now matches the text (Al-Sahir's journey).
+Consistency: lampkeeper and the plateau lowercase, Saltmere isles,
+southwest, lizard men, "An Anvil Isle", "Nekhara's own hymns", and all 29
+sentence-case cross-references set to the spread titles' title case (243
+already were). Kept: "the Wind Walker" (Ithaqua's formal title) beside
+the sailors' "wind that walks". Approved rewrites: the dwarf's guard's
+attribution, the First Crown's doubled "two hundred years", and rumor 99's
+"merchant-prince". Two article slips in the Gods book fixed on the way (an
+Iron Crow officer, a Gilded Chain raid). **Next:** the Gods book.
 
 
 ## 12. March of Valdren (Karameikos) regional books (drafted pre-rename — not started)

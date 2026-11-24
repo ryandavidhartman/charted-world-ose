@@ -35,7 +35,7 @@ The one exception is in Qasirah, where the preachers of the **Path of the Lamp**
 <div class="voice" markdown="1">
 The gods are powers, not masters. They found the house already built. The light in the window was lit before they came.
 
-A Lampkeeper of Qasirah, preaching in the souk, 995 AC. I gave her a coin; she gave it to a beggar.
+A lampkeeper of Qasirah, preaching in the souk, 995 AC. I gave her a coin; she gave it to a beggar.
 {: .attr }
 </div>
 
@@ -84,7 +84,7 @@ The Maker stands where TSR's Known World put its Immortals and their source of p
 
 - The sage of the Street of Lamps sells a second proof, this one written in no language anyone can read.
 - A temple hires the party to buy up every copy of a pamphlet on the Maker, and burn them.
-- A Lampkeeper claims the Lamp spoke to her in a voice no priest has ever heard. Every god's clergy in the city wants to question her first.
+- A lampkeeper claims the Lamp spoke to her in a voice no priest has ever heard. Every god's clergy in the city wants to question her first.
 </div>
 </div>
 
@@ -336,7 +336,7 @@ The War of the Gods takes the place of TSR's Great Rain of Fire, 3000 BC. The my
 
 The gods won. That much every temple agrees on. But they could not kill what they fought, any more than you can kill the sea, so they did what every story says: they locked it away. The sages call it **the Binding**. Here is what I have been able to learn of where the locks are, and I give it to you without the names, for reasons I have already explained.
 
-The drowned one was drowned: sunk in a city under the Sea of Ashmaw, south of my own islands, where it is said to dream. The Black Goat of the Woods was chained in caverns under the earth, in the country we now call the Shattered Reach; how that country came to be shattered is told in *The day the ground opened*. The King could not be held within the world at all, and was cast out beyond the stars. The Living Flame was sealed away in a realm of fire, though the Corallians say it keeps a door in a volcano on the Isle of Ashmaw, and I have never sailed close enough to find out. The gate was shut.
+The drowned one was drowned: sunk in a city under the Sea of Ashmaw, south of my own islands, where it is said to dream. The Black Goat of the Woods was chained in caverns under the earth, in the country we now call the Shattered Reach; how that country came to be shattered is told in *The Day the Ground Opened*. The King could not be held within the world at all, and was cast out beyond the stars. The Living Flame was sealed away in a realm of fire, though the Corallians say it keeps a door in a volcano on the Isle of Ashmaw, and I have never sailed close enough to find out. The gate was shut.
 
 Not every lock caught. The wind that walks never slept in the first place, and could not be caught; it keeps the frozen north, and the northern whalers know better than to ask its leave. The Center of All Things never rose at all, which the sages say is the only reason any of us are here. And the Messenger, the one of many faces, slipped away in the confusion and has walked free ever since. I mention that one last, because it is the one that keeps me awake.
 
@@ -360,7 +360,7 @@ The dwarf's guard, as I left, 994 AC. Unasked, and so free.
 {: .attr }
 </div>
 
-The watches I wrote of in *The watch no one remembers* were set over these seals, or so I believe. The gods won their war and locked the doors, and then they asked us to stand guard. Most of us have forgotten what we are guarding. The doors have not.
+The watches I wrote of in *The Watch No One Remembers* were set over these seals, or so I believe. The gods won their war and locked the doors, and then they asked us to stand guard. Most of us have forgotten what we are guarding. The doors have not.
 
 <div class="truth" markdown="1">
 **The Binding is weakening.** It does not hold the Unmade by force alone: every rite their cults perform frays it a little, and one seal, over the Black Goat's prison, has already been dug up and lost. In 1000 AC the Binding is weaker than it has been since the war. Hesper does not know this; almost no one does.
@@ -485,7 +485,7 @@ The same Painted Orc, 985 AC. He would not say more with his god's name in the a
 {: .attr }
 </div>
 
-I took this for a war-story, and wrote it down as one. Then, years later, in a Callowmere archive, I found a copy of a winter-count of the Tavoruk clans, the painted hides on which they keep their years. It records a tribe of red-painted orcs who came in the year after their king's death, sacked the clans' chief city, and split into three nations, one of which settled in what is now the Shattered Reach. The clan that kept it had every reason to hate those orcs, which makes it an excellent witness. Its count and the orc's story agree.
+I took this for a war-story, and wrote it down as one. Then, years later, in a Callowmere archive, I found a copy of a winter-count of the Tavoruk clans, the painted hides on which they keep their years. It records a tribe of red-painted orcs who came six winters after their king's death, sacked the clans' chief city, and split into three nations, one of which settled in what is now the Shattered Reach. The clan that kept it had every reason to hate those orcs, which makes it an excellent witness. Its count and the orc's story agree.
 
 I did not want the first ascension I could prove to belong to an orc. The evidence is not obliged to flatter me.
 
@@ -499,7 +499,7 @@ Not every god welcomes a new arrival. The shamans of Gruumsh, the one-eyed god o
 
 ### How it is done
 
-Grokhar is not alone, though he is the best documented. The Tuath of Valdren say their hero Cú Chulainn was raised by their prayers after he died holding a ford against the gnolls, and that he still comes to their villages in the darkest hours; I tell that in *The Song of the Hound*. The Tavoruk clans say the same of the ancestor whose name they bear, in *The king who became a god*. The elves believe two of their great leaders passed beyond the world to their god's side, but even their priests will not swear to it.
+Grokhar is not alone, though he is the best documented. The Tuath of Valdren say their hero Cú Chulainn was raised by their prayers after he died holding a ford against the gnolls, and that he still comes to their villages in the darkest hours; I tell that in *The Song of the Hound*. The Tavoruk clans say the same of the ancestor whose name they bear, in *The King Who Became a God*. The elves believe two of their great leaders passed beyond the world to their god's side, but even their priests will not swear to it.
 
 Every case I know of has three things in common. The hero was honored by a whole people, not a family. The honoring went on for generations, not years. And the people needed the hero badly. You cannot buy your way to it, or build a temple to yourself and wait. I know at least one prince who has tried.
 
@@ -546,7 +546,7 @@ You know how that story ends. I would rather your desert king stayed lost.
 <div class="epigraph" markdown="1">
 Pray with your eyes open.
 
-A saying of the Tavoruk clans, from a horse-trader of the Plateau, 992 AC. He meant it about horses, too.
+A saying of the Tavoruk clans, from a horse-trader of the plateau, 992 AC. He meant it about horses, too.
 {: .attr }
 </div>
 
@@ -559,7 +559,7 @@ The clearest of them I heard on the Tavoruk Plateau, at a horse-fair, from an el
 <div class="voice" markdown="1">
 Long ago our priests prayed to Qagwaaz, who runs down the wild horses for sport and is first into every fight. And Qagwaaz answered. He came to them in dreams, with his club and his laugh, and told them where the buffalo would be, and they were there. He told them which clans would make good friends, and they made friends. And at the end he told them whom to kneel to, and they knelt. That is how the Stallion Clan came to serve the jaguar, for a while. We do not tell this story because we are proud of it.
 
-An elder of the Stallion Clan, at a horse-fair on the Plateau, 992 AC.
+An elder of the Stallion Clan, at a horse-fair on the plateau, 992 AC.
 {: .attr }
 </div>
 
@@ -703,7 +703,7 @@ Dragons, the sages agree, have gods of their own. They were born, like every oth
 
 The first is **Tiamat**, the mother of the evil dragons, with five heads of five colors and a hoard no one has ever seen the end of. She forgets nothing, the stories say, and forgives less. And the thing she has least forgotten is the north.
 
-The Pale Lords of Ys-Morath kept dragons as other empires keep horses. They harnessed them to their ships, and bound some into the very hulls; I have written elsewhere of a journal that describes a beast "sung into the wood" of a keel, in *What the ice kept*. And when the last emperor's great Working came, the dragons were what it burned.
+The Pale Lords of Ys-Morath kept dragons as other empires keep horses. They harnessed them to their ships, and bound some into the very hulls; I have written elsewhere of a journal that describes a beast "sung into the wood" of a keel, in *What the Ice Kept*. And when the last emperor's great Working came, the dragons were what it burned.
 
 <div class="voice" markdown="1">
 The Mother counts her children. She counts the ones who burned. She has counted them every day for three thousand years, and the count is never less.
@@ -730,7 +730,7 @@ Here is the thing on which the two of them agree. Both are watching Starwatch Is
 
 The Corallians have spent three centuries building dragon-prowed fire-ships from old fragments of northern shipcraft. They do not bind dragons in them; no one alive can. But they are built to the Pale Lords' designs, and to a dragon, that is enough. Every Saltmere captain has a story of a Corallian dragon ship shadowed by something high up in the clouds.
 
-I will be honest, since this ledger is meant to be. I do not love Corallis, and for years I took a certain quiet satisfaction in the thought of its fleet being watched by dragons. I take less now. A dragon that is watching for the Pale Lords' ships is watching for the Pale Lords. And I have come to believe, as you will read in *What the ice kept*, that there is something under the northern ice for them to find.
+I will be honest, since this ledger is meant to be. I do not love Corallis, and for years I took a certain quiet satisfaction in the thought of its fleet being watched by dragons. I take less now. A dragon that is watching for the Pale Lords' ships is watching for the Pale Lords. And I have come to believe, as you will read in *What the Ice Kept*, that there is something under the northern ice for them to find.
 
 <div class="truth" markdown="1">
 **Tiamat watches with fury, Bahamut warily.** Tiamat's children have struck at the dragon ships before and will again. Bahamut holds back while nothing bound burns in them, but he wants to know everything that happens in Starwatch Isle's shipyards. And should the sleeping Ysari ever stir, Tiamat means to be there.

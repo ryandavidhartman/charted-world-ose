@@ -24,7 +24,7 @@ The nations of the Charted World in 1000 AC, for quick reference. The spreads th
 | **Empire of Aurelion** | Emperor Galerius I, with the Senate | The Greek gods, carried from Thessara | The old empire to the east, celebrating its millennium. |
 | **Empire of Caelanthe** | Empress Seraphine the Wise, with the Grand Council | The Lords of Law and the elemental lords | A native sorcerous empire of Law, Ys-Morath's opposite and Aurelion's rival. |
 | **Amaret** | Pharaoh Nebkharu XXIII, under Caelanthine rule | Nekhara's Egyptian gods, kept alive by Amaret's memory | The one Nekharan colony spared, now a Caelanthine subject kingdom on the Isle of Daybreak; keeper of a faith the world forgot. |
-| **Kesaria** | — | Gods of the south-west (Indian-based) | A minor neighbor beyond Callowmere. |
+| **Kesaria** | — | Gods of the southwest (Indian-based) | A minor neighbor beyond Callowmere. |
 | **Kharesh** | Theocracy | — | Home, in time, of the Veiled Master, Nyarlathotep's high priest. |
 | **The Mistveil Isles** | — | The southern gods | Islands a thousand miles out to sea, known to the mainland mostly through myth. |
 
@@ -128,13 +128,13 @@ The elves of Sylvaine are the only people in the world who would not sell me a s
 
 Their kingdom is a forest, and each of their clans keeps a **Tree of Life** at its heart, which I have not seen and which they hold more sacred than anything in the world. Their king, **Iriel**, was an adventurer before he was a king, and is said to miss it. In 550 a mad wizard brought an army of beast-men out of another world to take the forest, and the elves' wizards sent it back; you can still see the scar, a wide stretch where the forest was stripped bare, and a town stands on it now.
 
-What the elves will not sell is their past. *The kin who never speak of it* tells as much of it as I could put together from other people.
+What the elves will not sell is their past. *The Kin Who Never Speak of It* tells as much of it as I could put together from other people.
 
 ### The Clans of Tavoruk
 
-The clans live on a plateau in the south-west, a great table of land with cliffs on every side that, they say, their god-king raised out of the plain with a greater god's power. I have never been up it. Outsiders are not forbidden, exactly. They are simply not helped, and the cliffs do the rest.
+The clans live on a plateau in the southwest, a great table of land with cliffs on every side that, they say, their god-king raised out of the plain with a greater god's power. I have never been up it. Outsiders are not forbidden, exactly. They are simply not helped, and the cliffs do the rest.
 
-I have traded at the foot of the cliffs, for horses, hides and turquoise, and once for a painted hide that the clans call a winter-count, a year on every picture, which is now the best history I own. The clans keep their old gods, Raven and the rest, and above them **Tavoruk**, who was a king, and whom their prayers made a god. *Raised by prayer* tells how.
+I have traded at the foot of the cliffs, for horses, hides and turquoise, and once for a painted hide that the clans call a winter-count, a year on every picture, which is now the best history I own. The clans keep their old gods, Raven and the rest, and above them **Tavoruk**, who was a king, and whom their prayers made a god. *Raised by Prayer* tells how.
 
 ### Qasirah
 
@@ -143,7 +143,7 @@ I have told the Emirates' story in *The Dream of the Green Sands*. Here is what 
 The sultan rules with the Ulema, its council of the wise, and their courts are the strictest anywhere I trade. I approve. A contract made in Al-Qasir is kept, and a cheat is caught, and in recent years the judges have grown stricter still, under a new teacher at their college whom everyone praises. Meanwhile the temples charge for water at the springs, and in the markets the lampkeepers of the Path of the Lamp preach that water should be free, which is a very attractive doctrine to anyone who is not selling water.
 
 <div class="truth" markdown="1">
-**The new teacher is Nyarlathotep.** Behind a kind face, it is turning the Ulema's judges toward merciless zeal, one pupil at a time (see *When a prayer reaches the wrong ear*). No one in Qasirah suspects it.
+**The new teacher is Nyarlathotep.** Behind a kind face, it is turning the Ulema's judges toward merciless zeal, one pupil at a time (see *When a Prayer Reaches the Wrong Ear*). No one in Qasirah suspects it.
 </div>
 
 <div class="ledger" markdown="1">
@@ -188,13 +188,13 @@ For most of that time they fought each other, which suited everyone else. Then, 
 
 Under the Reach, they say, there are elves. I have met two, both exiles, both selling. They are pale as candle-wax and dislike daylight, they have a king, **Ilthenor**, who has reigned for four hundred years, and they worship a god of their own whom they call the Light Below. Surface elves become very quiet when you mention them, which is how I knew they were real.
 
-They do not trade with the surface, or not openly. Things go missing from the edges of Sylvaine, now and then, and the elves say nothing, and I have drawn my own conclusions. How the shadow elves came to be under the world, and to have a god of their own, is told in *A god made in the dark*.
+They do not trade with the surface, or not openly. Things go missing from the edges of Sylvaine, now and then, and the elves say nothing, and I have drawn my own conclusions. How the shadow elves came to be under the world, and to have a god of their own, is told in *A God Made in the Dark*.
 
 ### Veyrecourt
 
 I have said that Veyrecourt sells nothing I want and buys everything I have, and it is still true. It is ruled by its wizards: only a wizard may be a prince, and the princes sit in council and quarrel like cats in a sack. They have outlawed clerics, and hang them when they find them. In place of gods they keep the **Halls of the Founders**, where the mummified bodies of the first wizard-princes lie in state, and their keepers receive visions from them that happen to agree with whichever prince is paying.
 
-The Morathine, the fire-keepers, still hold one principality and still think the whole land is theirs (see *The fire-keepers come south*). Veyrecourt's wizards bargain with powers that would make a Callowmere moneylender blush. I sell them silk and do not stay to dinner.
+The Morathine, the fire-keepers, still hold one principality and still think the whole land is theirs (see *The Fire-keepers Come South*). Veyrecourt's wizards bargain with powers that would make a Callowmere moneylender blush. I sell them silk and do not stay to dinner.
 
 ### The Torghul Khanate
 
@@ -203,7 +203,7 @@ In 990 I rode east to buy horses on the steppe, and came home with nine, a saddl
 He welcomes foreigners at his Sky Court now, and asks a great many questions about their neighbors' walls. The Torghul pray to the Eternal Blue Sky and to the spirits, and they hate Veyrecourt for hanging their shamans. Veyrecourt has an underground, the **Hidden Hand**, who smuggle clerics and shamans across its borders to break the wizards' rule; I have carried one of their passengers myself, in a barrel of salt fish, and asked no questions.
 
 <div class="truth" markdown="1">
-**The Hidden Hand are Torghul's.** The underground is sponsored by the Khanate, which wants Veyrecourt's wizards broken. Only the Fists' inner circle knows.
+**The Hidden Hand are Torghul's.** The underground is sponsored by the Khanate, which wants Veyrecourt's wizards broken. Only the Hidden Hand's inner circle knows.
 </div>
 
 <div class="ledger" markdown="1">
@@ -218,7 +218,7 @@ He welcomes foreigners at his Sky Court now, and asks a great many questions abo
 <p>&nbsp;</p>
 
 - **Veyrecourt.** A Keeper of the Halls receives a vision that no prince paid for. It names the party.
-- **The Torghul Khanate.** A Fists smuggler hires the party to get a priest across the Veyrecourt border. The priest is a Torghul shaman, and he is carrying a map of the passes.
+- **The Torghul Khanate.** A Hidden Hand smuggler hires the party to get a priest across the Veyrecourt border. The priest is a Torghul shaman, and he is carrying a map of the passes.
 </div>
 </div>
 
@@ -238,7 +238,7 @@ A Vesthavn harbor-master, welcoming my first ship, 981 AC. He said it to every c
 
 The dwarves of Deepcairn count their years from a battle: Stonegate Pass, where they broke a great horde fourteen hundred and ninety-two years ago, and have kept their mountains ever since. Their king is **Thorvast XV**, and every king before him is carved in the hall where he sits, and there is room on the wall for a great many more.
 
-I have done business with dwarves all my life, and they are the best bargainers I know: hard, fair, and exact to the last copper. A dwarf's word is worth more than most kings' seals. They make the finest steel in the world and charge for it accordingly, and they have not forgiven Veyrecourt for the Years of Shame, and will not sell it so much as a nail. One of their halls keeps a lamp burning at the roots of the mountain for a guest no one wants; I sold it oil for years, and never asked who the guest was (see *The watch no one remembers*).
+I have done business with dwarves all my life, and they are the best bargainers I know: hard, fair, and exact to the last copper. A dwarf's word is worth more than most kings' seals. They make the finest steel in the world and charge for it accordingly, and they have not forgiven Veyrecourt for the Years of Shame, and will not sell it so much as a nail. One of their halls keeps a lamp burning at the roots of the mountain for a guest no one wants; I sold it oil for years, and never asked who the guest was (see *The Watch No One Remembers*).
 
 <div class="truth" markdown="1">
 **Not every dwarf keeps faith.** A hidden cult of Abbathor, the dwarves' god of greed, survives among Deepcairn's own people, its clerics keeping their faith secret. It is a ready source of villains.
@@ -306,7 +306,7 @@ It has its ugly side. There is a brotherhood, the **Thunder Guard**, that holds 
 
 ### Caelanthe
 
-Caelanthe is an empire of sorcerers, and it has never let anyone forget it. Its **Empress Seraphine** is called the Wise, and seems to deserve it; she has kept the peace with Aurelion for forty years, which is longer than any of her fathers managed. Its sorcerer-lords govern by rule and record, and a Caelanthine customs house is the slowest and most honest in the world. Its gods are the Lords of Law and the elemental lords, and the one thing it will not forgive is fire-sorcery, which it has crossed half the world to stamp out (see *The war on heresy*).
+Caelanthe is an empire of sorcerers, and it has never let anyone forget it. Its **Empress Seraphine** is called the Wise, and seems to deserve it; she has kept the peace with Aurelion for forty years, which is longer than any of her fathers managed. Its sorcerer-lords govern by rule and record, and a Caelanthine customs house is the slowest and most honest in the world. Its gods are the Lords of Law and the elemental lords, and the one thing it will not forgive is fire-sorcery, which it has crossed half the world to stamp out (see *The War on Heresy*).
 
 I sell them nothing that burns. It saves a great deal of paperwork.
 
@@ -333,7 +333,7 @@ My friend of the sea: you ask after our pharaoh. He is the most devout in a cent
 </div>
 
 <div class="truth" markdown="1">
-**The pharaoh serves the Black Weaver.** Nebkharu XXIII secretly serves Set, god of evil and the night, whom his hidden cult calls the Black Weaver. What his queen is, and whether the power behind the cult is truly Set, is the subject of *The Black Weaver's master*.
+**The pharaoh serves the Black Weaver.** Nebkharu XXIII secretly serves Set, god of evil and the night, whom his hidden cult calls the Black Weaver. What his queen is, and whether the power behind the cult is truly Set, is the subject of *The Black Weaver's Master*.
 </div>
 
 <div class="ledger" markdown="1">

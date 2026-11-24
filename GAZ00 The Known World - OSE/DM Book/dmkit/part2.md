@@ -56,7 +56,7 @@ A fire-adept of an old Morathine house, Veyrecourt, 981 AC. Thrown in with a dea
 I have ridden beside orcs on caravan roads, and eaten at their fires, and I did not repeat it to them. Nor did I believe it, at first. But I have never heard any people, orc or goblin, say where they came from before the slave-pens, and I have asked.
 
 <div class="truth" markdown="1">
-The adept is right. The Pale Lords bred the first **beastmen** as slave stock, from the dreams of the Black Goat of the Woods, which never meant them to serve. They are the ancestors of the orcs, goblins and most of their kin. How the runaways fared is told in *The children of the slave-pens*.
+The adept is right. The Pale Lords bred the first **beastmen** as slave stock, from the dreams of the Black Goat of the Woods, which never meant them to serve. They are the ancestors of the orcs, goblins and most of their kin. How the runaways fared is told in *The Children of the Slave-Pens*.
 </div>
 
 ### A word the elves do not use
@@ -135,7 +135,7 @@ The Living Flame is **Cthuga**, the Wind that Walks is **Ithaqua**, and the gate
 
 ### The crown
 
-They say Aelrhyn sits enthroned in his frozen city still, with his crown on his head. That is the Unending Crown the Working is named for, and I have met three men who meant to go north and take it. I have met none who came back. As for his sword, which they say flew burning from the city, that is a story of its own, and I tell it in *Aelrhyn's blade*.
+They say Aelrhyn sits enthroned in his frozen city still, with his crown on his head. That is the Unending Crown the Working is named for, and I have met three men who meant to go north and take it. I have met none who came back. As for his sword, which they say flew burning from the city, that is a story of its own, and I tell it in *Aelrhyn's Blade*.
 
 <div class="truth" markdown="1">
 The story is true. Aelrhyn sits under the ice in frozen Ys, wearing the Unending Crown: the greatest artifact in the world, and still on its owner's head.
@@ -227,7 +227,7 @@ Be gentle with your shipwright. A man who has told a secret four thousand years 
 
 ### The tree
 
-Thalorien's road ended in a forest far to the west, and there, the elves say, he planted the first **Tree of Life**, with the blessing of their god of the green, **Rillifane**, and then passed out of the world. The elves believe he went to the gods; whether he did is a question I leave to them, and the sages argue it in *Raised by prayer*.
+Thalorien's road ended in a forest far to the west, and there, the elves say, he planted the first **Tree of Life**, with the blessing of their god of the green, **Rillifane**, and then passed out of the world. The elves believe he went to the gods; whether he did is a question I leave to them, and the sages argue it in *Raised by Prayer*.
 
 Every elven clan has kept a Tree since. I have seen the one on my own isles, from a respectful distance: vast, silver-barked, and guarded more carefully than any treasury in Brinehold. Outsiders call it the elves' great wonder. I have come to think it is something else as well. It is what a people plants when it means to stay where it is, and keep its hands clean, and never borrow from the cold again.
 
@@ -314,7 +314,7 @@ The same teller, 992 AC. The ending, thrown in.
 {: .attr }
 </div>
 
-What came after is told in *The day the ground opened*. I will say only this here. The elves walked away from the Pale Lords, and the beastmen ran, and both peoples have made their own gods and their own songs about it since. Neither would thank me for saying they have anything in common. I have never said it to either, and I am saying it now only because I have been paid in advance.
+What came after is told in *The Day the Ground Opened*. I will say only this here. The elves walked away from the Pale Lords, and the beastmen ran, and both peoples have made their own gods and their own songs about it since. Neither would thank me for saying they have anything in common. I have never said it to either, and I am saying it now only because I have been paid in advance.
 
 <div class="curtain" markdown="1">
 The Running follows GAZ10's humanoid history (Hyborea, Urzud), here the Rimewastes and Grakmur. He-Who-Watches is the orcs' own name for Gruumsh in *Gods of the Charted World*; the reading of it as a sentry is ours.
@@ -406,7 +406,7 @@ The day the ground opened replaces GAZ10's and GAZ13's Blackmoor device and the 
 
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
-**Who knows.** No one outside knows what opened the ground; the elves' survivors may remember (see *A god made in the dark*). Ulzhai-Khan alone knows he lives.
+**Who knows.** No one outside knows what opened the ground; the elves' survivors may remember (see *A God Made in the Dark*). Ulzhai-Khan alone knows he lives.
 
 **Who would kill to keep it.** Ulzhai-Khan; whoever now holds the stolen Elder Sign.
 
@@ -444,7 +444,7 @@ I told him. He paid twice what I asked, and went down into the canyons before th
 
 ### Down from the burning hills
 
-I wrote in *The day the ground opened* that the elves of Veyrecourt vanished, all at once, in the year the Reach was made. They did not vanish. They went down.
+I wrote in *The Day the Ground Opened* that the elves of Veyrecourt vanished, all at once, in the year the Reach was made. They did not vanish. They went down.
 
 The second shadow elf I met, years later in Callowmere, was an exile, and would not say from what. She had a little of her people's history to sell, and a great need to sell it. Her people's story begins in fire: the hills burning, the sky black, and the survivors running not away across the land, as the beastmen did, but down, into the caves beneath the broken country, because down was the only direction that was not on fire.
 
@@ -525,9 +525,9 @@ From the Words of Tavoruk, as a clan priest recited them at the horse-fair, 992 
 {: .attr }
 </div>
 
-I have written in *The day the ground opened* of a country where the land fell away. Here is one where the land went up.
+I have written in *The Day the Ground Opened* of a country where the land fell away. Here is one where the land went up.
 
-The Tavoruk Plateau rises out of the grasslands of the south like a table set on a floor: a vast tableland of prairie and hills, walled on every side by cliffs so sheer that in 992 AC our horses were hauled up the last of them in slings. I have seen islands thrown up by volcanoes, and they look like it. The Plateau does not. It looks as if someone took hold of a country by its edges and lifted it, carefully, so as not to spill anything.
+The Tavoruk Plateau rises out of the grasslands of the south like a table set on a floor: a vast tableland of prairie and hills, walled on every side by cliffs so sheer that in 992 AC our horses were hauled up the last of them in slings. I have seen islands thrown up by volcanoes, and they look like it. The plateau does not. It looks as if someone took hold of a country by its edges and lifted it, carefully, so as not to spill anything.
 
 The clans who live on it say that is exactly what happened, and that they know who did it. He was their first king, and they pray to him now.
 
@@ -540,7 +540,7 @@ Long ago, he said, the Xocani priests turned away from the Law-Giver, the feathe
 <div class="voice" markdown="1">
 They said to him: kneel, and keep your throne. He said: a throne you keep by kneeling is a footstool. So they took it from him.
 
-A clan priest of the Plateau, at the horse-fair, 992 AC. The children said the line with him.
+A clan priest of the plateau, at the horse-fair, 992 AC. The children said the line with him.
 {: .attr }
 </div>
 
@@ -559,7 +559,7 @@ The same priest, 992 AC. This was the one line the children did not say with him
 {: .attr }
 </div>
 
-While he was gone, a tribe of red-painted orcs came up from the coast and made the clans their slaves, which I told from the orcs' side in *Raised by prayer*. When Tavoruk came back at last, he broke them. Then, by the Law-Giver's power, he raised the land under his people's feet, so that no one would ever walk in on them again, and passed out of the world. The clans pray to him still, as the ancestor of them all; whether their prayers made him a god, I leave to *Raised by prayer* as well.
+While he was gone, a tribe of red-painted orcs came up from the coast and made the clans their slaves, which I told from the orcs' side in *Raised by Prayer*. When Tavoruk came back at last, he broke them. Then, by the Law-Giver's power, he raised the land under his people's feet, so that no one would ever walk in on them again, and passed out of the world. The clans pray to him still, as the ancestor of them all; whether their prayers made him a god, I leave to *Raised by Prayer* as well.
 
 ### The pale stranger
 
@@ -572,7 +572,7 @@ The clan priest, on the third night, 992 AC. He asked me afterward not to write 
 {: .attr }
 </div>
 
-Pale, long-eared, from the north, running from a fire. Two hundred years before the Xocani priests turned, the elves of Veyrecourt vanished in a fire, and I wrote in *A god made in the dark* that most of them went down. I begin to think that not all of them did.
+Pale, long-eared, from the north, running from a fire. Two hundred years before the Xocani priests turned, the elves of Veyrecourt vanished in a fire, and I wrote in *A God Made in the Dark* that most of them went down. I begin to think that not all of them did.
 
 <div class="truth" markdown="1">
 **The pale stranger is Itzaran,** an elf who survived the Veyrecourt cataclysm, fled south and hid among the Xocani. Around 1500 BC he sold himself to the Smoking Mirror, **Tezcatlipoca**, and became his undying high priest. He turned the Xocani priesthood against Quetzalcoatl, the Law-Giver, and he serves his god still.
@@ -588,7 +588,7 @@ Tavoruk is GAZ14's Atruaghin, and Itzaran stands in for Atziann, who became the 
 
 **Who would kill to keep it.** Itzaran, who likes his disguises; the Jaguar Clan, which wears his god's jaguar.
 
-**Echoes.** The Clans of Tavoruk (the Words, the Plateau, the clans' faith); the southern jungles (the Xocani ruins); the shadow elves and Veyrecourt (the vanished elves).
+**Echoes.** The Clans of Tavoruk (the Words, the plateau, the clans' faith); the southern jungles (the Xocani ruins); the shadow elves and Veyrecourt (the vanished elves).
 
 **Elsewhere in this age.** Far to the east, the Caelanthines begin building an empire on sorcery. Followers of an elf-lord, Sorrindel, settle the forest that becomes Sylvaine. See Appendix A.
 
@@ -598,7 +598,7 @@ Tavoruk is GAZ14's Atruaghin, and Itzaran stands in for Atziann, who became the 
 
 - A clan priest asks the party to find the grave of the woman of the Tortoise Clan, which faces a road no one has used in two thousand years.
 - A pale, long-eared traveler in a southern port pays very kindly for a stranger's company, and asks nothing of him at all.
-- Hesper's ledger reaches the Plateau. A clan priest is found dead in his tent, with an obsidian mirror laid on his chest.
+- Hesper's ledger reaches the plateau. A clan priest is found dead in his tent, with an obsidian mirror laid on his chest.
 </div>
 </div>
 
@@ -623,7 +623,7 @@ The empire's name was **Nekhara**.
 
 ### The river
 
-Where the desert is now, a river ran: wide, slow and brown, flooding every year and leaving black earth behind it, as the Nekhara's own hymns describe it. Farmers settled its banks three thousand years ago. Within a few centuries they had kings, and the kings had become **pharaohs**: god-kings who built mountains of stone to be buried in, and who ruled a land so rich that its tombs were richer than most countries.
+Where the desert is now, a river ran: wide, slow and brown, flooding every year and leaving black earth behind it, as Nekhara's own hymns describe it. Farmers settled its banks three thousand years ago. Within a few centuries they had kings, and the kings had become **pharaohs**: god-kings who built mountains of stone to be buried in, and who ruled a land so rich that its tombs were richer than most countries.
 
 Their gods were many, and old, and most of them wore the heads of animals: a falcon, an ibis, a cat, a jackal. The Nekharans kept every god's name written down, on temple walls and tomb walls and papyrus, so that no god would ever be forgotten. Khaemthot says that was their great pride. I will come to what it was worth.
 
@@ -805,7 +805,7 @@ I have since bought a written copy, made by Aurelian clerics some four hundred y
 
 In the Aurelian copy the Sabuti are "the Tuath's allies", who are "forced to withdraw". The gods of the hills are given Aurelian titles. And the raven is a figure of speech. I have read the two side by side, the way I would compare two copies of a contract, and I know which one I believe: the one sung by people whose grandmothers' grandmothers crossed that ford. A copy made by the winners always tidies up the losers' gods.
 
-The rest of the Hound's story, after the raven, is told in *Raised by prayer*; what answers in his name today, in *When a prayer reaches the wrong ear*.
+The rest of the Hound's story, after the raven, is told in *Raised by Prayer*; what answers in his name today, in *When a Prayer Reaches the Wrong Ear*.
 
 <div class="curtain" markdown="1">
 *The Song of the Hound* replaces GAZ1's *Song of King Halav*: Cú Chulainn, Scáthach and the Master of the Hunt stand where Halav, Petra and Zirchev stood, and Cú Chulainn's death bound to a standing stone, with the Morrigan as a raven on his shoulder, comes from the Ulster Cycle.
@@ -862,7 +862,7 @@ A schoolmaster of Aurelion, teaching it to boys who were not listening, 979 AC. 
 
 ### Two hundred years of wizards
 
-They did. Caelanthe took the Aurelian cities nearly two hundred years before the Crowning, for their gold, their labor, and some peace on the sea-lanes, and ruled them with wizard-governors for almost two centuries. The Aurelians remember it as a long and noble resistance. Khaemthot, whose city was a Caelanthine province too, assures me it was mostly paperwork.
+They did. Caelanthe took the Aurelian cities, for their gold, their labor, and some peace on the sea-lanes, and ruled them with wizard-governors for almost two centuries. The Aurelians remember it as a long and noble resistance. Khaemthot, whose city was a Caelanthine province too, assures me it was mostly paperwork.
 
 The Caelanthines taught their subjects letters, arts and a little magic, which is how empires plant the seeds of their own fall. One of their best pupils was an Aurelian named **Cassian**, trained as a wizard in their own schools. In the last years before the Crowning, Cassian and a general named **Andrion** killed every Caelanthine wizard in Aurelion in a single night and declared the city free. The other subject peoples rose with them. Caelanthe, exhausted, made peace, and recognized Cassian as king.
 
@@ -967,7 +967,7 @@ I asked the adept, since I was paying, whose fire it is that they keep. He said 
 
 The Morathine are copper-skinned and red-haired, and they find fair skin disgusting. They call the elves and the settlers alike "the Pale Ones", and the elves worst of all, as poor copies of their old masters. The adept approved of my complexion, which is the sun's work and not my mother's. It is the only thing about me a nobleman has ever approved of. He disapproved of everything else.
 
-You will see where this goes. A people who think they were born to rule, and call everyone who comes after them pale, are storing up a war; how it came, and who won it, is told in *The war on heresy*.
+You will see where this goes. A people who think they were born to rule, and call everyone who comes after them pale, are storing up a war; how it came, and who won it, is told in *The War on Heresy*.
 
 ### Brael
 
@@ -1055,10 +1055,10 @@ In 802, in the middle of it, gold was found in the mountains, and dwarves came o
 
 It was during one of the dwarf-hunts, of all things, that a war hero of Aurelian blood named **Lord Veyre** caught Irzhaldan in an ambush, in 828, and took him. With their wizard gone the Caelanthines surrendered the council, and their army was disbanded. The next year Lord Veyre founded the Republic of Veyrecourt, with a voice for every people in it, and Brael was renamed **Veyre** in his honor.
 
-Every people but one. The same year Veyre was won, the last dwarves were expelled. Some went to Callowmere. The rest sailed for the Saltmere Isles on Guild ships, and settled on **Anvil Isle**, where their great-grandchildren still live. I looked up the passage in the Guild's ledgers for 828. We charged them full fare.
+Every people but one. The same year Veyre was won, the last dwarves were expelled. Some went to Callowmere. The rest sailed for the Saltmere isles on Guild ships, and settled on **Anvil Isle**, where their great-grandchildren still live. I looked up the passage in the Guild's ledgers for 828. We charged them full fare.
 
 <div class="letter" markdown="1">
-Edrenne, Leafmoon 994
+Edrenne, Bloommoon 994
 {: .dateline }
 
 My friend of the sea: you ask why Caelanthe tolerates our gods and went to war over a fire. Our gods are small, and they are grateful. The Caelanthines have read the same old books as I have, and they know whose fire it was that the Pale Lords kept. They are not tolerant, my friend. They are frightened, and they are frightened of the right thing.
@@ -1083,7 +1083,7 @@ Irzhaldan is GAZ3's Halzunthram, whose Alphatian protectorate was colonial; here
 **Seeds.**
 
 - Irzhaldan's war-notes, a list of the Morathine houses he believed still bargained knowingly with the fire, turn up in a Veyre auction. Three houses bid; one hires the party to make sure no one wins.
-- A Anvil Isle dwarf hires the party to bring home the bones of a great-grandmother killed in the Years of Shame, from a Veyrecourt valley where dwarves are still not welcome.
+- An Anvil Isle dwarf hires the party to bring home the bones of a great-grandmother killed in the Years of Shame, from a Veyrecourt valley where dwarves are still not welcome.
 - Prospectors in the old gold country open a sealed miners' cache. In it is a jar marked with a sign no one can read, and the first of them has begun to cough.
 </div>
 </div>
@@ -1145,7 +1145,7 @@ My friend of the sea: you ask whether a people can pray a man into a god. My tem
 </div>
 
 <div class="truth" markdown="1">
-**Al-Sahir is alive.** He walked into the deep desert in 900 AC, still on the Undying Road, and he is there yet: no longer simply mortal, and not a god. His people's prayers may raise him, as Tavoruk's people raised Tavoruk (see *The king who became a god*). Whether they do is the referee's call.
+**Al-Sahir is alive.** He walked into the deep desert in 900 AC, still on the Undying Road, and he is there yet: no longer simply mortal, and not a god. His people's prayers may raise him, as Tavoruk's people raised Tavoruk (see *The King Who Became a God*). Whether they do is the referee's call.
 </div>
 
 <div class="curtain" markdown="1">
@@ -1220,7 +1220,7 @@ He did not stop to enjoy it. He had the generals who would not obey a gladiator 
 In 990 he turned south, to the wild lands across the sea from Aurelion, and has been conquering them tribe by tribe ever since. He is sixty-two this year and looks forty. I know how; I have sold the potions.
 
 <div class="letter" markdown="1">
-Edrenne, Leafmoon 999
+Edrenne, Seedmoon 999
 {: .dateline }
 
 My friend of the sea: my temple holds that a man who gives up his name gives up part of what will remember him. Your emperor traded his for a crowd. I wonder whether he will miss it when the crowd stops shouting.
@@ -1238,7 +1238,7 @@ Galerius is Thincol the Brave of *Dawn of the Emperors*, Severina is Gabriela, a
 
 **Who would kill to keep it.** No one, quite. Galerius would ruin anyone who made a song of it, if it ever touched his children's claim.
 
-**Echoes.** Aurelion (Galerius, Severina, the millennium); Caelanthe (the war of 959–962, and the knights of the Silver Wyvern); the far north (his birthplace, free of Aurelion since 960); *The first crown* (Aurelion's first emperor also took the throne by blood).
+**Echoes.** Aurelion (Galerius, Severina, the millennium); Caelanthe (the war of 959–962, and the knights of the Silver Wyvern); the far north (his birthplace, free of Aurelion since 960); *The First Crown* (Aurelion's first emperor also took the throne by blood).
 
 **Elsewhere in this age.** In 900 Aurelion takes the Tuath's trade town of Dún Mara and calls their land a protectorate. From 927 Callowmere's great merchant families make themselves a republic, and run it as a firm. In about 970 a water-carrier of Qasirah begins preaching the Path of the Lamp. In 975 King Durgash unites the Shattered Reach under one law, and in 996 Orghai is proclaimed Khan of Khans on the steppe. See Appendix&nbsp;A.
 

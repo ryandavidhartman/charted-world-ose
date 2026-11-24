@@ -3350,7 +3350,7 @@ Goibhnie is a hugely built man who makes weapons and amulets of great power for 
 
 **Relationships.** Dagda's oldest ally; the tales say he forged the Good God's club.
 
-**Hooks.** A village hearth-flame, kept burning for three hundred years, goes out on the night a stranger arrives. A smith's masterwork blade, blessed at Goibhnie's forge, has been taken by a Iron Crow officer as "tax."
+**Hooks.** A village hearth-flame, kept burning for three hundred years, goes out on the night a stranger arrives. A smith's masterwork blade, blessed at Goibhnie's forge, has been taken by an Iron Crow officer as "tax."
 
 ### The Morrigan
 
@@ -4784,7 +4784,7 @@ Each Lord of Death is described with its own pantheon, as listed above. The Judg
 
 **Appearance.** A dark-skinned king in red robes, crowned, riding a great black water buffalo, carrying a noose and a staff of judgment. Two watchful dogs walk at his side.
 
-**Realm.** A city of judgment in the far south of the Land of the Dead, where the dead of the south-west stand in a hall before his throne and hear their deeds read aloud.
+**Realm.** A city of judgment in the far south of the Land of the Dead, where the dead of the southwest stand in a hall before his throne and hear their deeds read aloud.
 
 **Symbol and associations.** A noose, or a ledger. Water buffalo, dogs, the south, the color red and the sound of a bell at the end of a reading.
 
@@ -4961,7 +4961,7 @@ Hastur hears its name far more keenly than the other Unmade. Each time it is spo
 
 **Cults.** Secret circles who never speak its name, calling it the King. Plague-doctors who have turned, and the Gilded Chain's hidden master.
 
-**Hooks.** A village where no one dies, but everyone rots. Ulzhai-Khan's agents seek a new plague. A shackled-hands amulet left at an Gilded Chain raid bears a sign no one in Valdren can read.
+**Hooks.** A village where no one dies, but everyone rots. Ulzhai-Khan's agents seek a new plague. A shackled-hands amulet left at a Gilded Chain raid bears a sign no one in Valdren can read.
 
 ### Ithaqua
 

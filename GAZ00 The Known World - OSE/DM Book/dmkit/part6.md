@@ -239,7 +239,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 **The Hidden Hand are Torghul's.** The underground that smuggles shamans and clerics into Veyrecourt is sponsored by the Khanate.
 
-**Who knows:** the Fists' inner circle. **Told in:** *The Broken Middle*.
+**Who knows:** the Hidden Hand's inner circle. **Told in:** *The Broken Middle*.
 {: .meta }
 
 ### Dwarves of Deepcairn
@@ -442,5 +442,5 @@ When the characters ask around in a tavern, a temple or a harbor, roll d100 for 
 | 96 | A Maldredist cleric dreams of a green man holding out a key. | T | *The God with No Name* |
 | 97 | An old scribe in Edrenne has found the name of a lost god. | T | *The Letter That Never Came* |
 | 98 | The queen of Amaret keeps a scribe locked in her archive. | P | *The Letter That Never Came* |
-| 99 | A Saltmere merchant-princess sailed for Edrenne and has not come back. | P | *The Letter That Never Came* |
+| 99 | A Saltmere merchant-prince sailed for Edrenne and has not come back. | P | *The Letter That Never Came* |
 | 00 | A factor in Brinehold holds a ledger of every secret in the world. | T | *The Letter That Never Came* |

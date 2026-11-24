@@ -126,7 +126,7 @@ Moradin | Moradin | The dwarves' Soul Forger, who remade them to resist sorcery 
 Morathine | Morathine | Veyrecourt's fire-sorcerers: heirs of Ys-Morath's sorcerer caste, who came south in 395 AC. | The Fire-keepers Come South
 Mysteries of Hades | Mysteries of Hades | The Aurelian mystery faith of Hades in Valdren, with graded initiations and a war on the undead.
 Nalani | Nalani | A kahuna of Kanaloa, saved from the sea by Hesper's crew in 993 AC.
-Nashid | Nashid | The sayings of Qasirah's faith, composed c. 855 AC.
+Nashid | Nashid | The book of Al-Sahir's journey on the Undying Road, composed c. 855 AC; every Qasiri child knows it by heart.
 Nebkharu XXIII | Nebkharu | Pharaoh of Amaret, who secretly serves the Black Weaver.
 Necronomicon | Necronomicon | The book of the Unmade. A true copy vanished the night Osric Pell died. | A Book I Would Not Buy
 Nekhara | Nekhara; Nekharan; Nekharans | The river empire of 2000–500 BC, taught to forget its gods and erased. | The River Kings
@@ -140,10 +140,10 @@ Orcwars | Orcwars | The starving hordes' ravaging of their neighbors (800 AC).
 Orghai Khan | Orghai | Khan of Khans, who united the Torghul (984–996 AC) and now probes his neighbors' walls.
 Oren Ventrel | Oren Ventrel | Saltmere's ruling guild master since 989 AC, who reopened the isles to outsiders.
 Osiris | Osiris | Nekharan god of the dead, honored in Amaret.
-Osric Pell | Osric Pell | Callowmere moneylender who bought the Necronomicon in 991 AC and died for it. | A Book I Would Not Buy
+Osric Pell | Osric Pell | Callowmere moneylender who bought the Necronomicon in 990 AC and died for it in 991. | A Book I Would Not Buy
 Oswin Marrable | Oswin Marrable | Underwriter at the Brinehold exchange, keeper of the book of ships lost.
 Undying Road | Undying Road | Al-Sahir's search for eternal life.
-Path of the Lamp | Path of the Lamp; Lampkeeper | Qasirah's new faith, preached by Rashid the Lampbearer: the gods are powers, not masters.
+Path of the Lamp | Path of the Lamp; Lampkeeper; lampkeeper | Qasirah's new faith, preached by Rashid the Lampbearer: the gods are powers, not masters.
 Pele | Pele | Goddess of Corallis's fire mountain.
 Ulema | Ulema | Qasirah's council of scholars, which traces Al-Sahir's succession through the wisest; the sultans are of their faction.
 Ptah | Ptah | The Opener of the Ways: the Nekharan god whom the Maldredists pray to without knowing his name. | The God with No Name

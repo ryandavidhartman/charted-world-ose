@@ -2,7 +2,7 @@
 
 <!-- opener: dm100_opener_frieze.jpg 20% -->
 
-The turning points of the Charted World's history, from the dawn of the sentient races to 1000 AC, in brief. This is the referee's version, with nothing hidden; the Player's Guide gives the history as it is commonly known. The full timeline, entry by entry, is Appendix B of *The Charted World DM's Book*; each regional book gives its own land's history in detail.
+The turning points of the Charted World's history, from the dawn of the sentient races to 1000 AC, in brief. This is the referee's version, with nothing hidden; the Player's Guide gives the history as it is commonly known. The full timeline, entry by entry, follows as Appendix B; each regional book gives its own land's history in detail.
 
 ### Before 3000 BC: the godless age {: .tl }
 
@@ -263,7 +263,7 @@ The Veyrecourt elves crack the seal on Shub-Niggurath's prison, Tezcatlipoca ste
 | 1800 BC | Thalorien plants the first Tree of Life with the blessing of Rillifane Rallathil, the elven god of nature, whose roots are said to mingle with those of every plant in the world, then passes from the world. The elves honor him among their gods; whether their prayers have truly raised him, even their priests cannot say. |
 | 1800 BC | Moradin, the Soul Forger, remakes the ancient dwarves at his forge in the fires at the center of the world, turning them into the modern, craft-minded race, forged to resist sorcery and corruption so they can never fall as Ys-Morath did. |
 | 1800 BC | The Steel Wars divide the humanoid tribes. Plague, famine and massacres ravage Grakmur and the population dwindles. |
-| c. 1750–1700 BC | Eruptions and earthquakes split land away south of the Five Hollows and Tavoruk lands, forming the islands of later Corallis and Saltmere. The Wailani and the Mirefen lizardmen are stranded, and the Ventrel elves are left on the new Saltmere isles. The quakes also shake the Xocani jungle empire. Corallis's kahuna say Cthulhu turned in its drowned tomb. |
+| c. 1750–1700 BC | Eruptions and earthquakes split land away south of the Five Hollows and Tavoruk lands, forming the islands of later Corallis and Saltmere. The Wailani and the Mirefen lizard men are stranded, and the Ventrel elves are left on the new Saltmere isles. The quakes also shake the Xocani jungle empire. Corallis's kahuna say Cthulhu turned in its drowned tomb. |
 | 1725 BC | Gorvak, a champion of Gruumsh, raises the Great Horde at Grakmur and leads it east on his Quest for the Obsidian Fang, ravaging human lands. |
 | 1722 BC | The Great Horde ravages Frostholm and picks up Norse culture. |
 | 1720 BC | Ulzhai-Khan conquers the southern steppes. |
@@ -428,8 +428,8 @@ These four centuries make most of the modern nations. Corallis breaks free of Au
 | 800 AC | Idris Al-Sahir is born. |
 | 800 AC | The Orcwars: desperate hordes ravage neighboring nations for food, treasure and shelter. Caravans are plundered as a matter of course and cities burned, stirring agitation in Callowmere. |
 | 802–803 AC | Ulzhai-Khan, Hastur's lich, looses its plague from the Shattered Reach, and it spreads into Veyrecourt during a gold rush there. The plague and its aftermath, the Years of Shame, leave the dwarves with a lasting hatred of Veyreans. |
-| 825–831 AC | Al-Sahir takes the village of Qasirah as his seat (825). He captures Khemmenu, Qarsa and Ctesiphon and unites the Makhrani and Sahruni tribes under the gods of the Oasis Cities (826). He expels the Caelanthines with the siege of Jazra (827) and the Aurelians with the siege of Tamerion (828–830). In 831 he founds the Confederated Tribes of the Emirates of Qasirah. |
-| 828 AC | Lord Veyre ambushes Irzhaldan and ends the Long Occupation. The dwarves are expelled from Veyrecourt; some go to Callowmere, others sail on Guild ships to the Saltmere Isles and settle Anvil Isle. |
+| 825–831 AC | Al-Sahir takes the village of Al-Qasir as his seat (825). He captures Khemmenu, Qarsa and Ctesiphon and unites the Makhrani and Sahruni tribes under the gods of the Oasis Cities (826). He expels the Caelanthines with the siege of Jazra (827) and the Aurelians with the siege of Tamerion (828–830). In 831 he founds the Confederated Tribes of the Emirates of Qasirah. |
+| 828 AC | Lord Veyre ambushes Irzhaldan and ends the Long Occupation. The dwarves are expelled from Veyrecourt; some go to Callowmere, others sail on Guild ships to the Saltmere isles and settle Anvil Isle. |
 | 829 AC | Lord Veyre founds the Republic of Veyrecourt and reforms its council. |
 | c. 835–860 AC | Al-Sahir makes a pilgrimage to the oldest oasis temples to seek the gods' favor for his people, and begins the Undying Road, his search for eternal life (c. 835). The Nashid is composed (c. 855), the House of Wisdom and Council of the Ulema are founded (858), and Al-Sahir retires from public life (860). |
 | 841 AC | The dwarves found the port of Hammerhold. |
@@ -544,7 +544,7 @@ The shadow elves' priests are shamans of **Aelvorn**. They are NPCs; a player ma
 
 *The voices of the gods of the Shattered Reach.*
 
-Orcs, goblins, gnolls and the other humanoids are served by shamans, who use the Shaman class or the cleric class (see *Gods of the Charted World*, Nonhumans' deities). They are NPCs, and player characters only with the referee's permission. Use the Shaman class from the Player's Guide, with these changes:
+Orcs, goblins, gnolls and the other humanoids are served by shamans, who use the Shaman class or the cleric class (see *Gods of the Charted World*, *Nonhumans' Deities*). They are NPCs, and player characters only with the referee's permission. Use the Shaman class from the Player's Guide, with these changes:
 
 - **Alignment:** as their god allows, almost always Chaotic. A Chaotic shaman may cast the reversed form of any reversible spell.
 - **Maximum level** depends on the god:

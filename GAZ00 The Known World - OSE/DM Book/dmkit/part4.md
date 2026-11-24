@@ -34,7 +34,7 @@ The journal never says whose hull. It never says where the dreams come from, eit
 
 ### Fire-ships
 
-Every sailor south of the Reaches knows Corallis's **dragon ships**: prowed like a dragon's head, scaled in armor, breathing fire across the water. I saw one burn an Aurelian galley in 979 AC, from far closer than I liked. The Corallians say their wizards rebuilt them from scraps of an old shipcraft, and drive them with fire-spirits bound below decks, since no one alive can bind a dragon. They call it the greatest invention of the age.
+Every sailor south of the Fjordlands knows Corallis's **dragon ships**: prowed like a dragon's head, scaled in armor, breathing fire across the water. I saw one burn an Aurelian galley in 979 AC, from far closer than I liked. The Corallians say their wizards rebuilt them from scraps of an old shipcraft, and drive them with fire-spirits bound below decks, since no one alive can bind a dragon. They call it the greatest invention of the age.
 
 I have now read where their inventions come from. Whoever is dreaming those drawings is not dreaming of an invention. They are remembering a fleet.
 
@@ -323,7 +323,7 @@ My friend of the sea: the queen opened your parcel before I did, and read it bef
 I wrote back that I had no more boots to spare. It was meant as a joke. I do not think it was taken as one.
 
 <div class="truth" markdown="1">
-**The Sabuti wrote down the forgetting.** They were never Nekharans, so the forgetting of 500 BC did not take their memory, and their priests recorded Nekhara's fall as it happened. Their temple-city keeps the only eyewitness account of it, and of the faceless pharaoh. Hesper's tablet was a page of that record, and the queen now has it. Who the pharaoh was is the question of *The Black Weaver's master*.
+**The Sabuti wrote down the forgetting.** They were never Nekharans, so the forgetting of 500 BC did not take their memory, and their priests recorded Nekhara's fall as it happened. Their temple-city keeps the only eyewitness account of it, and of the faceless pharaoh. Hesper's tablet was a page of that record, and the queen now has it. Who the pharaoh was is the question of *The Black Weaver's Master*.
 </div>
 
 <div class="curtain" markdown="1">
