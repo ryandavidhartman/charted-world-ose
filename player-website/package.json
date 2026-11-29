@@ -9,7 +9,7 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "extract": "python3 scripts/extract_pg.py",
-    "smoke": "tsx scripts/render-steps.tsx && tsx scripts/smoke.tsx && tsx scripts/smoke-official.tsx && tsx scripts/smoke-alvendir.tsx && tsx scripts/smoke-advanced.tsx"
+    "smoke": "tsx scripts/render-steps.tsx && tsx scripts/smoke.tsx && tsx scripts/smoke-official.tsx && tsx scripts/smoke-alvendir.tsx && tsx scripts/smoke-advanced.tsx && tsx scripts/smoke-overflow.tsx"
   },
   "dependencies": {
     "@pdf-lib/fontkit": "^1.1.1",

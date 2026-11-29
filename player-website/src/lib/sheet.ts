@@ -56,7 +56,12 @@ export interface SheetData {
   abilitiesText: string[]; armour: string; weapons: { name: string; damage: string; qualities: string }[];
   gear: string[]; gold: string; caster: boolean; arcane: boolean; spellsPerDay: string; spellList: string; spellNote: string;
   spellLevels: { level: number; perDay: number; book: SpellInfo[]; today: string[] }[];
-  movement: string; encumbrance: string; unarmouredAc: string; skills: { name: string; value: string }[]; warnings: string[];
+  movement: string; encumbrance: string; unarmouredAc: string;
+  /** Plain numbers for the record sheet's boxes. */
+  move: { base: number; encounter: number; overland: number };
+  enc?: { tr: number; eq: number; total: number };
+  mods: { melee: string; missile: string; init: string; reactions: string; con: string; dexAc: string; magic: string };
+  thac0Num: number; attackBonus: string; acDesc: string; gp: string; xpNext: string; skills: { name: string; value: string }[]; warnings: string[];
   languages: string[]; literacy: string;
   forClerics: string[];
   background: { label: string; value: string }[]; oath: string; notes: string;
@@ -164,6 +169,18 @@ export function buildSheet(c: Character): SheetData {
       book: spells.filter((sp) => c.spellBook.includes(sp.name)),
       today: (c.memorised[Number(lv)] ?? []).filter(Boolean),
     })) : [],
+    move: movement(c),
+    enc: c.detailedEncumbrance ? (({ tr, eq, total }) => ({ tr, eq, total }))(encumbrance(c)) : undefined,
+    mods: {
+      melee: s ? sign(stdMod(s.STR)) : '', missile: s ? sign(stdMod(s.DEX) + (race.id === 'halfling' ? 1 : 0)) : '',
+      init: s ? sign(initiativeMod(s.DEX)) : '', reactions: s ? sign(chaReactions(s.CHA)) : '',
+      con: s ? sign(stdMod(s.CON)) : '', dexAc: s ? sign(stdMod(s.DEX)) : '', magic: s ? sign(stdMod(s.WIS)) : '',
+    },
+    thac0Num: cls ? rowAt(cls.id, c.level).thac0 : 19,
+    attackBonus: plus(cls ? rowAt(cls.id, c.level).attackBonus : 0),
+    acDesc: ac ? `${ac.armour === 'None' ? 'No armour' : ac.armour}${ac.shield ? ' and shield' : ''}` : '',
+    gp: c.gold !== undefined ? String(c.gold - spent(c)) : '',
+    xpNext: cls && c.level < levelCap(c) && nextLevelXp(cls.id, c.level) !== null ? nextLevelXp(cls.id, c.level)!.toLocaleString('en-US') : '',
     movement: (() => { const m = movement(c); return `${m.base}′ (${m.encounter}′) · ${m.overland} miles a day`; })(),
     encumbrance: c.detailedEncumbrance ? (() => { const e = encumbrance(c); return `${e.total.toLocaleString('en-US')} coins (equipment ${e.eq}, coins ${e.tr})`; })() : '',
     unarmouredAc: s ? `${9 - stdMod(s.DEX)} [${10 + stdMod(s.DEX)}]` : '—',

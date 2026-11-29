@@ -51,7 +51,11 @@ Charted World sheet.
   per spell level (OSE's standard limits, or the optional advanced spell book)
   and choose what they memorise each day; shamans (with their homeland's swaps)
   and clerics choose what they pray for.
-- **PDF export:** a character sheet, a separate spell sheet for casters (one
+- **PDF export:** a two-page character record sheet laid out like the official
+  OSE record sheet (tabbed fields, abilities beside saves, combat and the attack
+  matrix, encounters, movement and adventuring skills; then equipment, magic
+  items, treasure, notes, coins, encumbrance and experience) in the books' house
+  style (`src/pdfRecord.tsx`), a separate spell sheet for casters (one
   section per spell level, with ruled lines for spells learned later; it runs on
   to more pages as the book grows), and the background sheet. Made in the browser with `@react-pdf/renderer`, using the
   books' fonts (Uncial Antiqua and EB Garamond, in `public/fonts/`). The PDF
