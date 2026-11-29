@@ -1,5 +1,5 @@
 import {
-  ABILITIES, ARMOUR, AMMO, GEAR, WEAPONS, advancedBookSize, classById, intLanguages, stdMod, xpModifier,
+  ABILITIES, ARMOUR, AMMO, GEAR, WEAPONS, advancedBookSize, classById, encumberedMove, intLanguages, stdMod, xpModifier,
   type Ability, type Alignment, type ClassId, type Item,
 } from '../data/ose';
 import { spellsPerDay, totalHp, fullSpellName } from '../data/levels';
@@ -48,6 +48,7 @@ export interface Character {
   goldDice?: number[];
   bought: Record<string, number>;     // item name -> quantity
   gift: boolean;                      // optional rule: a gift from home
+  detailedEncumbrance: boolean;       // optional rule: track weight and move by it (OSE p221)
   spellBook: string[];               // arcane casters: the spells in their book
   memorised: Record<number, string[]>; // today's spells, by spell level: one entry per slot ('' = empty)
   advancedBook: boolean;             // optional rule: advanced spell book (more beginning spells, by INT)
@@ -60,7 +61,7 @@ export const blankCharacter = (): Character => ({
   method: '3d6-in-order', rolls: [], order: [0, 1, 2, 3, 4, 5],
   manual: { STR: 10, INT: 10, WIS: 10, DEX: 10, CON: 10, CHA: 10 },
   lowered: {}, raised: {}, rerollLow: false, extraLanguages: [], bought: {}, gift: false,
-  spellBook: [], memorised: {}, advancedBook: false, level: 1, xp: 0, hpRolls: [],
+  spellBook: [], memorised: {}, advancedBook: false, detailedEncumbrance: false, level: 1, xp: 0, hpRolls: [],
   name: '', background: {}, notes: '',
 });
 
@@ -168,4 +169,44 @@ export function migrate(saved: Record<string, unknown>): Record<string, unknown>
   if (x.memorised) x.memorised = Object.fromEntries(Object.entries(x.memorised as Record<string, string[]>).map(([k, v]) => [k, v.map(fullSpellName)]));
   delete x.spell; delete x.prepared; delete x.hpRoll;
   return x;
+}
+
+/** Items every character of a class carries without buying them. */
+export function freeItems(c: Character): string[] {
+  const cls = c.classId ? classById(c.classId) : undefined;
+  return cls?.spellList === 'magic-user' ? ['Spell book'] : [];
+}
+
+/** Detailed encumbrance (OSE p221): armour and weapons by weight, other gear 80 coins, each coin 1. */
+export function encumbrance(c: Character) {
+  let eq = 0, gear = false;
+  for (const [n, q] of Object.entries(c.bought)) {
+    const i = itemByName(n);
+    if (!i) continue;
+    if (i.weight) eq += i.weight * q;
+    else if (i.kind === 'gear' || i.kind === 'ammo') gear = true;
+  }
+  if (gear || c.gift || freeItems(c).length) eq += 80;
+  const tr = c.gold !== undefined ? c.gold - spent(c) : 0;
+  const total = eq + tr;
+  return { eq, tr, total, move: encumberedMove(total) };
+}
+
+/** Movement rates: 120′ base, or by detailed encumbrance when that rule is used. */
+export function movement(c: Character) {
+  const base = c.detailedEncumbrance ? encumbrance(c).move.base : 120;
+  return { base, encounter: Math.round(base / 3), overland: Math.round(base / 5) };
+}
+
+/** Things a player may have forgotten when buying equipment. */
+export function equipmentWarnings(c: Character): string[] {
+  const w: string[] = [];
+  const has = (n: string) => (c.bought[n] ?? 0) > 0;
+  if ((has('Longbow') || has('Shortbow')) && !has('Arrows (quiver of 20)') && !has('Silver-tipped arrow (1)')) w.push('You have a bow but no arrows.');
+  if (has('Crossbow') && !has('Crossbow bolts (case of 30)')) w.push('You have a crossbow but no bolts.');
+  if (has('Sling') && !has('Sling stones')) w.push('You have a sling: add sling stones (free).');
+  const cls = c.classId ? classById(c.classId) : undefined;
+  if (cls?.serves === 'god' && cls.id !== 'shaman' && !has('Holy symbol')) w.push('A cleric must carry a holy symbol.');
+  if (c.detailedEncumbrance && encumbrance(c).total > 1600) w.push('You are carrying more than 1,600 coins of weight and cannot move.');
+  return w;
 }

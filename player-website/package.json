@@ -9,10 +9,12 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "extract": "python3 scripts/extract_pg.py",
-    "smoke": "tsx scripts/render-steps.tsx && tsx scripts/smoke.tsx"
+    "smoke": "tsx scripts/render-steps.tsx && tsx scripts/smoke.tsx && tsx scripts/smoke-official.tsx && tsx scripts/smoke-alvendir.tsx"
   },
   "dependencies": {
+    "@pdf-lib/fontkit": "^1.1.1",
     "@react-pdf/renderer": "^4.9.2",
+    "pdf-lib": "^1.17.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

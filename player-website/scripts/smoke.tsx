@@ -12,7 +12,7 @@ const { CLASSES, canUseWeapon, classById } = await import('../src/data/ose');
 const { favoredWeapons } = await import('../src/lib/character');
 const { renderToFile } = await import('@react-pdf/renderer');
 const { SheetDocument } = await import('../src/pdf');
-const outDir = process.argv[2] ?? '.';
+const outDir = process.argv[2] ?? (await import('node:os')).tmpdir();
 
 const cases = [
   { homeland: 'valdren-the-tuath', classId: 'cleric', god: 'Cú Chulainn', align: 'L', buy: ['Spear', 'Chain mail', 'Shield', 'Holy symbol', 'Backpack'] },

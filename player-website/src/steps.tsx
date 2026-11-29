@@ -9,7 +9,7 @@ import {
   namesFor, peopleFor, sayingsFor,
 } from './data/setting';
 import {
-  ROLL_METHODS, UNPLACED, adjustBudget, spellSlots, xpBonus, baseScores, die, favoredWeapons, finalScores, hitPoints, languages, roll,
+  ROLL_METHODS, UNPLACED, adjustBudget, spellSlots, xpBonus, encumbrance, equipmentWarnings, freeItems, baseScores, die, favoredWeapons, finalScores, hitPoints, languages, roll,
   rollAbilities, spent, sum, type Character,
 } from './lib/character';
 import { Inline } from './lib/inline';
@@ -407,6 +407,7 @@ function ItemRow({ item, c, set, usable, tag }: { item: Item; usable: boolean; t
       <td>{item.name}{tag && <span className="tag">{tag}</span>}</td>
       <td>{item.damage ?? (item.ac !== undefined ? (item.kind === 'shield' ? '+1 AC' : `AC ${item.ac} [${19 - item.ac}]`) : '')}</td>
       <td className="num">{item.cost} gp</td>
+      {c.detailedEncumbrance && <td className="num">{item.weight ? `${item.weight} cn` : ''}</td>}
       <td className="qty">
         <button disabled={!q} onClick={() => add(-1)}>−</button>
         <span>{q}</span>
@@ -436,15 +437,23 @@ export function EquipmentStep({ c, set }: StepProps) {
         <label className="check"><input type="checkbox" checked={c.gift} onChange={(e) => set({ gift: e.target.checked })} />
           Optional rule, a gift from home: <Inline text={h.fromHome} /></label>
       )}
+      <label className="check"><input type="checkbox" checked={c.detailedEncumbrance} onChange={(e) => set({ detailedEncumbrance: e.target.checked })} />
+        Optional rule, detailed encumbrance: track the weight of armour, weapons, gear (80 coins) and coins, and move by it</label>
+      {c.detailedEncumbrance && c.gold !== undefined && (() => {
+        const e = encumbrance(c);
+        return <p className="result">Carrying {e.total.toLocaleString('en-US')} coins of weight (equipment {e.eq}, coins {e.tr}): movement <strong>{e.move.label}</strong>.</p>;
+      })()}
+      {freeItems(c).length > 0 && <p className="note">You also carry, free: {freeItems(c).join(', ')}.</p>}
+      {equipmentWarnings(c).map((w) => <p key={w} className="warn">{w}</p>)}
       {c.gold !== undefined && (
         <table className="shop">
-          <thead><tr><th colSpan={4}>Weapons</th></tr></thead>
+          <thead><tr><th colSpan={c.detailedEncumbrance ? 5 : 4}>Weapons</th></tr></thead>
           <tbody>{WEAPONS.map((w) => <ItemRow key={w.name} item={w} c={c} set={set} usable={canUseWeapon(cls, w.name, fav)} tag={fav.includes(w.name) ? 'favored' : undefined} />)}</tbody>
-          <thead><tr><th colSpan={4}>Armour</th></tr></thead>
+          <thead><tr><th colSpan={c.detailedEncumbrance ? 5 : 4}>Armour</th></tr></thead>
           <tbody>{ARMOUR.map((w) => <ItemRow key={w.name} item={w} c={c} set={set} usable={armourOk(w)} />)}</tbody>
-          <thead><tr><th colSpan={4}>Ammunition</th></tr></thead>
+          <thead><tr><th colSpan={c.detailedEncumbrance ? 5 : 4}>Ammunition</th></tr></thead>
           <tbody>{AMMO.map((w) => <ItemRow key={w.name} item={w} c={c} set={set} usable />)}</tbody>
-          <thead><tr><th colSpan={4}>Adventuring gear</th></tr></thead>
+          <thead><tr><th colSpan={c.detailedEncumbrance ? 5 : 4}>Adventuring gear</th></tr></thead>
           <tbody>{GEAR.map((w) => <ItemRow key={w.name} item={w} c={c} set={set} usable />)}</tbody>
         </table>
       )}

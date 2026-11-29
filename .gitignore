@@ -29,3 +29,7 @@ __pycache__/
 
 # The character generator site is HTML source, not build output.
 !/player-website/index.html
+
+# The official OSE character sheet (© Necrotic Gnome, a free download from ose-rpg.com) is
+# copied here locally for the generator to fill in; it is not ours to redistribute.
+/player-website/public/ose-sheet/

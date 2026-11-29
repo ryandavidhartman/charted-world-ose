@@ -100,7 +100,7 @@ export const CLASSES: ClassDef[] = [
   },
   {
     id: 'halfling', name: 'Halfling', hitDie: 6, primes: ['DEX', 'STR'], minimums: { CON: 9, DEX: 9 }, maxLevel: 8, xpToSecond: 2000,
-    saves: [8, 9, 10, 13, 12], armour: 'Any appropriate to size, including shields', weapons: 'Any appropriate to size',
+    saves: [8, 9, 10, 13, 12], armour: 'Any appropriate to size, including shields', weapons: 'Small weapons: club, crossbow, dagger, hand axe, javelin, mace, shortbow, short sword, sling, spear, staff, sword (two-handed), war hammer',
     weaponRule: 'halfling', armourAllowed: { armours: ['Leather', 'Chain mail', 'Plate mail'], shield: true },
     spellsAtFirst: 0, serves: 'none',
     languages: ['Alignment', 'Aurelian (Common)', 'Halfling'],
@@ -175,26 +175,26 @@ export function xpModifier(cls: ClassDef, s: Record<Ability, number>): number {
 }
 
 // ---- equipment ----------------------------------------------------------------
-export interface Item { name: string; cost: number; kind: 'weapon' | 'armour' | 'shield' | 'gear' | 'ammo'; damage?: string; qualities?: string; ac?: number; }
+export interface Item { name: string; cost: number; kind: 'weapon' | 'armour' | 'shield' | 'gear' | 'ammo'; damage?: string; qualities?: string; ac?: number; weight?: number; }
 
 export const WEAPONS: Item[] = [
-  ['Battle axe', 7, '1d8', 'Melee, slow, two-handed'], ['Club', 3, '1d4', 'Blunt, melee'],
-  ['Crossbow', 30, '1d6', 'Missile 80/160/240, reload, slow, two-handed'], ['Dagger', 3, '1d4', 'Melee, missile 10/20/30'],
-  ['Hand axe', 4, '1d6', 'Melee, missile 10/20/30'], ['Javelin', 1, '1d4', 'Missile 30/60/90'],
-  ['Lance', 5, '1d6', 'Charge, melee'], ['Longbow', 40, '1d6', 'Missile 70/140/210, two-handed'],
-  ['Mace', 5, '1d6', 'Blunt, melee'], ['Pole arm', 7, '1d10', 'Brace, melee, slow, two-handed'],
-  ['Shortbow', 25, '1d6', 'Missile 50/100/150, two-handed'], ['Short sword', 7, '1d6', 'Melee'],
-  ['Silver dagger', 30, '1d4', 'Melee, missile 10/20/30'], ['Sling', 2, '1d4', 'Blunt, missile 40/80/160'],
-  ['Spear', 3, '1d6', 'Brace, melee, missile 20/40/60'], ['Staff', 2, '1d4', 'Blunt, melee, slow, two-handed'],
-  ['Sword', 10, '1d8', 'Melee'], ['Two-handed sword', 15, '1d10', 'Melee, slow, two-handed'],
-  ['War hammer', 5, '1d6', 'Blunt, melee'],
-].map(([name, cost, damage, qualities]) => ({ name: name as string, cost: cost as number, kind: 'weapon' as const, damage: damage as string, qualities: qualities as string }));
+  ['Battle axe', 7, '1d8', 'Melee, slow, two-handed', 50], ['Club', 3, '1d4', 'Blunt, melee', 50],
+  ['Crossbow', 30, '1d6', 'Missile 80/160/240, reload, slow, two-handed', 50], ['Dagger', 3, '1d4', 'Melee, missile 10/20/30', 10],
+  ['Hand axe', 4, '1d6', 'Melee, missile 10/20/30', 30], ['Javelin', 1, '1d4', 'Missile 30/60/90', 20],
+  ['Lance', 5, '1d6', 'Charge, melee', 120], ['Longbow', 40, '1d6', 'Missile 70/140/210, two-handed', 30],
+  ['Mace', 5, '1d6', 'Blunt, melee', 30], ['Pole arm', 7, '1d10', 'Brace, melee, slow, two-handed', 150],
+  ['Shortbow', 25, '1d6', 'Missile 50/100/150, two-handed', 30], ['Short sword', 7, '1d6', 'Melee', 30],
+  ['Silver dagger', 30, '1d4', 'Melee, missile 10/20/30', 10], ['Sling', 2, '1d4', 'Blunt, missile 40/80/160', 20],
+  ['Spear', 3, '1d6', 'Brace, melee, missile 20/40/60', 30], ['Staff', 2, '1d4', 'Blunt, melee, slow, two-handed', 40],
+  ['Sword', 10, '1d8', 'Melee', 60], ['Two-handed sword', 15, '1d10', 'Melee, slow, two-handed', 150],
+  ['War hammer', 5, '1d6', 'Blunt, melee', 30],
+].map(([name, cost, damage, qualities, weight]) => ({ name: name as string, cost: cost as number, kind: 'weapon' as const, damage: damage as string, qualities: qualities as string, weight: weight as number }));
 
 export const ARMOUR: Item[] = [
-  { name: 'Leather', cost: 20, kind: 'armour', ac: 7 },
-  { name: 'Chain mail', cost: 40, kind: 'armour', ac: 5 },
-  { name: 'Plate mail', cost: 60, kind: 'armour', ac: 3 },
-  { name: 'Shield', cost: 10, kind: 'shield', ac: 1 },
+  { name: 'Leather', cost: 20, kind: 'armour', ac: 7, weight: 200 },
+  { name: 'Chain mail', cost: 40, kind: 'armour', ac: 5, weight: 400 },
+  { name: 'Plate mail', cost: 60, kind: 'armour', ac: 3, weight: 500 },
+  { name: 'Shield', cost: 10, kind: 'shield', ac: 1, weight: 100 },
 ];
 
 export const AMMO: Item[] = [
@@ -213,7 +213,9 @@ export const GEAR: Item[] = [
 const BLUNT = ['Club', 'Mace', 'Sling', 'Staff', 'War hammer'];
 const DRUID = ['Club', 'Dagger', 'Sling', 'Spear', 'Staff'];
 const BIG = ['Longbow', 'Two-handed sword'];
-const HALFLING_NO = ['Longbow', 'Two-handed sword'];
+// OSE p98: small races use club, crossbow, dagger, hand axe, javelin, mace, shortbow, short sword,
+// sling, spear, staff, sword (two-handed) and war hammer
+const HALFLING_NO = ['Battle axe', 'Lance', 'Longbow', 'Pole arm', 'Two-handed sword'];
 
 /** Whether a class may use a weapon; the god's favored weapon (already mapped to an OSE weapon) is always allowed to clerics and shamans. */
 export function canUseWeapon(cls: ClassDef, weapon: string, favored: string[]): boolean {
@@ -272,3 +274,13 @@ export const SPELLS: Record<SpellList, Spell[]> = {
 
 /** Spells in a 1st-level arcane caster's book under the optional advanced spell book rules (OSE p132). */
 export function advancedBookSize(int: number) { return int <= 5 ? 1 : int <= 9 ? 2 : int <= 14 ? 3 : int <= 17 ? 4 : 5; }
+
+// ---- encumbrance (optional rule, OSE p221) ----------------------------------------------------
+/** Detailed encumbrance: movement by total weight in coins. */
+export function encumberedMove(total: number): { base: number; label: string } {
+  if (total <= 400) return { base: 120, label: "120′ (40′)" };
+  if (total <= 600) return { base: 90, label: "90′ (30′)" };
+  if (total <= 800) return { base: 60, label: "60′ (20′)" };
+  if (total <= 1600) return { base: 30, label: "30′ (10′)" };
+  return { base: 0, label: 'Cannot move (over 1,600 coins)' };
+}

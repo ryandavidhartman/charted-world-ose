@@ -40,6 +40,28 @@ npm run extract    # re-read the Player's Guide after it changes (see below)
   library is loaded only when someone exports.
 - Progress is kept in the browser's local storage.
 
+## The official OSE character sheet
+
+The export can fill in Necrotic Gnome's official, fillable **Old-School Essentials
+Character Sheet** (both its standard and its item-encumbrance version), keeping
+it editable, and append the Charted World spell and background pages. The sheet
+is © Necrotic Gnome and is **not in this repository**. To use it:
+
+1. Download it free from <https://necroticgnome.com/products/old-school-essentials-character-sheet>
+   (a zip of two PDFs).
+2. Copy them into `public/ose-sheet/` as `standard.pdf` and
+   `item-encumbrance.pdf`. The folder is gitignored.
+
+The pages appended after the official sheet (spell sheet, background) are drawn
+in the official sheet's look, so the whole PDF matches: white paper, black ink,
+black label tabs and condensed capital headings in **Oswald** (SIL Open Font
+License, `public/fonts/Oswald-OFL.txt`), with EB Garamond for text. The
+Charted World sheet option keeps the books' own house style throughout.
+
+Without them, the site offers only its own Charted World sheet. The filler is in
+`src/officialSheet.ts`; it writes the sheet's form fields (see `officialFields`)
+in EB Garamond, the books' font.
+
 ## Where the data comes from
 
 - `src/data/pg.generated.ts` is **generated** from the *Player's Guide* source,

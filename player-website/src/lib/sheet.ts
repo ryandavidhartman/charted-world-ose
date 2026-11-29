@@ -6,11 +6,44 @@ import { maxLevel, nextLevelXp, ordinal, rowAt, spellList, spellsPerDay, thiefSk
 import { PG } from '../data/pg.generated';
 import { faithById, homelandById, peopleFor } from '../data/setting';
 import {
-  armourClass, favoredWeapons, finalScores, godOf, hitPoints, itemByName, languages, spent, xpBonus, type Character,
+  armourClass, encumbrance, equipmentWarnings, favoredWeapons, finalScores, freeItems, godOf, hitPoints, itemByName, languages, movement, spent, xpBonus, type Character,
 } from './character';
 import { plain } from './inline';
 
 const sign = (n: number) => (n > 0 ? `+${n}` : `${n}`);
+const plus = (n: number) => (n >= 0 ? `+${n}` : `${n}`);
+const WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'];
+
+/** "one 1st-level spell", "two 1st-level, two 2nd-level and one 3rd-level spells". */
+export function spellCount(perDay: number[]): string {
+  const parts = perDay.map((n, k) => (n ? `${WORDS[n] ?? n} ${ordinal(k + 1)}-level` : '')).filter(Boolean);
+  const total = perDay.reduce((a, b) => a + b, 0);
+  const list = parts.length > 1 ? `${parts.slice(0, -1).join(', ')} and ${parts.at(-1)}` : parts[0];
+  return `${list} spell${total > 1 ? 's' : ''}`;
+}
+
+/** A faith's name for the sheet: the demihumans' section is named by the god's people. */
+function faithLabel(id: string, title: string, god?: string): string {
+  if (id !== 'the-demihumans-and-humanoids') return title.split(':').slice(-1)[0].trim().replace(/^./, (ch) => ch.toUpperCase());
+  if (god && /Corellon|Rillifane|Sashelas/.test(god)) return 'The elven gods';
+  if (god === 'Aelvorn') return 'Aelvorn, the Light Below';
+  if (god && /Moradin|Clanggedin|Dumathoin|Abbathor/.test(god)) return 'The dwarven gods';
+  if (god === 'Yondalla') return 'Yondalla';
+  if (god === 'Garl Glittergold') return 'The gnome gods';
+  return 'The gods of the demihumans';
+}
+
+/** OSE's adventuring skills, as the official sheet lists them. */
+function adventuringSkills(cls?: string, str?: number) {
+  const demi = cls === 'dwarf' || cls === 'elf' || cls === 'halfling';
+  return [
+    { name: 'Listen at door', value: `${demi ? 2 : 1}-in-6` },
+    { name: 'Find secret door', value: `${cls === 'elf' ? 2 : 1}-in-6` },
+    { name: 'Find room trap', value: `${cls === 'dwarf' ? 2 : 1}-in-6` },
+    { name: 'Open stuck door', value: str ? `${openDoors(str)}-in-6` : '—' },
+    { name: 'Forage / hunt', value: '1-in-6' },
+  ];
+}
 
 export interface SheetData {
   name: string; className: string; level: number; homeland: string; people: string; alignment: string;
@@ -22,6 +55,7 @@ export interface SheetData {
   abilitiesText: string[]; armour: string; weapons: { name: string; damage: string; qualities: string }[];
   gear: string[]; gold: string; caster: boolean; arcane: boolean; spellsPerDay: string; spellList: string; spellNote: string;
   spellLevels: { level: number; perDay: number; book: SpellInfo[]; today: string[] }[];
+  movement: string; encumbrance: string; unarmouredAc: string; skills: { name: string; value: string }[]; warnings: string[];
   languages: string[]; literacy: string;
   forClerics: string[];
   background: { label: string; value: string }[]; oath: string; notes: string;
@@ -65,6 +99,7 @@ export function buildSheet(c: Character): SheetData {
   const gear = Object.entries(c.bought)
     .filter(([n]) => { const k = itemByName(n)?.kind; return k === 'gear' || k === 'ammo'; })
     .map(([n, q]) => (q > 1 ? `${n} ×${q}` : n));
+  gear.push(...freeItems(c));
   if (c.gift && h) gear.push(`${plain(h.fromHome)} (gift from home)`);
   const B = PG.background;
   const b = c.background;
@@ -89,7 +124,7 @@ export function buildSheet(c: Character): SheetData {
     className: cls?.name ?? '—', level: c.level,
     homeland: h?.name ?? '—', people: c.homeland ? peopleFor(c.homeland, c.classId) : '—',
     alignment: c.alignment ? ALIGNMENT_NAMES[c.alignment] : '—',
-    faith: cls?.serves === 'lamp' ? 'The Path of the Lamp' : faith ? faith.title.split(':').slice(-1)[0].trim() : '—',
+    faith: cls?.serves === 'lamp' ? 'The Path of the Lamp' : faith ? faithLabel(faith.id, faith.title, god?.name) : '—',
     god: cls?.serves === 'lamp' ? 'The Lamp' : god ? `${god.full} (${god.alignment})` : (c.god ?? '—'),
     favored: fav.join(' or '),
     abilities: ABILITIES.map((a) => ({ key: a, name: ABILITY_NAMES[a], score: scores[a], mod: s ? sign(stdMod(scores[a])) : '', note: notes[a] })),
@@ -97,7 +132,7 @@ export function buildSheet(c: Character): SheetData {
     hitDie: cls ? `${rowAt(cls.id, c.level).hd.replace('*', '')} HD (d${cls.hitDie})` : '—',
     ac: ac ? `${ac.desc} [${ac.asc}]` : '—',
     acNote: ac ? `${ac.armour}${ac.shield ? ', shield' : ''}${s && stdMod(s.DEX) ? `, DEX ${sign(stdMod(s.DEX))}` : ''}` : '',
-    thac0: cls ? `${rowAt(cls.id, c.level).thac0} [${sign(rowAt(cls.id, c.level).attackBonus)}]` : '19 [+0]',
+    thac0: cls ? `${rowAt(cls.id, c.level).thac0} [${plus(rowAt(cls.id, c.level).attackBonus)}]` : '19 [+0]',
     attack: s ? [`Melee ${sign(stdMod(s.STR))} to hit and damage`, `Missile ${sign(stdMod(s.DEX) + (cls?.id === 'halfling' ? 1 : 0))} to hit`] : [],
     saves: cls ? rowAt(cls.id, c.level).saves.map((v, i) => ({ name: SAVE_NAMES[i], value: v })) : [],
     magicSave: s && stdMod(s.WIS) ? `${sign(stdMod(s.WIS))} to saves against magic (Wisdom)` : '',
@@ -109,7 +144,7 @@ export function buildSheet(c: Character): SheetData {
     gold: c.gold !== undefined ? `${c.gold - spent(c)} gp (of ${c.gold})` : '—',
     caster: !!cls?.spellList, arcane: cls?.spellList === 'magic-user',
     spellsPerDay: !cls?.spellList ? '' : perDay.some((n) => n > 0)
-      ? perDay.map((n, k) => (n ? `${n} ${ordinal(k + 1)}` : '')).filter(Boolean).join(', ') + ` level a day, ${cls.spellList === 'magic-user' ? 'memorised each morning from your spell book' : 'prayed for each morning'}`
+      ? `${spellCount(perDay)} a day, ${cls.spellList === 'magic-user' ? 'memorised each morning from your spell book' : 'prayed for each morning'}`
       : 'None yet; from 2nd level, prayed for each morning',
     spellList: cls?.spellList === 'magic-user' ? 'Magic-user' : cls?.spellList === 'druid' ? 'Druid, with your homeland’s swaps' : cls?.spellList === 'cleric' ? 'Cleric' : '',
     spellNote: perDay.some((n) => n > 0) && !today.length ? 'No spells chosen yet: choose them on the Spells step.' : '',
@@ -118,6 +153,11 @@ export function buildSheet(c: Character): SheetData {
       book: spells.filter((sp) => c.spellBook.includes(sp.name)),
       today: (c.memorised[Number(lv)] ?? []).filter(Boolean),
     })) : [],
+    movement: (() => { const m = movement(c); return `${m.base}′ (${m.encounter}′) · ${m.overland} miles a day`; })(),
+    encumbrance: c.detailedEncumbrance ? (() => { const e = encumbrance(c); return `${e.total.toLocaleString('en-US')} coins (equipment ${e.eq}, coins ${e.tr})`; })() : '',
+    unarmouredAc: s ? `${9 - stdMod(s.DEX)} [${10 + stdMod(s.DEX)}]` : '—',
+    skills: adventuringSkills(cls?.id, s?.STR),
+    warnings: equipmentWarnings(c),
     languages: [...lang.known, ...c.extraLanguages.map((x) => x.trim()).filter(Boolean)], literacy: lang.literacy,
     forClerics: forClerics.map(plain),
     background: bg, oath: b.oath ?? '', notes: c.notes,

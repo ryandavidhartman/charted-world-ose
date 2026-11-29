@@ -75,20 +75,52 @@ export default function App() {
   );
 }
 
+type ExportChoice = 'standard' | 'item-encumbrance' | 'charted';
+const EXPORTS: { id: ExportChoice; label: string; note: string }[] = [
+  { id: 'standard', label: 'Official OSE character sheet', note: 'Necrotic Gnome’s fillable record sheet, filled in (you can keep editing it), followed by the Charted World spell and background pages.' },
+  { id: 'item-encumbrance', label: 'Official OSE sheet, item encumbrance', note: 'The same, with equipped and packed item slots for OSE’s optional item-based encumbrance.' },
+  { id: 'charted', label: 'Charted World sheet', note: 'Our own sheet in the Player’s Guide’s style (not a fillable form).' },
+];
+
 function SheetStep({ c }: StepProps) {
   const d = useMemo(() => buildSheet(c), [c]);
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState('');
+  const [avail, setAvail] = useState<Record<string, boolean>>({ charted: true });
+  const [choice, setChoice] = useState<ExportChoice>(() => {
+    try { return (localStorage.getItem('charted-world-export') as ExportChoice) || 'standard'; } catch { return 'standard'; }
+  });
+  useEffect(() => {
+    import('./officialFiles').then(async ({ officialAvailable }) => {
+      const [std, item] = await Promise.all([officialAvailable('standard'), officialAvailable('item-encumbrance')]);
+      setAvail({ standard: std, 'item-encumbrance': item, charted: true });
+    });
+  }, []);
+  const pick = avail[choice] === false ? 'charted' : choice;
+  const exportPdf = async () => {
+    setBusy(true); setErr('');
+    try {
+      const { downloadBlob, sheetBlob } = await import('./pdf');
+      if (pick === 'charted') downloadBlob(await sheetBlob(d), d.name);
+      else { const { officialSheetBlob } = await import('./officialSheet'); downloadBlob(await officialSheetBlob(c, d, pick), d.name); }
+    } catch (e) { setErr(String(e)); } finally { setBusy(false); }
+  };
   return (
     <section>
       <h2>Your character</h2>
       {d.complete.length > 0 && <p className="warn">Still to do: {d.complete.join(', ')}. You can export now, but the sheet will have gaps.</p>}
-      <button className="primary big" disabled={busy} onClick={async () => {
-        setBusy(true); setErr('');
-        try { const { downloadSheet } = await import('./pdf'); await downloadSheet(d); }
-        catch (e) { setErr(String(e)); }
-        finally { setBusy(false); }
-      }}>{busy ? 'Making the PDF…' : 'Export PDF'}</button>
+      {d.warnings.map((w) => <p key={w} className="warn">{w}</p>)}
+      <div className="exports">
+        {EXPORTS.map((x) => (
+          <label key={x.id} className={`export ${pick === x.id ? 'on' : ''} ${avail[x.id] === false ? 'off' : ''}`}>
+            <input type="radio" name="export" disabled={avail[x.id] === false} checked={pick === x.id}
+              onChange={() => { setChoice(x.id); try { localStorage.setItem('charted-world-export', x.id); } catch { /* storage unavailable */ } }} />
+            <strong>{x.label}</strong>
+            <span>{avail[x.id] === false ? 'Not installed on this site: copy the free sheet from ose-rpg.com into public/ose-sheet/ (see the README).' : x.note}</span>
+          </label>
+        ))}
+      </div>
+      <button className="primary big" disabled={busy} onClick={exportPdf}>{busy ? 'Making the PDF…' : 'Export PDF'}</button>
       {err && <p className="warn">The PDF could not be made: {err}</p>}
       <article className="sheet">
         <h3 className="sheet-name">{d.name}</h3>
@@ -110,6 +142,9 @@ function SheetStep({ c }: StepProps) {
               <dt>Weapons</dt><dd>{d.weapons.map((w) => `${w.name} ${w.damage}`).join(', ') || '—'}</dd>
               <dt>Equipment</dt><dd>{d.gear.join(', ') || '—'}</dd>
               <dt>Gold</dt><dd>{d.gold}</dd>
+              <dt>Movement</dt><dd>{d.movement}</dd>
+              {d.encumbrance && <><dt>Encumbrance</dt><dd>{d.encumbrance}</dd></>}
+              <dt>Skills</dt><dd>{d.skills.map((x) => `${x.name} ${x.value}`).join('; ')}</dd>
             </dl>
           </div>
         </div>

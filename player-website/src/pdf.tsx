@@ -1,5 +1,6 @@
 // The exported character sheet, in the books' house style. Loaded on demand,
 // so the PDF library is only downloaded when someone exports.
+import { createContext, useContext } from 'react';
 import { Document, Font, Page, StyleSheet, Text, View, pdf } from '@react-pdf/renderer';
 import type { SheetData } from './lib/sheet';
 import { ordinal } from './data/levels';
@@ -16,11 +17,18 @@ Font.register({
     { src: `${base}fonts/EBGaramond-BoldItalic.ttf`, fontWeight: 'bold', fontStyle: 'italic' },
   ],
 });
+Font.register({
+  family: 'Oswald',   // SIL Open Font License (public/fonts/Oswald-OFL.txt); headings in the OSE sheet's style
+  fonts: [{ src: `${base}fonts/Oswald-SemiBold.woff`, fontWeight: 600 }, { src: `${base}fonts/Oswald-Bold.woff`, fontWeight: 700 }],
+});
 Font.registerHyphenationCallback((w) => [w]);
 
+export type Theme = 'charted' | 'ose';
 const RED = '#8b1a1a', INK = '#1c1712', PAPER = '#fbf6ea', BAND = '#f1e8d4', RULE = '#d9c9ad';
 
-const st = StyleSheet.create({
+// The house style (cream, red Uncial), and the official OSE sheet's look (white, black, condensed capitals),
+// for pages appended to the official sheet so the whole PDF reads as one.
+const house = StyleSheet.create({
   page: { backgroundColor: PAPER, color: INK, fontFamily: 'EBG', fontSize: 9.5, padding: 34, paddingTop: 30 },
   head: { flexDirection: 'row', justifyContent: 'space-between', borderBottom: `1pt solid ${RED}`, paddingBottom: 4, marginBottom: 8 },
   series: { fontFamily: 'Uncial', color: RED, fontSize: 11 },
@@ -46,24 +54,59 @@ const st = StyleSheet.create({
   dot: { width: 8 },
   foot: { position: 'absolute', bottom: 18, left: 34, right: 34, flexDirection: 'row', justifyContent: 'space-between', fontSize: 8, fontStyle: 'italic' },
   lines: { borderBottom: `0.5pt solid ${RULE}`, height: 14 },
+  tab: { fontWeight: 'bold' },
+  subLabel: { fontSize: 8.5, fontWeight: 'bold', marginTop: 3, marginBottom: 1 },
+  rowLabel: { fontWeight: 'bold', width: 110 },
 });
+const ose = StyleSheet.create({
+  ...house,
+  page: { backgroundColor: '#ffffff', color: '#000000', fontFamily: 'EBG', fontSize: 9.5, padding: 30, paddingTop: 26 },
+  head: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-end', borderBottom: '2pt solid #000000', paddingBottom: 3, marginBottom: 8 },
+  series: { fontFamily: 'Oswald', fontWeight: 700, fontSize: 15, textTransform: 'uppercase', letterSpacing: 0.4 },
+  sheetTitle: { fontFamily: 'Oswald', fontWeight: 600, fontSize: 9, textTransform: 'uppercase', letterSpacing: 2.2 },
+  name: { fontFamily: 'Oswald', fontWeight: 700, fontSize: 22, textTransform: 'uppercase', marginBottom: 1 },
+  sub: { fontSize: 10.5, fontStyle: 'italic', marginBottom: 6 },
+  h: { fontFamily: 'Oswald', fontWeight: 700, fontSize: 14, textTransform: 'uppercase', marginTop: 9, marginBottom: 3 },
+  box: { border: '1pt solid #000000', padding: 5 },
+  kv: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', borderBottom: '0.6pt solid #000000', paddingVertical: 1.5 },
+  k: { fontWeight: 'bold' },
+  lines: { borderBottom: '0.6pt solid #000000', height: 15 },
+  foot: { position: 'absolute', bottom: 16, left: 30, right: 30, flexDirection: 'row', justifyContent: 'space-between', fontSize: 7.5 },
+  tab: { fontFamily: 'Oswald', fontWeight: 600, fontSize: 8.5, textTransform: 'uppercase', backgroundColor: '#000000', color: '#ffffff', paddingHorizontal: 4, paddingVertical: 1.5, letterSpacing: 0.3 },
+  subLabel: { fontFamily: 'Oswald', fontWeight: 600, fontSize: 7.5, textTransform: 'uppercase', backgroundColor: '#000000', color: '#ffffff', paddingHorizontal: 3, paddingVertical: 1, alignSelf: 'flex-start', marginTop: 4, marginBottom: 2, letterSpacing: 0.3 },
+  rowLabel: { fontFamily: 'Oswald', fontWeight: 600, fontSize: 8.5, textTransform: 'uppercase', backgroundColor: '#000000', color: '#ffffff', paddingHorizontal: 4, paddingVertical: 1.5, width: 104, marginRight: 6, letterSpacing: 0.3 },
+});
+const STYLES: Record<Theme, typeof house> = { charted: house, ose: ose as unknown as typeof house };
+const Th = createContext<Theme>('charted');
+const useSt = () => STYLES[useContext(Th)];
+/** Oswald has Latin-1 only: names with other letters (Kāne) fall back to EB Garamond. */
+const latin1 = (t: string) => /^[\u0000-\u00ff’‘“”–—′]*$/.test(t);
 
 function KV({ k, v }: { k: string; v: string }) {
-  return <View style={st.kv}><Text style={st.k}>{k}</Text><Text>{v || '—'}</Text></View>;
+  const st = useSt();
+  return <View style={st.kv}><Text style={st.tab}>{k}</Text><Text>{v || '—'}</Text></View>;
 }
 function Bullets({ items }: { items: string[] }) {
+  const st = useSt();
   return <View>{items.map((t, i) => <View key={i} style={st.bullet}><Text style={st.dot}>•</Text><Text style={{ flex: 1 }}>{t}</Text></View>)}</View>;
 }
-function Foot() {
+function Foot({ what }: { what: string }) {
+  const st = useSt();
+  if (useContext(Th) === 'ose') return <View style={st.foot} fixed><Text>The Charted World · {what} · for use with Old-School Essentials</Text></View>;
   return <View style={st.foot} fixed><Text>Player’s Guide character sheet</Text><Text render={({ pageNumber }) => String(pageNumber)} /></View>;
 }
 
-export function SheetDocument({ d }: { d: SheetData }) {
+/** The whole house-style sheet, or (extrasOnly) just the spell and background pages, to append to the official OSE sheet. */
+export function SheetDocument({ d, size = 'LETTER', extrasOnly = false, theme = 'charted' }: { d: SheetData; size?: 'LETTER' | 'A4'; extrasOnly?: boolean; theme?: Theme }) {
+  const st = STYLES[theme];
+  const nameStyle = [st.name, theme === 'ose' && !latin1(d.name) ? { fontFamily: 'EBG', textTransform: 'none' as const } : {}];
   return (
+    <Th.Provider value={theme}>
     <Document title={`${d.name}: a character of the Charted World`} author="The Charted World character generator">
-      <Page size="LETTER" style={st.page}>
+      {extrasOnly ? null : (
+      <Page size={size} style={st.page}>
         <View style={st.head}><Text style={st.series}>The Charted World</Text><Text style={st.sheetTitle}>Character sheet · Old-School Essentials</Text></View>
-        <Text style={st.name}>{d.name}</Text>
+        <Text style={nameStyle}>{d.name}</Text>
         <Text style={st.sub}>{d.className}, level {d.level} · {d.homeland} · {d.alignment}{d.god !== '—' ? ` · serves ${d.god}` : ''}</Text>
 
         <View style={st.row}>
@@ -78,6 +121,11 @@ export function SheetDocument({ d }: { d: SheetData }) {
             <Text style={st.h}>Saving throws</Text>
             {d.saves.map((s) => <KV key={s.name} k={s.name} v={String(s.value)} />)}
             {d.magicSave ? <Text style={[st.small, { marginTop: 2, fontStyle: 'italic' }]}>{d.magicSave}</Text> : null}
+            <Text style={st.h}>Movement and skills</Text>
+            <KV k="Movement" v={d.movement} />
+            {d.encumbrance ? <KV k="Encumbrance" v={d.encumbrance} /> : null}
+            <KV k="Unarmoured AC" v={d.unarmouredAc} />
+            {d.skills.map((x) => <KV key={x.name} k={x.name} v={x.value} />)}
           </View>
           <View style={st.col}>
             <View style={[st.row, { marginTop: 10 }]}>
@@ -111,41 +159,42 @@ export function SheetDocument({ d }: { d: SheetData }) {
             <View style={{ marginTop: 4 }}><KV k="Gold" v={d.gold} /></View>
           </View>
         </View>
-        <Foot />
+        <Foot what="character sheet" />
       </Page>
+      )}
 
       {d.caster ? (
-        <Page size="LETTER" style={st.page}>
+        <Page size={size} style={st.page}>
           <View style={st.head}><Text style={st.series}>The Charted World</Text><Text style={st.sheetTitle}>Spell sheet</Text></View>
-          <Text style={st.name}>{d.name}</Text>
+          <Text style={nameStyle}>{d.name}</Text>
           <Text style={st.sub}>{d.className}, level {d.level} · {d.spellList} spell list</Text>
           <KV k="Spells per day" v={d.spellsPerDay} />
           {d.spellLevels.map((l) => (
             <View key={l.level} wrap={false} style={{ marginTop: 2 }}>
               <Text style={[st.h, { fontSize: 10.5, marginTop: 5, marginBottom: 1 }]}>{ordinal(l.level)}-level spells · {l.perDay ? `${l.perDay} a day` : 'not yet'}</Text>
-              {d.arcane ? <Text style={[st.small, { fontWeight: 'bold', marginBottom: 1 }]}>Spell book</Text> : null}
+              {d.arcane ? <Text style={st.subLabel}>Spell book</Text> : null}
               {d.arcane ? l.book.map((b) => (
                 <View key={b.name} style={st.kv}><Text style={{ flex: 1 }}><Text style={st.k}>{b.name}</Text>{b.summary ? `: ${b.summary}` : ''}</Text><Text style={st.small}>{b.duration} · {b.range} · p{b.page}</Text></View>
               )) : null}
               {d.arcane ? Array.from({ length: Math.max(1, l.perDay + 1 - l.book.length) }, (_, k) => <View key={`b${k}`} style={st.lines} />) : null}
-              <Text style={[st.small, { fontWeight: 'bold', marginTop: 3 }]}>{d.arcane ? 'Memorised today' : 'Prayed for today'}</Text>
+              <Text style={st.subLabel}>{d.arcane ? 'Memorised today' : 'Prayed for today'}</Text>
               {Array.from({ length: Math.max(l.perDay, l.today.length, 1) }, (_, k) => (
                 <View key={`t${k}`} style={st.lines}><Text>{l.today[k] ?? ''}</Text></View>
               ))}
             </View>
           ))}
-          <Foot />
+          <Foot what="spell sheet" />
         </Page>
       ) : null}
 
-      <Page size="LETTER" style={st.page}>
+      <Page size={size} style={st.page}>
         <View style={st.head}><Text style={st.series}>The Charted World</Text><Text style={st.sheetTitle}>Background sheet</Text></View>
-        <Text style={st.name}>{d.name}</Text>
-        <Text style={st.sub}>{d.people === d.homeland ? d.homeland : `${d.homeland} (${d.people})`}</Text>
+        <Text style={nameStyle}>{d.name}</Text>
+        <Text style={st.sub}>{d.homeland.toLowerCase().includes(d.people.toLowerCase().replace(/^the /, '')) ? d.homeland : `${d.homeland} (${d.people})`}</Text>
         <Text style={st.h}>Background</Text>
         {d.background.map((b) => (
           <View key={b.label} style={[st.kv, { alignItems: 'flex-start' }]}>
-            <Text style={[st.k, { width: 110 }]}>{b.label}</Text><Text style={{ flex: 1 }}>{b.value || ' '}</Text>
+            <Text style={st.rowLabel}>{b.label}</Text><Text style={{ flex: 1 }}>{b.value || ' '}</Text>
           </View>
         ))}
         <KV k="A favorite oath" v={d.oath ? `“${d.oath}”` : ''} />
@@ -153,9 +202,10 @@ export function SheetDocument({ d }: { d: SheetData }) {
         <Text style={st.h}>Notes</Text>
         {d.notes ? <Text>{d.notes}</Text> : null}
         {Array.from({ length: d.notes ? 8 : 14 }, (_, i) => <View key={i} style={st.lines} />)}
-        <Foot />
+        <Foot what="background sheet" />
       </Page>
     </Document>
+    </Th.Provider>
   );
 }
 
@@ -170,3 +220,18 @@ export async function downloadSheet(d: SheetData) {
 }
 
 export async function sheetBlob(d: SheetData) { return pdf(<SheetDocument d={d} />).toBlob(); }
+
+/** Only the spell and background pages, at A4, as bytes to append to the official OSE sheet. */
+export async function sheetExtrasBytes(d: SheetData) {
+  const blob = await pdf(<SheetDocument d={d} size="A4" extrasOnly theme="ose" />).toBlob();
+  return new Uint8Array(await blob.arrayBuffer());
+}
+
+export function downloadBlob(blob: Blob, name: string) {
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = `${name.replace(/[^\w\s-]/g, '').trim().replace(/\s+/g, '_') || 'character'}.pdf`;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(url), 10000);
+}
