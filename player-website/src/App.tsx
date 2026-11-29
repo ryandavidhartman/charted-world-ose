@@ -2,7 +2,7 @@ import { Fragment, useEffect, useMemo, useState } from 'react';
 import { blankCharacter, type Character } from './lib/character';
 import { buildSheet } from './lib/sheet';
 import {
-  AbilitiesStep, BackgroundStep, ClassStep, EquipmentStep, FaithStep, HomelandStep, LanguagesStep, NameStep,
+  AbilitiesStep, BackgroundStep, ClassStep, EquipmentStep, FaithStep, HomelandStep, LanguagesStep, NameStep, SpellsStep,
   type StepProps,
 } from './steps';
 
@@ -12,6 +12,7 @@ const STEPS: { title: string; short: string; Body: (p: StepProps) => React.React
   { title: 'Homeland', short: '2 Homeland', Body: HomelandStep },
   { title: 'Class', short: '3 Class', Body: ClassStep },
   { title: 'Alignment and faith', short: '4 Faith', Body: FaithStep },
+  { title: 'Spells', short: 'Spells', Body: SpellsStep },
   { title: 'Languages', short: '5 Languages', Body: LanguagesStep },
   { title: 'Equipment', short: '6 Equipment', Body: EquipmentStep },
   { title: 'Name', short: '7 Name', Body: NameStep },
@@ -22,7 +23,12 @@ const STEPS: { title: string; short: string; Body: (p: StepProps) => React.React
 function load(): Character {
   try {
     const raw = localStorage.getItem(STORE);
-    if (raw) return { ...blankCharacter(), ...JSON.parse(raw) };
+    if (raw) {
+      const saved = JSON.parse(raw);
+      if (saved.spell && !saved.spellBook) { saved.spellBook = [saved.spell]; saved.prepared = [saved.spell]; }   // older saves
+      delete saved.spell;
+      return { ...blankCharacter(), ...saved };
+    }
   } catch { /* private mode or blocked storage: start fresh */ }
   return blankCharacter();
 }
@@ -34,12 +40,22 @@ export default function App() {
     try { localStorage.setItem(STORE, JSON.stringify(c)); } catch { /* storage unavailable */ }
   }, [c]);
   const set = (patch: Partial<Character>) => setC((x) => ({ ...x, ...patch }));
+  const started = JSON.stringify(c) !== JSON.stringify(blankCharacter());
+  const newCharacter = () => {
+    if (started && !confirm('Start a new character? This clears the current one; export its PDF first if you want to keep it.')) return;
+    setC(blankCharacter());
+    setStep(0);
+    window.scrollTo(0, 0);
+  };
   const { Body } = STEPS[step];
   return (
     <div className="app">
       <header>
         <div className="series">The Charted World</div>
-        <div className="subtitle">Character generator for Old-School Essentials, following the Player’s Guide</div>
+        <div className="header-row">
+          <div className="subtitle">Character generator for Old-School Essentials, following the Player’s Guide</div>
+          <button className="new" onClick={newCharacter}>New character</button>
+        </div>
       </header>
       <nav>
         {STEPS.map((s, i) => (
@@ -54,9 +70,7 @@ export default function App() {
         </div>
       </main>
       <footer>
-        <button className="link" onClick={() => { if (confirm('Start a new character? This clears the current one.')) { setC(blankCharacter()); setStep(0); } }}>
-          Start a new character
-        </button>
+        <button className="link" onClick={newCharacter}>Start a new character</button>
         <span>Your progress is kept in this browser.</span>
       </footer>
     </div>
@@ -98,7 +112,9 @@ function SheetStep({ c }: StepProps) {
               <dt>Weapons</dt><dd>{d.weapons.map((w) => `${w.name} ${w.damage}`).join(', ') || '—'}</dd>
               <dt>Equipment</dt><dd>{d.gear.join(', ') || '—'}</dd>
               <dt>Gold</dt><dd>{d.gold}</dd>
-              {d.spell && <><dt>Spell</dt><dd>{d.spell}</dd></>}
+              {d.spellBook.length > 0 && <><dt>Spell book</dt><dd>{d.spellBook.join(', ')}</dd></>}
+              {d.prepared.length > 0 && <><dt>{d.spellBook.length ? 'Memorised today' : 'Prayed for today'}</dt><dd>{d.prepared.join(', ')}</dd></>}
+              {d.spellNote && <><dt>Spells</dt><dd>{d.spellNote}</dd></>}
             </dl>
           </div>
         </div>

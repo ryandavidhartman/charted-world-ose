@@ -29,7 +29,7 @@ for (const k of cases) {
   c.homeland = k.homeland; c.classId = k.classId; c.alignment = k.align; c.hpRoll = 4; c.gold = 140;
   const faith = HOMELAND_FAITHS[k.homeland][0];
   if ('god' in k) { c.faith = k.classId === 'lampkeeper' ? 'qasirah-the-gods-of-the-oasis-cities' : faith; c.god = k.god; }
-  if ('spell' in k) c.spell = k.spell;
+  if ('spell' in k) { c.prepared = [k.spell]; if (k.classId !== 'shaman') c.spellBook = [k.spell]; }
   const cls = classById(k.classId);
   const fav = favoredWeapons(c);
   for (const b of k.buy) {

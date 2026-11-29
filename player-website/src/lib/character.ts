@@ -1,5 +1,5 @@
 import {
-  ABILITIES, ARMOUR, AMMO, GEAR, WEAPONS, classById, intLanguages, stdMod, xpModifier,
+  ABILITIES, ARMOUR, AMMO, GEAR, WEAPONS, advancedBookSize, classById, intLanguages, stdMod, xpModifier,
   type Ability, type Alignment, type ClassId, type Item,
 } from '../data/ose';
 import { ALIGNMENT_LANGUAGE, favoredToOse, homelandById, nativeTongue, godsOf, type God } from '../data/setting';
@@ -45,7 +45,9 @@ export interface Character {
   goldDice?: number[];
   bought: Record<string, number>;     // item name -> quantity
   gift: boolean;                      // optional rule: a gift from home
-  spell?: string;
+  spellBook: string[];               // arcane casters: the spells in their book
+  prepared: string[];                // spells memorised or prayed for today
+  advancedBook: boolean;             // optional rule: advanced spell book (more beginning spells, by INT)
   name: string;
   background: Background;
   notes: string;
@@ -55,6 +57,7 @@ export const blankCharacter = (): Character => ({
   method: '3d6-in-order', rolls: [], order: [0, 1, 2, 3, 4, 5],
   manual: { STR: 10, INT: 10, WIS: 10, DEX: 10, CON: 10, CHA: 10 },
   lowered: {}, raised: {}, rerollLow: false, extraLanguages: [], bought: {}, gift: false,
+  spellBook: [], prepared: [], advancedBook: false,
   name: '', background: {}, notes: '',
 });
 
@@ -141,4 +144,13 @@ export function languages(c: Character, s: Record<Ability, number> | null): { kn
 
 export function xpBonus(c: Character, s: Record<Ability, number>) {
   return c.classId ? xpModifier(classById(c.classId), s) : 0;
+}
+
+/** How many spells a 1st-level caster has in their book, and may prepare today. */
+export function spellSlots(c: Character, s: Record<Ability, number> | null) {
+  const cls = c.classId ? classById(c.classId) : undefined;
+  if (!cls?.spellList || !cls.spellsAtFirst) return { book: 0, prepared: 0, arcane: false };
+  const arcane = cls.spellList === 'magic-user';
+  const book = arcane ? (c.advancedBook && s ? advancedBookSize(s.INT) : cls.spellsAtFirst) : 0;
+  return { book, prepared: cls.spellsAtFirst, arcane };
 }

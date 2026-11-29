@@ -14,6 +14,8 @@ export const ALIGNMENT_NAMES: Record<Alignment, string> = { L: 'Lawful', N: 'Neu
 export type ClassId =
   | 'cleric' | 'fighter' | 'magic-user' | 'thief' | 'dwarf' | 'elf' | 'halfling' | 'shaman' | 'lampkeeper';
 
+export type SpellList = 'magic-user' | 'druid' | 'cleric';
+
 export interface ClassDef {
   id: ClassId;
   name: string;
@@ -30,7 +32,7 @@ export interface ClassDef {
   /** Armour the class may wear: leather/chain/plate, and whether shields are allowed. */
   armourAllowed: { armours: ('Leather' | 'Chain mail' | 'Plate mail')[]; shield: boolean };
   spellsAtFirst: number;
-  spellList?: 'magic-user' | 'druid';
+  spellList?: SpellList;
   languages?: string[];      // demihuman class languages ("Common" is Aurelian in the Charted World)
   cannotLower?: Ability[];
   serves: 'god' | 'lamp' | 'none';
@@ -43,7 +45,7 @@ export const CLASSES: ClassDef[] = [
     id: 'cleric', name: 'Cleric', hitDie: 6, primes: ['WIS'], minimums: {}, maxLevel: 14, xpToSecond: 1500,
     saves: [11, 12, 14, 16, 15], armour: 'Any, including shields', weapons: 'Blunt weapons only, and your god’s favored weapon',
     weaponRule: 'blunt', armourAllowed: { armours: ['Leather', 'Chain mail', 'Plate mail'], shield: true },
-    spellsAtFirst: 0, serves: 'god',
+    spellsAtFirst: 0, spellList: 'cleric', serves: 'god',
     abilities: [
       'Divine magic: prays for spells from 2nd level (cleric list).',
       'Turning the undead: roll 2d6 (at 1st level: skeleton 7+, zombie 9+, ghoul 11+).',
@@ -125,7 +127,7 @@ export const CLASSES: ClassDef[] = [
     id: 'lampkeeper', name: 'Lampkeeper (cleric)', hitDie: 6, primes: ['WIS'], minimums: {}, maxLevel: 14, xpToSecond: 1500,
     saves: [11, 12, 14, 16, 15], armour: 'Any, including shields', weapons: 'Blunt weapons only',
     weaponRule: 'blunt', armourAllowed: { armours: ['Leather', 'Chain mail', 'Plate mail'], shield: true },
-    spellsAtFirst: 0, serves: 'lamp', homelands: ['qasirah'],
+    spellsAtFirst: 0, spellList: 'cleric', serves: 'lamp', homelands: ['qasirah'],
     abilities: [
       'Uses the cleric class; draws power from the Lamp, not a god. Must be Lawful or Neutral.',
       'Turns undead and ghuls at +1 level (at 1st level: skeleton 5+, zombie 7+, ghoul 9+).',
@@ -227,9 +229,46 @@ export function canUseWeapon(cls: ClassDef, weapon: string, favored: string[]): 
 }
 
 // ---- spells ------------------------------------------------------------------
-export const SPELLS: Record<'magic-user' | 'druid', string[]> = {
-  'magic-user': ['Charm Person', 'Detect Magic', 'Floating Disc', 'Hold Portal', 'Light', 'Magic Missile', 'Protection from Evil',
-    'Read Languages', 'Read Magic', 'Shield', 'Sleep', 'Ventriloquism'],
-  druid: ['Animal Friendship', 'Detect Danger', 'Entangle', 'Faerie Fire', 'Invisibility to Animals', 'Locate Plant or Animal',
-    'Predict Weather', 'Speak with Animals'],
+export interface Spell { name: string; duration: string; range: string; summary: string }
+
+// 1st-level spells, with durations and ranges from the OSE Player's Book; the summaries are short
+// reminders, not the full rules.
+export const SPELLS: Record<SpellList, Spell[]> = {
+  'magic-user': [
+    { name: 'Charm Person', duration: 'One or more days', range: '120′', summary: 'One person (save vs. spells) regards the caster as a trusted friend.' },
+    { name: 'Detect Magic', duration: '2 turns', range: '60′', summary: 'Enchanted objects, areas and creatures in range glow.' },
+    { name: 'Floating Disc', duration: '6 turns', range: '6′', summary: 'A floating disc follows the caster, carrying up to 5,000 coins’ weight.' },
+    { name: 'Hold Portal', duration: '2d6 turns', range: '10′', summary: 'Magically holds a door, gate or similar portal shut.' },
+    { name: 'Light', duration: '6 turns +1 per level', range: '120′', summary: 'Light in a 15′ radius, or (reversed) darkness; can blind a creature (save vs. spells).' },
+    { name: 'Magic Missile', duration: '1 turn', range: '150′', summary: 'A glowing dart that never misses, for 1d6+1 damage.' },
+    { name: 'Protection from Evil', duration: '6 turns', range: 'The caster', summary: 'Enchanted and evil creatures’ attacks suffer −1; enchanted creatures cannot touch the caster.' },
+    { name: 'Read Languages', duration: '2 turns', range: 'The caster', summary: 'The caster understands written words in any language, but not magical script.' },
+    { name: 'Read Magic', duration: '1 turn', range: 'The caster', summary: 'Deciphers magical script on scrolls and in spell books.' },
+    { name: 'Shield', duration: '2 turns', range: 'The caster', summary: 'Magical armour: AC 2 [17] against missiles, AC 4 [15] against other attacks.' },
+    { name: 'Sleep', duration: '4d4 turns', range: '240′', summary: '2d8 HD of creatures of up to 4 HD (or one 4+1 HD creature) fall asleep; no save.' },
+    { name: 'Ventriloquism', duration: '2 turns', range: '60′', summary: 'The caster’s voice seems to come from anywhere in range.' },
+  ],
+  druid: [
+    { name: 'Animal Friendship', duration: 'Permanent', range: '10′', summary: 'An animal becomes the caster’s loyal companion (save vs. spells).' },
+    { name: 'Detect Danger', duration: '6 turns outdoors, 3 turns otherwise', range: '5′ per level', summary: 'The caster senses hazards and hostile creatures, plants and places.' },
+    { name: 'Entangle', duration: '1 turn', range: '80′', summary: 'Plants grasp and hold creatures in the area.' },
+    { name: 'Faerie Fire', duration: '1 turn', range: '60′', summary: 'Outlines creatures or objects in pale fire: attacks against them gain +2.' },
+    { name: 'Invisibility to Animals', duration: '1 turn', range: 'The caster', summary: 'Normal animals cannot see the caster.' },
+    { name: 'Locate Plant or Animal', duration: '6 turns', range: '120′', summary: 'Senses the direction of a chosen kind of plant or animal.' },
+    { name: 'Predict Weather', duration: 'Instant', range: '1 mile', summary: 'Learns the weather for the next 12 hours.' },
+    { name: 'Speak with Animals', duration: '6 turns', range: '30′', summary: 'The caster can talk with one kind of animal.' },
+  ],
+  cleric: [
+    { name: 'Cure Light Wounds', duration: 'Instant', range: 'The caster or a creature touched', summary: 'Heals 1d6+1 hit points or cures paralysis; reversed, causes wounds.' },
+    { name: 'Detect Evil', duration: '6 turns', range: '120′', summary: 'Evilly enchanted objects and creatures with evil intent glow.' },
+    { name: 'Detect Magic', duration: '2 turns', range: '60′', summary: 'Enchanted objects, areas and creatures in range glow.' },
+    { name: 'Light', duration: '12 turns', range: '120′', summary: 'Light in a 15′ radius, or (reversed) darkness; can blind a creature (save vs. spells).' },
+    { name: 'Protection from Evil', duration: '12 turns', range: 'The caster', summary: 'Enchanted and evil creatures’ attacks suffer −1; enchanted creatures cannot touch the caster.' },
+    { name: 'Purify Food and Water', duration: 'Permanent', range: '10′', summary: 'Makes spoiled or poisoned food and water safe.' },
+    { name: 'Remove Fear', duration: '2 turns', range: 'The caster or a creature touched', summary: 'Calms a creature and grants a save against magical fear; reversed, causes fear.' },
+    { name: 'Resist Cold', duration: '6 turns', range: '30′', summary: 'Allies in range are unharmed by normal cold and resist magical cold.' },
+  ],
 };
+
+/** Spells in a 1st-level arcane caster's book under the optional advanced spell book rules (OSE p132). */
+export function advancedBookSize(int: number) { return int <= 5 ? 1 : int <= 9 ? 2 : int <= 14 ? 3 : int <= 17 ? 4 : 5; }

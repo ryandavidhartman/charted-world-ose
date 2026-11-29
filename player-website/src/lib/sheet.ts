@@ -1,6 +1,6 @@
 import {
-  ABILITIES, ABILITY_NAMES, ALIGNMENT_NAMES, SAVE_NAMES, chaReactions, chaRetainers, classById, initiativeMod, openDoors, stdMod,
-  type Ability,
+  ABILITIES, ABILITY_NAMES, ALIGNMENT_NAMES, SAVE_NAMES, SPELLS, chaReactions, chaRetainers, classById, initiativeMod, openDoors, stdMod,
+  type Ability, type Spell,
 } from '../data/ose';
 import { PG } from '../data/pg.generated';
 import { faithById, homelandById, peopleFor } from '../data/setting';
@@ -19,7 +19,7 @@ export interface SheetData {
   saves: { name: string; value: number }[]; magicSave: string;
   xp: string; xpToSecond: string; xpBonus: string; maxLevel: number;
   abilitiesText: string[]; armour: string; weapons: { name: string; damage: string; qualities: string }[];
-  gear: string[]; gold: string; spell: string; languages: string[]; literacy: string;
+  gear: string[]; gold: string; spellBook: string[]; prepared: string[]; spellNote: string; spellDetails: Spell[]; languages: string[]; literacy: string;
   forClerics: string[];
   background: { label: string; value: string }[]; oath: string; notes: string;
   complete: string[];   // missing pieces, if any
@@ -38,6 +38,7 @@ export function buildSheet(c: Character): SheetData {
   if (!c.alignment) missing.push('alignment');
   if (cls?.serves === 'god' && !god) missing.push('god');
   if (c.gold === undefined) missing.push('starting gold');
+  if (cls?.spellsAtFirst && !c.prepared.length) missing.push('spells');
   if (!c.name.trim()) missing.push('name');
 
   const scores = s ?? ({ STR: 0, INT: 0, WIS: 0, DEX: 0, CON: 0, CHA: 0 } as Record<Ability, number>);
@@ -100,7 +101,9 @@ export function buildSheet(c: Character): SheetData {
     abilitiesText: cls?.abilities ?? [], armour: cls?.armour ?? '',
     weapons, gear,
     gold: c.gold !== undefined ? `${c.gold - spent(c)} gp (of ${c.gold})` : '—',
-    spell: c.spell ?? '',
+    spellBook: c.spellBook, prepared: c.prepared,
+    spellDetails: cls?.spellList ? SPELLS[cls.spellList].filter((sp) => c.spellBook.includes(sp.name) || c.prepared.includes(sp.name)) : [],
+    spellNote: cls?.spellList === 'cleric' ? 'Spells from 2nd level (cleric list).' : cls?.spellList && !c.prepared.length ? 'No spell chosen yet.' : '',
     languages: [...lang.known, ...c.extraLanguages.filter(Boolean)], literacy: lang.literacy,
     forClerics: forClerics.map(plain),
     background: bg, oath: b.oath ?? '', notes: c.notes,

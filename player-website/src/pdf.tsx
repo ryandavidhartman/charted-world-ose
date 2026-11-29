@@ -96,7 +96,16 @@ export function SheetDocument({ d }: { d: SheetData }) {
         </View>
 
         <Text style={st.h}>Class abilities</Text>
-        <View style={st.box}><Bullets items={[`Armour: ${d.armour}.`, ...d.abilitiesText, ...(d.spell ? [`Spell: ${d.spell}.`] : [])]} /></View>
+        <View style={st.box}><Bullets items={[`Armour: ${d.armour}.`, ...d.abilitiesText]} /></View>
+        {d.spellBook.length || d.prepared.length || d.spellNote ? (
+          <View>
+            <Text style={st.h}>Spells</Text>
+            {d.spellBook.length ? <KV k="Spell book" v={d.spellBook.join(', ')} /> : null}
+            {d.prepared.length ? <KV k={d.spellBook.length ? 'Memorised today' : 'Prayed for today'} v={d.prepared.join(', ')} /> : null}
+            {d.spellDetails.map((sp) => <Text key={sp.name} style={st.small}><Text style={st.k}>{sp.name}</Text> ({sp.duration}; range {sp.range}). {sp.summary}</Text>)}
+            {d.spellNote ? <Text style={[st.small, { fontStyle: 'italic' }]}>{d.spellNote}</Text> : null}
+          </View>
+        ) : null}
 
         <View style={st.row}>
           <View style={st.col}>
