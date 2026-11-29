@@ -1,7 +1,8 @@
 import {
-  ABILITIES, ABILITY_NAMES, ALIGNMENT_NAMES, SAVE_NAMES, SPELLS, chaReactions, chaRetainers, classById, initiativeMod, openDoors, stdMod,
-  type Ability, type Spell,
+  ABILITIES, ABILITY_NAMES, ALIGNMENT_NAMES, SAVE_NAMES, chaReactions, chaRetainers, classById, initiativeMod, openDoors, stdMod,
+  type Ability,
 } from '../data/ose';
+import { maxLevel, nextLevelXp, ordinal, rowAt, spellList, spellsPerDay, thiefSkills, turning, type SpellInfo } from '../data/levels';
 import { PG } from '../data/pg.generated';
 import { faithById, homelandById, peopleFor } from '../data/setting';
 import {
@@ -17,9 +18,11 @@ export interface SheetData {
   abilities: { key: Ability; name: string; score: number; mod: string; note: string }[];
   hp: string; hitDie: string; ac: string; acNote: string; thac0: string; attack: string[];
   saves: { name: string; value: number }[]; magicSave: string;
-  xp: string; xpToSecond: string; xpBonus: string; maxLevel: number;
+  xp: string; nextLevel: string; xpBonus: string; maxLevel: number;
   abilitiesText: string[]; armour: string; weapons: { name: string; damage: string; qualities: string }[];
-  gear: string[]; gold: string; spellBook: string[]; prepared: string[]; spellNote: string; spellDetails: Spell[]; caster: boolean; spellsPerDay: string; spellList: string; languages: string[]; literacy: string;
+  gear: string[]; gold: string; caster: boolean; arcane: boolean; spellsPerDay: string; spellList: string; spellNote: string;
+  spellLevels: { level: number; perDay: number; book: SpellInfo[]; today: string[] }[];
+  languages: string[]; literacy: string;
   forClerics: string[];
   background: { label: string; value: string }[]; oath: string; notes: string;
   complete: string[];   // missing pieces, if any
@@ -34,11 +37,13 @@ export function buildSheet(c: Character): SheetData {
   if (!s) missing.push('ability scores');
   if (!h) missing.push('homeland');
   if (!cls) missing.push('class');
-  if (c.hpRoll === undefined) missing.push('hit points');
+  if (s && hitPoints(c, s) === undefined) missing.push('hit points');
   if (!c.alignment) missing.push('alignment');
   if (cls?.serves === 'god' && !god) missing.push('god');
   if (c.gold === undefined) missing.push('starting gold');
-  if (cls?.spellsAtFirst && !c.prepared.length) missing.push('spells');
+  const today = Object.values(c.memorised).flat().filter(Boolean);
+  const perDay = cls?.spellList ? spellsPerDay(cls.id, c.level) : [];
+  if (perDay.some((n) => n > 0) && !today.length) missing.push('spells');
   if (!c.name.trim()) missing.push('name');
 
   const scores = s ?? ({ STR: 0, INT: 0, WIS: 0, DEX: 0, CON: 0, CHA: 0 } as Record<Ability, number>);
@@ -81,37 +86,52 @@ export function buildSheet(c: Character): SheetData {
 
   return {
     name: c.name.trim() || 'Unnamed adventurer',
-    className: cls?.name ?? '—', level: 1,
+    className: cls?.name ?? '—', level: c.level,
     homeland: h?.name ?? '—', people: c.homeland ? peopleFor(c.homeland, c.classId) : '—',
     alignment: c.alignment ? ALIGNMENT_NAMES[c.alignment] : '—',
     faith: cls?.serves === 'lamp' ? 'The Path of the Lamp' : faith ? faith.title.split(':').slice(-1)[0].trim() : '—',
     god: cls?.serves === 'lamp' ? 'The Lamp' : god ? `${god.full} (${god.alignment})` : (c.god ?? '—'),
     favored: fav.join(' or '),
     abilities: ABILITIES.map((a) => ({ key: a, name: ABILITY_NAMES[a], score: scores[a], mod: s ? sign(stdMod(scores[a])) : '', note: notes[a] })),
-    hp: s && c.hpRoll !== undefined ? String(hitPoints(c, s)) : '—',
-    hitDie: cls ? `1d${cls.hitDie}` : '—',
+    hp: s ? String(hitPoints(c, s) ?? '—') : '—',
+    hitDie: cls ? `${rowAt(cls.id, c.level).hd.replace('*', '')} HD (d${cls.hitDie})` : '—',
     ac: ac ? `${ac.desc} [${ac.asc}]` : '—',
     acNote: ac ? `${ac.armour}${ac.shield ? ', shield' : ''}${s && stdMod(s.DEX) ? `, DEX ${sign(stdMod(s.DEX))}` : ''}` : '',
-    thac0: '19 [+0]',
+    thac0: cls ? `${rowAt(cls.id, c.level).thac0} [${sign(rowAt(cls.id, c.level).attackBonus)}]` : '19 [+0]',
     attack: s ? [`Melee ${sign(stdMod(s.STR))} to hit and damage`, `Missile ${sign(stdMod(s.DEX) + (cls?.id === 'halfling' ? 1 : 0))} to hit`] : [],
-    saves: cls ? cls.saves.map((v, i) => ({ name: SAVE_NAMES[i], value: v })) : [],
+    saves: cls ? rowAt(cls.id, c.level).saves.map((v, i) => ({ name: SAVE_NAMES[i], value: v })) : [],
     magicSave: s && stdMod(s.WIS) ? `${sign(stdMod(s.WIS))} to saves against magic (Wisdom)` : '',
-    xp: '0', xpToSecond: cls ? cls.xpToSecond.toLocaleString('en-US') : '—',
-    xpBonus: s && cls ? `${sign(xpBonus(c, s))}%` : '—', maxLevel: cls?.maxLevel ?? 0,
-    abilitiesText: cls?.abilities ?? [], armour: cls?.armour ?? '',
+    xp: c.xp.toLocaleString('en-US'),
+    nextLevel: cls ? (nextLevelXp(cls.id, c.level) === null ? 'Maximum level' : `${nextLevelXp(cls.id, c.level)!.toLocaleString('en-US')} for level ${c.level + 1}`) : '—',
+    xpBonus: s && cls ? `${sign(xpBonus(c, s))}%` : '—', maxLevel: cls ? maxLevel(cls.id) : 0,
+    abilitiesText: cls ? levelAbilities(cls.abilities, c.level) : [], armour: cls?.armour ?? '',
     weapons, gear,
     gold: c.gold !== undefined ? `${c.gold - spent(c)} gp (of ${c.gold})` : '—',
-    caster: !!cls?.spellList,
-    spellsPerDay: !cls?.spellList ? '' : cls.spellsAtFirst
-      ? `${cls.spellsAtFirst} first-level spell${cls.spellsAtFirst > 1 ? 's' : ''} a day, ${cls.spellList === 'magic-user' ? 'memorised each morning from your spell book' : 'prayed for each morning'}`
-      : 'None at 1st level; from 2nd level, 1 first-level spell a day, prayed for each morning',
-    spellList: cls?.spellList === 'magic-user' ? 'Magic-user' : cls?.spellList === 'druid' ? 'Druid (with your homeland’s swaps from 2nd level)' : cls?.spellList === 'cleric' ? 'Cleric' : '',
-    spellBook: c.spellBook, prepared: c.prepared,
-    spellDetails: cls?.spellList ? SPELLS[cls.spellList].filter((sp) => c.spellBook.includes(sp.name) || c.prepared.includes(sp.name)) : [],
-    spellNote: cls?.spellsAtFirst && !c.prepared.length ? 'No spell chosen yet: choose one on the Spells step.' : '',
+    caster: !!cls?.spellList, arcane: cls?.spellList === 'magic-user',
+    spellsPerDay: !cls?.spellList ? '' : perDay.some((n) => n > 0)
+      ? perDay.map((n, k) => (n ? `${n} ${ordinal(k + 1)}` : '')).filter(Boolean).join(', ') + ` level a day, ${cls.spellList === 'magic-user' ? 'memorised each morning from your spell book' : 'prayed for each morning'}`
+      : 'None yet; from 2nd level, prayed for each morning',
+    spellList: cls?.spellList === 'magic-user' ? 'Magic-user' : cls?.spellList === 'druid' ? 'Druid, with your homeland’s swaps' : cls?.spellList === 'cleric' ? 'Cleric' : '',
+    spellNote: perDay.some((n) => n > 0) && !today.length ? 'No spells chosen yet: choose them on the Spells step.' : '',
+    spellLevels: cls?.spellList ? Object.entries(spellList(cls.id, c.homeland)).map(([lv, spells]) => ({
+      level: Number(lv), perDay: perDay[Number(lv) - 1] ?? 0,
+      book: spells.filter((sp) => c.spellBook.includes(sp.name)),
+      today: (c.memorised[Number(lv)] ?? []).filter(Boolean),
+    })) : [],
     languages: [...lang.known, ...c.extraLanguages.map((x) => x.trim()).filter(Boolean)], literacy: lang.literacy,
     forClerics: forClerics.map(plain),
     background: bg, oath: b.oath ?? '', notes: c.notes,
     complete: missing,
   };
+}
+
+/** Class abilities with the numbers that change with level filled in. */
+function levelAbilities(text: string[], level: number): string[] {
+  return text.map((t) => {
+    if (t.startsWith('Thief skills:')) return thiefSkills(level);
+    if (t.startsWith('Turning the undead:')) return `Turning the undead: roll 2d6 against the undead’s Hit Dice (${turning(level)}).`;
+    if (t.startsWith('Turns undead and ghuls at +1 level')) return `Turns undead and ghuls at +1 level (${turning(level + 1)}).`;
+    if (t.startsWith('Speaking with spirits:')) return `${t} (${turning(level)}).`;
+    return t;
+  });
 }

@@ -2,6 +2,7 @@ import {
   ABILITIES, ARMOUR, AMMO, GEAR, WEAPONS, advancedBookSize, classById, intLanguages, stdMod, xpModifier,
   type Ability, type Alignment, type ClassId, type Item,
 } from '../data/ose';
+import { spellsPerDay, totalHp, fullSpellName } from '../data/levels';
 import { ALIGNMENT_LANGUAGE, favoredToOse, homelandById, nativeTongue, godsOf, type God } from '../data/setting';
 
 // ---- dice ------------------------------------------------------------------------------
@@ -35,7 +36,9 @@ export interface Character {
   classId?: ClassId;
   lowered: Partial<Record<Ability, number>>;  // points lowered (multiples of 2)
   raised: Partial<Record<Ability, number>>;   // points raised on prime requisites
-  hpRoll?: number;
+  level: number;
+  xp: number;
+  hpRolls: number[];                 // one hit die roll per level, up to 9th
   rerollLow: boolean;                 // optional rule: re-roll 1s and 2s
   alignment?: Alignment;
   faith?: string;                     // faith section id
@@ -46,7 +49,7 @@ export interface Character {
   bought: Record<string, number>;     // item name -> quantity
   gift: boolean;                      // optional rule: a gift from home
   spellBook: string[];               // arcane casters: the spells in their book
-  prepared: string[];                // spells memorised or prayed for today
+  memorised: Record<number, string[]>; // today's spells, by spell level: one entry per slot ('' = empty)
   advancedBook: boolean;             // optional rule: advanced spell book (more beginning spells, by INT)
   name: string;
   background: Background;
@@ -57,7 +60,7 @@ export const blankCharacter = (): Character => ({
   method: '3d6-in-order', rolls: [], order: [0, 1, 2, 3, 4, 5],
   manual: { STR: 10, INT: 10, WIS: 10, DEX: 10, CON: 10, CHA: 10 },
   lowered: {}, raised: {}, rerollLow: false, extraLanguages: [], bought: {}, gift: false,
-  spellBook: [], prepared: [], advancedBook: false,
+  spellBook: [], memorised: {}, advancedBook: false, level: 1, xp: 0, hpRolls: [],
   name: '', background: {}, notes: '',
 });
 
@@ -122,8 +125,8 @@ export function armourClass(c: Character, s: Record<Ability, number>) {
 }
 
 export function hitPoints(c: Character, s: Record<Ability, number>) {
-  if (c.hpRoll === undefined) return undefined;
-  return Math.max(1, c.hpRoll + stdMod(s.CON));
+  if (!c.classId) return undefined;
+  return totalHp(c.classId, c.level, c.hpRolls, s.CON);
 }
 
 export function languages(c: Character, s: Record<Ability, number> | null): { known: string[]; extraSlots: number; literacy: string } {
@@ -146,11 +149,23 @@ export function xpBonus(c: Character, s: Record<Ability, number>) {
   return c.classId ? xpModifier(classById(c.classId), s) : 0;
 }
 
-/** How many spells a 1st-level caster has in their book, and may prepare today. */
+/** Spells per day at each spell level, and how many spells an arcane caster's book holds at each. */
 export function spellSlots(c: Character, s: Record<Ability, number> | null) {
   const cls = c.classId ? classById(c.classId) : undefined;
-  if (!cls?.spellList || !cls.spellsAtFirst) return { book: 0, prepared: 0, arcane: false };
+  if (!cls?.spellList) return { perDay: [] as number[], arcane: false, beginning: 0 };
+  const perDay = spellsPerDay(cls.id, c.level);
   const arcane = cls.spellList === 'magic-user';
-  const book = arcane ? (c.advancedBook && s ? advancedBookSize(s.INT) : cls.spellsAtFirst) : 0;
-  return { book, prepared: cls.spellsAtFirst, arcane };
+  return { perDay, arcane, beginning: arcane && s ? (c.advancedBook ? advancedBookSize(s.INT) : perDay[0]) : 0 };
+}
+
+/** Upgrade a character saved by an older version of the site. */
+export function migrate(saved: Record<string, unknown>): Record<string, unknown> {
+  const x = { ...saved };
+  if (x.spell && !x.spellBook) { x.spellBook = [x.spell]; x.prepared = [x.spell]; }
+  if (Array.isArray(x.prepared)) { x.memorised = { 1: x.prepared }; }
+  if (typeof x.hpRoll === 'number' && !x.hpRolls) x.hpRolls = [x.hpRoll];
+  if (Array.isArray(x.spellBook)) x.spellBook = (x.spellBook as string[]).map(fullSpellName);
+  if (x.memorised) x.memorised = Object.fromEntries(Object.entries(x.memorised as Record<string, string[]>).map(([k, v]) => [k, v.map(fullSpellName)]));
+  delete x.spell; delete x.prepared; delete x.hpRoll;
+  return x;
 }

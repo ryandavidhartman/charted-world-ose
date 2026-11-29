@@ -24,7 +24,18 @@ npm run extract    # re-read the Player's Guide after it changes (see below)
   cleric alignment rule and each god's favored weapon, languages, equipment,
   names, and the background tables (trade, family, debt, keepsake, family's
   story, born under, what you've heard, an oath, a gift from home).
-- **PDF export:** made in the browser with `@react-pdf/renderer`, using the
+- **Levels 1–14:** level and experience points (level follows XP, or set it
+  directly); saves, THAC0, hit dice, hit points (a roll per level to 9th, then
+  the fixed bonus), spells per day, thief skills and turning all follow the OSE
+  level tables, up to each class's maximum level.
+- **Spells at every level:** the full cleric, druid and magic-user lists, each
+  spell with its duration, range and OSE page. Arcane casters keep a spell book
+  per spell level (OSE's standard limits, or the optional advanced spell book)
+  and choose what they memorise each day; shamans (with their homeland's swaps)
+  and clerics choose what they pray for.
+- **PDF export:** a character sheet, a separate spell sheet for casters (one
+  section per spell level, with ruled lines for spells learned later; it runs on
+  to more pages as the book grows), and the background sheet. Made in the browser with `@react-pdf/renderer`, using the
   books' fonts (Uncial Antiqua and EB Garamond, in `public/fonts/`). The PDF
   library is loaded only when someone exports.
 - Progress is kept in the browser's local storage.
@@ -38,8 +49,13 @@ npm run extract    # re-read the Player's Guide after it changes (see below)
   lines, names, oaths and sayings, and every background table. Don't edit it by
   hand; run `npm run extract` after the book changes. The script asserts the
   tables' sizes, so a layout change in the book fails loudly.
-- `src/data/ose.ts` holds the OSE rules for 1st level (hit dice, saves, XP,
-  ability modifiers, equipment, 1st-level spells), from the OSE Player's Book.
+- `src/data/ose.ts` holds the OSE class rules, ability modifiers, equipment and
+  short summaries of the 1st-level spells, from the OSE Player's Book.
+- `src/data/ose-tables.generated.ts` holds the OSE level progression tables and
+  every cleric, druid and magic-user spell (duration, range, page). It was
+  extracted once from the OSE Player's Book PDF (in `../reference/`, not
+  tracked) and checked against the book: 34 cleric, 34 druid and 72 magic-user
+  spells, every page inside its class's chapter. `src/data/levels.ts` reads it.
 - `src/data/setting.ts` ties them together: which faiths each homeland honors,
   which gods take clerics, the cleric alignment rule (the same exceptions as the
   *Player's Guide*), which classes each homeland produces, and favored weapons

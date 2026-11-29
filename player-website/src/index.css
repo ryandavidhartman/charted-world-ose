@@ -144,3 +144,15 @@ footer { margin-top: 24px; color: var(--muted); font-size: 15px; display: flex; 
 button.new { background: var(--paper); color: var(--red); border: 1px solid var(--red); font-weight: bold; }
 button.new:hover { background: var(--red); color: var(--paper); }
 .spell-line { font-size: 15.5px; margin: 4px 0; }
+.hp-rolls .row { margin: 4px 0; }
+.hp-level { display: inline-block; min-width: 4.5em; font-weight: bold; }
+label select, label input[type="number"] { margin-left: 6px; }
+label input[type="number"] { width: 7em; }
+details.spell-level { background: var(--paper); }
+details.spell-level[open] { background: var(--band); }
+.slots { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 10px; }
+.slots select { min-width: 220px; }
+.card.spell .swap { color: var(--red); font-style: italic; }
+.card.spell.on .swap { color: var(--paper); }
+.sheet-spells h5 { font-family: "Uncial", serif; color: var(--red); font-weight: normal; font-size: 15px; margin: 10px 0 2px; }
+.sheet-spells p { margin: 2px 0; }

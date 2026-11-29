@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import {
-  ABILITIES, ABILITY_NAMES, ALIGNMENT_NAMES, ARMOUR, AMMO, CLASSES, GEAR, SPELLS, WEAPONS,
+  ABILITIES, ABILITY_NAMES, ALIGNMENT_NAMES, ARMOUR, AMMO, CLASSES, GEAR, WEAPONS,
   advancedBookSize, canUseWeapon, classById, stdMod, type Ability, type Alignment, type ClassDef, type Item,
 } from './data/ose';
 import { PG } from './data/pg.generated';
@@ -9,10 +9,11 @@ import {
   namesFor, peopleFor, sayingsFor,
 } from './data/setting';
 import {
-  ROLL_METHODS, UNPLACED, adjustBudget, spellSlots, baseScores, die, favoredWeapons, finalScores, hitPoints, languages, roll,
+  ROLL_METHODS, UNPLACED, adjustBudget, spellSlots, xpBonus, baseScores, die, favoredWeapons, finalScores, hitPoints, languages, roll,
   rollAbilities, spent, sum, type Character,
 } from './lib/character';
 import { Inline } from './lib/inline';
+import { fixedHpAfterNinth, hitDiceRolled, levelForXp, maxLevel, nextLevelXp, ordinal, rowAt, spellList, type SpellInfo } from './data/levels';
 
 export interface StepProps { c: Character; set: (patch: Partial<Character>) => void }
 
@@ -180,7 +181,7 @@ export function ClassStep({ c, set }: StepProps) {
           return (
             <button key={k.id} disabled={disabled} title={allowed.why ?? (!mins ? 'Ability minimums not met' : '')}
               className={`card ${c.classId === k.id ? 'on' : ''}`}
-              onClick={() => set({ classId: k.id, lowered: {}, raised: {}, hpRoll: undefined, spellBook: [], prepared: [], bought: {}, alignment: undefined,
+              onClick={() => set({ classId: k.id, lowered: {}, raised: {}, hpRolls: [], level: 1, xp: 0, spellBook: [], memorised: {}, bought: {}, alignment: undefined,
                 ...(k.serves === 'lamp' ? { faith: 'qasirah-the-gods-of-the-oasis-cities', god: 'The Lamp' } : { faith: undefined, god: undefined }) })}>
               <strong>{k.name}</strong>
               <small>{!allowed.ok ? allowed.why : !mins ? `Needs ${Object.entries(k.minimums).map(([a, v]) => `${a} ${v}`).join(', ')}` : `Prime: ${k.primes.join(' & ')} · d${k.hitDie}`}</small>
@@ -234,17 +235,50 @@ export function ClassStep({ c, set }: StepProps) {
               </table>
               {budget.available > 0 && <p className="note">You have {budget.available} point{budget.available > 1 ? 's' : ''} to add to a prime requisite.</p>}
 
-              <h4>Roll your hit points</h4>
-              <label className="check"><input type="checkbox" checked={c.rerollLow} onChange={(e) => set({ rerollLow: e.target.checked })} />
-                Optional rule: re-roll 1s and 2s</label>
+              <h4>Level and experience</h4>
               <div className="row">
-                <button className="primary" onClick={() => {
-                  let r = die(cls.hitDie);
-                  while (c.rerollLow && r <= 2) r = die(cls.hitDie);
-                  set({ hpRoll: r });
-                }}>{c.hpRoll ? 'Roll again' : `Roll 1d${cls.hitDie}`}</button>
-                {c.hpRoll !== undefined && <span className="result">Rolled {c.hpRoll}, {sign(stdMod(s.CON))} for Constitution: <strong>{hitPoints(c, s)} hit points</strong></span>}
+                <label>Level <select value={c.level} onChange={(e) => {
+                  const level = Number(e.target.value);
+                  const lo = rowAt(cls.id, level).xp, hi = nextLevelXp(cls.id, level);
+                  set({ level, xp: c.xp >= lo && (hi === null || c.xp < hi) ? c.xp : lo, hpRolls: c.hpRolls.slice(0, hitDiceRolled(level)) });
+                }}>
+                  {Array.from({ length: maxLevel(cls.id) }, (_, k) => <option key={k} value={k + 1}>{k + 1}</option>)}
+                </select></label>
+                <label>Experience points <input type="number" min={0} step={100} value={c.xp} onChange={(e) => {
+                  const xp = Math.max(0, Number(e.target.value) || 0);
+                  const level = levelForXp(cls.id, xp);
+                  set({ xp, level, hpRolls: c.hpRolls.slice(0, hitDiceRolled(level)) });
+                }} /></label>
+                <span className="note">
+                  {nextLevelXp(cls.id, c.level) !== null ? `${nextLevelXp(cls.id, c.level)!.toLocaleString('en-US')} XP for level ${c.level + 1}` : `Maximum level (${maxLevel(cls.id)})`}
+                  {xpBonus(c, s) ? `; earns ${xpBonus(c, s) > 0 ? '+' : ''}${xpBonus(c, s)}% XP (prime requisite)` : ''}
+                </span>
               </div>
+
+              <h4>Roll your hit points</h4>
+              <p className="note">One d{cls.hitDie} per level up to 9th, with your Constitution modifier ({sign(stdMod(s.CON))}); at least 1 per die. {c.level > 9 ? `After 9th level, +${fixedHpAfterNinth(cls.id, c.level)} hit points in all, with no Constitution modifier.` : ''}</p>
+              <label className="check"><input type="checkbox" checked={c.rerollLow} onChange={(e) => set({ rerollLow: e.target.checked })} />
+                Optional rule: re-roll 1s and 2s at 1st level</label>
+              <div className="hp-rolls">
+                {Array.from({ length: hitDiceRolled(c.level) }, (_, k) => {
+                  const r = c.hpRolls[k];
+                  const rollOne = () => {
+                    let x = die(cls.hitDie);
+                    while (k === 0 && c.rerollLow && x <= 2) x = die(cls.hitDie);
+                    const hpRolls = [...c.hpRolls]; hpRolls[k] = x;
+                    set({ hpRolls });
+                  };
+                  const ready = k === 0 || c.hpRolls[k - 1] !== undefined;
+                  return (
+                    <div key={k} className="row">
+                      <span className="hp-level">Level {k + 1}</span>
+                      <button className={r === undefined ? 'primary' : ''} disabled={!ready} onClick={rollOne}>{r === undefined ? `Roll 1d${cls.hitDie}` : 'Roll again'}</button>
+                      {r !== undefined && <span>rolled {r} → {Math.max(1, r + stdMod(s.CON))}</span>}
+                    </div>
+                  );
+                })}
+              </div>
+              {hitPoints(c, s) !== undefined && <p className="result">Hit points: <strong>{hitPoints(c, s)}</strong></p>}
             </>
           )}
         </article>
@@ -419,77 +453,96 @@ export function EquipmentStep({ c, set }: StepProps) {
 }
 
 // ---- Spells ------------------------------------------------------------------------
+function SpellCard({ sp, on, onClick, disabled }: { sp: SpellInfo; on: boolean; onClick?: () => void; disabled?: boolean }) {
+  return (
+    <button className={`card spell ${on ? 'on' : ''}`} onClick={onClick} disabled={disabled}>
+      <strong>{sp.name}</strong>
+      <small>{sp.duration} · range {sp.range} · OSE p{sp.page}</small>
+      {sp.swapFor && <small className="swap">Your homeland’s swap for {sp.swapFor}</small>}
+      {sp.summary && <span className="summary">{sp.summary}</span>}
+    </button>
+  );
+}
+
 export function SpellsStep({ c, set }: StepProps) {
   const cls = c.classId ? classById(c.classId) : undefined;
   if (!cls) return <section><h2>Spells</h2><p className="warn">Choose a class first.</p></section>;
   if (!cls.spellList) return <section><h2>Spells</h2><p>{cls.name}s cast no spells. Go on to the next step.</p></section>;
   const s = finalScores(c);
   const slots = spellSlots(c, s);
-  const list = SPELLS[cls.spellList];
-  const toggle = (key: 'spellBook' | 'prepared', name: string, max: number) => {
-    const cur = c[key];
-    const next = cur.includes(name) ? cur.filter((x) => x !== name) : max === 1 ? [name] : cur.length < max ? [...cur, name] : cur;
-    const patch: Partial<Character> = { [key]: next };
-    // A one-spell book is the spell memorised; otherwise only spells still in the book stay memorised.
-    if (key === 'spellBook') patch.prepared = max === 1 ? next : c.prepared.filter((p) => next.includes(p));
-    set(patch);
+  const lists = spellList(cls.id, c.homeland);
+  const levels = Object.keys(lists).map(Number).sort((a, b) => a - b);
+  const castable = levels.filter((l) => (slots.perDay[l - 1] ?? 0) > 0);
+  const byName = (n: string) => levels.flatMap((l) => lists[l]).find((x) => x.name === n);
+  const inBook = (l: number) => c.spellBook.filter((n) => byName(n)?.level === l);
+  const setSlot = (l: number, k: number, name: string) => {
+    const cur = [...(c.memorised[l] ?? [])];
+    while (cur.length < slots.perDay[l - 1]) cur.push('');
+    cur[k] = name;
+    set({ memorised: { ...c.memorised, [l]: cur } });
   };
-  const SpellCard = ({ sp, on, onClick, disabled }: { sp: (typeof list)[number]; on: boolean; onClick?: () => void; disabled?: boolean }) => (
-    <button className={`card spell ${on ? 'on' : ''}`} onClick={onClick} disabled={disabled}>
-      <strong>{sp.name}</strong>
-      <small>{sp.duration} · range {sp.range}</small>
-      <span className="summary">{sp.summary}</span>
-    </button>
+  const toggleBook = (sp: SpellInfo) => {
+    const has = c.spellBook.includes(sp.name);
+    const spellBook = has ? c.spellBook.filter((n) => n !== sp.name) : [...c.spellBook, sp.name];
+    const memorised = Object.fromEntries(Object.entries(c.memorised).map(([l, v]) => [l, v.map((n) => (spellBook.includes(n) ? n : ''))]));
+    // a one-spell book at 1st level is also the spell memorised
+    if (!has && c.level === 1 && slots.perDay[0] === 1 && sp.level === 1 && !(memorised[1] ?? []).some(Boolean)) memorised[1] = [sp.name];
+    set({ spellBook, memorised });
+  };
+  const bookLimit = (l: number) => (c.advancedBook ? Infinity : slots.perDay[l - 1] ?? 0);
+
+  const Memorise = ({ l, options }: { l: number; options: string[] }) => (
+    <div className="slots">
+      {Array.from({ length: slots.perDay[l - 1] }, (_, k) => (
+        <select key={k} value={c.memorised[l]?.[k] ?? ''} onChange={(e) => setSlot(l, k, e.target.value)}>
+          <option value="">{slots.arcane ? 'Memorise a spell…' : 'Pray for a spell…'}</option>
+          {options.map((n) => <option key={n} value={n}>{n}</option>)}
+        </select>
+      ))}
+    </div>
   );
 
-  if (slots.prepared === 0) {
-    return (
-      <section>
-        <h2>Spells</h2>
-        <p>{cls.id === 'lampkeeper' ? 'Lampkeepers use the cleric class: like clerics,' : 'Clerics'} receive no spells until they have proven their faith, at <strong>2nd level</strong>. From then on they pray each day for any spells on the cleric list they are of high enough level to cast.</p>
-        <h4>The cleric’s 1st-level spells, for reference</h4>
-        <div className="grid spells">{list.map((sp) => <SpellCard key={sp.name} sp={sp} on={false} disabled />)}</div>
-      </section>
-    );
-  }
-
-  if (!slots.arcane) {
-    return (
-      <section>
-        <h2>Spells</h2>
-        <p>A shaman prays for spells each day and may choose any spell on their list. At 1st level you have <strong>one 1st-level spell</strong> a day. Choose the one you have prayed for today; you can choose again each morning. (Your homeland’s swaps change the list only from 2nd level.)</p>
-        <div className="grid spells">{list.map((sp) => <SpellCard key={sp.name} sp={sp} on={c.prepared.includes(sp.name)} onClick={() => toggle('prepared', sp.name, slots.prepared)} />)}</div>
-      </section>
-    );
-  }
+  const intro = cls.id === 'lampkeeper' || cls.id === 'cleric'
+    ? <p>{cls.id === 'lampkeeper' ? 'Lampkeepers use the cleric class: they' : 'Clerics'} receive no spells at 1st level. From 2nd level they pray each morning for any spells on the cleric list they are of high enough level to cast.</p>
+    : slots.arcane
+      ? <p>{cls.name === 'Elf' ? 'Elves' : 'Magic-users'} cast spells from a spell book, memorising each morning as many spells as they can cast that day, chosen from the book. Your referee chooses the spells in your book, or lets you choose them. A spell can be memorised more than once.</p>
+      : <p>A shaman prays each morning for spells from their list, choosing again every day. Your homeland’s swaps replace some druid spells with cleric spells (marked below).</p>;
 
   return (
     <section>
       <h2>Spells</h2>
-      <p>{cls.name === 'Elf' ? 'Elves' : 'Magic-users'} cast spells from a spell book. A 1st-level caster can memorise <strong>one 1st-level spell</strong> a day, chosen from their book each morning. Your referee chooses the spells in your book, or lets you choose them.</p>
-      <label className="check"><input type="checkbox" checked={c.advancedBook}
-        onChange={(e) => set({ advancedBook: e.target.checked, spellBook: [], prepared: [] })} />
-        Optional rule, advanced spell books: begin with more spells, by Intelligence{s ? ` (INT ${s.INT}: ${advancedBookSize(s.INT)} spell${advancedBookSize(s.INT) > 1 ? 's' : ''})` : ''}</label>
-      <h4>Your spell book ({c.spellBook.length} of {slots.book})</h4>
-      <div className="grid spells">
-        {list.map((sp) => {
-          const on = c.spellBook.includes(sp.name);
-          return <SpellCard key={sp.name} sp={sp} on={on} disabled={!on && slots.book > 1 && c.spellBook.length >= slots.book}
-            onClick={() => toggle('spellBook', sp.name, slots.book)} />;
-        })}
-      </div>
-      {slots.book > 1 && c.spellBook.length > 0 && (
-        <>
-          <h4>Memorised today ({c.prepared.length} of {slots.prepared})</h4>
-          <div className="choices row">
-            {c.spellBook.map((n) => (
-              <label key={n} className={`chip ${c.prepared.includes(n) ? 'on' : ''}`}>
-                <input type="radio" name="prepared" checked={c.prepared.includes(n)} onChange={() => set({ prepared: [n] })} />{n}
-              </label>
-            ))}
-          </div>
-        </>
+      {intro}
+      <p className="note">At level {c.level}: {castable.length ? castable.map((l) => `${slots.perDay[l - 1]} ${ordinal(l)}-level`).join(', ') + ' spell' + (castable.length > 1 || slots.perDay[castable[0] - 1] > 1 ? 's' : '') + ' a day' : 'no spells yet'}. Change the level on the Class step.</p>
+      {slots.arcane && (
+        <label className="check"><input type="checkbox" checked={c.advancedBook}
+          onChange={(e) => set({ advancedBook: e.target.checked })} />
+          Optional rule, advanced spell books: no limit on spells in the book; a new caster begins with more, by Intelligence{s ? ` (INT ${s.INT}: ${advancedBookSize(s.INT)})` : ''}</label>
       )}
+      {levels.map((l) => {
+        const per = slots.perDay[l - 1] ?? 0;
+        const book = inBook(l);
+        return (
+          <details key={l} className="spell-level" open={per > 0}>
+            <summary>{ordinal(l)}-level spells · {per ? `${per} a day` : 'not yet'}{slots.arcane && book.length ? ` · ${book.length} in your book` : ''}</summary>
+            {per > 0 && slots.arcane && <h4>Your spell book{bookLimit(l) !== Infinity ? ` (${book.length} of ${bookLimit(l)})` : ''}</h4>}
+            <div className="grid spells">
+              {lists[l].map((sp) => {
+                const on = slots.arcane ? c.spellBook.includes(sp.name) : (c.memorised[l] ?? []).includes(sp.name);
+                const full = slots.arcane && !on && book.length >= bookLimit(l);
+                return <SpellCard key={sp.name} sp={sp} on={on} disabled={!per || full || !slots.arcane}
+                  onClick={slots.arcane ? () => toggleBook(sp) : undefined} />;
+              })}
+            </div>
+            {per > 0 && (
+              <>
+                <h4>{slots.arcane ? 'Memorised today' : 'Prayed for today'} ({per} a day)</h4>
+                {slots.arcane && !book.length ? <p className="note">Put {ordinal(l)}-level spells in your book first.</p>
+                  : <Memorise l={l} options={slots.arcane ? book : lists[l].map((x) => x.name)} />}
+              </>
+            )}
+          </details>
+        );
+      })}
     </section>
   );
 }

@@ -2,6 +2,7 @@
 // so the PDF library is only downloaded when someone exports.
 import { Document, Font, Page, StyleSheet, Text, View, pdf } from '@react-pdf/renderer';
 import type { SheetData } from './lib/sheet';
+import { ordinal } from './data/levels';
 
 // The smoke test (scripts/smoke.tsx) points this at the font files on disk.
 const base: string = (globalThis as { __FONT_BASE__?: string }).__FONT_BASE__ ?? import.meta.env.BASE_URL;
@@ -53,8 +54,8 @@ function KV({ k, v }: { k: string; v: string }) {
 function Bullets({ items }: { items: string[] }) {
   return <View>{items.map((t, i) => <View key={i} style={st.bullet}><Text style={st.dot}>•</Text><Text style={{ flex: 1 }}>{t}</Text></View>)}</View>;
 }
-function Foot({ n }: { n: number }) {
-  return <View style={st.foot} fixed><Text>Player’s Guide character sheet</Text><Text>{n}</Text></View>;
+function Foot() {
+  return <View style={st.foot} fixed><Text>Player’s Guide character sheet</Text><Text render={({ pageNumber }) => String(pageNumber)} /></View>;
 }
 
 export function SheetDocument({ d }: { d: SheetData }) {
@@ -82,11 +83,11 @@ export function SheetDocument({ d }: { d: SheetData }) {
             <View style={[st.row, { marginTop: 10 }]}>
               <View style={st.big}><Text style={st.bigLabel}>Hit points</Text><Text style={st.bigValue}>{d.hp}</Text><Text style={st.small}>{d.hitDie}</Text></View>
               <View style={st.big}><Text style={st.bigLabel}>Armour class</Text><Text style={st.bigValue}>{d.ac}</Text><Text style={st.small}>{d.acNote}</Text></View>
-              <View style={st.big}><Text style={st.bigLabel}>THAC0</Text><Text style={st.bigValue}>{d.thac0}</Text><Text style={st.small}>1st level</Text></View>
+              <View style={st.big}><Text style={st.bigLabel}>THAC0</Text><Text style={st.bigValue}>{d.thac0}</Text><Text style={st.small}>Level {d.level}</Text></View>
             </View>
             <View style={{ marginTop: 4 }}>{d.attack.map((t) => <Text key={t} style={st.small}>{t}</Text>)}</View>
             <Text style={st.h}>Experience</Text>
-            <KV k="XP" v={d.xp} /><KV k="XP for 2nd level" v={d.xpToSecond} /><KV k="Prime requisite bonus" v={d.xpBonus} /><KV k="Maximum level" v={String(d.maxLevel)} />
+            <KV k="Level" v={String(d.level)} /><KV k="XP" v={d.xp} /><KV k="Next level" v={d.nextLevel} /><KV k="Prime requisite bonus" v={d.xpBonus} /><KV k="Maximum level" v={String(d.maxLevel)} />
             <Text style={st.h}>Faith</Text>
             <KV k="Faith" v={d.faith} /><KV k="God" v={d.god} />{d.favored ? <KV k="Favored weapon" v={d.favored} /> : null}
             <Text style={st.h}>Languages</Text>
@@ -97,17 +98,7 @@ export function SheetDocument({ d }: { d: SheetData }) {
 
         <Text style={st.h}>Class abilities</Text>
         <View style={st.box}><Bullets items={[`Armour: ${d.armour}.`, ...d.abilitiesText]} /></View>
-        {d.caster ? (
-          <View>
-            <Text style={st.h}>Spells</Text>
-            <KV k="Spells per day" v={d.spellsPerDay} />
-            <KV k="Spell list" v={d.spellList} />
-            {d.spellBook.length ? <KV k="Spell book" v={d.spellBook.join(', ')} /> : null}
-            {d.prepared.length ? <KV k={d.spellBook.length ? 'Memorised today' : 'Prayed for today'} v={d.prepared.join(', ')} /> : null}
-            {d.spellDetails.map((sp) => <Text key={sp.name} style={st.small}><Text style={st.k}>{sp.name}</Text> ({sp.duration}; range {sp.range}). {sp.summary}</Text>)}
-            {d.spellNote ? <Text style={[st.small, { fontStyle: 'italic' }]}>{d.spellNote}</Text> : null}
-          </View>
-        ) : null}
+        {d.caster ? <Text style={[st.small, { marginTop: 4, fontStyle: 'italic' }]}>Spells: {d.spellsPerDay}. See the spell sheet.</Text> : null}
 
         <View style={st.row}>
           <View style={st.col}>
@@ -120,8 +111,32 @@ export function SheetDocument({ d }: { d: SheetData }) {
             <View style={{ marginTop: 4 }}><KV k="Gold" v={d.gold} /></View>
           </View>
         </View>
-        <Foot n={1} />
+        <Foot />
       </Page>
+
+      {d.caster ? (
+        <Page size="LETTER" style={st.page}>
+          <View style={st.head}><Text style={st.series}>The Charted World</Text><Text style={st.sheetTitle}>Spell sheet</Text></View>
+          <Text style={st.name}>{d.name}</Text>
+          <Text style={st.sub}>{d.className}, level {d.level} · {d.spellList} spell list</Text>
+          <KV k="Spells per day" v={d.spellsPerDay} />
+          {d.spellLevels.map((l) => (
+            <View key={l.level} wrap={false} style={{ marginTop: 2 }}>
+              <Text style={[st.h, { fontSize: 10.5, marginTop: 5, marginBottom: 1 }]}>{ordinal(l.level)}-level spells · {l.perDay ? `${l.perDay} a day` : 'not yet'}</Text>
+              {d.arcane ? <Text style={[st.small, { fontWeight: 'bold', marginBottom: 1 }]}>Spell book</Text> : null}
+              {d.arcane ? l.book.map((b) => (
+                <View key={b.name} style={st.kv}><Text style={{ flex: 1 }}><Text style={st.k}>{b.name}</Text>{b.summary ? `: ${b.summary}` : ''}</Text><Text style={st.small}>{b.duration} · {b.range} · p{b.page}</Text></View>
+              )) : null}
+              {d.arcane ? Array.from({ length: Math.max(1, l.perDay + 1 - l.book.length) }, (_, k) => <View key={`b${k}`} style={st.lines} />) : null}
+              <Text style={[st.small, { fontWeight: 'bold', marginTop: 3 }]}>{d.arcane ? 'Memorised today' : 'Prayed for today'}</Text>
+              {Array.from({ length: Math.max(l.perDay, l.today.length, 1) }, (_, k) => (
+                <View key={`t${k}`} style={st.lines}><Text>{l.today[k] ?? ''}</Text></View>
+              ))}
+            </View>
+          ))}
+          <Foot />
+        </Page>
+      ) : null}
 
       <Page size="LETTER" style={st.page}>
         <View style={st.head}><Text style={st.series}>The Charted World</Text><Text style={st.sheetTitle}>Background sheet</Text></View>
@@ -138,7 +153,7 @@ export function SheetDocument({ d }: { d: SheetData }) {
         <Text style={st.h}>Notes</Text>
         {d.notes ? <Text>{d.notes}</Text> : null}
         {Array.from({ length: d.notes ? 8 : 14 }, (_, i) => <View key={i} style={st.lines} />)}
-        <Foot n={2} />
+        <Foot />
       </Page>
     </Document>
   );

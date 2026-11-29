@@ -1,6 +1,7 @@
 import { Fragment, useEffect, useMemo, useState } from 'react';
-import { blankCharacter, type Character } from './lib/character';
+import { blankCharacter, migrate, type Character } from './lib/character';
 import { buildSheet } from './lib/sheet';
+import { ordinal } from './data/levels';
 import {
   AbilitiesStep, BackgroundStep, ClassStep, EquipmentStep, FaithStep, HomelandStep, LanguagesStep, NameStep, SpellsStep,
   type StepProps,
@@ -24,10 +25,7 @@ function load(): Character {
   try {
     const raw = localStorage.getItem(STORE);
     if (raw) {
-      const saved = JSON.parse(raw);
-      if (saved.spell && !saved.spellBook) { saved.spellBook = [saved.spell]; saved.prepared = [saved.spell]; }   // older saves
-      delete saved.spell;
-      return { ...blankCharacter(), ...saved };
+      return { ...blankCharacter(), ...migrate(JSON.parse(raw)) };   // older saves are upgraded
     }
   } catch { /* private mode or blocked storage: start fresh */ }
   return blankCharacter();
@@ -94,7 +92,7 @@ function SheetStep({ c }: StepProps) {
       {err && <p className="warn">The PDF could not be made: {err}</p>}
       <article className="sheet">
         <h3 className="sheet-name">{d.name}</h3>
-        <p className="sub">{d.className}, level 1 · {d.homeland} · {d.alignment}{d.god !== '—' ? ` · serves ${d.god}` : ''}</p>
+        <p className="sub">{d.className}, level {d.level} · {d.homeland} · {d.alignment}{d.god !== '—' ? ` · serves ${d.god}` : ''}</p>
         <div className="sheet-grid">
           <table className="abilities">
             <tbody>{d.abilities.map((a) => <tr key={a.key}><th>{a.name}</th><td className="score">{a.score || '—'}</td><td>{a.mod}</td><td className="note">{a.note}</td></tr>)}</tbody>
@@ -107,7 +105,7 @@ function SheetStep({ c }: StepProps) {
             </div>
             <dl>
               {d.saves.map((s) => <Fragment key={s.name}><dt>{s.name}</dt><dd>{s.value}</dd></Fragment>)}
-              <dt>XP for 2nd level</dt><dd>{d.xpToSecond} ({d.xpBonus})</dd>
+              <dt>Experience</dt><dd>{d.xp} XP; {d.nextLevel} ({d.xpBonus})</dd>
               <dt>Languages</dt><dd>{d.languages.join(', ')}</dd>
               <dt>Weapons</dt><dd>{d.weapons.map((w) => `${w.name} ${w.damage}`).join(', ') || '—'}</dd>
               <dt>Equipment</dt><dd>{d.gear.join(', ') || '—'}</dd>
@@ -121,12 +119,14 @@ function SheetStep({ c }: StepProps) {
             <dl>
               <dt>Spells per day</dt><dd>{d.spellsPerDay}</dd>
               <dt>Spell list</dt><dd>{d.spellList}</dd>
-              {d.spellBook.length > 0 && <><dt>Spell book</dt><dd>{d.spellBook.join(', ')}</dd></>}
-              {d.prepared.length > 0 && <><dt>{d.spellBook.length ? 'Memorised today' : 'Prayed for today'}</dt><dd>{d.prepared.join(', ')}</dd></>}
             </dl>
             {d.spellNote && <p className="warn">{d.spellNote}</p>}
-            {d.spellDetails.map((sp) => (
-              <p key={sp.name} className="spell-line"><strong>{sp.name}</strong> <span className="note">({sp.duration}; range {sp.range})</span> {sp.summary}</p>
+            {d.spellLevels.filter((l) => l.perDay || l.book.length).map((l) => (
+              <div key={l.level} className="sheet-spells">
+                <h5>{ordinal(l.level)}-level spells · {l.perDay} a day</h5>
+                {d.arcane && <p><strong>Spell book:</strong> {l.book.map((b) => b.name).join(', ') || '—'}</p>}
+                <p><strong>{d.arcane ? 'Memorised today' : 'Prayed for today'}:</strong> {l.today.join(', ') || '—'}</p>
+              </div>
             ))}
           </>
         )}
