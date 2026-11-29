@@ -5,7 +5,7 @@ import {
 } from './data/ose';
 import { PG } from './data/pg.generated';
 import {
-  HOMELANDS, HOMELAND_FAITHS, MAP_PINS, allowedAlignments, classAllowed, faithById, godsOf, homelandById,
+  HOMELANDS, HOMELAND_FAITHS, LANGUAGE_GROUPS, MAP_PINS, languageKey, allowedAlignments, classAllowed, faithById, godsOf, homelandById,
   namesFor, peopleFor, sayingsFor,
 } from './data/setting';
 import {
@@ -322,6 +322,9 @@ export function LanguagesStep({ c, set }: StepProps) {
   const s = finalScores(c);
   const l = languages(c, s);
   const extras = Array.from({ length: l.extraSlots }, (_, i) => c.extraLanguages[i] ?? '');
+  const known = new Set(l.known.map(languageKey));
+  const listed = new Set(LANGUAGE_GROUPS.flatMap((g) => g.languages));
+  const choose = (i: number, v: string) => { const x = [...extras]; x[i] = v; set({ extraLanguages: x }); };
   return (
     <section>
       <h2>Note your languages</h2>
@@ -329,11 +332,27 @@ export function LanguagesStep({ c, set }: StepProps) {
       <p>Literacy: {l.literacy || '—'}</p>
       {l.extraSlots > 0 ? (
         <>
-          <p>Your Intelligence gives you {l.extraSlots} more language{l.extraSlots > 1 ? 's' : ''}. The Charted World’s tongues include Tuath, Caelanthine, Qasiri, Torghul, Northern, Wailani, Amareti, the elven, dwarven and halfling tongues, and the humanoids’ tongues.</p>
-          {extras.map((v, i) => (
-            <input key={i} className="wide" placeholder={`Language ${i + 1}`} value={v}
-              onChange={(e) => { const x = [...extras]; x[i] = e.target.value; set({ extraLanguages: x }); }} />
-          ))}
+          <p>Your Intelligence gives you {l.extraSlots} more language{l.extraSlots > 1 ? 's' : ''}.</p>
+          {extras.map((v, i) => {
+            const taken = new Set(extras.filter((_, j) => j !== i).map(languageKey));
+            const custom = v !== '' && !listed.has(v);
+            return (
+              <div key={i} className="row">
+                <select value={custom ? '__other' : v} onChange={(e) => choose(i, e.target.value === '__other' ? ' ' : e.target.value)}>
+                  <option value="">Choose a language…</option>
+                  {LANGUAGE_GROUPS.map((g) => (
+                    <optgroup key={g.group} label={g.group}>
+                      {g.languages.filter((x) => !known.has(languageKey(x)) && (x === v || !taken.has(languageKey(x))))
+                        .map((x) => <option key={x} value={x}>{x}</option>)}
+                    </optgroup>
+                  ))}
+                  <option value="__other">Another tongue (write it in)…</option>
+                </select>
+                {custom && <input className="wide" autoFocus placeholder="The speech of a distant land" value={v.trim()}
+                  onChange={(e) => choose(i, e.target.value || ' ')} />}
+              </div>
+            );
+          })}
         </>
       ) : <p className="note">Your Intelligence gives no extra languages.</p>}
     </section>

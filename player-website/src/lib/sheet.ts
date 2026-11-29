@@ -109,7 +109,7 @@ export function buildSheet(c: Character): SheetData {
     spellBook: c.spellBook, prepared: c.prepared,
     spellDetails: cls?.spellList ? SPELLS[cls.spellList].filter((sp) => c.spellBook.includes(sp.name) || c.prepared.includes(sp.name)) : [],
     spellNote: cls?.spellsAtFirst && !c.prepared.length ? 'No spell chosen yet: choose one on the Spells step.' : '',
-    languages: [...lang.known, ...c.extraLanguages.filter(Boolean)], literacy: lang.literacy,
+    languages: [...lang.known, ...c.extraLanguages.map((x) => x.trim()).filter(Boolean)], literacy: lang.literacy,
     forClerics: forClerics.map(plain),
     background: bg, oath: b.oath ?? '', notes: c.notes,
     complete: missing,

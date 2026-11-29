@@ -167,3 +167,13 @@ export const MAP_PINS: Record<string, { x: number; y: number; edge?: boolean }> 
   deepcairn: { x: 64.6, y: 29.5 },
   'the-five-hollows': { x: 45, y: 61.5 },
 };
+
+// ---- the tongues a character may learn (Player's Guide, Coins and tongues) ----------------------
+export const LANGUAGE_GROUPS: { group: string; languages: string[] }[] = [
+  { group: 'Human tongues', languages: ['Caelanthine', 'Tuath (Tuathian)', 'Northern', 'Torghul', 'Qasiri', 'Wailani', 'Amareti',
+    'Averoignian', 'Morathine', 'The clans’ tongue (Tavoruk)'] },
+  { group: 'Demihuman tongues', languages: ['Elvish', 'Dwarvish', 'Gnomish', 'Halfling'] },
+  { group: 'Humanoid tongues', languages: ['Orcish', 'Goblin', 'Hobgoblin', 'Kobold', 'Gnoll', 'Ogre'] },
+];
+/** The first word of a language, for matching "Tuath (Tuathian)" with "Tuath" and "The clans' tongue" with "The clans’ tongue (Tavoruk)". */
+export const languageKey = (l: string) => l.toLowerCase().replace(/^the /, '').split(/[\s(’']/)[0];
