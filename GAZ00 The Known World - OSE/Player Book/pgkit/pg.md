@@ -326,7 +326,7 @@ The Tuath, the native people of Valdren whom the Aurelians call Tuathians, honor
 - **Misha** (N): the winds and sorcery. **Grome** (N): the earth. **Straasha** (N): the waters. **Kakatal** (N): fire, whose worship Caelanthe counts as heresy.
 - **The beast lords** (N): Fileet, Lady of the Birds; Meerclar, Mistress of Catkind; Roofdrak, Master of All Dogs; and others.
 
-**For clerics.** *Asks:* uphold law and order; serve the Empire. *Forbids:* lawlessness; the heresy of Kakatal's fire-cults. *Holy symbol:* a balance, or the sign of your element. *Enemies:* Chaos in every form.
+**For clerics.** *Asks:* uphold law and order; serve the Empire. *Forbids:* lawlessness; the heresy of Kakatal's fire-cults. *Holy symbol:* a balance, or the sign of your element (Grome and Straasha take no clerics; their rites are led by wizards). *Enemies:* Chaos in every form.
 
 ### Veyrecourt
 

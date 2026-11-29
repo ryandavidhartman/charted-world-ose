@@ -1691,7 +1691,7 @@ Gruumsh is the chief of the orc gods, a huge one-eyed orc in black plate who car
 
 **Relationships.** Corellon's ancient enemy, who put out his eye in the tales. Maglubiyet's rival, Grokhar's scorner, and Clanggedin's foe at every gate.
 
-**Hooks.** An orc shaman of Gruumsh has put out his eye and claims a vision of the Legion marching on Callowmere. Gruumsh's shamans and Grokhar's are close to open war inside the Legion, and Durgash wants it stopped quietly.
+**Hooks.** An orc who has just put out his eye to become Gruumsh's shaman claims a vision of the Legion marching on Callowmere. Gruumsh's shamans and Grokhar's are close to open war inside the Legion, and Durgash wants it stopped quietly.
 
 ### Maglubiyet
 
@@ -1829,7 +1829,7 @@ Grokhar was a mortal orc king, and he is the only humanoid god known to have bee
 
 **Worship and cults.** The Painted Orcs, in red war paint, around their gri-gri. They say freely that their king became a god; few outsiders believe them.
 
-**Relationships.** Gruumsh's shamans call him an upstart and a usurper, and the two cults feud in the Legion. He has never forgiven the ogres who killed his Great Shaman.
+**Relationships.** Gruumsh's rival for the Legion's orcs, whose shamans scorn him. He has never forgiven the ogres who killed his Great Shaman.
 
 **Hooks.** A floating gri-gri drifts over a Painted Orc camp, and the whole tribe packs up to follow it. An ogre clan in the Reach is being hunted down one by one, and the hunters wear red paint.
 
@@ -2415,7 +2415,7 @@ Surtur is an immense fire giant with crackling flames for hair, who waits in Jot
 
 **Clerics.** Fire giant shamans rise no higher than 7th level. Their talisman is a severed head, usually human, cured and dipped in molten steel.
 
-**In the Charted World.** Worshipped by the fire giants. Surtur is the face the fire giants and the Northmen give to **Cthuga**, the Living Flame, one of the Unmade (see *Cthuga*), and these stats are the aspect it sends among the giants. This aspect breaks the usual rule (half the god's strength): the fire giants' worship feeds the face itself, and makes it nearly as strong as the Flame. His long wait in Jotunheim is its Binding; the last battle he waits for is the day the Binding fails. The skalds do not know this. (This identification is new to this book.)
+**In the Charted World.** Worshipped by the fire giants. Surtur is the face the fire giants and the Northmen give to **Cthuga**, the Living Flame, one of the Unmade (see *Cthuga*), and these stats are the aspect it sends among the giants. This aspect breaks the usual rule (half the god's strength): the fire giants' worship feeds the face itself, and makes it nearly as strong as the Flame. His long wait in Muspelheim, the fire-realm where Cthuga is sealed, is its Binding; the last battle he waits for is the day the Binding fails. The skalds do not know this. (This identification is new to this book.)
 
 ### Thrym
 
@@ -2819,7 +2819,7 @@ Hermes looks like a handsome youth and has every thieving ability at its peak. H
 
 **Nature.** The god of the road, the deal and the clever lie. He loves quick wits and hates a slow payer, and he keeps every bargain to the letter and no further.
 
-**Realm.** None of his own. He keeps rooms on Olympus and spends his time between Olympus and the world, carrying the gods' messages and taking their wagers.
+**Realm.** No hall of his own; he keeps rooms on Olympus and spends his time between Olympus and the world, carrying the gods' messages and taking their wagers.
 
 **In the Charted World.** Merchants and messengers honor him too.
 
@@ -3273,7 +3273,7 @@ Lesser cyclopes are extremely ugly hill giants with a single eye under a heavy b
 
 Long before Duke Aurek and his Aurelians came, the people of Valdren worshipped the Celtic gods in their forests and hills. The Aurelian nobility has made the Greek gods the official faith of the realm, but in the villages and the wild lands, the native people keep the old ways and the druids still tend their sacred groves.
 
-The native people call themselves the **Tuath**, "the People"; *Tuathians* is the Aurelians' name for them, as *Tuathia* is their name for the land. Valdren in 1000 AC is a province being made over in the empire's image: Aurelian lords, roads and temples above, druids, sacred groves and old grudges below. The Tuath's greatest hero is **Cú Chulainn**, and their great epic is *The Song of the Hound* (see Celtic heroes).
+The native people call themselves the **Tuath**, "the People"; *Tuathians* is the Aurelians' name for them, as *Tuathia* is their name for the land. Valdren in 1000 AC is a province being made over in the empire's image: Aurelian lords, roads and temples above, druids, sacred groves and old grudges below. The Tuath's greatest hero is **Cú Chulainn**, and their great epic is *The Song of the Hound* (see *Celtic heroes and demigods*).
 
 The Celtic gods all take human form. Each has its own sphere of influence, and when mortals meddle seriously with a god's sphere, that god takes an interest, often by force. They are tolerant of what their priests do, as long as it serves the faith. Harming nature is the surest way to earn their anger.
 
@@ -3591,7 +3591,7 @@ AC −1 \[20\], HD 17 (150 hp), Att 2 × Gáe Bolg (4d10 +8), THAC0 6 \[+13\], M
 
 **S** 20 **I** 17 **W** 16 **D** 19 **C** 18 **Ch** 17
 
-**Fights as:** ranger 14; casts as illusionist 12; bard 8. **Spheres:** courage, the defense of the People, fords and borders. **Symbol:** a hound's head. **Worshippers:** the Tuath, warriors, the desperate. **Spell immunity:** 25%.
+**Casts as:** illusionist 12; fights as ranger 14; bard 8. **Spheres:** courage, the defense of the People, fords and borders. **Symbol:** a hound's head. **Worshippers:** the Tuath, warriors, the desperate. **Spell immunity:** 25%.
 
 Cú Chulainn fights giants and rights wrongs all over the countryside, and often appears when all hope seems lost. He was a mortal hero, and the Tuath's prayers made him a demigod: one of the few beings in the Charted World raised by worship (see *The Nature of the Gods*).
 
@@ -3611,7 +3611,7 @@ Cú Chulainn fights giants and rights wrongs all over the countryside, and often
 
 **Worship and cults.** Warriors' oaths and village shrines at fords and standing stones, where a spear is left upright in the ground. The druids keep his feast, and the Cult of the Hound keeps a louder one of its own.
 
-**Relationships.** Scáthach's pupil and Lugh's protégé; Goibhnie forged his arms. The Morrigan marked his death, and he has never quite forgiven her. He has no quarrel with the Dagda, though the Dagda answers the prayers the Cult sends in his name.
+**Relationships.** Scáthach's pupil and Lugh's protégé; Goibhnie forged his arms. The Morrigan marked his death, and he has never quite forgiven her. He has no quarrel with the Dagda.
 
 **Hooks.** A village under siege leaves a spear upright at the ford and waits for the Hound; the party arrives first. A cleric of the Cult of the Hound casts a spell in Duke Aurek's name, and Cú Chulainn himself appears, furious. A gray hound follows the party for three days and will not let them cross a certain bridge.
 
@@ -3950,6 +3950,8 @@ AC 6 \[13\], Fighter 10 (150 hp), Att 3 attacks every 2 rounds × bow or club, T
 Stoneribs is famed for his great strength, and wanders from tribe to tribe to fight each one's best warrior. When he loses, he stays with that tribe for a year and fights in its battles. He is a natural hero for the Tavoruk fishing villages.
 
 **Powers.** Stoneribs has a cloak that lets him turn into a halibut at will, and he can shrink to any size he likes.
+
+**In the Charted World.** The clans' prayers raised Stoneribs up after his death, as they raised Tavoruk, but too few honor him for more than a hero's strength. The fishing villages say that if they pray harder he will grow; the druids say that is how gods are made.
 
 ### Yanauluha
 
@@ -4967,7 +4969,7 @@ These ancient mummified skeletons keep themselves alive through mighty magic. Th
 
 **In the Charted World.** They grant few spells and much fear.
 
-**Worship and cults.** One temple, at the end of the Street of the Gods, with no clerics and an open door. Citizens toss gifts in and hope for the best. Callowmere's merchants honor them more than they admit, especially in bad years.
+**Worship and cults.** One temple, at the end of the Street of the Gods, with an open door. Citizens toss gifts in and hope for the best. Callowmere's merchants honor them more than they admit, especially in bad years.
 
 **Relationships.** The newer gods of the street fear them, with reason. Death keeps out of their temple.
 
@@ -5157,7 +5159,7 @@ AC −1 \[20\], HD 19 (229 hp), Att 2 × mace (2d6 +9) or 1 × noose (see below)
 
 **S** 21 **I** 24 **W** 18 **D** 18 **C** 18 **Ch** 18
 
-**Casts as:** cleric 10; fights as fighter 14; in any round he attacks, he may also cast one magic-user spell as a 20th-level caster. **Spheres:** the dead, judgment, the record of deeds. **Symbol:** a noose, or a red mace. **Worshippers:** the Kesari, judges, mourners. **Spell immunity:** 25% (100% while he wears his red robes).
+**Casts as:** cleric 10; fights as fighter 14; in any round he attacks, he may also cast one magic-user spell as a 20th-level caster. **Spheres:** the dead, judgment, the record of deeds. **Symbol:** a noose, or a red mace. **Worshippers:** the Kesari, judges, mourners. **Spell immunity:** 25%, or 100% while he wears his red robes; he sets them aside only to sit in judgment.
 
 **Powers.** He fights with a +3 mace, or with a +5 noose that strangles any creature he catches in it within 3 rounds, whatever its hit points. His red robes negate all damage from heat, cold and light, flash red 2 rounds before any attack so that he cannot be surprised, and let him fly and swim as fast as he walks. He rides a great black water buffalo (AC 3 \[16\], HD 16 (100 hp), Att 1 × gore (4d10), THAC0 8 \[+11\], MV 240' (80') over land, water or air, SV D4 W5 P6 B5 S8, ML 12, AL Lawful), which can carry two gods in full armor and serves no one else.
 
@@ -5195,7 +5197,7 @@ AC −1 \[20\], HD 19 (229 hp), Att 2 × mace (2d6 +9) or 1 × noose (see below)
 
 **Hooks.** The Collector arrives for a character, and the hour is wrong: someone has swapped two names in its ledger. It asks the adventurers to finish a job it cannot, ending a soul it has failed to take. A gambler claims he once beat it at dice, and it is coming back for a rematch.
 
-**Statistics.** As Death, under *The Gods of Callowmere*; Callowmere honors the Collector as Death, a god in its own right. The Collector should rarely be fought; if it must be, the struggle is a scene, not a combat.
+**Statistics.** As Death, under *Death* in *The Gods of Callowmere*; Callowmere honors the Collector as Death, a god in its own right. The Collector should rarely be fought; if it must be, the struggle is a scene, not a combat.
 
 ## The Dragon Powers
 
@@ -5267,7 +5269,7 @@ No land honors the Unmade. They are served by hidden cults, by the inhuman races
 
 ### What the Unmade are
 
-**They are not gods.** No people prayed the Unmade into being, and they need no worship to exist. They were here first. This is why the gods could bind them but never destroy them.
+**They are not gods.** No people prayed the Unmade into being, and they need no worship to exist. They were here first. This is why the gods could bind them but never destroy them. Each is given a god's tier, but the tier sets only its numbers: the Unmade have none of the powers common to all gods except as their own entries give them.
 
 **Worship loosens the chains.** The Unmade cannot be killed, but the Binding holds them, and a bound power can reach the world only through its servants, its cult, and the dreams of the sensitive. Worship is how they push back. Every rite their cults perform frays the Binding a little, and when a cult performs the great rites at the right place, at a time when the stars are right, the chains slip for a while. The Unmade can then send an aspect into the world, or, very rarely, rise in full.
 
@@ -5362,7 +5364,7 @@ Ithaqua is a huge shape of fog and blowing snow in the form of a man, with two b
 
 **Clerics.** Ithaqua's shamans must be Chaotic. They are immune to natural cold and may cast *control weather* once per season. Northmen of Vesthavn and Skaldmark who hunt too far north tell stories of their altars, and the wiser ones turn back. The frost giants worship Ithaqua as **Thrym** (see *Thrym*).
 
-**In the Charted World.** The one Unmade that never slept, and Ys-Morath's lesser patron. When Aelrhyn's working failed in 3000 BC, Ithaqua kept its bargain of eternity by freezing the empire under the northern ice, and the edge of its winter gripped the world in an ice age. It collected the southern elves who owed it in the same way, freezing their homeland. It still holds the sleeping Ysari in its frozen library: Cthuga claims their souls, but Ys-Morath never technically ended, so they are Ithaqua's. The Northmen's Fimbulwinter is a memory of its winter. In the frozen wastes beyond the Fjordlands it found people afraid enough to worship it, and it may have been the first of the Unmade to learn the gods' secret. It serves Hastur on missions of great importance.
+**In the Charted World.** The one Unmade that never slept, and Ys-Morath's lesser patron. When Aelrhyn's working failed in 3000 BC, Ithaqua kept its bargain of eternity by freezing the empire under the northern ice, and the edge of its winter gripped the world in an ice age. It collected the southern elves who owed it in the same way, freezing their homeland. It still holds the sleeping Ysari in its frozen library: Cthuga claims their souls, but Ys-Morath never technically ended, so they are Ithaqua's. The Northmen's Fimbulwinter is a memory of its winter.
 
 **Cults.** Hunters and tribes of the far north, who buy its favor with sacrifices it carries off into the sky; and small, secret circles in old, wealthy houses that dread change and would freeze a beloved one rather than lose them.
 
@@ -5384,7 +5386,7 @@ Cthuga looks like a vast, burning amoeba 40 yards across, whose tentacles are to
 
 **Clerics.** Cthuga's cultists must be Chaotic. They are immune to normal fire and may cast *fireball* (as a magic-user of their level) once per day.
 
-**In the Charted World.** Ys-Morath's chief patron. In the godless age the Ysari's sorcerers reached into its sleep and learned to command its fire: power while the empire endured, every Ysari soul when it ended. When Aelrhyn tried to cheat it with the Working of the Unending Crown, it took its due at once in fire. It still claims the souls of the sleeping Ysari, a dispute with Ithaqua that has no end. The gods sealed it in the elemental realm of fire, but it keeps a door into the world: a Palace of Fire in the volcano at the heart of the Isle of Ashmaw. The Morathine's fire-arts are its gift, whether they know it or not, and its fire is the shadow over Veyrecourt's wizard-princes in 1000 AC. The fire giants worship it as **Surtur** (see *Surtur*), and the skalds' Ragnarok remembers its fire.
+**In the Charted World.** Ys-Morath's chief patron. In the godless age the Ysari's sorcerers reached into its sleep and learned to command its fire: power while the empire endured, every Ysari soul when it ended. When Aelrhyn tried to cheat it with the Working of the Unending Crown, it took its due at once in fire. It still claims the souls of the sleeping Ysari, a dispute with Ithaqua that has no end. Its Palace of Fire on the Isle of Ashmaw is its door into the world. The Morathine's fire-arts are its gift, whether they know it or not, and its fire is the shadow over Veyrecourt's wizard-princes in 1000 AC. The fire giants worship it as **Surtur** (see *Surtur*), and the skalds' Ragnarok remembers its fire.
 
 **Cults.** Pyromancers, fire-cultists, and wizards who want more than any lawful teacher will give them. Its cultists believe they have struck a fair bargain; none of them has.
 

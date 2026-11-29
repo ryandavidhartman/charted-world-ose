@@ -1315,6 +1315,14 @@ cleric rules, page links for chapter titles with a parenthetical; Ragnarok
 as a warning in Odin and Hel; the Storm King dropped from the DM's Book's
 notable powers; the PG's Greek clerics: only Poseidon's may ride.
 
+**Gods book, round 3 (2026-11-28): clean.** No serious findings from any
+reviewer. Fixed the mediums: Ithaqua's and Grokhar's repeated sentences, a
+line saying the Unmade's tiers set only their numbers (not the gods' common
+powers), Stoneribs noted as raised by prayer but still a hero, and the PG's
+Caelanthe line (Grome and Straasha take no clerics); minor fixes besides
+(Surtur waits in Muspelheim, Cthuga's repeated palace line, the Collector's
+pointer). **The Gods book review is done.** Next: the Player's Guide.
+
 ## Reference
 
 **Which source to trust, when two disagree:**

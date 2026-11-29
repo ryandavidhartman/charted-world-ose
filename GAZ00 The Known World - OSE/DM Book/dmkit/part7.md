@@ -21,7 +21,7 @@ Which powers each people honors, for quick reference. *Gods of the Charted World
 | --- | --- | --- | --- |
 | Valdren (the Tuath) | The Celtic gods | Dagda, Lugh, Brigit, Goibhnie, Arawn; Cú Chulainn, raised a demigod, and the hero Scáthach | The Celtic Gods |
 | Valdren (Aurelians), Aurelion | The Greek gods | Zeus, Athena; Hades and the Mysteries | The Greek Gods |
-| Fjordlands, Skaldmark | The Norse gods | Odin, Thor, Tyr, Loki, Hel | The Norse Gods |
+| The Fjordlands (Vesthavn, Austrheim, Sundvik) and the Skaldmark | The Norse gods | Odin, Thor, Tyr, Loki, Hel | The Norse Gods |
 | Amaret, the Sabuti (and fallen Nekhara) | The Egyptian gods | Ra, Osiris, Thoth, Ptah, Anubis (Inpu) | The Gods of Amaret |
 | Qasirah | The gods of the Oasis Cities; the Path of the Lamp | Bel, Yarhibol, Allat, Manat | The Oasis Cities and the Path of the Lamp |
 | Caelanthe | The Lords of Law and the elemental lords | Donblas the Justice Maker; Misha of the winds; Kakatal of fire, a heresy | The Lords of Law and Chaos |
