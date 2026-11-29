@@ -1283,6 +1283,25 @@ Dead), a 999 AC timeline row for Set's temple, and small glosses. **The
 DM's Book review is done.** Next: the Gods book (rebuild its PDF first; it
 has changes from these rounds).
 
+**Gods book, round 1 (2026-11-28).** The editor's ~30 wording and stat
+fixes (Hate's and the Minions of Set's THAC0, Aphrodite, Prometheus,
+Donblas's rod, Set's daughter). Decided and done: **Cú Chulainn is a
+demigod** raised by prayer who takes clerics (Celtic chapter gains *Clerics
+of the Old Faith*; PG updated); spell immunity by tier for the Akua, Eternal
+Sky and Oasis gods; real stat blocks for the Judge of the Dead (from D&DG's
+Yama), Tiamat and Bahamut (classic AD&D numbers, converted), and the
+Founders; Surtur and Thrym's aspect exception; a **favored-weapon house
+rule** (Using Deities, and the PG) with non-OSE weapons mapped; non-OSE
+cleric spells defined or swapped; the PG's Norse and Greek For clerics lines
+gain their restrictions; Clerics lines for every core god; **full write-ups
+for the 34 gods** the DM's Book's Gods by Region table names (Lugh, Tyr,
+Loki, Hermes, Kanaloa, Tavoruk, Gruumsh, …). Also: Ragnarok aligned in the
+DM's Book with the 2026-11-21 decision (a memory and a warning); the
+Pantheons table uses chapter names; the index gains the Judge, Collector,
+Tiamat, Bahamut, Founders, Gossip, Eyeless Witch and Inpu, and bolds only an
+entry's own page. Not done (user's choice): attack damage for the 21 blocks
+that lack it. The book is now 266 pages.
+
 ## Reference
 
 **Which source to trust, when two disagree:**

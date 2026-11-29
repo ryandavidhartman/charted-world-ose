@@ -251,7 +251,7 @@ Three kingdoms share the cold coasts, and they could not be more different if th
 They all worship the same gods, Odin and Thor and the rest, and their skalds all sing the same end of the world: the long winter, the fire-giant, the wolf that swallows the sun, the gods dying in their last battle. They sing it as a prophecy, the way we sing of the weather. The skald who sang it to me had the decency to look worried.
 
 <div class="truth" markdown="1">
-**Ragnarok is a memory, not a prophecy.** It is the Northmen's garbled memory of Ys-Morath's fall and of the War of the Gods (see *The Binding*). Their ancestors saw it happen, and the skalds have sung it forward ever since. No one in the north knows.
+**Ragnarok is a memory, and a warning.** It is the Northmen's garbled memory of Ys-Morath's fall and of the War of the Gods (see *The Binding*), and the last battle they sing of is the day the Binding fails. Their ancestors saw it happen, and the skalds have sung it forward ever since. No one in the north knows.
 </div>
 
 ### The Skaldmark Freeholds

@@ -5,7 +5,7 @@
 
 <!-- wide -->
 
-Which powers each people honors, for quick reference. *Gods of the Charted World*, the referee's companion to this book, describes every one of them in full: statistics, powers and clerics, then nature, realm, worship, relationships, secrets and hooks. Each regional book adds a player-facing account of its own land's gods. How the gods came to be, and why they are strongest where they are honored, is told in Part I.
+Which powers each people honors, for quick reference. *Gods of the Charted World*, the referee's companion to this book, gives every one of them statistics, powers and clerics, and describes the powers named below in full: nature, realm, worship, relationships, secrets and hooks. Each regional book adds a player-facing account of its own land's gods. How the gods came to be, and why they are strongest where they are honored, is told in Part I.
 
 ### Principles
 

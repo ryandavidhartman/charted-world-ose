@@ -227,7 +227,7 @@ Sigurd Ragnvaldsson | Sigurd Ragnvaldsson | King of Vesthavn in the Fjordlands.
 Ulfar Ironbrow | Ulfar Ironbrow | King of Austrheim in the Fjordlands, Aurelion's ally.
 Lucenne | Lucenne | Seraphine's son, King of Frostholm at Caela since 992 AC.
 Abbathor | Abbathor | Dwarven god of greed and theft, whose hidden cult survives in Deepcairn.
-Ragnarok | Ragnarok | The Northmen's end of the world, sung as prophecy; truly a memory of Ys-Morath's fall.
+Ragnarok | Ragnarok | The Northmen's end of the world, sung as prophecy; truly a memory of Ys-Morath's fall, and a warning of the Binding's failing.
 Muddlesford | Muddlesford | Where the Five Hollows wiped out the Iron Crow's army (989 AC).
 Tavoruk, Clans of | Clans of Tavoruk; Tavoruk clans | The Children of Tavoruk, on their plateau in the southwest. | The Clans of Tavoruk
 Tengri | | See Eternal Sky.

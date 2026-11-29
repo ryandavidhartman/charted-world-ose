@@ -369,7 +369,7 @@ Every bracketed tag in the rewrite, collected as eras are finished. Together the
 | *Cú Chulainn, Scáthach, the Master of the Hunt (filled; Gods of the Charted World)* | The Tuath's heroes at the Ford of the Bolga; the Song of the Hound | Nithia (1000 BC) | Halav, Petra and Zirchev |
 | *Qagwaaz, Yanauluha, Stoneribs (filled; Gods of the Charted World)* | Heroes of the Tavoruk clans | Nithia (1675–452 BC) | Tahkati Stormtamer, Mahmatti Running Elk, Hattani Stoneclaw |
 | *Quetzalcoatl, the Law-Giver (filled; Gods of the Charted World)* | Grants Tavoruk his long life and powers the raising of the Tavoruk Plateau | Nithia (1265, c. 800 BC) | Ahuatzil; Atruaghin's Immortality |
-| *Aelvorn, the Light Below (filled; Gods of the Charted World)* | The god the shadow elves raise after Nyarlathotep's betrayal; chooses their kings through its shamans | Nithia (1104, 1040 BC); 500–900 AC (582 AC) | Rafiel and the Refuge of Stone |
+| *Aelvorn, the Light Below (filled; Gods of the Charted World)* | The god the shadow elves raise after Lolth's betrayal; chooses their kings through its shamans | Nithia (1104, 1040 BC); 500–900 AC (582 AC) | Rafiel and the Refuge of Stone |
 | *Grokhar (filled; Gods of the Charted World)* | The Painted Orcs' war god, raised by his tribe's worship | Nithia (1263 BC) | Wogar's Immortality; Drazoggoth answering in his name |
 | *The Celtic gods (filled; Gods of the Charted World)* | The Tuath's gods after the Sabuti abandon them; Lugh and Goibhnie teach and arm Cú Chulainn | Nithia (1000 BC) | The Traladaran patrons |
 | *Nekhara's Egyptian gods* | Forgotten and starved when Nekhara is erased; survive only in Amaret and among the Sabuti | Nithia (500 BC) | The Immortals' curse |

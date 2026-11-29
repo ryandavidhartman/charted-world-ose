@@ -37,7 +37,7 @@ Design decisions, 2026-10-16/17. All are now applied in the Gods book, the Campa
 - **Grokhar**, the Red King: demigod, Chaotic, the Painted Orcs' king (d. 1263 BC) raised by their worship; feuds with Gruumsh's cult.
 
 ## The Gods of Amaret (2026-10-17)
-- New Gods book chapter, placed after the Oasis Cities. **Veiled**: it never names Nekhara or Nyarlathotep; Amaret's gods came from "a lost homeland whose people forgot them" (the DM's Book holds the secret).
+- New Gods book chapter, placed after the Oasis Cities. Since the Gods book became referee-only (2026-10-27) it names Nekhara and Nyarlathotep outright; the *Player's Guide* keeps the veil (Amaret's gods came from "a lost homeland whose people forgot them").
 - All 17 D&DG Egyptian gods get full entries, plus Apep, Minions of Set, Flame Snakes, the Phoenix and the True Ankh.
 - **Starved gods rule:** each counts one tier below its D&DG rank (hp ×¾, spell immunity −25); Apshai stays a demigod at ¾ hp. **Anubis is at full strength** because the Sabuti never stopped worshipping him as Inpu. A god regains its tier if new temples flourish for a generation.
 - Alignments follow the DM's Book list (Ra, Isis, Thoth, Geb, Nephthys, Seker, Anhur, Bast, Bes, Apshai Neutral; Osiris, Horus, Ptah, Anubis, Shu, Tefnut Lawful; Set Chaotic).
@@ -51,7 +51,7 @@ Design decisions, 2026-10-16/17. All are now applied in the Gods book, the Campa
 - South: Tzoncal → **Mictlantecuhtli**.
 - Qasirah: the **Oasis Cities** gods and the Path of the Lamp (Rashid, c. 970 AC); Nergal → **Manat**; Enki's deep dropped.
 - Shadow elves: **Aelvorn**, born of their own prayers. Nekhara's Egyptian gods starved; they survive only in Amaret and among the Sabuti; Maldredism keeps nameless Ptah alive.
-- The **Lords of Death** council is kept: Hades, Osiris, Hel, Arawn, Erlik Khan, Mictlantecuhtli, the Judge, Manat, with the Collector as agent.
+- The **Lords of Death** council is kept: Hades, Osiris, Hel, Arawn, Erlik Khan, Mictlantecuhtli, the Judge, Manat, with Milu as a junior member for Corallis's island dead and the Collector as agent.
 
 ## Player's Guide knowledge rule (2026-10-17)
 - The Maker is not common knowledge. Each faith keeps its own creation myth; the shared memory is fire falling, the War of the Gods and the "things beneath" chained by the gods. The Maker appears only as a sages' theory, claimed by the Path of the Lamp.

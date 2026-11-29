@@ -251,7 +251,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 ### The Fjordlands {: #secrets-fjordlands }
 
-**Ragnarok is a memory.** It is the Northmen's garbled memory of Ys-Morath's fall and the War of the Gods, sung forward as prophecy.
+**Ragnarok is a memory, and a warning.** It is the Northmen's garbled memory of Ys-Morath's fall and the War of the Gods, sung forward as prophecy; the last battle it foretells is the day the Binding fails.
 
 **Who knows:** no one. **Might come out:** an Ysari carving of the fall shows the skalds' wolf swallowing the sun. **Told in:** *The North*.
 {: .meta }
@@ -400,7 +400,7 @@ When the characters ask around in a tavern, a temple or a harbor, roll d100 for 
 | 54 | The Hidden Hand are paid in Torghul gold. | T | *The Broken Middle* |
 | 55 | In Veyrecourt, only a wizard may be a noble. | T | *The Broken Middle* |
 | 56 | A dwarf god of greed has hidden priests in Deepcairn. | T | *The North* |
-| 57 | Ragnarok is coming. | F | *The North* |
+| 57 | Ragnarok is coming. | P | *The North* |
 | 58 | The Thunder Guard's creed was taught by a preacher with no shadow. | P | *The Empires of the East* |
 | 59 | Caelanthe's nobles worship fire in their cellars. | T | *The Empires of the East* |
 | 60 | Amaret's pharaoh is the most devout in a century. | P | *The Empires of the East* |

@@ -294,7 +294,7 @@ A few sages go further. They argue that beneath all the myths there was a single
 
 ### The gods of each land
 
-Every people honors its own gods, and a cleric serves one faith. Alignments are given as Lawful (L), Neutral (N) or Chaotic (C); a cleric's alignment must not oppose their god's: Lawful and Chaotic oppose each other, and Neutral opposes neither. Some gods take only druids, or only clerics of their own alignment; the **For clerics** lines below say so where it matters. Your DM has the full story of every god in *Gods of the Charted World*, a book for the referee alone; what your character knows is what the summaries below give, and what your temple has taught you. Each land's regional Player's Guide tells more of its own gods.
+Every people honors its own gods, and a cleric serves one faith. Alignments are given as Lawful (L), Neutral (N) or Chaotic (C); a cleric's alignment must not oppose their god's: Lawful and Chaotic oppose each other, and Neutral opposes neither. Some gods take only druids, or only clerics of their own alignment; the **For clerics** lines below say so where it matters. A cleric or druid may also fight with their god's favored weapon, whatever their class allows; ask your DM which it is. Your DM has the full story of every god in *Gods of the Charted World*, a book for the referee alone; what your character knows is what the summaries below give, and what your temple has taught you. Each land's regional Player's Guide tells more of its own gods.
 
 The lands are listed in the same order as the homelands. Under each, **For clerics** tells you what that faith asks of its priests.
 
@@ -307,7 +307,7 @@ The Tuath, the native people of Valdren whom the Aurelians call Tuathians, honor
 - **Arawn** (C): the dead, the herds and hidden wealth; lord of the Tuath's dead.
 - **Cú Chulainn, the Hound** (L), the hero of *The Song of the Hound*, who the Tuath believe comes to their aid in their darkest hours; **Scáthach** (N), warrior-queen of Dún Scáith; and **the Master of the Hunt** (N), who leads the Wild Hunt through the forests.
 
-**For clerics.** *Asks:* keep your oaths; honor your kin and the land; leave the first of every harvest. *Forbids:* breaking hospitality; cutting a sacred tree. *Holy symbol:* a knotwork disc, or an oak leaf of bronze. *Enemies:* those who would uproot the Tuath; the Fomorians of legend. Most of the Old Faith's priests are druids: of its gods, only Diancecht (L) and Arawn (C) take clerics, who must share their god's alignment.
+**For clerics.** *Asks:* keep your oaths; honor your kin and the land; leave the first of every harvest. *Forbids:* breaking hospitality; cutting a sacred tree. *Holy symbol:* a knotwork disc, or an oak leaf of bronze. *Enemies:* those who would uproot the Tuath; the Fomorians of legend. Most of the Old Faith's priests are druids: of its gods, only Diancecht (L), Arawn (C) and the Hound, Cú Chulainn (L), take clerics, who must share their god's alignment.
 
 ### Aurelion and Valdren's Aurelians: the Aurelian gods
 
@@ -316,7 +316,7 @@ The Tuath, the native people of Valdren whom the Aurelians call Tuathians, honor
 - **Hades** (L): the underworld and the dead; god of the Mysteries of Hades, whose initiates hunt the undead.
 - **Poseidon** (N): the sea; patron of the fleet. **Apollo** (N): the sun and prophecy. **Artemis** (N): the hunt. **Aphrodite** (N): love. **Dionysus** (N): wine. **Hephaestus** (N): smiths. **Hermes** (N): merchants and thieves. **Pan** (N): wild places. **Tyche** (N): luck. **Hecate** (C): magic and the night. **Ares** (C): slaughter.
 
-**For clerics.** *Asks:* serve your god's sphere; give the temple its due. *Forbids:* impiety toward your god's festivals. *Holy symbol:* your god's sign: Zeus's thunderbolt, Athena's owl, Poseidon's trident. *Enemies:* each god has its own; all oppose Chaos.
+**For clerics.** *Asks:* serve your god's sphere; give the temple its due. *Forbids:* impiety toward your god's festivals. *Holy symbol:* your god's sign: Zeus's thunderbolt, Athena's owl, Poseidon's trident. *Enemies:* each god has its own; all oppose Chaos. Every cleric is bound to one temple, and can regain 5th-level spells only there.
 
 **For clerics of the Mysteries of Hades.** *Asks:* hunt the undead and give the dead their rest. *Forbids:* raising the dead against Hades' will. *Holy symbol:* a black key. *Enemies:* the undead, and those who make them.
 
@@ -369,7 +369,7 @@ Shamans speak for the people to the sky and the spirits.
 - **Idun** (N): youth. **Sif** (N): skill at arms. **Aegir** (N): the sea and storms. **Uller** (N): hunting and winter. **Vidar**, **Magni** and **Modi** (N): strength and courage. **The Norns** (N): fate.
 - **Hel** (C): the dead who do not fall in battle. **Loki** (C): mischief and strife.
 
-**For clerics.** *Asks:* courage, oaths and open hands. *Forbids:* cowardice; oath-breaking. *Holy symbol:* Thor's hammer, Odin's ravens. *Enemies:* the giants, and Loki's brood.
+**For clerics.** *Asks:* courage, oaths and open hands. *Forbids:* cowardice; oath-breaking. *Holy symbol:* Thor's hammer, Odin's ravens. *Enemies:* the giants, and Loki's brood. The Norse gods grant no *cure* spells, except to clerics of Odin and Idun.
 
 ### Corallis: the akua of the isles
 

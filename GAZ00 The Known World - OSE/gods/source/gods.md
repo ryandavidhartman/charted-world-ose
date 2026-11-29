@@ -6,7 +6,7 @@ Oct 14, 2026 · @Ryan Hartman
 
 *Every road in the Charted World passes a shrine. A Northman pours ale for Thor before his longship leaves the fjord. An Aurelian senator burns incense to Zeus before he rises to speak. A Torghul herder flicks drops of mare's milk to the sky at every dawn, and in the canyons of the Shattered Reach, orc shamans paint the unwinking eye of Gruumsh in blood. The gods are everywhere, and they are not the same gods.*
 
-This book gathers them all. It gives every land of the Charted World its pantheon: the greater gods, lesser gods, and demigods its people honor, the heroes who walk in their stories, and the beasts and spirits that serve them. Every one of them has stats for Old-School Essentials.
+This book gathers them all. It gives every land of the Charted World its pantheon: the greater gods, lesser gods, and demigods its people honor, the heroes who walk in their stories, and the beasts and spirits that serve them. Every one of them has stats for Old-School Essentials, and the powers each land honors most are described in full, for play.
 
 ### In the Beginning
 
@@ -32,7 +32,7 @@ The gods were born from mortal prayer, and they live on it still. Much of what t
 - **A god's power follows its worshippers.** A god is mightiest where it is honored, weaker where few remember it, and helpless where no one does. This is why the gods do not simply conquer one another's lands: the only way to win a land is to win its people. Missionaries, conversions, and burned temples are the real wars of the gods.
 - **Gods travel with their peoples.** When a people migrates, its gods go with it. The Olympians came to Aurelion with the Aurelians' ancestors, and the Norse gods sailed with the longships.
 - **A god that is forgotten dies.** Sages tell of a great empire whose very name is lost. When its people were scattered and its memory erased, its gods died with the last people who remembered them.
-- **Mortals can become gods.** When a great hero is honored widely enough, the prayers can raise them up. Tavoruk is the best-known example.
+- **Mortals can become gods.** When a great hero is honored widely enough, the prayers can raise them up. Tavoruk is the best-known example; Cú Chulainn and Grokhar are others.
 - **The gods did not make the world.** They won it, and they know it. Most of them fear two things above all: that the Unmade will wake, and that the Maker will return.
 
 The gods' dependence on worship is a game rule as well as lore; see **Where the gods are strong** in Using Deities in OSE.
@@ -74,7 +74,7 @@ Every divine being in this book belongs to one of four tiers, and the tier sets 
 | Greater god | −4 to −6 \[23 to 25\] | 25–30 | 2 \[+17\] | 2 / 2 / 2 / 2 / 2 | 75% | +3 or better weapons | 3 hp per round |
 | Lesser god | −2 to −4 \[21 to 23\] | 20–24 | 4 \[+15\] | 3 / 3 / 3 / 3 / 3 | 50% | +2 or better weapons | 2 hp per round |
 | Demigod | 0 to −2 \[19 to 21\] | 15–19 | 6 \[+13\] | 4 / 4 / 4 / 4 / 5 | 25% | +1 or better weapons | 1 hp per round |
-| Hero | By class | By class level | By class | By class | None | Any weapon | None |
+| Hero | By class | By class level | By class | By class | None, unless noted | Any weapon | None |
 
 These THAC0 values are a house rule and run past the standard OSE attack tables on purpose. Morale is 12 for all gods and demigods, and none of them is worth experience points.
 
@@ -124,32 +124,38 @@ AC −4 \[23\], HD 28 (224 hp), Att 1 × weapon (damage), THAC0 2 \[+17\], MV 12
 
 **Spheres:** what the god governs. **Symbol:** the holy symbol. **Worshippers:** who prays to them.
 
-A description, special powers, and **Clerics** notes (requirements, favored weapon, taboos, and granted powers) follow each block. Spell references assume the *OSE Player's Book*.
+A description, special powers, and **Clerics** notes (requirements, favored weapon, taboos, and granted powers) follow each block. Spell references assume the *OSE Player's Book*. A god's own powers sometimes name a spell from older editions that OSE lacks (*power word stun*, *meteor swarm* and the like); the referee adjudicates these by their names.
+
+### Favored weapons
+
+This is a house rule new to this book. A cleric or druid may use their god's favored weapon as well as the weapons their class allows. Where a god's weapon is one OSE does not list, use the nearest OSE weapon: a flail or sickle as a mace, a mattock as a war hammer, a trident as a spear.
 
 ## Pantheons of the Charted World
 
-Each region has a home pantheon. Three are new to this book.
+Each region has a home pantheon, listed here alphabetically with the chapter that describes it. Three pantheons are new to this book, and so is the shadow elves' god.
 
-| Region | Pantheon | Source |
+| Region | Chapter | Source |
 | --- | --- | --- |
-| Sylvaine | Elven gods | *D&DG* Nonhumans' Deities |
-| Clans of Tavoruk | American Indian | *D&DG* |
-| The Shattered Reach | Humanoid gods (orc, goblin, kobold) | *D&DG* Nonhumans' Deities |
-| Callowmere | Nehwon as the native faith; as a trading metropolis, Callowmere also has temples to the gods of many lands | *D&DG* |
-| Torghul Khanate | The Eternal Sky (Tengri) | New, this book |
-| The Five Hollows | Halfling gods | *D&DG* Nonhumans' Deities |
-| Veyrecourt | Melnibonéan | *D&DG* (first printings only) |
-| Skaldmark Freeholds | Norse | *D&DG* |
-| Corallis | The Akua of the Isles (Hawaiian) | New, this book |
-| Valdren | Greek as the official faith of the Aurelian nobility; Celtic among the native population | *D&DG* |
-| Saltmere Compact | Greek, favoring Poseidon and Hermes | *D&DG* |
-| Deepcairn | Dwarven gods | *D&DG* Nonhumans' Deities |
-| Mistveil Isles | Central American | *D&DG* |
-| Amaret (Isle of Daybreak); the Sabuti of Valdren | The gods of Amaret (Egyptian), starved | *D&DG* |
-| Aurelion | Greek | *D&DG* |
-| Vesthavn, Austrheim, Sundvik | Norse | *D&DG* |
-| Caelanthe | Melnibonéan: the Lords of Law and the elemental lords | *D&DG* (first printings only) |
-| Qasirah | The Oasis Cities, challenged by the Path of the Lamp | New, this book |
+| Amaret, and the Sabuti of Valdren | *The Gods of Amaret* (Egyptian, starved) | *D&DG* |
+| Aurelion | *The Greek Gods* | *D&DG* |
+| Caelanthe | *The Lords of Law and Chaos*: the Lords of Law and the elemental lords | *D&DG* (Melnibonéan; first printings only) |
+| Callowmere | *The Gods of Callowmere*, and temples to the gods of many lands | *D&DG* (Nehwon) |
+| Clans of Tavoruk | *The Gods of the Clans of Tavoruk* | *D&DG* (American Indian) |
+| Corallis | *The Akua of the Isles* (Hawaiian) | New, this book |
+| Deepcairn | *Nonhumans' Deities*: the dwarven gods | *D&DG* |
+| The Five Hollows | *Nonhumans' Deities*: the halfling gods | *D&DG* |
+| Gnome communities | *Nonhumans' Deities*: the gnome gods | *D&DG* |
+| Kesaria | *The Lords of Death*: the Judge of the Dead and Kesaria's other gods | *D&DG* (Indian) |
+| Mistveil Isles, and the Xocani | *The Gods of the Mistveil Isles* | *D&DG* (Central American) |
+| Qasirah | *The Oasis Cities and the Path of the Lamp* | New, this book |
+| Saltmere Compact | *The Greek Gods*, favoring Poseidon and Hermes; the elven and dwarven gods; Maldredism (Ptah, in *The Gods of Amaret*) | *D&DG* |
+| The Shadow Elves | *Nonhumans' Deities*: Aelvorn | New, this book |
+| The Shattered Reach | *Nonhumans' Deities*: the humanoid gods | *D&DG* |
+| Skaldmark, Vesthavn, Austrheim, Sundvik | *The Norse Gods* | *D&DG* |
+| Sylvaine | *Nonhumans' Deities*: the elven gods | *D&DG* |
+| Torghul Khanate | *The Eternal Sky* | New, this book |
+| Valdren | *The Greek Gods* for the Aurelian nobility; *The Celtic Gods* among the Tuath | *D&DG* |
+| Veyrecourt | *The Lords of Law and Chaos*: pacts, not priests | *D&DG* (Melnibonéan; first printings only) |
 
 The Nehwon and Melnibonéan pantheons are based on Fritz Leiber's and Michael Moorcock's fiction. They suit a home campaign, but a book meant to be shared publicly should replace them with original gods.
 
@@ -181,15 +187,25 @@ AC −5 \[24\], HD 28 (224 hp), Att 1 × touch (3d10) or spell, THAC0 2 \[+17\],
 
 **S** 20 **I** 23 **W** 25 **D** 19 **C** 24 **Ch** 24
 
-**Casts as:** cleric (top row). **Spheres:** creation, sky, sunlight, fresh water, life. **Symbol:** a standing stone. **Worshippers:** everyone, especially farmers and the sick.
+**Casts as:** cleric (top row). **Spheres:** creation, sky, sunlight, fresh water, life. **Symbol:** a standing stone. **Worshippers:** everyone, especially farmers and the sick. **Spell immunity:** 75%.
 
-Kāne made the first people from red earth and gave them the breath of life. He walks the islands with his companion Kanaloa, and wherever he strikes a stone with his staff, fresh water flows. Kāne asks for no blood: his offerings are ʻawa drink, kapa cloth, and prayer at the standing stones that mark his shrines.
+The kahuna teach that Kāne made the first people from red earth and gave them the breath of life. He walks the islands with his companion Kanaloa, and wherever he strikes a stone with his staff, fresh water flows. Kāne asks for no blood: his offerings are ʻawa drink, kapa cloth, and prayer at the standing stones that mark his shrines.
 
 **Powers.** Kāne can create a spring of fresh water anywhere at will. Once per day he can restore a dead mortal to life with a breath, with no loss of level. No undead creature can approach within 60' of him.
 
 **Clerics.** Must be Lawful. Favored weapon: staff. Kahuna of Kāne may never offer blood sacrifice. They may cast *create water* once per day from 1st level, in addition to their normal spells.
 
 **In the Charted World.** The first of the four great gods.
+
+**Nature.** Life, light and fresh water: the giver who asks nothing but respect. He is the gentlest of the great gods of the isles and the hardest to anger, but those who foul a spring or desecrate a standing stone learn that gentle is not the same as soft.
+
+**Realm.** The bright sky above the islands, and every spring of fresh water on them.
+
+**Worship and cults.** Standing stones mark his shrines in every village, and his kahuna bless springs, births and new houses. No blood is ever shed at his altars.
+
+**Relationships.** The first of the four great gods, with Kanaloa, Kū and Lono. Kanaloa is his companion; Pele respects him; Milu keeps out of his way.
+
+**Hooks.** A spring Kāne opened, in the tales, in the islands' first days has run dry overnight. A Corallis settler has pulled down a standing stone to build a wall, and the village's water has turned brackish.
 
 ### Kanaloa
 
@@ -199,7 +215,7 @@ AC −4 \[23\], HD 27 (216 hp), Att 2 × tentacle (2d8 + hold) or 1 × war paddl
 
 **S** 23 **I** 22 **W** 22 **D** 20 **C** 25 **Ch** 20
 
-**Casts as:** cleric and druid (top rows). **Spheres:** the ocean, voyaging, winds, healing. **Symbol:** an octopus. **Worshippers:** sailors, navigators, fishers, merchants.
+**Casts as:** cleric and druid (top rows). **Spheres:** the ocean, voyaging, winds, healing. **Symbol:** an octopus. **Worshippers:** sailors, navigators, fishers, merchants. **Spell immunity:** 75%.
 
 Kanaloa rules the sea from the reef to the abyss and often appears as a vast octopus or squid. He is Kāne's companion and opposite: where Kāne brings sweet water, Kanaloa brings the salt. Corallis's trading fleet sails under his protection, and the coral royal palace is said to have grown at his command.
 
@@ -209,6 +225,16 @@ Kanaloa rules the sea from the reef to the abyss and often appears as a vast oct
 
 **In the Charted World.** Honored by every Wailani fisher and sailor; his kahuna keep watch over the southern sea, beneath which Cthulhu dreams.
 
+**Nature.** The deep sea, vast and patient, which gives as freely as it takes. He is Kāne's other half: salt to his sweet water, the dark below to the sky above.
+
+**Realm.** The deep beneath the reef, where the light fails, and the great door at the bottom of the sea that he guards.
+
+**Worship and cults.** Fishers offer him the first fish of every catch, and navigators pray to him at dawn. His kahuna keep the fires on Corallis's headlands burning every night.
+
+**Relationships.** Kāne's companion and opposite, and Lono's friend. He watches the deep for the Drowned One, and Cthulhu's cultists are the only mortals he hates.
+
+**Hooks.** A headland fire has gone out, and its kahuna has vanished, leaving only a trail of wet footprints leading down to the sea. A navigator who prayed to Kanaloa every dawn for forty years has lost his course for the first time, and is terrified.
+
 ### Kū
 
 **Kū** (He Who Stands Upright, Snatcher of Islands) · *Greater god* · Neutral
@@ -217,7 +243,7 @@ AC −6 \[25\], HD 30 (240 hp), Att 2 × war club (3d10), THAC0 2 \[+17\], MV 12
 
 **S** 25 **I** 20 **W** 21 **D** 21 **C** 25 **Ch** 22
 
-**Casts as:** cleric (top row). **Spheres:** war, rulership, fishing, forests, canoe-building. **Symbol:** a feathered war image with a snarling mouth. **Worshippers:** warriors, chiefs, the great families, fishers, canoe-carvers.
+**Casts as:** cleric (top row). **Spheres:** war, rulership, fishing, forests, canoe-building. **Symbol:** a feathered war image with a snarling mouth. **Worshippers:** warriors, chiefs, the great families, fishers, canoe-carvers. **Spell immunity:** 75%.
 
 Kū is the god of everything that stands up and strives: warriors, chiefs, tall trees, and the men who carve them into canoes. He has many aspects, each with its own name and temple. As Kūkaʻilimoku he is the god of war and conquest, and his temples demand the harshest offerings. Corallis's ruling families keep his war temples, which is one reason they, not the monarch, hold real power.
 
@@ -233,13 +259,23 @@ AC −4 \[23\], HD 25 (200 hp), Att 1 × staff (2d10), THAC0 2 \[+17\], MV 150' 
 
 **S** 19 **I** 21 **W** 23 **D** 20 **C** 22 **Ch** 25
 
-**Casts as:** cleric and druid (top rows). **Spheres:** rain, agriculture, fertility, peace, music. **Symbol:** a tall staff with a crosspiece hung with white kapa. **Worshippers:** farmers, musicians, peacemakers, the common people.
+**Casts as:** cleric and druid (top rows). **Spheres:** rain, agriculture, fertility, peace, music. **Symbol:** a tall staff with a crosspiece hung with white kapa. **Worshippers:** farmers, musicians, peacemakers, the common people. **Spell immunity:** 75%.
 
 Lono brings the winter rains that make the taro grow. Each year his image is carried around the islands during the **Makahiki**, a season of harvest, games, and feasting when war is forbidden. In Corallis the Makahiki is also the season of the Trial of the Fire Mountain, when champions compete for the Fire Crown.
 
 **Powers.** Lono can control weather at will. Once per year he can declare a Makahiki peace over an island: anyone who starts a fight there before the season ends must save vs. spells or be struck helpless with fever for 1 week.
 
-**Clerics.** Must be Lawful. Favored weapon: staff. Kahuna of Lono may not shed blood during the Makahiki. From 5th level they may cast *plant growth* once per week to bless a field.
+**Clerics.** Must be Lawful. Favored weapon: staff. Kahuna of Lono may not shed blood during the Makahiki. From 5th level they may cast *growth of nature* (as the druid spell) once per week to bless a field.
+
+**Nature.** The god of rain, harvest and peace, who brings the season when spears are put away. He is generous and slow to anger, and he expects the same of those who honor him.
+
+**Realm.** The clouds that bring the winter rains.
+
+**Worship and cults.** The Makahiki is his: his image on its tall pole travels around each island, gathering offerings, and war is forbidden until it passes. In Corallis the same season brings the Trial of the Fire Mountain.
+
+**Relationships.** Kāne's ally and one of the four great gods. He and Pele have an old, uneasy understanding: her trial falls in his season of peace.
+
+**Hooks.** A champion for the Trial of the Fire Mountain has been poisoned during the Makahiki peace, and Lono's fever has struck the wrong man. Lono's image has stopped on its round of the island, and its bearers say it will not move until a wrong is righted.
 
 ### Pele
 
@@ -249,7 +285,7 @@ AC −3 \[22\], HD 22 (176 hp), Att 1 × burning touch (4d10 fire), THAC0 4 \[+1
 
 **S** 21 **I** 19 **W** 18 **D** 20 **C** 24 **Ch** 23
 
-**Casts as:** magic-user (top row), fire spells only. **Spheres:** volcanoes, fire, the making of new land. **Symbol:** a flame rising from a crater. **Worshippers:** those who live near volcanoes, dancers, the desperate.
+**Casts as:** magic-user (top row), fire spells only. **Spheres:** volcanoes, fire, the making of new land. **Symbol:** a flame rising from a crater. **Worshippers:** those who live near volcanoes, dancers, the desperate. **Spell immunity:** 50%.
 
 Pele came across the sea fleeing her elder sister Nāmaka, who drowned each fire she lit, until she made her home in the crater of the islands' greatest volcano. She destroys, but her lava cools into new land, so she is feared and loved at once. She often walks among mortals as a wrinkled old woman or a beautiful young one, and she rewards those who treat strangers kindly.
 
@@ -281,7 +317,7 @@ AC −2 \[21\], HD 20 (160 hp), Att 1 × kapa beater (2d8), THAC0 4 \[+15\], MV 
 
 **S** 17 **I** 21 **W** 23 **D** 19 **C** 20 **Ch** 24
 
-**Casts as:** cleric (top row). **Spheres:** the moon, women, childbirth, kapa-making, the tides. **Symbol:** a crescent moon over a kapa beater. **Worshippers:** women, mothers, kapa-makers, night fishers.
+**Casts as:** cleric (top row). **Spheres:** the moon, women, childbirth, kapa-making, the tides. **Symbol:** a crescent moon over a kapa beater. **Worshippers:** women, mothers, kapa-makers, night fishers. **Spell immunity:** 50%.
 
 Hina grew weary of beating kapa cloth for an ungrateful household and climbed a rainbow to live in the moon, where she still works and her kapa spreads out as clouds. In many tales she is Māui's mother. She is Kū's counterpart: he rules what rises, she what is drawn down, like the tides.
 
@@ -297,7 +333,7 @@ AC −2 \[21\], HD 21 (168 hp), Att 1 × crushing wave (4d8), THAC0 4 \[+15\], M
 
 **S** 22 **I** 18 **W** 19 **D** 18 **C** 23 **Ch** 19
 
-**Casts as:** druid (top row). **Spheres:** the sea, waves, vengeance. **Symbol:** a breaking wave. **Worshippers:** surfers, wreckers, those who want revenge.
+**Casts as:** druid (top row). **Spheres:** the sea, waves, vengeance. **Symbol:** a breaking wave. **Worshippers:** surfers, wreckers, those who want revenge. **Spell immunity:** 50%.
 
 Nāmaka is Pele's elder sister and her bitterest enemy. She chased Pele from island to island, quenching every fire, and the two still clash wherever lava meets the sea. Nāmaka is proud and jealous, but she is not evil, and she honors anyone who respects the sea.
 
@@ -315,7 +351,7 @@ AC −1 \[20\], HD 17 (136 hp), Att 1 × magic fishhook (2d8) or club (2d6), THA
 
 **S** 21 **I** 19 **W** 16 **D** 22 **C** 20 **Ch** 21
 
-**Casts as:** none; uses thief skills as a 14th-level thief. **Spheres:** trickery, heroism, daring deeds. **Symbol:** a fishhook. **Worshippers:** adventurers, tricksters, the young and ambitious.
+**Casts as:** none; uses thief skills as a 14th-level thief. **Spheres:** trickery, heroism, daring deeds. **Symbol:** a fishhook. **Worshippers:** adventurers, tricksters, the young and ambitious. **Spell immunity:** 25%.
 
 Māui is the greatest hero of the islands. He fished the islands up from the seabed with his magic hook, snared the sun to make it travel more slowly, and stole the secret of fire for people. He is clever, boastful, and generous, and he is the patron of Corallis's adventurer-monarchs. Each new king or queen makes an offering at his shrine before taking the coral throne.
 
@@ -331,7 +367,7 @@ AC 0 \[19\], HD 15 (120 hp), Att 1 × lightning skirt (3d8), THAC0 6 \[+13\], MV
 
 **S** 16 **I** 18 **W** 22 **D** 21 **C** 18 **Ch** 22
 
-**Casts as:** cleric 14. **Spheres:** healing, hula, chant, forests. **Symbol:** a lehua blossom. **Worshippers:** healers, hula dancers, chanters.
+**Casts as:** cleric 14. **Spheres:** healing, hula, chant, forests. **Symbol:** a lehua blossom. **Worshippers:** healers, hula dancers, chanters. **Spell immunity:** 25%.
 
 Hiʻiaka is Pele's youngest and favorite sister, who was carried across the sea as an egg. On a long journey for Pele she fought many monsters, especially the lizard spirits called moʻo, and brought a dead chief back to life. She is the patron of healing and of the hula.
 
@@ -347,7 +383,7 @@ AC 0 \[19\], HD 16 (128 hp), Att 1 × tusks (2d10) or 1 × club (2d6), THAC0 6 \
 
 **S** 23 **I** 15 **W** 14 **D** 17 **C** 24 **Ch** 18
 
-**Casts as:** druid 10. **Spheres:** rain, wild growth, pigs, rebellion. **Symbol:** a boar's head. **Worshippers:** rogues, pig-farmers, rebels, the wet windward lands.
+**Casts as:** druid 10. **Spheres:** rain, wild growth, pigs, rebellion. **Symbol:** a boar's head. **Worshippers:** rogues, pig-farmers, rebels, the wet windward lands. **Spell immunity:** 25%.
 
 Kamapuaʻa is a shapeshifter, half man and half hog, and a troublemaker who raided chiefs' lands and defied the gods. He courted Pele and fought her when she refused him: he flooded her crater with rain and fog, she burned his forests, and in the end they divided the islands between them. Corallis's pirates and smugglers favor him.
 
@@ -363,13 +399,13 @@ AC 0 \[19\], HD 15 (120 hp), Att 1 × touch (2d6 + drain 1 level), THAC0 6 \[+13
 
 **S** 18 **I** 19 **W** 17 **D** 16 **C** 19 **Ch** 14
 
-**Casts as:** cleric 14 (reversed spells only). **Spheres:** death, the underworld, lost souls. **Symbol:** a hollow gourd. **Worshippers:** few; propitiated by the frightened.
+**Casts as:** cleric 14 (reversed spells only). **Spheres:** death, the underworld, lost souls. **Symbol:** a hollow gourd. **Worshippers:** few; propitiated by the frightened. **Spell immunity:** 25%.
 
 Milu was once a chief who scorned the gods and was cast down to rule the underworld. Souls whose family guardians guide them go to rest with their ancestors. Souls who are lost, unremembered, or wicked leap from the cliffs at the western ends of the islands into Milu's realm, where he plays cruel games with them.
 
 **Powers.** Milu commands all undead on the islands. He can capture a soul leaving a dead body within 1 mile, which prevents it from being raised until the soul is freed.
 
-**Clerics.** Must be Chaotic. Favored weapon: club. Milu's few kahuna can turn undead as Chaotic clerics do, commanding rather than destroying them.
+**Clerics.** Must be Chaotic. Favored weapon: club. Milu's few kahuna turn undead as clerics do, but where a cleric's roll would destroy (D), the undead instead obey the kahuna for 1 turn per level.
 
 ### Spirits of the isles
 
@@ -415,7 +451,7 @@ AC −6 \[25\], HD 30 (240 hp), Att 1 × lightning (5d10), THAC0 2 \[+17\], MV f
 
 **S** 25 **I** 24 **W** 25 **D** 20 **C** 25 **Ch** 25
 
-**Casts as:** cleric (top row). **Spheres:** the sky, fate, justice, rulership. **Symbol:** a white horse beneath a blue circle. **Worshippers:** all Torghul, especially khans and chiefs.
+**Casts as:** cleric (top row). **Spheres:** the sky, fate, justice, rulership. **Symbol:** a white horse beneath a blue circle. **Worshippers:** all Torghul, especially khans and chiefs. **Spell immunity:** 75%.
 
 Tengri is the sky itself, endless and all-seeing. He rarely takes a shape. When he does, he appears as thunder, a pillar of blue light, or a rider on a white horse whose hooves are lightning. Tengri does not meddle in daily life. He grants fortune to the worthy and withdraws it from those who betray an oath, and every oath sworn under the open sky is sworn to him.
 
@@ -435,7 +471,7 @@ Tengri is the sky itself, endless and all-seeing. He rarely takes a shape. When 
 
 **In the Charted World.** A khan rules by Tengri's mandate. When Orghai was proclaimed Khan of Khans in 996 AC, the tribes said that Tengri had chosen him, and a khan whose fortunes fail is said to have lost it. The revival of faith in the Eternal Sky in 1701 BC is what turned the Torghul against Ulzhai-Khan.
 
-**Worship and cults.** No priests and no temples. Khans and heads of families pray to him at dawn under the open sky, and travelers tie blue scarves to the cairns on hills and passes. Shamans do not bargain with Tengri; he is beyond bargaining.
+**Worship and cults.** No temples, and no priesthood of his own. Khans and heads of families pray to him at dawn under the open sky, and travelers tie blue scarves to the cairns on hills and passes. Shamans do not bargain with Tengri; he is beyond bargaining.
 
 **Relationships.** Etügen, the Earth Mother, is his partner below. The ninety-nine tenggeri live beneath him. Erlik Khan rules the world below them all.
 
@@ -449,7 +485,7 @@ AC −4 \[23\], HD 27 (216 hp), Att 2 × stone fist (3d8), THAC0 2 \[+17\], MV 1
 
 **S** 24 **I** 20 **W** 24 **D** 16 **C** 25 **Ch** 21
 
-**Casts as:** druid (top row). **Spheres:** the earth, grass, herds, fertility, the waters below. **Symbol:** a pail of mare's milk. **Worshippers:** herders, mothers, everyone who eats.
+**Casts as:** druid (top row). **Spheres:** the earth, grass, herds, fertility, the waters below. **Symbol:** a pail of mare's milk. **Worshippers:** herders, mothers, everyone who eats. **Spell immunity:** 75%.
 
 Etügen is Tengri's partner: where he is fate, she is plenty. She makes the grass grow and the herds multiply. Each morning, Torghul households flick drops of milk to the sky, the earth, and the four directions in honor of both. She is patient and slow to anger, but a clan that poisons a spring or burns grassland for no reason soon finds its herds dying.
 
@@ -459,6 +495,16 @@ Etügen is Tengri's partner: where he is fate, she is plenty. She makes the gras
 
 **In the Charted World.** Tengri's partner below.
 
+**Nature.** Mother Earth: the grass, the herds and the patience of the steppe. She is slow to anger and slower to forgive.
+
+**Realm.** The steppe itself, and the earth beneath it.
+
+**Worship and cults.** Every Torghul household honors her with milk each morning. Shamans call on her for the herds, and no clan breaks camp without thanking the ground it leaves.
+
+**Relationships.** Tengri's partner below, as he is her partner above. Ülgen honors her, and Erlik Khan's spirits fear her, because the dead lie in her keeping.
+
+**Hooks.** A clan's herds are dying on pasture that was rich last year; the shaman says someone poisoned a spring and lied about it. Orghai Khan's new road has cut across sacred grassland, and the old women of three clans refuse to milk their mares until it is moved.
+
 ### Ülgen
 
 **Ülgen** (Bai-Ülgen, Lord of the Upper World) · *Lesser god* · Lawful
@@ -467,7 +513,7 @@ AC −3 \[22\], HD 23 (184 hp), Att 1 × golden staff (3d8), THAC0 4 \[+15\], MV
 
 **S** 19 **I** 23 **W** 24 **D** 18 **C** 21 **Ch** 23
 
-**Casts as:** cleric (top row). **Spheres:** the upper world, goodness, creation, healing. **Symbol:** a birch tree with nine notches. **Worshippers:** shamans, the sick, those who seek wisdom.
+**Casts as:** cleric (top row). **Spheres:** the upper world, goodness, creation, healing. **Symbol:** a birch tree with nine notches. **Worshippers:** shamans, the sick, those who seek wisdom. **Spell immunity:** 50%.
 
 Ülgen rules the highest of the nine heavens and helped to shape the world in its first days. Shamans climb a notched birch pole in ritual to journey to him, one notch for each heaven. He is the protector of humanity against his brother Erlik Khan, who spoiled the first creation.
 
@@ -477,6 +523,16 @@ AC −3 \[22\], HD 23 (184 hp), Att 1 × golden staff (3d8), THAC0 4 \[+15\], MV
 
 **In the Charted World.** Erlik Khan's brother and enemy.
 
+**Nature.** The kind lord of the upper heavens, who shaped the world's good things and guards humanity against what his brother spoiled.
+
+**Realm.** The highest of the nine heavens, reached by the shaman's notched birch pole.
+
+**Worship and cults.** Honored at the great spring sacrifice, when a shaman climbs the birch pole notch by notch, heaven by heaven, while the clan sings below. He is invoked for healing and the return of lost souls.
+
+**Relationships.** Erlik Khan's brother and enemy, and the eastern tenggeri's rival. He honors Tengri as fate itself.
+
+**Hooks.** A shaman fell from the birch pole at the seventh notch and has not woken; her soul is somewhere in the heavens. A child of the Khan's household has lost his soul to an eastern spirit, and only a journey to Ülgen can win it back.
+
 ### Erlik Khan
 
 **Erlik Khan** (Lord of the Underworld, the Judge Below) · *Lesser god* · Chaotic
@@ -485,7 +541,7 @@ AC −3 \[22\], HD 23 (184 hp), Att 1 × black iron sword (3d10 + drain 1 level)
 
 **S** 24 **I** 22 **W** 20 **D** 17 **C** 24 **Ch** 15
 
-**Casts as:** cleric (top row, reversed spells only). **Spheres:** death, the underworld, disease, judgment. **Symbol:** an iron palace beneath a black sun. **Worshippers:** few openly; he is bargained with by shamans and the desperate.
+**Casts as:** cleric (top row, reversed spells only). **Spheres:** death, the underworld, disease, judgment. **Symbol:** an iron palace beneath a black sun. **Worshippers:** few openly; he is bargained with by shamans and the desperate. **Spell immunity:** 50%.
 
 Erlik Khan was Ülgen's brother, and the first to rebel. He was cast down to rule the lower world from a palace of black iron, where he judges the dead and keeps their souls. He sends illness-spirits to snatch souls from the living, and a shaman who wants a soul back must out-argue or out-trade him.
 
@@ -501,7 +557,7 @@ Erlik Khan was Ülgen's brother, and the first to rebel. He was cast down to rul
 
 **Associations.** A notched tally-stick, black oxen, nooses, ash, felt and the color black.
 
-**In the Charted World.** Erlik Khan is Torghul's seat among the Lords of Death. The Torghul do not worship him; they negotiate with him. When a soul is stolen by one of the eastern tenggeri and a sick man begins to fade, a shaman rides below to bargain for its return, and Erlik Khan names the price.
+**In the Charted World.** Erlik Khan is the Torghul's seat among the Lords of Death. The Torghul do not worship him; they negotiate with him. When a soul is stolen by one of the eastern tenggeri and a sick man begins to fade, a shaman rides below to bargain for its return, and Erlik Khan names the price.
 
 **Worship and cults.** Offerings at funerals and cairns, and the hard bargains of shamans. No one prays to him for favor, only for fairness.
 
@@ -519,7 +575,7 @@ AC −2 \[21\], HD 20 (160 hp), Att 1 × bow (2d8, 2 arrows per round), THAC0 4 
 
 **S** 18 **I** 20 **W** 23 **D** 22 **C** 21 **Ch** 24
 
-**Casts as:** cleric (top row). **Spheres:** mothers, childbirth, children, the hearth. **Symbol:** a cradle. **Worshippers:** women, families, midwives.
+**Casts as:** cleric (top row). **Spheres:** mothers, childbirth, children, the hearth. **Symbol:** a cradle. **Worshippers:** women, families, midwives. **Spell immunity:** 50%.
 
 Umay watches over every birth and every child in the yurt. She is gentle with the young and merciless to anything that threatens them, and she hunts the albasty, demons that prey on mothers and newborns. Torghul warriors pray to her before battle to return home to their children.
 
@@ -535,7 +591,7 @@ AC −4 \[23\], HD 22 (176 hp), Att 2 × lance or bow (3d8), THAC0 4 \[+15\], MV
 
 **S** 23 **I** 17 **W** 18 **D** 23 **C** 23 **Ch** 20
 
-**Casts as:** fighter; no spells. **Spheres:** war, horsemanship, courage. **Symbol:** a red horse-hair standard. **Worshippers:** warriors, raiders, horse-breakers.
+**Casts as:** fighter; no spells. **Spheres:** war, horsemanship, courage. **Symbol:** a red horse-hair standard. **Worshippers:** warriors, raiders, horse-breakers. **Spell immunity:** 50%.
 
 Kizagan is the war god of the steppe, a rider in red who never dismounts. He cares nothing for the cause of a war, only for the courage shown in it. He is honored before every raid and every battle, and the brave dead ride with him.
 
@@ -551,7 +607,7 @@ Kün Ana: AC −2 \[21\], HD 20 (160 hp), Att 1 × sunbeam (4d8 fire), THAC0 4 \
 
 Ay Ata: AC −2 \[21\], HD 20 (160 hp), Att 1 × silver spear (3d8), THAC0 4 \[+15\], MV fly 360' (120'), SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
 
-**Casts as:** cleric (top row). **Spheres:** sun, warmth, and day (Kün Ana); moon, night, and the passage of months (Ay Ata). **Symbols:** a golden disc and a silver crescent. **Worshippers:** travelers, night watchers, anyone who counts the seasons.
+**Casts as:** cleric (top row). **Spheres:** sun, warmth, and day (Kün Ana); moon, night, and the passage of months (Ay Ata). **Symbols:** a golden disc and a silver crescent. **Worshippers:** travelers, night watchers, anyone who counts the seasons. **Spell immunity:** 50% each.
 
 The sun and moon are wife and husband who chase each other across the sky and meet only at eclipses. The Torghul greet Kün Ana each morning facing the doorway of the yurt, which always opens to the south. Undead cannot stand in Kün Ana's direct light, and Ay Ata reveals the hiding places of thieves.
 
@@ -565,7 +621,7 @@ AC −1 \[20\], HD 18 (144 hp), Att 2 × sword (2d8 +4) or 2 × arrows (1d10 +4)
 
 **S** 22 **I** 18 **W** 17 **D** 20 **C** 22 **Ch** 22
 
-**Casts as:** fighter 14; no spells. **Spheres:** heroism, the destruction of demons, just rule. **Symbol:** a bow crossed with a sword. **Worshippers:** heroes, would-be khans, storytellers.
+**Casts as:** fighter 14; no spells. **Spheres:** heroism, the destruction of demons, just rule. **Symbol:** a bow crossed with a sword. **Worshippers:** heroes, would-be khans, storytellers. **Spell immunity:** 25%.
 
 Geser is a son of the western tenggeri, sent down to earth as a mortal child to rid the world of demons. His deeds fill a great epic sung around Torghul fires for nights on end. He is the model of a just khan, and leaders seeking the Mandate pray to him.
 
@@ -605,13 +661,13 @@ AC −5 \[24\], HD 28 (224 hp), Att 1 × thunderbolt (4d10), THAC0 2 \[+17\], MV
 
 **S** 23 **I** 24 **W** 25 **D** 18 **C** 24 **Ch** 24
 
-**Casts as:** cleric (top row). **Spheres:** cosmic order, the stars, fate, law. **Symbol:** an eagle with outstretched wings. **Worshippers:** judges, astrologers, city magistrates, the great temples.
+**Casts as:** cleric (top row). **Spheres:** cosmic order, the stars, fate, law. **Symbol:** an eagle with outstretched wings. **Worshippers:** judges, astrologers, city magistrates, the great temples. **Spell immunity:** 75%.
 
 Bel is the king of the gods and keeper of the order of the heavens. He defeated the chaos-serpent at the beginning of time, and the stars move in their courses at his command. His temple in Al-Qasir is the largest building in the city, and its priests read every caravan's fortune in the stars before it departs.
 
 **Powers.** Bel can read the fate of any mortal at a glance and can alter one of that mortal's rolls per day. Any oath sworn in his temple is binding: an oathbreaker is struck as by *geas*.
 
-**Clerics.** Must be Lawful. Favored weapon: mace. Priests of Bel may cast *detect lie* in place of any 2nd-level spell. They usually serve with priests of Yarhibol and Aglibol, who stand at Bel's right and left hand.
+**Clerics.** Must be Lawful. Favored weapon: mace. Priests of Bel may cast *detect lie* in place of any 2nd-level spell: for 1 turn per level, the priest knows whenever someone within 30' speaks a deliberate lie. They usually serve with priests of Yarhibol and Aglibol, who stand at Bel's right and left hand.
 
 **Nature.** The chief of the Oasis gods, lord of the ordered heavens, whose stars set the seasons, the caravan roads and the fates of kings. He is stern and remote, and his word is law among the gods.
 
@@ -637,7 +693,7 @@ AC −4 \[23\], HD 26 (208 hp), Att 1 × lightning (5d8), THAC0 2 \[+17\], MV fl
 
 **S** 22 **I** 20 **W** 22 **D** 19 **C** 23 **Ch** 21
 
-**Casts as:** druid (top row). **Spheres:** storms, rain, fertility, the open sky. **Symbol:** a thunderbolt between two ears of wheat. **Worshippers:** farmers of the oasis, herders, nomads.
+**Casts as:** druid (top row). **Spheres:** storms, rain, fertility, the open sky. **Symbol:** a thunderbolt between two ears of wheat. **Worshippers:** farmers of the oasis, herders, nomads. **Spell immunity:** 75%.
 
 Baalshamin is the god of the sky's weather rather than its order. He brings the rare desert rains and the sandstorms alike, and nomads favor him over the city gods. His temples are simple and open to the sky, and he asks only for honest prayer, which makes his followers natural sympathizers of the Path of the Lamp.
 
@@ -655,7 +711,7 @@ AC −6 \[25\], HD 29 (232 hp), Att 2 × stone fist (3d10), THAC0 2 \[+17\], MV 
 
 **S** 25 **I** 20 **W** 22 **D** 15 **C** 25 **Ch** 22
 
-**Casts as:** cleric (top row). **Spheres:** mountains, kingship, dynasties, the dead of noble houses. **Symbol:** a plain block of black stone. **Worshippers:** the emirs' families, the noble houses, tomb-builders.
+**Casts as:** cleric (top row). **Spheres:** mountains, kingship, dynasties, the dead of noble houses. **Symbol:** a plain block of black stone. **Worshippers:** the emirs' families, the noble houses, tomb-builders. **Spell immunity:** 75%.
 
 Dushara is a god of the mountains who is worshipped as a black stone, never as a statue. He is the patron of the emirs' ruling houses, and their tombs are cut into the cliffs of his sacred mountain. As long as an emir honors Dushara, the dynasty endures; a ruler who neglects him invites rebellion.
 
@@ -671,13 +727,23 @@ AC −4 \[23\], HD 23 (184 hp), Att 2 × spear (3d8), THAC0 4 \[+15\], MV 150' (
 
 **S** 22 **I** 21 **W** 21 **D** 21 **C** 22 **Ch** 23
 
-**Casts as:** cleric (top row). **Spheres:** protection, war in defense, sanctuary, wisdom. **Symbol:** a lion sheltering a gazelle between its paws. **Worshippers:** city guards, soldiers, the hunted, women.
+**Casts as:** cleric (top row). **Spheres:** protection, war in defense, sanctuary, wisdom. **Symbol:** a lion sheltering a gazelle between its paws. **Worshippers:** city guards, soldiers, the hunted, women. **Spell immunity:** 50%.
 
 Allat is the protector goddess of the Oasis Cities, armed and helmed, who walks with a lion. Her temples are sanctuaries: no blood may be shed within their walls, and a hunted animal or a fugitive inside is safe. She is the most loved of the old gods among the common people.
 
 **Powers.** No violence can take place within 100' of Allat unless she allows it. She can summon 1d6 desert lions (as mountain lions, HD 6) at will.
 
 **Clerics.** Must be Lawful. Favored weapon: spear. Priests of Allat may never turn away anyone seeking sanctuary, and gain +2 AC when defending someone under their protection.
+
+**Nature.** The protector of the weak and the guest, armed and gentle at once. She stands between the hunted and the hunter, whoever they are.
+
+**Realm.** A garden behind a high wall, where a lion sleeps at the gate.
+
+**Worship and cults.** Her temples in every oasis city are sanctuaries, and the poor love her best of all the old gods. Unlike the other temples, hers do not charge for water.
+
+**Relationships.** Bel's ally and Manat's sister. Of all the old gods she is the most sympathetic to the Path of the Lamp, and her priests have begun to say so.
+
+**Hooks.** A judge's men surround an Allat temple where a condemned man has taken sanctuary; the judge, newly strict, says sanctuary is a superstition. A lion has been seen walking the streets of Al-Qasir at night, and no one is afraid of it.
 
 ### Yarhibol
 
@@ -687,7 +753,7 @@ AC −3 \[22\], HD 21 (168 hp), Att 1 × sun-spear (3d8 fire), THAC0 4 \[+15\], 
 
 **S** 19 **I** 21 **W** 22 **D** 19 **C** 21 **Ch** 22
 
-**Casts as:** cleric (top row). **Spheres:** the sun, sacred springs, oracles, justice. **Symbol:** a radiant sun over flowing water. **Worshippers:** the oasis dwellers, water-sellers, those who seek oracles.
+**Casts as:** cleric (top row). **Spheres:** the sun, sacred springs, oracles, justice. **Symbol:** a radiant sun over flowing water. **Worshippers:** the oasis dwellers, water-sellers, those who seek oracles. **Spell immunity:** 50%.
 
 Yarhibol is a sun god and the guardian of Al-Qasir's great spring. His priests speak his oracles at the spring's mouth, and they control its water.
 
@@ -719,7 +785,7 @@ AC −2 \[21\], HD 20 (160 hp), Att 1 × crescent sword (3d8), THAC0 4 \[+15\], 
 
 **S** 18 **I** 22 **W** 21 **D** 20 **C** 20 **Ch** 20
 
-**Casts as:** cleric (top row). **Spheres:** the moon, the calendar, night travel. **Symbol:** a crescent moon behind a young man's head. **Worshippers:** caravan masters, night travelers, timekeepers.
+**Casts as:** cleric (top row). **Spheres:** the moon, the calendar, night travel. **Symbol:** a crescent moon behind a young man's head. **Worshippers:** caravan masters, night travelers, timekeepers. **Spell immunity:** 50%.
 
 Aglibol is Yarhibol's twin and counterpart, the moon who sets the months and guides caravans that travel by night to escape the desert heat. His priests keep the calendar of festivals and market days.
 
@@ -737,7 +803,7 @@ AC −3 \[22\], HD 22 (176 hp), Att 2 × bow (2d10), THAC0 4 \[+15\], MV 150' (5
 
 **S** 20 **I** 20 **W** 19 **D** 23 **C** 21 **Ch** 24
 
-**Casts as:** cleric and magic-user (top rows). **Spheres:** the morning star, power, desire, victory. **Symbol:** a star above three acacia trees. **Worshippers:** raiders, lovers, the ambitious.
+**Casts as:** cleric and magic-user (top rows). **Spheres:** the morning star, power, desire, victory. **Symbol:** a star above three acacia trees. **Worshippers:** raiders, lovers, the ambitious. **Spell immunity:** 50%.
 
 Al-ʻUzza is the bright star of dawn, a fierce goddess of strength and longing. She is honored in sacred groves of acacia trees out in the desert, and raiders pray to her before an attack. She is generous to the bold and contemptuous of the weak.
 
@@ -753,13 +819,13 @@ AC −2 \[21\], HD 21 (168 hp), Att 1 × touch (3d6 + save vs. death or age 1d10
 
 **S** 15 **I** 23 **W** 24 **D** 16 **C** 22 **Ch** 18
 
-**Casts as:** cleric (top row). **Spheres:** fate, time, death, fair measure. **Symbol:** a set of scales. **Worshippers:** the dying, merchants who swear by honest weight, sailors of the sand.
+**Casts as:** cleric (top row). **Spheres:** fate, time, death, fair measure. **Symbol:** a set of scales. **Worshippers:** the dying, merchants who swear by honest weight, sailors of the sand. **Spell immunity:** 50%.
 
 Manat measures out each life and weighs it at its end. She is the oldest of the desert goddesses and the least approachable: she cannot be bribed, and she gives no one more time than their portion. Merchants swear by her scales, and a cheat who swears falsely by Manat is believed to lose years of life.
 
 **Powers.** Manat knows the day of every mortal's death. She can lengthen or shorten a mortal's life by up to 10 years once per century.
 
-**Clerics.** Any alignment. Favored weapon: none; priests of Manat use spells only. They may cast *detect lie* at will on anyone who has sworn by her.
+**Clerics.** Any alignment. Favored weapon: none; priests of Manat use spells only. They may cast *detect lie* (as described under Bel) at will on anyone who has sworn by her.
 
 **Nature.** Patient and impartial. She cuts each life at its appointed length and cannot be bargained with; the Qasiri say that even the gods' lives are measured by her cord.
 
@@ -785,7 +851,7 @@ Arsu: AC −1 \[20\], HD 16 (128 hp), Att 1 × lance (2d8 +4), THAC0 6 \[+13\], 
 
 Azizu: AC −1 \[20\], HD 16 (128 hp), Att 1 × lance (2d8 +4), THAC0 6 \[+13\], MV 120' (40') / 300' (100') on his horse, SV D4 W4 P4 B4 S5, ML 12, AL Lawful, XP —
 
-**Casts as:** fighter 14; no spells. **Spheres:** caravans, travelers, desert guides. **Symbols:** a rider on a camel and a rider on a horse. **Worshippers:** caravan masters, guards, guides, merchant houses.
+**Casts as:** fighter 14; no spells. **Spheres:** caravans, travelers, desert guides. **Symbols:** a rider on a camel and a rider on a horse. **Worshippers:** caravan masters, guards, guides, merchant houses. **Spell immunity:** 25% each.
 
 Arsu and Azizu are twin riders who guard the caravan roads, one at dusk and one at dawn. Every caravan carries their image, and every caravanserai has a shrine where travelers leave a coin for safe passage. They are the favorite gods of Qasirah's merchant houses.
 
@@ -797,7 +863,7 @@ Arsu and Azizu are twin riders who guard the caravan roads, one at dusk and one 
 
 **Djinn.** The desert is full of djinn, some kindly, most proud and dangerous. Use the OSE djinni for the noble kind and the efreeti for the cruel. Djinn honor oaths sworn by Bel, and an old priest may know the binding words for a particular djinni.
 
-**Ghul.** AC 6 \[13\], HD 3, Att 2 × claw (1d4 + paralysis) and 1 × bite (1d6), THAC0 17 \[+2\], MV 90' (30'), SV D12 W13 P14 B15 S16, ML 9, AL Chaotic, XP 65. Shapeshifting desert ghouls that lure travelers away from the road in the form of a lost companion or a stray animal, then feed on them. Unlike ghouls, they are living spirits and cannot be turned. They fear iron and the name of Allat.
+**Ghul.** AC 6 \[13\], HD 3, Att 2 × claw (1d4 + paralysis) and 1 × bite (1d6), THAC0 17 \[+2\], MV 90' (30'), SV D12 W13 P14 B15 S16, ML 9, AL Chaotic, XP 65. Shapeshifting desert ghouls that lure travelers away from the road in the form of a lost companion or a stray animal, then feed on them. Unlike ghouls, they are living spirits, and only lampkeepers can turn them. They fear iron and the name of Allat.
 
 **Betyls.** A betyl is a sacred stone in which a god lives. Touching a temple's betyl without a priest's blessing causes 1d6 damage per round until the hand is withdrawn (save vs. spells to let go). A stolen betyl brings the god's direct wrath on the thief.
 
@@ -845,7 +911,7 @@ The old faith and the Path are not at war, but the Emirates are close to it.
 
 ## The Gods of Amaret
 
-Amaret is a small kingdom on the Isle of Daybreak, ruled by a pharaoh under the Caelanthine crown, and it keeps a faith the rest of the world has forgotten. Its gods are old: the sun-king Ra, Osiris of the dead and the harvest, Isis the enchantress, ibis-headed Thoth, the kingdom's chief patron, and a dozen more. Amareti priests teach that their ancestors brought these gods from a great homeland across the sea, and that the homeland's people forgot them. They do not say what that homeland was called, because their oldest records do not say either. Whole lines of names have been chiseled from them.
+Amaret is a small kingdom on the Isle of Daybreak, ruled by a pharaoh under the Caelanthine crown, and it keeps a faith the rest of the world has forgotten. Its gods are old: the sun-king Ra, Osiris of the dead and the harvest, Isis the enchantress, ibis-headed Thoth (the kingdom's chief patron) and a dozen more. Amareti priests teach that their ancestors brought these gods from a great homeland across the sea, and that the homeland's people forgot them. They do not say what that homeland was called, because their oldest records do not say either. Whole lines of names have been chiseled from them.
 
 Gods live on prayer, and these gods lost nearly all of theirs. They survive on what Amaret gives them, on the prayers of the jackal-headed Sabuti in a hidden valley of Valdren, and on a few faiths that no longer know whose they are. They are diminished, proud, and hungry, and every one of them would give a great deal for new worshippers.
 
@@ -1067,6 +1133,16 @@ Anubis is the guardian of the dead, who collects their souls and leads them to O
 
 **In the Charted World.** Guards the gates of Osiris's realm; the Sabuti worship him as Inpu.
 
+**Nature.** The patient guardian of the dead and their tombs. He is stern and fair, he hates thieves, and he is the only god of Amaret who has never gone hungry.
+
+**Realm.** The road and the gate between the world and Osiris's hall, where he weighs each heart against a feather.
+
+**Worship and cults.** In Amaret, embalmers and tomb-guards are his priests in all but name. In the Sealed Glen the Sabuti worship him as Inpu, their father, and their temple-city is the strongest shrine he has.
+
+**Relationships.** Osiris's faithful servant and Thoth's colleague. He has more strength than any of his starved family, and the others resent it more than they say.
+
+**Hooks.** A tomb-robber's crew in Amaret is being found one by one, each with a jackal's bite at the throat. A Sabuti envoy comes out of the Sealed Glen for the first time in a generation, asking for the party by name.
+
 ### Set
 
 **Set** (Lord of Evil and the Night) · *Lesser god* · Chaotic
@@ -1077,13 +1153,13 @@ AC −4 \[23\], HD 24 (285 hp), Att 2 × Spear of Darkness (7d10), THAC0 4 \[+15
 
 **Casts as:** cleric 15, illusionist 30; fights as fighter 17; assassin 15. **Spheres:** evil, the night, the desert, storms, betrayal. **Symbol:** a coiled cobra. **Worshippers:** evil beings, and those who want power at any price. **Spell immunity:** 34%.
 
-Set is the murderer of his brother Osiris and the enemy of Osiris and Horus for all time. He appears as a scaled man with the head of a fierce jackal-like beast. He is devoted to spreading evil and thwarts his enemies through mortals whenever he can. His worship is forbidden in Amaret, and his old temples have stood empty for centuries, but rumors persist of a hidden cult among the kingdom's highest families. In 999 AC the pharaoh reopened one of them for "night rites", and the queen attends him there. Set is as starved as the rest of his pantheon, and he is the most willing of them to make bargains for new worshippers.
+Set is the murderer of his brother Osiris and the enemy of Osiris and Horus for all time. He appears as a scaled man with the head of a fierce jackal-like beast. He is devoted to spreading evil and thwarts his enemies through mortals whenever he can. His worship is forbidden in Amaret, and his old temples have stood empty for centuries, but rumors persist of a hidden cult among the kingdom's highest families. In 999 AC the pharaoh reopened one of his old temples for "night rites", and the queen attends him there. Set is as starved as the rest of his pantheon, and he is the most willing of them to make bargains for new worshippers.
 
 **Powers.** With a touch, Set can turn any being who is not Chaotic to his cause (save vs. spells); those who fail become **Minions of Set** (below). His skin is deadly poison to the touch (save vs. poison or die). He fights with the **Spear of Darkness**, a jet-black +4 spear that strikes for 7d10. When one of his worshippers does something truly evil, there is a 5% chance Set is watching, and he lends them 2d10 Minions of Set for 12 weeks. As a shrunken lesser god, he can be harmed only by +2 or better weapons.
 
 **Clerics.** Must be Chaotic. Favored weapon: spear. They worship in secret, at night, and many are assassins as well as priests.
 
-**In the Charted World.** The secret patron of Pharaoh Nebkharu XXIII, whose hidden cult calls him the Black Weaver; Queen Tiyanet is his daughter. Whether the power behind the cult is truly Set, Nyarlathotep wearing his face, or both, is unknown (see Nyarlathotep).
+**In the Charted World.** The secret patron of Pharaoh Nebkharu XXIII, whose hidden cult calls him the Black Weaver; Queen Tiyanet is Set's daughter. Whether the power behind the cult is truly Set, Nyarlathotep wearing his face, or both, is unknown (see *Nyarlathotep*).
 
 ### Bast
 
@@ -1253,7 +1329,7 @@ Apep is a serpent 300' long, the enemy of all the gods and above all of Ra, whom
 
 **Minions of Set**
 
-AC −2 \[21\], HD 10 (25 hp), Att 3 attacks every 2 rounds × broadsword (1d8) or bite (1d12) in snake form, THAC0 12 \[+7\], MV 120' (40'), SV D6 W7 P8 B8 S10, ML 12, AL Chaotic, XP 1,700
+AC −2 \[21\], HD 10 (25 hp), Att 3 attacks every 2 rounds × broadsword (1d8) or bite (1d12) in snake form, THAC0 11 \[+8\], MV 120' (40'), SV D6 W7 P8 B8 S10, ML 12, AL Chaotic, XP 1,700
 
 The Minions of Set are mortals Set has turned with his touch. They wear black scaly plate armor, carry broadswords, and serve as Set's go-betweens with mortals. They are fully intelligent and never check morale.
 
@@ -1303,7 +1379,7 @@ Moradin forged the first dwarves from iron and mithril in the fire at the heart 
 
 **Powers.** No forged weapon of any kind can harm Moradin. His glowing hammer is a +5 weapon that no one else can wield; it vanishes from any other hand and returns to him. His armor and shield, which give him his AC, cannot be taken from him.
 
-**Clerics.** Must be Lawful. Dwarven clerics of Moradin rise no higher than 7th level, and that only after centuries of service.
+**Clerics.** Must be Lawful. Favored weapon: war hammer. Dwarven clerics of Moradin rise no higher than 7th level, and that only after centuries of service.
 
 **Other dwarven gods.** *Deities & Demigods* names three more dwarven gods without stats: **Clanggedin**, **Dumathoin** and **Abbathor**. They are given stats here for the first time.
 
@@ -1317,7 +1393,7 @@ Moradin forged the first dwarves from iron and mithril in the fire at the heart 
 
 **In the Charted World.** In 1800 BC Moradin remade the ancient dwarves at his forge, turning them into the modern, craft-minded race, forged to resist sorcery and corruption so that they could never fall as Ys-Morath did. The dwarves remember the Battle of Stonegate Pass (492 BC), year 0 of their calendar, as his victory over Gruumsh's people. In Saltmere, the Anvil Creed of dwarves and some humans honors his twelve Watchers over craftsmen.
 
-**Worship and cults.** Every dwarven clan and every dwarven forge. Deepcairn's smiths offer the first piece of each new work to him, and no dwarf lets a fire go out unfinished.
+**Worship and cults.** Every dwarven clan and every dwarven forge. Deepcairn's smiths offer the first piece of each new work to him, and no dwarf lets a forge fire die with a work unfinished.
 
 **Relationships.** Chief of the dwarven gods. Gruumsh and Shub-Niggurath are his enemies.
 
@@ -1341,6 +1417,16 @@ Clanggedin is a broad, silver-bearded dwarf in battered plate, always armed, alw
 
 **In the Charted World.** The dwarven war-god, honored by warriors and Deepcairn's defenders.
 
+**Nature.** The dwarves' war-god: steady, grim and unbreakable. He fights to defend, never to conquer, and he honors every dwarf who has held a line.
+
+**Realm.** A great fortress-hall beside Moradin's forge, where the dwarves who fell holding a gate keep watch over it.
+
+**Worship and cults.** Every Deepcairn fortress keeps his shrine by its gate. Soldiers leave a notched blade there after their first battle, and the halls' wall-wardens take their oath before it.
+
+**Relationships.** Moradin's war-leader. Gruumsh and Maglubiyet are his ancient enemies, and the giants after them.
+
+**Hooks.** A gate-shrine's notched blades have begun to ring at night, as they did before the last orc assault. A young dwarf who fled her first battle wants the party's help to earn her blade back before her clan learns of it.
+
 ### Dumathoin
 
 **Dumathoin** (the Keeper of Secrets under the Mountain) · *Lesser god* · Neutral
@@ -1358,6 +1444,16 @@ Dumathoin is silent and patient: a huge dwarf with a beard of stone and eyes lik
 **Clerics.** Must be Neutral. Favored weapon: mattock or pick. Dwarven clerics of Dumathoin rise no higher than 6th level and may never sell a gem they mined themselves.
 
 **In the Charted World.** Keeper of the earth's hidden riches.
+
+**Nature.** The silent keeper of the earth's secrets, of its gems and of the dwarven dead. He gives slowly and only to the patient, and he hates waste.
+
+**Realm.** The deep veins under the mountains, where his tombs lie.
+
+**Worship and cults.** Miners tap three times on a new seam and wait. His clerics bless every new mine and every dwarven tomb, and keep the clans' burial vaults.
+
+**Relationships.** Moradin's brother in the dwarves' tales. He hates Abbathor, who would dig up the earth's riches for their own sake, and he keeps the dwarven dead until Moradin calls them.
+
+**Hooks.** A new seam in Deepcairn answered the miners' three taps with three of its own. A Deepcairn tomb has been opened from the inside.
 
 ### Abbathor
 
@@ -1377,6 +1473,16 @@ Abbathor is a dwarf in gold-chased armor, his fingers heavy with rings, who love
 
 **In the Charted World.** Honored in secret by dwarves who love gold more than craft.
 
+**Nature.** Greed, pure and patient. He wants every treasure, and he wants others not to have it; he will betray anyone for gold and expects to be betrayed in turn.
+
+**Realm.** A vault beneath the mountains that has no door and is full to the ceiling.
+
+**Worship and cults.** Never openly in Deepcairn. His hidden cult meets in sealed workshops and old mine-galleries, and its clerics keep their faith secret even from their families. Their sign is a jeweled dagger, worn under the shirt.
+
+**Relationships.** Cast out by Moradin and hated by Dumathoin. He bargains with anyone who has gold, and Deepcairn's enemies have found him a useful friend.
+
+**Hooks.** A dwarven guild's accounts have balanced to the copper for thirty years, and an auditor has just noticed that they cannot. A jeweled dagger falls from a respected Deepcairn elder's coat at a funeral.
+
 ### Corellon Larethian
 
 **Corellon Larethian** (Creator of the Elves) · *Greater god* · Neutral
@@ -1391,7 +1497,7 @@ Corellon is the ideal of the elves: a master of every art and craft, of music an
 
 **Powers.** Corellon's arrows never miss. The god's +5 sword, forged from a fallen star, always knows which opponent is most dangerous; any other creature that picks it up takes 10d10 damage. Corellon can be harmed only by +3 or better weapons.
 
-**Clerics.** Corellon's elven clerics rise no higher than 7th level and wear a blue crescent-moon talisman. The elves build no temples to Corellon. They worship in natural amphitheaters and forest glades.
+**Clerics.** Any non-Chaotic alignment. Favored weapon: sword. Corellon's elven clerics rise no higher than 7th level and wear a blue crescent-moon talisman. The elves build no temples to Corellon. They worship in natural amphitheaters and forest glades.
 
 **Other elven gods.** The book names **Rillifane Rallathil** (below), **Labelas Enoreth**, god of long life, and **Hanali Celanil**, goddess of romantic love.
 
@@ -1425,7 +1531,7 @@ Rillifane's clerics describe him as a vast, ghostly oak whose roots touch the ro
 
 **Powers.** Any creature hit by one of Rillifane's arrows dies, with no saving throw. He can be harmed only by +2 or better weapons.
 
-**Clerics.** Clerics of Rillifane rise no higher than 7th level. Many neutral wood elves honor Skerrit the Forester alongside him, and the two faiths work together without friction.
+**Clerics.** Any non-Chaotic alignment. Favored weapon: bow. Clerics of Rillifane rise no higher than 7th level. Many neutral wood elves honor Skerrit the Forester alongside him, and the two faiths work together without friction.
 
 **Nature.** The god of the living forest, patient and protective, who keeps every creature in its place in nature.
 
@@ -1455,7 +1561,7 @@ AC −3 \[22\], HD 24 (300 hp), Att 1 × weapon (3d10; double damage under water
 
 Sashelas always knows where food or enemies can be found beneath the waves. Twenty great dolphins follow him everywhere. Mortal sailors on any of the Charted World's coasts make offerings to him for safe passage, and his sea-elf clerics trade with them for the good of their people. His followers hunt sharks, and so they are the bitter enemies of Sekolah's sahuagin.
 
-**Clerics.** Clerics of Sashelas rise no higher than 7th level. They time their ceremonies to the highest and lowest tides.
+**Clerics.** Any non-Chaotic alignment. Favored weapon: trident. Clerics of Sashelas rise no higher than 7th level. They time their ceremonies to the highest and lowest tides.
 
 **Nature.** The elven god of the sea, wise in its currents, creatures and moods. He is curious, kindly and fiercely protective of those who sail or swim under his care.
 
@@ -1487,7 +1593,15 @@ Aelvorn is the god of the shadow elves, and they made him. When Lolth drowned Um
 
 **Powers.** Aelvorn sees perfectly in total darkness and hears every word spoken in the shadow elves' caverns. Once per round he can shine a beam of white light from his staff: undead and creatures of the deep take 3d10 damage, and any other creature it strikes must save vs. spells or be blinded for 1d6 turns. Once per day he can fill a cavern with gentle light that heals every shadow elf within it of 2d8 hp. Spiders will not approach him, and Lolth's servants within 60' of him must save vs. spells or flee. He regenerates 3 hp per round while touching living crystal, and he can be harmed only by +2 or better weapons.
 
-**Clerics.** Must be Neutral. Shadow elf shamans of Aelvorn (see the DM's Book, *Shadow-elf shamans*) rise no higher than 9th level, higher than the surface elves' clergy, because their god lives so close to his people. The shamans have chosen the shadow elves' kings ever since Ivrandor (1040 BC), and every king is crowned at Aelvorn's temple. Their teaching is that Aelvorn is older than the sun; only the eldest shamans know that he was born of their ancestors' prayers, and they guard that secret closely.
+**Clerics.** Must be Neutral. Favored weapon: staff. Shadow elf shamans of Aelvorn (see the DM's Book, *Shadow-elf shamans*) rise no higher than 9th level, higher than the surface elves' clergy, because their god lives so close to his people. The shamans have chosen the shadow elves' kings ever since Ivrandor (1040 BC), and every king is crowned at Aelvorn's temple. Their teaching is that Aelvorn is older than the sun; only the eldest shamans know that he was born of their ancestors' prayers, and they guard that secret closely.
+
+**Realm.** Starhollow, the great cavern where he was born, whose crystal ceiling his light makes shine like the night sky the shadow elves left behind.
+
+**Worship and cults.** Every shadow elf city keeps a temple of living crystal, and every king is crowned in his. The shamans read his will in the light the crystals give, and teach that the shadow elves will one day walk under the true sun again.
+
+**Relationships.** Lolth's enemy, and the shadow elves' answer to her. He has no dealings with Corellon or the surface elves' gods, who left his people in the dark, and he has never forgiven them.
+
+**Hooks.** A crystal in Aelvorn's temple has gone dark, and the shamans blame a surface elf who was seen near it. A shadow elf shaman wants the party to carry a shard of living crystal up into sunlight, to see what it does.
 
 ### Garl Glittergold
 
@@ -1503,7 +1617,7 @@ Garl appears as a handsome, golden-skinned gnome whose eyes are always-changing 
 
 **Powers.** Garl's axe, **Arumdina**, is an intelligent +5 mithril battle axe that cuts stone as easily as flesh. Once per day it can heal Garl completely. He can be harmed only by +3 or better weapons.
 
-**Clerics.** Gnome clerics of Garl rise no higher than 7th level. They require offerings of gold, or other precious metals where gold is scarce.
+**Clerics.** Must be Lawful. Favored weapon: battle axe. Gnome clerics of Garl rise no higher than 7th level. They require offerings of gold, or other precious metals where gold is scarce.
 
 **Nature.** The protector of the gnomes and the god of their humor and their craft. He loves a joke, a gem and a well-made device, and his mischievous exploits fill a whole cycle of gnomish tales. Behind the jokes, he is a fierce guardian of his people.
 
@@ -1533,7 +1647,7 @@ Yondalla has two aspects. As the **Provider**, she makes barren things fertile, 
 
 **Powers.** Once per round, with a wave of her hand, Yondalla can wither a creature as if struck by three charges from a staff of withering: 1d4+1 damage, 10 years of aging, and one limb shriveled and useless. There is no saving throw. She can be harmed only by +3 or better weapons.
 
-**Clerics.** Halfling clerics of Yondalla rise no higher than 5th level.
+**Clerics.** Must be Lawful. Favored weapon: short sword. Halfling clerics of Yondalla rise no higher than 5th level.
 
 **Nature.** The mother of the halflings, warm as the Provider and fierce as the Protector.
 
@@ -1571,9 +1685,19 @@ Gruumsh is the chief of the orc gods, a huge one-eyed orc in black plate who car
 
 **Powers.** Gruumsh's spear is a +5 weapon; anyone it hits must save vs. paralysis at −4 or be paralyzed. He can be harmed only by +3 or better weapons.
 
-**Clerics.** An orc who would become Gruumsh's shaman must put out their own left eye. The god demands blood, preferably from humans or demihumans, and best of all from elves. Orc shamans rise no higher than 5th level.
+**Clerics.** Must be Chaotic. Favored weapon: spear. An orc who would become Gruumsh's shaman must put out their own left eye. The god demands blood, preferably from humans or demihumans, and best of all from elves. Orc shamans rise no higher than 5th level.
 
 **In the Charted World.** The one-eyed war-god every humanoid horde has marched under, from Gorvak's Great Horde (1725 BC) to Queen Mozgra's (493 BC). The dwarves remember Stonegate Pass as Moradin's victory over his people. In 1200 AC the Veiled Master will court Durgash's tribes in his name.
+
+**Nature.** War, conquest and hatred, especially of elves. He is never satisfied, and he judges every orc by one measure: what it took by force.
+
+**Realm.** A battlefield that never ends, where his spirit army wars with Maglubiyet's goblins.
+
+**Worship and cults.** Every orc tribe has its one-eyed shamans, and every horde has marched under his banner. In Durgash's Legion his shamans are powerful and jealous of their power.
+
+**Relationships.** Corellon's ancient enemy, who put out his eye in the tales. Maglubiyet's rival, Grokhar's scorner, and Clanggedin's foe at every gate.
+
+**Hooks.** An orc shaman of Gruumsh has put out his eye and claims a vision of the Legion marching on Callowmere. Gruumsh's shamans and Grokhar's are close to open war inside the Legion, and Durgash wants it stopped quietly.
 
 ### Maglubiyet
 
@@ -1589,7 +1713,17 @@ Maglubiyet is a huge black goblin with red flames for eyes, sharp fangs, and cla
 
 **Powers.** Maglubiyet can be harmed only by +3 or better weapons.
 
-**Clerics.** Maglubiyet demands the sacrifice of creatures with souls, offered on nights of the new moon. Goblin and hobgoblin shamans rise no higher than 7th level.
+**Clerics.** Must be Chaotic. Favored weapon: battle axe. Maglubiyet demands the sacrifice of creatures with souls, offered on nights of the new moon. Goblin and hobgoblin shamans rise no higher than 7th level.
+
+**Nature.** Order through terror: the goblin war-god who rules his kind with an iron hand and expects every goblin to rule those beneath it the same way.
+
+**Realm.** A dark, endless battlefield, where his goblin spirits fight Gruumsh's orcs forever.
+
+**Worship and cults.** Every goblin and hobgoblin tribe, with sacrifices on nights of the new moon. In the Shattered Reach his shamans are the Legion's drillmasters in all but name.
+
+**Relationships.** Gruumsh's rival. He rules the lesser goblin gods, and hates every god of the dwarves and gnomes.
+
+**Hooks.** A goblin tribe in the Reach has captured travelers for a new-moon sacrifice, and the moon is three days off. A hobgoblin officer of the Legion, sworn to Maglubiyet, wants to defect, and brings drill-books Durgash would kill to keep.
 
 ### Kurtulmak
 
@@ -1605,9 +1739,17 @@ Kurtulmak is a giant kobold with steel scales and a poisonous tail. He taught th
 
 **Powers.** Kurtulmak's spear is +4. His tail sting forces a save vs. poison or death. He gives off an aura of fear: enemies within 10' must save vs. spells or flee (gnomes save at −4). The scent of a gnome drives him into a killing frenzy. He can be harmed only by +2 or better weapons.
 
-**Clerics.** Kobold shamans wear orange robes with a white skull on the chest. They rise no higher than 5th level.
+**Clerics.** Must be Chaotic. Favored weapon: spear. Kobold shamans wear orange robes with a white skull on the chest. They rise no higher than 5th level.
 
 **In the Charted World.** Garl Glittergold's enemy.
+
+**Realm.** Deep warrens beneath the earth, full of traps.
+
+**Worship and cults.** Every kobold warren, with orange-robed shamans and offerings of stolen goods. Kobolds also creep into Tiamat's cults, and some say Kurtulmak serves her.
+
+**Relationships.** Garl Glittergold's enemy, who buried him in his own cavern, and every gnome's. He fawns on Tiamat.
+
+**Hooks.** A gnome mine has gone quiet, and the tunnels are full of new traps. A kobold shaman in orange offers the party a map to a gnome vault, at half shares.
 
 ### Hruggek
 
@@ -1673,7 +1815,7 @@ Laogzed looks like a cross between a toad and a lizard, covered in loose patches
 
 **Clerics.** Troglodyte shamans rise no higher than 3rd level.
 
-**Gnolls.** Gnolls have no god of their own in the book. They serve **Yeenoghu**, a demon prince from the *Monster Manual*, out of fear. His symbol is a triple flail, and every gnoll shaman carries one. Gnoll shamans rise no higher than 5th level.
+**Gnolls.** Gnolls have no god of their own in *Deities & Demigods*. They serve **Yeenoghu**, a demon prince from the *Monster Manual*, out of fear. His symbol is a triple flail, and every gnoll shaman carries one. Gnoll shamans rise no higher than 5th level.
 
 ### Grokhar
 
@@ -1692,6 +1834,14 @@ Grokhar was a mortal orc king, and he is the only humanoid god known to have bee
 **Clerics.** Must be Chaotic. Painted Orc shamans wear red war paint and carry gri-gri; they rise no higher than 5th level. Gruumsh's shamans call Grokhar an upstart and a usurper, and the two cults feud bitterly in King Durgash's Legion.
 
 **In the Charted World.** A mortal king who died in 1263 BC and was raised by his tribe's worship as their own war-god. Gruumsh's shamans call him a usurper.
+
+**Realm.** None of his own. His spirit rides with the Painted Orcs, and they say he sleeps under the hill where they buried him.
+
+**Worship and cults.** The Painted Orcs, in red war paint, around their gri-gri. They say freely that their king became a god; few outsiders believe them.
+
+**Relationships.** Gruumsh's shamans call him an upstart and a usurper, and the two cults feud in the Legion. He has never forgiven the ogres who killed his Great Shaman.
+
+**Hooks.** A floating gri-gri drifts over a Painted Orc camp, and the whole tribe packs up to follow it. An ogre clan in the Reach is being hunted down one by one, and the hunters wear red paint.
 
 ### Other nonhuman gods
 
@@ -1805,7 +1955,7 @@ Humanoid form: AC −2 \[21\], Att 1 × weapon, MV 150' (50'); otherwise as abov
 
 **Casts as:** cleric 16 and magic-user 14, in humanoid form only. **Spheres:** the drow, spiders, darkness, intrigue. **Symbol:** a spider. **Worshippers:** the dark elves. **Spell immunity:** 70%.
 
-Lolth is a powerful demon lord who appears as a giant black widow spider in the mortal world, or as a beautiful dark elf. Little is known of her aims. In the Charted World she is the Spider Queen of the deep, the god the elves who fled Veyrecourt's cataclysm into the darkness found waiting for them. They built the city of Umbreth around her temple beneath the Shattered Reach (1420 BC), and she betrayed them, as she always does, drowning Umbreth in lava (1290 BC). The survivors became the shadow elves and turned from her, but some of their outcasts still hear her whispering in the dark. This history is new to this book.
+Lolth is a powerful demon lord who appears as a giant black widow spider in the mortal world, or as a beautiful dark elf. Little is known of her aims. In the Charted World she is the Spider Queen of the deep, the god the elves found waiting when they fled Veyrecourt's cataclysm into the darkness. They built the city of Umbreth around her temple beneath the Shattered Reach (1420 BC), and she betrayed them, as she always does, drowning Umbreth in lava (1290 BC). The survivors became the shadow elves and turned from her, but some of their outcasts still hear her whispering in the dark. This history is new to this book.
 
 **Powers.** In spider form, Lolth spins webs 30' long that work like *web* and deal 1d4 damage per round from their poison. Her bite forces a save vs. poison at −4 or death. At will, one per round, she can use *comprehend languages*, *confusion* (on a creature she looks at), *darkness* (10' radius), *dispel magic*, *teleport* (without error), *tongues*, and *true seeing*; twice per day she can use *phase door* (treat as *dimension door*), *read magic*, and change shape. Once per day she can open a gate to bring a demon (66% chance of success), and she can summon spiders: roll 1d10 for 1d8+8 large spiders (1–2), 1d6+6 huge spiders (3–5), 2d4 giant spiders (6–9), or 1d4 phase spiders (10). She can converse with all spiders, and they obey her. She can heal herself fully three times per day.
 
@@ -1937,9 +2087,19 @@ Tyr lost his right hand to the Fenris Wolf. The dwarves had made a cord to bind 
 
 **Powers.** Tyr fights with a +3 sword in his left hand. He senses any thief within 100' and sees invisible things.
 
-**Clerics.** Must be Lawful. Favored weapon: sword. Jarls' courts in the Sundvik swear oaths on Tyr's name.
+**Clerics.** Must be Lawful. Favored weapon: sword. Jarls' courts in Sundvik swear oaths on Tyr's name.
 
 **In the Charted World.** Patron of oaths, judges and honorable warriors; the Thing meets under his sign.
+
+**Nature.** The god of the bargain kept at any price. He is grim and fair, and he values a kept oath over a won battle.
+
+**Realm.** A hall in Asgard where every oath sworn on his name is written on the walls.
+
+**Worship and cults.** Honored at every Thing, where his sword-sign hangs over the lawspeaker. Jarls swear on it, and so do the men who would unseat them.
+
+**Relationships.** Odin's son and the Valkyries' watcher. He has never forgiven the Fenris Wolf, and the skalds say they will meet again at the last battle.
+
+**Hooks.** A jarl swore on Tyr's sword and broke his word, and his hand has begun to wither. A Thing must judge a feud between two Sundvik jarls, and both hire the party to make sure the lawspeaker hears their side.
 
 ### Balder
 
@@ -2167,7 +2327,7 @@ AC −5 \[24\], HD 24 (387 hp), Att 2 × club (4d10 +11), THAC0 4 \[+15\], MV 42
 
 **Casts as:** cleric 15, magic-user 10, illusionist 10; fights as ranger 15; bard 5. **Spheres:** storms, the sea, shipwrecks. **Symbol:** rough ocean waves. **Worshippers:** sailors, raiders, coastal folk. **Spell immunity:** 50%.
 
-Aegir is neither Aesir nor Vanir. He is related to the giants, and the gods keep a close watch on him for that reason. He looks like a man with a long gray beard and loves to overturn ships and drag them down to his castle under the sea, where he lives with his wife Ran. He calms storms as often as he raises them, especially for his friends. Every longship in the Sundvik sails with an offering for Aegir.
+Aegir is neither Aesir nor Vanir. He is related to the giants, and the gods keep a close watch on him for that reason. He looks like a man with a long gray beard and loves to overturn ships and drag them down to his castle under the sea, where he lives with his wife Ran. He calms storms as often as he raises them, especially for his friends. Every longship in Sundvik sails with an offering for Aegir.
 
 **Powers.** Anyone Aegir hits with his club, carved in the shape of a maiden, is slowed (no save). In the sea he grows to 60' tall, and in that form he will fight any god who enters his realm without permission.
 
@@ -2206,6 +2366,16 @@ Loki lives among the gods in Asgard but is the most likely of them to betray the
 **Clerics.** Must be Chaotic. Favored weapon: dagger. Loki's cults hide in the northern kingdoms, and a priest of Loki makes a good hidden villain at a jarl's court.
 
 **In the Charted World.** The trickster of the gods, honored only in secret; Hel is his child in the skalds' telling.
+
+**Nature.** Cleverness without loyalty: the god who saves the gods and betrays them, often in the same tale. He loves a good joke more than anyone he plays it on.
+
+**Realm.** None he will name. He has rooms in Asgard and friends among the giants, and is welcome in neither.
+
+**Worship and cults.** Honored only in secret, by schemers who want luck in a lie and by fire-raisers. His cults hide in the northern kingdoms and sometimes reach a jarl's council.
+
+**Relationships.** Odin's blood-brother, the gods' trial and their rescuer. The skalds say he will stand with the giants at the last battle; the referee decides whether he means to open a door for what stands behind them.
+
+**Hooks.** A Vesthavn merchant's run of luck ends the day he stops leaving a cup of mead by the fire. A stranger in red and black offers the party a way out of a hopeless fight, at a price he will name later.
 
 ### Hel
 
@@ -2255,7 +2425,7 @@ Surtur is an immense fire giant with crackling flames for hair, who waits in Jot
 
 **Clerics.** Fire giant shamans rise no higher than 7th level. Their talisman is a severed head, usually human, cured and dipped in molten steel.
 
-**In the Charted World.** Worshipped by the fire giants. Surtur is the face the fire giants and the Northmen give to **Cthuga**, the Living Flame, one of the Unmade (see *Cthuga*), and these stats are the aspect it sends among the giants. His long wait in Jotunheim is its Binding; the last battle he waits for is the day the Binding fails. The skalds do not know this. (This identification is new to this book.)
+**In the Charted World.** Worshipped by the fire giants. Surtur is the face the fire giants and the Northmen give to **Cthuga**, the Living Flame, one of the Unmade (see *Cthuga*), and these stats are the aspect it sends among the giants. This aspect breaks the usual rule (half the god's strength): the fire giants' worship feeds the face itself, and makes it nearly as strong as the Flame. His long wait in Jotunheim is its Binding; the last battle he waits for is the day the Binding fails. The skalds do not know this. (This identification is new to this book.)
 
 ### Thrym
 
@@ -2273,7 +2443,7 @@ Thrym is the leader and god of the frost giants. Like Surtur, he waits for the d
 
 **Clerics.** Frost giant shamans rise no higher than 7th level. They often freeze living sacrifices in new ice to placate Thrym.
 
-**In the Charted World.** Worshipped by the frost giants who raid Sundvik. Thrym is the face the frost giants give to **Ithaqua**, the Wind Walker, the Unmade that never slept (see *Ithaqua*): a giant king in white furs is a shape they can bear to look on, and these stats are that aspect. The Fimbulwinter the skalds dread before the last battle is its winter. (This identification is new to this book.)
+**In the Charted World.** Worshipped by the frost giants who raid Sundvik. Thrym is the face the frost giants give to **Ithaqua**, the Wind Walker, the Unmade that never slept (see *Ithaqua*): a giant king in white furs is a shape they can bear to look on, and these stats are that aspect. It breaks the usual rule for aspects, and is stronger than Ithaqua's own form: the frost giants' worship feeds the face, not the Wind Walker behind it. The Fimbulwinter the skalds dread before the last battle is its winter. (This identification is new to this book.)
 
 ### Heroes and servants of the gods
 
@@ -2289,7 +2459,7 @@ AC −2 \[21\], Fighter 14 (100 hp each), Att 2 × weapon, THAC0 10 \[+9\], MV 1
 
 **Fights as:** fighter 15 (capped at 14); bard 8. **Spell immunity:** 25%.
 
-The Valkyries ride pegasi with maximum hit points, which are said to be Sleipnir's offspring. They carry the souls of the bravest warriors from the battlefield to Valhalla, and they serve in Odin's hall and wait on Frigga. When they ride out, the light from their armor causes the northern lights. They travel unseen, and only warriors in mortal danger can see them. In the northern kingdoms, sighting a Valkyrie before battle is a sign of a glorious death.
+The Valkyries ride pegasi, said to be Sleipnir's offspring, with maximum hit points. They carry the souls of the bravest warriors from the battlefield to Valhalla, and they serve in Odin's hall and wait on Frigga. When they ride out, the light from their armor causes the northern lights. They travel unseen, and only warriors in mortal danger can see them. In the northern kingdoms, sighting a Valkyrie before battle is a sign of a glorious death.
 
 ### Fjalar
 
@@ -2435,7 +2605,7 @@ The titans, heroes such as Heracles and Odysseus, and creatures such as Cerberus
 
 **Temples and groves.** The first places of worship were places of natural beauty: a spring, a grove of oaks. In cities, clerics must build or serve in temples; in the countryside, they must keep a natural shrine instead. In Aurelion the temples are great buildings of marble; in rural Valdren, many Aurelian priests keep grove shrines.
 
-**One temple.** Every cleric is bound to a single temple or grove. Only there can they commune with their god, and *word of recall* always returns them there. They may travel, but they can regain 6th- and 7th-level spells only by meditating there. If their temple is sacked or defiled, they lose those spells until it is reconsecrated.
+**One temple.** Every cleric is bound to a single temple or grove. Only there can they commune with their god, and a cleric who dies far from it is buried there if the faithful can manage it. They may travel, but they can regain 5th-level spells only by meditating there. If their temple is sacked or defiled, they lose those spells until it is reconsecrated.
 
 **Riding.** Only clerics of Poseidon may ride horses. Clerics of the other gods must walk or ride in wagons or chariots.
 
@@ -2457,7 +2627,7 @@ AC −2 \[21\], HD 30 (400 hp), Att 2 × spear (6d10 +14), THAC0 2 \[+17\], MV 1
 
 Zeus is the son of the titans Kronos and Rhea. He led the gods in their overthrow of the titans and became their ruler, lord of the upper air and of Olympus. His rule is not absolute, though, and the other gods often argue with him. He appears as a powerfully built bearded man and often changes shape. He scorns armor but carries the Aegis. In Aurelion, the emperor is crowned in Zeus's name, and the imperial eagle is his.
 
-**Powers.** Each round, Zeus can both attack and cast a 30-point *lightning bolt*. When his blood falls on the earth, it becomes a random monster of about 6 HD that fights for him until slain or for 48 hours, once per round. A giant white eagle is always at his side, and he sometimes gives one of its kind to those he favors.
+**Powers.** Each round, Zeus can both attack and cast a 30-point *lightning bolt*. Each round his blood falls on the earth, it becomes a random monster of about 6 HD, which fights for him until slain or for 48 hours. A giant white eagle is always at his side, and he sometimes gives one of its kind to those he favors.
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: spear. They use the eagle, the ram, and the oak as symbols on their vestments and relics.
 
@@ -2512,6 +2682,16 @@ Poseidon is the brother of Zeus and Hades. He appears as a huge man and commands
 **Clerics.** Any alignment. Favored weapon: trident or spear. Only Poseidon's clerics may ride horses. He answers their prayers with springs in dry lands, rain when needed, and floods against their enemies, and he plagues worshippers who break his laws with enchanted monsters.
 
 **In the Charted World.** Patron of the imperial fleet; no Aurelian captain sails without his offering.
+
+**Nature.** The sea's master, as changeable as the sea and as quick to anger. He rewards boldness and offerings, and he never forgets a slight.
+
+**Realm.** A palace of coral beneath the sea, with a stable of white horses.
+
+**Worship and cults.** Every Aurelian and Saltmere warship carries his altar, and coastal towns sacrifice to him each month. His great temple in Aurelion faces the harbor mouth, and captains leave a share of every prize there.
+
+**Relationships.** Brother of Zeus and Hades. He and Athena have never settled an old quarrel. He tolerates Manannan on the Tuath's coasts and Kanaloa in the southern isles, and neither of them returns the courtesy.
+
+**Hooks.** A coastal town in Valdren has stopped its monthly sacrifice to Poseidon in favor of Manannan, and the sea has gone still and gray. A Saltmere privateer wants a priest of Poseidon aboard to bless a prize taken from an Aurelian ship.
 
 ### Hades
 
@@ -2623,7 +2803,7 @@ AC 4 \[15\], HD 30 (259 hp), Att special, THAC0 2 \[+17\], MV 120' (40') / fly 2
 
 **Casts as:** cleric 10, magic-user 12, illusionist 25; bard 10. **Spheres:** love, beauty, passion. **Symbol:** a seashell. **Worshippers:** lovers, artists, the beautiful. **Spell immunity:** 50%.
 
-Aphrodite rouses strong passion in mortals and gods alike, and she is beautiful in every shape she takes. She is extremely vain and jealous: if any character compares another's charms unfavorably with hers, there is a 10% chance she hears and seeks revenge.
+Aphrodite rouses strong passion in mortals and gods alike, and she is beautiful in every shape she takes. She is extremely vain and jealous: if any character compares another's charms favorably with hers, there is a 10% chance she hears and seeks revenge.
 
 **Powers.** Anyone who sees Aphrodite and fails a save vs. spells is charmed and can never attack her. A wave of her hand causes 1d10 damage in pain to anyone who would harm her, with no save.
 
@@ -2648,6 +2828,16 @@ Hermes looks like a handsome youth and has every thieving ability at its peak. H
 **Clerics.** Any alignment. Favored weapon: club or staff. They must stay fit and be able to run long distances, and they carry a white rod as a sign of their faith. They often work as professional arbitrators, with a reputation for fairness; one who takes a bribe has a 15% chance per offense of being punished by the god.
 
 **In the Charted World.** Merchants and messengers honor him too.
+
+**Nature.** The god of the road, the deal and the clever lie. He loves quick wits and hates a slow payer, and he keeps every bargain to the letter and no further.
+
+**Realm.** None of his own. He keeps rooms on Olympus and spends his time between, carrying the gods' messages and taking their wagers.
+
+**Worship and cults.** Honored at crossroads, markets and harbor gates, with a stone added to his cairn by every traveler who passes. Saltmere's arbitrators and Callowmere's merchant houses keep his shrines in their counting-rooms, and thieves keep smaller ones where no one looks.
+
+**Relationships.** Zeus's messenger and Apollo's friend, who owes him the caduceus. He and Tyche go into business together often, and fall out over the profits.
+
+**Hooks.** Two trading houses have each hired a priest of Hermes to arbitrate the same dispute, and the priests have stopped speaking to each other. A courier who never misses a delivery has missed one, and his sealed satchel is still on the road somewhere.
 
 ### Dionysus
 
@@ -2793,6 +2983,16 @@ Tyche appears as a small, slim, elfin woman. The other gods treat her as a poor 
 
 **In the Charted World.** Gamblers and merchants alike pray to her.
 
+**Nature.** Fortune itself: neither good nor wicked, and never the same from one day to the next. She likes the bold and the desperate, and she has no use for those who only wait.
+
+**Realm.** A small house on Olympus whose door is never where it was the day before.
+
+**Worship and cults.** Every merchant venture in Saltmere and Callowmere begins with a coin tossed into her bowl. Gamblers wear her blue bead, and ship's crews scratch her wheel on the mast.
+
+**Relationships.** Hermes's partner in many ventures. The greater gods treat her as a poor relation, and she has never forgotten it.
+
+**Hooks.** A dice-house in Callowmere has a blue bead hung over its door, and its house never loses. A merchant who promised Tyche a tenth of a voyage's profit has paid only a twentieth, and his ships have started coming home empty.
+
 ### Prometheus
 
 **Prometheus** (Forethought, Friend of Mankind) · *Lesser god (titan)* · Lawful
@@ -2803,11 +3003,11 @@ AC −2 \[21\], HD 24 (388 hp), Att 2 × fist (5d10), THAC0 4 \[+15\], MV 150' (
 
 **Casts as:** cleric 13, druid 13, magic-user 15; fights as ranger 16; thief 10; bard 10. **Spheres:** humanity, fire, the civilized arts, foresight. **Symbol:** a torch. **Worshippers:** good humans, healers, farmers, inventors. **Spell immunity:** 50%.
 
-Prometheus, brother of Atlas and Epimetheus, sided with the gods against the titans because he foresaw how the war would end. He made the first man and woman from clay and taught humanity the civilized arts: medicine, farming, and taming animals. He stole fire from the sun for mankind, and Zeus chained him to a mountain where a griffon-vulture tore out his liver each day. After thirty years Zeus relented and let Heracles free him. He is the only titan worshipped as a god. In the Charted World he is no titan, but a god born in the War of the Gods from the prayers of the first people who begged for fire (see The titans, below).
+Aurelian myth calls Prometheus the brother of Atlas and Epimetheus, and says he sided with the gods against the titans because he foresaw how the war would end, and made the first man and woman from clay. He taught humanity the civilized arts: medicine, farming, and taming animals. He stole fire from the sun for mankind, and Zeus chained him to a mountain where a griffon-vulture tore out his liver each day. After thirty years Zeus relented and let Heracles free him. The Aurelians call him the only titan worshipped as a god. In the Charted World he is no titan, but a god born in the War of the Gods from the prayers of the first people who begged for fire (see The titans, below).
 
 **Powers.** Prometheus can create any mortal creature from clay in 2 rounds. It serves him until it dies, though he usually frees it after a single task. He may reward a cleric's extraordinary service with a companion creature suited to the cleric's level.
 
-**Clerics.** Must be Lawful. Favored weapon: club. They wear an iron ring set with a chip of stone, like the ring Zeus made Prometheus wear from his chains. They must be self-reliant without being selfish, and Prometheus takes a dim view of clerics who call on him unless they have no other chance to survive. They kill griffons when they can, try to stop humans attacking titans, and will side with Atlas or Epimetheus if either is attacked.
+**Clerics.** Must be Lawful. Favored weapon: club. They wear an iron ring set with a chip of stone, like the ring Zeus made Prometheus wear from his chains. They must be self-reliant without being selfish, and Prometheus takes a dim view of clerics who call on him unless they have no other chance to survive. They kill griffons when they can, try to stop humans attacking Epimetheus, and will side with him if he is attacked.
 
 ### The titans
 
@@ -3083,11 +3283,13 @@ Lesser cyclopes are extremely ugly hill giants with a single eye under a heavy b
 
 Long before Duke Aurek and his Aurelians came, the people of Valdren worshipped the Celtic gods in their forests and hills. The Aurelian nobility has made the Greek gods the official faith of the realm, but in the villages and the wild lands, the native people keep the old ways and the druids still tend their sacred groves.
 
-The native people call themselves the **Tuath**, "the People"; *Tuathians* is the Aurelians' name for them, as *Tuathia* is their name for the land. Valdren in 1000 AC is a province being made over in the empire's image, as Rome remade Gaul and Britain: Aurelian lords, roads and temples above, druids, sacred groves and old grudges below. The Tuath's greatest hero is **Cú Chulainn**, and their great epic is *The Song of the Hound* (see Celtic heroes).
+The native people call themselves the **Tuath**, "the People"; *Tuathians* is the Aurelians' name for them, as *Tuathia* is their name for the land. Valdren in 1000 AC is a province being made over in the empire's image: Aurelian lords, roads and temples above, druids, sacred groves and old grudges below. The Tuath's greatest hero is **Cú Chulainn**, and their great epic is *The Song of the Hound* (see Celtic heroes).
 
 The Celtic gods all take human form. Each has its own sphere of influence, and when mortals meddle seriously with a god's sphere, that god takes an interest, often by force. They are tolerant of what their priests do, as long as it serves the faith. Harming nature is the surest way to earn their anger.
 
 Aurelian officials call the Old Faith the Church of Tuathia. The **Birth-Mothers**, who watch over the fates of the newborn, are honored at every birth with bread, salt and honey. Arawn, Lord of the Dead, also sits among *The Lords of Death*.
+
+**Clerics of the Old Faith.** Most of the Old Faith's priests are druids. Only Diancecht, Arawn and Cú Chulainn take clerics, who must share their god's alignment. A cleric who prays to the Hound is answered by Cú Chulainn; a cleric of the Cult of the Hound is answered by the Dagda, though the Cult does not know it.
 
 ### The druids
 
@@ -3125,9 +3327,9 @@ Dagda leads a very loose pantheon. He likes to walk the earth as a shabbily dres
 
 **Associations.** His club, oaks, bronze, the harp that orders the seasons, and the flint arrowheads farmers turn up in their fields, which the Tuath call thunder-stones.
 
-**In the Charted World.** *The Song of the Hound* says Dagda's cauldron fed the Tuath through the gnoll war of 1000 BC. The Cult of the Hound looks to him as well as to Cú Chulainn: they are wrong that the Hound lives again in Duke Aurek, but Dagda's warlike side favors those who would win back the Golden Age by the sword. His battle with Arawn, the storm above against the dark below, is a great myth of the Tuath, and every thunderstorm is a round of it.
+**In the Charted World.** *The Song of the Hound* says Dagda's cauldron fed the Tuath through the gnoll war of 1000 BC. The Cult of the Hound prays to the Hound in Duke Aurek's name, and it is Dagda's warlike side that answers: the Cult is wrong that the Hound lives again in the duke, but Dagda favors those who would win back the Golden Age by the sword. Almost no one knows. His battle with Arawn, the storm above against the dark below, is a great myth of the Tuath, and every thunderstorm is a round of it.
 
-**Worship and cults.** Honored across the Tuath's Valdren and first among the gods of the Old Faith. Oaks struck by lightning are his shrines, and village militia swear their oaths on a club laid at the foot of one.
+**Worship and cults.** Honored by the Tuath across Valdren and first among the gods of the Old Faith. Oaks struck by lightning are his shrines, and village militia swear their oaths on a club laid at the foot of one.
 
 **Relationships.** Chief of the Tuath's gods. Goibhnie is his oldest ally. Arawn is his eternal opponent, though they are not enemies in the way of good and evil.
 
@@ -3150,6 +3352,16 @@ Lugh appears as a tall man with very large hands. He is the ideal of the druids 
 **Clerics.** Druids only. Favored weapon: spear.
 
 **In the Charted World.** Master of every skill; *The Song of the Hound* says he taught Cú Chulainn war.
+
+**Nature.** The god of every skill at once: the smith's, the harper's, the healer's and the king's. He respects mastery above birth, and he has no patience for anyone who claims a craft they have not earned.
+
+**Realm.** A bright hall on a hill in the Otherworld, open to anyone who can name a skill its door-ward does not already hold.
+
+**Worship and cults.** Honored by craftsfolk at the start of any great work and by chieftains at their inauguration. His feast at the start of harvest is the Tuath's great fair, with games, horse races and handfastings, and Aurelian officials have learned to let it alone.
+
+**Relationships.** Dagda's right hand and Goibhnie's friend. He taught Cú Chulainn war, and the druids say he still watches the Hound's battles.
+
+**Hooks.** A young Tuath smith claims Lugh came to her forge and asked to be taught; her work has been flawless since. At the harvest fair an Aurelian champion enters every contest and wins them all, and the old women say Lugh is testing someone.
 
 ### Silvanus
 
@@ -3220,6 +3432,16 @@ Manannan appears as a large red-bearded man in +5 armor of sea shells. Valdrenes
 **Clerics.** Druids only. Favored weapon: spear or trident.
 
 **In the Charted World.** Sailors' and traders' god; the Tuath-descended old families of Callowmere still honor him as their merchants' patron.
+
+**Nature.** The sea's own lord in the Tuath's telling: generous to those who respect it and pitiless to those who do not. He loves trickery and a good bargain, and he guards the mists between this world and the Otherworld.
+
+**Realm.** Islands in the western sea that only appear in mist, where the apples never run out.
+
+**Worship and cults.** Fishers pour milk into the sea at the turn of the year, and Tuath boats carry a branch of apple at the prow. The old merchant families of Callowmere keep his feast quietly, as their great-grandparents did.
+
+**Relationships.** An old friend of the Dagda and Lugh. He has no love for Poseidon, whose temples stand on what were his shores, and the fire giants are his enemies.
+
+**Hooks.** A Tuath fishing village has had no mist for a month, and its boats are coming home empty. A Callowmere merchant family pays the party to carry an apple branch to an island that is on no chart.
 
 ### Nuada
 
@@ -3373,19 +3595,35 @@ The Morrigan has a well-formed body and a hideous face. She has four servants, t
 
 ### Cú Chulainn
 
-**Cú Chulainn** · *Hero* · Lawful
+**Cú Chulainn** (the Hound) · *Demigod* · Lawful
 
-AC −1 \[20\], Fighter 14 (150 hp), Att 2 × Gáe Bolg (4d10 +8), THAC0 10 \[+9\], MV 150' (50'), SV D4 W5 P6 B5 S8, ML 12, AL Lawful, XP —
+AC −1 \[20\], HD 17 (150 hp), Att 2 × Gáe Bolg (4d10 +8), THAC0 6 \[+13\], MV 150' (50'), SV D4 W4 P4 B4 S5, ML 12, AL Lawful, XP —
 
 **S** 20 **I** 17 **W** 16 **D** 19 **C** 18 **Ch** 17
 
-**Fights as:** ranger 18 (capped at 14); illusionist 12; bard 8. **Spell immunity:** 20%.
+**Fights as:** ranger 18 (capped at 14); casts as illusionist 12; bard 8. **Spheres:** courage, the defense of the People, fords and borders. **Symbol:** a hound's head. **Worshippers:** the Tuath, warriors, the desperate. **Spell immunity:** 25%.
 
-Cú Chulainn fights giants and rights wrongs all over the countryside, and often appears when all hope seems lost.
-
-**In the Charted World.** *The Song of the Hound* is the Tuath's great epic. In 1000 BC, when the gnoll hordes poured into their land, Cú Chulainn of Dún Laoch held the Ford of the Bolga with Scáthach of Dún Scáith and the huntsman who became the Master of the Hunt. Mortally wounded in his duel with the gnolls' wolf-headed king, he bound himself to a standing stone so that he would die on his feet, and the horde dared not cross until the Morrigan, as a raven, landed on his shoulder. The Tuath's prayers raised him up, and ever since he has appeared in their villages' darkest hours. Druids teach that the Hound will come again when the People most need him. The **Cult of the Hound**, a new movement among the young and the angry, says that time is now, and argues over whether he will return to drive out the Aurelians or has already returned in Duke Aurek. Cú Chulainn's place in Valdrenese history is new to this book.
+Cú Chulainn fights giants and rights wrongs all over the countryside, and often appears when all hope seems lost. He was a mortal hero, and the Tuath's prayers made him a demigod: one of the few beings in the Charted World raised by worship (see *The Nature of the Gods*).
 
 **Powers.** In battle Cú Chulainn always uses his spear **Gáe Bolg**, a +4 weapon made from the bones of a sea dragon, which no one else can wield. While he holds it he cannot be surprised. In battle he shines so brightly that his mortal enemies cannot look straight at him (−4 to hit).
+
+**Clerics.** Must be Lawful. Favored weapon: spear. Clerics of the Hound are few and mostly young; they swear never to retreat from a ford, a bridge or a door they have chosen to hold. A cleric of the Old Faith who prays to the Hound is answered by Cú Chulainn himself. A cleric of the Cult of the Hound, who prays to the Hound in Duke Aurek's name, is answered by the Dagda's warlike side instead, and does not know it (see *Dagda*).
+
+**Nature.** The People's champion, who holds the line when no one else will. He is proud, quick to fight and slow to forgive, but he has never once failed to come when the Tuath were truly desperate, and he does not come for less.
+
+**Appearance.** A young warrior, slight and dark, whose face changes in battle: one eye shrinks to a point, the other swells, and a light like a hero's flame stands over his head. He is often seen first as a great gray hound.
+
+**Realm.** None of his own. He walks the borders of the Tuath's land, and the druids say he rests by the standing stone at the Ford of the Bolga.
+
+**Associations.** Hounds, spears, fords and standing stones, and the hero's light. No Tuath eats dog meat, for his sake.
+
+**In the Charted World.** *The Song of the Hound* is the Tuath's great epic. In 1000 BC, when the gnoll hordes poured into their land, Cú Chulainn of Dún Laoch held the Ford of the Bolga with Scáthach of Dún Scáith and the huntsman who became the Master of the Hunt. Mortally wounded in his duel with the gnolls' wolf-headed king, he bound himself to a standing stone so that he would die on his feet, and the horde dared not cross until the Morrigan, as a raven, landed on his shoulder. The Tuath's prayers raised him up, and ever since he has appeared in their villages' darkest hours. Druids teach that the Hound will come again when the People most need him. The **Cult of the Hound**, a new movement among the young and the angry, says that time is now, and that he has already returned in Duke Aurek. It is wrong. Cú Chulainn's place in Valdrenese history is new to this book.
+
+**Worship and cults.** Warriors' oaths and village shrines at fords and standing stones, where a spear is left upright in the ground. The druids keep his feast, and the Cult of the Hound keeps a louder one of its own.
+
+**Relationships.** Scáthach's pupil and Lugh's protégé; Goibhnie forged his arms. The Morrigan marked his death, and he has never quite forgiven her. He has no quarrel with the Dagda, though the Dagda answers the prayers the Cult sends in his name.
+
+**Hooks.** A village under siege leaves a spear upright at the ford and waits for the Hound; the party arrives first. A cleric of the Cult of the Hound casts a spell in Duke Aurek's name, and Cú Chulainn himself appears, furious. A gray hound follows the party for three days and will not let them cross a certain bridge.
 
 ### Scáthach
 
@@ -3402,6 +3640,16 @@ Scáthach is the warrior-queen of Dún Scáith, an island fortress off the Valdr
 **Powers.** Scáthach knows every warrior's feat. Once per day she can leap up to 60' in any direction as part of an attack, and anyone she trains for a full year gains +1 to hit permanently. She sees the future in flashes and cannot be surprised. Her fortress's bridge throws anyone she has not invited into the sea below (no save).
 
 **Clerics.** Scáthach is honored, not worshipped, but warriors of the Tuath swear their first oath of arms in her name.
+
+**Nature.** The teacher of heroes, hard and fair, who measures every warrior by what they will endure. She keeps her own counsel and grants her secrets only to those who survive learning them.
+
+**Realm.** Dún Scáith itself, her island fortress, reached only by its bridge.
+
+**Worship and cults.** No temples. Young warriors of the Tuath swear their first oath of arms in her name, and women who take up the spear leave a ring of braided hair at the shore facing her island.
+
+**Relationships.** Cú Chulainn's teacher, who loves him and has never told him so. The Morrigan respects her; few others among the gods trouble her.
+
+**Hooks.** A Tuath girl asks the party to escort her to the shore facing Dún Scáith, to ask for training. A warrior returns from the island after a year with a new feat, and an Iron Crow officer wants it taught to his men.
 
 ### Math
 
@@ -3494,6 +3742,16 @@ Raven is the great trickster who made and changed the world. He is known as mank
 **Powers.** Raven can change his own shape at will and cast *polymorph others* (save at −3). He is most likely to help his worshippers when they need the necessities of life, and the best way to win his favor is with offerings of food.
 
 **Clerics.** Any alignment. Favored weapon: club.
+
+**Nature.** The hungry trickster who made the world as it is, mostly by accident and always for his own ends. He gives freely and steals freely, and he is never sorry.
+
+**Realm.** None. He goes where the food is.
+
+**Worship and cults.** The fishing villages of the Tavoruk coast honor him above all others, with the first share of every meal set out on the shore. Every clan tells his stories to its children, and laughs at them.
+
+**Relationships.** He gave the clans fire, which the older gods had meant to keep. Heng and Hotoru tolerate him; Tavoruk, who has wrestled him twice, likes him.
+
+**Hooks.** A clan's winter-count has a picture no one painted: a raven carrying off the moon. A village's food stores have vanished overnight, and a great black bird sits on the roof of the council house, looking pleased.
 
 ### Snake-Man
 
@@ -3595,6 +3853,16 @@ Heng is loved by all the clans because he can sometimes be relied on to bring ra
 
 **Clerics.** Must be Lawful. Favored weapon: bow.
 
+**Nature.** The thunder that brings the rain: loud, generous and quick to help those who have been hurt.
+
+**Realm.** The thunderclouds over the plateau.
+
+**Worship and cults.** In dry years his priests pour water on the ground and dance for him. A warrior who has seen Heng in a thundercloud paints a lightning mark on his shield for the rest of his life.
+
+**Relationships.** Hotoru's brother in the sky, and his rival for the clans' love. He honors Tavoruk as the father of the people he guards.
+
+**Hooks.** A clan's priests have poured out their last water for Heng, and no rain has come. A braided warrior appeared in a thundercloud to a stranger, not a clansman, and the clans want to know why.
+
 ### Hotoru
 
 **Hotoru** (the Wind) · *Lesser god* · Neutral
@@ -3610,6 +3878,16 @@ Hotoru can sometimes be persuaded to bring the weather people need or to help th
 **Powers.** Hotoru casts three lightning bolts per round, each dealing 2d10, up to 2,700'. If lightning fails against his enemies, he picks up any fallen weapon. He often takes the form of a nearby village chief; while he does, that chief gains +1 on all saves.
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: spear.
+
+**Nature.** The wind, which can bring the rain or blow it away. He is proud, quick to take offense and quick to forgive a gift.
+
+**Realm.** The four winds that circle the plateau.
+
+**Worship and cults.** Farming villages honor him before every planting with smoke offerings sent up to the four directions. His priests are respected and a little feared, since a slight to them is a slight to him.
+
+**Relationships.** Heng's rival in the sky. He takes the shape of village chiefs, and the chiefs have learned to be careful what they promise.
+
+**Hooks.** A village chief has begun to behave strangely, generous one day and furious the next, and his people wonder whether Hotoru is wearing him. A stranger insulted one of Hotoru's priests, and the wind has followed him for a week.
 
 ### Tobadzistsini
 
@@ -3644,6 +3922,18 @@ Tavoruk is the ancestor of every clan and their greatest hero. He fights monster
 As a demigod, Tavoruk can be harmed only by +1 or better weapons and regenerates 1 hp per round. Once in a generation, when the clans meet to elect a war leader against a threat to them all, he may send a sign of his favor; the leader chosen that day gains +2 morale for every clan warrior under their command until the threat is ended.
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: spear. Every clan keeps a priest of Tavoruk, who presides when the clans meet to elect a war leader.
+
+**Nature.** The father of the clans, who made many peoples one. He is a peacemaker and a fighter, as patient as the plateau and as stubborn.
+
+**Realm.** None of his own. He walks the plateau's rivers in his canoe, and the clans say he camps where the war leaders meet.
+
+**In the Charted World.** Tavoruk was Tavotzin, the one Xocani ruler who resisted when Tezcatlipoca's priests turned the empire against Quetzalcoatl (1500 BC). Driven from his throne and hunted through the caverns beneath the jungle, he came out around 1400 BC and united the empire's scattered descendants as the Children of Tavoruk; the clans say he raised their plateau out of the plain with a greater god's power. His long life was the mark of Quetzalcoatl's favor. In 1260 BC he set down the Words of Tavoruk and left to explore the world, and his people's prayers raised him up as a demigod (see *The Nature of the Gods*). Tezcatlipoca has hated him for fifteen centuries.
+
+**Worship and cults.** Every clan keeps a priest of Tavoruk and a painted winter-count that begins with him. The clans meet in his name to elect a war leader when a threat faces them all.
+
+**Relationships.** Quetzalcoatl's protégé and Tezcatlipoca's enemy. Yaelu Shellbearer, whom he loved, is honored beside him in some clans.
+
+**Hooks.** The clans are meeting to elect a war leader for the first time in a generation, and two candidates both claim Tavoruk's sign. A canoe that moves by itself has been found drifting at the foot of the plateau, empty.
 
 ### Qagwaaz
 
@@ -3767,7 +4057,7 @@ Tezcatlipoca is the sun that ripens the crops but also brings drought and famine
 
 **Associations.** The obsidian mirror, night, smoke, obsidian blades and sacrifice.
 
-**In the Charted World.** Around 1500 BC the elf Itzaran sold himself to Tezcatlipoca and became his undying high priest, and together they turned the Xocani priesthood against Quetzalcoatl and drove out the ruler Tavotzin. His priests destroyed Tavotzin's refuge of Mictlan (1420 BC), spoke to the Stallion Clan's priests in the face of their hero Qagwaaz (1259 BC), and turned Kesh Jaguarclaw's Jaguar Clan, who still wear his jaguar (c. 795 BC). The obsidian dagger of his temple at Gorzhul ended the humanoids' Quest for the Obsidian Fang (1190 BC).
+**In the Charted World.** Around 1500 BC the elf Itzaran sold himself to Tezcatlipoca and became his undying high priest, and together they turned the Xocani priesthood against Quetzalcoatl and drove out the ruler Tavotzin. His priests destroyed Tavotzin's refuge of Mictlan (1420 BC), sent his priests to the Stallion Clan's priests wearing the face of their hero Qagwaaz (1259 BC), and (c. 795 BC) turned Kesh Jaguarclaw's Jaguar Clan to his worship; they still wear his jaguar. The obsidian dagger of his temple at Gorzhul ended the humanoids' Quest for the Obsidian Fang (1190 BC).
 
 **Worship and cults.** The Xocani priesthood in the ruins of the southern empire, the Jaguar Clan, and the Mistveil's darker temples. Each year his priests sacrifice a flawless captive who has been pampered for a year beforehand.
 
@@ -3833,7 +4123,7 @@ AC −2 \[21\], HD 30 (373 hp), Att 1 × beam of light (50 damage), THAC0 2 \[+1
 
 **Casts as:** cleric 15, druid 10, magic-user 15, illusionist 15; fights as fighter 10; assassin 15. **Spheres:** fire, volcanoes, time. **Symbol:** an image of the god. **Worshippers:** the Chaotic. **Spell immunity:** 80%.
 
-Huhueteotl looks like a demon with a humanoid body and a reptile's face, wreathed in flames, his bare patches of hair showing through red gem armor. He demands frequent sacrifices and punishes erring worshippers with destructive flames whenever the whim takes him. His offerings of fine clothing and jewels are thrown into the islands' volcanoes as the moon wanes.
+Huhueteotl looks like a demon with a humanoid body and a reptile's face, wreathed in flames, patches of his hairy hide showing through red gem armor. He demands frequent sacrifices and punishes erring worshippers with destructive flames whenever the whim takes him. His offerings of fine clothing and jewels are thrown into the islands' volcanoes as the moon wanes.
 
 **Powers.** Once per round, Huhueteotl can cast a beam of searing light that deals 50 damage, up to 2 miles. He also keeps time in motion, and every 52 years he must receive a special sacrifice of gems and feather robes, along with captives. During that 52nd year, he can stop the motion of any one thing for a single day; while stopped, nothing in the mortal world can harm it.
 
@@ -3967,7 +4257,7 @@ These twin brothers are famed for their thirst for revenge. Their father was kil
 
 <!-- plate: 254_plate_lost_pyramid.jpg -->
 
-## The Lords of Law and Chaos (Veyrecourt)
+## The Lords of Law and Chaos (Veyrecourt, Caelanthe)
 
 Veyrecourt's princes and princesses are all powerful magic-users who care more for their research than for ruling. The powers of the Melnibonéan pantheon in *Deities & Demigods*, drawn from Michael Moorcock's Elric stories, suit them well: lords of Law and Chaos locked in an endless struggle, elemental rulers, and the Master Types who rule every kind of beast, all of whom a sorcerer can summon and bargain with.
 
@@ -3987,7 +4277,7 @@ The information in this subsection comes from *Deities & Demigods*.
 
 **The Master Types.** The Master Types live in half-worlds of their own. In these places, every kind of animal has a ruler who is the most perfect specimen of its kind. All are dangerous if dealt with from weakness. Every species seems aware of the need for some sort of deity, so all dogs, for example, worship their own image in Roofdrak, Master of All Dogs.
 
-**In Veyrecourt (suggested house rule).** In Veyrecourt, these powers are served less by priests than by bargains. A prince or princess may form a pact with one lord of Law or Chaos, an elemental ruler, or a Master Type, summoning it by rite and paying its price in sacrifice or service. Rival princes with rival patrons give the uneasy truce between them a dangerous edge.
+**In Veyrecourt (house rule).** In Veyrecourt, these powers are served less by priests than by bargains. A prince or princess may form a pact with one lord of Law or Chaos, an elemental ruler, or a Master Type, summoning it by rite and paying its price in sacrifice or service. Rival princes with rival patrons give the uneasy truce between them a dangerous edge.
 
 ### Arioch
 
@@ -4003,6 +4293,20 @@ Arioch is a lord of Chaos. He usually brings his magic or his fighting skill int
 
 **Powers.** Arioch can become ethereal. Those who know the proper rituals may try to summon him from his home plane. A summoner who pledges themself to him and offers him human sacrifices may ask for aid or advice, and if it suits his mood and increases his power in the mortal world, he may grant it.
 
+**Clerics.** Must be Chaotic. Favored weapon: sword. Veyrecourt outlaws clerics, so Arioch is served there by pacts, not priests (see the house rule at the start of this chapter). Beyond its borders a few cults keep Chaotic clerics, who must spill blood on his altar at every new moon.
+
+**Nature.** A lord of Chaos who wants nothing so much as more of the world: more souls, more swords, more princes in his debt. He is vain, impatient and brilliant, and he keeps a pact only while it pays.
+
+**Realm.** A plane of shifting Chaos, where he holds court among the souls of those who bargained badly.
+
+**In the Charted World.** In Veyrecourt, Arioch is the most sought-after patron of Chaos. A prince who holds his pact gains a sword-arm in the council that no rival can match, and pays for it in blood and, sooner or later, in self.
+
+**Worship and cults.** No temples in Veyrecourt; pacts, rites and sacrifices in locked towers. Beyond its borders, a few hidden cults.
+
+**Relationships.** Xiombarg's rival among the lords of Chaos, and Donblas's sworn enemy.
+
+**Hooks.** A Veyrecourt prince's pact with Arioch has come due, and he wants the party to find him a substitute to pay it. A sword that is also a *rod of cancellation* turns up at auction in Callowmere.
+
 ### Xiombarg
 
 **Xiombarg** · *Greater god* · Chaotic
@@ -4017,6 +4321,20 @@ In the mortal world, Xiombarg appears as a slim young woman who wields a great d
 
 **Powers.** Xiombarg changes shape at will and can be harmed only by +3 or better weapons. Her +4 axe glows with a light-blue radiance, and anyone it hits must save vs. paralysis or be paralyzed.
 
+**Clerics.** Must be Chaotic. Favored weapon: battle axe. Like Arioch, she is served in Veyrecourt by pacts, not priests. Her few clerics elsewhere take a new name every year and never speak the old one again.
+
+**Nature.** A lady of Chaos who loves slaughter and the souls it frees, and who changes her shape as easily as her mind.
+
+**Realm.** A plane of Chaos where the ground is never the same color twice.
+
+**In the Charted World.** Veyrecourt princes who want war rather than cunning pledge themselves to her; the princes who bargain with Arioch call them crude, and fear them.
+
+**Worship and cults.** Pacts in Veyrecourt; small, bloody cults elsewhere, among mercenaries and raiders.
+
+**Relationships.** Arioch's rival, whom she would gladly see unseated. Every lord of Law is her enemy.
+
+**Hooks.** A mercenary captain with a glowing blue axe has never lost a battle, and her soldiers have started to look alike. A Veyrecourt princess has made a pact with Xiombarg to break a rival's pact with Arioch.
+
 ### Donblas
 
 **Donblas** (the Justice Maker) · *Greater god* · Lawful
@@ -4027,13 +4345,15 @@ AC −6 \[25\], HD 30 (400 hp), Att 2 × rod (3d10 +14), THAC0 2 \[+17\], MV 150
 
 **Casts as:** cleric 20, magic-user 30, illusionist 30; fights as fighter 25; bard 15. **Spheres:** Law, justice, order. **Symbol:** an amber arrow pointing upward. **Worshippers:** the Lawful. **Spell immunity:** 50%.
 
-Donblas is so beautiful that beings of less than 12th level fall down and worship him, whatever their alignment. The forces of Chaos drove him out of Veyrecourt, and there he waits to be summoned back, for he is the Justice Maker and means to do justice if given the chance.
+Donblas is so beautiful that beings of less than 12th level fall down and worship him, whatever their alignment. The forces of Chaos drove him out of Veyrecourt, and beyond it he waits to be summoned back, for he is the Justice Maker and means to do justice if given the chance.
 
 **Powers.** Donblas is protected by displacement. His weapon is a rod that combines a *mace of disruption*, a *hammer of thunderbolts*, and a *rod of lordly might*. It comes with him to any plane where he takes his fighting form.
 
+**Clerics.** Must be Lawful. Favored weapon: mace (in honor of his rod). Every Caelanthine city has his temple, and his priests often sit as magistrates; a priest of Donblas who takes a bribe loses all spells until a higher priest absolves them.
+
 **Nature.** The chief of the Lords of Law. He believes everything in creation has its right place, and that justice is the work of putting it there. He is serene, patient and implacable, and the sworn enemy of Chaos.
 
-**Appearance.** A slim, perfectly formed figure in silver silks and feather-like armor, bearing a slender straight sword, whose face is too bright to look upon.
+**Appearance.** A slim, perfectly formed figure in silver silks and feather-like armor, bearing a slender rod, whose face is too bright to look upon.
 
 **Realm.** The realm of Law, a city of perfect order beyond the stars.
 
@@ -4091,11 +4411,13 @@ Kakatal is a lord of the fire elementals. All creatures of fire honor him; few h
 
 **Powers.** The heat of Kakatal's body deals 4d10 damage to anyone within 20'. No amount of water or fire can affect him, and only +4 or better weapons can harm him. He can summon 1d10 fire elementals of 16 HD whenever he wishes.
 
+**Clerics.** Any alignment. Favored weapon: mace. In Caelanthe his clerics are heretics, and keep their faith hidden; to be found out is exile or worse. They must keep a flame burning wherever they sleep.
+
 **Nature.** The elemental lord of fire. He is not evil in himself: fire warms and forges as well as destroys. But he is hungry, and generous to those who feed him.
 
 **Appearance.** A figure of living flame, or a fire that speaks.
 
-**Realm.** The elemental realm of fire, where Cthuga is sealed and against which Kakatal keeps guard.
+**Realm.** The elemental realm of fire, where Cthuga is sealed and Kakatal stands guard over it.
 
 **Associations.** Red-hot coals, forges, volcanoes and smoke.
 
@@ -4103,7 +4425,7 @@ Kakatal is a lord of the fire elementals. All creatures of fire honor him; few h
 
 **Worship and cults.** Honored openly nowhere. In Caelanthe his followers meet in secret, in cellar shrines lit by a single flame.
 
-**Relationships.** Misha's opposite. Honored by the Morathine, who do not always know whether it is Kakatal or Cthuga who answers.
+**Relationships.** Misha's opposite. Honored in secret by the Morathine, who do not always know whether it is Kakatal or Cthuga who answers.
 
 **Hooks.** A Caelanthine noble's heir is caught tending a secret fire-shrine. A Veyrean fire wizard offers to defect to Caelanthe, for a price. A forge that has burned for a century without fuel is found in the ruins of a Caelanthine manor.
 
@@ -4120,6 +4442,8 @@ AC −2 \[21\], HD 24 (189 hp), Att 1 × fist (8d8) or whirlwind, THAC0 4 \[+15\
 Misha is a lord of the air elementals, with power over many beings of the elemental plane of air. He has no priests; Caelanthe's wizards honor him instead.
 
 **Powers.** In 3 rounds, Misha can turn into a whirlwind 300' high, 60' across at the base and 180' across at the top, dealing 6d10 damage to everything it touches. Missile weapons cannot harm him, and only +4 or better weapons can. He can summon 1d20 air elementals of 16 HD to aid him in battle.
+
+**Clerics.** Any non-Chaotic alignment. Favored weapon: staff. Misha has few priests: Caelanthe's schools of magic honor him, and their wizards lead his rites. His clerics are mostly sailors and windward folk, and they may never refuse to carry a message.
 
 **Nature.** The elemental lord of the winds and the wind giants: free, swift and changeable, but bound by compacts older than any empire. He favors those who master the air through skill and will.
 
@@ -4223,7 +4547,7 @@ AC −3 \[22\], HD 19 (197 hp), Att 1 × bite (7d10, never misses), THAC0 6 \[+1
 
 **S** 25 **I** 3 **W** 3 **D** 19 **C** 24 **Ch** 4
 
-Haaashastaak looks like a giant tyrannosaurus, 60' tall. He knows anything within the senses of any lizard. If a summoner has no means to send him back, he eats the summoner and vanishes; sending him back after that takes a *wish*. He fights as a 20th-level fighter. Spell immunity 75%.
+Haaashastaak looks like a giant tyrannosaurus, 60' tall. He knows anything within the senses of any lizard. If a summoner has no means to send him back, he eats the summoner and stays; only a *wish* sends him back. He fights as a 20th-level fighter. Spell immunity 75%.
 
 ### Meerclar
 
@@ -4278,7 +4602,7 @@ Roofdrak looks like a giant wolfhound, 13' tall, who stands upright and has paws
 
 ### The Seven-Eyed Gossip
 
-**The Seven-Eyed Gossip** (Ningauble of the Seven Eyes in the book, from the Nehwon pantheon) · *Wizard* · Neutral
+**The Seven-Eyed Gossip** (Ningauble of the Seven Eyes in *Deities & Demigods*, from the Nehwon pantheon) · *Wizard* · Neutral
 
 AC −2 \[21\], Magic-user 14 (150 hp), Att none, THAC0 14 \[+5\], MV 90' (30'), SV D8 W9 P8 B11 S8, ML 10, AL Neutral, XP —
 
@@ -4292,9 +4616,15 @@ He advises adventurers and charges steep fees, such as killing a rare magical bi
 
 **Powers.** His eyes see through all illusions. He lives in a huge system of caves that connect to other planes, other times, and other worlds; only he, with his alien way of thinking, fully understands their paths.
 
-**In Veyrecourt (suggested placement).** His caves lie in the mountains near Veyre, and the princes, always researching and always spying on each other, are his best customers. With his rival in Callowmere, a party hired by one may well find the other working against them.
+**In Veyrecourt.** His caves lie in the mountains near Veyre, and the princes, always researching and always spying on each other, are his best customers. With his rival in Callowmere, a party hired by one may well find the other working against them.
 
 **In the Charted World.** A mysterious wizard who sends heroes on quests for his own ends.
+
+**Worship and cults.** None; he is a client's wizard, not a god. Veyrecourt's princes and scholars climb to his caves with fees and questions, and come back with answers and errands.
+
+**Relationships.** The Eyeless Witch of the Marsh is his rival, and his partner when he must. The princes of Veyrecourt are his best customers, and none of them trusts him.
+
+**Hooks.** The Gossip sends the party to fetch a rare bird whole and unharmed; the Eyeless Witch wants it too. A prince's spy reports that the Gossip has been asking questions about the party.
 
 ### The Founders
 
@@ -4314,6 +4644,14 @@ He advises adventurers and charges steep fees, such as killing a rare magical bi
 
 **Hooks.** A Keeper's talisman delivers a message the cabal never sent. A thief hired to break into the crypts comes back changed, and silent. The Collector is seen in the streets of Veyre, asking the way to the Halls.
 
+**Statistics.** Each Founder · *Undead wizard* · Neutral
+
+AC 3 \[16\], HD 14 (90 hp), Att 1 × touch (1d10 + paralysis, save vs. paralysis), THAC0 9 \[+10\], MV 60' (20'), SV D6 W7 P8 B8 S10, ML 12, AL Neutral, XP 3,500
+
+**Casts as:** magic-user 14. **Spell immunity:** 25%. Like other undead they are immune to *sleep*, *charm* and *hold*, and they can be harmed only by magic weapons. They cannot be turned while they stand in their own crypts.
+
+**The Founders of Veyre, as a body,** are a dozen or so; the referee sets the count. They rise together or not at all.
+
 **Statistics.** None; treat the Founders as powerful mummified magic-users if they must ever rise.
 
 ### The other powers of Veyre
@@ -4323,7 +4661,7 @@ The Lords of Chaos are the patrons most princes would rather not admit to; the L
 - **Saint Vesk of the Locks.** Lawful · thieves. Veyre's name for **Votishal** (see *The Gods of Callowmere*): a master thief who reformed, venerated by later generations as the patron of Veyre's thieves.
 - **Teodric of the Cup.** Lawful · martyrs and the persecuted. Veyre's name for **Issek of the Jug** (see *The Gods of Callowmere*). He manifests in those being tortured and breaks their bonds; the hidden patron of Veyrecourt's hunted clerics.
 
-Every immigrant people brings its gods to Veyrecourt, and they survive behind the shutters of the **Street of Hidden Gods**: house-shrines, cellar temples and secret congregations. The **Hidden Hand of the Khan**, an underground sect sponsored by Torghul, smuggles in shamans and clerics to break the wizards' rule.
+Every immigrant people brings its gods to Veyrecourt, and they survive behind the shutters of the **Street of Hidden Gods**: house-shrines, cellar temples and secret congregations. The **Hidden Hand of the Khan**, an underground sect sponsored by the Torghul Khanate, smuggles in shamans and clerics to break the wizards' rule.
 
 ### Creatures of Law and Chaos
 
@@ -4445,9 +4783,9 @@ The information in this subsection comes from *Deities & Demigods*.
 
 Most of these gods, whatever their alignment, live in **Godsland**, a region of the Astral Plane. From there they watch the mortal world, and their cults often call on them for help.
 
-**The gods of the city and the gods in the city.** The book makes a special distinction between the gods *of* the oldest city and the gods *in* it. The gods in the city belong to the many religions whose temples line its Street of the Gods. Some are powerful and some weak, and their fortunes change with the number and quality of their worshippers, who are a fickle lot. But although most citizens worship at one temple or another on the Street of the Gods, all of them secretly believe in and fear the old gods of the city itself, who protect it so that worship may continue. As long as that is so, the old gods are indifferent to every other god in the city.
+**The gods of the city and the gods in the city.** *Deities & Demigods* makes a special distinction between the gods *of* the oldest city and the gods *in* it. The gods in the city belong to the many religions whose temples line its Street of the Gods. Some are powerful and some weak, and their fortunes change with the number and quality of their worshippers, who are a fickle lot. But although most citizens worship at one temple or another on the Street of the Gods, all of them secretly believe in and fear the old gods of the city itself, who protect it so that worship may continue. As long as that is so, the old gods are indifferent to every other god in the city.
 
-**In Callowmere (suggested).** The city of Callowmere can have its own Street of the Gods, where temples of every faith in this book compete for merchant patrons, and its own old gods, who are described below as the Old Gods of the City.
+**In Callowmere.** The city of Callowmere has its own Street of the Gods, where temples of every faith in this book compete for merchant patrons, and its own old gods, who are described below as the Old Gods of the City.
 
 **Gems.** Some gems have very special powers. They can give life and motion to dead body parts, such as the jeweled skulls and hands of a thieves' guild's dead masters, or animate a whole structure, giving a tower the power to move and kill intruders. Gems often hold souls or life, or are sources of strange power.
 
@@ -4477,11 +4815,17 @@ AC −5 \[24\], HD 30 (350 hp), Att up to 10 per round (see below), THAC0 2 \[+1
 
 Callowmere's priests call Death a minor death: he is responsible for all the dying in this world, and the Lords of Necessity, beings about whom very little is known, give him quotas to meet. (The Lords of Necessity are the Lords of Death, and the Shadowland is Callowmere's name for the Land of the Dead.) He appears as a man with cadaverous skin and can know a being's entire past history at a glance. Callowmere's tales give him a huge fort in the heart of the Shadowland, a land of endless twilight where the dead rest beneath the earth until Death calls on them; in truth he has no realm of his own. Everything in this world is mortal, and even Death knows that he will die one day.
 
-**Powers.** Death's sword slays anything it touches.
+**Powers.** Death's sword slays anything it touches, with no save. He may strike up to 10 times a round, each stroke at a different creature, but he strikes only those whose hour has come or who try to cheat him; a god or demigod struck takes 5d10 damage instead.
 
 **Clerics.** Any alignment. Favored weapon: sword.
 
 **In the Charted World.** Callowmere honors as Death the power the Lords of Death know as **the Collector**, their agent among the living; see *The Lords of Death*. Callowmere's tolerance of every creed makes it the easiest place in the Charted World for dark cults, the Unmade's above all, to hide.
+
+**Worship and cults.** Callowmere honors him with a grim, quiet temple on the street of the gods, where the sick and the old come to make their peace. His priests keep records of every death in the city.
+
+**Relationships.** He is the Collector, and serves the Lords of Death as a body. Every undead creature in Callowmere is a failure on his ledger, and his priests hunt them with the Mysteries of Hades when the two faiths can agree.
+
+**Hooks.** A Callowmere priest of Death has been told the hour of a merchant's death, and the merchant has offered a fortune to change it. Death's quota for a plague year has been met early, and the city's sick have stopped dying.
 
 ### Kos
 
@@ -4498,6 +4842,16 @@ Kos appears as a northern barbarian dressed in the furs of ancient monsters. He 
 **Powers.** Kos fights with an intelligent +6 broadsword, but his code of honor forbids him to use it against any being with fewer than 100 hp; against those, he uses a +3 hand axe. The sword will not let anyone else use it, and deals 50 damage to any other being that tries to handle it. He can summon 9d10 berserkers each day.
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: sword or axe.
+
+**Nature.** The grim god of fate and battle, who prizes courage above everything and despises fear. He does not care who wins a fight, only that it is fought well.
+
+**Realm.** A hall of ice in the far northern wastes, which Callowmere's caravan guards place somewhere beyond the Fjordlands.
+
+**Worship and cults.** Northern mercenaries in Callowmere swear by him and keep a small, cold shrine near the caravan gates. A guard who runs from a fight is barred from it for life.
+
+**Relationships.** One of Callowmere's gods of the city's mercenaries. He has no quarrel with the Norse gods, whose warriors he admires, and none with anyone else; he has no friends either.
+
+**Hooks.** A caravan guard who fled a raid has been found frozen solid in high summer. A mercenary company wants a priest of Kos to bless its contract with Durgash's Legion, and the priest wants the party to look at the contract first.
 
 ### The Red God
 
@@ -4531,13 +4885,13 @@ These three beings have no fixed form. They feed on all the trouble caused in th
 
 **Clerics.** Must be Chaotic. The high priest of the cult has the gods' gazing power (save vs. spells allowed).
 
-**In the Charted World.** Entities that feed on discord; near the Gods of Trouble, magic fails and every effort goes wrong, and Hate comes as a night fog with burning eyes.
+**In the Charted World.** Entities that feed on discord; near the Gods of Trouble, magic fails and every effort goes wrong.
 
 ### Hate
 
 **Hate** · *Lesser god* · Chaotic
 
-AC special (see below), HD 24 (0 hp), Att 6 × weapon (as 6th-level fighters), THAC0 14 \[+5\], MV 60' (20'), SV D3 W3 P3 B3 S3, ML 12, AL Chaotic, XP —
+AC special (see below), HD 24 (no hp; see Powers), Att 6 × weapon (as 6th-level fighters), THAC0 17 \[+2\], MV 60' (20'), SV D3 W3 P3 B3 S3, ML 12, AL Chaotic, XP —
 
 **S** 10 **I** 10 **D** 10
 
@@ -4548,6 +4902,8 @@ Hate appears as a thick gray fog with a few red orbs like eyes in it. Its only p
 **Powers.** Hate can control up to 6 beings, as *mass charm*, or wield up to 6 weapons in its tentacles as six 6th-level fighters. Its form is tied to the place where it was raised by a long, tough, silver-red cord that spins out behind it as it hunts. The only way to harm Hate is to cut this cord, which cannot be seen from in front of the cloud and has AC −8 \[27\]. Any hit with a sharp weapon, or a spell such as *magic missile*, cuts it, dispelling Hate until it can be raised again the next night.
 
 **Clerics.** Must be Chaotic.
+
+**In the Charted World.** A night fog with burning eyes, raised by Callowmere's darkest cults.
 
 ### The Earth God
 
@@ -4601,7 +4957,7 @@ Tyaa can manifest herself in her high priestess, though she rarely does. Her cul
 
 ### The Old Gods of the City
 
-**The Old Gods of the City** (the Gods of Lankhmar in the book) · *Demigods* · Chaotic
+**The Old Gods of the City** (the Gods of Lankhmar in *Deities & Demigods*) · *Demigods* · Chaotic
 
 AC 3 \[16\], HD 19 (200 hp each), Att 1 × staff of withering (3d10), THAC0 6 \[+13\], MV 90' (30'), SV D4 W4 P4 B4 S5, ML 12, AL Chaotic, XP —
 
@@ -4615,7 +4971,15 @@ The book leaves these gods open to the referee's interpretation. In Callowmere, 
 
 **Powers.** The Old Gods cast spells twice as fast as mortal spellcasters. Each carries a staff of withering of double strength.
 
+**Clerics.** The temple has no clerics of its own. The Old Gods grant spells rarely, and only to a Chaotic cleric who has served the city in an hour of danger; such clerics rise no higher than 7th level, carry a staff in the Old Gods' honor, and keep their rites to themselves.
+
 **In the Charted World.** They grant few spells and much fear.
+
+**Worship and cults.** One temple, at the end of the Street of the Gods, with no clerics and an open door. Citizens toss gifts in and hope for the best. Callowmere's merchants honor them more than they admit, especially in bad years.
+
+**Relationships.** The newer gods of the street fear them, with reason. Death keeps out of their temple.
+
+**Hooks.** Callowmere faces a danger grave enough that the Old Gods have risen, and once it is past, they will roam the city. The offerings tossed into the temple have stopped vanishing.
 
 ### Aarth
 
@@ -4661,7 +5025,7 @@ AC −2 \[21\], HD 19 (344 hp), Att 3 attacks every 2 rounds × weapon, THAC0 6 
 
 Votishal appears as an ordinary man in all his idols. He was a 14th-level master thief who reformed to serve Law and good, and turned his thieving skills to robbing evil groups for the benefit of the good causes he supported. He was later worshipped for it. If he manifests in the mortal world, he tries to kill every evil being he meets.
 
-**Clerics.** Must be Lawful. Votishal's clerics advance alternately as clerics and thieves. They are very zealous in robbing evil people, especially evil shrines. They stand in direct opposition to the Thieves' Guild and constantly try to bring its members over to their sect, by kidnapping them and brainwashing them in the temple crypts. Their high clerics are always 15th-level clerics and 12th-level thieves. No cleric of the sect can rise above 10th level without carrying off a large amount of riches from an evil temple.
+**Clerics.** Must be Lawful. Votishal's clerics advance alternately as clerics and thieves. They are very zealous in robbing evil people, especially evil shrines. They stand in direct opposition to the Thieves' Guild and constantly try to bring its members over to their sect, by kidnapping them and brainwashing them in the temple crypts. Their high clerics are always 14th-level clerics and 12th-level thieves. No cleric of the sect can rise above 10th level without carrying off a large amount of riches from an evil temple.
 
 ### The Spider God
 
@@ -4681,7 +5045,7 @@ The Spider God appears as a giant black spider, 18' at the shoulder, and delight
 
 ### The Eyeless Witch of the Marsh
 
-**The Eyeless Witch of the Marsh** (Sheelba of the Eyeless Face in the book) · *Wizard* · Neutral
+**The Eyeless Witch of the Marsh** (Sheelba of the Eyeless Face in *Deities & Demigods*) · *Wizard* · Neutral
 
 AC 2 \[17\], Magic-user 14 (150 hp), Att 1 × staff (1d10 +8), THAC0 14 \[+5\], MV 90' (30'), SV D8 W9 P8 B11 S8, ML 10, AL Neutral, XP —
 
@@ -4695,7 +5059,7 @@ She advises adventurers, and charges for it: usually the theft of some object, s
 
 **Powers.** She lives in a magical hut on animated stilts that can walk across even the roughest country at 240' per turn. Demons, who can see her true form, scream in horror at the sight of her and leave at once.
 
-**In Callowmere (suggested placement).** The book places her hut in a great salt marsh. Here it wanders the Mirefen on Callowmere's southern border, and her greed fits a merchant republic well.
+**In Callowmere.** *Deities & Demigods* places her hut in a great salt marsh. Here it wanders the Mirefen on Callowmere's southern border, and her greed fits a merchant republic well.
 
 ### Creatures
 
@@ -4795,7 +5159,17 @@ Each Lord of Death is described with its own pantheon, as listed above. The Judg
 
 **Hooks.** A Kesari widow wants to follow her husband to the Judge's gate, and needs guards for the road. Two Lords of Death claim one soul, and the Judge summons living witnesses to testify. A magistrate who swore falsely before the Judge's image begins to hear a bell no one else can.
 
-**Statistics.** *Deities & Demigods*, Indian mythos (the god of the dead), p80.
+**Statistics.** The Judge of the Dead (Yama in *Deities & Demigods*) · *Demigod* · Lawful
+
+AC −1 \[20\], HD 19 (229 hp), Att 2 × mace (2d6 +9) or 1 × noose (see below), THAC0 6 \[+13\], MV 150' (50'), fly or swim 150' (50') in his robes, SV D4 W4 P4 B4 S5, ML 12, AL Lawful, XP —
+
+**S** 21 **I** 24 **W** 18 **D** 18 **C** 18 **Ch** 18
+
+**Casts as:** cleric 10; fights as fighter 14; while he is dealing damage to an enemy he may also cast any magic-user spell as a 20th-level caster. **Spheres:** the dead, judgment, the record of deeds. **Symbol:** a noose, or a red mace. **Worshippers:** the Kesari, judges, mourners. **Spell immunity:** 25% (100% while he wears his red robes).
+
+**Powers.** He fights with a +3 mace, or with a +5 noose that strangles any creature he catches in it within 3 rounds, whatever its hit points. His red robes negate all damage from heat, cold and light, flash red 2 rounds before any attack so that he cannot be surprised, and let him fly and swim as fast as he walks. He rides a great black water buffalo (AC 3 \[16\], HD 16 (100 hp), Att 1 × gore (4d10), THAC0 8 \[+11\], MV 240' (80') over land, water or air, ML 12, AL Lawful), which can carry two gods in full armor and serves no one else.
+
+**Clerics.** Must be Lawful. Favored weapon: mace. Kesari magistrates who are also priests swear to judge as he judges, by deeds alone.
 
 **Kesaria's other gods.** Kesaria is a minor neighbor of the Charted World, and its gods are known by descriptive titles.
 
@@ -4853,7 +5227,15 @@ Two great dragons stand apart from the other gods, born of the prayers of dragon
 
 **Hooks.** A red dragon emerges from long sleep with a question: where are the Ysari? A Corallis dragon ship is attacked by five dragons of five colors. A dragon cult offers a fortune for any fragment of Ysari shipcraft, which it means to destroy.
 
-**Statistics.** *B/X Book of Monsters*, Appendix A: Legendary Creatures (Tiamat).
+**Statistics.** Tiamat · *Dragon power* · Chaotic
+
+AC 0 \[19\], HD 16 (128 hp), Att 5 × bite (white 2d8, black 3d6, green 2d10, blue 3d8, red 3d10) and 1 × tail sting (1d6 + poison), THAC0 8 \[+11\], MV 60' (20'), fly 180' (60'), SV D4 W5 P6 B5 S8, ML 12, AL Chaotic, XP —
+
+**Casts as:** each head casts two spells a day as a magic-user: white two 1st-level, black two 2nd, green two 3rd, blue two 4th, red two 5th. **Spheres:** evil dragons, hoards. **Symbol:** a five-headed dragon. **Worshippers:** evil dragons, kobolds, dragon cults. **Spell immunity:** 70%.
+
+**Powers.** Each head may breathe once per day as a dragon of its color, for damage equal to a fifth of her current hit points. Her tail sting forces a save vs. poison or death. Each head can be attacked separately (each has a fifth of her hit points); a head brought to 0 hit points falls silent until she rests a day.
+
+**Clerics.** Must be Chaotic. Favored weapon: spear. Her priests are mostly kobolds and dragon cultists; they wear the five colors, one more for each new rank.
 
 ### Bahamut
 
@@ -4873,7 +5255,15 @@ Two great dragons stand apart from the other gods, born of the prayers of dragon
 
 **Hooks.** An old man shares the adventurers' campfire and asks pointed questions about a dragon they slew. A gold dragon offers help against Tiamat's cult, for a price measured in deeds. Bahamut wants a report on Starwatch Isle's shipyards, and he will not say why.
 
-**Statistics.** *B/X Book of Monsters*, Appendix A: Legendary Creatures (Bahamut).
+**Statistics.** Bahamut · *Dragon power* · Lawful
+
+AC −3 \[22\], HD 21 (168 hp), Att 2 × claw (2d6), 1 × bite (6d8), THAC0 6 \[+13\], MV 90' (30'), fly 300' (100'), SV D4 W5 P6 B5 S8, ML 12, AL Lawful, XP —
+
+**Casts as:** magic-user, two spells a day of each level from 1st to 6th, from his own books. **Spheres:** good dragons, justice, oaths. **Symbol:** a platinum dragon's scale. **Worshippers:** good dragons, dragon-friends, oath-keepers. **Spell immunity:** 70%.
+
+**Powers.** Three times a day he may breathe one of three breaths: a cone of cold 70' long and 20' wide (damage equal to his current hit points; save vs. breath for half); a vapor that turns those caught in it gaseous for 12 rounds (save vs. breath to resist); or a roar 10' wide and 100' long that disintegrates anything that fails a save vs. death. He can take the shape of any human or animal at will.
+
+**Clerics.** Must be Lawful. Favored weapon: sword. Bahamut has no church, but a few knightly orders keep chaplains in his name.
 
 ## The Unmade (the Cthulhu Mythos)
 
@@ -4972,13 +5362,13 @@ AC 2 \[17\], HD 19 (250 hp), Att 2 × claw (4d10), THAC0 6 \[+13\], MV 240' (80'
 
 **Casts as:** cleric 13 and illusionist 12; fights as fighter 15. **Spheres:** the north wind, snow, cold, the hunt. **Symbol:** two burning eyes in a human-shaped cloud of snow. **Worshippers:** hunters and tribes of the frozen north. **Spell immunity:** 30%.
 
-Ithaqua is a huge shape of fog and blowing snow in the form of a man, with two blazing red eyes. Seen passing overhead at night, it looks like two bright stars close together. It is a lesser power of the Unmade that never slept, and it may have been the first of them to learn the gods' secret: in the frozen wastes beyond the Fjordlands, it found people afraid enough to worship it. It serves Hastur on missions of great importance.
+Ithaqua is a huge shape of fog and blowing snow in the form of a man, with two blazing red eyes. Seen passing overhead at night, it looks like two bright stars close together. It is a lesser power, the one Unmade that never slept, and it may have been the first of them to learn the gods' secret: in the frozen wastes beyond the Fjordlands, it found people afraid enough to worship it. It serves Hastur on missions of great importance.
 
 **Powers.** Ithaqua controls the weather at three times the normal range and effect. Its worshippers buy its favor with human sacrifices, which it carries off into the sky; years later the frozen bodies are found buried in snowdrifts far away. It hunts down and carries off anyone who sees it, annoys it, or meddles with its worshippers or with the stone altars it keeps in the northern forests. Sometimes its victims come back to earth alive, but they never live long, dying of strange and unnatural causes.
 
 **Clerics.** Ithaqua's shamans must be Chaotic. They are immune to natural cold and may cast *control weather* once per season. Northmen of Vesthavn and Skaldmark who hunt too far north tell stories of their altars, and the wiser ones turn back. The frost giants worship Ithaqua as **Thrym** (see *Thrym*).
 
-**In the Charted World.** The one Unmade that never slept, and Ys-Morath's lesser patron. When Aelrhyn's working failed in 3000 BC, Ithaqua kept its bargain of eternity by freezing the empire under the northern ice, and the edge of its winter gripped the world in an ice age. It collected the southern elves who owed it the same way. It still holds the sleeping Ysari in its frozen library: Cthuga claims their souls, but Ys-Morath never technically ended, so they are Ithaqua's. The Northmen's Fimbulwinter is a memory of its winter. In the frozen wastes beyond the Fjordlands it found people afraid enough to worship it, and it may have been the first of the Unmade to learn the gods' secret. It serves Hastur on missions of great importance.
+**In the Charted World.** The one Unmade that never slept, and Ys-Morath's lesser patron. When Aelrhyn's working failed in 3000 BC, Ithaqua kept its bargain of eternity by freezing the empire under the northern ice, and the edge of its winter gripped the world in an ice age. It collected the southern elves who owed it in the same way, freezing their homeland. It still holds the sleeping Ysari in its frozen library: Cthuga claims their souls, but Ys-Morath never technically ended, so they are Ithaqua's. The Northmen's Fimbulwinter is a memory of its winter. In the frozen wastes beyond the Fjordlands it found people afraid enough to worship it, and it may have been the first of the Unmade to learn the gods' secret. It serves Hastur on missions of great importance.
 
 **Cults.** Hunters and tribes of the far north, who buy its favor with sacrifices it carries off into the sky; and small, secret circles in old, wealthy houses that dread change and would freeze a beloved one rather than lose them.
 
@@ -5022,7 +5412,7 @@ Shub-Niggurath is a pool of gray, seething matter a hundred feet across, deep in
 
 **Clerics.** Shub-Niggurath's priests must be Chaotic. They may cast *charm monster* once per day on a creature born of the pool.
 
-**In the Charted World.** The Ysari bred the first beastmen from its dreams (4500 BC), and it never meant them to serve Ys-Morath. In the Binding the gods chained it in caverns beneath what became the Shattered Reach, under an Elder Sign. In 1700 BC the Veyrecourt elves dug up the Sign as treasure; its spawn poured up, dissolved the land into a maze of canyons, buried Gorvak's horde, scorched the steppes into the Glass Steppe and drove the elves underground. The spawn sank back into the deep, but the Shattered Reach has bred monsters ever since. Its curse of lycanthropy spread along the coasts with traders around 400 AC, prompting the Harrowing of Greyholm (443–445 AC), and resurfaced in Saltmere in 980 AC. In 1000 AC it whispers in King Durgash's dreams; he does not know who is helping him.
+**In the Charted World.** The Ysari bred the first beastmen from its dreams (4500 BC), and it never meant them to serve Ys-Morath. In the Binding the gods chained it in caverns beneath what became the Shattered Reach, under an Elder Sign. In 1700 BC the elves of Veyrecourt dug up the Sign as treasure; its spawn poured up, dissolved the land into a maze of canyons, buried Gorvak's horde, scorched the steppes into the Glass Steppe and drove the elves underground. The spawn sank back into the deep, but the Shattered Reach has bred monsters ever since. Its curse of lycanthropy spread along the coasts with traders around 400 AC, prompting the Harrowing of Greyholm (443–445 AC), and resurfaced in Saltmere in 980 AC. In 1000 AC it whispers in King Durgash's dreams; he does not know who is helping him.
 
 **Cults.** Lycanthrope packs, witches of the deep woods, and humanoid shamans in the canyon depths who have reached too deep.
 
@@ -5321,6 +5711,7 @@ Every god, demigod, and titan in this book, by region. Tiers are G (greater god)
 | Dunatis | L | Neutral | Mountains, stone |
 | Goibhnie | L | Neutral | Smithing, weapons |
 | The Morrigan | L | Neutral | War, fate |
+| Cú Chulainn | D | Lawful | Courage, the defense of the People |
 
 ### Mistveil Isles
 
@@ -5424,14 +5815,22 @@ The Unmade are not gods and no land honors them, but they use the god tiers.
 | Nyarlathotep | L | Chaotic | Deceit, temptation, ruin |
 | Ithaqua | D | Chaotic | The north wind, snow, the hunt |
 
-### Powers without statistics in this book
+Surtur and Thrym, listed with the Norse gods, are the fire and frost giants' faces of Cthuga and Ithaqua.
 
-These powers are described in full but take their statistics from elsewhere. The Founders of Veyre are wizards, not gods, and are not listed.
+### Beyond the lands
 
-- **The Judge of the Dead** · Lawful · the dead of Kesaria, judgment. Statistics: *Deities & Demigods*, Indian mythos.
+| Power | Tier | Alignment | Spheres |
+| --- | --- | --- | --- |
+| The Judge of the Dead | D | Lawful | The dead of Kesaria, judgment |
+| Tiamat | Dragon | Chaotic | Evil dragons, hoards |
+| Bahamut | Dragon | Lawful | Good dragons, justice |
+| The Founders | Undead wizards | Neutral | Veyre, wizardly rule |
+
+### Powers without statistics of their own
+
+This power is described in full but takes its statistics from another entry.
+
 - **The Collector** · Neutral · the appointed hour of death. Statistics: as Death (Callowmere).
-- **Tiamat** · Chaotic · evil dragons, hoards. Statistics: *B/X Book of Monsters*, Appendix A.
-- **Bahamut** · Lawful · good dragons, justice. Statistics: *B/X Book of Monsters*, Appendix A.
 
 ### Not converted
 

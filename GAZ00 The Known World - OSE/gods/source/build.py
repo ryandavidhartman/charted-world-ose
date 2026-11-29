@@ -43,7 +43,7 @@ PARTS = [  # first chapter title starts with, number, title, subtitle, divider a
     ('The Celtic Gods', 'VIII', 'The Celtic Gods', 'The gods of the native people of Valdren', 'divider_celtic'),
     ('The Gods of the Clans of Tavoruk', 'IX', 'The Gods of the Clans of Tavoruk', 'Spirits, gods and heroes of the plateau', 'divider_tavoruk'),
     ('The Gods of the Mistveil Isles', 'X', 'The Gods of the Mistveil Isles', 'A world apart', 'divider_mistveil'),
-    ('The Lords of Law and Chaos', 'XI', 'The Lords of Law and Chaos', 'The powers of Veyrecourt', 'divider_veyrecourt'),
+    ('The Lords of Law and Chaos', 'XI', 'The Lords of Law and Chaos', 'The powers of Veyrecourt and Caelanthe', 'divider_veyrecourt'),
     ('The Gods of Callowmere', 'XII', 'The Gods of Callowmere', 'The gods of the city that sells everything', 'divider_callowmere'),
     ('The Lords of Death', 'XIII', 'Powers Beyond the Lands', 'The Lords of Death, the Dragon Powers and the Unmade', 'divider_beyond'),
 ]
@@ -266,6 +266,17 @@ for name, sid, tier, title, num in beings:
     gloss = f'{title[0].upper() + title[1:]}; ' if title else ''
     gloss += f'{tier.lower()}, {PART_NAME[num]}' if num else tier.lower()
     ENTRIES.append({'term': name, 'names': [] if name in NO_SEARCH else [name], 'gloss': gloss + '.', 'home': sid})
+# powers described in full but not in the stat-block format, and other names a referee looks up
+for term, names, gloss, home in [
+        ('The Judge of the Dead', ['Judge of the Dead'], "Kesaria's lord of the dead; demigod, The Lords of Death.", 'the-judge-of-the-dead'),
+        ('The Collector', ['Collector'], 'The Lords of Death\'s agent among the living, honored in Callowmere as Death.', 'the-collector'),
+        ('Tiamat', ['Tiamat'], 'Mother of evil dragons; The Dragon Powers.', 'tiamat'),
+        ('Bahamut', ['Bahamut'], 'King of the good dragons; The Dragon Powers.', 'bahamut'),
+        ('The Founders', ['Founders'], "Veyre's undead wizard-founders, honored in the Halls; The Lords of Law and Chaos.", 'the-founders'),
+        ('The Seven-Eyed Gossip', ['Seven-Eyed Gossip'], 'A wizard power near Veyre; The Lords of Law and Chaos.', 'the-seven-eyed-gossip'),
+        ('The Eyeless Witch of the Marsh', ['Eyeless Witch'], "A wizard power of the Mirefen; The Gods of Callowmere.", 'the-eyeless-witch-of-the-marsh'),
+        ('Inpu', [], 'See Anubis.', None)]:
+    ENTRIES.append({'term': term, 'names': names, 'gloss': gloss, 'home': home})
 PATTERNS = [(k, re.compile(r'(?<![\w-])' + re.escape(n).replace(r'\ ', r'\s+') + r'(?![\w-])'))
             for k, e in enumerate(ENTRIES) for n in e['names']]
 BLOCK = re.compile(r'<(p|li|td|th|h[1-4])\b([^>]*)>')
@@ -308,8 +319,14 @@ def index_html(found, homes):
         pages = set(found.get(k, set())) | ({home} if home else set())
         pg = []
         for a, b in page_ranges(pages):
-            t = f'{a}' if a == b else f'{a}–{b}'
-            pg.append(f'<b>{t}</b>' if home and a <= home <= b else t)
+            if home and a <= home <= b:   # bold only the entry's own page
+                if a < home:
+                    pg.append(f'{a}' if a == home - 1 else f'{a}–{home - 1}')
+                pg.append(f'<b>{home}</b>')
+                if home < b:
+                    pg.append(f'{b}' if b == home + 1 else f'{home + 1}–{b}')
+            else:
+                pg.append(f'{a}' if a == b else f'{a}–{b}')
         key = re.sub(r'^(The |the )', '', e['term'])
         groups.setdefault(unicodedata.normalize('NFKD', key)[0].upper(), []).append((ascii_slug(key), e, ', '.join(pg)))
     out = ''
