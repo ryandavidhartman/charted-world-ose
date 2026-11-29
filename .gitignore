@@ -26,3 +26,6 @@ __pycache__/
 # read them, but never tracked or pushed — see reference/README.md.
 /reference/
 *:Zone.Identifier
+
+# The character generator site is HTML source, not build output.
+!/player-website/index.html
