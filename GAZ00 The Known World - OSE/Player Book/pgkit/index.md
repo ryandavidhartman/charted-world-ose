@@ -149,6 +149,6 @@ Trial of the Fire Mountain | Trial of the Fire Mountain | The yearly contest tha
 Tengri | Tengri | The Eternal Blue Sky, chief god of the Torghul (L). | Torghul: the Eternal Sky
 Zeus | Zeus | King of the Aurelian gods (N). | Aurelion and Valdren's Aurelians: the Aurelian gods
 Hound, the | | See Cú Chulainn.
-Elves | - | The elves of Sylvaine, Saltmere and the coasts, and their gods; see also Sylvaine. | The demihumans and humanoids
+Elves | - | The elves of Sylvaine, of Valdren (the Larrani and the Ithiel), of Veyrecourt and of Saltmere, and their gods; see also Sylvaine. | The demihumans and humanoids
 Dwarves | - | The dwarves of Deepcairn and its holds, and their gods; see also Deepcairn. | The demihumans and humanoids
 Halflings | | See Hollowfolk.

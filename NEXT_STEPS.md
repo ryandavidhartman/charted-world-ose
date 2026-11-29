@@ -1337,6 +1337,16 @@ the Hound, Elves, Dwarves, Halflings. Decided: **each land's gods section
 lists its favored weapons**, from the Gods book's Clerics lines, mapped to
 OSE weapons. Gods book: the Mysteries of Hades' black key.
 
+**Player's Guide, round 2 (2026-11-29; interrupted by a usage limit and
+resumed).** No leaks; the alignment rule and every favored weapon verified
+against the Gods book. Fixed: the shaman appendix's old "must not oppose"
+alignment line (now points to the rule); round 1's "trades and trades";
+Cassian's madness in the timeline as hearsay; player-facing faith rules
+brought over from the Gods book (Thor's hammers, the Hound's vow, Athena's
+zeal, the lampkeepers' forbids and turning); the Aurelian other-faiths rule
+defined (sharing rites, spells or counsel; traveling together is allowed);
+OSE weapon names; Kū and the Feyrith added.
+
 ## Reference
 
 **Which source to trust, when two disagree:**
