@@ -19,7 +19,7 @@ export interface SheetData {
   saves: { name: string; value: number }[]; magicSave: string;
   xp: string; xpToSecond: string; xpBonus: string; maxLevel: number;
   abilitiesText: string[]; armour: string; weapons: { name: string; damage: string; qualities: string }[];
-  gear: string[]; gold: string; spellBook: string[]; prepared: string[]; spellNote: string; spellDetails: Spell[]; languages: string[]; literacy: string;
+  gear: string[]; gold: string; spellBook: string[]; prepared: string[]; spellNote: string; spellDetails: Spell[]; caster: boolean; spellsPerDay: string; spellList: string; languages: string[]; literacy: string;
   forClerics: string[];
   background: { label: string; value: string }[]; oath: string; notes: string;
   complete: string[];   // missing pieces, if any
@@ -101,9 +101,14 @@ export function buildSheet(c: Character): SheetData {
     abilitiesText: cls?.abilities ?? [], armour: cls?.armour ?? '',
     weapons, gear,
     gold: c.gold !== undefined ? `${c.gold - spent(c)} gp (of ${c.gold})` : '—',
+    caster: !!cls?.spellList,
+    spellsPerDay: !cls?.spellList ? '' : cls.spellsAtFirst
+      ? `${cls.spellsAtFirst} first-level spell${cls.spellsAtFirst > 1 ? 's' : ''} a day, ${cls.spellList === 'magic-user' ? 'memorised each morning from your spell book' : 'prayed for each morning'}`
+      : 'None at 1st level; from 2nd level, 1 first-level spell a day, prayed for each morning',
+    spellList: cls?.spellList === 'magic-user' ? 'Magic-user' : cls?.spellList === 'druid' ? 'Druid (with your homeland’s swaps from 2nd level)' : cls?.spellList === 'cleric' ? 'Cleric' : '',
     spellBook: c.spellBook, prepared: c.prepared,
     spellDetails: cls?.spellList ? SPELLS[cls.spellList].filter((sp) => c.spellBook.includes(sp.name) || c.prepared.includes(sp.name)) : [],
-    spellNote: cls?.spellList === 'cleric' ? 'Spells from 2nd level (cleric list).' : cls?.spellList && !c.prepared.length ? 'No spell chosen yet.' : '',
+    spellNote: cls?.spellsAtFirst && !c.prepared.length ? 'No spell chosen yet: choose one on the Spells step.' : '',
     languages: [...lang.known, ...c.extraLanguages.filter(Boolean)], literacy: lang.literacy,
     forClerics: forClerics.map(plain),
     background: bg, oath: b.oath ?? '', notes: c.notes,

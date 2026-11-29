@@ -112,12 +112,24 @@ function SheetStep({ c }: StepProps) {
               <dt>Weapons</dt><dd>{d.weapons.map((w) => `${w.name} ${w.damage}`).join(', ') || '—'}</dd>
               <dt>Equipment</dt><dd>{d.gear.join(', ') || '—'}</dd>
               <dt>Gold</dt><dd>{d.gold}</dd>
-              {d.spellBook.length > 0 && <><dt>Spell book</dt><dd>{d.spellBook.join(', ')}</dd></>}
-              {d.prepared.length > 0 && <><dt>{d.spellBook.length ? 'Memorised today' : 'Prayed for today'}</dt><dd>{d.prepared.join(', ')}</dd></>}
-              {d.spellNote && <><dt>Spells</dt><dd>{d.spellNote}</dd></>}
             </dl>
           </div>
         </div>
+        {d.caster && (
+          <>
+            <h4>Spells</h4>
+            <dl>
+              <dt>Spells per day</dt><dd>{d.spellsPerDay}</dd>
+              <dt>Spell list</dt><dd>{d.spellList}</dd>
+              {d.spellBook.length > 0 && <><dt>Spell book</dt><dd>{d.spellBook.join(', ')}</dd></>}
+              {d.prepared.length > 0 && <><dt>{d.spellBook.length ? 'Memorised today' : 'Prayed for today'}</dt><dd>{d.prepared.join(', ')}</dd></>}
+            </dl>
+            {d.spellNote && <p className="warn">{d.spellNote}</p>}
+            {d.spellDetails.map((sp) => (
+              <p key={sp.name} className="spell-line"><strong>{sp.name}</strong> <span className="note">({sp.duration}; range {sp.range})</span> {sp.summary}</p>
+            ))}
+          </>
+        )}
         <h4>Background</h4>
         <dl>{d.background.filter((b) => b.value).map((b) => <Fragment key={b.label}><dt>{b.label}</dt><dd>{b.value}</dd></Fragment>)}{d.oath && <><dt>Oath</dt><dd>“{d.oath}”</dd></>}</dl>
       </article>

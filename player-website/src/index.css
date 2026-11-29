@@ -143,3 +143,4 @@ footer { margin-top: 24px; color: var(--muted); font-size: 15px; display: flex; 
 .header-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
 button.new { background: var(--paper); color: var(--red); border: 1px solid var(--red); font-weight: bold; }
 button.new:hover { background: var(--red); color: var(--paper); }
+.spell-line { font-size: 15.5px; margin: 4px 0; }
