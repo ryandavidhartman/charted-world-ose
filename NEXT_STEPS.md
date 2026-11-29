@@ -1242,7 +1242,7 @@ Since 2026-10-27 the rework must also apply `planning/name-mapping.md`
 (Karameikos → March of Valdren, Specularum → Glasshaven, and so on), and add
 new names there for every place GAZ1 needs that GAZ00 never mentioned.
 
-## 13. Fresh-eyes review of the three GAZ00 books (begun 2026-11-28; before item 12)
+## 13. Fresh-eyes review of the three GAZ00 books (done 2026-11-29; begun 2026-11-28)
 
 The user asked for one more fresh-eyes pass on each finished book, one at a
 time: the DM's Book, then the Gods book, then the Player's Guide. Same loop
@@ -1346,6 +1346,16 @@ brought over from the Gods book (Thor's hammers, the Hound's vow, Athena's
 zeal, the lampkeepers' forbids and turning); the Aurelian other-faiths rule
 defined (sharing rites, spells or counsel; traveling together is allowed);
 OSE weapon names; Kū and the Feyrith added.
+
+**Player's Guide, round 3 (2026-11-29): clean.** No serious findings and no
+leaks. Fixed: cleric rules given their own *Rules:* label; the other-faiths
+rule defined the same way in both books (no rites, spells or counsel with
+priests of other faiths, druids and shamans included; traveling and
+fighting together allowed; the Gods book's shared meal now only the
+strictest priests' custom); Odin's healing sleep, "temple or grove", Kū's
+weapons, the Torghul bow for shamans. **The Player's Guide review is done,
+and with it item 13: all three GAZ00 books have had three fresh-eyes
+rounds.** The Gods book is now 268 pages.
 
 ## Reference
 

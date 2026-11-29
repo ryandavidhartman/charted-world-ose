@@ -107,7 +107,7 @@ Each entry tells you how your people see themselves, which classes are common am
 - **Common classes:** fighters (horse archers above all), shamans of the Sky and spirits (see [Appendix: The Shaman](#appendix-the-shaman)), thieves. Magic-users are rare and feared.
 - **Others assume** that you are a savage, a raider and a scout for the next invasion.
 - **Why adventure?** Your clan lost its herds. You are sent to see the world the Great Khan means to ride against. A spirit told you to go.
-- **From home:** a short composite bow (a shaman carries it as a keepsake), or a felt charm against evil spirits.
+- **From home:** a short composite bow (a shaman whose god does not favor the bow carries it as a keepsake), or a felt charm against evil spirits.
 
 **The Fjordlands.** You come from the fjords. Choose your realm: **Vesthavn**, whose king trades with all comers; **Austrheim**, Aurelion's ally, whose king still sends out the raiding ships; or **Sundvik**, whose jarls feud without end and unite only against outsiders. Your people honor courage, oaths, open hands and a good death. The skalds will remember you, or they will not.
 
@@ -314,15 +314,15 @@ The Tuath, the native people of Valdren whom the Aurelians call Tuathians, honor
 ### Aurelion and Valdren's Aurelians: the Aurelian gods
 
 - **Zeus** (N): the sky and rulership; king of the gods. **Hera** (N): marriage and intrigue.
-- **Athena** (L): wisdom and skilled war; patron of the legions. Her clerics spread her faith zealously and oppose Ares's wherever they meet. **Nike** (L): victory. **Demeter** (L): harvests.
+- **Athena** (L): wisdom and skilled war; patron of the legions. Her clerics spread her faith zealously and oppose Ares' wherever they meet. **Nike** (L): victory. **Demeter** (L): harvests.
 - **Hades** (L): the underworld and the dead; god of the Mysteries of Hades, whose initiates hunt the undead.
 - **Poseidon** (N): the sea; patron of the fleet. **Apollo** (N): the sun and prophecy. **Artemis** (N): the hunt; her clergy are all druids. **Aphrodite** (N): love. **Dionysus** (N): wine. **Hephaestus** (N): smiths. **Hermes** (N): merchants and thieves. **Pan** (N): wild places. **Tyche** (N): luck. **Hecate** (C): magic and the night. **Ares** (C): slaughter.
 
 **Favored weapons.** Zeus spear; Hera club; Athena spear; Nike sword; Demeter spear; Hades sword; Poseidon spear; Apollo bow; Artemis bow; Dionysus staff; Hephaestus war hammer; Hermes club or staff; Pan club; Tyche dagger; Hecate dagger; Ares spear.
 
-**For clerics.** *Asks:* serve your god's sphere; give the temple its due. *Forbids:* impiety toward your god's festivals. *Holy symbol:* your god's sign: Zeus's thunderbolt, Athena's owl, Poseidon's trident. *Enemies:* each god has its own; the Lawful gods oppose Chaos. Every Aurelian cleric, including those of the Mysteries of Hades, is bound to one temple, and can regain 5th-level spells only there; only clerics of Poseidon may ride; and a cleric who shares rites, spells or counsel with clerics of other faiths, except in battle, loses spells of 3rd level and higher for a month (traveling together is allowed).
+**For clerics.** *Asks:* serve your god's sphere; give the temple its due. *Forbids:* impiety toward your god's festivals. *Holy symbol:* your god's sign: Zeus's thunderbolt, Athena's owl, Poseidon's trident. *Enemies:* each god has its own; the Lawful gods oppose Chaos. *Rules:* Every Aurelian cleric, including those of the Mysteries of Hades, is bound to one temple or grove and can regain 5th-level spells only there. Only clerics of Poseidon may ride. A cleric who shares rites, spells or counsel with priests of other faiths (druids and shamans included), except in battle, loses spells of 3rd level and higher for a lunar month; traveling and fighting together are allowed.
 
-**For clerics of the Mysteries of Hades.** *Asks:* hunt the undead and give the dead their rest. *Forbids:* raising the dead against Hades' will. *Holy symbol:* a black key. *Enemies:* the undead, and those who make them.
+**For clerics of the Mysteries of Hades** (in addition to the Aurelian rules above)**.** *Asks:* hunt the undead and give the dead their rest. *Forbids:* raising the dead against Hades' will. *Holy symbol:* a black key. *Enemies:* the undead, and those who make them.
 
 ### Caelanthe: the Lords of Law and the elemental lords
 
@@ -332,7 +332,7 @@ The Tuath, the native people of Valdren whom the Aurelians call Tuathians, honor
 
 **Favored weapons.** Donblas mace; Misha staff; Kakatal mace.
 
-**For clerics.** *Asks:* uphold law and order; serve the Empire. *Forbids:* lawlessness; the heresy of Kakatal's fire-cults. *Holy symbol:* an amber arrow pointing upward, or the sign of your element. *Enemies:* Chaos in every form. Grome and Straasha take no clerics; their rites are led by wizards.
+**For clerics.** *Asks:* uphold law and order; serve the Empire. *Forbids:* lawlessness; the heresy of Kakatal's fire-cults. *Holy symbol:* an amber arrow pointing upward, or the sign of your element. *Enemies:* Chaos in every form. *Rules:* Grome and Straasha take no clerics; their rites are led by wizards.
 
 ### Veyrecourt
 
@@ -383,15 +383,15 @@ Shamans speak for the people to the sky and the spirits.
 - **Idun** (N): youth. **Sif** (N): skill at arms. **Aegir** (N): the sea and storms. **Uller** (N): hunting and winter. **Vidar**, **Magni** and **Modi** (N): strength and courage. **The Norns** (N): fate.
 - **Hel** (C): the dead who do not fall in battle. **Loki** (C): mischief and strife.
 
-**Favored weapons.** Odin spear; Thor war hammer (and only a hammer); Frigga staff; Tyr sword; Forseti sword; Heimdall sword; Balder sword; Bragi sword; Frey sword; Freya sword; Idun staff; Sif sword; Aegir club; Uller bow; Vidar club; Magni war hammer; Modi sword; Loki dagger.
+**Favored weapons.** Odin spear; Thor war hammer; Frigga staff; Tyr sword; Forseti sword; Heimdall sword; Balder sword; Bragi sword; Frey sword; Freya sword; Idun staff; Sif sword; Aegir club; Uller bow; Vidar club; Magni war hammer; Modi sword; Loki dagger.
 
-**For clerics.** *Asks:* courage, oaths and open hands. *Forbids:* cowardice; oath-breaking. *Holy symbol:* Thor's hammer, Odin's eye. *Enemies:* the giants, and Loki's brood. The Norse gods grant no *cure* spells, except to clerics of Odin and Idun, and clerics of Thor fight only with hammers.
+**For clerics.** *Asks:* courage, oaths and open hands. *Forbids:* cowardice; oath-breaking. *Holy symbol:* Thor's hammer, Odin's eye. *Enemies:* the giants, and Loki's brood. *Rules:* The Norse gods grant no *cure* spells, except to clerics of Odin (whose healing leaves its patient asleep for 1d10 days) and Idun, and clerics of Thor fight only with hammers.
 
 ### Corallis: the akua of the isles
 
 The Wailani honor the akua through priests called kahuna: **Pele** (N) of the volcano, **Kanaloa** (N) of the ocean, **Kāne** (L) of the sky and fresh water, **Lono** (L) of the rain and peace, **Kū** (N) of war, **Hina** (L) of the moon and tides, and **Māui** (N), the trickster hero, who has no kahuna. **Milu** (C) rules the island dead. Corallis's settlers keep the gods their ancestors brought.
 
-**Favored weapons.** Pele none (spells only); Kū any weapon; Kanaloa spear; Kāne staff; Lono staff; Hina club; Milu club.
+**Favored weapons.** Pele none (spells only); Kū club (his war kahuna, any weapon); Kanaloa spear; Kāne staff; Lono staff; Hina club; Milu club.
 
 **For clerics.** *Asks:* keep the kapu, the sacred laws; respect the volcano and the sea. *Forbids:* breaking kapu. *Holy symbol:* a carved wooden figure of your akua. *Enemies:* Milu's restless dead.
 
@@ -427,11 +427,11 @@ The Wailani honor the akua through priests called kahuna: **Pele** (N) of the vo
 
 **Favored weapons.** Corellon Larethian sword; Rillifane Rallathil bow; Deep Sashelas spear; Aelvorn staff; Moradin war hammer; Clanggedin battle axe; Dumathoin war hammer; Abbathor dagger; Yondalla short sword; Garl Glittergold battle axe; Gruumsh spear; Maglubiyet battle axe; Kurtulmak spear.
 
-**For clerics of the elven gods.** *Asks:* protect the forests and your kin. *Forbids:* harming the Tree of Life. *Holy symbol:* a silver leaf, or a crescent moon. *Enemies:* orcs; Lolth, the Spider Queen. Under the Advanced rules, elven clerics rise no higher than 7th level.
+**For clerics of the elven gods.** *Asks:* protect the forests and your kin. *Forbids:* harming the Tree of Life. *Holy symbol:* a silver leaf, or a crescent moon. *Enemies:* orcs; Lolth, the Spider Queen. *Rules:* Under the Advanced rules, elven clerics rise no higher than 7th level (the shadow elves' shamans excepted).
 
-**For clerics of the dwarven gods.** *Asks:* craft, clan and honest work. *Forbids:* shoddy work; betraying the clan. *Holy symbol:* a hammer and anvil. *Enemies:* orcs and goblins; Abbathor's greedy followers. Under the Advanced rules, dwarven clerics rise no higher than 6th or 7th level, as their god allows.
+**For clerics of the dwarven gods.** *Asks:* craft, clan and honest work. *Forbids:* shoddy work; betraying the clan. *Holy symbol:* a hammer and anvil. *Enemies:* orcs and goblins; Abbathor's greedy followers. *Rules:* Under the Advanced rules, dwarven clerics rise no higher than 6th or 7th level, as their god allows.
 
-**For clerics of Yondalla.** *Asks:* protect the Hollowfolk and their homes; share the harvest. *Forbids:* leaving a hungry guest unfed. *Holy symbol:* a cornucopia, or a shield. *Enemies:* those who would conquer the Hollows again. Under the Advanced rules, halfling clerics rise no higher than 5th level.
+**For clerics of Yondalla.** *Asks:* protect the Hollowfolk and their homes; share the harvest. *Forbids:* leaving a hungry guest unfed. *Holy symbol:* a cornucopia, or a shield. *Enemies:* those who would conquer the Hollows again. *Rules:* Under the Advanced rules, halfling clerics rise no higher than 5th level.
 
 ### The south
 
@@ -909,7 +909,7 @@ The Torghul call their shamans **böö** if men and **udgan** if women. They ser
 
 ### The clan shaman
 
-The shamans of the Clans of Tavoruk serve the clan gods, Tavoruk himself or the Law-Giver behind him (see [The Tavoruk clans: the gods of the clans](#the-tavoruk-clans-the-gods-of-the-clans)). Hastsezini and Tobadzistsini have shamans too, but they are Chaotic (Tobadzistsini's may also be Neutral) and feared: play one only with your DM's permission. Shakak has none; no one prays to him.
+The shamans of the Clans of Tavoruk serve the clan gods, Tavoruk himself or the Law-Giver behind him (see [The Tavoruk clans: the gods of the clans](#the-tavoruk-clans-the-gods-of-the-clans)). Hastsezini and Tobadzistsini have shamans too, but those shamans are Chaotic (Tobadzistsini's may also be Neutral) and feared: play one only with your DM's permission. Shakak has none; no one prays to him.
 
 - **Drum:** painted with your clan's animal.
 - **Relics.** At 1st level a vision shows you the relics you must carry, such as feathers, a claw or a painted shell. One always shows your god's sign.

@@ -2599,7 +2599,7 @@ The titans, heroes such as Heracles and Odysseus, and creatures such as Cerberus
 
 **Riding.** Only clerics of Poseidon may ride horses. Clerics of the other gods must walk or ride in wagons or chariots.
 
-**Other faiths.** A cleric of the Greek gods may have no dealings with clerics of other faiths, except in battle. A cleric who does loses all spells of 3rd level and higher for a lunar month. In Valdren this is a constant source of friction, since Aurelian priests cannot so much as share a meal with the druids of the old ways.
+**Other faiths.** A cleric of the Greek gods may have no dealings with priests of other faiths (druids and shamans included), except in battle: they may not share rites, spells or counsel with them, though traveling and fighting together are allowed. A cleric who does loses all spells of 3rd level and higher for a lunar month. In Valdren this is a constant source of friction, and the strictest Aurelian priests will not so much as share a meal with the druids of the old ways.
 
 ### The Aegis
 
