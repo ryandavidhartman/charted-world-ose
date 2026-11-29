@@ -673,7 +673,7 @@ belongs on the Ysari spread.
    names. Art `dm84_opener_auction` and
    `dm85_spot_star_stone` rendered and placed 2026-11-08; it fits two
    pages.
-   V.1 is committed (049ab53).
+   V.1 is committed (c4b7a2e).
    V.2 *The Night Spider's Master* (2026-11-10) is drafted: Hesper sees
    it only by laying Khaemthot's letters out in order. Evidence: the
    Frostmoon 999 letter on Set's restored night rites; Ankhesi, an exiled
@@ -687,7 +687,7 @@ belongs on the Ysari spread.
    at 10% to keep the spider shadow and the god's statue) and
    `dm87_spot_snake_quay` rendered and placed 2026-11-10; it fits two
    pages.
-   Committed (a7f45c7).
+   Committed (6ea7207).
    V.3 *How Long the Binding Holds* (2026-11-10) is drafted: Hesper
    measures the Binding as a merchant would. The Brinehold underwriters'
    loss book (keeper Oswin Marrable) shows *cause unknown* losses south
@@ -701,7 +701,7 @@ belongs on the Ysari spread.
    New name: Oswin Marrable. Art `dm88_opener_loss_book` (cropped at
    15% to keep both faces and the lights on the water) and
    `dm89_spot_tally_wall` rendered and placed 2026-11-10; it fits two
-   pages. Committed (9e3bd70).
+   pages. Committed (e7e1430).
    V.4 *The God with No Name* (2026-11-10) is drafted: Hesper breaks
    her preface's promise. What Maldredists know of their god; her climb
    of Cinderholm's mountain in 999 to the summit shrine, whose Nekharan
@@ -716,7 +716,7 @@ belongs on the Ysari spread.
    new names. Art `dm90_opener_summit_shrine` (cropped
    at 0%, the top edge, to keep the chiseled panel) and `dm91_spot_key`
    rendered and placed 2026-11-10; it fits two pages. Committed
-   (0ed534b).
+   (e7bda6e).
    V.5 *The Letter That Never Came* (2026-11-10) is drafted and closes
    the narrated book. Epigraph echoes the preface letter ("Write it
    down, then"). Khaemthot's last letter (Bloommoon 1000): he found the
@@ -736,7 +736,7 @@ belongs on the Ysari spread.
    Decided (2026-11-10): at final layout, add a nearly blank cream page
    after V.5, before Part VI, with one empty ruled line: the ledger's
    last page, left blank for the name.
-   V.5 committed (5cc7201); Part V is finished.
+   V.5 committed (40d7a33); Part V is finished.
    **Part VI, for the referee (2026-11-10):** drafted in
    `dmkit/part6.md` (`python3 build_prototype.py part6.md`), no narrator.
    Decided: the register is entries by region (at-a-glance order), each
@@ -759,7 +759,7 @@ belongs on the Ysari spread.
    Art `dm95_spot_padlocked_ledger` and `dm96_opener_tavern` rendered
    and placed 2026-11-10, then `dm94_opener_strongbox` (cropped at 25%
    to keep the moon in the window); Part VI is 8 pages with all its art.
-   Part VI committed (3912fa6).
+   Part VI committed (cb186eb).
    **Part VII (2026-11-10):** drafted in `dmkit/part7.md`, built from
    the old `dm.md` as planned (confirmed with the user: the gods-by-
    region table stays in the DM's Book, per the 2026-10-27 decision).
@@ -774,7 +774,7 @@ belongs on the Ysari spread.
    `dm98_spot_wayside_shrine` and `dm99_opener_campfire` rendered and
    placed 2026-11-12 (campfire opener shifted to 30% so every head and
    the fire both show); still 4 pages.
-   Part VII committed 2026-11-12 (79e7ec3).
+   Part VII committed 2026-11-12 (fe0cb6d).
    **Appendices drafted 2026-11-12** (`dmkit/appendices.md`, 15 pp with
    art): A, *The Timeline in Brief* (new; 2 pp, about 75 dated entries in
    a compact red-date format, `.brief` and `h3.tl` in `style.css`; it is
@@ -787,7 +787,7 @@ belongs on the Ysari spread.
    `dm102_opener_calendar`, `dm103_opener_shamans` rendered and placed
    2026-11-12 (crops shifted: frieze 20%, chroniclers 30%, shamans 0% to
    keep the crystal star). Next free art number is dm104.
-   Appendices committed 2026-11-12 (015dc62).
+   Appendices committed 2026-11-12 (2e732f0).
    **The ledger's last page** (2026-11-12): a `<!-- blank-page -->`
    marker in V.5 makes `build_prototype.py` add a page after the spread
    with no running heads or folio, only one faint ruled line
@@ -809,7 +809,7 @@ belongs on the Ysari spread.
    then each shows a dark page with its title. Next free art number is
    dm110. Four filler pages keep the rhythm: after *The Binding*
    (3 pp), *The Secrets Register*, *Rumors*, and *The Calendar* (1 p).
-   Final layout committed (fc322fb).
+   Final layout committed (477cc60).
    **Plates (2026-11-12):** decided, the four filler pages get full-page
    ink drawings. A `<!-- plate: file -->` marker in a spread puts one on
    the page after it (skipped, leaving the page plain, until `img/` has
@@ -835,7 +835,7 @@ belongs on the Ysari spread.
    index is 4 pages; the book is 149 pp. While indexing, fixed a slip in
    Part VI: Kestrel is Baron Rowan Kestrel's town, not "the duke's own
    capital" (that is Glasshaven).
-   **Item 8 is complete** (committed d981aed): every Part, the
+   **Item 8 is complete** (committed faa602d): every Part, the
    appendices, the art, the final layout and the index.
    **TSR leftovers renamed (2026-11-12/13).** An audit of every name in
    the three books against the text of the original Gazetteers found ~85
@@ -988,7 +988,7 @@ Aelvorn and Grokhar reuse spots 42–43. Next free number: 111.
 (Kurtulmak, plus his cameo in 94) redrawn as the old-school dog-headed
 kobold, not the dragon-like kind. 87–110 rendered, prepared and built
 (draft Part V pp. 58–80, plate gap after it unchanged); Moradin and
-Gruumsh now use 109–110 instead of spots 23–24. Committed (7a28ddf).
+Gruumsh now use 109–110 instead of spots 23–24. Committed (d40cfff).
 Part VI (Norse) prompts written (2026-11-21): 111_divider_norse
 (Yggdrasil from the gods' halls down through a fjord farmstead to the
 Norns' well and Hel's gate, distinct from the fjord-and-bridge opener),
@@ -996,7 +996,7 @@ Norns' well and Hel's gate, distinct from the fjord-and-bridge opener),
 his goat chariot over a Sundvik farmstead, replacing spot 13), 123–136
 square portraits for the lesser gods, the Norns, Surtur, Thrym and the
 three heroes. The creatures of the gods aren't statted and get no
-portraits (Fenris keeps spot 19). Committed (0cb97a3), with a redone
+portraits (Fenris keeps spot 19). Committed (406e6e2), with a redone
 99_portrait_grolantor. Part VII (Greek) prompts written (2026-11-21):
 137_divider_greek (the war of the gods against the titans, the titans
 half-formed as the Unmade; distinct from the Olympus opener), 138–147
@@ -1004,13 +1004,13 @@ landscape portraits for the ten greater gods (Athena's new one with a
 legion and its general, replacing spot 25; Hades keeps his entry here),
 148–169 square portraits for the lesser gods, Prometheus, the six other
 titans, Heracles and the seven heroes. Creatures (Cerberus keeps spot 26)
-get none. Next free number: 170. Committed (8f4c7fc) with the titans and
+get none. Next free number: 170. Committed (e5874d6) with the titans and
 giant-lords canon decision (see `planning/setting-decisions.md`,
 2026-11-21). **Parts VI and VII placed (2026-11-21):** 111–169 rendered,
 prepared and built (draft Part VI pp. 81–107, Part VII pp. 108–135; no
 new plate gaps); 159_portrait_crius followed the same evening. Thor and
 Athena now use 114 and 142 instead of spots 13 and 25. Committed
-(6b63b92). Part VIII (Celtic) prompts written (2026-11-21):
+(b16e778). Part VIII (Celtic) prompts written (2026-11-21):
 170_divider_celtic (Dagda's storm above, Arawn's underworld below, a Tuath
 village between with an Aurelian road and temple at its edge; distinct
 from the druid-grove opener), 171–177 landscape portraits for the seven
@@ -1022,7 +1022,7 @@ Scáthach keeps spot 41; the Wild Hunt keeps spot 18. Next free number:
 in the book and in prompt 176 (see `planning/setting-decisions.md`).
 **Part VIII placed (2026-11-21):** 170–184 rendered, prepared and built
 (draft Part VIII pp. 136–153, no new plate gap); Dagda now uses 171
-instead of spot 29. Committed (77e7c3a). Part IX (Tavoruk) prompts
+instead of spot 29. Committed (fa7107e). Part IX (Tavoruk) prompts
 written (2026-11-21): 185_divider_tavoruk (the season-turning fire rite,
 spirit-animals rising in the smoke, Shakak far off; distinct from the
 plateau-and-thunderbird opener), 186–188 landscape portraits for Raven
@@ -1033,7 +1033,7 @@ and gets none. Next free number: 199. **Part IX placed (2026-11-21):** 185–198
 rendered, prepared and built (draft Part IX pp. 154–165, no new plate
 gap); Raven now uses 186 instead of spot 27. The divider's shaman wears a
 feathered headdress despite the prompt; the user chose to keep it.
-Committed (b464e60). Part X (Mistveil Isles) prompts written
+Committed (705ff6e). Part X (Mistveil Isles) prompts written
 (2026-11-21): 199_divider_mistveil (four priests facing the four
 directions atop a pyramid as the sky opens onto the gods' parallel world;
 distinct from the pyramid-and-serpent opener), 200–206 landscape
@@ -1047,7 +1047,7 @@ kneepads, hitting the ball with their hips, and their blowguns lie at the
 court's edge. **Part X placed (2026-11-22):** 199–212 rendered, prepared
 and built (draft Part X pp. 166–182, no new plate gap); Quetzalcoatl and
 Mictlantecuhtli now use 200 and 203 instead of spots 16 and 31.
-Committed (7530ee1). Part XI (Veyrecourt) prompts written
+Committed (b56ceec). Part XI (Veyrecourt) prompts written
 (2026-11-22): 213_divider_veyrecourt (a sky split between the realm of
 Law and the realm of Chaos, a lone wizard-prince on a peak between them;
 distinct from the summoning-circle opener), 214–216 landscape portraits
@@ -1063,7 +1063,7 @@ section's intro), so the book has 204 statted beings, not 198. Part XI
 now ends on a blank page: a new plate gap, six in all (after I, V, X, XI,
 Lords of Death, Dragon Powers). The user kept Xiombarg's revealing
 portrait as rendered, and her text now says "a slim young woman".
-Committed (f59c805). Part XII (Callowmere) prompts written (2026-11-22):
+Committed (4d92e89). Part XII (Callowmere) prompts written (2026-11-22):
 229_divider_callowmere (Godsland's floating temple-islands over the
 night city, a thief on a rooftop looking up; distinct from the
 street-of-temples opener), 230–231 landscape portraits for Death and
@@ -1076,7 +1076,7 @@ small pale messenger at his elbow. **Part XII placed (2026-11-22):**
 229–242 rendered, prepared and built (draft Part XII pp. 201–215, no new
 plate gap). Still missing (9): Part XIII's divider, the Lords of Death
 and Dragon Powers openers, and portraits for Hastur, Ithaqua, Cthuga,
-Shub-Niggurath, Yog-Sothoth and Azathoth. Committed (a9016e1). Part XIII (Powers Beyond the Lands) prompts
+Shub-Niggurath, Yog-Sothoth and Azathoth. Committed (6498374). Part XIII (Powers Beyond the Lands) prompts
 written (2026-11-22): 243_divider_beyond (a traveler at the world's edge
 above the road to the twilight land, the two Dragon Powers circling, the
 bound Unmade beyond the stars), 244_opener_lords_of_death (the council of
@@ -1089,7 +1089,7 @@ rendered, prepared and built; `--draft` now reports no missing art.
 Checking the PDF page by page shows only four blank pages, after Parts I,
 V, X and XI (pdf pp. 19, 81, 183, 201): the build's "blank page after"
 flags for the Lords of Death and the Dragon Powers are false, since it
-ignores chapters that start inside a Part. Committed (f15d174). Plate
+ignores chapters that start inside a Part. Committed (f35ae90). Plate
 prompts written (2026-11-22), one per blank page, each drawn from the
 Part it closes: 252_plate_nightmarchers (after I), 253_plate_nonhuman_faiths
 (after V: stone giants, centaurs, lizard men, sea peoples),
