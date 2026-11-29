@@ -1371,8 +1371,9 @@ rounds.** The Gods book is now 268 pages.
   Book). The `.txt` drafts in `experimental/` are superseded by
   `name-mapping.md`.
 - **Everything else in `planning/`** (`project-overview.md`,
-  `timeline-faithful-pass.md`, `each-nation-in-half-a-page.pdf`,
-  `setting-decisions.md`, `experimental/`) is background, not canon to
+  `timeline-faithful-pass.md`, `setting-decisions.md`, `experimental/`;
+  also `reference/each-nation-in-half-a-page.pdf`, a TSR page kept out of
+  git) is background, not canon to
   override either of the above. `setting-decisions.md` carries its own
   banner saying so, but is kept for its DM secrets and flavor detail — see
   its own entry below. The still-older docs it names in turn (World

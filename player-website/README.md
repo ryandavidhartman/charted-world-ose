@@ -1,6 +1,6 @@
 # Charted World character generator
 
-A React + TypeScript + Vite site that walks a player through making a 1st-level
+A React + TypeScript + Vite site that walks a player through making an
 Old-School Essentials character for the Charted World, following the
 *Player's Guide* (GAZ00) step by step, and exports a two-page PDF character
 sheet in the books' house style.
@@ -13,12 +13,30 @@ npm run smoke      # render every step for every homeland/class, then write samp
 npm run extract    # re-read the Player's Guide after it changes (see below)
 ```
 
+## Where it's published
+
+Every push to `main` that touches `player-website/` builds the site and
+publishes it to GitHub Pages (`.github/workflows/pages.yml`), at
+<https://ryandavidhartman.github.io/known-world-ose/>. The build sets
+`PAGES_BASE` to the repository's path; locally the base is `/`. The official
+OSE sheet isn't in the repository, so the published site offers only the
+Charted World sheet.
+
 ## What it covers
 
-- **Rules:** OSE Classic Fantasy (cleric, fighter, magic-user, thief, and the
-  dwarf, elf and halfling as classes), plus the *Player's Guide*'s Shaman (Torghul
-  and the Clans of Tavoruk) and the lampkeeper (Qasirah). Advanced Fantasy is not
-  supported yet.
+- **Rules:** a per-character choice on the class step.
+  - **Classic** (the *Player's Guide*'s default): cleric, fighter, magic-user,
+    thief, and the dwarf, elf and halfling as classes.
+  - **Advanced Fantasy:** race and class chosen apart. All ten OSE races (human,
+    dwarf, elf, gnome, half-elf, halfling; drow, duergar, half-orc and
+    svirfneblin marked "DM's permission"), with their ability modifiers,
+    minimums, languages, abilities, CON resilience and weapon-size limits, and
+    each race's maximum level per class. All nine Advanced classes (acrobat,
+    assassin, barbarian, bard, druid, illusionist, knight, paladin, ranger),
+    with their skills by level, alignment limits and late spellcasting, and the
+    *Player's Guide*'s notes on where each fits in the Charted World.
+  - Either way, the *Player's Guide*'s Shaman (Torghul and the Clans of
+    Tavoruk) and the lampkeeper (Qasirah), and OSE's optional Advanced hit dice.
 - **The *Player's Guide*'s steps:** ability scores (3d6 in order; DM variants and
   manual entry), homeland, class (with ability adjustments and hit points), the
   cleric alignment rule and each god's favored weapon, languages, equipment,
@@ -28,7 +46,7 @@ npm run extract    # re-read the Player's Guide after it changes (see below)
   directly); saves, THAC0, hit dice, hit points (a roll per level to 9th, then
   the fixed bonus), spells per day, thief skills and turning all follow the OSE
   level tables, up to each class's maximum level.
-- **Spells at every level:** the full cleric, druid and magic-user lists, each
+- **Spells at every level:** the full cleric, druid, illusionist and magic-user lists, each
   spell with its duration, range and OSE page. Arcane casters keep a spell book
   per spell level (OSE's standard limits, or the optional advanced spell book)
   and choose what they memorise each day; shamans (with their homeland's swaps)
@@ -74,10 +92,13 @@ in EB Garamond, the books' font.
 - `src/data/ose.ts` holds the OSE class rules, ability modifiers, equipment and
   short summaries of the 1st-level spells, from the OSE Player's Book.
 - `src/data/ose-tables.generated.ts` holds the OSE level progression tables and
-  every cleric, druid and magic-user spell (duration, range, page). It was
-  extracted once from the OSE Player's Book PDF (in `../reference/`, not
-  tracked) and checked against the book: 34 cleric, 34 druid and 72 magic-user
-  spells, every page inside its class's chapter. `src/data/levels.ts` reads it.
+  every cleric, druid, illusionist and magic-user spell (duration, range,
+  page). It was extracted once from the OSE Player's Book PDF (in
+  `../reference/`, not tracked) and checked against the book: 34 cleric, 34
+  druid, 72 illusionist and 72 magic-user spells, every page inside its class's
+  chapter.
+- `src/data/races.ts` holds the Advanced races (OSE pp. 30–39) and the homelands
+  each comes from in the Charted World. `src/data/levels.ts` reads it.
 - `src/data/setting.ts` ties them together: which faiths each homeland honors,
   which gods take clerics, the cleric alignment rule (the same exceptions as the
   *Player's Guide*), which classes each homeland produces, and favored weapons
