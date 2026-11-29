@@ -164,7 +164,7 @@ The turning points of the Charted World's history, from the dawn of the sentient
 
 <span class="d">831 AC</span> Al-Sahir founds the Emirates of Qasirah.
 
-<span class="d">850 AC</span> Saltmere dates its nationhood from this year.
+<span class="d">850 AC</span> Saltmere's council of guilds makes itself a government under a ruling guild master, and Saltmere dates its nationhood from this year.
 
 <span class="d">867 AC</span> Corallis begins choosing its rulers by the Trial of the Fire Mountain.
 

@@ -77,7 +77,7 @@ The Charted World uses OSE's own tools instead of the general skills system:
 - **Cults of the Unmade** use the cleric class and draw spells from the cracks in the Binding, not from a god.
 - **Veyrecourt outlaws clerics**, and with them druids and shamans; discovered divine casters are executed. Its wizard-princes bargain with the Lords of Law and Chaos instead. Some clerics still slip in, smuggled by the Hidden Hand: see the Torghul Khanate in [the secrets register](#torghul-khanate).
 - **Folk magic,** such as the Tuath's charms, works unreliably at the referee's discretion, through the favor of the spirits and gods.
-- **Alignment.** A cleric's alignment should match their god's OSE alignment, as *Gods of the Charted World* gives it, or at least not oppose it.
+- **Alignment.** A cleric must have an alignment their god accepts, as each god's **Clerics** line in *Gods of the Charted World* gives it. In short, a Lawful or Chaotic god takes only clerics of its own alignment, though Demeter, Tavoruk and Quetzalcoatl also take Neutral clerics, and Hel and Tobadzistsini take Neutral ones too. A Neutral god takes clerics of any alignment, except that Zeus, Apollo, Idun, Isis, Nephthys, Seker, Aglibol, Etügen, Hotoru, the Snake-Man, Corellon, Rillifane, Deep Sashelas, Misha and Kos take no Chaotic clerics; Bast and Coyote take no Lawful ones; and Ra, Geb, Dumathoin and Aelvorn take only Neutral clerics.
 
 ### Names and languages
 

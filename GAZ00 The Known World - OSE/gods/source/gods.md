@@ -2697,7 +2697,7 @@ Hades rules the realm of the dead that bears his name. In a good mood, speaking 
 
 **Powers.** Hades changes shape at will. If he is not in melee, his eyes can cast two *death spells* per round at a range of 120'. Touching his body with any non-metal object sets off an explosion of death rays in a 30' radius (save vs. death). He controls all things of earth and can reshape any amount of it in a word, turning a sword to dust or armor to gold (save allowed). He fights with a +4 sword. His chariot, drawn by nightmares, cannot be touched by mortals or gods while he rides it. He also owns a helm of invisibility, which he may use only against the enemies of Olympus.
 
-**Clerics.** Must be Lawful. Favored weapon: sword. *Deities & Demigods* makes Hades evil; this book keeps him Lawful, as the stern warden of the dead's order (see the conversion appendix).
+**Clerics.** Must be Lawful. Favored weapon: sword. *Deities & Demigods* makes Hades evil; this book keeps him Lawful, as the stern warden of the dead's order (see the conversion appendix). Initiates of the Mysteries of Hades in Valdren wear a black key, for the door of the dead that only Hades may open.
 
 **Nature.** The stern and just warden of the dead, who sees every soul to its proper place. He is cold, possessive and unbending: a soul that belongs to him will come to him, sooner or later. He hates disorder among the dead above all things, which makes him the undead's oldest enemy.
 

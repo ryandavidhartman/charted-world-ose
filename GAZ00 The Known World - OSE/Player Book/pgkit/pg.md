@@ -34,7 +34,7 @@ This chapter tells you about yourself: where you were born, what your class mean
 1. **Roll your ability scores:** 3d6 for each, in order, as the rules describe.
 2. **Choose your homeland** from the entries below, and find it on [The map](#the-map).
 3. **Choose your class.** [Classes in the Charted World](#classes-in-the-charted-world) tells you where each class trains and where it is welcome, and [How strangers are treated](#how-strangers-are-treated) tells you how each land treats spellcasters, clerics and demihumans. Then adjust your ability scores, roll your hit points, and note your saving throws and attack values, as the rules describe.
-4. **Choose your alignment and faith.** A cleric must serve a god whose alignment does not oppose their own (Lawful and Chaotic oppose each other; Neutral opposes neither) and keep any rule its faith sets: some gods take only druids, or only clerics of their own alignment, and the lampkeepers of Qasirah serve the Lamp, not a god. Anyone else may honor a god or none. Your homeland's chief faith is in the [Homeland lookup](#homeland-lookup); the gods, their alignments and what they ask of their clerics are in [The gods of the Charted World](#the-gods-of-the-charted-world).
+4. **Choose your alignment and faith.** A cleric must serve a god who accepts their alignment (usually the god's own; the full rule is in [The gods of the Charted World](#the-gods-of-the-charted-world)) and keep any rule its faith sets: some gods take only druids, and the lampkeepers of Qasirah serve the Lamp, not a god. Anyone else may honor a god or none. Your homeland's chief faith is in the [Homeland lookup](#homeland-lookup); the gods, their alignments and what they ask of their clerics are in [The gods of the Charted World](#the-gods-of-the-charted-world).
 5. **Note your languages:** Aurelian (the common tongue), your alignment language, your homeland's native tongue from the same lookup table, and any extra languages your Intelligence allows, as the rules describe. Demihumans speak the languages their class gives them.
 6. **Buy your equipment** with 3d6 × 10 gold pieces, and note your Armor Class.
 7. **Choose your name** from [Names of the Charted World](#names-of-the-charted-world).
@@ -55,7 +55,7 @@ Each entry tells you how your people see themselves, which classes are common am
 
 **Valdren: the Tuath.** You are of the old people of the land, the people of the Hound. For two thousand years and more your ancestors farmed these valleys, kept the sacred groves and sang *The Song of the Hound* by the fire. A century ago the Aurelians took Dún Mara and renamed it Glasshaven; thirty years ago Duke Aurek came with roads, taxes and Aurelian lords. Some of your kin have made their peace with the newcomers, some trade with them, and some wait for the day the Hound returns. You are clannish, superstitious, loyal and slow to forgive.
 
-- **Common classes:** fighters, thieves; druids of the Old Faith, if your DM uses them, or clerics of Diancecht or Arawn, the only Tuath gods who take clerics.
+- **Common classes:** fighters, thieves; druids of the Old Faith, if your DM uses them, or clerics of Diancecht, Arawn or the Hound, the only Tuath gods who take clerics.
 - **Others assume** that you are a backward peasant, a bandit, or a rebel waiting for an excuse.
 - **Why adventure?** To win back what the Aurelians took. To prove the old songs true. To earn enough to buy your family's land back from an Aurelian lord.
 - **From home:** a bronze torc or cloak-pin with your clan's knotwork.
@@ -107,9 +107,9 @@ Each entry tells you how your people see themselves, which classes are common am
 - **Common classes:** fighters (horse archers above all), shamans of the Sky and spirits (see [Appendix: The Shaman](#appendix-the-shaman)), thieves. Magic-users are rare and feared.
 - **Others assume** that you are a savage, a raider and a scout for the next invasion.
 - **Why adventure?** Your clan lost its herds. You are sent to see the world the Great Khan means to ride against. A spirit told you to go.
-- **From home:** a short composite bow, or a felt charm against evil spirits.
+- **From home:** a short composite bow (a shaman carries it as a keepsake), or a felt charm against evil spirits.
 
-**The Fjordlands.** You come from the fjords. Choose your realm: **Vesthavn**, whose king trades and keeps the peace with Aurelion; **Austrheim**, whose king still sends out the raiding ships; or **Sundvik**, whose jarls feud without end and unite only against outsiders. Your people honor courage, oaths, open hands and a good death. The skalds will remember you, or they will not.
+**The Fjordlands.** You come from the fjords. Choose your realm: **Vesthavn**, whose king trades and trades with all comers; **Austrheim**, Aurelion's ally, whose king still sends out the raiding ships; or **Sundvik**, whose jarls feud without end and unite only against outsiders. Your people honor courage, oaths, open hands and a good death. The skalds will remember you, or they will not.
 
 - **Common classes:** fighters (and barbarians, if your DM uses them), clerics of the Norse gods, thieves; dwarves of the mountains nearby.
 - **Others assume** that you are a raider, a drunkard and a danger to anyone with a monastery.
@@ -144,7 +144,7 @@ Each entry tells you how your people see themselves, which classes are common am
 - **Why adventure?** To find lost temples of your gods. To win back your family's honor from the Caelanthines. To learn what lies beyond the Isle of Daybreak.
 - **From home:** a small amulet of your god, and a scroll of your family's names.
 
-**Sylvaine: the elves.** You are an elf of the forest kingdom of the Tree of Life, of one of its great clans. Sylvaine's woods are guarded, its roads watched, and few outsiders ever see its heart. Your people live a long time and remember everything. You may be young for an elf, which means older than most humans you meet.
+**Sylvaine: the elves.** You are an elf of the forest kingdom of the Tree of Life, of one of its great clans, such as the Aerlinn, the Thornvale or the Feyrith. Sylvaine's woods are guarded, its roads watched, and few outsiders ever see its heart. Your people live a long time and remember everything. You may be young for an elf, which means older than most humans you meet.
 
 - **Common class:** elf. Under the Advanced rules, elves may also be other classes.
 - **Others assume** that you are aloof, ageless and secretly laughing at them.
@@ -153,7 +153,7 @@ Each entry tells you how your people see themselves, which classes are common am
 
 **Deepcairn: the dwarves.** You are a dwarf of Deepcairn, the mountain kingdom whose year is counted from the Battle of Stonegate Pass. You belong to one of the great clans: miners, smiths, builders, warriors. You are proud, stubborn and practical, and you never forget an insult or a debt.
 
-- **Common class:** dwarf. Under the Advanced rules, dwarves may also be other classes, though dwarven magic-users are almost unknown.
+- **Common class:** dwarf. Under the Advanced rules, dwarves may also be clerics, fighters, thieves or assassins.
 - **Others assume** that you are greedy, dour and impossible to argue with.
 - **Why adventure?** To find a lost dwarf-hold, or a lost dwarf. To make your fortune and found your own line. To repay a debt your clan owes.
 - **From home:** a well-made tool of your clan's trade: a hammer, a pick or a set of chisels.
@@ -213,7 +213,7 @@ Your homeland's native tongue and its chief faith. Names and oaths for each peop
 | Acrobat, assassin | Any great city; Aurelion's arena and Veyrecourt's court are full of both |
 | Barbarian | The Fjordlands, the Torghul steppe, the far north |
 | Bard | The Tuath (the bards of the Old Faith), the Northern skalds, Aurelion, Callowmere |
-| Druid | The Tuath groves of Valdren, the elves, the Tavoruk clans |
+| Druid | The Tuath groves of Valdren, the elves (the Tavoruk clans' priests use the Shaman) |
 | Illusionist | Caelanthe, Veyrecourt |
 | Knight | Aurelion, Valdren's Aurelian lords, Caelanthe, Callowmere |
 | Paladin | Aurelion (Athena), the Fjordlands (Tyr), Caelanthe (Donblas), Qasirah (Allat) |
@@ -294,7 +294,7 @@ A few sages go further. They argue that beneath all the myths there was a single
 
 ### The gods of each land
 
-Every people honors its own gods, and a cleric serves one faith. Alignments are given as Lawful (L), Neutral (N) or Chaotic (C); a cleric's alignment must not oppose their god's: Lawful and Chaotic oppose each other, and Neutral opposes neither. Some gods take only druids, or only clerics of their own alignment; the **For clerics** lines below say so where it matters. A cleric or druid may also fight with their god's favored weapon, whatever their class allows; ask your DM which it is. Your DM has the full story of every god in *Gods of the Charted World*, a book for the referee alone; what your character knows is what the summaries below give, and what your temple has taught you. Each land's regional Player's Guide tells more of its own gods.
+Every people honors its own gods, and a cleric serves one faith. Alignments are given as Lawful (L), Neutral (N) or Chaotic (C). A Lawful or Chaotic god takes only clerics of its own alignment, though Demeter, Tavoruk and Quetzalcoatl also take Neutral clerics, and Hel and Tobadzistsini take Neutral ones too. A Neutral god takes clerics of any alignment, except that Zeus, Apollo, Idun, Isis, Nephthys, Seker, Aglibol, Etügen, Hotoru, the Snake-Man, Corellon, Rillifane, Deep Sashelas, Misha and Kos take no Chaotic clerics; Bast and Coyote take no Lawful ones; and Ra, Geb, Dumathoin and Aelvorn take only Neutral clerics. Some gods take only druids, or no priests at all; the **For clerics** lines below say so where it matters. A cleric or druid may also fight with their god's favored weapon, even if their class does not otherwise allow it; the **Favored weapons** line under each land names them. Your DM has the full story of every god in *Gods of the Charted World*, a book for the referee alone; what your character knows is what the summaries below give, and what your temple has taught you. Each land's regional Player's Guide tells more of its own gods.
 
 The lands are listed in the same order as the homelands. Under each, **For clerics** tells you what that faith asks of its priests.
 
@@ -307,16 +307,20 @@ The Tuath, the native people of Valdren whom the Aurelians call Tuathians, honor
 - **Arawn** (C): the dead, the herds and hidden wealth; lord of the Tuath's dead.
 - **Cú Chulainn, the Hound** (L), the hero of *The Song of the Hound*, who the Tuath believe comes to their aid in their darkest hours; **Scáthach** (N), warrior-queen of Dún Scáith; and **the Master of the Hunt** (N), who leads the Wild Hunt through the forests.
 
-**For clerics.** *Asks:* keep your oaths; honor your kin and the land; leave the first of every harvest. *Forbids:* breaking hospitality; cutting a sacred tree. *Holy symbol:* a knotwork disc, or an oak leaf of bronze. *Enemies:* those who would uproot the Tuath; the Fomorians of legend. Most of the Old Faith's priests are druids: of its gods, only Diancecht (L), Arawn (C) and the Hound, Cú Chulainn (L), take clerics, who must share their god's alignment.
+**Favored weapons.** Dagda club; Lugh spear; Brigit staff; Goibhnie spear; Manannan mac Lir spear; the Morrigan spear; Silvanus club; Nuada sword; Oghma none (spells only); Dunatis sling; Arawn club; Cú Chulainn spear.
+
+**For clerics.** *Asks:* keep your oaths; honor your kin and the land; leave the first of every harvest. *Forbids:* breaking hospitality; cutting a sacred tree. *Holy symbol:* a knotwork disc, or an oak leaf of bronze. *Enemies:* those who would uproot the Tuath; the Fomorians of legend. Most of the Old Faith's priests are druids: of its gods, only Diancecht (L), Arawn (C) and Cú Chulainn, the Hound (L), take clerics, who must share their god's alignment.
 
 ### Aurelion and Valdren's Aurelians: the Aurelian gods
 
 - **Zeus** (N): the sky and rulership; king of the gods. **Hera** (N): marriage and intrigue.
 - **Athena** (L): wisdom and skilled war; patron of the legions. **Nike** (L): victory. **Demeter** (L): harvests.
 - **Hades** (L): the underworld and the dead; god of the Mysteries of Hades, whose initiates hunt the undead.
-- **Poseidon** (N): the sea; patron of the fleet. **Apollo** (N): the sun and prophecy. **Artemis** (N): the hunt. **Aphrodite** (N): love. **Dionysus** (N): wine. **Hephaestus** (N): smiths. **Hermes** (N): merchants and thieves. **Pan** (N): wild places. **Tyche** (N): luck. **Hecate** (C): magic and the night. **Ares** (C): slaughter.
+- **Poseidon** (N): the sea; patron of the fleet. **Apollo** (N): the sun and prophecy. **Artemis** (N): the hunt; her clergy are all druids. **Aphrodite** (N): love. **Dionysus** (N): wine. **Hephaestus** (N): smiths. **Hermes** (N): merchants and thieves. **Pan** (N): wild places. **Tyche** (N): luck. **Hecate** (C): magic and the night. **Ares** (C): slaughter.
 
-**For clerics.** *Asks:* serve your god's sphere; give the temple its due. *Forbids:* impiety toward your god's festivals. *Holy symbol:* your god's sign: Zeus's thunderbolt, Athena's owl, Poseidon's trident. *Enemies:* each god has its own; all oppose Chaos. Every cleric is bound to one temple, and can regain 5th-level spells only there; only clerics of Poseidon may ride.
+**Favored weapons.** Zeus spear; Hera club; Athena spear; Nike sword; Demeter spear; Hades sword; Poseidon spear; Apollo bow; Artemis bow; Dionysus staff; Hephaestus hammer; Hermes club or staff; Pan club; Tyche dagger; Hecate dagger; Ares spear.
+
+**For clerics.** *Asks:* serve your god's sphere; give the temple its due. *Forbids:* impiety toward your god's festivals. *Holy symbol:* your god's sign: Zeus's thunderbolt, Athena's owl, Poseidon's trident. *Enemies:* each god has its own; the Lawful gods oppose Chaos. Every Aurelian cleric, the Mysteries of Hades' included, is bound to one temple, and can regain 5th-level spells only there; only clerics of Poseidon may ride; and a cleric who deals with clerics of other faiths, except in battle, loses spells of 3rd level and higher for a month.
 
 **For clerics of the Mysteries of Hades.** *Asks:* hunt the undead and give the dead their rest. *Forbids:* raising the dead against Hades' will. *Holy symbol:* a black key. *Enemies:* the undead, and those who make them.
 
@@ -326,15 +330,21 @@ The Tuath, the native people of Valdren whom the Aurelians call Tuathians, honor
 - **Misha** (N): the winds and sorcery. **Grome** (N): the earth. **Straasha** (N): the waters. **Kakatal** (N): fire, whose worship Caelanthe counts as heresy.
 - **The beast lords** (N): Fileet, Lady of the Birds; Meerclar, Mistress of Catkind; Roofdrak, Master of All Dogs; and others.
 
-**For clerics.** *Asks:* uphold law and order; serve the Empire. *Forbids:* lawlessness; the heresy of Kakatal's fire-cults. *Holy symbol:* a balance, or the sign of your element (Grome and Straasha take no clerics; their rites are led by wizards). *Enemies:* Chaos in every form.
+**Favored weapons.** Donblas mace; Misha staff; Kakatal mace.
+
+**For clerics.** *Asks:* uphold law and order; serve the Empire. *Forbids:* lawlessness; the heresy of Kakatal's fire-cults. *Holy symbol:* an amber arrow pointing upward, or the sign of your element. *Enemies:* Chaos in every form. Grome and Straasha take no clerics; their rites are led by wizards.
 
 ### Veyrecourt
 
 Clerics, druids and shamans are outlawed and executed if found. The **Halls of the Founders** honor the wizards who founded the realm, said to sleep beneath Veyre, and grant no spells. Secret faiths of every kind survive behind closed shutters, and the city whispers that some wizard-princes bargain with dark powers such as **Arioch** and **Xiombarg**, the Lords of Chaos, or with the elemental lords, for power.
 
+**Favored weapons.** Arioch sword; Xiombarg battle axe.
+
 ### Callowmere
 
 **Callowmere** honors the strange old gods of its cities, such as **Death** (N), **Kos** (N) of doom and courage and the **Old Gods of the City** (C), but every faith keeps a temple there too, and merchants favor Hermes, Tyche and Manannan.
+
+**Favored weapons.** Death sword; Kos sword or axe.
 
 **For clerics.** Callowmere's temples train clerics of almost every faith in this chapter; serve whichever your family follows. The city's own gods have few priests, and they keep their rites to themselves.
 
@@ -343,10 +353,12 @@ Clerics, druids and shamans are outlawed and executed if found. The **Halls of t
 Honored in the ancient temples of the oasis cities.
 
 - **Bel** (L): the ordered heavens, the stars and fate; first of the gods. **Yarhibol** (L): the sun and the sacred springs. **Aglibol** (N): the moon and the calendar. **Baalshamin** (N): storms and rain. **Dushara** (L): mountains and kingship.
-- **Allat** (L): protection and sanctuary. **Al-ʻUzza** (N): the morning star and victory. **Arsu and Azizu** (L): the caravan twins. **Manat** (N): fate, time and death.
+- **Allat** (L): protection and sanctuary. **Al-ʻUzza** (N): the morning star and victory. **Arsu and Azizu** (L): the caravan twins, who have no priests. **Manat** (N): fate, time and death.
 - **The Path of the Lamp.** Since about 970 AC, followers of the vanished preacher Rashid the Lampbearer have taught that the gods are powers, not masters, and that the light of truth, the Lamp, lives in every person. The temples call it heresy, but the Path grows in every city.
 
-**For clerics.** *Asks:* pray at the hours; offer at the temples; share water. *Forbids:* refusing water to the thirsty; breaking sanctuary. *Holy symbol:* a star, a sun or a crescent of silver. *Enemies:* desert raiders, heretics, the Lamp (say the priests).
+**Favored weapons.** Bel mace; Yarhibol spear; Aglibol sword; Baalshamin spear; Dushara mace; Allat spear; Al-ʻUzza bow; Manat none (spells only).
+
+**For clerics.** *Asks:* pray at the hours; offer at the temples; share water. *Forbids:* refusing water to the thirsty; breaking sanctuary. *Holy symbol:* a star, a sun or a crescent of silver, or your god's own sign. *Enemies:* desert raiders, heretics, the Lamp (say the priests).
 
 **For clerics of the Path of the Lamp.** *Asks:* seek the truth in every person; help the poor and the traveler. *Forbids:* buying favor from gods or priests. *Holy symbol:* a small clay lamp. *Enemies:* the temples, which call you heretics. Lampkeepers draw their power from the Lamp, not from a god, and must be Lawful or Neutral.
 
@@ -357,9 +369,11 @@ Shamans speak for the people to the sky and the spirits.
 - **Tengri, the Eternal Blue Sky** (L): fate, justice and the right to rule. **Etügen, the Earth Mother** (N): the grass and herds. **Ülgen** (L): the upper world, goodness and healing.
 - **Umay** (L): mothers and children. **Kizagan** (N): war and horses. **Kün Ana** (L): the sun. **Ay Ata** (N): the moon. **Geser** (L), the hero sent to rid the world of demons.
 - **Erlik Khan, the Judge Below** (C): the dead and the debts of the soul.
-- **The tenggeri**: fifty-five kindly western sky spirits and forty-four cruel eastern ones; ancestor spirits, place spirits and household spirits (N).
+- **The tenggeri**: fifty-five kindly western sky spirits and forty-four cruel eastern ones, the Eastern Host; ancestor spirits, place spirits and household spirits (N).
 
 **For shamans.** *Asks:* keep the spirits content; honor the ancestors. *Forbids:* offending a spirit of hearth or place. *Holy symbol:* a drum hung with a felt or silver sky-disc. *Enemies:* Erlik Khan's cruel spirits.
+
+**Favored weapons.** Tengri bow; Etügen staff; Ülgen staff; Umay bow; Kizagan bow or lance; Erlik Khan sword.
 
 ### The Fjordlands: the Norse gods
 
@@ -369,17 +383,21 @@ Shamans speak for the people to the sky and the spirits.
 - **Idun** (N): youth. **Sif** (N): skill at arms. **Aegir** (N): the sea and storms. **Uller** (N): hunting and winter. **Vidar**, **Magni** and **Modi** (N): strength and courage. **The Norns** (N): fate.
 - **Hel** (C): the dead who do not fall in battle. **Loki** (C): mischief and strife.
 
-**For clerics.** *Asks:* courage, oaths and open hands. *Forbids:* cowardice; oath-breaking. *Holy symbol:* Thor's hammer, Odin's ravens. *Enemies:* the giants, and Loki's brood. The Norse gods grant no *cure* spells, except to clerics of Odin and Idun.
+**Favored weapons.** Odin spear; Frigga staff; Tyr sword; Forseti sword; Heimdall sword; Balder sword; Bragi sword; Frey sword; Freya sword; Idun staff; Sif sword; Aegir club; Uller bow; Vidar club; Magni hammer; Modi sword; Loki dagger.
+
+**For clerics.** *Asks:* courage, oaths and open hands. *Forbids:* cowardice; oath-breaking. *Holy symbol:* Thor's hammer, Odin's eye. *Enemies:* the giants, and Loki's brood. The Norse gods grant no *cure* spells, except to clerics of Odin and Idun.
 
 ### Corallis: the akua of the isles
 
-The Wailani honor the akua through priests called kahuna: **Pele** (N) of the volcano, **Kanaloa** (N) of the ocean, **Kāne** (L) of the sky and fresh water, **Lono** (L) of the rain and peace, **Kū** (N) of war, **Hina** (L) of the moon and tides, and **Māui** (N), the trickster hero. **Milu** (C) rules the island dead. Corallis's settlers keep the gods their ancestors brought.
+The Wailani honor the akua through priests called kahuna: **Pele** (N) of the volcano, **Kanaloa** (N) of the ocean, **Kāne** (L) of the sky and fresh water, **Lono** (L) of the rain and peace, **Kū** (N) of war, **Hina** (L) of the moon and tides, and **Māui** (N), the trickster hero, who has no kahuna. **Milu** (C) rules the island dead. Corallis's settlers keep the gods their ancestors brought.
+
+**Favored weapons.** Pele none (spells only); Kanaloa spear; Kāne staff; Lono staff; Hina club; Milu club.
 
 **For clerics.** *Asks:* keep the kapu, the sacred laws; respect the volcano and the sea. *Forbids:* breaking kapu. *Holy symbol:* a carved wooden figure of your akua. *Enemies:* Milu's restless dead.
 
 ### Saltmere: the guild faiths
 
-**Saltmere**'s official faith is the Aurelian gods, **Poseidon** and **Hermes** above all. Its water elves, wood elves and dwarves keep their own beliefs, **Merellis**, **Sylwenna** and **the Anvil Creed**, and on the poorer islands **Maldredism** (L) is spreading: it honors Maldred, the islands' founder, who its followers say will return.
+**Saltmere**'s official faith is the Aurelian gods, **Poseidon** and **Hermes** above all. Its water elves, wood elves and dwarves keep their own beliefs (**Merellis**, **Sylwenna** and **the Anvil Creed**), and on the poorer islands **Maldredism** (L) is spreading: it honors Maldred, the founder of the first colony, who its followers say will return.
 
 **For clerics of Maldredism.** *Asks:* work, charity and patience until Maldred returns. *Forbids:* idleness; cruelty to the poor. *Holy symbol:* a ship's wheel. *Enemies:* greed.
 
@@ -389,29 +407,37 @@ The Wailani honor the akua through priests called kahuna: **Pele** (N) of the vo
 
 **For shamans.** *Asks:* keep Tavoruk's laws; honor the animals and your clan. *Forbids:* wasteful killing; betraying the clan. *Holy symbol:* a drum painted with your clan's animal. *Enemies:* Shakak, Hastsezini and Tobadzistsini; the Jaguar Clan's dark worship.
 
+**Favored weapons.** Raven club; Snake-Man staff; Coyote dagger; Hastseltsi hand axe; Heng bow; Hotoru spear; Hastsezini hand axe; Tobadzistsini spear; Tavoruk spear; Quetzalcoatl club.
+
 ### Amaret: its ancient gods
 
 **Ra** (N), the sun and king of the gods; **Thoth** (N), knowledge, the kingdom's patron; **Ptah** (L), craft; **Osiris** (L), the dead; **Isis** (N), magic; **Horus** (L), rightful kings; **Anubis** (L), guardian of the dead; **Bast** (N), cats and the home; **Bes** (N), luck; **Set** (C), evil and the night, whose worship Amaret forbids; and many more. Amareti priests say their gods came from an ancient homeland across the sea whose people forgot them.
+
+**Favored weapons.** Ra mace; Thoth staff; Ptah hammer; Osiris mace; Isis staff; Horus spear; Anubis staff; Bast dagger; Bes sword; Set spear.
 
 **For clerics.** *Asks:* keep the old rites; honor the dead and their tombs. *Forbids:* robbing tombs; worshipping Set. *Holy symbol:* the ankh, or your god's sign. *Enemies:* Set and his followers; tomb robbers.
 
 ### The demihumans and humanoids
 
-- Elves: **Corellon Larethian** (N), creator of the elves; **Rillifane Rallathil** (N), the forest and the Tree of Life; **Deep Sashelas** (N), the sea. The shadow elves honor **Aelvorn, the Light Below** (N), their own god.
+- Elves: **Corellon Larethian** (N), creator of the elves; **Rillifane Rallathil** (N), the forest and the Tree of Life; **Deep Sashelas** (N), the sea. Beside them the elves honor **Thalorien**, who led them north and planted the first Tree of Life with Rillifane's blessing; they believe he became a god, but he takes no clerics. The shadow elves honor **Aelvorn, the Light Below** (N), their own god.
 - Dwarves: **Moradin, the Soul Forger** (L), maker of the dwarves; **Clanggedin** (L), battle; **Dumathoin** (N), the secrets beneath the mountains; **Abbathor** (C), greed.
 - Halflings: **Yondalla** (L), the Provider and Protector.
 - Gnomes: **Garl Glittergold** (L), humor and gemcutting.
 - Humanoids: **Gruumsh** (C), the one-eyed god of the orcs; **Maglubiyet** (C) of the goblins; **Kurtulmak** (C) of the kobolds; **Grokhar** (C), the Painted Orcs' king, who they believe became a god.
 
-**For clerics of the elven gods.** *Asks:* protect the forests and your kin. *Forbids:* harming the Tree of Life. *Holy symbol:* a silver leaf, or a crescent moon. *Enemies:* orcs; Lolth, the Spider Queen.
+**Favored weapons.** Corellon Larethian sword; Rillifane Rallathil bow; Deep Sashelas spear; Aelvorn staff; Moradin war hammer; Clanggedin battle axe; Dumathoin war hammer or pick; Abbathor dagger; Yondalla short sword; Garl Glittergold battle axe; Gruumsh spear; Maglubiyet battle axe; Kurtulmak spear.
 
-**For clerics of the dwarven gods.** *Asks:* craft, clan and honest work. *Forbids:* shoddy work; betraying the clan. *Holy symbol:* a hammer and anvil. *Enemies:* orcs and goblins; Abbathor's greedy followers.
+**For clerics of the elven gods.** *Asks:* protect the forests and your kin. *Forbids:* harming the Tree of Life. *Holy symbol:* a silver leaf, or a crescent moon. *Enemies:* orcs; Lolth, the Spider Queen. Under the Advanced rules, elven clerics rise no higher than 7th level.
 
-**For clerics of Yondalla.** *Asks:* protect the Hollowfolk and their homes; share the harvest. *Forbids:* leaving a hungry guest unfed. *Holy symbol:* a cornucopia, or a shield. *Enemies:* those who would conquer the Hollows again.
+**For clerics of the dwarven gods.** *Asks:* craft, clan and honest work. *Forbids:* shoddy work; betraying the clan. *Holy symbol:* a hammer and anvil. *Enemies:* orcs and goblins; Abbathor's greedy followers. Under the Advanced rules, dwarven clerics rise no higher than 6th or 7th level, as their god allows.
+
+**For clerics of Yondalla.** *Asks:* protect the Hollowfolk and their homes; share the harvest. *Forbids:* leaving a hungry guest unfed. *Holy symbol:* a cornucopia, or a shield. *Enemies:* those who would conquer the Hollows again. Under the Advanced rules, halfling clerics rise no higher than 5th level.
 
 ### The south
 
-The Tolmani and the free peoples of the southern jungles honor **Quetzalcoatl, the Law-Giver** (L), and **Mictlantecuhtli** (C), lord of the dead. The Xocani priests serve **Tezcatlipoca, the Smoking Mirror** (C), god of treachery and night, and **Huitzilopochtli** (N), god of war.
+The Tolmani and the free peoples of the southern jungles honor **Quetzalcoatl, the Law-Giver** (L), and **Mictlantecuhtli** (C), lord of the dead. The Xocani priests are said to serve **Tezcatlipoca, the Smoking Mirror** (C), god of treachery and night, and **Huitzilopochtli** (N), god of war.
+
+**Favored weapons.** Quetzalcoatl club; Mictlantecuhtli club; Tezcatlipoca club; Huitzilopochtli battle axe.
 
 ### The dead and darker powers
 
@@ -454,7 +480,7 @@ You can tell where a traveler comes from by how they swear.
 | **Callowmerians** | "By Hermes' purse!" "Tyche smile on it." | "Everything has a price, and a better price." "Every god in Callowmere pays rent." |
 | **Qasiri** | "By Bel's stars!" "Yarhibol sees it." "May your well run dry." | "Water first, then talk." "Al-Sahir walked further than we will." |
 | **Torghul** | "Under the Eternal Sky." "May the Eastern Host find you" (may sickness take you). | "The sky chooses khans; the horse chooses men." |
-| **Northmen** | "Thor's hammer!" "Odin's eye!" "May Hel have you in your bed" (a death without glory). | "Fire fell once; the skalds say it will again." "Never trust a calm sea." |
+| **Northmen** | "Thor's hammer!" "Odin's eye!" "May Hel have you in your bed" (a death without glory). | "Every winter ends; the skalds say one will not." "Never trust a calm sea." |
 | **Corallis** | "Pele keep me." "May Kanaloa drink you." | "The sea is free; the crown is won." |
 | **Saltmere** | "By the Guild!" "Maldred return!" "Short-weight" (a cheat). | "Every cargo has two prices: ours and theirs." "A guild forgets nothing." |
 | **The Tavoruk clans** | "Tavoruk sees." "By the four winds!" "Jaguar-hearted" (a traitor). | "The plateau was raised for us; we keep it." "Walk softly; the animals are listening." |
@@ -483,7 +509,7 @@ A name tells others where you were born and often who your family is. Use these 
 | **Saltmere** | A given name and a family name, which is usually also the name of the family's guild-clan | Oren, Mirabel, Halric, Galen, Bram | Ventrel, Vasquel, Tarrow, Siveth, Vosk |
 | **The Tavoruk clans** | A given name and a name earned from an animal or deed | Tavoruk, Yanauluha, Kesh, Yaelu, Qagwaaz | Far Walker, Stoneribs, Jaguarclaw, Shellbearer |
 | **Amareti** | Long, solemn names honoring the gods | Nebkharu, Tiyanet | a number for kings: Nebkharu XXIII |
-| **Elves** | A flowing given name and a clan | Lethandrel, Iriel, Sorrindel, Alvendir, Elaria | of the Aerlinn, of the Larrani, Dawnbough |
+| **Elves** | A flowing given name and a clan | Lethandrel, Iriel, Sorrindel, Alvendir, Elaria | of the Aerlinn, of the Thornvale, of the Larrani (Valdren), Dawnbough |
 | **Dwarves** | A given name, the clan, and often a father's name | Thorvast, Durnhald, Hargal, Harbek, Brandar | Ironshield, Deepdelve; son of Thorvast |
 | **Halflings** | A given name and a homely family name | Gundo, Bram, Tamsin, Pip, Hollis | Quickfinger, Burrowes, Thistlewick, the Clanless |
 
@@ -626,7 +652,7 @@ Every northern people tells some version of the same tale. Long ago, before the 
 | 828–829 AC | Lord Veyre defeats Irzhaldan, and the dwarves are expelled from Veyrecourt. He founds the **Republic of Veyrecourt** (829). |
 | c. 835–860 AC | Al-Sahir makes a pilgrimage to the oldest oasis temples to seek the gods' favor. The Nashid is written, the House of Wisdom and the Council of the Ulema are founded (858), and Al-Sahir retires (860). |
 | 845–875 AC | Veyrecourt builds its Arcanum of Veyre. From 858 only wizards may be nobles, and the republic becomes the Principalities of Veyrecourt, ruled by its wizard-princes. |
-| 850 AC | Saltmere dates its nationhood from this year. It closes its borders in 890. |
+| 850 AC | Saltmere's council of guilds makes itself a government, with a ruling guild master at its head, and Saltmere dates its nationhood from this year. It closes its borders in 890. |
 | 867 AC | Corallis begins choosing its Fire-King and Fire-Queen each year by the Trial of the Fire Mountain. |
 
 ### 900–1000 AC, the modern age
@@ -866,7 +892,7 @@ On the Torghul steppe and among the Clans of Tavoruk, the priests are shamans. A
 
 **The drum.** A shaman's holy symbol is their drum, painted or hung with their god's sign, not mistletoe. A shaman who loses their drum cannot cast spells until they make a new one, which takes 1 week.
 
-**Speaking with spirits.** A shaman cannot turn undead, but can turn ghosts and spirits as a cleric of the same level. On a success, the shaman may ask the spirit one question instead of driving it off; it must answer truthfully, if briefly.
+**Speaking with spirits.** A shaman cannot turn most undead, but can turn spirits as a cleric of the same level: incorporeal undead such as ghosts, spectres and wraiths, and the spirits of places and ancestors, using the turning table by Hit Dice. On a success, the shaman may ask the spirit one question instead of driving it off; it must answer truthfully, if briefly.
 
 **Spirit journey.** At 7th level, at most once a month, a shaman can enter a trance for 1 turn and travel in spirit to the upper or lower world of their faith, to bargain for the soul of someone sick or newly dead. Your DM may run it as a short adventure. A successful bargain works as *cure disease* or *raise dead*; no shaman spell restores the dead. The spirits always ask a price.
 
@@ -883,7 +909,7 @@ The Torghul call their shamans **böö** if men and **udgan** if women. They ser
 
 ### The clan shaman
 
-The shamans of the Clans of Tavoruk serve the clan gods, Tavoruk himself or the Law-Giver behind him (see [The Tavoruk clans: the gods of the clans](#the-tavoruk-clans-the-gods-of-the-clans)). Hastsezini and Tobadzistsini have shamans too, but they are Chaotic and feared: play one only with your DM's permission. Shakak has none; no one prays to him.
+The shamans of the Clans of Tavoruk serve the clan gods, Tavoruk himself or the Law-Giver behind him (see [The Tavoruk clans: the gods of the clans](#the-tavoruk-clans-the-gods-of-the-clans)). Hastsezini and Tobadzistsini have shamans too, but they are Chaotic (or, for Tobadzistsini, Neutral) and feared: play one only with your DM's permission. Shakak has none; no one prays to him.
 
 - **Drum:** painted with your clan's animal.
 - **Relics.** At 1st level a vision shows you the relics you must carry, such as feathers, a claw or a painted shell. One always shows your god's sign.

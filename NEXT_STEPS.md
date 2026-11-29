@@ -1323,6 +1323,20 @@ Caelanthe line (Grome and Straasha take no clerics); minor fixes besides
 (Surtur waits in Muspelheim, Cthuga's repeated palace line, the Collector's
 pointer). **The Gods book review is done.** Next: the Player's Guide.
 
+**Player's Guide, round 1 (2026-11-28).** No leaks of referee secrets.
+Fixed: the cleric alignment rule now matches the Gods book exactly (most
+Lawful and Chaotic gods take only their own alignment; exceptions listed),
+in the PG and the DM's Book's Rules; the two older "two Tuath gods take
+clerics" passages; druids-only and priestless gods flagged; the Greek
+other-faiths rule and the demihuman cleric caps; Caelanthe's amber arrow,
+Odin's eye; secrets softened (the Xocani priests, the northern saying,
+Cassian); Sylvaine clans named (Aerlinn, Thornvale, Feyrith); Thalorien
+beside the elven gods, as belief; the shaman's turning defined; Saltmere's
+850 AC explained (also in the DM's Book); index entries for Tengri, Zeus,
+the Hound, Elves, Dwarves, Halflings. Decided: **each land's gods section
+lists its favored weapons**, from the Gods book's Clerics lines, mapped to
+OSE weapons. Gods book: the Mysteries of Hades' black key.
+
 ## Reference
 
 **Which source to trust, when two disagree:**

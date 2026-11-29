@@ -34,7 +34,7 @@ Tavoruk, Clans of | Tavoruk clans; Clans of Tavoruk; Tavoruk Plateau; Children o
 Torghul Khanate | Torghul | The horse clans of the steppe, united under Orghai, the Khan of Khans, in 996 AC. | Torghul: the Eternal Sky
 Valdren, March of | Valdren | A young frontier march of two uneasy peoples, the Tuath and their Aurelian lords, made in 970 AC. | Valdren: the Old Faith of the Tuath
 Veyrecourt, Principalities of | Veyrecourt | The land where only wizards may rule and priests are put to death. | Veyrecourt
-Vesthavn | Vesthavn | The Fjordland realm whose king trades and keeps the peace with Aurelion; founded 614 AC.
+Vesthavn | Vesthavn | The Fjordland realm whose king trades with all comers; founded 614 AC.
 
 # ---- places ----
 Arcanum of Veyre | Arcanum of Veyre | Veyrecourt's great school of wizardry, built 845–875 AC.
@@ -47,7 +47,7 @@ Glasshaven | Glasshaven | Valdren's chief city: Dún Mara, renamed when Aurelion
 Greyholm | Greyholm | An isle of Saltmere, cleansed of lycanthropes in the Harrowing of 443–445 AC.
 Iron Crow Barony | Iron Crow Barony; Baron von Raske | A barony of Valdren, whose baron invaded the Five Hollows in 989 AC and was beaten three times.
 Isle of Daybreak | Isle of Daybreak | Amaret's island, across the Sunrise Sea.
-Stonegate Pass | Stonegate | Where the dwarves destroyed Queen Mozgra's Great Horde in 492 BC; Deepcairn's year 1.
+Stonegate Pass | Stonegate | Where the dwarves destroyed Queen Mozgra's Great Horde in 492 BC; the dwarves count their years from it.
 
 # ---- peoples ----
 Hollowfolk | Hollowfolk; Hollow folk | What halflings call themselves.
@@ -60,32 +60,32 @@ Sahruni | Sahruni | The old desert people of Qasirah.
 Shadow elves | shadow elves; shadow elf | Elves of the deep caverns beneath the Shattered Reach, seldom seen above.
 Tuath | Tuath | The old people of Valdren, the people of the Hound; the Aurelians call them Tuathians. | Valdren: the Old Faith of the Tuath
 Wailani | Wailani | The people of Corallis whose ancestors lived there since before history.
-Xocani | Xocani | A southern people whose priests serve Tezcatlipoca.
+Xocani | Xocani | A southern people whose priests are said to serve Tezcatlipoca.
 
 # ---- people ----
 Al-Sahir | Al-Sahir | Idris Al-Sahir, who united the desert tribes and founded the Emirates of Qasirah (831 AC); his death was announced in 900 AC.
 Andrion | Andrion | The general crowned first Emperor of Aurelion in 0 AC.
 Aurek Valdren III | Aurek | Duke of the March of Valdren since 970 AC.
-Cassian Marcellan | Cassian | Andrion's partner in the revolt of 2 BC, driven mad by Caelanthine magic.
-Cú Chulainn | Cú Chulainn; Hound | The Hound, hero of *The Song of the Hound*, who the Tuath believe comes to their aid in their darkest hours.
+Cassian Marcellan | Cassian | Andrion's partner in the revolt of 2 BC, said to have been driven mad by Caelanthine magic.
+Cú Chulainn | Cú Chulainn; Hound | The Hound, hero of *The Song of the Hound*, who the Tuath believe comes to their aid in their darkest hours; takes clerics, who must be Lawful.
 Durgash | Durgash | King of the Shattered Reach since 975 AC, and maker of its Legion.
 Galerius I | Galerius | Emperor of Aurelion: the gladiator who drove out Caelanthe in 959–962 AC.
 Gorvak | Gorvak | King of the first Great Horde (1725–1709 BC).
 Gundo the Clanless | Gundo | The halflings' first Sheriff (609 BC).
 Lord Veyre | Lord Veyre | Founder of the Republic of Veyrecourt (829 AC).
 Livia the Justiciar | Livia | Andrion's widow, who made every free subject of Aurelion a citizen and founded the Senate (20 AC).
-Maldred | Maldred | The Saltmere islands' founder, who the Maldredists say vanished promising to return. See also Maldredism.
+Maldred | Maldred | The founder of Saltmere's first colony, who the Maldredists say vanished promising to return. See also Maldredism.
 Orghai Khan | Orghai | The Khan of Khans of the Torghul since 996 AC.
 Oren Ventrel | Oren Ventrel | Ruling guild master of Saltmere since 989 AC, who reopened its borders.
 Rashid the Lampbearer | Rashid | The vanished preacher of the Path of the Lamp (c. 970 AC).
 Seraphine the Wise | Seraphine | Empress of Caelanthe.
-Sorrindel | Sorrindel | Acclaimed king of Sylvaine in 700 BC; gave up the throne in 350 BC, and the elves believe joined Thalorien among the gods.
+Sorrindel | Sorrindel | Acclaimed king of Sylvaine in 700 BC; gave up the throne in 350 BC, and the elves believe he joined Thalorien among the gods.
 Thalorien | Thalorien | Who led the elves north and planted the first Tree of Life (1800 BC); the elves believe he became a god.
 
 # ---- gods and faiths ----
 Aelvorn | Aelvorn | The shadow elves' own god, the Light Below.
 Akua | akua | The gods of Corallis's Wailani, served by the kahuna. | Corallis: the akua of the isles
-Arawn | Arawn | Lord of the Tuath's dead (C); one of the two Tuath gods who take clerics.
+Arawn | Arawn | Lord of the Tuath's dead (C); one of the three Tuath gods who take clerics.
 Athena | Athena | Aurelian goddess of wisdom and skilled war (L); patron of the legions.
 Aurelian gods | Aurelian gods; gods of Olympus | The gods of Olympus, honored in Aurelion, by Valdren's Aurelians and officially in Saltmere. | Aurelion and Valdren's Aurelians: the Aurelian gods
 Corellon Larethian | Corellon | Creator of the elves (N).
@@ -146,3 +146,9 @@ Shaman | shaman; shamans | Priests of the Torghul and the Tavoruk clans; a druid
 Sheriffs | Sheriff; Sheriffs | The five who rule the Five Hollows in council.
 Tree of Life | Tree of Life | The heart of Sylvaine, first planted by Thalorien.
 Trial of the Fire Mountain | Trial of the Fire Mountain | The yearly contest that chooses Corallis's Fire-King and Fire-Queen (since 867 AC).
+Tengri | Tengri | The Eternal Blue Sky, chief god of the Torghul (L). | Torghul: the Eternal Sky
+Zeus | Zeus | King of the Aurelian gods (N). | Aurelion and Valdren's Aurelians: the Aurelian gods
+Hound, the | | See Cú Chulainn.
+Elves | - | The elves of Sylvaine, Saltmere and the coasts, and their gods; see also Sylvaine. | The demihumans and humanoids
+Dwarves | - | The dwarves of Deepcairn and its holds, and their gods; see also Deepcairn. | The demihumans and humanoids
+Halflings | | See Hollowfolk.
