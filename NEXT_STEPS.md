@@ -1274,6 +1274,15 @@ Tavoruk, every god in the Gods by Region table); a "wants" line for the
 pharaoh; the whaler renamed Captain Ingvar. Gods book: "the Ring" → "the
 Chain", the Black Weaver's "or both". The book is now 150 pages.
 
+**DM's Book, round 3 (2026-11-28): clean.** Canon checker and referee found
+nothing serious; the editor found a duplicated Erlik Khan index entry (fixed)
+and two wording slips. Fixed besides: "in Hastur's name" (not "the King's"),
+Hesper had "meant to for months" to sail, four more index entries
+(Goibhnie, the Seven-Eyed Gossip, the Old Gods of the City, the Judge of the
+Dead), a 999 AC timeline row for Set's temple, and small glosses. **The
+DM's Book review is done.** Next: the Gods book (rebuild its PDF first; it
+has changes from these rounds).
+
 ## Reference
 
 **Which source to trust, when two disagree:**

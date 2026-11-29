@@ -415,7 +415,7 @@ Tiyanet, Queen of Amaret, Embermoon 1000. I have not answered it.
 {: .attr }
 </div>
 
-I did not tell her I was coming. I had not decided it until I read that last line.
+I did not tell her I was coming. I had meant to for months; I had not been sure until I read that last line.
 
 ### What I mean to do
 

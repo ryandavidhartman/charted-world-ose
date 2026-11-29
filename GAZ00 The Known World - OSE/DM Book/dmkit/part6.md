@@ -102,7 +102,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** the druids' eldest. **Might come out:** a cellar collapse in Kestrel opens onto carved stone. **Told in:** the Valdren DM's Book; the city is first named in *The Song of the Hound*.
 {: .meta }
 
-**The Gilded Chain has a hidden master.** Valdren's slaving ring is ordinary greed and cruelty, its inner circle included. Only its master, whom no one in the Chain has seen, belongs to one of Hastur's cults.
+**The Gilded Chain has a hidden master.** Valdren's slaving ring is ordinary greed and cruelty, its inner circle included. Only its master, whom no one in the Chain has seen, belongs to one of Hastur's circles.
 
 **Who knows:** the master alone. **Might come out:** a shackled-hands amulet left at a raid bears a sign no one in Valdren can read. **Told in:** the Valdren DM's Book; *Gods of the Charted World*, under Hastur.
 {: .meta }
@@ -201,7 +201,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** Ulzhai-Khan alone; his agents have never seen their master. **Might come out:** a light in a tower no one goes near. **Told in:** *The Day the Ground Opened*.
 {: .meta }
 
-**The plague was sent.** Everyone knows it came out of the Reach; no one knows that Ulzhai-Khan loosed it in Hastur's name, and the gold rush only carried it. His agents are looking for another.
+**The plague was sent.** Everyone knows it came out of the Reach; no one but Ulzhai-Khan knows that he loosed it in Hastur's name, and the gold rush only carried it. His agents are looking for another.
 
 **Who knows:** Ulzhai-Khan; his agents serve a master they have never seen. **Might come out:** a prospector's find that makes his whole camp sick. **Told in:** *The War on Heresy*.
 {: .meta }
@@ -239,7 +239,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 **The Hidden Hand serves the Khanate.** The underground that smuggles shamans and clerics into Veyrecourt is sponsored by the Khanate.
 
-**Who knows:** the Hidden Hand's inner circle. **Might come out:** a smuggled cleric is paid in Torghul gold. **Told in:** *The Broken Middle*.
+**Who knows:** the Hidden Hand's inner circle. **Might come out:** a smuggled shaman carries a letter of passage sealed at the Sky Court. **Told in:** *The Broken Middle*.
 {: .meta }
 
 ### Dwarves of Deepcairn

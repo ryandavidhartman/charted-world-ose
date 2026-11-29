@@ -1048,7 +1048,7 @@ The elves declared themselves free at once. The Morathine rose, and the Aurelian
 In 802, in the middle of it, gold was found in the mountains, and dwarves came over the passes to dig for it in armed bands that answered to no one. That same year a plague struck. More than half of Veyrecourt fell sick, and the dwarves did not. The settlers drew the obvious conclusion, and hunted the dwarves down, for years, until most of them had fled. The dwarves call those years the **Years of Shame**, and have not forgiven Veyrecourt since.
 
 <div class="truth" markdown="1">
-**The plague was sent.** It came out of the Shattered Reach, as the sages now agree, but it was no sickness of the Reach: **Ulzhai-Khan**, Hastur's lich, loosed it in the King's name, and the gold rush only carried it. The dwarves resisted it because they are dwarves. In 1000 AC everyone knows where it came from and no one knows who sent it, and Ulzhai-Khan's agents are looking for another.
+**The plague was sent.** It came out of the Shattered Reach, as the sages now agree, but it was no sickness of the Reach: **Ulzhai-Khan**, Hastur's lich, loosed it in Hastur's name, and the gold rush only carried it. The dwarves resisted it because they are dwarves. In 1000 AC everyone knows where it came from and no one knows who sent it, and Ulzhai-Khan's agents are looking for another.
 </div>
 
 ### Lord Veyre

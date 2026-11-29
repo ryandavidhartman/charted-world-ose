@@ -48,7 +48,7 @@ Corellon | Corellon | Chief of the elven gods.
 Cthuga | Cthuga; Living Flame | The Living Flame: the Unmade whose fire Ys-Morath commanded, sealed in a realm of fire with one door on the Isle of Ashmaw.
 Cthulhu | Cthulhu | The drowned one: the Unmade dreaming in a sunken city beneath the Sea of Ashmaw. | The Drowned Dreamer
 Cú Chulainn | Cú Chulainn | The Hound: the Tuath champion who held the Ford of the Bolga, raised by his people's prayers. | The Song of the Hound
-Cult of the Hound | Cult of the Hound | Tuath who believe Cú Chulainn lives again in Duke Aurek. Their spells are real, but they come from Dagda's warlike side.
+Cult of the Hound | Cult of the Hound | Tuath who believe Cú Chulainn lives again in Duke Aurek. Their spells are real, but they come from the Dagda's warlike side.
 Dagda | Dagda | Father of the Celtic gods of the Tuath.
 Deep Ones | Deep Ones | The fish-folk of the drowned one, who take brides from poor coastal villages in return for gold.
 Deepcairn | Deepcairn | The dwarven kingdom, made safe at Stonegate Pass (492 BC) and ruled by King Thorvast XV.
@@ -59,7 +59,7 @@ Durgash | Durgash | King of the Shattered Reach since 975 AC, with his Legion an
 Edrenne | Edrenne | Capital of Amaret, where Khaemthot keeps Thoth's library.
 Elder Sign | Elder Sign; Elder Signs | Star-shaped seal with which the gods bound the Unmade; one was stolen in 1700 BC. | The Missing Seal
 Eldwood | Eldwood | The forest Thalorien's elves reached in 2100 BC.
-Erlik Khan | Erlik Khan | Torghul lord below, driven into the underworld by the Eternal Sky.
+Erlik Khan | Erlik Khan | Torghul lord below, driven into the underworld by the Eternal Sky; the Torghul's Lord of Death, with whom shamans bargain.
 Eternal Sky | Eternal Sky; Eternal Blue Sky; Tengri | Tengri, the Torghul's great god, born of the herders' prayers in 3000 BC.
 Five Hollows | Five Hollows; Hollows | The halfling homeland, won back from orcs and dwarves in three Risings and governed by five Sheriffs.
 Ford of the Bolga | Ford of the Bolga | Where Cú Chulainn, Scáthach and a nameless huntsman held off the gnolls while the Tuath crossed.
@@ -186,7 +186,7 @@ Tam Fenwick | Tam Fenwick | Ship's boy of Hesper's who drew the eye of the men i
 Ivrandor | Ivrandor | First King of the Shadow Elves (1040 BC).
 Tariq | Tariq | Sahruni guide whose caravan woke in a city that was not there before.
 Tavoruk | Tavoruk; Tavotzin | Tavotzin, the Xocani ruler who united his people as the Children of Tavoruk and was raised by their prayers. | The King Who Became a God
-Hidden Hand | Hidden Hand | Underground sect in Veyrecourt, sponsored by Torghul, that smuggles in shamans and clerics.
+Hidden Hand | Hidden Hand | Underground sect in Veyrecourt, sponsored by the Torghul Khanate, that smuggles in shamans and clerics.
 Tezcatlipoca | Tezcatlipoca; Smoking Mirror | The Smoking Mirror: the Xocani god of treachery and night. | The Jungle Empire
 Thalorien | Thalorien | Prince who led the elves north from Pyrrhenna and planted the first Tree of Life. | The Kin Who Never Speak of It
 Thessara | Thessara; Thessaran | Southern empire the Aurelians fled; it destroyed itself in 50 BC.
@@ -239,9 +239,8 @@ Bel | Bel | Chief of the Oasis gods: cosmic order, stars and fate (Qasirah).
 Brigit | Brigit | Celtic goddess of fire, poetry and the hearth.
 Clanggedin | Clanggedin | Dwarven god of battle and the clan's defense.
 Deep Sashelas | Deep Sashelas | Elven god of the sea elves and dolphins.
-Donblas | Donblas | The Justice Maker, chief of the Lords of Law; first in Caelanthe.
+Donblas | Donblas | The Justice Maker, first of the Lords of Law and Caelanthe's highest god.
 Dumathoin | Dumathoin | Dwarven god of mining, gems and the deep earth's secrets.
-Erlik Khan | Erlik Khan | The Torghul's lord of the dead and the underworld.
 Etügen | Etügen | The Torghul's earth-mother: grass and herds.
 Garl Glittergold | Garl Glittergold | God of the gnomes: humor and gemcutting.
 Heng | Heng | Clan god of thunder, rain and luck (Tavoruk).
@@ -269,3 +268,7 @@ Xiombarg | Xiombarg | A Lord of Chaos: blood and souls.
 Yarhibol | Yarhibol | Oasis god of the sun, sacred springs and oracles (Qasirah).
 Zeus | Zeus | Chief of the Greek gods: sky, rule and law.
 Kurtulmak | Kurtulmak | God of the kobolds: mining and ambush.
+Goibhnie | Goibhnie | Celtic smith-god, who forged Cú Chulainn's arms.
+Seven-Eyed Gossip | Seven-Eyed Gossip | A many-eyed wizard power in the caves near Veyre, who sends heroes on quests for his own ends; the princes are his best customers.
+Old Gods of the City | Old Gods of the City | Callowmere's mummified guardians, who rise only when the city faces grave danger; honored out of fear.
+Judge of the Dead | Judge of the Dead; judge of the dead | Kesaria's lord of the dead, who sits on the council and keeps a ledger of every soul's deeds; he can be argued with.

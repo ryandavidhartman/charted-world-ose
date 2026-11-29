@@ -427,7 +427,7 @@ These four centuries make most of the modern nations. Corallis breaks free of Au
 | 775–790 AC | A merchant uprising forces Corallis's Council of Lords to accept limits and the popular election of king and queen. The Council of Citizens forms in 790. |
 | 800 AC | Idris Al-Sahir is born. |
 | 800 AC | The Orcwars: desperate hordes ravage neighboring nations for food, treasure and shelter. Caravans are plundered as a matter of course and cities burned, stirring agitation in Callowmere. |
-| 802–803 AC | Ulzhai-Khan, Hastur's lich, looses its plague from the Shattered Reach, and it spreads into Veyrecourt during a gold rush there. The plague and its aftermath, the Years of Shame, leave the dwarves with a lasting hatred of Veyreans. |
+| 802–803 AC | Ulzhai-Khan, Hastur's lich, looses his plague from the Shattered Reach, and it spreads into Veyrecourt during a gold rush there. The plague and its aftermath, the Years of Shame, leave the dwarves with a lasting hatred of Veyreans. |
 | 825–831 AC | Al-Sahir takes the village of Al-Qasir as his seat (825). He captures Khemmenu, Qarsa and Ctesiphon and unites the Makhrani and Sahruni tribes under the gods of the Oasis Cities (826). He expels the Caelanthines with the siege of Jazra (827) and the Aurelians with the siege of Tamerion (828–830). In 831 he founds the Confederated Tribes of the Emirates of Qasirah. |
 | 828 AC | Lord Veyre ambushes Irzhaldan and ends the Long Occupation. The dwarves are expelled from Veyrecourt; some go to Callowmere, others sail on Guild ships to the Saltmere isles and settle Anvil Isle. |
 | 829 AC | Lord Veyre founds the Republic of Veyrecourt and reforms its council. |
