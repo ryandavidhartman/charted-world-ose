@@ -1265,6 +1265,15 @@ register entry. Build: a page reference already inside parentheses prints
 ", p. N". The Gods book and Player's Guide each had a one-line change and
 still need rebuilding.
 
+**DM's Book, round 2 (2026-11-28).** One serious slip (Hesper's two shadow
+elves were a buyer and an exile, not two exiles), fixed with the new
+Ilthenor line. Aligned the Collector and Ulzhai-Khan "Who knows" lines, Set's
+temple "empty since before anyone can remember", the Gilded Chain gist;
+about 45 index entries (Abbathor, Ragnarok, Muddlesford, the Clans of
+Tavoruk, every god in the Gods by Region table); a "wants" line for the
+pharaoh; the whaler renamed Captain Ingvar. Gods book: "the Ring" → "the
+Chain", the Black Weaver's "or both". The book is now 150 pages.
+
 ## Reference
 
 **Which source to trust, when two disagree:**

@@ -649,7 +649,7 @@ Late in the night I looked up and there was someone in it. A traveler, I thought
 I have since learned that this is a common story. In Callowmere, which honors it as a god, it is called Death. Elsewhere it has no name at all, only a chair by the door. The sages call it **the Collector**, and say it keeps a ledger of the hours: so many souls, at such a time, in such a place. I have kept ledgers all my life. I find I do not mind the thought of my father's name written in a careful hand, in a book that balances.
 
 <div class="truth" markdown="1">
-**The Collector is the council's agent.** It carries out the dying the Lords of Death decree, neither cruel nor kind, patient with the dying and unyielding with cheats. It rarely fails. The god Callowmere honors as Death is the Collector. The sages have guessed that much; no mortal knows that Callowmere's god serves the council.
+**The Collector is the council's agent.** It carries out the dying the Lords of Death decree, neither cruel nor kind, patient with the dying and unyielding with cheats. It rarely fails. The god Callowmere honors as Death is the Collector. The sages have guessed as much, and the Mysteries of Hades' highest initiates know the council has an agent, but no mortal knows for certain that the two are one.
 </div>
 
 ### Those who will not go
@@ -667,7 +667,7 @@ It is not for the dead, you understand. It is so that someone has said them. Osi
 
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
-**Who knows.** Every faith knows its own Lord of the Dead; only the highest initiates of a few know that the Lords sit as one council. Sages guess that Callowmere's Death is the Collector; no mortal knows that it serves the council.
+**Who knows.** Every faith knows its own Lord of the Dead; only the highest initiates of a few, the Mysteries of Hades above all, know that the Lords sit as one council. Sages guess that Callowmere's Death is the Collector; no mortal knows it for certain.
 
 **Who would kill to keep it.** Few; but every undead thing has reason to fear those who know, and the Mysteries of Hades guard their upper grades closely.
 
@@ -807,7 +807,7 @@ My own people leave the first fish of the season on the rock at the harbor mouth
 There is one more kind of spirit, and every people I know believes in it, which is rare. It is said that of every kind of beast there are thirteen perfect ones, wise as any person, the models for all the rest of their kind; and that when their kind is wronged badly enough, they come.
 
 <div class="voice" markdown="1">
-Captain Hallvard killed whales for forty years, more than any man in Vesthavn, and was proud of it. The year he took a cow and her calf both, a whale came up under his ship in a flat calm, white as bone and longer than the ship, and looked at him. Just looked. He sailed home and never went out again.
+Captain Ingvar killed whales for forty years, more than any man in Vesthavn, and was proud of it. The year he took a cow and her calf both, a whale came up under his ship in a flat calm, white as bone and longer than the ship, and looked at him. Just looked. He sailed home and never went out again.
 
 A Vesthavn harpooner, who had sailed with the captain, 988 AC.
 {: .attr }

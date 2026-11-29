@@ -62,7 +62,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 **The dead have one land and one council.** Every people's lord of the dead sits on a single council that rules the Land of the Dead, and the Collector carries out its decrees.
 
-**Who knows:** the Mysteries of Hades' highest initiates in Valdren; the Lords of Death. **Might come out:** two priests of different faiths describe the same hall of the dead. **Told in:** *The Council of the Dead*.
+**Who knows:** the highest initiates of a few faiths, the Mysteries of Hades above all; the Lords of Death. **Might come out:** two priests of different faiths describe the same hall of the dead. **Told in:** *The Council of the Dead*.
 {: .meta }
 
 **The starved gods can rise.** Amaret's gods are a tier weaker than their full strength. If their worship spreads for a generation, they regain it, and some of them will do almost anything to bring that about.
@@ -72,7 +72,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 **Ascension by worship is real, but rare.** Tavoruk, Cú Chulainn and Grokhar were raised by their peoples' prayers. Al-Sahir may be next. It takes generations: no player character ascends within a campaign.
 
-**Who knows:** the gods. **Might come out:** a shrine to Al-Sahir where the lamp never needs oil. **Told in:** *Raised by Prayer*.
+**Who knows:** the gods. **Might come out:** a shrine to Al-Sahir whose well never runs dry. **Told in:** *Raised by Prayer*.
 {: .meta }
 
 **The Thirteen of Every Kind are real.** Thirteen perfect specimens of every kind of animal come to its aid when it is gravely wronged.
@@ -102,7 +102,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** the druids' eldest. **Might come out:** a cellar collapse in Kestrel opens onto carved stone. **Told in:** the Valdren DM's Book; the city is first named in *The Song of the Hound*.
 {: .meta }
 
-**The Gilded Chain has a hidden master.** Valdren's slaving ring is mortal through and through, its inner circle included. Only its master, whom not even the inner circle knows, belongs to one of Hastur's circles.
+**The Gilded Chain has a hidden master.** Valdren's slaving ring is ordinary greed and cruelty, its inner circle included. Only its master, whom no one in the Chain has seen, belongs to one of Hastur's cults.
 
 **Who knows:** the master alone. **Might come out:** a shackled-hands amulet left at a raid bears a sign no one in Valdren can read. **Told in:** the Valdren DM's Book; *Gods of the Charted World*, under Hastur.
 {: .meta }
@@ -143,7 +143,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 ### Republic of Callowmere
 
-**Death serves the council.** The god Callowmere honors as Death is the Collector, the Lords of Death's agent among the living. Sages guess the first part; no mortal knows the second.
+**Death is the council's agent.** The god Callowmere honors as Death is the Collector, the Lords of Death's agent among the living. Sages guess as much, and Hades' highest initiates know the council has an agent, but no mortal knows for certain that the two are one.
 
 **Who knows:** the Lords of Death; sages suspect. **Might come out:** a Callowmere priest of Death and an initiate of Hades describe the same gray visitor at the same deathbed. **Told in:** *The Council of the Dead*.
 {: .meta }
@@ -155,7 +155,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 ### Elves of Sylvaine
 
-**The elves and the Ysari were one people.** *Ilvarethi* admits the common blood. The southern elves who used Ysari arts were Ithaqua's debt, and their homeland froze when it collected.
+**The elves and the Ysari were one people.** The elves' old word for the Ysari, *Ilvarethi* ("the elder-blooded"), admits the common blood. The southern elves who used Ysari arts were Ithaqua's debt, and their homeland froze when it collected.
 
 **Who knows:** most elves, who never admit it to outsiders. **Might come out:** a drunk elf shipwright; an elf who flinches at Ysari script because he can read it. **Told in:** *The Pale Lords*; *The Kin Who Never Speak of It*.
 {: .meta }
@@ -198,12 +198,12 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 **Ulzhai-Khan lives.** The traitor-khan, dead to the Torghul since 1688 BC, is Hastur's lich, nursing his grudges in a tower above the Black Goat's prison.
 
-**Who knows:** Ulzhai-Khan alone. **Might come out:** a light in a tower no one goes near. **Told in:** *The Day the Ground Opened*.
+**Who knows:** Ulzhai-Khan alone; his agents have never seen their master. **Might come out:** a light in a tower no one goes near. **Told in:** *The Day the Ground Opened*.
 {: .meta }
 
 **The plague was sent.** Everyone knows it came out of the Reach; no one knows that Ulzhai-Khan loosed it in Hastur's name, and the gold rush only carried it. His agents are looking for another.
 
-**Who knows:** Ulzhai-Khan and his agents. **Might come out:** a prospector's find that makes his whole camp sick. **Told in:** *The War on Heresy*.
+**Who knows:** Ulzhai-Khan; his agents serve a master they have never seen. **Might come out:** a prospector's find that makes his whole camp sick. **Told in:** *The War on Heresy*.
 {: .meta }
 
 **Durgash has help he does not know about.** Shub-Niggurath whispers in his dreams and feeds his ambitions.
@@ -213,7 +213,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 **Grokhar is a god.** An orc king raised by his tribe's prayers, he sends a floating gri-gri once a generation to lead the Painted Orcs, and it always points toward plunder.
 
-**Who knows:** the Painted Orcs, who say so freely; no one believes them. **Might come out:** a gri-gri drifts over a Painted Orc camp, and the whole tribe breaks camp to follow it. **Told in:** *Raised by Prayer*.
+**Who knows:** the Painted Orcs, who say so freely; few outsiders believe them. **Might come out:** a gri-gri drifts over a Painted Orc camp, and the whole tribe packs up to follow it. **Told in:** *Raised by Prayer*.
 {: .meta }
 
 ### The Shadow Elves {: #secrets-shadow-elves }
@@ -280,7 +280,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 ### Empire of Caelanthe
 
-**Fire-magic can open a door to Cthuga,** as Caelanthe's priests claim, and they are not entirely wrong.
+**Caelanthe's priests are not entirely wrong:** fire-magic can open a door to Cthuga.
 
 **Who knows:** no one for certain. **Might come out:** a fire-working goes wrong, and the flame speaks. **Told in:** the Caelanthe DM's Book; *Gods of the Charted World*, under Kakatal.
 {: .meta }
@@ -302,7 +302,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** the Sabuti priests; the queen. **Might come out:** a Sabuti priest comes down from the Glen to ask for the queen's page back. **Told in:** *The Sealed Glen*.
 {: .meta }
 
-**The pharaoh serves the Black Weaver.** Nebkharu XXIII secretly serves Set, whose hidden cult calls him the Black Weaver. Queen Tiyanet, who speaks for him, is Set's centuries-old daughter, a vampire and giant spider in human form, and the cult is named for her. Whether the power behind it is Set, Nyarlathotep wearing his face, or both, is the referee's.
+**The pharaoh serves the Black Weaver.** Nebkharu XXIII secretly serves Set, whose hidden cult calls him the Black Weaver. Queen Tiyanet, who speaks for him, is Set's centuries-old daughter, a vampire and giant spider in human form, and the god's cult-name is hers. Whether the power behind it is Set, Nyarlathotep wearing his face, or both, is the referee's.
 
 **Who knows:** the pharaoh, the queen, a few of the cult. **Might come out:** the palace cats leave; a Minion of Set on the palace stair. **Told in:** *The Empires of the East*; *The Black Weaver's Master*.
 {: .meta }
@@ -410,7 +410,7 @@ When the characters ask around in a tavern, a temple or a harbor, roll d100 for 
 | 64 | Corallis's dragon ships were designed by its wizards alone. | F | *What the Ice Kept* |
 | 65 | There are three swords of the Pale Emperor for sale in the world, and all of them are real. | P | *Aelrhyn's Blade* |
 | 66 | A beggar sold a cursed sword on Brinehold quay for three silver pieces. | T | *Aelrhyn's Blade* |
-| 67 | The vampires came south in Saltmere ships. | T | *Fragments of Eternity* |
+| 67 | The vampires came south in Saltmere ships. | P | *Fragments of Eternity* |
 | 68 | Veyrecourt's princes pay any price for the Pale Lords' writing. | T | *Fragments of Eternity* |
 | 69 | There is a book that kills whoever buys it. | P | *A Book I Would Not Buy* |
 | 70 | Every copy of the Necronomicon was burned. | F | *A Book I Would Not Buy* |

@@ -226,3 +226,46 @@ Rowan Kestrel | Rowan Kestrel | Baron of Kestrel in Valdren, whose town stands o
 Sigurd Ragnvaldsson | Sigurd Ragnvaldsson | King of Vesthavn in the Fjordlands.
 Ulfar Ironbrow | Ulfar Ironbrow | King of Austrheim in the Fjordlands, Aurelion's ally.
 Lucenne | Lucenne | Seraphine's son, King of Frostholm at Caela since 992 AC.
+Abbathor | Abbathor | Dwarven god of greed and theft, whose hidden cult survives in Deepcairn.
+Ragnarok | Ragnarok | The Northmen's end of the world, sung as prophecy; truly a memory of Ys-Morath's fall.
+Muddlesford | Muddlesford | Where the Five Hollows wiped out the Iron Crow's army (989 AC).
+Tavoruk, Clans of | Clans of Tavoruk; Tavoruk clans | The Children of Tavoruk, on their plateau in the southwest. | The Clans of Tavoruk
+Tengri | | See Eternal Sky.
+Allat | Allat | Oasis goddess of protection and sanctuary (Qasirah).
+Arawn | Arawn | Celtic god of the dead, the Tuath's Lord of Death.
+Arioch | Arioch | A Lord of Chaos: swords and pacts; Veyrecourt's wizard-princes bargain with him.
+Athena | Athena | Greek goddess of wisdom and strategy.
+Bel | Bel | Chief of the Oasis gods: cosmic order, stars and fate (Qasirah).
+Brigit | Brigit | Celtic goddess of fire, poetry and the hearth.
+Clanggedin | Clanggedin | Dwarven god of battle and the clan's defense.
+Deep Sashelas | Deep Sashelas | Elven god of the sea elves and dolphins.
+Donblas | Donblas | The Justice Maker, chief of the Lords of Law; first in Caelanthe.
+Dumathoin | Dumathoin | Dwarven god of mining, gems and the deep earth's secrets.
+Erlik Khan | Erlik Khan | The Torghul's lord of the dead and the underworld.
+Etügen | Etügen | The Torghul's earth-mother: grass and herds.
+Garl Glittergold | Garl Glittergold | God of the gnomes: humor and gemcutting.
+Heng | Heng | Clan god of thunder, rain and luck (Tavoruk).
+Hermes | Hermes | Greek god of trade, thieves and messengers; Saltmere's and the merchants' patron.
+Hotoru | Hotoru | Clan god of wind, weather and crops (Tavoruk).
+Kāne | Kāne | Akua of creation, sky and fresh water (Corallis).
+Kos | Kos | Nehwon god of doom, battle and courage (Callowmere).
+Loki | Loki | Norse god of mischief and strife.
+Lono | Lono | Akua of rain, farming and peace (Corallis).
+Lugh | Lugh | Celtic god of skill and kingship, who taught Cú Chulainn war.
+Maglubiyet | Maglubiyet | God of goblins and hobgoblins.
+Manannan | Manannan | Celtic god of the sea, honored by sailors.
+Manat | Manat | Oasis goddess of fate, time and death; Qasirah's Lord of Death.
+Mictlantecuhtli | Mictlantecuhtli | The southern peoples' lord of death and the underworld.
+Misha | Misha | Lord of the air elementals and the winds (Caelanthe).
+Poseidon | Poseidon | Greek god of the sea; Saltmere's patron.
+Ra | Ra | Nekharan sun god and king of the gods, honored in Amaret.
+Raven | Raven | Clan god of creation, change and trickery (Tavoruk).
+Storm King | Storm King | Kesaria's storm god, known by his title.
+Thor | Thor | Norse god of thunder and strength.
+Tyche | Tyche | Greek goddess of luck, honored by merchants.
+Tyr | Tyr | Norse god of war, law and oaths.
+Ülgen | Ülgen | The Torghul's god of the upper world and healing.
+Xiombarg | Xiombarg | A Lord of Chaos: blood and souls.
+Yarhibol | Yarhibol | Oasis god of the sun, sacred springs and oracles (Qasirah).
+Zeus | Zeus | Chief of the Greek gods: sky, rule and law.
+Kurtulmak | Kurtulmak | God of the kobolds: mining and ambush.

@@ -104,7 +104,7 @@ My friend of the sea: write it down, then. Nothing written is ever wholly lost. 
 
 You call it a ledger. Here we would call it a book of names, which is the same thing, kept for a different reason. If you find the name you have been looking for, write that one down first.
 
-The queen asks to be remembered to you. It is two years now since she gave me the keys to the lower archive, and I work there most nights. It is very quiet. I think you would like it.
+The queen asks to be remembered to you. It is more than a year now since she gave me the keys to the lower archive, and I work there most nights. It is very quiet. I think you would like it.
 </div>
 
 ### What follows

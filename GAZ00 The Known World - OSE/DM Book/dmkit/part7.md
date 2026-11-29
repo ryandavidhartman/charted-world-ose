@@ -72,7 +72,7 @@ The Charted World uses OSE's own tools instead of the general skills system:
 
 ### Clerics and faith
 
-- **Every cleric serves a faith** and receives spells from its gods. A cleric of the Old Faith who prays to the Hound is answered by Cú Chulainn; a Maldredist is answered by Ptah without knowing it.
+- **Every cleric serves a faith** and receives spells from its gods. A cleric of the Old Faith who prays to the Hound is answered by Cú Chulainn, and a cleric of the Cult of the Hound by the Dagda; a Maldredist is answered by Ptah without knowing it.
 - **Where the gods are strong.** A god's power, and its clerics' spells, depend on how many people honor it in the land (house rule in *Gods of the Charted World*, *Using Deities in OSE*). In short: where most people honor the god, its clerics regain spells normally. Where it has only a temple or a community, they regain spells normally within 1 mile of a temple and only 1st–3rd-level spells elsewhere. Where no one honors it, they regain only 1st- and 2nd-level spells.
 - **Cults of the Unmade** use the cleric class and draw spells from the cracks in the Binding, not from a god.
 - **Veyrecourt outlaws clerics**, and with them druids and shamans; discovered divine casters are executed. Its wizard-princes bargain with the Lords of Law and Chaos instead. Some clerics still slip in, smuggled by the Hidden Hand: see the Torghul Khanate in [the secrets register](#torghul-khanate).

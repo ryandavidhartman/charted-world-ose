@@ -14,7 +14,7 @@ The nations of the Charted World in 1000 AC, for quick reference. The spreads th
 | **Elves of Sylvaine** | King Iriel | The elven gods, Rillifane and Corellon above all | The elven forest kingdom of the Tree of Life, with a guilty kinship to the Ysari. | [entry](#sylvaine)<br>[secrets](#elves-of-sylvaine) |
 | **The Clans of Tavoruk** | Clan chiefs on the Tavoruk Plateau | The gods of the clans; Tavoruk; Quetzalcoatl's old laws | The Children of Tavoruk, descendants of the southern Xocani and Tolmani. | [entry](#the-clans-of-tavoruk)<br>[secrets](#secrets-tavoruk) |
 | **Emirates of Qasirah** | Sultan Nasir al-Hakim, of the Ulema faction, over the emirates | The gods of the Oasis Cities, challenged by the Path of the Lamp | Desert realm of Al-Sahir's emirates and the Dream of the Green Sands; Nekhara's forgotten heirs. | [entry](#qasirah)<br>[secrets](#emirates-of-qasirah) |
-| **The Shattered Reach** | King Durgash and his Legion | The humanoid gods, Gruumsh above all | A canyon maze carved when Shub-Niggurath's seal cracked, crowded with humanoid tribes; Ulzhai-Khan's lich lurks here. | [entry](#the-shattered-reach)<br>[secrets](#secrets-shattered-reach) |
+| **The Shattered Reach** | King Durgash and his Legion | The humanoid gods, Gruumsh above all | A canyon maze carved when Shub-Niggurath's seal cracked, crowded with humanoid tribes; Ulzhai-Khan, Hastur's lich, lurks here. | [entry](#the-shattered-reach)<br>[secrets](#secrets-shattered-reach) |
 | **The Shadow Elves** | King Ilthenor | Aelvorn, the Light Below, their own god | Elves of the deep caverns beneath the Shattered Reach, survivors of Lolth's betrayal. | [entry](#the-shadow-elves)<br>[secrets](#secrets-shadow-elves) |
 | **Principalities of Veyrecourt** | Council of wizard-princes | Clerics outlawed; pacts with the Lords of Law and Chaos; the Halls of the Founders | A decadent magocracy walking Ys-Morath's road; home of the Morathine. | [entry](#veyrecourt)<br>[secrets](#principalities-of-veyrecourt) |
 | **Torghul Khanate** | Orghai Khan, Khan of Khans | Tengri, the Eternal Blue Sky, and the spirits | Horse clans newly united, turning their aggression outward. | [entry](#the-torghul-khanate)<br>[secrets](#torghul-khanate) |
@@ -74,7 +74,7 @@ Its wizards on Starwatch Isle have built ships that look like the dragon ships o
 
 My own islands, and I will be honest, since I have been honest about everyone else.
 
-The Compact is a federation of guilds and the merchant-princes who sail for them, under a ruling guild master, **Oren Ventrel**, who opened our harbors nine years ago and has been nearly assassinated twice for it. He wants our ships in every harbor in the world, and our privateers' flags put away before some empire takes them for an excuse. We trade with everyone. Some of our ships also rob everyone, under other flags, and the guild masters do not ask where the cargo came from. I have never done it. I have bought from those who have.
+The Compact is a federation of guilds and the merchant-princes who sail for them, under a ruling guild master, **Oren Ventrel**, who opened our harbors nine years ago and has been nearly assassinated twice for it. He wants our ships in every harbor in the world, and our privateers' flags put away before some empire takes them as an excuse for war. We trade with everyone. Some of our ships also rob everyone, under other flags, and the guild masters do not ask where the cargo came from. I have never done it. I have bought from those who have.
 
 And for ninety years, from 360 AC, the Maldred trading houses carried slaves for Aurelion, and halfling slaves for our own isles. My family were fishermen, and never owned a house of any kind, but in those years the men of my family crewed the slave ships. We do not speak of it in Saltmere. I have put it in this book because a ledger that leaves out its debts is a forgery.
 
@@ -178,7 +178,7 @@ A Callowmere caravan master, 990 AC, on the ninth day along the rim of the Shatt
 
 From the rim, the Shattered Reach looks like a giant took a hammer to the land and then lost interest. It is a maze of canyons, badlands and red rock, and it is full of orcs, goblins, ogres and worse, and has been for longer than anyone has kept records.
 
-For most of that time they fought each other, which suited everyone else. Then, in 975, a king named **Durgash** made them stop. He gave the tribes a written law, which is more than some human kingdoms have, and an army he calls the **Legion**, which drills. Callowmere's caravan masters, who used to fear raids, now fear something worse: tolls, paid on time to an orderly enemy. I have met one of Durgash's tax-collectors. He was polite, and he was thorough, and I have not been so frightened since the storming of Aurelion. What Durgash wants next, the tax-collector would not say. Callowmere's caravan masters think it is Callowmere.
+For most of that time they fought each other, which suited everyone else. Then, in 975, a king named **Durgash** made them stop. He gave the tribes a written law, which is more than some human kingdoms have, and an army he calls the **Legion**, which drills. Callowmere's caravan masters, who used to fear raids, now fear something worse: tolls, paid on time to an orderly enemy. I have met one of Durgash's tax-collectors. He was polite, and he was thorough, and I have not been so frightened since the storming of Aurelion. What Durgash wants next, the tax-collector would not say. The caravan masters think it is Callowmere.
 
 <div class="truth" markdown="1">
 **Durgash has help he does not know about.** Shub-Niggurath, the Black Goat, sealed in the caverns beneath the Reach, whispers in his dreams and feeds his ambitions. He believes every idea is his own.
@@ -186,13 +186,13 @@ For most of that time they fought each other, which suited everyone else. Then, 
 
 ### The shadow elves
 
-Under the Reach, they say, there are elves. I have met two, both exiles, both selling. They are pale as candle-wax and dislike daylight, they have a king, **Ilthenor**, who has reigned for four hundred years, and they worship a god of their own whom they call the Light Below. Both exiles told me their king wants the sun back, and neither would say whose land it would shine on. Surface elves become very quiet when you mention them, which is how I knew they were real.
+Under the Reach, they say, there are elves. I have met two: one who came up to buy, and one exile with a story to sell. They are pale as candle-wax and dislike daylight, they have a king, **Ilthenor**, who has reigned for four hundred years, and they worship a god of their own whom they call the Light Below. The exile told me their king wants the sun back, and would not say whose land it would shine on. Surface elves become very quiet when you mention them, which is how I knew they were real.
 
 They do not trade with the surface, or not openly. Things go missing from the edges of Sylvaine, now and then, and the elves say nothing, and I have drawn my own conclusions. How the shadow elves came to be under the world, and to have a god of their own, is told in *A God Made in the Dark*.
 
 ### Veyrecourt
 
-I have said that Veyrecourt sells nothing I want and buys everything I have, and it is still true. It is ruled by its wizards: only a wizard may be a prince, and the princes sit in council and quarrel like cats in a sack. They have outlawed clerics, and hang them when they find them. In place of gods they keep the **Halls of the Founders**, where the mummified bodies of the first wizard-princes lie in state, and their keepers receive visions from them that happen to agree with whichever prince is paying.
+I have said that Veyrecourt sells nothing I want and buys everything I have, and it is still true. It is ruled by its wizards: only a wizard may be a prince, and the princes sit in council and quarrel like cats in a sack. They have outlawed clerics, and hang them when they find them. In place of gods they keep the **Halls of the Founders**, where the mummified bodies of the first wizard-princes lie in state, and their Keepers receive visions from them that happen to agree with whichever prince is paying.
 
 The Morathine, the fire-keepers, still hold one principality and still think the whole land is theirs (see *The Fire-keepers Come South*). Veyrecourt's wizards bargain with powers that would make a Callowmere moneylender blush. I sell them silk and do not stay to dinner.
 
@@ -316,7 +316,7 @@ I sell them nothing that burns. It saves a great deal of paperwork.
 
 ### Amaret
 
-Amaret is a small kingdom on the Isle of Daybreak, under Caelanthe's rule and a pharaoh of its own, **Nebkharu XXIII**. It is the one land in the world that remembers Nekhara, and its temples still worship Nekhara's gods, whom everyone else forgot. My friend Khaemthot keeps its library in Edrenne. In thirty years of letters I have never once sailed there; there was always a cargo somewhere else. I mean to go this year.
+Amaret is a small kingdom on the Isle of Daybreak, under Caelanthe's rule and a pharaoh of its own, **Nebkharu XXIII**, who wants, Khaemthot says, the old temples full again, and Caelanthe's governors looking somewhere else. It is the one land in the world that remembers Nekhara, and its temples still worship Nekhara's gods, whom everyone else forgot. My friend Khaemthot keeps its library in Edrenne. In thirty years of letters I have never once sailed there; there was always a cargo somewhere else. I mean to go this year.
 
 <div class="voice" markdown="1">
 Every name spoken lives. That is why we say the old ones every morning, even the ones no one prays to. Someone must.
@@ -329,7 +329,7 @@ An Amareti sailor, mending a sail on Brinehold quay, 996 AC. Free; he said it wa
 Edrenne, Frostmoon 999
 {: .dateline }
 
-My friend of the sea: you ask after our pharaoh. He is the most devout in a century. He has restored the night rites in the old temple of Set, which no pharaoh has troubled with for two hundred years, and the queen attends him there herself, every night, though she is so young. I have never known the temples so full.
+My friend of the sea: you ask after our pharaoh. He is the most devout in a century. He has restored the night rites in the old temple of Set, which has stood empty since before anyone can remember, and the queen attends him there herself, every night, though she is so young. I have never known the temples so full.
 </div>
 
 <div class="truth" markdown="1">

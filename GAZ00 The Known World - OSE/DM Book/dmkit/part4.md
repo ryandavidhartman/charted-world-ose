@@ -48,7 +48,7 @@ A merchant asks one question of any shipyard: who is paying for the ships? A fle
 <div class="lcol" markdown="1">
 **Who knows.** Starwatch Isle's Master knows the designs come from dreams, but not whose. No one living knows that the Ysari survive.
 
-**Who would kill to keep it.** Starwatch Isle's masters, for the secret of their ships; Corallis, for its navy.
+**Who would kill to keep it.** Starwatch Isle's Master and his wizards, for the secret of their ships; Corallis, for its navy.
 
 **Echoes.** Corallis (the dragon ships, the Observatory); the Fjordlands (the lamps under the ice); Aurelion (its losses to the fire-ships).
 

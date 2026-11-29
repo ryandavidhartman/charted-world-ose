@@ -1070,7 +1070,7 @@ Irzhaldan is GAZ3's Halzunthram, whose Alphatian protectorate was colonial; here
 
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
-**Who knows.** Caelanthe knows why it went to war, and says so to anyone who asks. That the plague was sent, and by whom, only Ulzhai-Khan knows.
+**Who knows.** Caelanthe knows why it went to war, and says so to anyone who asks. Who sent the plague, only Ulzhai-Khan knows; his agents have never seen their master.
 
 **Who would kill to keep it.** Ulzhai-Khan, for his plague. Any Morathine house that Irzhaldan's war-notes name.
 

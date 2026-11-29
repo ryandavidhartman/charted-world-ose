@@ -358,7 +358,7 @@ Proposed rules:
 ### Rulers in 1000 AC that no source names (new, decided 2026-10-27)
 | Ruler | Name |
 |---|---|
-| The sultan of Qasirah (GAZ2 leaves him unnamed) | Sultan Nasir al-Hakim, of the Preceptors faction |
+| The sultan of Qasirah (GAZ2 leaves him unnamed) | Sultan Nasir al-Hakim, of the Ulema faction |
 | The king of Vesthavn | King Sigurd Ragnvaldsson, a descendant of Ragnvald the Just |
 | The king of Austrheim | King Ulfar Ironbrow |
 

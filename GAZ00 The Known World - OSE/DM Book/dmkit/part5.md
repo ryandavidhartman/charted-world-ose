@@ -155,7 +155,7 @@ But I have seen a statue with no face. Something wore a pharaoh once. I do not k
 I would rather it were Set. A god who bargains can be outbid. I have not yet written any of this to Khaemthot, and I do not know how to begin.
 
 <div class="answers" markdown="1">
-Canon leaves the power behind the Black Weaver open; the evidence fits all three answers. Whichever is true, the pharaoh serves it, and Queen Tiyanet is Set's centuries-old daughter, a vampire and giant spider in human form; the cult is named for her.
+Canon leaves the power behind the Black Weaver open; the evidence fits all three answers. Whichever is true, the pharaoh serves it, and Queen Tiyanet is Set's centuries-old daughter, a vampire and giant spider in human form; the god's cult-name is hers.
 
 1. **Set, truly.** The most willing of his starved pantheon to bargain, Set has found a pharaoh to feed him, and the Minions of Set on the quay are his. The queen studies Nekhara's fall to learn how a people is taught to forget, so that Amaret will forget Ra and the rest, and remember only her father.
 2. **Nyarlathotep, wearing his face.** The Messenger that wore the faceless pharaoh now wears a god; the queen's hymns are from its own reign. Set is a starved husk whose name and Minions it borrows. The queen gathers the Sabuti record, the only eyewitness account of that face, so that it will not survive. Whether she knows whom she prays to is the referee's choice.

@@ -1083,7 +1083,7 @@ Set is the murderer of his brother Osiris and the enemy of Osiris and Horus for 
 
 **Clerics.** Must be Chaotic. Favored weapon: spear. They worship in secret, at night, and many are assassins as well as priests.
 
-**In the Charted World.** The secret patron of Pharaoh Nebkharu XXIII, whose hidden cult calls him the Black Weaver; Queen Tiyanet is his daughter. Whether the power behind the cult is truly Set, or Nyarlathotep wearing his face, is unknown (see Nyarlathotep).
+**In the Charted World.** The secret patron of Pharaoh Nebkharu XXIII, whose hidden cult calls him the Black Weaver; Queen Tiyanet is his daughter. Whether the power behind the cult is truly Set, Nyarlathotep wearing his face, or both, is unknown (see Nyarlathotep).
 
 ### Bast
 
@@ -4956,7 +4956,7 @@ Hastur hears its name far more keenly than the other Unmade. Each time it is spo
 
 **Clerics.** Hastur has no temples, only sorcerers and secret circles who never speak its name, calling it the King or the Unspeakable instead. Its priests can call 1d4 byakhee with a *gate* rite.
 
-**In the Charted World.** Cast out beyond the stars in the Binding, Hastur reaches the world through sorcerers and its servant Ithaqua. In 1688 BC the warlord Ulzhai-Khan withdrew into his Shattered Reach fortress and gave himself to Hastur, rising as its lich, while the Torghul rejoiced at his supposed death. In 802 AC he loosed a plague in its name, which swept into Veyrecourt during its gold rush and left the dwarves hating Veyreans for generations. In 1000 AC Ulzhai-Khan still serves it, nursing his grudge against the Torghul. Valdren's Gilded Chain has a hidden master whom no one in the Ring has seen, and who belongs to one of Hastur's circles; the Ring itself is mortal greed and cruelty.
+**In the Charted World.** Cast out beyond the stars in the Binding, Hastur reaches the world through sorcerers and its servant Ithaqua. In 1688 BC the warlord Ulzhai-Khan withdrew into his Shattered Reach fortress and gave himself to Hastur, rising as its lich, while the Torghul rejoiced at his supposed death. In 802 AC he loosed a plague in its name, which swept into Veyrecourt during its gold rush and left the dwarves hating Veyreans for generations. In 1000 AC Ulzhai-Khan still serves it, nursing his grudge against the Torghul. Valdren's Gilded Chain has a hidden master whom no one in the Chain has seen, and who belongs to one of Hastur's circles; the Chain itself is mortal greed and cruelty.
 
 **Cults.** Secret circles who never speak its name, calling it the King. Plague-doctors who have turned, and the Gilded Chain's hidden master.
 
