@@ -2,11 +2,12 @@ import {
   ABILITIES, ABILITY_NAMES, ALIGNMENT_NAMES, SAVE_NAMES, chaReactions, chaRetainers, classById, initiativeMod, openDoors, stdMod,
   type Ability,
 } from '../data/ose';
-import { maxLevel, nextLevelXp, ordinal, rowAt, spellList, spellsPerDay, thiefSkills, turning, type SpellInfo } from '../data/levels';
+import { classSkills, nextLevelXp, ordinal, rowAt, spellList, spellsPerDay, thiefSkills, turning, type SpellInfo } from '../data/levels';
+import { resilienceBonus, type RaceDef } from '../data/races';
 import { PG } from '../data/pg.generated';
 import { faithById, homelandById, peopleFor } from '../data/setting';
 import {
-  armourClass, encumbrance, equipmentWarnings, favoredWeapons, finalScores, freeItems, godOf, hitPoints, itemByName, languages, movement, spent, xpBonus, type Character,
+  armourClass, hitDie, levelCap, raceOf, encumbrance, equipmentWarnings, favoredWeapons, finalScores, freeItems, godOf, hitPoints, itemByName, languages, movement, spent, xpBonus, type Character,
 } from './character';
 import { plain } from './inline';
 
@@ -33,20 +34,20 @@ function faithLabel(id: string, title: string, god?: string): string {
   return 'The gods of the demihumans';
 }
 
-/** OSE's adventuring skills, as the official sheet lists them. */
-function adventuringSkills(cls?: string, str?: number) {
-  const demi = cls === 'dwarf' || cls === 'elf' || cls === 'halfling';
+/** OSE's adventuring skills, as the official sheet lists them: by race, and by class for foragers. */
+export function adventuringSkills(race: RaceDef, cls?: string, str?: number) {
+  const wild = cls === 'barbarian' || cls === 'ranger';
   return [
-    { name: 'Listen at door', value: `${demi ? 2 : 1}-in-6` },
-    { name: 'Find secret door', value: `${cls === 'elf' ? 2 : 1}-in-6` },
-    { name: 'Find room trap', value: `${cls === 'dwarf' ? 2 : 1}-in-6` },
+    { name: 'Listen at door', value: `${race.listen}-in-6` },
+    { name: 'Find secret door', value: `${race.secretDoors}-in-6` },
+    { name: 'Find room trap', value: `${race.roomTraps}-in-6` },
     { name: 'Open stuck door', value: str ? `${openDoors(str)}-in-6` : '—' },
-    { name: 'Forage / hunt', value: '1-in-6' },
+    { name: 'Forage / hunt', value: wild ? '2-in-6 / 5-in-6' : '1-in-6' },
   ];
 }
 
 export interface SheetData {
-  name: string; className: string; level: number; homeland: string; people: string; alignment: string;
+  name: string; className: string; race: string; level: number; homeland: string; people: string; alignment: string;
   faith: string; god: string; favored: string;
   abilities: { key: Ability; name: string; score: number; mod: string; note: string }[];
   hp: string; hitDie: string; ac: string; acNote: string; thac0: string; attack: string[];
@@ -67,7 +68,10 @@ export function buildSheet(c: Character): SheetData {
   const cls = c.classId ? classById(c.classId) : undefined;
   const h = c.homeland ? homelandById(c.homeland) : undefined;
   const god = godOf(c);
+  const race = raceOf(c);
+  const advanced = c.rules === 'advanced';
   const missing: string[] = [];
+  if (advanced && !c.race) missing.push('race');
   if (!s) missing.push('ability scores');
   if (!h) missing.push('homeland');
   if (!cls) missing.push('class');
@@ -121,32 +125,39 @@ export function buildSheet(c: Character): SheetData {
 
   return {
     name: c.name.trim() || 'Unnamed adventurer',
-    className: cls?.name ?? '—', level: c.level,
-    homeland: h?.name ?? '—', people: c.homeland ? peopleFor(c.homeland, c.classId) : '—',
+    className: cls ? (advanced && race.id !== 'human' ? `${race.name} ${cls.name.toLowerCase()}` : cls.name) : '—', level: c.level,
+    race: race.name,
+    homeland: h?.name ?? '—', people: c.homeland ? peopleFor(c.homeland, c.classId, advanced ? race.id : undefined) : '—',
     alignment: c.alignment ? ALIGNMENT_NAMES[c.alignment] : '—',
     faith: cls?.serves === 'lamp' ? 'The Path of the Lamp' : faith ? faithLabel(faith.id, faith.title, god?.name) : '—',
     god: cls?.serves === 'lamp' ? 'The Lamp' : god ? `${god.full} (${god.alignment})` : (c.god ?? '—'),
     favored: fav.join(' or '),
     abilities: ABILITIES.map((a) => ({ key: a, name: ABILITY_NAMES[a], score: scores[a], mod: s ? sign(stdMod(scores[a])) : '', note: notes[a] })),
     hp: s ? String(hitPoints(c, s) ?? '—') : '—',
-    hitDie: cls ? `${rowAt(cls.id, c.level).hd.replace('*', '')} HD (d${cls.hitDie})` : '—',
+    hitDie: cls ? `${rowAt(cls.id, c.level).hd.replace('*', '')} HD (d${hitDie(c)})` : '—',
     ac: ac ? `${ac.desc} [${ac.asc}]` : '—',
     acNote: ac ? `${ac.armour}${ac.shield ? ', shield' : ''}${s && stdMod(s.DEX) ? `, DEX ${sign(stdMod(s.DEX))}` : ''}` : '',
     thac0: cls ? `${rowAt(cls.id, c.level).thac0} [${plus(rowAt(cls.id, c.level).attackBonus)}]` : '19 [+0]',
-    attack: s ? [`Melee ${sign(stdMod(s.STR))} to hit and damage`, `Missile ${sign(stdMod(s.DEX) + (cls?.id === 'halfling' ? 1 : 0))} to hit`] : [],
+    attack: s ? [`Melee ${sign(stdMod(s.STR))} to hit and damage`, `Missile ${sign(stdMod(s.DEX) + (race.id === 'halfling' ? 1 : 0))} to hit`] : [],
     saves: cls ? rowAt(cls.id, c.level).saves.map((v, i) => ({ name: SAVE_NAMES[i], value: v })) : [],
     magicSave: s && stdMod(s.WIS) ? `${sign(stdMod(s.WIS))} to saves against magic (Wisdom)` : '',
     xp: c.xp.toLocaleString('en-US'),
-    nextLevel: cls ? (nextLevelXp(cls.id, c.level) === null ? 'Maximum level' : `${nextLevelXp(cls.id, c.level)!.toLocaleString('en-US')} for level ${c.level + 1}`) : '—',
-    xpBonus: s && cls ? `${sign(xpBonus(c, s))}%` : '—', maxLevel: cls ? maxLevel(cls.id) : 0,
-    abilitiesText: cls ? levelAbilities(cls.abilities, c.level) : [], armour: cls?.armour ?? '',
+    nextLevel: cls ? (c.level >= levelCap(c) || nextLevelXp(cls.id, c.level) === null ? 'Maximum level' : `${nextLevelXp(cls.id, c.level)!.toLocaleString('en-US')} for level ${c.level + 1}`) : '—',
+    xpBonus: s && cls ? `${sign(xpBonus(c, s))}%` : '—', maxLevel: cls ? levelCap(c) : 0,
+    abilitiesText: cls ? [
+      ...(advanced && race.id !== 'human' ? [`${race.name}: ${race.abilities.map((a) => a.replace(/\.$/, '')).join('; ')}.`] : []),
+      ...(race.resilience && advanced && s ? [`Resilience: +${resilienceBonus(s.CON)} to saves against ${race.resilience}.`] : []),
+      ...(advanced && race.size ? [race.size === 'small' ? 'Small weapons only; armour tailored to size.' : 'No longbows or two-handed swords.'] : []),
+      ...levelAbilities(cls.abilities, c.level, cls.skills),
+    ] : [], armour: cls?.armour ?? '',
     weapons, gear,
     gold: c.gold !== undefined ? `${c.gold - spent(c)} gp (of ${c.gold})` : '—',
-    caster: !!cls?.spellList, arcane: cls?.spellList === 'magic-user',
+    caster: !!cls?.spellList, arcane: cls?.spellList === 'magic-user' || cls?.spellList === 'illusionist',
     spellsPerDay: !cls?.spellList ? '' : perDay.some((n) => n > 0)
-      ? `${spellCount(perDay)} a day, ${cls.spellList === 'magic-user' ? 'memorised each morning from your spell book' : 'prayed for each morning'}`
-      : 'None yet; from 2nd level, prayed for each morning',
-    spellList: cls?.spellList === 'magic-user' ? 'Magic-user' : cls?.spellList === 'druid' ? 'Druid, with your homeland’s swaps' : cls?.spellList === 'cleric' ? 'Cleric' : '',
+      ? `${spellCount(perDay)} a day, ${cls.spellList === 'magic-user' || cls.spellList === 'illusionist' ? 'memorised each morning from your spell book' : 'prayed for each morning'}`
+      : `None yet; from ${ordinal(cls.spellsFromLevel ?? 2)} level, prayed for each morning`,
+    spellList: cls?.spellList === 'magic-user' ? 'Magic-user' : cls?.spellList === 'illusionist' ? 'Illusionist'
+      : cls?.spellList === 'druid' ? (cls.id === 'shaman' ? 'Druid, with your homeland’s swaps' : 'Druid') : cls?.spellList === 'cleric' ? 'Cleric' : '',
     spellNote: perDay.some((n) => n > 0) && !today.length ? 'No spells chosen yet: choose them on the Spells step.' : '',
     spellLevels: cls?.spellList ? Object.entries(spellList(cls.id, c.homeland)).map(([lv, spells]) => ({
       level: Number(lv), perDay: perDay[Number(lv) - 1] ?? 0,
@@ -156,7 +167,7 @@ export function buildSheet(c: Character): SheetData {
     movement: (() => { const m = movement(c); return `${m.base}′ (${m.encounter}′) · ${m.overland} miles a day`; })(),
     encumbrance: c.detailedEncumbrance ? (() => { const e = encumbrance(c); return `${e.total.toLocaleString('en-US')} coins (equipment ${e.eq}, coins ${e.tr})`; })() : '',
     unarmouredAc: s ? `${9 - stdMod(s.DEX)} [${10 + stdMod(s.DEX)}]` : '—',
-    skills: adventuringSkills(cls?.id, s?.STR),
+    skills: adventuringSkills(race, cls?.id, s?.STR),
     warnings: equipmentWarnings(c),
     languages: [...lang.known, ...c.extraLanguages.map((x) => x.trim()).filter(Boolean)], literacy: lang.literacy,
     forClerics: forClerics.map(plain),
@@ -166,12 +177,15 @@ export function buildSheet(c: Character): SheetData {
 }
 
 /** Class abilities with the numbers that change with level filled in. */
-function levelAbilities(text: string[], level: number): string[] {
+function levelAbilities(text: string[], level: number, skills?: string): string[] {
   return text.map((t) => {
     if (t.startsWith('Thief skills:')) return thiefSkills(level);
+    if (t.startsWith('Illiterate at 1st level')) return level > 1 ? '' : t;
+    if (skills && /^(Acrobat skills|Assassin skills|Barbarian skills|Tracking):/.test(t)) return classSkills(skills, level);
+    if (t.startsWith('Turning the undead from 3rd level')) return level >= 3 ? `Turning the undead as a cleric two levels lower (${turning(level - 2)}).` : t;
     if (t.startsWith('Turning the undead:')) return `Turning the undead: roll 2d6 against the undead’s Hit Dice (${turning(level)}).`;
     if (t.startsWith('Turns undead and ghuls at +1 level')) return `Turns undead and ghuls at +1 level (${turning(level + 1)}).`;
     if (t.startsWith('Speaking with spirits:')) return `${t} (${turning(level)}).`;
     return t;
-  });
+  }).filter(Boolean);
 }

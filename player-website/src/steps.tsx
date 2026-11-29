@@ -1,15 +1,16 @@
 import { useState } from 'react';
 import {
   ABILITIES, ABILITY_NAMES, ALIGNMENT_NAMES, ARMOUR, AMMO, CLASSES, GEAR, WEAPONS,
-  advancedBookSize, canUseWeapon, classById, stdMod, type Ability, type Alignment, type ClassDef, type Item,
+  advancedBookSize, classById, stdMod, type Ability, type Alignment, type ClassDef, type Item,
 } from './data/ose';
 import { PG } from './data/pg.generated';
 import {
   HOMELANDS, HOMELAND_FAITHS, LANGUAGE_GROUPS, MAP_PINS, languageKey, allowedAlignments, classAllowed, faithById, godsOf, homelandById,
   namesFor, peopleFor, sayingsFor,
 } from './data/setting';
+import { RACES, raceAllowed, raceMaxLevel, resilienceBonus, type RaceDef } from './data/races';
 import {
-  ROLL_METHODS, UNPLACED, adjustBudget, spellSlots, xpBonus, encumbrance, equipmentWarnings, freeItems, baseScores, die, favoredWeapons, finalScores, hitPoints, languages, roll,
+  ROLL_METHODS, UNPLACED, adjustBudget, hitDie, weaponOk, levelCap, raceOf, racedScores, spellSlots, xpBonus, encumbrance, equipmentWarnings, freeItems, baseScores, die, favoredWeapons, finalScores, hitPoints, languages, roll,
   rollAbilities, spent, sum, type Character,
 } from './lib/character';
 import { Inline } from './lib/inline';
@@ -163,39 +164,129 @@ function meetsMinimums(cls: ClassDef, s: Record<Ability, number> | null) {
   return Object.entries(cls.minimums).every(([a, v]) => s[a as Ability] >= (v ?? 0));
 }
 
+const ADVANCED_FITS: Partial<Record<string, string>> = {
+  acrobat: 'Any great city; Aurelion’s arena and Veyrecourt’s court are full of both.', assassin: 'Any great city; Aurelion’s arena and Veyrecourt’s court are full of both.',
+  barbarian: 'The Fjordlands, the Torghul steppe, the far north.', bard: 'The Tuath (the bards of the Old Faith), the Northern skalds, Aurelion, Callowmere.',
+  druid: 'The Tuath groves of Valdren, the elves (the Tavoruk clans’ priests use the shaman class).', illusionist: 'Caelanthe, Veyrecourt.',
+  knight: 'Aurelion, Valdren’s Aurelian lords, Caelanthe, Callowmere.', paladin: 'Aurelion (Athena), the Fjordlands (Tyr), Caelanthe (Donblas), Qasirah (Allat).',
+  ranger: 'Valdren’s forests, Sylvaine, the Five Hollows, the Tavoruk clans.', gnome: 'The hills of Valdren and Deepcairn.',
+  'half-elf': 'Valdren, Callowmere, Veyrecourt, the Saltmere Compact.',
+};
+const meetsRace = (r: RaceDef, s: Record<Ability, number> | null) => !s || Object.entries(r.minimums).every(([a, v]) => s[a as Ability] >= (v ?? 0));
+const modText = (r: RaceDef) => Object.entries(r.mods).map(([a, v]) => `${sign(v!)} ${a}`).join(', ');
+
+/** Every class the character's rules, race and homeland allow, and why the others are closed. */
+function classOptions(c: Character) {
+  const advanced = c.rules === 'advanced';
+  const race = raceOf(c);
+  return CLASSES.filter((k) => (advanced ? k.mode !== 'classic' : k.mode !== 'advanced')).map((k) => {
+    let why = classAllowed(k, c.homeland!, advanced).why;
+    const cap = advanced ? raceMaxLevel(race, k.id, maxLevel(k.id)) : maxLevel(k.id);
+    // classes the race can never take are left out; classes closed by the homeland stay, with the reason
+    const never = advanced && (cap === undefined || (race.id !== 'human' && (k.id === 'shaman' || k.id === 'lampkeeper')));
+    return { k, why, cap, never };
+  }).filter((o) => !o.never);
+}
+
 export function ClassStep({ c, set }: StepProps) {
   const base = baseScores(c);
+  const raced = racedScores(c);
   const s = finalScores(c);
   const cls = c.classId ? classById(c.classId) : undefined;
   if (!c.homeland) return <section><h2>Choose your class</h2><p className="warn">Choose a homeland first.</p></section>;
   const budget = adjustBudget(c);
   const notes = PG.classNotes as Record<string, string>;
+  const advanced = c.rules === 'advanced';
+  const race = raceOf(c);
+  const reset = { classId: undefined, lowered: {}, raised: {}, hpRolls: [], level: 1, xp: 0, spellBook: [], memorised: {}, bought: {}, alignment: undefined, faith: undefined, god: undefined };
+  const options = classOptions(c);
+  const cap = levelCap(c);
+  const hd = hitDie(c);
   return (
     <section>
-      <h2>Choose your class</h2>
-      <div className="grid">
-        {CLASSES.map((k) => {
-          const allowed = classAllowed(k, c.homeland!);
-          const mins = meetsMinimums(k, base);
-          const disabled = !allowed.ok || !mins;
-          return (
-            <button key={k.id} disabled={disabled} title={allowed.why ?? (!mins ? 'Ability minimums not met' : '')}
-              className={`card ${c.classId === k.id ? 'on' : ''}`}
-              onClick={() => set({ classId: k.id, lowered: {}, raised: {}, hpRolls: [], level: 1, xp: 0, spellBook: [], memorised: {}, bought: {}, alignment: undefined,
-                ...(k.serves === 'lamp' ? { faith: 'qasirah-the-gods-of-the-oasis-cities', god: 'The Lamp' } : { faith: undefined, god: undefined }) })}>
-              <strong>{k.name}</strong>
-              <small>{!allowed.ok ? allowed.why : !mins ? `Needs ${Object.entries(k.minimums).map(([a, v]) => `${a} ${v}`).join(', ')}` : `Prime: ${k.primes.join(' & ')} · d${k.hitDie}`}</small>
-            </button>
-          );
-        })}
+      <h2>{advanced ? 'Choose your race and class' : 'Choose your class'}</h2>
+      <div className="choices row">
+        {(['classic', 'advanced'] as const).map((r) => (
+          <label key={r} className={`chip ${c.rules === r ? 'on' : ''}`}>
+            <input type="radio" name="rules" checked={c.rules === r}
+              onChange={() => set({ ...reset, rules: r, race: r === 'advanced' ? (raceAllowed(RACES[0], c.homeland!).ok ? 'human' : undefined) : undefined })} />
+            {r === 'classic' ? 'Classic rules' : 'Advanced rules'}
+          </label>
+        ))}
       </div>
+      <p className="note">{advanced
+        ? 'OSE Advanced Fantasy: choose a race, then a class open to it. Demihumans have a maximum level in each class. Ask your DM before playing the races marked “DM’s permission”.'
+        : 'OSE Classic Fantasy, the Player’s Guide’s default: dwarves, elves and halflings are classes of their own. Your DM may use the Advanced rules instead.'}</p>
+      <label className="check"><input type="checkbox" checked={c.advancedHitDice} onChange={(e) => set({ advancedHitDice: e.target.checked, hpRolls: [] })} />
+        Optional rule, Advanced hit dice: the larger dice of OSE p13 (fighters d10, clerics d8, thieves d6…)</label>
+
+      {advanced && (
+        <>
+          <h3>Race</h3>
+          <div className="grid">
+            {RACES.map((r) => {
+              const home = raceAllowed(r, c.homeland!);
+              const mins = meetsRace(r, base);
+              return (
+                <button key={r.id} disabled={!home.ok || !mins} className={`card ${c.race === r.id ? 'on' : ''}`}
+                  onClick={() => set({ ...reset, race: r.id })}>
+                  <strong>{r.name}</strong>
+                  <small>{!home.ok ? home.why : !mins ? `Needs ${Object.entries(r.minimums).map(([a, v]) => `${a} ${v}`).join(', ')}` : modText(r) || 'No ability modifiers'}</small>
+                  {r.dmPermission && home.ok && <small className="warn">DM’s permission</small>}
+                </button>
+              );
+            })}
+          </div>
+          {c.race && (
+            <article className="detail">
+              <h3>{race.name}</h3>
+              {ADVANCED_FITS[race.id] && <p><strong>In the Charted World:</strong> {ADVANCED_FITS[race.id]}</p>}
+              {race.dmPermission && <p className="warn">The Player’s Guide doesn’t place {race.name.toLowerCase()}s in the Charted World: ask your DM first.</p>}
+              <dl>
+                {modText(race) && <><dt>Ability modifiers</dt><dd>{modText(race)} (already applied below)</dd></>}
+                <dt>Languages</dt><dd>{race.languages.join(', ')}</dd>
+                <dt>Classes</dt><dd>{race.classes ? Object.entries(race.classes).map(([k, v]) => `${classById(k as ClassDef['id']).name} ${ordinal(v!)}`).join(', ') : 'Any, to any level'}</dd>
+                {race.abilities.length > 0 && <><dt>Abilities</dt><dd><ul>
+                  {race.abilities.map((a) => <li key={a}>{a}</li>)}
+                  {race.resilience && raced && <li>Resilience: +{resilienceBonus(raced.CON)} to saves against {race.resilience} (CON {raced.CON}).</li>}
+                  {race.size && <li>{race.size === 'small' ? 'Small: small weapons only (no longbows, two-handed swords, battle axes, lances or pole arms); armour tailored to size.' : 'Small or normal-sized weapons only (no longbows or two-handed swords).'}</li>}
+                </ul></dd></>}
+              </dl>
+              {race.npcOption?.length ? <p className="note">In some settings, {race.name.toLowerCase()} {race.npcOption.map((k) => classById(k).name.toLowerCase() + 's').join(' and ')} exist only as NPCs: your DM’s choice.</p> : null}
+            </article>
+          )}
+          {c.race && <h3>Class</h3>}
+        </>
+      )}
+
+      {(!advanced || c.race) && (
+        <div className="grid">
+          {options.map(({ k, why, cap: kcap }) => {
+            const mins = meetsMinimums(k, raced);
+            const disabled = !!why || !mins;
+            return (
+              <button key={k.id} disabled={disabled} title={why ?? (!mins ? 'Ability minimums not met' : '')}
+                className={`card ${c.classId === k.id ? 'on' : ''}`}
+                onClick={() => set({ ...reset, race: c.race, classId: k.id,
+                  ...(k.serves === 'lamp' ? { faith: 'qasirah-the-gods-of-the-oasis-cities', god: 'The Lamp' } : {}),
+                  ...(k.alignments?.length === 1 ? { alignment: k.alignments[0] } : {}) })}>
+                <strong>{k.name}</strong>
+                <small>{why ?? (!mins ? `Needs ${Object.entries(k.minimums).map(([a, v]) => `${a} ${v}`).join(', ')}` : `Prime: ${k.primes.join(' & ')} · d${c.advancedHitDice && k.hitDieAdvanced ? k.hitDieAdvanced : k.hitDie}${advanced && kcap !== undefined && kcap < 14 ? ` · max ${ordinal(kcap)}` : ''}`)}</small>
+                {advanced && !why && k.mode === 'advanced' && ADVANCED_FITS[k.id] && <small>{ADVANCED_FITS[k.id]}</small>}
+              </button>
+            );
+          })}
+        </div>
+      )}
       {cls && (
         <article className="detail">
-          <h3>{cls.name}</h3>
+          <h3>{advanced && race.id !== 'human' ? `${race.name} ${cls.name.toLowerCase()}` : cls.name}</h3>
           {CLASS_NOTE_KEY[cls.id] && notes[CLASS_NOTE_KEY[cls.id]] && <p><Inline text={notes[CLASS_NOTE_KEY[cls.id]]} /></p>}
+          {advanced && race.npcOption?.includes(cls.id) && <p className="warn">In some settings, {race.name.toLowerCase()} {cls.name.toLowerCase()}s exist only as NPCs: check with your DM.</p>}
           <dl>
             <dt>Armour</dt><dd>{cls.armour}</dd>
-            <dt>Weapons</dt><dd>{cls.weapons}</dd>
+            <dt>Weapons</dt><dd>{cls.weapons}{race.size ? ` (${race.size === 'small' ? 'small weapons only' : 'no longbows or two-handed swords'})` : ''}</dd>
+            {cls.alignments && <><dt>Alignment</dt><dd>{cls.alignments.map((a) => ALIGNMENT_NAMES[a]).join(' or ')}</dd></>}
             <dt>Abilities</dt><dd><ul>{cls.abilities.map((a) => <li key={a}>{a}</li>)}</ul></dd>
           </dl>
 
@@ -211,7 +302,7 @@ export function ClassStep({ c, set }: StepProps) {
                     return (
                       <tr key={a}>
                         <th>{ABILITY_NAMES[a]}{prime && ' (prime)'}</th>
-                        <td>{base[a]}</td>
+                        <td>{raced?.[a] ?? base[a]}</td>
                         <td>→ <strong>{s[a]}</strong></td>
                         <td>
                           {lowerable && <>
@@ -242,29 +333,29 @@ export function ClassStep({ c, set }: StepProps) {
                   const lo = rowAt(cls.id, level).xp, hi = nextLevelXp(cls.id, level);
                   set({ level, xp: c.xp >= lo && (hi === null || c.xp < hi) ? c.xp : lo, hpRolls: c.hpRolls.slice(0, hitDiceRolled(level)) });
                 }}>
-                  {Array.from({ length: maxLevel(cls.id) }, (_, k) => <option key={k} value={k + 1}>{k + 1}</option>)}
+                  {Array.from({ length: cap }, (_, k) => <option key={k} value={k + 1}>{k + 1}</option>)}
                 </select></label>
                 <label>Experience points <input type="number" min={0} step={100} value={c.xp} onChange={(e) => {
                   const xp = Math.max(0, Number(e.target.value) || 0);
-                  const level = levelForXp(cls.id, xp);
+                  const level = Math.min(cap, levelForXp(cls.id, xp));
                   set({ xp, level, hpRolls: c.hpRolls.slice(0, hitDiceRolled(level)) });
                 }} /></label>
                 <span className="note">
-                  {nextLevelXp(cls.id, c.level) !== null ? `${nextLevelXp(cls.id, c.level)!.toLocaleString('en-US')} XP for level ${c.level + 1}` : `Maximum level (${maxLevel(cls.id)})`}
+                  {c.level < cap && nextLevelXp(cls.id, c.level) !== null ? `${nextLevelXp(cls.id, c.level)!.toLocaleString('en-US')} XP for level ${c.level + 1}` : `Maximum level (${cap}${cap < maxLevel(cls.id) ? ` for a ${race.name.toLowerCase()}` : ''})`}
                   {xpBonus(c, s) ? `; earns ${xpBonus(c, s) > 0 ? '+' : ''}${xpBonus(c, s)}% XP (prime requisite)` : ''}
                 </span>
               </div>
 
               <h4>Roll your hit points</h4>
-              <p className="note">One d{cls.hitDie} per level up to 9th, with your Constitution modifier ({sign(stdMod(s.CON))}); at least 1 per die. {c.level > 9 ? `After 9th level, +${fixedHpAfterNinth(cls.id, c.level)} hit points in all, with no Constitution modifier.` : ''}</p>
+              <p className="note">One d{hd} per level up to 9th, with your Constitution modifier ({sign(stdMod(s.CON))}); at least 1 per die. {c.level > 9 ? `After 9th level, +${fixedHpAfterNinth(cls.id, c.level)} hit points in all, with no Constitution modifier.` : ''}</p>
               <label className="check"><input type="checkbox" checked={c.rerollLow} onChange={(e) => set({ rerollLow: e.target.checked })} />
                 Optional rule: re-roll 1s and 2s at 1st level</label>
               <div className="hp-rolls">
                 {Array.from({ length: hitDiceRolled(c.level) }, (_, k) => {
                   const r = c.hpRolls[k];
                   const rollOne = () => {
-                    let x = die(cls.hitDie);
-                    while (k === 0 && c.rerollLow && x <= 2) x = die(cls.hitDie);
+                    let x = die(hd);
+                    while (k === 0 && c.rerollLow && x <= 2) x = die(hd);
                     const hpRolls = [...c.hpRolls]; hpRolls[k] = x;
                     set({ hpRolls });
                   };
@@ -272,7 +363,7 @@ export function ClassStep({ c, set }: StepProps) {
                   return (
                     <div key={k} className="row">
                       <span className="hp-level">Level {k + 1}</span>
-                      <button className={r === undefined ? 'primary' : ''} disabled={!ready} onClick={rollOne}>{r === undefined ? `Roll 1d${cls.hitDie}` : 'Roll again'}</button>
+                      <button className={r === undefined ? 'primary' : ''} disabled={!ready} onClick={rollOne}>{r === undefined ? `Roll 1d${hd}` : 'Roll again'}</button>
                       {r !== undefined && <span>rolled {r} → {Math.max(1, r + stdMod(s.CON))}</span>}
                     </div>
                   );
@@ -292,11 +383,15 @@ export function FaithStep({ c, set }: StepProps) {
   const [showAll, setShowAll] = useState(false);
   const cls = c.classId ? classById(c.classId) : undefined;
   if (!c.homeland || !cls) return <section><h2>Choose your alignment and faith</h2><p className="warn">Choose a homeland and class first.</p></section>;
-  const home = (HOMELAND_FAITHS[c.homeland] ?? []).filter((id) => godsOf(id).length);
+  const druids = cls.id === 'druid' || cls.id === 'bard';   // nature priests: the druid-only gods too
+  const gods = (id: string) => godsOf(id, druids);
+  const demi = raceOf(c).id !== 'human' && !['half-elf', 'half-orc'].includes(raceOf(c).id);
+  const home = [...new Set([...(HOMELAND_FAITHS[c.homeland] ?? []), ...(demi ? ['the-demihumans-and-humanoids'] : [])])].filter((id) => gods(id).length);
   const everyFaith = showAll || home.length === 0;   // Veyrecourt has no faith of its own
-  const faithIds = everyFaith ? PG.faiths.map((f) => f.id).filter((id) => godsOf(id).length) : home;
-  const god = c.faith && c.god && c.god !== 'The Lamp' ? godsOf(c.faith).find((g) => g.name === c.god) : undefined;
-  const allowed: Alignment[] = cls.serves === 'lamp' ? ['L', 'N'] : cls.serves === 'god' && god ? allowedAlignments(god) : ['L', 'N', 'C'];
+  const faithIds = everyFaith ? PG.faiths.map((f) => f.id).filter((id) => gods(id).length) : home;
+  const god = c.faith && c.god && c.god !== 'The Lamp' ? gods(c.faith).find((g) => g.name === c.god) : undefined;
+  const byGod: Alignment[] = cls.serves === 'lamp' ? ['L', 'N'] : cls.serves === 'god' && god ? allowedAlignments(god) : ['L', 'N', 'C'];
+  const allowed = byGod.filter((a) => !cls.alignments || cls.alignments.includes(a));
   const needsGod = cls.serves === 'god';
   return (
     <section>
@@ -307,20 +402,21 @@ export function FaithStep({ c, set }: StepProps) {
         <p>A lampkeeper serves the <strong>Path of the Lamp</strong>, not a god, and must be Lawful or Neutral.</p>
       ) : (
         <>
-          <p>{needsGod ? 'Choose the god you serve.' : 'Anyone may honor a god, or none. This is optional for your class.'}</p>
+          <p>{needsGod ? (cls.id === 'paladin' ? 'Choose the god whose holy order you serve: a paladin must be Lawful, so their god must accept Lawful followers.' : 'Choose the god you serve.') : druids ? 'Druids and bards serve nature and the gods who personify it; choosing one is optional, and the gods served only by druids are listed too.' : 'Anyone may honor a god, or none. This is optional for your class.'}</p>
+          {cls.alignments && <p className="note">{cls.name}s must be {cls.alignments.map((a) => ALIGNMENT_NAMES[a]).join(' or ')}.</p>}
           <label className="check"><input type="checkbox" checked={showAll} onChange={(e) => setShowAll(e.target.checked)} />
             Show the faiths of every land</label>
           {faithIds.map((fid) => {
             const f = faithById(fid);
-            const gods = godsOf(fid);
+            const list = gods(fid);
             return (
               <details key={fid} open={!everyFaith || c.faith === fid}>
                 <summary>{f.title}</summary>
                 {f.text.map((t, i) => <p key={i} className="faith-text"><Inline text={t.replace(/^- /, '')} /></p>)}
                 {f.forClerics.map((t, i) => <p key={i} className="faith-text clerics"><Inline text={t} /></p>)}
                 <div className="grid gods">
-                  {gods.map((g) => {
-                    const ok = !c.alignment || allowedAlignments(g).includes(c.alignment);
+                  {list.map((g) => {
+                    const ok = (!c.alignment || allowedAlignments(g).includes(c.alignment)) && (!cls.alignments || !needsGod || allowedAlignments(g).some((a) => cls.alignments!.includes(a)));
                     return (
                       <button key={g.name} className={`card ${c.faith === fid && c.god === g.name ? 'on' : ''}`}
                         onClick={() => set({ faith: fid, god: g.name, alignment: allowedAlignments(g).includes(c.alignment as Alignment) ? c.alignment : undefined, bought: {} })}>
@@ -448,7 +544,7 @@ export function EquipmentStep({ c, set }: StepProps) {
       {c.gold !== undefined && (
         <table className="shop">
           <thead><tr><th colSpan={c.detailedEncumbrance ? 5 : 4}>Weapons</th></tr></thead>
-          <tbody>{WEAPONS.map((w) => <ItemRow key={w.name} item={w} c={c} set={set} usable={canUseWeapon(cls, w.name, fav)} tag={fav.includes(w.name) ? 'favored' : undefined} />)}</tbody>
+          <tbody>{WEAPONS.map((w) => <ItemRow key={w.name} item={w} c={c} set={set} usable={weaponOk(c, w.name)} tag={fav.includes(w.name) ? 'favored' : undefined} />)}</tbody>
           <thead><tr><th colSpan={c.detailedEncumbrance ? 5 : 4}>Armour</th></tr></thead>
           <tbody>{ARMOUR.map((w) => <ItemRow key={w.name} item={w} c={c} set={set} usable={armourOk(w)} />)}</tbody>
           <thead><tr><th colSpan={c.detailedEncumbrance ? 5 : 4}>Ammunition</th></tr></thead>
@@ -511,10 +607,13 @@ export function SpellsStep({ c, set }: StepProps) {
     </div>
   );
 
-  const intro = cls.id === 'lampkeeper' || cls.id === 'cleric'
-    ? <p>{cls.id === 'lampkeeper' ? 'Lampkeepers use the cleric class: they' : 'Clerics'} receive no spells at 1st level. From 2nd level they pray each morning for any spells on the cleric list they are of high enough level to cast.</p>
+  const late = cls.spellsFromLevel ?? (cls.spellsAtFirst ? 1 : 2);
+  const intro = cls.id === 'lampkeeper' || cls.id === 'cleric' || (late > 1 && !slots.arcane)
+    ? <p>{cls.id === 'lampkeeper' ? 'Lampkeepers use the cleric class: they' : `${cls.name}s`} receive no spells before {ordinal(late)} level. From then on they pray each morning for any spells on the {cls.spellList} list they are of high enough level to cast.</p>
+    : cls.id === 'druid'
+      ? <p>A druid prays each morning for spells from the druid list, choosing again every day.</p>
     : slots.arcane
-      ? <p>{cls.name === 'Elf' ? 'Elves' : 'Magic-users'} cast spells from a spell book, memorising each morning as many spells as they can cast that day, chosen from the book. Your referee chooses the spells in your book, or lets you choose them. A spell can be memorised more than once.</p>
+      ? <p>{cls.name === 'Elf' ? 'Elves' : `${cls.name}s`} cast spells from a spell book, memorising each morning as many spells as they can cast that day, chosen from the book. Your referee chooses the spells in your book, or lets you choose them. A spell can be memorised more than once.</p>
       : <p>A shaman prays each morning for spells from their list, choosing again every day. Your homeland’s swaps replace some druid spells with cleric spells (marked below).</p>;
 
   return (

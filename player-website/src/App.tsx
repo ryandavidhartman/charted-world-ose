@@ -11,7 +11,7 @@ const STORE = 'charted-world-character';
 const STEPS: { title: string; short: string; Body: (p: StepProps) => React.ReactNode }[] = [
   { title: 'Ability scores', short: '1 Abilities', Body: AbilitiesStep },
   { title: 'Homeland', short: '2 Homeland', Body: HomelandStep },
-  { title: 'Class', short: '3 Class', Body: ClassStep },
+  { title: 'Race and class', short: '3 Class', Body: ClassStep },
   { title: 'Alignment and faith', short: '4 Faith', Body: FaithStep },
   { title: 'Spells', short: 'Spells', Body: SpellsStep },
   { title: 'Languages', short: '5 Languages', Body: LanguagesStep },

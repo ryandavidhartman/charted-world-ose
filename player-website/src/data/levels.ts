@@ -6,7 +6,8 @@ export interface LevelRow { level: number; xp: number; hd: string; thac0: number
 
 const TABLE: Record<ClassId, keyof typeof PROGRESSION> = {
   cleric: 'Cleric', fighter: 'Fighter', 'magic-user': 'Magic-User', thief: 'Thief', dwarf: 'Dwarf', elf: 'Elf',
-  halfling: 'Halfling', shaman: 'Druid', lampkeeper: 'Cleric',
+  halfling: 'Halfling', shaman: 'Druid', lampkeeper: 'Cleric', acrobat: 'Acrobat', assassin: 'Assassin', barbarian: 'Barbarian',
+  bard: 'Bard', druid: 'Druid', illusionist: 'Illusionist', knight: 'Knight', paladin: 'Paladin', ranger: 'Ranger',
 };
 export const progression = (cls: ClassId): readonly LevelRow[] => PROGRESSION[TABLE[cls]];
 export const maxLevel = (cls: ClassId) => progression(cls).length;
@@ -45,6 +46,30 @@ export function thiefSkills(level: number): string {
   return `Thief skills: climb sheer surfaces ${cs}%, find/remove traps ${tr}%, hear noise ${hn} (d6), hide in shadows ${hs}%, move silently ${ms}%, open locks ${ol}%, pick pockets ${pp}%.`;
 }
 
+// ---- the Advanced classes' skills (OSE pp. 43, 45, 47, 65) ---------------------------------------
+const ACROBAT = [
+  [87, 25, 10, 20, 60], [88, 25, 15, 25, 65], [89, 25, 20, 30, 70], [90, 33, 25, 35, 75], [91, 33, 30, 40, 80], [92, 33, 33, 43, 85],
+  [93, 33, 36, 46, 90], [94, 50, 40, 50, 95], [95, 50, 43, 53, 99], [96, 50, 46, 56, 99], [97, 50, 50, 60, 99], [98, 66, 53, 63, 99],
+  [99, 66, 56, 66, 99], [99, 75, 60, 70, 99],
+] as const;
+const ASSASSIN = [
+  [0, 87, '1–2', 10, 20], [0, 88, '1–2', 15, 25], [0, 89, '1–3', 20, 30], [-1, 90, '1–3', 25, 35], [-1, 91, '1–3', 30, 40],
+  [-2, 92, '1–3', 33, 43], [-2, 93, '1–4', 36, 46], [-3, 94, '1–4', 40, 50], [-3, 95, '1–4', 43, 53], [-4, 96, '1–4', 46, 56],
+  [-4, 97, '1–5', 50, 60], [-5, 98, '1–5', 53, 63], [-5, 99, '1–5', 56, 66], [-6, 99, '1–5', 60, 70],
+] as const;
+const BARBARIAN = [
+  [87, 10, 20], [88, 15, 25], [89, 20, 30], [90, 25, 35], [91, 30, 37], [92, 33, 40], [93, 36, 42], [94, 40, 44], [95, 43, 46],
+  [96, 46, 48], [97, 50, 50], [98, 53, 50], [99, 56, 50], [99, 60, 50],
+] as const;
+const at = <T,>(t: readonly T[], level: number) => t[Math.min(level, t.length) - 1];
+export function classSkills(kind: string, level: number): string {
+  if (kind === 'acrobat') { const [cs, fa, hs, ms, tw] = at(ACROBAT, level); return `Acrobat skills: climb sheer surfaces ${cs}%, falling ${fa}%, hide in shadows ${hs}%, move silently ${ms}%, tightrope walking ${tw}%.`; }
+  if (kind === 'assassin') { const [as, cs, hn, hs, ms] = at(ASSASSIN, level); return `Assassin skills: climb sheer surfaces ${cs}%, hear noise ${hn} (d6), hide in shadows ${hs}%, move silently ${ms}%; victims of assassination save at ${as ? as : '±0'}.`; }
+  if (kind === 'barbarian') { const [cs, hu, ms] = at(BARBARIAN, level); return `Barbarian skills (in the wilderness): climb sheer surfaces ${cs}%, hide in undergrowth ${hu}%, move silently ${ms}%.`; }
+  if (kind === 'ranger') return `Tracking: ${Math.min(110, 10 + level * 10)}%.`;
+  return thiefSkills(level);
+}
+
 // ---- turning the undead (OSE p51): by the undead's Hit Dice ------------------------------------
 const TURN_COLS = ['1', '2', '2*', '3', '4', '5', '6', '7–9'];
 const TURN = [
@@ -73,7 +98,7 @@ export function spellList(cls: ClassId, homeland?: string): Record<number, Spell
   const kind = classById(cls).spellList as SpellList | undefined;
   if (!kind) return {};
   const src = SPELL_LISTS[kind] as Record<string, readonly { name: string; duration: string; range: string; page: number }[]>;
-  const summary = (name: string, list: SpellList) => SPELLS[list].find((s) => s.name === base(name))?.summary;
+  const summary = (name: string, list: SpellList) => SPELLS[list]?.find((s) => s.name === base(name))?.summary;
   const out: Record<number, SpellInfo[]> = {};
   for (const [lv, spells] of Object.entries(src)) {
     out[Number(lv)] = spells.map((s) => {

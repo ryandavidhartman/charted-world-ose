@@ -6,7 +6,7 @@ import fontkit from '@pdf-lib/fontkit';
 import { classById, initiativeMod, openDoors, stdMod, chaReactions } from './data/ose';
 import { rowAt } from './data/levels';
 import { homelandById } from './data/setting';
-import { encumbrance, finalScores, freeItems, itemByName, movement, type Character } from './lib/character';
+import { encumbrance, raceOf, finalScores, freeItems, itemByName, movement, type Character } from './lib/character';
 import type { SheetData } from './lib/sheet';
 
 import { OFFICIAL_FILES, base, type OfficialVariant } from './officialFiles';
@@ -30,15 +30,15 @@ export function officialFields(c: Character, d: SheetData, v: OfficialVariant): 
   const h = c.homeland ? homelandById(c.homeland) : undefined;
   const row = cls ? rowAt(cls.id, c.level) : undefined;
   const t: Record<string, string> = {};
-  const demihuman = cls && ['dwarf', 'elf', 'halfling'].includes(cls.id);
+  const race = raceOf(c);
   t['Name'] = c.name; t['Class'] = cls?.name ?? ''; t['Level'] = String(c.level);
-  t['Race'] = demihuman ? cls!.name : `Human${d.people !== '—' ? ` (${d.people.replace(/^The /, '')})` : ''}`;
+  t['Race'] = race.id !== 'human' ? race.name : `Human${d.people !== '—' ? ` (${d.people.replace(/^The /, '')})` : ''}`;
   t['Alignment'] = d.alignment === '—' ? '' : d.alignment;
   t['Title'] = '';
   if (s) {
     for (const a of ['STR', 'INT', 'WIS', 'DEX', 'CON', 'CHA'] as const) t[a] = String(s[a]);
     t['STR Melee Mod'] = sign(stdMod(s.STR));
-    t['DEX Missile Mod'] = sign(stdMod(s.DEX) + (cls?.id === 'halfling' ? 1 : 0));
+    t['DEX Missile Mod'] = sign(stdMod(s.DEX) + (race.id === 'halfling' ? 1 : 0));
     t['DEX AC Mod'] = sign(stdMod(s.DEX));
     t['CON HP Mod'] = sign(stdMod(s.CON));
     t['Magic Save Mod'] = sign(stdMod(s.WIS));
@@ -55,11 +55,12 @@ export function officialFields(c: Character, d: SheetData, v: OfficialVariant): 
   }
   t['HP'] = d.hp === '—' ? '' : d.hp; t['Max HP'] = t['HP'];
   t['AC'] = d.ac === '—' ? '' : d.ac;
-  // adventuring skills: demihumans listen at doors on 2-in-6; dwarves find room traps, elves secret doors
-  t['Forage'] = '1'; t['Hunt'] = '1';
-  t['Find Room Trap'] = cls?.id === 'dwarf' ? '2' : '1';
-  t['Find Secret Door'] = cls?.id === 'elf' ? '2' : '1';
-  t['Listen at Door'] = demihuman ? '2' : '1';
+  // adventuring skills, by race; barbarians and rangers forage and hunt for the party
+  const wild = cls?.id === 'barbarian' || cls?.id === 'ranger';
+  t['Forage'] = wild ? '2' : '1'; t['Hunt'] = wild ? '5' : '1';
+  t['Find Room Trap'] = String(race.roomTraps);
+  t['Find Secret Door'] = String(race.secretDoors);
+  t['Listen at Door'] = String(race.listen);
   const mv = movement(c);
   t['Encounter Movement'] = `${mv.encounter}'`; t['Exporation Movement'] = `${mv.base}'`; t['Overland Movement'] = String(mv.overland);
   if (c.detailedEncumbrance && v === 'standard') {
@@ -104,7 +105,7 @@ export function officialFields(c: Character, d: SheetData, v: OfficialVariant): 
     ...d.background.filter((b) => b.value).map((b) => `${b.label}: ${b.value}`),
     d.notes,
   ].filter(Boolean).join('\n');
-  return { text: t, literate: !!s && s.INT >= 9 };
+  return { text: t, literate: !!s && s.INT >= 9 && !(cls?.id === 'barbarian' && c.level === 1) };
 }
 
 /** The official sheet, filled in and still editable, followed by the Charted World pages. */

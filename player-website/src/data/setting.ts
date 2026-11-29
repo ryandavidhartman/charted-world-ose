@@ -51,7 +51,10 @@ const HOMELAND_PEOPLE: Record<string, string> = {
   'the-tavoruk-clans': 'The Tavoruk clans', amaret: 'Amareti', sylvaine: 'Elves', deepcairn: 'Dwarves',
   'the-five-hollows': 'Halflings',
 };
-export function peopleFor(homeland: string, cls?: ClassId): string {
+export function peopleFor(homeland: string, cls?: ClassId, race?: string): string {
+  if (race === 'elf' || race === 'drow') return 'Elves';
+  if (race === 'dwarf' || race === 'duergar') return 'Dwarves';
+  if (race === 'halfling') return 'Halflings';
   if (cls === 'elf') return 'Elves';
   if (cls === 'dwarf') return 'Dwarves';
   if (cls === 'halfling') return 'Halflings';
@@ -67,15 +70,15 @@ const DEMIHUMAN_ALSO: Record<string, string[]> = {
   dwarf: ['callowmere', 'the-fjordlands', 'saltmere'],
   halfling: ['callowmere', 'valdren-the-tuath', 'valdren-the-aurelians', 'corallis', 'saltmere'],
 };
-export function classAllowed(cls: ClassDef, homeland: string): { ok: boolean; why?: string } {
+export function classAllowed(cls: ClassDef, homeland: string, advanced = false): { ok: boolean; why?: string } {
   const home = DEMIHUMAN_HOMES[homeland];
-  if (home) return home === cls.id ? { ok: true } : { ok: false, why: `Characters from this homeland are ${home}s.` };
+  if (home && !advanced) return home === cls.id ? { ok: true } : { ok: false, why: `Characters from this homeland are ${home}s.` };
   if (cls.homelands && !cls.homelands.includes(homeland))
     return { ok: false, why: cls.id === 'shaman' ? 'Shamans come from Torghul and the Clans of Tavoruk.' : 'Lampkeepers come from Qasirah.' };
   if (cls.id in DEMIHUMAN_ALSO && !DEMIHUMAN_ALSO[cls.id].includes(homeland))
     return { ok: false, why: `No ${cls.id} families live in this land.` };
   if (homeland === 'torghul' || homeland === 'the-tavoruk-clans')
-    if (cls.id === 'cleric') return { ok: false, why: 'In Torghul and the Tavoruk clans, priests are shamans.' };
+    if (cls.id === 'cleric' || cls.id === 'druid' || cls.id === 'paladin') return { ok: false, why: 'In Torghul and the Tavoruk clans, priests are shamans.' };
   return { ok: true };
 }
 
@@ -115,13 +118,13 @@ export function allowedAlignments(god: God): Alignment[] {
 
 const baseName = (full: string) => full.split(',')[0].trim();
 
-export function godsOf(faithId: string): God[] {
+export function godsOf(faithId: string, druids = false): God[] {
   const f = faithById(faithId);
   const weapons = f.favoredWeapons as Record<string, string>;
   const out: God[] = [];
   for (const g of f.gods) {
     const name = baseName(g.name);
-    if (NO_CLERICS.has(name)) continue; // the Old Faith: only Diancecht, Arawn and the Hound take clerics
+    if (NO_CLERICS.has(name) && !druids) continue; // the Old Faith: only Diancecht, Arawn and the Hound take clerics
     const favored = Object.entries(weapons).find(([k]) => k.toLowerCase() === name.toLowerCase())?.[1];
     out.push({ name, full: g.name, alignment: g.alignment as Alignment, favored, faith: faithId, warning: WARNINGS[name] });
   }

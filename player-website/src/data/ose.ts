@@ -12,9 +12,10 @@ export type Alignment = 'L' | 'N' | 'C';
 export const ALIGNMENT_NAMES: Record<Alignment, string> = { L: 'Lawful', N: 'Neutral', C: 'Chaotic' };
 
 export type ClassId =
-  | 'cleric' | 'fighter' | 'magic-user' | 'thief' | 'dwarf' | 'elf' | 'halfling' | 'shaman' | 'lampkeeper';
+  | 'cleric' | 'fighter' | 'magic-user' | 'thief' | 'dwarf' | 'elf' | 'halfling' | 'shaman' | 'lampkeeper'
+  | 'acrobat' | 'assassin' | 'barbarian' | 'bard' | 'druid' | 'illusionist' | 'knight' | 'paladin' | 'ranger';
 
-export type SpellList = 'magic-user' | 'druid' | 'cleric';
+export type SpellList = 'magic-user' | 'druid' | 'cleric' | 'illusionist';
 
 export interface ClassDef {
   id: ClassId;
@@ -28,9 +29,18 @@ export interface ClassDef {
   armour: string;
   weapons: string;
   /** Which weapons the class may use; the god's favored weapon is added separately for clerics and shamans. */
-  weaponRule: 'any' | 'blunt' | 'mu' | 'druid' | 'small-normal' | 'halfling';
+  weaponRule: 'any' | 'blunt' | 'mu' | 'druid' | 'small-normal' | 'halfling' | 'acrobat' | 'bard' | 'knight';
+  /** Classic Fantasy, Advanced Fantasy, or both. Classic demihumans are race and class at once. */
+  mode: 'classic' | 'advanced' | 'both';
+  /** OSE's optional larger hit dice (p13). */
+  hitDieAdvanced?: number;
+  alignments?: Alignment[];
+  /** Class skills that improve with level. */
+  skills?: 'thief' | 'acrobat' | 'assassin' | 'barbarian' | 'ranger';
   /** Armour the class may wear: leather/chain/plate, and whether shields are allowed. */
   armourAllowed: { armours: ('Leather' | 'Chain mail' | 'Plate mail')[]; shield: boolean };
+  /** Spells begin at this class level (paladins 9th, rangers 8th, bards 2nd). */
+  spellsFromLevel?: number;
   spellsAtFirst: number;
   spellList?: SpellList;
   languages?: string[];      // demihuman class languages ("Common" is Aurelian in the Charted World)
@@ -42,6 +52,7 @@ export interface ClassDef {
 
 export const CLASSES: ClassDef[] = [
   {
+    mode: 'both', hitDieAdvanced: 8,
     id: 'cleric', name: 'Cleric', hitDie: 6, primes: ['WIS'], minimums: {}, maxLevel: 14, xpToSecond: 1500,
     saves: [11, 12, 14, 16, 15], armour: 'Any, including shields', weapons: 'Blunt weapons only, and your god’s favored weapon',
     weaponRule: 'blunt', armourAllowed: { armours: ['Leather', 'Chain mail', 'Plate mail'], shield: true },
@@ -53,6 +64,7 @@ export const CLASSES: ClassDef[] = [
     ],
   },
   {
+    mode: 'both', hitDieAdvanced: 10,
     id: 'fighter', name: 'Fighter', hitDie: 8, primes: ['STR'], minimums: {}, maxLevel: 14, xpToSecond: 2000,
     saves: [12, 13, 14, 15, 16], armour: 'Any, including shields', weapons: 'Any',
     weaponRule: 'any', armourAllowed: { armours: ['Leather', 'Chain mail', 'Plate mail'], shield: true },
@@ -60,6 +72,7 @@ export const CLASSES: ClassDef[] = [
     abilities: ['Trained in all weapons and armour.', 'May build a stronghold; a title at 9th level.'],
   },
   {
+    mode: 'both',
     id: 'magic-user', name: 'Magic-User', hitDie: 4, primes: ['INT'], minimums: {}, maxLevel: 14, xpToSecond: 2500,
     saves: [13, 14, 13, 16, 15], armour: 'None', weapons: 'Dagger, staff (optional)',
     weaponRule: 'mu', armourAllowed: { armours: [], shield: false },
@@ -67,6 +80,7 @@ export const CLASSES: ClassDef[] = [
     abilities: ['Arcane magic: one 1st-level spell a day, from a spell book (your referee may choose the spells in it).'],
   },
   {
+    mode: 'both', hitDieAdvanced: 6, skills: 'thief',
     id: 'thief', name: 'Thief', hitDie: 4, primes: ['DEX'], minimums: {}, maxLevel: 14, xpToSecond: 1200,
     saves: [13, 14, 13, 16, 15], armour: 'Leather, no shields', weapons: 'Any',
     weaponRule: 'any', armourAllowed: { armours: ['Leather'], shield: false },
@@ -78,6 +92,7 @@ export const CLASSES: ClassDef[] = [
     ],
   },
   {
+    mode: 'classic', hitDieAdvanced: 10,
     id: 'dwarf', name: 'Dwarf', hitDie: 8, primes: ['STR'], minimums: { CON: 9 }, maxLevel: 12, xpToSecond: 2200,
     saves: [8, 9, 10, 13, 12], armour: 'Any, including shields', weapons: 'Small or normal-sized (no longbows or two-handed swords)',
     weaponRule: 'small-normal', armourAllowed: { armours: ['Leather', 'Chain mail', 'Plate mail'], shield: true },
@@ -88,6 +103,7 @@ export const CLASSES: ClassDef[] = [
     ],
   },
   {
+    mode: 'classic', hitDieAdvanced: 8,
     id: 'elf', name: 'Elf', hitDie: 6, primes: ['INT', 'STR'], minimums: { INT: 9 }, maxLevel: 10, xpToSecond: 4000,
     saves: [12, 13, 13, 15, 15], armour: 'Any, including shields', weapons: 'Any',
     weaponRule: 'any', armourAllowed: { armours: ['Leather', 'Chain mail', 'Plate mail'], shield: true },
@@ -99,6 +115,7 @@ export const CLASSES: ClassDef[] = [
     ],
   },
   {
+    mode: 'classic',
     id: 'halfling', name: 'Halfling', hitDie: 6, primes: ['DEX', 'STR'], minimums: { CON: 9, DEX: 9 }, maxLevel: 8, xpToSecond: 2000,
     saves: [8, 9, 10, 13, 12], armour: 'Any appropriate to size, including shields', weapons: 'Small weapons: club, crossbow, dagger, hand axe, javelin, mace, shortbow, short sword, sling, spear, staff, sword (two-handed), war hammer',
     weaponRule: 'halfling', armourAllowed: { armours: ['Leather', 'Chain mail', 'Plate mail'], shield: true },
@@ -110,6 +127,7 @@ export const CLASSES: ClassDef[] = [
     ],
   },
   {
+    mode: 'both', hitDieAdvanced: 8,
     id: 'shaman', name: 'Shaman', hitDie: 6, primes: ['WIS'], minimums: {}, maxLevel: 14, xpToSecond: 2000,
     saves: [11, 12, 14, 16, 15], armour: 'Leather, wooden shields',
     weapons: 'Club, dagger, sling, spear, staff, and your god’s favored weapon',
@@ -124,6 +142,7 @@ export const CLASSES: ClassDef[] = [
     ],
   },
   {
+    mode: 'both', hitDieAdvanced: 8,
     id: 'lampkeeper', name: 'Lampkeeper (cleric)', hitDie: 6, primes: ['WIS'], minimums: {}, maxLevel: 14, xpToSecond: 1500,
     saves: [11, 12, 14, 16, 15], armour: 'Any, including shields', weapons: 'Blunt weapons only',
     weaponRule: 'blunt', armourAllowed: { armours: ['Leather', 'Chain mail', 'Plate mail'], shield: true },
@@ -132,6 +151,105 @@ export const CLASSES: ClassDef[] = [
       'Uses the cleric class; draws power from the Lamp, not a god. Must be Lawful or Neutral.',
       'Turns undead and ghuls at +1 level (at 1st level: skeleton 5+, zombie 7+, ghoul 9+).',
       'The lamp is your holy symbol. Never take payment for healing or for water; never light anything stolen with your lamp’s flame.',
+    ],
+  },
+  {
+    mode: 'advanced', hitDieAdvanced: 6, skills: 'acrobat', id: 'acrobat', name: 'Acrobat', hitDie: 4, primes: ['DEX'], minimums: {}, maxLevel: 14, xpToSecond: 1200,
+    saves: [13, 14, 13, 16, 15], armour: 'Leather, no shields', weapons: 'Missile weapons; dagger, short sword, sword; pole arm, spear, staff',
+    weaponRule: 'acrobat', armourAllowed: { armours: ['Leather'], shield: false }, spellsAtFirst: 0, cannotLower: ['STR'], serves: 'none',
+    abilities: [
+      'Acrobat skills: climb sheer surfaces 87%, falling 25%, hide in shadows 10%, move silently 20%, tightrope walking 60%.',
+      'Evasion: no +2 bonus for foes when retreating from melee.',
+      'Jumping: clear a 10′ pit with a 20′ run-up (20′ with a pole); vault a 10′ wall with a pole.',
+      'Tumbling attack: after falling or jumping 10′ or more, a melee attack for double damage (+4 to hit an unaware foe).',
+    ],
+  },
+  {
+    mode: 'advanced', hitDieAdvanced: 6, skills: 'assassin', id: 'assassin', name: 'Assassin', hitDie: 4, primes: ['DEX'], minimums: {}, maxLevel: 14, xpToSecond: 1500,
+    saves: [13, 14, 13, 16, 15], armour: 'Leather, shields', weapons: 'Any', alignments: ['N', 'C'],
+    weaponRule: 'any', armourAllowed: { armours: ['Leather'], shield: true }, spellsAtFirst: 0, cannotLower: ['STR'], serves: 'none',
+    abilities: [
+      'Assassin skills: climb sheer surfaces 87%, hear noise 1–2 (d6), hide in shadows 10%, move silently 20%.',
+      'Assassination: +4 to hit and double damage on an unaware foe from behind; a person hit must save vs. death or die.',
+      'Disguise: each person met has a 2% chance a day of seeing through it.',
+      'Poisoning: victims of the assassin’s poisons save at −2.',
+      'May not be Lawful.',
+    ],
+  },
+  {
+    mode: 'advanced', hitDieAdvanced: 10, skills: 'barbarian', id: 'barbarian', name: 'Barbarian', hitDie: 8, primes: ['CON', 'STR'], minimums: { DEX: 9 }, maxLevel: 14, xpToSecond: 2500,
+    saves: [10, 13, 12, 15, 16], armour: 'Leather, chain mail, shields', weapons: 'Any',
+    weaponRule: 'any', armourAllowed: { armours: ['Leather', 'Chain mail'], shield: true }, spellsAtFirst: 0, serves: 'none',
+    abilities: [
+      'Barbarian skills (in the wilderness): climb sheer surfaces 87%, hide in undergrowth 10%, move silently 20%.',
+      'Cure poison: in the wilderness, brew an antidote to natural poisons (one turn per patient; a second save).',
+      'Fear of magic: refuses magic items and spells at first; divine spells from 2nd level, potions 3rd, magic weapons 4th, magic armour 5th, and so on.',
+      'Foraging 2-in-6 and hunting 5-in-6 for the party.',
+      'Illiterate at 1st level.',
+    ],
+  },
+  {
+    mode: 'advanced', id: 'bard', name: 'Bard', hitDie: 6, primes: ['CHA'], minimums: { DEX: 9, INT: 9 }, maxLevel: 14, xpToSecond: 2000,
+    saves: [13, 14, 13, 16, 15], armour: 'Leather, chain mail, no shields', weapons: 'Missile weapons, one-handed melee weapons',
+    weaponRule: 'bard', armourAllowed: { armours: ['Leather', 'Chain mail'], shield: false }, spellsAtFirst: 0, spellList: 'druid', spellsFromLevel: 2, serves: 'none',
+    abilities: [
+      'Fascinating and charming: music fascinates up to 2 HD of creatures per level in 30′ (not in combat).',
+      'Lore: from 2nd level, a 2-in-6 chance of knowing lore about monsters, magic items or heroes.',
+      'Divine magic: druid spells from 2nd level.',
+      'Learns new languages as they advance.',
+    ],
+  },
+  {
+    mode: 'advanced', hitDieAdvanced: 8, id: 'druid', name: 'Druid', hitDie: 6, primes: ['WIS'], minimums: {}, maxLevel: 14, xpToSecond: 2000,
+    saves: [11, 12, 14, 16, 15], armour: 'Leather, wooden shields', weapons: 'Club, dagger, sling, spear, staff', alignments: ['N'],
+    weaponRule: 'druid', armourAllowed: { armours: ['Leather'], shield: true }, spellsAtFirst: 1, spellList: 'druid', serves: 'none',
+    abilities: [
+      'Divine magic from the druid list; holy symbol a sprig of mistletoe; no metal armour or shields.',
+      'Energy resistance: +2 to saves against lightning and fire.',
+      'Identification: all plants and animals, and pure water.',
+      'Speaks the druids’ secret tongue; learns sylvan tongues from 3rd level.',
+      'Path-finding: the party gets lost in woodland only 1-in-6. Shape change at 7th level.',
+      'Must be Neutral.',
+    ],
+  },
+  {
+    mode: 'advanced', id: 'illusionist', name: 'Illusionist', hitDie: 4, primes: ['INT'], minimums: { DEX: 9 }, maxLevel: 14, xpToSecond: 2500,
+    saves: [13, 14, 13, 16, 15], armour: 'None', weapons: 'Dagger, staff (optional)',
+    weaponRule: 'mu', armourAllowed: { armours: [], shield: false }, spellsAtFirst: 1, spellList: 'illusionist', serves: 'none',
+    abilities: ['Arcane magic: illusionist spells from a spell book; one 1st-level spell a day at 1st level.'],
+  },
+  {
+    mode: 'advanced', hitDieAdvanced: 10, id: 'knight', name: 'Knight', hitDie: 8, primes: ['STR'], minimums: { CON: 9, DEX: 9 }, maxLevel: 14, xpToSecond: 2500,
+    saves: [12, 13, 14, 15, 16], armour: 'Chain mail, plate mail, shields', weapons: 'Melee weapons',
+    weaponRule: 'knight', armourAllowed: { armours: ['Chain mail', 'Plate mail'], shield: true }, spellsAtFirst: 0, serves: 'none',
+    abilities: [
+      'Chivalric code: service, honour and courage; dishonourable deeds earn no XP and may cost the knighthood.',
+      'Horsemanship: judge any steed’s worth; from 5th level, urge it to greater speed once a day.',
+      'Mounted combat: +1 to hit when mounted.',
+      'Strength of will: immune to supernatural fear.',
+    ],
+  },
+  {
+    mode: 'advanced', hitDieAdvanced: 10, id: 'paladin', name: 'Paladin', hitDie: 8, primes: ['STR', 'WIS'], minimums: { CHA: 9 }, maxLevel: 14, xpToSecond: 2750,
+    saves: [10, 11, 12, 13, 14], armour: 'Any, including shields', weapons: 'Any', alignments: ['L'],
+    weaponRule: 'any', armourAllowed: { armours: ['Leather', 'Chain mail', 'Plate mail'], shield: true }, spellsAtFirst: 0, spellList: 'cleric', spellsFromLevel: 9, serves: 'god',
+    abilities: [
+      'Laying on hands: once a day, heal 2 hit points per level; from 5th level, cure disease once a week.',
+      'Turning the undead from 3rd level, as a cleric two levels lower.',
+      'Divine magic: cleric spells from 9th level. Must carry a holy symbol.',
+      'Vow of humility: keeps few magic items. Must be Lawful.',
+    ],
+  },
+  {
+    mode: 'advanced', hitDieAdvanced: 10, skills: 'ranger', id: 'ranger', name: 'Ranger', hitDie: 8, primes: ['STR'], minimums: { CON: 9, WIS: 9 }, maxLevel: 14, xpToSecond: 2250,
+    saves: [12, 13, 14, 15, 16], armour: 'Leather, chain mail, shields', weapons: 'Any', alignments: ['L', 'N'],
+    weaponRule: 'any', armourAllowed: { armours: ['Leather', 'Chain mail'], shield: true }, spellsAtFirst: 0, spellList: 'druid', spellsFromLevel: 8, serves: 'none',
+    abilities: [
+      'Tracking: 20% at 1st level.',
+      'Stealth (in the wilderness): hide 50%, move silently 50%.',
+      'Foraging 2-in-6 and hunting 5-in-6 for the party.',
+      'Giant slayer: +1 to hit and damage giants and their kin (+2 from 4th level, +3 from 9th).',
+      'Limited possessions: keeps only what they can carry. Druid spells from 8th level. Must be Lawful or Neutral.',
     ],
   },
 ];
@@ -171,6 +289,11 @@ function singlePrimeXp(score: number) { return score <= 5 ? -20 : score <= 8 ? -
 export function xpModifier(cls: ClassDef, s: Record<Ability, number>): number {
   if (cls.id === 'elf') return s.INT >= 16 && s.STR >= 13 ? 10 : s.INT >= 13 && s.STR >= 13 ? 5 : 0;
   if (cls.id === 'halfling') return s.DEX >= 13 && s.STR >= 13 ? 10 : s.DEX >= 13 || s.STR >= 13 ? 5 : 0;
+  // barbarians (CON, STR) and paladins (STR, WIS): 13 in either gives +5%, 16 in both +10%
+  if (cls.id === 'barbarian' || cls.id === 'paladin') {
+    const [a, b] = cls.primes.map((p) => s[p]);
+    return a >= 16 && b >= 16 ? 10 : a >= 13 || b >= 13 ? 5 : 0;
+  }
   return singlePrimeXp(s[cls.primes[0]]);
 }
 
@@ -213,13 +336,17 @@ export const GEAR: Item[] = [
 const BLUNT = ['Club', 'Mace', 'Sling', 'Staff', 'War hammer'];
 const DRUID = ['Club', 'Dagger', 'Sling', 'Spear', 'Staff'];
 const BIG = ['Longbow', 'Two-handed sword'];
+const MISSILE = ['Crossbow', 'Javelin', 'Longbow', 'Shortbow', 'Sling', 'Dagger', 'Hand axe', 'Silver dagger', 'Spear'];
+const ACROBAT = [...MISSILE, 'Short sword', 'Sword', 'Pole arm', 'Staff'];
+const TWO_HANDED = ['Battle axe', 'Pole arm', 'Staff', 'Two-handed sword', 'Lance'];
+const RANGED_ONLY = ['Crossbow', 'Javelin', 'Longbow', 'Shortbow', 'Sling'];
 // OSE p98: small races use club, crossbow, dagger, hand axe, javelin, mace, shortbow, short sword,
 // sling, spear, staff, sword (two-handed) and war hammer
 const HALFLING_NO = ['Battle axe', 'Lance', 'Longbow', 'Pole arm', 'Two-handed sword'];
 
 /** Whether a class may use a weapon; the god's favored weapon (already mapped to an OSE weapon) is always allowed to clerics and shamans. */
 export function canUseWeapon(cls: ClassDef, weapon: string, favored: string[]): boolean {
-  if (cls.serves === 'god' && favored.includes(weapon)) return true;
+  if (cls.serves === 'god' && cls.weaponRule !== 'any' && favored.includes(weapon)) return true;
   switch (cls.weaponRule) {
     case 'any': return true;
     case 'blunt': return BLUNT.includes(weapon);
@@ -227,7 +354,17 @@ export function canUseWeapon(cls: ClassDef, weapon: string, favored: string[]): 
     case 'druid': return DRUID.includes(weapon);
     case 'small-normal': return !BIG.includes(weapon);
     case 'halfling': return !HALFLING_NO.includes(weapon);
+    case 'acrobat': return ACROBAT.includes(weapon);
+    case 'bard': return MISSILE.includes(weapon) || !TWO_HANDED.includes(weapon);
+    case 'knight': return !RANGED_ONLY.includes(weapon);
   }
+}
+
+/** OSE's size limits on weapons (p98): small races use the small-weapons list; dwarves and duergar no longbows or two-handed swords. */
+export function sizeAllows(size: 'small' | 'small-normal' | undefined, weapon: string): boolean {
+  if (size === 'small') return !HALFLING_NO.includes(weapon);
+  if (size === 'small-normal') return !BIG.includes(weapon);
+  return true;
 }
 
 // ---- spells ------------------------------------------------------------------
@@ -235,7 +372,7 @@ export interface Spell { name: string; duration: string; range: string; summary:
 
 // 1st-level spells, with durations and ranges from the OSE Player's Book; the summaries are short
 // reminders, not the full rules.
-export const SPELLS: Record<SpellList, Spell[]> = {
+export const SPELLS: Partial<Record<SpellList, Spell[]>> = {
   'magic-user': [
     { name: 'Charm Person', duration: 'One or more days', range: '120′', summary: 'One person (save vs. spells) regards the caster as a trusted friend.' },
     { name: 'Detect Magic', duration: '2 turns', range: '60′', summary: 'Enchanted objects, areas and creatures in range glow.' },
