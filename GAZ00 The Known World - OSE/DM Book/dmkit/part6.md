@@ -162,7 +162,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 ### The Clans of Tavoruk {: #secrets-tavoruk }
 
-**It was never Qagwaaz.** In 1259 BC Tezcatlipoca's priests wore the Stallion Clan's hero's face and led its priests into alliance with their god.
+**It was never Qagwaaz.** In 1259 BC Tezcatlipoca himself wore the Stallion Clan's hero's face and led its priests into alliance with him.
 
 **Who knows:** Itzaran, who remembers it fondly. **Might come out:** an old winter-count shows Qagwaaz with a smoking mirror where his foot should be. **Told in:** *When a Prayer Reaches the Wrong Ear*.
 {: .meta }

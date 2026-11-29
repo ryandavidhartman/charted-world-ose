@@ -1302,6 +1302,19 @@ Tiamat, Bahamut, Founders, Gossip, Eyeless Witch and Inpu, and bolds only an
 entry's own page. Not done (user's choice): attack damage for the 21 blocks
 that lack it. The book is now 266 pages.
 
+**Gods book, round 2 (2026-11-28).** Fixed round 1's own slips: the
+Founders' leftover "Statistics: None", Tavoruk's "fifteen centuries" (now
+twenty-five, with his c. 800 BC return and the plateau's raising per the
+timeline), Allat vs Baalshamin, Anubis weighing hearts, the Gossip's hook,
+the Judge's staff; 18 new write-ups reordered so *In the Charted World*
+follows Realm. **Qagwaaz corrected to the timeline in all books:**
+Tezcatlipoca himself wore the hero's face (DM's Book round 1 had wrongly
+made it his priests). Added: a *Dragon powers in play* rule for Tiamat and
+Bahamut, Clerics lines for Grome and Straasha, the Cult of the Hound's
+cleric rules, page links for chapter titles with a parenthetical; Ragnarok
+as a warning in Odin and Hel; the Storm King dropped from the DM's Book's
+notable powers; the PG's Greek clerics: only Poseidon's may ride.
+
 ## Reference
 
 **Which source to trust, when two disagree:**

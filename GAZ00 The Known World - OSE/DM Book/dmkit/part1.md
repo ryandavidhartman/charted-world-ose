@@ -566,7 +566,7 @@ An elder of the Stallion Clan, at a horse-fair on the plateau, 992 AC.
 The jaguar is the sign of the southern god of treachery, whom the Tavoruk name only when they must. The elder did not say how the clan found its way back, and I did not ask; there were young people listening, and it was not my story.
 
 <div class="truth" markdown="1">
-**It was never Qagwaaz.** In 1259 BC Tezcatlipoca's priests spoke to the Stallion Clan's priests wearing their hero's face, and led them into alliance with their god. Tezcatlipoca delights in wearing other faces; his undying high priest still remembers the trick fondly.
+**It was never Qagwaaz.** In 1259 BC Tezcatlipoca himself spoke to the Stallion Clan's priests wearing their hero's face, and led them into alliance with him. Tezcatlipoca delights in wearing other faces; his undying high priest still remembers the trick fondly.
 </div>
 
 ### The god who answered kindly

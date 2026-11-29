@@ -188,6 +188,8 @@ for k, chunk in enumerate(chapters):
     h2, rest = re.match(r'\s*(<h2[^>]*>.*?</h2>)(.*)', chunk, flags=re.S).groups()
     title, cid = text(h2), re.search(r'id="([^"]+)"', h2).group(1)
     titles[title.lower()] = cid
+    short = re.sub(r'\s*\([^)]*\)\s*$', '', title)
+    titles.setdefault(short.lower(), cid)
     starts = next((p for key, p in part_of.items() if title.startswith(key)), None)
     if starts:
         zone, current = 'part', starts

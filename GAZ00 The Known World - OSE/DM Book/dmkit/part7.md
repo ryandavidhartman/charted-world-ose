@@ -19,7 +19,7 @@ Which powers each people honors, for quick reference. *Gods of the Charted World
 
 | Region | Pantheon | Notable powers | In *Gods of the Charted World* |
 | --- | --- | --- | --- |
-| Valdren (the Tuath) | The Celtic gods | Dagda, Lugh, Brigit, Goibhnie, Arawn; the heroes Cú Chulainn and Scáthach | The Celtic Gods |
+| Valdren (the Tuath) | The Celtic gods | Dagda, Lugh, Brigit, Goibhnie, Arawn; Cú Chulainn, raised a demigod, and the hero Scáthach | The Celtic Gods |
 | Valdren (Aurelians), Aurelion | The Greek gods | Zeus, Athena; Hades and the Mysteries | The Greek Gods |
 | Fjordlands, Skaldmark | The Norse gods | Odin, Thor, Tyr, Loki, Hel | The Norse Gods |
 | Amaret, the Sabuti (and fallen Nekhara) | The Egyptian gods | Ra, Osiris, Thoth, Ptah, Anubis (Inpu) | The Gods of Amaret |
@@ -32,7 +32,7 @@ Which powers each people honors, for quick reference. *Gods of the Charted World
 | Torghul | The Eternal Sky | Tengri, Etügen, Ülgen, Erlik Khan | The Eternal Sky |
 | Tavoruk clans | The gods of the clans | Raven, Heng, Hotoru; Tavoruk | The Gods of the Clans of Tavoruk |
 | Xocani, Tolmani, the Mistveil | The southern gods | Quetzalcoatl, Tezcatlipoca, Mictlantecuhtli | The Gods of the Mistveil Isles |
-| Kesaria | The gods of the southwest | The Storm King, the Judge of the Dead | The Lords of Death |
+| Kesaria | The gods of the southwest | The Judge of the Dead; other gods known only by their titles | The Lords of Death |
 | Elves (Sylvaine) | The elven gods | Corellon, Rillifane, Deep Sashelas | Nonhumans' Deities |
 | Shadow elves (under the Shattered Reach) | Their own god | Aelvorn, the Light Below | Nonhumans' Deities |
 | Dwarves (Deepcairn) | The dwarven gods | Moradin, Clanggedin, Dumathoin, Abbathor | Nonhumans' Deities |
