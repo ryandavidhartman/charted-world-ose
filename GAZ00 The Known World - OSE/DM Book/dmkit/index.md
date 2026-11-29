@@ -67,13 +67,13 @@ Forgetting, the | Forgetting | How Nyarlathotep taught Nekhara to forget its god
 Gallowkeep | Gallowkeep | Baron von Raske's seat in Valdren, once Hallek.
 Frostholm | Frostholm | Northern land where Aurelion and Caelanthe squabble.
 Galen Vasquel | Galen Vasquel | The Second Founder, who founded the Saltmere Compact (691 AC) and was assassinated in 700 AC.
-Galerius I | Galerius; Hallvard | Emperor of Aurelion: Hallvard Thorsson, a gladiator who drove the Caelanthines out in 960 AC and took the throne. | The Gladiator Emperor
+Galerius I | Galerius; Hallvard Thorsson | Emperor of Aurelion: Hallvard Thorsson, a gladiator who drove the Caelanthines out in 960 AC and took the throne. | The Gladiator Emperor
 Quiet Folk | Quiet Folk | A fading elven race the halflings met in the Five Hollows; gone by 1000 BC.
 Glasshaven | Glasshaven | Capital of the March of Valdren, once the Tuath town of Dún Mara.
 Sky Court | Sky Court | Orghai Khan's court, where foreigners are now welcome.
 Gorvak | Gorvak | Gruumsh's champion, who led the Great Horde east on the Quest for the Obsidian Fang (1725 BC). | The Day the Ground Opened
 Grakmur | Grakmur | Where the runaway beastmen gathered in 2400 BC, on the edge of fallen Ys-Morath.
-Grand Council | Grand Council | Caelanthe's council of master wizards, which rules beside the emperor and once deposed one (2 BC).
+Grand Council | Grand Council | Caelanthe's council of master wizards, which rules beside the throne and once deposed an emperor (2 BC).
 Great Horde | Great Horde | Gorvak's horde, buried when the Shattered Reach opened (1700 BC). Queen Mozgra raised another, broken at Stonegate Pass.
 Great Race | Great Race | Masters of the world in the godless age; some froze themselves to wait out their fall.
 Grokhar | Grokhar | King of the Painted Orcs, raised by his tribe's prayers as their own god of war (1263 BC).
@@ -220,3 +220,9 @@ Yondalla | Yondalla | Goddess of the halflings of the Five Hollows.
 Ys | Ys | Ys-Morath's capital, frozen under the northern ice, where Aelrhyn still sits enthroned. | What the Ice Kept
 Ys-Morath | Ys-Morath | The empire of the Ysari sorcerers, sealed under the northern ice in 3000 BC. | The Pale Lords
 Ysari | Ysari | The Pale Lords, sorcerers of Ys-Morath and the elves' estranged kin. | The Pale Lords
+Konrad von Raske | Konrad von Raske; von Raske | Baron of the Iron Crow Barony in Valdren, who lost three armies in the Five Hollows (989 AC).
+Nasir al-Hakim | Nasir al-Hakim | Sultan of the Emirates of Qasirah, of the Ulema faction.
+Rowan Kestrel | Rowan Kestrel | Baron of Kestrel in Valdren, whose town stands over Dún Laoch.
+Sigurd Ragnvaldsson | Sigurd Ragnvaldsson | King of Vesthavn in the Fjordlands.
+Ulfar Ironbrow | Ulfar Ironbrow | King of Austrheim in the Fjordlands, Aurelion's ally.
+Lucenne | Lucenne | Seraphine's son, King of Frostholm at Caela since 992 AC.

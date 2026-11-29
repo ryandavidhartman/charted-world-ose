@@ -140,6 +140,18 @@ def xrefs(html):
     return re.sub(r'<em>((?:(?!</em>).)+)</em>', link, html)
 sections = [xrefs(s) if 'class="chapter' in s else s for s in sections]
 
+# a page reference already inside parentheses reads ", p. N", not "(p. N)" nested in them
+def inparen(html):
+    out, last = [], 0
+    for m in re.finditer(r'<a class="xref"', html):
+        start = max(html.rfind(t, 0, m.start()) for t in ('<p', '<li', '<td', '<th', '<h'))
+        before = text(html[start:m.start()])
+        if before.count('(') > before.count(')'):
+            out.append(html[last:m.start()] + '<a class="xref inparen"')
+            last = m.end()
+    return ''.join(out) + html[last:]
+sections = [inparen(s) for s in sections]
+
 sections = [re.sub(r'@@LIST-(\w+)@@', lambda m: ''.join(part_lists[m.group(1)]), s) for s in sections]
 
 # ---- the index: a who's who (index.md), with every page each entry appears on ----

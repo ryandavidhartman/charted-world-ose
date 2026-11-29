@@ -116,7 +116,7 @@ The palace kept a hundred cats, for Bast's sake. In one month they left it, ever
 
 They call him the Black Weaver in the palace now. Ask yourself who gives a jackal eight legs.
 
-Ankhesi, 1000 AC. She would take no money, only my promise to feed her cats if she did not come back from the market. She did.
+Ankhesi, 1000 AC. She would take no money, only my promise to feed her cats if she did not come back from the market. She came back.
 {: .attr }
 </div>
 
@@ -133,7 +133,7 @@ Captain Wenna Thorne, of the Compact, 999 AC. She has not taken an eastern cargo
 
 ### The queen's reading
 
-Then I laid every letter Khaemthot has sent since the queen began to read them on my table, in order. One at a time, they are the letters of a happy old man. Together, they are a list of what the queen wanted: everything on the last pharaohs of Nekhara, whose faces the sculptors could not see (*The Forgetting*), and the Sabuti's page, a list of temples and the dates they burned (*The Sealed Glen*). And she reads the old script better than he does.
+Then I laid out on my table, in order, every letter Khaemthot has sent since the queen began to read them. One at a time, they are the letters of a happy old man. Together, they are a list of what the queen wanted: everything on the last pharaohs of Nekhara, whose faces the sculptors could not see (*The Forgetting*), and the Sabuti's page, a list of temples and the dates they burned (*The Sealed Glen*). And she reads the old script better than he does.
 
 I asked him, carefully, since she reads what I write, what hymns they sing in the night temple.
 
@@ -155,9 +155,9 @@ But I have seen a statue with no face. Something wore a pharaoh once. I do not k
 I would rather it were Set. A god who bargains can be outbid. I have not yet written any of this to Khaemthot, and I do not know how to begin.
 
 <div class="answers" markdown="1">
-Canon leaves the power behind the Black Weaver open; the evidence fits all three answers. Either way, the pharaoh serves it, and Queen Tiyanet is Set's centuries-old daughter, a vampire and giant spider in human form; the cult is named for her.
+Canon leaves the power behind the Black Weaver open; the evidence fits all three answers. Whichever is true, the pharaoh serves it, and Queen Tiyanet is Set's centuries-old daughter, a vampire and giant spider in human form; the cult is named for her.
 
-1. **Set, truly.** The most willing of his starved pantheon to bargain, Set has found a pharaoh to feed him, and the Minions on the quay are his. The queen studies Nekhara's fall to learn how a people is taught to forget, so that Amaret will forget Ra and the rest, and remember only her father.
+1. **Set, truly.** The most willing of his starved pantheon to bargain, Set has found a pharaoh to feed him, and the Minions of Set on the quay are his. The queen studies Nekhara's fall to learn how a people is taught to forget, so that Amaret will forget Ra and the rest, and remember only her father.
 2. **Nyarlathotep, wearing his face.** The Messenger that wore the faceless pharaoh now wears a god; the queen's hymns are from its own reign. Set is a starved husk whose name and Minions it borrows. The queen gathers the Sabuti record, the only eyewitness account of that face, so that it will not survive. Whether she knows whom she prays to is the referee's choice.
 3. **Both.** Set sold himself to the Messenger long ago, and is now the mask it wears by consent. Prayers to Set feed him, and through him it; neither would say which is master.
 </div>
@@ -309,7 +309,7 @@ I had seen that kind of chiseling once before, on a stone from the Nekharan dese
 Edrenne, Seedmoon 985
 {: .dateline }
 
-My friend of the sea: yes, we have the record of Maldred's colony; the ship-lists of that reign are very complete. Your prophet's name is in them, and the names of his ships, and the number of his settlers. The line that should name the god he served has been cut from the copy, as was done to every copy of every record in the forgetting. I am sorry. I have looked at that empty line more often than I will tell you.
+My friend of the sea: yes, we have the record of Maldred's colony; the ship-lists of that reign are very complete. Your prophet's name is in them, and the names of his ships, and the number of his settlers. The line that should name the god he served had already been cut when the copy reached us from Nekhara, as was done to every record of that reign in the forgetting. I am sorry. I have looked at that empty line more often than I will tell you.
 </div>
 
 So the forgetting reached even us, on our islands, six hundred years after Maldred: someone cut the name, as the edict ordered, and someone else went on praying anyway. I would like to think those were the same people.
@@ -380,7 +380,7 @@ This is the last question in my ledger, and the only one I would give everything
 
 ### Thirty years of post
 
-Khaemthot has written to me every month or two since 970 AC, wherever I was: to Brinehold, to Corallis, to a dozen harbors where my ships put in, once to a prison in Aurelion (a misunderstanding about customs). In thirty years there has never been a gap of more than three months. I keep his letters in a sea chest in my cabin, in order, a little over two hundred of them. You have read some in this book. The last is below.
+Khaemthot has written to me every month or two since 970 AC, wherever I was: to Brinehold, to Corallis, to a dozen harbors where my ships put in, once to a prison in Aurelion (a misunderstanding about customs). In thirty years there has never been a gap of more than three months. I keep his letters in a sea chest in my counting-house, in order, a little over two hundred of them. You have read some in this book. The last is below.
 
 <div class="letter" markdown="1">
 Edrenne, Bloommoon 1000

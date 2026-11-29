@@ -1242,6 +1242,29 @@ Since 2026-10-27 the rework must also apply `planning/name-mapping.md`
 (Karameikos → March of Valdren, Specularum → Glasshaven, and so on), and add
 new names there for every place GAZ1 needs that GAZ00 never mentioned.
 
+## 13. Fresh-eyes review of the three GAZ00 books (begun 2026-11-28; before item 12)
+
+The user asked for one more fresh-eyes pass on each finished book, one at a
+time: the DM's Book, then the Gods book, then the Player's Guide. Same loop
+as item 2: three reviewers read the shipped PDF cold (a referee walkthrough,
+an editor, a canon/secrets checker); fix serious and medium findings, ask
+about anything that adds canon or touches another book; stop after three
+rounds or a clean pass.
+
+**DM's Book, round 1 (2026-11-28).** Fixed: the map pointer (p. 66), the
+Torghul register link, Saltmere's age ("my own nation"), the Galerius index
+alias, who wore Qagwaaz's face, the Collector secret (sages guess Death is
+the Collector; the secret is that it serves the council), gnolls dropped
+from 1700 BC (here and in the timeline), Amaret's cut record, and smaller
+wording fixes. Decided: the plague's origin is public, the secret is that
+Ulzhai-Khan sent it; Set's old temples stood empty until the pharaoh reopened
+one in 999 (Gods book changed). Added: a See column (entry and secrets
+pages) in the at-a-glance table, index entries for every head of state, a
+"wants" line per ruler in Part III, and a "Might come out" for every
+register entry. Build: a page reference already inside parentheses prints
+", p. N". The Gods book and Player's Guide each had a one-line change and
+still need rebuilding.
+
 ## Reference
 
 **Which source to trust, when two disagree:**

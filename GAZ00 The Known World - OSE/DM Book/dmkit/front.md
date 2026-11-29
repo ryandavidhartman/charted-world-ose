@@ -46,11 +46,11 @@ Ys-Morath's last emperor is a deliberate nod to Michael Moorcock's Elric. Notes 
 
 Parts I to V are made of **spreads**: two pages, each telling one story and standing alone, so you can open the book anywhere. The great topics get four pages. Titles in italics, like *The Binding*, point to other spreads.
 
-Each spread ends with a **ledger strip** for the referee:
+Most spreads end with a **ledger strip** for the referee (the regional spreads of Part III carry only Seeds):
 
 - **Who knows** the truth, in the world, in 1000 AC.
 - **Who would kill to keep it**, or at least lie.
-- **Echoes**: the regional books where it matters.
+- **Echoes**: where else it matters, in this book and in the regional books.
 - **Seeds**: a few ways to bring it to the table.
 
 Dates are given as AC (after the crowning of Aurelion's first emperor) or BC (before it). The full timeline is in the appendices.
@@ -66,7 +66,7 @@ A saying of the Saltmere factors, taught to every ship's boy, as it was to me in
 {: .attr }
 </div>
 
-My name is Hesper Cadwell. I have been a ship's boy, a mate, a captain and, since 980 AC, a merchant-prince of the Saltmere Compact, which means I have a license, a signet ring, a counting-house in Brinehold, and a great many opinions. I am fifty-five years old and have retired from the sea, more or less. This is the year Aurelion turns a thousand, and my own Compact a hundred and fifty, and it seemed a good year to close my accounts.
+My name is Hesper Cadwell. I have been a ship's boy, a mate, a captain and, since 980 AC, a merchant-prince of the Saltmere Compact, which means I have a license, a signet ring, a counting-house in Brinehold, and a great many opinions. I am fifty-five years old and have retired from the sea, more or less. This is the year Aurelion turns a thousand, and my own nation a hundred and fifty, and it seemed a good year to close my accounts.
 
 I have bought a great many things in thirty years at sea: pepper, amber, Deepcairn steel, a Torghul saddle I still cannot sit in. The dearest cargo I ever carried was a story, and I have been buying them ever since. This ledger is the whole hold, opened. You have paid too much for it, I am sure, but you will find nothing in it I did not pay more for first.
 

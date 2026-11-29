@@ -4,7 +4,7 @@ Design decisions, 2026-10-16/17. All are now applied in the Gods book, the Campa
 
 ## Names
 - **Ys-Morath** replaces TSR's **Blackmoor** everywhere in our setting. Its people are the Ysari (the Pale Lords; elves call them the Ilvarethi). Blackmoor appears only when citing TSR sources.
-- **Every TSR name is replaced** (decided 2026-10-27): regions, cities, geography, peoples, characters, clans and houses, and the calendar. `planning/name-mapping.md` is the authority for every old → new name, and the maps are `planning/experimental/New World Stylized.jpg` (Player's Guide) and `New World Hex.png` (DM's Book). Mystara becomes the Known World; the Traldar become the old Tuath. TSR names survive only where a note cites a source (the timeline's "Replaces …" notes and Change column, "GAZn has …" comparisons).
+- **Every TSR name is replaced** (decided 2026-10-27): regions, cities, geography, peoples, characters, clans and houses, and the calendar. `planning/name-mapping.md` is the authority for every old → new name, and the maps are `planning/experimental/New World Stylized.jpg` (Player's Guide) and `New World Hex.png` (DM's Book). Mystara becomes the Charted World (see `name-mapping.md`, section G); the Traldar become the old Tuath. TSR names survive only where a note cites a source (the timeline's "Replaces …" notes and Change column, "GAZn has …" comparisons).
 
 ## Core cosmology
 - **The Maker** made the world and its peoples (c. 6000 BC), then fell silent. Its nature (ultimate god vs demiurge) is deliberately left open.
@@ -41,7 +41,7 @@ Design decisions, 2026-10-16/17. All are now applied in the Gods book, the Campa
 - All 17 D&DG Egyptian gods get full entries, plus Apep, Minions of Set, Flame Snakes, the Phoenix and the True Ankh.
 - **Starved gods rule:** each counts one tier below its D&DG rank (hp ×¾, spell immunity −25); Apshai stays a demigod at ¾ hp. **Anubis is at full strength** because the Sabuti never stopped worshipping him as Inpu. A god regains its tier if new temples flourish for a generation.
 - Alignments follow the DM's Book list (Ra, Isis, Thoth, Geb, Nephthys, Seker, Anhur, Bast, Bes, Apshai Neutral; Osiris, Horus, Ptah, Anubis, Shu, Tefnut Lawful; Set Chaotic).
-- Set's worship is outlawed in Amaret; the Gods book only hints at a hidden cult among the highest families (the Black Weaver secret stays in the DM's Book).
+- Set's worship is outlawed in Amaret, and his old temples stand empty until the pharaoh reopens one for "night rites" in 999 AC. Since the Gods book became referee-only (2026-10-27) it states the Black Weaver secret outright; the DM's Book tells it as a mystery (V.2).
 
 ## Other hero and god swaps (Gods book wins, including alignments)
 - Tavoruk: Mahmatti → **Yanauluha**, Hattani → **Stoneribs**, Tahkati → **Qagwaaz**; patron Quetzalcoatl.

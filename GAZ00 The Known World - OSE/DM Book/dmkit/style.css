@@ -90,6 +90,7 @@ ul.toc li { margin: 0 0 4pt; }
 ul.toc ul li { margin: 0 0 1.5pt; }
 a.xref { color: inherit; text-decoration: none; }
 a.xref::after { content: " (p.\a0" target-counter(attr(href), page) ")"; font-style: normal; }
+a.xref.inparen::after { content: ", p.\a0" target-counter(attr(href), page); }
 
 /* --- The voices of the Ledger (NEXT_STEPS item 8; see ../narrator-profile.md) --- */
 @font-face { font-family: "Hiero"; src: url(fonts/NotoSansEgyptianHieroglyphs-Regular.ttf); }
@@ -184,3 +185,4 @@ h3.ix-letter { font-family: "Uncial", "EBG"; color: var(--red); font-size: 12pt;
 p.ix-entry { font-size: 7.6pt; line-height: 1.22; text-align: left; margin: 0 0 3pt; padding-left: 0.8em; text-indent: -0.8em; hyphens: auto; break-inside: avoid; }
 p.ix-entry .ix-term { font-weight: bold; color: var(--ink); }
 p.ix-entry .ix-pages { white-space: normal; color: #4a3d30; }
+td:nth-child(5) a.xref { white-space: nowrap; }   /* the at-a-glance table's See column */

@@ -576,7 +576,7 @@ Not every wrong answer is a trap. In Valdren there is a new movement among the T
 So either the Hound has returned in an Aurelian duke, which I doubt, having met the Duke, or someone else is answering letters addressed to the Hound.
 
 <div class="truth" markdown="1">
-**Dagda answers them.** The Cult of the Hound's spells are real, but they come from the warlike side of Dagda, the Tuath's father-god, who favors those who would win back their land by the sword. Duke Aurek is no Hound. The Old Faith's own prayers to the Hound are answered by Cú Chulainn himself.
+**The Dagda answers them.** The Cult of the Hound's spells are real, but they come from the warlike side of the Dagda, the Tuath's father-god, who favors those who would win back their land by the sword. Duke Aurek is no Hound. The Old Faith's own prayers to the Hound are answered by Cú Chulainn himself.
 </div>
 
 ### A thousand faces
@@ -649,7 +649,7 @@ Late in the night I looked up and there was someone in it. A traveler, I thought
 I have since learned that this is a common story. In Callowmere, which honors it as a god, it is called Death. Elsewhere it has no name at all, only a chair by the door. The sages call it **the Collector**, and say it keeps a ledger of the hours: so many souls, at such a time, in such a place. I have kept ledgers all my life. I find I do not mind the thought of my father's name written in a careful hand, in a book that balances.
 
 <div class="truth" markdown="1">
-**The Collector is the council's agent.** It carries out the dying the Lords of Death decree, neither cruel nor kind, patient with the dying and unyielding with cheats. It rarely fails. The god Callowmere honors as Death is the Collector; no mortal knows it.
+**The Collector is the council's agent.** It carries out the dying the Lords of Death decree, neither cruel nor kind, patient with the dying and unyielding with cheats. It rarely fails. The god Callowmere honors as Death is the Collector. The sages have guessed that much; no mortal knows that Callowmere's god serves the council.
 </div>
 
 ### Those who will not go
@@ -667,7 +667,7 @@ It is not for the dead, you understand. It is so that someone has said them. Osi
 
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
-**Who knows.** Every faith knows its own Lord of the Dead; only the highest initiates of a few know that the Lords sit as one council. No mortal knows that Callowmere's Death is the Collector.
+**Who knows.** Every faith knows its own Lord of the Dead; only the highest initiates of a few know that the Lords sit as one council. Sages guess that Callowmere's Death is the Collector; no mortal knows that it serves the council.
 
 **Who would kill to keep it.** Few; but every undead thing has reason to fear those who know, and the Mysteries of Hades guard their upper grades closely.
 

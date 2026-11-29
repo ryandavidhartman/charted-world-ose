@@ -412,7 +412,7 @@ The day the ground opened replaces GAZ10's and GAZ13's Blackmoor device and the 
 
 **Echoes.** The Shattered Reach (the canyons, the tribes, the lich); the Torghul Khanate (the Glass Steppe, the traitor-khan); Veyrecourt (its vanished elves); the shadow elves.
 
-**Elsewhere in this age.** The dwarves say Moradin remade them at his forge, to resist sorcery. Giants, trolls and gnolls are driven south into the Fjordlands. In the southern grasslands, Qagwaaz tames the first horses. See Appendix A.
+**Elsewhere in this age.** The dwarves say Moradin remade them at his forge, to resist sorcery. Giants and trolls are driven south into the Fjordlands. In the southern grasslands, Qagwaaz tames the first horses. See Appendix A.
 
 </div>
 <div class="lcol" markdown="1">
@@ -1043,19 +1043,19 @@ A magistrate of Caelanthe, in Caela, 993 AC. Over tea, unasked; she seemed sorry
 
 ### Forty years
 
-The elves declared themselves free at once. The Morathine rose, and the Aurelian settlers, who had fought them five years before, rose beside them; there is nothing like a foreign wizard to make the Pale Ones look like family. The war that followed lasted forty years, and Veyreans still call it the Long Occupation, as if there had only ever been one.
+The elves declared themselves free at once. The Morathine rose, and the Aurelian settlers, who had fought them three years before, rose beside them; there is nothing like a foreign wizard to make the Pale Ones look like family. The war that followed lasted forty years, and Veyreans still call it the Long Occupation, as if there had only ever been one.
 
 In 802, in the middle of it, gold was found in the mountains, and dwarves came over the passes to dig for it in armed bands that answered to no one. That same year a plague struck. More than half of Veyrecourt fell sick, and the dwarves did not. The settlers drew the obvious conclusion, and hunted the dwarves down, for years, until most of them had fled. The dwarves call those years the **Years of Shame**, and have not forgiven Veyrecourt since.
 
 <div class="truth" markdown="1">
-**The plague came out of the Shattered Reach.** **Ulzhai-Khan**, Hastur's lich, loosed it in the King's name, and the gold rush only carried it. The dwarves resisted it because they are dwarves. In 1000 AC no one in Veyrecourt or Deepcairn knows where it came from, and Ulzhai-Khan's agents are looking for another.
+**The plague was sent.** It came out of the Shattered Reach, as the sages now agree, but it was no sickness of the Reach: **Ulzhai-Khan**, Hastur's lich, loosed it in the King's name, and the gold rush only carried it. The dwarves resisted it because they are dwarves. In 1000 AC everyone knows where it came from and no one knows who sent it, and Ulzhai-Khan's agents are looking for another.
 </div>
 
 ### Lord Veyre
 
 It was during one of the dwarf-hunts, of all things, that a war hero of Aurelian blood named **Lord Veyre** caught Irzhaldan in an ambush, in 828, and took him. With their wizard gone the Caelanthines surrendered the council, and their army was disbanded. The next year Lord Veyre founded the Republic of Veyrecourt, with a voice for every people in it, and Brael was renamed **Veyre** in his honor.
 
-Every people but one. The same year Veyre was won, the last dwarves were expelled. Some went to Callowmere. The rest sailed for the Saltmere isles on Guild ships, and settled on **Anvil Isle**, where their great-grandchildren still live. I looked up the passage in the Guild's ledgers for 828. We charged them full fare.
+Every people but one. The year Lord Veyre took Irzhaldan, the last dwarves were expelled. Some went to Callowmere. The rest sailed for the Saltmere isles on Guild ships, and settled on **Anvil Isle**, where their great-grandchildren still live. I looked up the passage in the Guild's ledgers for 828. We charged them full fare.
 
 <div class="letter" markdown="1">
 Edrenne, Bloommoon 994
@@ -1070,7 +1070,7 @@ Irzhaldan is GAZ3's Halzunthram, whose Alphatian protectorate was colonial; here
 
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
-**Who knows.** Caelanthe knows why it went to war, and says so to anyone who asks. Where the plague came from, only Ulzhai-Khan knows.
+**Who knows.** Caelanthe knows why it went to war, and says so to anyone who asks. That the plague was sent, and by whom, only Ulzhai-Khan knows.
 
 **Who would kill to keep it.** Ulzhai-Khan, for his plague. Any Morathine house that Irzhaldan's war-notes name.
 
@@ -1167,7 +1167,7 @@ Al-Sahir is GAZ2's Al-Kalim, and the Nashid is its Nahmeh. His pilgrimage to the
 **Seeds.**
 
 - A Nasab envoy hires the party to find a caravan guide who swears that last summer, at a dry well no map shows, he watered an old man who knew his grandfather's name.
-- The Ulema have a new copy of the Nashid made from the oldest manuscript they hold. It has a chapter no other copy has, in a fresh hand, that follows the Path past the year 900.
+- The Ulema have a new copy of the Nashid made from the oldest manuscript they hold. It has a chapter no other copy has, in a fresh hand, that follows the Undying Road past the year 900.
 - Diggers on a new canal for the Dream break into a Nekharan tomb. Its walls show the garden Al-Sahir described, already planted.
 </div>
 </div>
@@ -1264,7 +1264,7 @@ Stamped on Aurelion's millennium silver, 1000 AC. I have a purse of them. The si
 {: .attr }
 </div>
 
-I am writing this in the year of the thousand. Aurelion is a thousand years old, counting from the day its first emperor was crowned. My own Compact is a hundred and fifty. The dwarves of Deepcairn count fourteen hundred and ninety-two since their pass, and do not see why anyone is excited. Everyone, this year, is counting something.
+I am writing this in the year of the thousand. Aurelion is a thousand years old, counting from the day its first emperor was crowned. My own nation is a hundred and fifty. The dwarves of Deepcairn count fourteen hundred and ninety-two since their pass, and do not see why anyone is excited. Everyone, this year, is counting something.
 
 This is the last of the ages, and the only one I have lived in. So I will tell you how the world looks from my counting-house window, and then I will tell you what I think comes next, and the book will tell you where I am wrong.
 

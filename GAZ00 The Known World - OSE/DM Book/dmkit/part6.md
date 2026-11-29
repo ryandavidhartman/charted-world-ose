@@ -72,7 +72,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 **Ascension by worship is real, but rare.** Tavoruk, Cú Chulainn and Grokhar were raised by their peoples' prayers. Al-Sahir may be next. It takes generations: no player character ascends within a campaign.
 
-**Who knows:** the gods. **Told in:** *Raised by Prayer*.
+**Who knows:** the gods. **Might come out:** a shrine to Al-Sahir where the lamp never needs oil. **Told in:** *Raised by Prayer*.
 {: .meta }
 
 **The Thirteen of Every Kind are real.** Thirteen perfect specimens of every kind of animal come to its aid when it is gravely wronged.
@@ -89,7 +89,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 **Cú Chulainn truly comes.** He was raised by the Tuath's prayers, answers the Old Faith's prayers to the Hound, and comes himself in their darkest hours.
 
-**Who knows:** the druids' eldest; the gods. **Told in:** *Raised by Prayer*; *When a Prayer Reaches the Wrong Ear*.
+**Who knows:** the druids' eldest; the gods. **Might come out:** a stranger with a hound's-head brooch holds a Tuath village's ford for one night, and is gone by morning. **Told in:** *Raised by Prayer*; *When a Prayer Reaches the Wrong Ear*.
 {: .meta }
 
 **The Cult of the Hound is answered by the Dagda.** Its spells are real, but they come from the Dagda's warlike side. Duke Aurek is no Hound.
@@ -102,9 +102,9 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** the druids' eldest. **Might come out:** a cellar collapse in Kestrel opens onto carved stone. **Told in:** the Valdren DM's Book; the city is first named in *The Song of the Hound*.
 {: .meta }
 
-**The Gilded Chain has a hidden master.** He belongs to one of Hastur's circles.
+**The Gilded Chain has a hidden master.** Valdren's slaving ring is mortal through and through, its inner circle included. Only its master, whom not even the inner circle knows, belongs to one of Hastur's circles.
 
-**Who knows:** the master alone. **Told in:** the Valdren DM's Book.
+**Who knows:** the master alone. **Might come out:** a shackled-hands amulet left at a raid bears a sign no one in Valdren can read. **Told in:** the Valdren DM's Book; *Gods of the Charted World*, under Hastur.
 {: .meta }
 
 ### Kingdom of Corallis
@@ -143,9 +143,9 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 ### Republic of Callowmere
 
-**Death is the Collector.** The god Callowmere honors as Death is the Lords of Death's agent among the living.
+**Death serves the council.** The god Callowmere honors as Death is the Collector, the Lords of Death's agent among the living. Sages guess the first part; no mortal knows the second.
 
-**Who knows:** the Lords of Death. **Told in:** *The Council of the Dead*.
+**Who knows:** the Lords of Death; sages suspect. **Might come out:** a Callowmere priest of Death and an initiate of Hades describe the same gray visitor at the same deathbed. **Told in:** *The Council of the Dead*.
 {: .meta }
 
 **The cults love Callowmere.** A city that asks no one's faith is the easiest place in the world for the Unmade's cults to hide, and many do.
@@ -160,18 +160,18 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** most elves, who never admit it to outsiders. **Might come out:** a drunk elf shipwright; an elf who flinches at Ysari script because he can read it. **Told in:** *The Pale Lords*; *The Kin Who Never Speak of It*.
 {: .meta }
 
-### The Clans of Tavoruk
+### The Clans of Tavoruk {: #secrets-tavoruk }
 
 **It was never Qagwaaz.** In 1259 BC Tezcatlipoca's priests wore the Stallion Clan's hero's face and led its priests into alliance with their god.
 
-**Who knows:** Itzaran, who remembers it fondly. **Told in:** *When a Prayer Reaches the Wrong Ear*.
+**Who knows:** Itzaran, who remembers it fondly. **Might come out:** an old winter-count shows Qagwaaz with a smoking mirror where his foot should be. **Told in:** *When a Prayer Reaches the Wrong Ear*.
 {: .meta }
 
 ### Emirates of Qasirah
 
 **The Sahruni's first gods were Nekhara's.** They were forgotten and starved; the Sahruni took up the oasis gods instead.
 
-**Who knows:** no one in Qasirah. **Told in:** *The Forgetting*.
+**Who knows:** no one in Qasirah. **Might come out:** a Nekharan sun-disk beneath an oasis temple's floor. **Told in:** *The Forgetting*.
 {: .meta }
 
 **Al-Sahir lives.** He walked into the deep desert in 900 AC and is there yet, no longer simply mortal; his followers' prayers may raise him.
@@ -189,7 +189,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** no one living. **Might come out:** a map of a city that the next storm has already moved. **Told in:** *The Sleepers in the Sand*.
 {: .meta }
 
-### The Shattered Reach
+### The Shattered Reach {: #secrets-shattered-reach }
 
 **The elves broke a seal.** In 1700 BC Veyrecourt elves dug up the Elder Sign over Shub-Niggurath's prison, and its spawn carved the canyons. It still seethes below. Where the stolen Sign is now is the referee's: in a Veyrecourt vault, or in Ulzhai-Khan's tower.
 
@@ -201,7 +201,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** Ulzhai-Khan alone. **Might come out:** a light in a tower no one goes near. **Told in:** *The Day the Ground Opened*.
 {: .meta }
 
-**The plague came out of the Reach.** Ulzhai-Khan loosed it in Hastur's name, and the gold rush only carried it. His agents are looking for another.
+**The plague was sent.** Everyone knows it came out of the Reach; no one knows that Ulzhai-Khan loosed it in Hastur's name, and the gold rush only carried it. His agents are looking for another.
 
 **Who knows:** Ulzhai-Khan and his agents. **Might come out:** a prospector's find that makes his whole camp sick. **Told in:** *The War on Heresy*.
 {: .meta }
@@ -213,93 +213,93 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 **Grokhar is a god.** An orc king raised by his tribe's prayers, he sends a floating gri-gri once a generation to lead the Painted Orcs, and it always points toward plunder.
 
-**Who knows:** the Painted Orcs, who say so freely; no one believes them. **Told in:** *Raised by Prayer*.
+**Who knows:** the Painted Orcs, who say so freely; no one believes them. **Might come out:** a gri-gri drifts over a Painted Orc camp, and the whole tribe breaks camp to follow it. **Told in:** *Raised by Prayer*.
 {: .meta }
 
-### The Shadow Elves
+### The Shadow Elves {: #secrets-shadow-elves }
 
 **Aelvorn is young.** He was born of the shadow elves' own prayers in 1104 BC, and no older; Lolth still whispers to their outcasts.
 
-**Who knows:** Aelvorn's eldest shamans. **Told in:** *A God Made in the Dark*.
+**Who knows:** Aelvorn's eldest shamans. **Might come out:** a shadow-elf hymn counts its god's years, and the count is short. **Told in:** *A God Made in the Dark*.
 {: .meta }
 
 ### Principalities of Veyrecourt
 
 **The Morathine's fire is Cthuga's.** The Morathine descend from Ys-Morath's sorcerer caste. Their pacts are made with Kakatal, who guards Cthuga's realm, but when a Morathine calls fire, no one can be sure which of the two answers.
 
-**Who knows:** the Morathine's oldest houses. **Told in:** *The Fire-keepers Come South*.
+**Who knows:** the Morathine's oldest houses. **Might come out:** a fire-adept's flame burns on after he has let it go. **Told in:** *The Fire-keepers Come South*.
 {: .meta }
 
-**The Voice of the Founders is a cabal** of wizard-princes.
+**The Voice of the Founders is a cabal.** The visions the Keepers' talismans carry come not from the Founders but from a hidden cabal of wizard-princes, who use the Halls to steer opinion.
 
-**Who knows:** the cabal. **Told in:** the Veyrecourt DM's Book.
+**Who knows:** the cabal. **Might come out:** a Keeper's talisman delivers a message the cabal never sent. **Told in:** the Veyrecourt DM's Book; *Gods of the Charted World*, under the Founders.
 {: .meta }
 
 ### Torghul Khanate
 
-**The Hidden Hand are Torghul's.** The underground that smuggles shamans and clerics into Veyrecourt is sponsored by the Khanate.
+**The Hidden Hand serves the Khanate.** The underground that smuggles shamans and clerics into Veyrecourt is sponsored by the Khanate.
 
-**Who knows:** the Hidden Hand's inner circle. **Told in:** *The Broken Middle*.
+**Who knows:** the Hidden Hand's inner circle. **Might come out:** a smuggled cleric is paid in Torghul gold. **Told in:** *The Broken Middle*.
 {: .meta }
 
 ### Dwarves of Deepcairn
 
 **Abbathor's cult survives.** Its clerics keep their faith hidden among Deepcairn's own; it is a ready source of villains.
 
-**Who knows:** Abbathor's clerics. **Told in:** *The North*.
+**Who knows:** Abbathor's clerics. **Might come out:** a dwarf merchant who will not swear on Moradin's anvil. **Told in:** *The North*.
 {: .meta }
 
-### The Fjordlands
+### The Fjordlands {: #secrets-fjordlands }
 
 **Ragnarok is a memory.** It is the Northmen's garbled memory of Ys-Morath's fall and the War of the Gods, sung forward as prophecy.
 
-**Who knows:** no one. **Told in:** *The North*.
+**Who knows:** no one. **Might come out:** an Ysari carving of the fall shows the skalds' wolf swallowing the sun. **Told in:** *The North*.
 {: .meta }
 
 ### Empire of Aurelion
 
 **Andrion murdered Cassian.** The first emperor killed his ally, and two kings besides, and invented Cassian's madness to cover it.
 
-**Who knows:** a scholar who digs deep enough. **Told in:** *The First Crown*.
+**Who knows:** a scholar who digs deep enough. **Might come out:** a letter in Andrion's hand describes Cassian's madness, dated a year before it began. **Told in:** *The First Crown*.
 {: .meta }
 
-**Livia the Justiciar** was Cassian's unrecognized half-sister, and secretly a wizard.
+**Livia the Justiciar was a wizard.** Andrion's widow, who made every free subject a citizen, was Cassian's unrecognized half-sister, and secretly a wizard.
 
-**Who knows:** a scholar who digs deep enough. **Told in:** the Aurelion DM's Book.
+**Who knows:** a scholar who digs deep enough. **Might come out:** the Senate's oldest decree bears a wizard's sigil under its seal. **Told in:** the Aurelion DM's Book.
 {: .meta }
 
 **Galerius has never loved Severina.** He saw through her maid's disguise on the night of the storming (960 AC) and married her for her claim. She knows it.
 
-**Who knows:** Severina, her children, the palace servants. **Told in:** *The Gladiator Emperor*.
+**Who knows:** Severina, her children, the palace servants. **Might come out:** an old palace servant offers to sell the story of the empress's borrowed dress. **Told in:** *The Gladiator Emperor*.
 {: .meta }
 
 **The Hollenfelder creed has a teacher.** Nyarlathotep, wearing hate-preachers' faces, has fed it for centuries, and the Thunder Guard spread it.
 
-**Who knows:** no one. **Told in:** *The Empires of the East*.
+**Who knows:** no one. **Might come out:** two portraits of Thunder Guard preachers, painted a century apart, show the same face. **Told in:** *The Empires of the East*.
 {: .meta }
 
 ### Empire of Caelanthe
 
-**Fire-magic can open a door to Cthuga,** as Caelanthe's priests claim.
+**Fire-magic can open a door to Cthuga,** as Caelanthe's priests claim, and they are not entirely wrong.
 
-**Who knows:** no one for certain. **Told in:** the Caelanthe DM's Book.
+**Who knows:** no one for certain. **Might come out:** a fire-working goes wrong, and the flame speaks. **Told in:** the Caelanthe DM's Book; *Gods of the Charted World*, under Kakatal.
 {: .meta }
 
 **Kakatal's worship survives in cellars,** in secret shrines, even in noble houses.
 
-**Who knows:** his hidden followers. **Told in:** *The Empires of the East*.
+**Who knows:** his hidden followers. **Might come out:** a noble's cellar is warm in midwinter. **Told in:** *The Empires of the East*.
 {: .meta }
 
-### Amaret
+### Amaret {: #secrets-amaret }
 
 **Nekhara was taught to forget.** Nyarlathotep, wearing a pharaoh's face, taught it in 500 BC, and its gods starved.
 
-**Who knows:** Amaret's priests; the Sabuti. **Told in:** *The Forgetting*.
+**Who knows:** Amaret's priests; the Sabuti. **Might come out:** an Amareti priest recites, every morning, the names of gods no one else remembers. **Told in:** *The Forgetting*.
 {: .meta }
 
 **The Sabuti wrote down the forgetting.** Their temple-city in the Sealed Glen keeps the only eyewitness account of Nekhara's fall and the faceless pharaoh. Queen Tiyanet has one page of it.
 
-**Who knows:** the Sabuti priests; the queen. **Told in:** *The Sealed Glen*.
+**Who knows:** the Sabuti priests; the queen. **Might come out:** a Sabuti priest comes down from the Glen to ask for the queen's page back. **Told in:** *The Sealed Glen*.
 {: .meta }
 
 **The pharaoh serves the Black Weaver.** Nebkharu XXIII secretly serves Set, whose hidden cult calls him the Black Weaver. Queen Tiyanet, who speaks for him, is Set's centuries-old daughter, a vampire and giant spider in human form, and the cult is named for her. Whether the power behind it is Set, Nyarlathotep wearing his face, or both, is the referee's.
@@ -321,7 +321,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 **The Mistveil gods were born of prayer,** like every pantheon. That they came from the stars is their priests' teaching.
 
-**Who knows:** the gods. **Told in:** *Beyond the Map's Edge*.
+**Who knows:** the gods. **Might come out:** a Mistveil star-chart that matches no sky. **Told in:** *Beyond the Map's Edge*.
 {: .meta }
 
 ### The far future
@@ -415,7 +415,7 @@ When the characters ask around in a tavern, a temple or a harbor, roll d100 for 
 | 69 | There is a book that kills whoever buys it. | P | *A Book I Would Not Buy* |
 | 70 | Every copy of the Necronomicon was burned. | F | *A Book I Would Not Buy* |
 | 71 | The jackal-folk still live in a hidden valley north of Valdren. | T | *The Sealed Glen* |
-| 72 | The humans of the jackal valley have fought their masters for a thousand years. | T | *The Sealed Glen* |
+| 72 | The humans of the jackal valley have fought their masters for eleven hundred years. | T | *The Sealed Glen* |
 | 73 | The queen of Amaret collects old Nekharan writings, and pays well. | T | *The Sealed Glen* |
 | 74 | Some fishing villages in the south marry their daughters to the sea. | T | *The Drowned Dreamer* |
 | 75 | A kahuna may never refuse help to anyone lost at sea. | T | *The Drowned Dreamer* |

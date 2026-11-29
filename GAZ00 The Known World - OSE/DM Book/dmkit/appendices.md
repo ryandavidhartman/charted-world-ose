@@ -54,7 +54,7 @@ The turning points of the Charted World's history, from the dawn of the sentient
 
 <span class="d">1725–1709 BC</span> Gorvak's Great Horde marches east under Gruumsh and breaks at the Battle of Tsagaan.
 
-<span class="d">1700 BC</span> **The Binding cracked.** Elves of Veyrecourt dig up the Elder Sign over Shub-Niggurath; its spawn carves the Shattered Reach and buries Gorvak's horde. Giants, trolls and gnolls are driven into the Fjordlands.
+<span class="d">1700 BC</span> **The Binding cracked.** Elves of Veyrecourt dig up the Elder Sign over Shub-Niggurath; its spawn carves the Shattered Reach and buries Gorvak's horde. Giants and trolls are driven into the Fjordlands.
 
 <span class="d">1688–1660 BC</span> Ulzhai-Khan rises as Hastur's lich. Bayan, first Khan of the Torghul, is poisoned, and the Torghul split into hundreds of clans. Qagwaaz tames the first horses (1675).
 
@@ -272,7 +272,7 @@ The Veyrecourt elves crack the seal on Shub-Niggurath's prison, Tezcatlipoca ste
 | 1709 BC | Ulzhai-Khan betrays Gorvak for lands west of the Dunnar and goes over to the Torghul, and the Great Horde is defeated at the Battle of Tsagaan. The horde splinters: trolls east, goblins south, and Gorvak and the rest into the Shattered Reach. |
 | 1701 BC | Faith in the Eternal Sky revives among the Torghul. They betray Ulzhai-Khan, and he retreats from the Dunnar. |
 | 1700 BC | **The Veyrecourt elves crack the Binding.** Elves digging in the Shattered Reach unearth the Elder Sign that seals Shub-Niggurath's prison and carry it off as treasure. The seal fails, and the Black Goat's spawn pours up out of the deep: the seething flood dissolves the land into a maze of canyons, burying Gorvak's horde; Gorvak dies and the horde breaks apart. The blast scorches the steppes into the Glass Steppe, and the upheaval drives the elves out of Veyrecourt. The survivors flee deep underground beneath an ash cloud that lingers for years. The spawn sinks back into the deep caverns, but the Shattered Reach has bred monsters ever since. |
-| 1700 BC | Successive waves of migration drive giants, trolls and gnolls south into the Fjordlands. |
+| 1700 BC | Successive waves of migration drive giants and trolls south into the Fjordlands. |
 | 1691 BC | Bayan betrays Ulzhai-Khan and drives his humanoids into the Shattered Reach. |
 | 1690 BC | Ulzhai-Khan builds a fortress in the Shattered Reach and begins raiding the borders of Veyrecourt and Torghul. |
 | 1688 BC | Ulzhai-Khan withdraws into his fortress and gives himself to Hastur, the Unspeakable, rising as its lich. The Torghul believe him dead and rejoice. |
@@ -295,7 +295,7 @@ The Veyrecourt elves crack the seal on Shub-Niggurath's prison, Tezcatlipoca ste
 | 1296 BC | Ogres kill King Grokhar's Great Shaman at the Battle of Khazrun and flee with his treasure. They settle in the Marudhar Desert and adopt the local culture. |
 | 1290 BC | Lolth betrays her own worshippers, as is her nature: she drowns Umbreth in lava, killing many of the underground elves. The survivors flee into the deepest tunnels beneath the Shattered Reach and turn from her. |
 | 1270–1269 BC | The Great Drought dries up the ogres' wells. They migrate east, devastating and enslaving the villages of Kesaria, and settle in the Shattered Reach, founding Ogrefell. |
-| 1265–1259 BC | Tavoruk and Yaelu Shellbearer become lovers, but his unnaturally long life, the mark of the favor of Quetzalcoatl, the Law-Giver, rules out marriage. In 1260 he leaves to explore the world, appoints clan chiefs and sets down the Words of Tavoruk. Yanauluha becomes the first of the clan priests. Priests of the Stallion Clan, claiming to speak for Qagwaaz, ally with Tezcatlipoca against Tavoruk; the voice they hear is Tezcatlipoca's own, wearing Qagwaaz's face. |
+| 1265–1259 BC | Tavoruk and Yaelu Shellbearer become lovers, but his unnaturally long life, the mark of the favor of Quetzalcoatl, the Law-Giver, rules out marriage. In 1260 he leaves to explore the world, appoints clan chiefs and sets down the Words of Tavoruk. Yanauluha becomes the first of the clan priests. Priests of the Stallion Clan, claiming to speak for Qagwaaz, ally with Tezcatlipoca against Tavoruk; the voice they hear is that of Tezcatlipoca's priests, wearing Qagwaaz's face. |
 | 1263 BC | King Grokhar dies. His tribe worships him, and its prayers raise him up as the Painted Orcs' own god of war. The tribe continues along the coast toward the Tavoruk lands, picking up feathers, war paint, light cavalry tactics and scalping. |
 | 1257 BC | Grokhar's Painted Orcs sack the Tavoruk capital and enslave the clans. |
 | 1254 BC | The Grokhar Tribe splits into three nations. One settles south of the Tavoruk lands and another in the Five Hollows. The third heads north, burns a trading post called Larkwater and moves into the central Shattered Reach. |

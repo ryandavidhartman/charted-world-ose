@@ -33,11 +33,11 @@ Which powers each people honors, for quick reference. *Gods of the Charted World
 | Tavoruk clans | The gods of the clans | Raven, Heng, Hotoru; Tavoruk | The Gods of the Clans of Tavoruk |
 | Xocani, Tolmani, the Mistveil | The southern gods | Quetzalcoatl, Tezcatlipoca, Mictlantecuhtli | The Gods of the Mistveil Isles |
 | Kesaria | The gods of the southwest | The Storm King, the Judge of the Dead | The Lords of Death |
-| Elves | The elven gods | Corellon, Rillifane, Deep Sashelas | Nonhumans' Deities |
-| Shadow elves | Their own god | Aelvorn, the Light Below | Nonhumans' Deities |
-| Dwarves | The dwarven gods | Moradin, Clanggedin, Dumathoin, Abbathor | Nonhumans' Deities |
-| Halflings, gnomes | The Hollowfolk and gnomish gods | Yondalla; Garl Glittergold | Nonhumans' Deities |
-| Humanoids | The humanoid gods | Gruumsh, Maglubiyet, Kurtulmak; Grokhar | Nonhumans' Deities |
+| Elves (Sylvaine) | The elven gods | Corellon, Rillifane, Deep Sashelas | Nonhumans' Deities |
+| Shadow elves (under the Shattered Reach) | Their own god | Aelvorn, the Light Below | Nonhumans' Deities |
+| Dwarves (Deepcairn) | The dwarven gods | Moradin, Clanggedin, Dumathoin, Abbathor | Nonhumans' Deities |
+| Halflings (the Five Hollows), gnomes | The Hollowfolk and gnomish gods | Yondalla; Garl Glittergold | Nonhumans' Deities |
+| Humanoids (the Shattered Reach) | The humanoid gods | Gruumsh, Maglubiyet, Kurtulmak; Grokhar | Nonhumans' Deities |
 
 ## Rules of the Charted World
 
@@ -75,7 +75,7 @@ The Charted World uses OSE's own tools instead of the general skills system:
 - **Every cleric serves a faith** and receives spells from its gods. A cleric of the Old Faith who prays to the Hound is answered by Cú Chulainn; a Maldredist is answered by Ptah without knowing it.
 - **Where the gods are strong.** A god's power, and its clerics' spells, depend on how many people honor it in the land (house rule in *Gods of the Charted World*, *Using Deities in OSE*). In short: where most people honor the god, its clerics regain spells normally. Where it has only a temple or a community, they regain spells normally within 1 mile of a temple and only 1st–3rd-level spells elsewhere. Where no one honors it, they regain only 1st- and 2nd-level spells.
 - **Cults of the Unmade** use the cleric class and draw spells from the cracks in the Binding, not from a god.
-- **Veyrecourt outlaws clerics**, and with them druids and shamans; discovered divine casters are executed. Its wizard-princes bargain with the Lords of Law and Chaos instead. Some clerics still slip in, smuggled by the Hidden Hand: see Torghul in [the secrets register](#the-secrets-register).
+- **Veyrecourt outlaws clerics**, and with them druids and shamans; discovered divine casters are executed. Its wizard-princes bargain with the Lords of Law and Chaos instead. Some clerics still slip in, smuggled by the Hidden Hand: see the Torghul Khanate in [the secrets register](#torghul-khanate).
 - **Folk magic,** such as the Tuath's charms, works unreliably at the referee's discretion, through the favor of the spirits and gods.
 - **Alignment.** A cleric's alignment should match their god's OSE alignment, as *Gods of the Charted World* gives it, or at least not oppose it.
 

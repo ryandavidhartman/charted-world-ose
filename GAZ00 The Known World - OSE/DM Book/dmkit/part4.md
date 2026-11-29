@@ -141,7 +141,7 @@ The hungry sword nods to Elric's Stormbringer, but it is not a copy: it does not
 <div class="epigraph" markdown="1">
 Forever is only a matter of method.
 
-A prince of Veyrecourt, to his guests, at a dinner I did not stay for. His steward repeated it to me in the kitchen, for a silver piece, and crossed himself after.
+A prince of Veyrecourt, to his guests, at a dinner I did not stay for. His steward repeated it to me in the kitchen, for a silver piece, and made the sign against evil after.
 {: .attr }
 </div>
 
@@ -172,7 +172,7 @@ The Morathine fire-adept, Veyrecourt, 987 AC. Free; he would not touch the page 
 
 ### The third fragment
 
-I put it away. Two years later an agent of a Veyrecourt prince came to my counting-house, having heard, as Veyreans always hear, and offered me ten times what I had paid for it. Veyrecourt's princes buy every scrap of the Pale Lords' writing they can find. They do not say why. They do not need to: they are the most powerful wizards in the world, they are growing old, and they have read the same stories I have.
+The page itself is the third: not Vellodrin's working, but a scrap of the Lords' own. I put it away. Two years later an agent of a Veyrecourt prince came to my counting-house, having heard, as Veyreans always hear, and offered me ten times what I had paid for it. Veyrecourt's princes buy every scrap of the Pale Lords' writing they can find. They do not say why. They do not need to: they are the most powerful wizards in the world, they are growing old, and they have read the same stories I have.
 
 I did not sell. I had seen what the first two fragments made. The page is in my strongbox, and I have left instructions to burn it, unread, when I die.
 
