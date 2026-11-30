@@ -19,8 +19,8 @@ Every push to `main` that touches `player-website/` builds the site and
 publishes it to GitHub Pages (`.github/workflows/pages.yml`), at
 <https://ryandavidhartman.github.io/charted-world-ose/>. The build sets
 `PAGES_BASE` to the repository's path; locally the base is `/`. The official
-OSE sheet isn't in the repository, so the published site offers only the
-Charted World sheet.
+OSE sheet isn't in the repository; on the published site, players load their
+own free copy of it in the browser (see below).
 
 ## What it covers
 
@@ -80,7 +80,12 @@ black label tabs and condensed capital headings in **Oswald** (SIL Open Font
 License, `public/fonts/Oswald-OFL.txt`), with EB Garamond for text. The
 Charted World sheet option keeps the books' own house style throughout.
 
-Without them, the site offers only its own Charted World sheet. The filler is in
+Where the sheet isn't installed (as on the published site), players can use
+their own copy: the Sheet step links to Necrotic Gnome's free download and lets
+them choose the zip, or either PDF in it. The site recognises each sheet by its
+form fields, keeps it in that browser's IndexedDB so it needn't be chosen again
+("Forget my copy" clears it), and never uploads it (`src/officialUpload.ts`).
+Without either, the site offers only its own Charted World sheet. The filler is in
 `src/officialSheet.ts`; it writes the sheet's form fields (see `officialFields`)
 in EB Garamond, the books' font.
 

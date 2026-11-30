@@ -162,3 +162,8 @@ details.spell-level[open] { background: var(--band); }
 .export span { font-size: 15px; color: var(--muted); }
 .export.on { border-color: var(--red); box-shadow: inset 3px 0 0 var(--red); }
 .export.off { opacity: 0.55; cursor: not-allowed; }
+.own-sheet { border: 1px dashed var(--rule); border-radius: 6px; padding: 8px 12px; margin: 10px 0; font-size: 15.5px; }
+.own-sheet a { color: var(--red); }
+.file-pick input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.file-pick span { display: inline-block; cursor: pointer; border: 1px solid var(--red); color: var(--red); background: var(--paper); border-radius: 4px; padding: 4px 12px; font-weight: bold; }
+.file-pick:focus-within span { outline: 2px solid var(--red); outline-offset: 2px; }

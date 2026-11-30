@@ -87,6 +87,8 @@ function SheetStep({ c }: StepProps) {
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState('');
   const [avail, setAvail] = useState<Record<string, boolean>>({ charted: true });
+  const [own, setOwn] = useState<Partial<Record<ExportChoice, Uint8Array>>>({});
+  const [picked, setPicked] = useState('');
   const [choice, setChoice] = useState<ExportChoice>(() => {
     try { return (localStorage.getItem('charted-world-export') as ExportChoice) || 'standard'; } catch { return 'standard'; }
   });
@@ -95,14 +97,36 @@ function SheetStep({ c }: StepProps) {
       const [std, item] = await Promise.all([officialAvailable('standard'), officialAvailable('item-encumbrance')]);
       setAvail({ standard: std, 'item-encumbrance': item, charted: true });
     });
+    import('./officialUpload').then(({ storedSheets }) => storedSheets().then(setOwn));
   }, []);
-  const pick = avail[choice] === false ? 'charted' : choice;
+  const usable = (x: ExportChoice) => x === 'charted' || !!own[x] || avail[x] === true;
+  const known = (x: ExportChoice) => x === 'charted' || !!own[x] || avail[x] !== undefined;   // false only once checked
+  const pick = known(choice) && !usable(choice) ? 'charted' : choice;
+  const pickFiles = async (files: File[]) => {
+    if (!files.length) return;
+    const { readPicked, keepSheet } = await import('./officialUpload');
+    const { found, rejected } = await readPicked(files);
+    for (const [v, b] of Object.entries(found)) await keepSheet(v as 'standard', b!);
+    setOwn((o) => ({ ...o, ...found }));
+    const names = { standard: 'the standard sheet', 'item-encumbrance': 'the item-encumbrance sheet' } as const;
+    const got = (Object.keys(found) as (keyof typeof names)[]).map((v) => names[v]);
+    setPicked([
+      got.length ? `Found ${got.join(' and ')}.` : '',
+      rejected.length ? `${rejected.join(', ')}: not the official OSE character sheet.` : '',
+    ].filter(Boolean).join(' '));
+    if (got.length && choice === 'charted') choose(Object.keys(found)[0] as ExportChoice);
+  };
+  const forget = async () => {
+    const { forgetSheets } = await import('./officialUpload');
+    await forgetSheets(); setOwn({}); setPicked('Your copy has been forgotten.');
+  };
+  const choose = (x: ExportChoice) => { setChoice(x); try { localStorage.setItem('charted-world-export', x); } catch { /* storage unavailable */ } };
   const exportPdf = async () => {
     setBusy(true); setErr('');
     try {
       const { downloadBlob, sheetBlob } = await import('./pdf');
       if (pick === 'charted') downloadBlob(await sheetBlob(d), d.name);
-      else { const { officialSheetBlob } = await import('./officialSheet'); downloadBlob(await officialSheetBlob(c, d, pick), d.name); }
+      else { const { officialSheetBlob } = await import('./officialSheet'); downloadBlob(await officialSheetBlob(c, d, pick, own[pick]), d.name); }
     } catch (e) { setErr(String(e)); } finally { setBusy(false); }
   };
   return (
@@ -112,14 +136,31 @@ function SheetStep({ c }: StepProps) {
       {d.warnings.map((w) => <p key={w} className="warn">{w}</p>)}
       <div className="exports">
         {EXPORTS.map((x) => (
-          <label key={x.id} className={`export ${pick === x.id ? 'on' : ''} ${avail[x.id] === false ? 'off' : ''}`}>
-            <input type="radio" name="export" disabled={avail[x.id] === false} checked={pick === x.id}
-              onChange={() => { setChoice(x.id); try { localStorage.setItem('charted-world-export', x.id); } catch { /* storage unavailable */ } }} />
+          <label key={x.id} className={`export ${pick === x.id ? 'on' : ''} ${known(x.id) && !usable(x.id) ? 'off' : ''}`}>
+            <input type="radio" name="export" disabled={known(x.id) && !usable(x.id)} checked={pick === x.id} onChange={() => choose(x.id)} />
             <strong>{x.label}</strong>
-            <span>{avail[x.id] === false ? 'Not installed on this site: copy the free sheet from ose-rpg.com into public/ose-sheet/ (see the README).' : x.note}</span>
+            <span>{known(x.id) && !usable(x.id) ? 'Needs your copy of the official sheet: see below.' : `${x.note}${own[x.id] ? ' Using your copy.' : ''}`}</span>
           </label>
         ))}
       </div>
+      {(!usable('standard') || !usable('item-encumbrance') || own.standard || own['item-encumbrance']) && (
+        <div className="own-sheet">
+          <p>
+            <strong>Use your copy of the official sheet.</strong> The OSE character sheet is Necrotic Gnome’s and can’t be included
+            here, but it’s free: <a href="https://necroticgnome.com/products/old-school-essentials-character-sheet" target="_blank" rel="noreferrer">download it from Necrotic Gnome</a>,
+            then choose the zip (or either PDF in it) below. It stays in your browser; nothing is uploaded.
+          </p>
+          <div className="row">
+            <label className="file-pick">
+              <input type="file" accept=".zip,.pdf,application/pdf,application/zip" multiple
+                onChange={(e) => { void pickFiles([...(e.target.files ?? [])]); e.target.value = ''; }} />
+              <span>Choose the sheet…</span>
+            </label>
+            {(own.standard || own['item-encumbrance']) && <button className="link" onClick={() => void forget()}>Forget my copy</button>}
+          </div>
+          {picked && <p className="note">{picked}</p>}
+        </div>
+      )}
       <button className="primary big" disabled={busy} onClick={exportPdf}>{busy ? 'Making the PDF…' : 'Export PDF'}</button>
       {err && <p className="warn">The PDF could not be made: {err}</p>}
       <article className="sheet">

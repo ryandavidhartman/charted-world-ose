@@ -108,9 +108,19 @@ export function officialFields(c: Character, d: SheetData, v: OfficialVariant): 
   return { text: t, literate: !!s && s.INT >= 9 && !(cls?.id === 'barbarian' && c.level === 1) };
 }
 
-/** The official sheet, filled in and still editable, followed by the Charted World pages. */
-export async function officialSheetBlob(c: Character, d: SheetData, v: OfficialVariant): Promise<Blob> {
-  const doc = await PDFDocument.load(await bytes(`${base}${OFFICIAL_FILES[v]}`));
+/** Which official sheet a PDF is, by its form fields; null if it isn't the official OSE sheet. */
+export async function officialVariantOf(pdfBytes: Uint8Array): Promise<OfficialVariant | null> {
+  try {
+    const names = new Set((await PDFDocument.load(pdfBytes)).getForm().getFields().map((f) => f.getName()));
+    if (!['THAC0', 'Death Save', 'Spells Save', 'Open Stuck Door', 'Listen at Door'].every((n) => names.has(n))) return null;
+    return names.has('Equipped 1') && names.has('Packed 1') ? 'item-encumbrance' : names.has('Weapons and Armour') ? 'standard' : null;
+  } catch { return null; }
+}
+
+/** The official sheet, filled in and still editable, followed by the Charted World pages.
+ *  `own` is the player's own copy, picked in the browser; otherwise the copy installed on the site. */
+export async function officialSheetBlob(c: Character, d: SheetData, v: OfficialVariant, own?: Uint8Array): Promise<Blob> {
+  const doc = await PDFDocument.load(own ?? await bytes(`${base}${OFFICIAL_FILES[v]}`));
   doc.registerFontkit(fontkit);
   // no ligatures: a form field's appearance can't draw them ("fled" came out "fl ed")
   const font = await doc.embedFont(await bytes(`${base}fonts/EBGaramond-Regular.ttf`), { subset: false, features: { liga: false, clig: false, dlig: false } });
