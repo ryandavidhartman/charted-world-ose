@@ -26,7 +26,7 @@ with no secrets, since players aren't meant to read the Gods book.
 | # | Gazetteer (TSR) | New name | Status |
 |---|---|---|---|
 | 00 | The Known World (new, campaign-wide) | — | ✅ Done — three books, in this repo (`GAZ00 The Known World - OSE/`) |
-| 01 | Karameikos | March of Valdren | 🟡 Draft PDFs exist in Drive (DM's Book + Player's Guide), dated before the Tuath/Celtic rename, no build kit — not yet in this repo |
+| 01 | Karameikos | March of Valdren | 🟡 In progress (begun 2026-11-29): plan and names done (`NEXT_STEPS.md` item 12); folder `GAZ01 The March of Valdren - OSE/`. The October drafts are reference only (`reference/gaz01/`) |
 | 02 | Ylaruam | Emirates of Qasirah | ⬜ Not started |
 | 03 | Glantri | Principalities of Veyrecourt | ⬜ Not started |
 | 04 | Ierendi | Kingdom of Corallis | ⬜ Not started |

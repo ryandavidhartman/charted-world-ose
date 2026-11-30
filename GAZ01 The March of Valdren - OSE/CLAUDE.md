@@ -1,0 +1,18 @@
+# The March of Valdren (GAZ01, OSE)
+
+The regional books for Valdren (TSR's Karameikos): a Player's Guide (~32 pp.)
+and a DM's Book (~64 pp.), written fresh in GAZ00's style and canon. The plan,
+outlines and steps are in `../NEXT_STEPS.md` item 12; the names are in
+`../planning/name-mapping.md` ("Valdren (GAZ1 regional books)").
+
+- `images/`: the user's own art for these books. So far only
+  `valdren_cover_draft.jpg`, the cover painted for the October drafts.
+- Sources (not in git, in `../reference/gaz01/`): TSR's GAZ1 PDF and map
+  scans, the October 2026 drafts (pre-rename; a quarry, not a source of
+  canon), and the images those drafts used, which are GAZ1's own art.
+- Kits to come: `Player Book/pgkit/` and `DM Book/dmkit/`, each built the
+  GAZ00 way (see `../GAZ00 The Known World - OSE/CLAUDE.md`).
+
+Canon comes from GAZ00 first: `../planning/cosmology-decisions.md`,
+`../planning/unified-timeline.md`, and the three GAZ00 books. Where GAZ1 and
+GAZ00 disagree, GAZ00 wins; ask the user when it's a new call.

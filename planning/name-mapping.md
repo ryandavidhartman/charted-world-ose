@@ -453,6 +453,100 @@ World" for now; they are internal labels, like the GAZ numbers. Section D's
 | Dún Lavv (from GAZ1's Lavv) | Dún Laoch ("fort of the hero") |
 | Olliver (PG name table) | Theron |
 
+### Valdren (GAZ1 regional books): proposed 2026-11-29, awaiting approval
+Names the March of Valdren books need that GAZ00 never used. Already decided
+elsewhere and reused here: Glasshaven, Kestrel, Gallowkeep, the Iron Crow
+Barony, Brasshollow, the Corrach Mountains, the Cragmoor Hills, the Sealed
+Glen, the Gilded Chain, the Order of the Grey Lantern, Dún Laoch, Dún Mara,
+Clann Mara (the Marilenevs), the Bolga (the Volaga), the Cult of the Hound,
+the Song of the Hound, the Larrani and the Ithiel, the Sabuti, and the
+Section E characters (Duke Aurek and his family, von Raske, Andros Pelleran,
+Edric Varne, Rowan Kestrel). Tuath names are Gaelic; Aurelian names
+Greco-Latin; envoys take their homeland's pattern.
+
+**Places**
+| Original | Proposed |
+|---|---|
+| Threshold (town) | Tairsey (Irish *tairseach*, "threshold") |
+| Luln (refugee town on the Iron Crow border) | Brannock |
+| Marilenev (village) | Mara's Rest (the seat of Clann Mara) |
+| Dmitrov | Dromore |
+| Penhaligon (estate) | Pennath |
+| Rifllian (Larrani trading town) | Larrandel |
+| Rugalov | Rathmore |
+| Sulescu (the vampire lord's estate) | Dubhros ("black wood") |
+| Vorloi (town) | Pelleran (follows Philip Vorloi → Andros Pelleran) |
+| Krakatos (Petra's lost city) | Dún Scáith (Scáthach's city, as the Gods book names it) |
+| Verge (village) | Edgeford |
+| Riverfork Keep | Twinwater Keep |
+| Elvenguard | the Larrani Watch |
+| Dymrak Forest | the Gloamwood |
+| Radlebb Woods | the Brackwood |
+| Wufwolde Hills | the Fennick Hills |
+| Altan Tepes (mountains) | the Sunspine Mountains |
+| Highreach River | the Glasswater |
+| Hillfollow River (Shutturga) | the Ashbrook |
+| Windrush River; Lake Windrush | the Sweetwater; Sweetwater Lake |
+| Mirror Bay | Silverglass Bay |
+| Fogor Isle | Gull Isle |
+| the Westron Road | the West Road |
+
+**Peoples, families and factions**
+| Original | Proposed |
+|---|---|
+| Traladarans; Thyatians; Karameikans | the Tuath (Tuathians); Aurelians; Valdrenese (all decided) |
+| Church of Traladara | the Old Faith (decided) |
+| Church of Karameikos (the Duke's church) | the Temple of the Twelve (the Aurelian gods in Valdren) |
+| Radu family (clan) | Clann Ruairc |
+| Torenescu family (clan) | Clann Tighearnach |
+| the Veiled Society | the Shroud |
+| the Kingdom of Thieves; the Thief-King | the Low Court; the King Below |
+| the Magicians' Guild of Specularum | the Glasshaven Collegium |
+| Gnome Caravan (annual) | the Brasshollow Caravan |
+| the Black Eagle's Elite Guard | the Crow's Talons |
+
+**Characters**
+| Original | Proposed |
+|---|---|
+| Anton Radu | Anluan Ó Ruairc |
+| Boris Torenescu; Aleksander; Christoph | Brión Tighearnach; Ailill; Cathal |
+| Lady Magda Marilenev | Lady Mairéad of Clann Mara |
+| Aleena Halaran | Alessa Varne (Edric Varne's niece) |
+| Bargle the Infamous | Mordrecht the Black |
+| Patriarch Alfric Oderbry | Patriarch Galen Orsinius |
+| Patriarch Olliver Jowett | Patriarch Theron Jorvane (Olliver → Theron decided) |
+| Magdel (the patriarch's assistant) | Melina |
+| Flameflicker (Alya), the Thief-King | Sparrow (Aislinn) |
+| Dmitrios, Prince of Beggars | Donnchadh, Prince of Beggars |
+| Mistress Sascia (Luln) | Mistress Saoirse |
+| Admiral Hyraksos; Katarina | Admiral Kyros Thessalon; Katell |
+| Lord Alexius Korrigan | Lord Alexios Korvane |
+| Lord Lev Dromilov | Lord Lorcan of Dromore |
+| Lady Aneris Penhaligon | Lady Aelis Pennath |
+| Prestelle (Rifllian's chief trader) | Saelith |
+| Lord Vlad Lutescu | Lord Fiachra of Rathmore |
+| Lord Zemiros Sulescu (vampire) | Lord Ciarán of Dubhros |
+| Lord Lucas Tormandros | Lord Lucan Tormaris |
+| Halia and Sir Retameron Antonie | Helena and Sir Rhetor Antonius |
+| Sergyev | Seanán |
+| Yolanda of Luln | Íde of Brannock |
+| Teldon (the duke's wizard) | Telamon |
+| Emilio the Great | Emeric the Great |
+| Edoard of Threshold (Loggers' Guild) | Éamonn of Tairsey |
+| Davinos (petitioner of Kelvin) | Dáithí |
+| Guard-captain Phorsis | Captain Phorion |
+| Dorfus Hilltopper, Gnome-King of Highforge | Dorvin Knobbelthorn, Gnome-King of Brasshollow |
+| Minister Yarol | Minister Iarlaith |
+| Ambassador Cornel Osteric (Thyatis) | Cornelius Ostorius (Aurelion) |
+| Ambassador Schonberg (Glantri) | Ambassador de Montclair (Veyrecourt) |
+| Lady Marianita Lucia de Leon y Valdez (Glantri) | Lady Mariette de Lisle-Valence (Veyrecourt) |
+| Abdallah ibn Hamid (Ylaruam) | Tariq ibn Nasir (Qasirah) |
+| Bolto Nordenshield (Rockhome) | Bolin Ironvein (Deepcairn) |
+| Shalander (Five Shires); Estella | Shandry Tealeaf (the Five Hollows); Estrid |
+| Ambassadors of Alfheim, Ierendi, Minrothad | named when written, in each land's pattern |
+
+Lesser GAZ1 characters are renamed as the books need them.
+
 ### Corallis (GAZ4)
 | Original | Proposed |
 |---|---|

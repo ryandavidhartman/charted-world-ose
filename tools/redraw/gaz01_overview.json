@@ -1,0 +1,338 @@
+{
+ "title": "The March of Valdren and its Neighbors",
+ "note": "Each hex is 24 miles",
+ "inner": [
+  12,
+  12,
+  786,
+  534
+ ],
+ "landlocked": [
+  [
+   291,
+   120
+  ]
+ ],
+ "lattice_guess": [
+  [
+   0,
+   29
+  ],
+  [
+   26,
+   14.5
+  ]
+ ],
+ "scale": 4,
+ "fonts": {
+  "uncial": "player-website/public/fonts/UncialAntiqua-Regular.ttf",
+  "serif_bold": "player-website/public/fonts/EBGaramond-Bold.ttf",
+  "serif_italic": "player-website/public/fonts/EBGaramond-Italic.ttf"
+ },
+ "colors": {
+  "paper": [
+   251,
+   246,
+   234
+  ],
+  "sea": [
+   206,
+   222,
+   224
+  ],
+  "other": [
+   233,
+   226,
+   208
+  ],
+  "ink": [
+   58,
+   46,
+   36
+  ],
+  "river": [
+   60,
+   104,
+   130
+  ],
+  "border": [
+   139,
+   26,
+   26
+  ]
+ },
+ "territories": {
+  "Valdren": {
+   "seed": [
+    345,
+    312
+   ],
+   "color": [
+    252,
+    247,
+    232
+   ]
+  },
+  "Callowmere": {
+   "seed": [
+    291,
+    120
+   ],
+   "color": [
+    222,
+    227,
+    199
+   ]
+  },
+  "Sylvaine": {
+   "seed": [
+    158,
+    59
+   ],
+   "color": [
+    201,
+    215,
+    175
+   ]
+  },
+  "Deepcairn": {
+   "seed": [
+    470,
+    32
+   ],
+   "color": [
+    215,
+    204,
+    186
+   ]
+  },
+  "Qasirah": {
+   "seed": [
+    621,
+    84
+   ],
+   "color": [
+    238,
+    221,
+    181
+   ]
+  },
+  "Aurelion": {
+   "seed": [
+    645,
+    295
+   ],
+   "color": [
+    234,
+    216,
+    200
+   ]
+  },
+  "Hollows": {
+   "seed": [
+    99,
+    287
+   ],
+   "color": [
+    227,
+    231,
+    193
+   ]
+  },
+  "Corallis": {
+   "seed": [
+    96,
+    433
+   ],
+   "color": [
+    214,
+    227,
+    198
+   ]
+  },
+  "Saltmere": {
+   "seed": [
+    402,
+    475
+   ],
+   "color": [
+    236,
+    224,
+    196
+   ]
+  }
+ },
+ "capitals": [
+  {
+   "name": "Glasshaven",
+   "at": [
+    336,
+    326
+   ]
+  },
+  {
+   "name": "Callowmere",
+   "at": [
+    413,
+    95
+   ]
+  },
+  {
+   "name": "Al-Qasir",
+   "at": [
+    668,
+    96
+   ]
+  },
+  {
+   "name": "Aurelion",
+   "at": [
+    739,
+    395
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "text": [
+    "The March",
+    "of Valdren"
+   ],
+   "at": [
+    395,
+    245
+   ],
+   "style": "uncial",
+   "size": 13
+  },
+  {
+   "text": [
+    "Glasshaven"
+   ],
+   "at": [
+    322,
+    316
+   ],
+   "style": "italic",
+   "size": 7.5
+  },
+  {
+   "text": [
+    "Republic of Callowmere"
+   ],
+   "at": [
+    270,
+    128
+   ],
+   "size": 8.5
+  },
+  {
+   "text": [
+    "Sylvaine"
+   ],
+   "at": [
+    175,
+    60
+   ],
+   "size": 8.5
+  },
+  {
+   "text": [
+    "Deepcairn"
+   ],
+   "at": [
+    470,
+    32
+   ],
+   "size": 7
+  },
+  {
+   "text": [
+    "Emirates",
+    "of Qasirah"
+   ],
+   "at": [
+    640,
+    150
+   ],
+   "size": 8.5
+  },
+  {
+   "text": [
+    "Empire",
+    "of Aurelion"
+   ],
+   "at": [
+    660,
+    300
+   ],
+   "size": 8.5
+  },
+  {
+   "text": [
+    "The Five",
+    "Hollows"
+   ],
+   "at": [
+    90,
+    290
+   ],
+   "size": 8.5
+  },
+  {
+   "text": [
+    "Kingdom",
+    "of Corallis"
+   ],
+   "at": [
+    100,
+    455
+   ],
+   "size": 8.5
+  },
+  {
+   "text": [
+    "Saltmere",
+    "Compact"
+   ],
+   "at": [
+    420,
+    470
+   ],
+   "size": 8.5
+  },
+  {
+   "text": [
+    "Sea of Ashmaw"
+   ],
+   "at": [
+    200,
+    524
+   ],
+   "style": "italic",
+   "size": 10,
+   "color": [
+    60,
+    104,
+    130
+   ],
+   "halo": [
+    206,
+    222,
+    224
+   ]
+  }
+ ],
+ "compass": {
+  "at": [
+   492,
+   505
+  ],
+  "r": 13
+ },
+ "river_dark": 125,
+ "river_close": 7,
+ "river_bridge": 16,
+ "river_to_coast": 12,
+ "river_width": 1.1
+}

@@ -9,7 +9,7 @@ and git on 2026-10-26. Each item below was checked against the *current*
 (item 7 finished 2026-10-29). The three GAZ00 books are good but not yet
 great, so items 8–11 (a quality pass on each book, then a deep proofread)
 come next, in that order. The March of Valdren books (item 12) wait until
-those are done and the user says so.
+those are done and the user says so. (All done; item 12 begun 2026-11-29.)
 
 
 ## 1. Build the Shaman class (done 2026-10-27)
@@ -1226,7 +1226,68 @@ decision. All three PDFs rebuilt and checked page by page (PG 37, DM's
 Book 149, Gods 244 pp.) and shipped.
 
 
-## 12. March of Valdren (Karameikos) regional books (drafted pre-rename — not started)
+## 12. March of Valdren (Karameikos) regional books (begun 2026-11-29)
+
+**Decided 2026-11-29:** a fresh write in GAZ00's style and canon, using the
+October drafts and GAZ1 as a quarry (keep draft passages that still fit,
+renamed); about **32 pages** for the Player's Guide and **64** for the DM's
+Book, like GAZ1's own split; the DM's Book has **a new local narrator**
+(Hesper Cadwell may appear in epigraphs as the link to GAZ00); the Player's
+Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
+
+**Steps** (one at a time, each reported before the next):
+1. **Plan and names** (done 2026-11-29, names awaiting approval). The draft
+   images turned out to be scans of GAZ1's own art, plans and maps; they're
+   in `reference/gaz01/` with the GAZ1 PDF, its map scans and the October
+   drafts. Only the draft cover (`images/valdren_cover_draft.jpg`) is the
+   user's own art. Proposed names: `planning/name-mapping.md`, "Valdren (GAZ1
+   regional books)".
+2. **Player's Guide kit**: `Player Book/pgkit/` with GAZ00's build, style and
+   fonts; a map of Valdren (a new one is needed: GAZ1's map is TSR's).
+3. **Write the Player's Guide**, a chapter at a time, with art prompts.
+4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
+   ship.
+5. **DM's Book**: narrator profile and a prototype spread first, then the
+   chapters, art, review and ship.
+
+**Player's Guide outline (~32 pp.)**: what a native knows, no secrets.
+1. Welcome to the March (1)
+2. *The Song of the Hound*: the Tuath epic as the bards tell it (2)
+3. History as the Valdrenese tell it: the Tuath's story and the Aurelians'
+   (2)
+4. The peoples: the Tuath, the Aurelians, the Larrani and Ithiel elves, the
+   gnomes of Brasshollow, the hin near the Hollows (3)
+5. The gods of Valdren, as a native believes: the Old Faith and its druids,
+   the Temple of the Twelve, the Mysteries of Hades, the Cult of the Hound (3)
+6. The land, its roads and its wild places, with the map (2)
+7. Towns and baronies: Glasshaven (with a city map), Kestrel, Tairsey,
+   Brannock, Pelleran, Dromore, Rathmore, Pennath, Mara's Rest, Larrandel,
+   Brasshollow, and the Iron Crow Barony as rumor (6)
+8. Government, law, money and taxes (3)
+9. The calendar, festivals and customs (2)
+10. Making a Valdrenese character: homeland notes, Valdren background
+    tables, names (3)
+11. Common knowledge and rumors; glossary (2)
+12. Appendix: the condensed timeline (from GAZ00's DM's Book, App. A) (3)
+
+**DM's Book outline (~64 pp.)**: the campaign book for the region.
+1. The narrator's preface; how to use the book (2)
+2. The true history (4)
+3. The truth behind the faiths (points to *Gods of the Charted World*) (3)
+4. Powers and factions: the Duke's court, Clann Ruairc and the Shroud, Clann
+   Tighearnach, Clann Mara, the Low Court, the Iron Crow, the Temple, the Old
+   Faith, the Cult of the Hound, the Grey Lantern, the Gilded Chain, the
+   Sabuti (8)
+5. Notable characters, with OSE stats (12)
+6. Places in depth: Glasshaven keyed, each community, the wild places
+   (the Gloamwood, the Corrach Mountains and the Sealed Glen, Varkoszy Keep,
+   Dún Laoch beneath Kestrel, Dún Scáith) (14)
+7. The dark of the land: monsters, undead, Lord Ciarán of Dubhros (4)
+8. Adventures: hooks by level and three short scenarios (8)
+9. Secrets at a glance; index (3)
+10. Appendices: the condensed timeline; Valdren encounter tables (6)
+
+**Background (before 2026-11-29).**
 
 `GAZ01 The Grand Duchy of Karameikos - OSE/` already has
 `Karameikos_DMs_Book.pdf` and `Karameikos_Players_Guide.pdf`, but they're
@@ -1356,6 +1417,42 @@ strictest priests' custom); Odin's healing sleep, "temple or grove", Kū's
 weapons, the Torghul bow for shamans. **The Player's Guide review is done,
 and with it item 13: all three GAZ00 books have had three fresh-eyes
 rounds.** The Gods book is now 268 pages.
+
+## 14. Character generator site: ideas (backlog, added 2026-11-29)
+
+The site (`player-website/`, live at
+<https://ryandavidhartman.github.io/charted-world-ose/>) covers Classic and
+Advanced OSE, the official sheet and the house record sheet. Ideas for later,
+in the order recommended on 2026-11-29 (not scheduled; pick up when the user
+asks):
+
+- [ ] **"Roll me a character" button.** One click: scores, a fitting
+  homeland and class, hit points, gold and gear, background rolls and a name
+  from the homeland's names table.
+- [ ] **A "who you are" paragraph.** Weave the background rolls (trade,
+  family, debt, keepsake, ancestor, birth month, rumor) into a short story
+  for the background page.
+- [ ] **Level-up mode.** Enter new XP; walk through the new hit die, saves,
+  THAC0, spell slots and skills; re-export.
+- [ ] **A party view.** Keep several characters in the browser; show the
+  party side by side (languages covered, turning, infravision, total HP).
+- [ ] **Share a character as a link.** Pack the character into a URL (no
+  server, no account).
+- [ ] **A homeland's eye view.** After choosing a homeland: home on the map,
+  its neighbors, how strangers fare there, a saying from that land.
+- [ ] **A portrait on the sheet.** The player adds an image (kept in the
+  browser) that prints in the record sheet's portrait space.
+- [ ] **Visible dice.** Show the dice as they roll, with a keep-or-reroll
+  moment under the DM variants.
+- [ ] **Quick-start equipment packs** per class, priced within starting gold.
+- [ ] **Print-friendly summary cards** (AC, HP, attacks, saves) for the table.
+
+Small rules gaps left out so far:
+
+- [ ] OSE's optional human racial abilities (Advanced: blessed hit points,
+  decisiveness, leadership; +1 CHA, +1 CON).
+- [ ] The bard's extra language at 4th, 6th, 8th… level.
+- [ ] The official sheet's **Title** field (a level title) is left blank.
 
 ## Reference
 
