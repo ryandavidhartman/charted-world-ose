@@ -1,0 +1,34 @@
+# The March of Valdren — Player's Guide
+
+The player-facing regional book for Valdren (~32 pp.): what a native knows and
+believes, no secrets. Plan, outline and steps: `../../../NEXT_STEPS.md` item 12.
+Names: `../../../planning/name-mapping.md` ("Valdren (GAZ1 regional books)").
+House style and conventions: `../../../GAZ00 The Known World - OSE/CLAUDE.md`.
+
+## Files
+
+- `pg.md`: **the source text.** Edit this, then rebuild. The first two lines
+  (title, then a date line) are dropped by the build.
+- `build.py`, `style.css`: GAZ00's Player's Guide build. Everything specific to
+  this book is in the `BOOK` settings at the top of `build.py`: titles, cover
+  text, which chapter the map follows, the chapters whose `###` headings go in
+  the contents, and where each piece of art goes (`openers`, `spots_h2`,
+  `spots_h3`). A new image needs an entry there.
+- `index.md`: the glossed index (term | names | gloss | home heading), as in
+  GAZ00. Glosses use only what this book tells players.
+- `cover.jpg`: `../../images/valdren_cover.jpg`, the user's draft cover with
+  its painted "Marilenev" relettered "Mara's Rest" (original kept as
+  `valdren_cover_draft.jpg`).
+- `img/map.jpg`: `../../images/valdren_overview_map.png`, our own redrawn
+  overview (made with `../../../tools/redraw/`).
+- `prepare_images.py`: turns raw renders in `../images/` into build-ready files
+  in `img/`, as in GAZ00.
+- `fonts/`: Uncial Antiqua and EB Garamond.
+
+## Building
+
+```
+python3 build.py      # writes The_March_of_Valdren_Players_Guide.pdf (not tracked in git)
+```
+The build lays the book out twice (the second pass fills in the index's page
+numbers), as in GAZ00.

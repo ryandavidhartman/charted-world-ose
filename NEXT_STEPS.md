@@ -1236,14 +1236,20 @@ Book, like GAZ1's own split; the DM's Book has **a new local narrator**
 Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
 
 **Steps** (one at a time, each reported before the next):
-1. **Plan and names** (done 2026-11-29, names awaiting approval). The draft
+1. **Plan and names** (done 2026-11-29; names approved 2026-11-29). The draft
    images turned out to be scans of GAZ1's own art, plans and maps; they're
    in `reference/gaz01/` with the GAZ1 PDF, its map scans and the October
    drafts. Only the draft cover (`images/valdren_cover_draft.jpg`) is the
    user's own art. Proposed names: `planning/name-mapping.md`, "Valdren (GAZ1
    regional books)".
-2. **Player's Guide kit**: `Player Book/pgkit/` with GAZ00's build, style and
-   fonts; a map of Valdren (a new one is needed: GAZ1's map is TSR's).
+2. **Player's Guide kit** (done 2026-11-29): `Player Book/pgkit/` with
+   GAZ00's build (book settings gathered in a `BOOK` block), style and
+   fonts, a skeleton `pg.md` of the outline, and the draft cover. The map
+   page uses the new overview map, `images/valdren_overview_map.png`, our
+   own redraw of GAZ1's overview from its geography (`tools/redraw/`).
+   Open: the draft cover's painted map still reads "Marilenev"; the detailed
+   map of Valdren (GAZ1's big hex map) and the city plans are undecided:
+   rebuild with the tools, or prompts for new art.
 3. **Write the Player's Guide**, a chapter at a time, with art prompts.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.

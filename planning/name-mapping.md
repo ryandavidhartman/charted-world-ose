@@ -453,7 +453,7 @@ World" for now; they are internal labels, like the GAZ numbers. Section D's
 | Dún Lavv (from GAZ1's Lavv) | Dún Laoch ("fort of the hero") |
 | Olliver (PG name table) | Theron |
 
-### Valdren (GAZ1 regional books): proposed 2026-11-29, awaiting approval
+### Valdren (GAZ1 regional books): approved 2026-11-29
 Names the March of Valdren books need that GAZ00 never used. Already decided
 elsewhere and reused here: Glasshaven, Kestrel, Gallowkeep, the Iron Crow
 Barony, Brasshollow, the Corrach Mountains, the Cragmoor Hills, the Sealed
