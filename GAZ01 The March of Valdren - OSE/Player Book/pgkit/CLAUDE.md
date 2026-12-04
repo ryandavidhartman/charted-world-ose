@@ -30,5 +30,8 @@ House style and conventions: `../../../GAZ00 The Known World - OSE/CLAUDE.md`.
 ```
 python3 build.py      # writes The_March_of_Valdren_Players_Guide.pdf (not tracked in git)
 ```
+After every build, copy the PDF up to `../The_March_of_Valdren_Players_Guide.pdf`:
+that's the shipped copy the user opens. Both are gitignored.
+
 The build lays the book out twice (the second pass fills in the index's page
 numbers), as in GAZ00.
