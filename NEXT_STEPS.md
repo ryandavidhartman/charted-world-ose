@@ -1262,7 +1262,11 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    *The peoples of Valdren* (drafted 2026-12-04: the Tuath and their great
    clans, the Aurelians, ford-children, what they say about each other, the
    Larrani and Ithiel, Brasshollow, the halflings; opener prompt written, not
-   yet rendered). Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
+   yet rendered), ch. 5 *The gods of Valdren* (drafted 2026-12-04: the Old
+   Faith, the Temple of the Twelve as the empire's state temple, the
+   Mysteries of Hades as the Duke's church, the Cult of the Hound, other
+   gods and spirits, a note for priests; opener prompt written, not yet
+   rendered). Next: the big map, then ch. 6. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
 5. **DM's Book**: narrator profile and a prototype spread first, then the

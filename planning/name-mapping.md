@@ -496,7 +496,7 @@ Greco-Latin; envoys take their homeland's pattern.
 |---|---|
 | Traladarans; Thyatians; Karameikans | the Tuath (Tuathians); Aurelians; Valdrenese (all decided) |
 | Church of Traladara | the Old Faith (decided) |
-| Church of Karameikos (the Duke's church) | the Temple of the Twelve (the Aurelian gods in Valdren) |
+| Church of Thyatis (the empire's state church in Karameikos) | the Temple of the Twelve (the Aurelian state temple in Valdren; the Duke's own church, GAZ1's Church of Karameikos, is the Mysteries of Hades: decided 2026-12-04) |
 | Radu family (clan) | Clann Ruairc |
 | Torenescu family (clan) | Clann Tighearnach |
 | the Veiled Society | the Shroud |

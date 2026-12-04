@@ -221,23 +221,60 @@ Not everyone in Valdren is a people you can share a table with. Goblins and hobg
 
 ## The gods of Valdren
 
-*To be written: what a native knows and believes; no secrets.*
+<div class="epigraph" markdown="1">
+An Aurelian prays as if he's filing a petition. A Tuath prays as if she's shouting for the neighbors.
+
+A ford-child of Kestrel, raised in both
+{: .attr }
+</div>
+
+Nobody in Valdren doubts that the gods are real. The argument is over whose gods, and where they live, and who gets the dead. The Tuath keep the Old Faith of their groves and standing stones. The Aurelians brought the gods of the empire, and with them the Mysteries of Hades, which has made itself the Old Faith's great rival. And in the hill villages a few young firebrands pray to the Hound in Duke Aurek's name, to the embarrassment of nearly everyone, the Duke included.
+
+Most people simply pray to whichever god suits the moment, and there is no shame in it. A Tuath fisherman thanks Manannan for the catch and an Aurelian merchant lights a lamp to Hermes before a sale, and nobody has ever turned down a blessing at a wedding on the grounds that it came from the wrong side of the river.
+
+> **For your character.** Which god did your family swear by, and which did you call on the first time you were truly afraid? Have you ever stood in a grove, or knelt in the Great Church? When you die, where do you expect to go, and are you sure?
 
 ### The Old Faith
 
-*To be written.*
+Seven people in ten in the March keep the Old Faith, the religion of the Tuath since before the Song. It has no temples and wants none. Its holy places are **groves**, woods made sacred by mistletoe and holly, often around a deep well or an old oak, and guarded by wild boars that are firmly on the druids' side. Aurelian officials, who like a faith to have an address, call it the Church of Tuathia. The Tuath call it nothing at all. It is simply how things are.
+
+Its priests are the **druids**: a learned order set apart from other people, who marry only among themselves. Young druids wear light blue and their elders white, and every druid wears a torc at the neck, a ring of twisted metal that shows which god favors them. A druid knows the Song entire, the law of hospitality, the names of the herbs and the stars, and which family's cow is really to blame. Village quarrels go to the druid, not the magistrate, whenever the magistrate can be avoided.
+
+**The gods.** The Tuath speak of their gods the way they speak of a large and difficult family. **The Dagda**, the Good God, is the father of them all: generous, enormous, carrying a club that can kill with one end and raise the dead with the other. Oaths are sworn at his oak, and broken there at your peril. **Lugh** is master of every skill, and **Brigit** keeps the hearth, the forge-fire and the healer's hand. **Goibhnie** is the smith, **Manannan mac Lir** the lord of the sea and its mists, and **the Morrigan** the raven who knows how every battle ends and is never thanked for saying so. **Arawn**, the Dark One beneath the roots, keeps the dead, the herds and the hidden wealth of the earth, and every thunderstorm is a round in his old fight with the Dagda: you can tell who is winning by whether your hay gets wet. The Old Faith also honors the heroes of the Song: **the Hound**, who comes when he is most needed; **Scáthach**, in whose name young warriors swear their first oath of arms; and **the Master of the Hunt**, whom nobody honors loudly.
+
+**Everyday faith.** The first of every harvest goes to the gods, and a little milk is left at the standing stone. A newborn's first meal is laid out for the **Birth-Mothers**, who decide its fate: bread, salt and honey, and a family that skimps on the honey has only itself to blame. The village wise-women, who read tea leaves, cure warts and sell charms against the evil eye, are honored members of the faith, under Arawn's protection. Wrongdoing is the village's business: a thief or a liar is punished by his neighbors, the way a parent punishes a child, and then forgiven, and the matter is not raised again except at weddings.
+
+**The old law.** In the old days, the groves gave condemned criminals to the gods at the four great festivals of the year. Aurelian law forbids it, and the groves offer animals now. Aurelians in Glasshaven like to whisper that some groves still keep the old rite in the deep woods. The Tuath reply that at least a druid's execution comes with a feast. Who has the right to put a criminal to death, the Duke's magistrates or the gods' druids, is a question nobody has settled, and nobody in Valdren expects them to.
 
 ### The Temple of the Twelve
 
-*To be written.*
+The **Temple of the Twelve** is the empire's state religion and, officially, the faith of the March: the twelve great gods of Olympus, led by **Zeus**, king of the gods, whose eagle flies on every imperial standard. Its marble temple in Glasshaven, the finest building in the March after the Duke's palace, keeps the Temple's copy of *The Song of the Hound*, holds the March's great state festivals and prays each year for the Emperor's health. Its priests are mostly appointed from Aurelion, and most of them would rather be there.
+
+In daily life, the Twelve are honored the way the Emperor is obeyed: correctly, and from a distance. Sailors swear by **Poseidon**, soldiers by **Athena**, merchants by **Hermes** and gamblers by **Tyche**, who is not one of the Twelve but is prayed to more often than the rest of them put together. On a festival day the Temple is full of Aurelian officials in their best togas. On other days it is mostly full of pigeons.
 
 ### The Mysteries of Hades
 
-*To be written.*
+Hades, lord of the dead, is not one of the Twelve: he does not live on Olympus, and he does not come to its dinners. His worship is a faith of its own, and in Valdren it is the faith that matters. About one Valdrenese in four belongs to the **Mysteries of Hades**: most of the Aurelians, and nearly all the nobility. **Patriarch Theron Jorvane** founded it here when he came over with the Duke, and the Duke is among its members. Its Great Church stands in Glasshaven, with smaller churches in every Aurelian town, each with a black iron key above the door: the key to the door of the dead, which only Hades may open.
+
+The Mysteries teach that Hades is the stern, just keeper of the dead's order, who sees every soul to its proper place, and that wrongdoing stains the soul. A stain must be cleansed by a penance fit for the deed: prayers for a lie, a vigil and a fast for a cruelty, a dangerous quest of the Mysteries' choosing for a killing. A soul that dies too stained faces a harsh judgment, and refusing a penance is itself a stain. Members rise through secret **degrees**. Outsiders see only the public rites, and what initiates learn in the inner degrees, they keep.
+
+**Hunters of the dead.** To the Mysteries, every ghost and vampire is a soul cheating Hades, and Valdren has more of both than any land should. The Mysteries hunt them, and their military order, the **Order of the Grey Lantern**, is the most respected body of knights in the March; even the Tuath grant that a Grey Lantern never runs. A village with a haunting sends to the Mysteries, and a Tuath grandmother who has spent sixty years cursing Aurelians will feed a Grey Lantern knight with her own hands.
+
+**The great rivalry.** The Mysteries call Tuath charms and fortune-telling ignorant meddling with spirits best left alone, and some of their leaders, notably **Patriarch Galen Orsinius**, would like the Old Faith outlawed outright. The Duke will not hear of it. The two faiths agree that the dead go somewhere, and that it matters, and on very little else.
 
 ### The Cult of the Hound
 
-*To be written.*
+The **Cult of the Hound** is small, young and loud. Its members are Tuath, mostly from the hill villages, who believe that the Hound has already come again, in **Duke Aurek**, and that he will lead the March to a new Golden Age, and then to the rest of the world. They pray to the Hound in the Duke's name, plant spears at his road-markers and cheer him in the street, which the Duke bears with good grace.
+
+Most Tuath find the Cult very funny: an Aurelian with red hair and a tax office, the Hound come again? The druids find it less funny, and call it blasphemy. What troubles everyone is that the Cult's priests cast real spells. Its healers close wounds and its preachers call down blessings, just as the Old Faith's do. Ask a druid how that can be, and watch him change the subject.
+
+### Other gods, spirits and the dead
+
+**The other peoples' gods.** The Larrani and Ithiel honor the elf gods, **Corellon Larethian** and **Rillifane Rallathil** above all. Brasshollow's gnomes honor **Garl Glittergold** and its dwarves **Moradin**, and the halflings **Yondalla**. Glasshaven has a shrine or two for nearly every faith in the Charted World, mostly near the docks.
+
+**The good neighbors.** The Tuath share their land with spirits: the spirit of every hearth, the women in the rivers, and the old ones in the hills, whom the Tuath call **the good neighbors** in case they're listening. Every Tuath also knows, the way they know the sea is wet, that vampires and werewolves are real, and keeps a charm against them. In Valdren, the dead are everyone's business.
+
+**For priests.** A Valdrenese priest can be a druid of the Old Faith, if your referee uses them; a cleric of the Old Faith's **Diancecht**, **Arawn** or **the Hound**, the only Tuath gods who take clerics; a cleric of the Twelve or of the Cult of the Hound; or a cleric of the Mysteries of Hades, sworn to hunt the undead. The rules for each are in the Charted World *Player's Guide*. Remember that an Aurelian cleric may share a druid's road and fight at his side, but not his prayers.
 
 ## The land
 
