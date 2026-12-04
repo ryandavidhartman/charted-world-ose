@@ -1280,7 +1280,18 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    2026-12-04; the DM's Book says which of the three villages has the real
    ford), the Duke's roads with
    a travel-times table, the ruins; opener prompt 6 written, not yet
-   rendered; fits two pages with an opener). Next: ch. 7. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
+   rendered; fits two pages with an opener). Decided 2026-12-04 for ch. 7:
+   Glasshaven gets both a redrawn district plan (from GAZ1's Specularum
+   plan, drawn fresh in our style) and a painted bird's-eye view; Kestrel
+   and Tairsey get small redrawn plans too (from GAZ1's Kelvin and
+   Threshold), so ch. 7 grows to about 7 pages. Text first, then the maps.
+   Its ~40 new town names approved 2026-12-04 (name-mapping, "Town names
+   for ch. 7"). Ch. 7 text drafted 2026-12-04 (the towns-at-a-glance table,
+   Glasshaven district by district, Kestrel, Tairsey, the baronies and
+   estates, Larrandel and Brasshollow, the keeps, the Iron Crow Barony as
+   refugees tell it): three pages before art; opener prompt 7 (Glasshaven
+   from above) written, not yet rendered. Next: the three town plans
+   (Glasshaven, Kestrel, Tairsey), then ch. 8. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
 5. **DM's Book**: narrator profile and a prototype spread first, then the
@@ -1296,9 +1307,9 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
 5. The gods of Valdren, as a native believes: the Old Faith and its druids,
    the Temple of the Twelve, the Mysteries of Hades, the Cult of the Hound (3)
 6. The land, its roads and its wild places, with the map (2)
-7. Towns and baronies: Glasshaven (with a city map), Kestrel, Tairsey,
+7. Towns and baronies: Glasshaven (with a city plan and a painted view), Kestrel and Tairsey (with plans),
    Brannock, Pelleran, Dromore, Rathmore, Pennath, Mara's Rest, Larrandel,
-   Brasshollow, and the Iron Crow Barony as rumor (6)
+   Brasshollow, and the Iron Crow Barony as rumor (7)
 8. Government, law, money and taxes (3)
 9. The calendar, festivals and customs (2)
 10. Making a Valdrenese character: homeland notes, Valdren background

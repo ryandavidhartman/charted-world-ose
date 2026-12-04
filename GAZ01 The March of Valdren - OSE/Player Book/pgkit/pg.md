@@ -315,7 +315,7 @@ Most of Valdren is forest, and the forests have names, characters and reputation
 
 Four rivers matter. **The Glasswater** comes down from the Greyspine, forks above Kestrel and runs south to the sea at Glasshaven; the Tuath call it by its old name, **the Bolga**, and somewhere on it is the ford where the Hound held the gnolls. Three villages claim the ford, and all three will show you the stones. **The Ashbrook** joins it from the north, **the Sweetwater** comes down past Larrandel from the Corrachs, and **the Alderwash** drains the west into the Rotmire. Barges work the Glasswater from Kestrel to the sea; above Kestrel, it's boats and stubbornness.
 
-The coast is rocky in the east, low and marshy in the west, and full of coves that smugglers love. **Silverglass Bay** shelters Glasshaven's harbor, with **Gull Isle** at its mouth. Westward lies the **Gulf of Hallek**, and the Five Hollows beyond. Fishermen say there is an island out in the sea mist that you can see only once in your life, with a bridge to it, and a woman waiting on the far side. They do not say it to Aurelians.
+The coast is rocky in the east, low and marshy in the west, and full of coves that smugglers love. **Silverglass Bay** shelters Glasshaven's harbor, and its fishing fleets go out past the lighthouse every dawn. Westward lies the **Gulf of Hallek**, and the Five Hollows beyond. Fishermen say there is an island out in the sea mist that you can see only once in your life, with a bridge to it, and a woman waiting on the far side. They do not say it to Aurelians.
 
 ### The Duke's roads
 
@@ -336,11 +336,81 @@ The March is full of them: Tuath hill-forts, tombs older than the Song, the stum
 
 ## Towns and baronies
 
-*To be written.*
+<div class="epigraph" markdown="1">
+Glasshaven is where the money is. Kestrel is where the money goes past. Tairsey is where the money goes to retire, and Brannock is where it goes to get robbed.
+
+A waggoner of Kestrel
+{: .attr }
+</div>
+
+Valdren has one city, two big towns and a scattering of smaller ones, each sitting where a road meets a river or the sea. Between them lie villages, homesteads and woods. Most Valdrenese never see more than two of the places in this chapter, and have firm opinions about all of them.
+
+> **For your character.** Which of these places is home, and which have you only heard about? Name one person there who would take you in, and one who would turn you in.
+
+| Place | Kind | Held by | Known for |
+| --- | --- | --- | --- |
+| Glasshaven | City, about 50,000 | the Duke | the court, the harbor, everything |
+| Kestrel | Town, 20,000 | Baron Rowan Kestrel | trade, caravans, no wizardry |
+| Tairsey | Town, 5,000 | Baron Edric Varne | timber, gardens, good order |
+| Pelleran | Town, 7,500 | Baron Andros Pelleran | the Pellerans' ships |
+| Dromore | Town, 6,500 | Lord Lorcan | fish, and nothing happening |
+| Brannock | Town, 5,000 | Mistress Saoirse | refugees, raids, nerve |
+| Pennath | Town, 3,750 | Lady Aelis Pennath | the road north |
+| Larrandel | Elf town, 1,700 | Saelith | the best market inland |
+| Brasshollow | Gnome town, 7,500 | King Dorvin Knobbelthorn | mines, clockwork, crossbows |
+| Mara's Rest | Village, 900 | Lady Mairéad | Clann Mara's castle |
+| Dubhros | Village, 950 | Lord Ciarán | the curfew |
+| Rathmore | Village, 650 | Lord Fiachra | the road east |
 
 ### Glasshaven
 
-*To be written.*
+Glasshaven is the capital, the March's only city and its only real port, sprawled around Silverglass Bay where the Glasswater meets the sea. It was **Dún Mara**, the Tuath's town, for a thousand years, and the Tuath still call it that when no Aurelian is listening. It is crowded, noisy, dirty and alive: streets of packed earth with a gutter down the middle, houses of brick and timber leaning together overhead, and a smell that newcomers notice for a week and natives never. Nobody has counted the people since the census fifteen years ago, which found fifty thousand. There are more now. You can tell by the rents.
+
+The Duke rules the city directly, through his **Townsmaster**, Lord Lucan Tormaris, who would like everyone to know that he is very busy. Two rules catch visitors. Every weapon but a dagger must be **peace-tied** into its sheath with a cord; draw an untied blade in the city and you have committed a crime before you've hit anyone. And spells may be cast freely, but casting one on someone who doesn't want it is a crime too, and the City Guard will ask very pointed questions about what that *light* spell was really for. At festival times, everyone entering the gates pays a toll of eight silver.
+
+**Castle Valdren** stands on the hill above the bay: the **High House**, where the Duke's family lives, and below it the **Lower Court**, where the March is actually governed and where petitioners queue from dawn. Down the slope stand the Guard's barracks and the stump of the old Mara palace, empty since the empire took the town. Below the castle spreads **the Brow**, the rich quarter, all brick streets and walled gardens, with **Envoys' Row** where the foreign ambassadors live. Then comes **Redbrick**, named for its brick-paved high road: comfortable houses, Aurelian clerks and merchants, and the city's word for anything well made. ("That's a redbrick boot.")
+
+**The Exchange** is the heart of the city and never sleeps: inns, taverns, smiths, sages, scribes, alchemists, mercenaries for hire, and shopkeepers who live over their shops and will sell you a rope at midnight if you knock hard enough. The **Broad Market** next to it is all stalls and carts by day and must be swept bare by dark. Its most famous performer is **Donnchadh, Prince of Beggars**, who holds court there and will tell you so. The **Little Exchange** to the north is smaller, but it's where to go for spices, foreign food and anything strange.
+
+Inside the old **Mara Wall** lies **the Dún**, the old Tuath town: narrow lanes, the **Mara Oak** in its walled grove where the Old Faith keeps its rites, and **Omen Lane**, where fortune-tellers, charm-sellers and hedge-wizards hang out their signs. East of it, the **Warren** is the oldest, poorest and most crooked part of the city, a maze where the City Guard goes in fours or not at all. Everyone knows that the **Low Court**, the thieves of Glasshaven, meets somewhere under the Warren, and that a word dropped in the right tavern there will reach the **King Below**.
+
+The **New Wall** that the Duke built thirty years ago circles the outer city: **Northside** and **the Strand**, where servants, laborers and sailors live, and **Westgate Row**, a gauntlet of stables, inns and cookshops where the West Road comes in. Outside the old walls, by the North Road, is the **Strangers' Ward**, where the elves, the dwarves, the halflings, the Callowmerish and everyone else not Tuath or Aurelian end up living, each street with its own gang and its own grudges. Along the shore runs the **Long Quay** of piers, warehouses, shipyards and fish markets, where passage abroad is booked and every rumor in the Charted World lands first. On the bay stand the **Duke's Docks** and the **Duke's Yard**, where the warships are built; at its mouth the **Water Gate** and the **Beacon**, the lighthouse-watchtower whose fire guides ships in at night. The **Tidefort** holds a rock in the river. North of the city the walled **Duke's Chase** is the ducal family's hunting park, and its gamekeepers shoot poachers.
+
+**Temples and halls.** The Temple of the Twelve's marble temple stands in the Brow. The **House of Keys**, the great church of the Mysteries of Hades, towers over the Strand; the Grey Lantern drills behind the walls of the **Lantern Hall** beside it, and you can hear them from the street. The **Collegium**, Glasshaven's guild of wizards, keeps a plain stone tower and a barn-sized school in the city's south end, and its guildmaster, **Telamon**, is also the Duke's own wizard.
+
+**Where to drink.** Everywhere. But everyone has heard of the **Nightshade** in the Exchange, the city's most notorious inn, where the dancing is good, the wine is better, and the conversations in the back rooms are best not overheard.
+
+### Kestrel
+
+Kestrel, the March's second town, stands where the Ashbrook meets the Glasswater and the North Road forks, and it lives by that fork: everything going north, south or upriver passes through, and pays. Its round stone walls ring a town that is mostly markets and warehouses, with the merchants living above them. Outside the walls are the **Wagon Garth**, a palisaded ground where caravans can camp in safety, and **the Weirs**, a huddle of Tuath fishermen's huts that were here before the town and intend to be here after it. The **Ashbrook Bridge** carries the road east. Inside, **the Tangle** packs the poor close, and **Castle Kestrel**, with one curtain wall sixty feet high, holds the baron, five hundred soldiers and a mansion his father built for parties.
+
+**Baron Rowan Kestrel**, second of the name, is young, hard-working and plainer in his tastes than his father; he says he is growing into the castle. His one law that surprises visitors: **no wizard's magic within the walls**, none at all. Clerics may pray as they like. Magic-users may wait outside with the caravans.
+
+### Tairsey
+
+Tairsey, at the top of the Sweetwater Road, is the March's frontier, a logging town of five thousand on the south shore of **Sweetwater Lake**, with the Corrachs looming beyond. It is also the most orderly place in Valdren. **Baron Edric Varne**, a patriarch of the Mysteries of Hades and an old companion of the Duke's, decreed that no house may stand within fifty feet of another, so Tairsey sprawls: big houses, kitchen gardens and pigpens, and room to breathe. Only daggers, swords and staves may be carried in town; the guards take anything else and give you a receipt. Wizard's magic is forbidden within town limits, and offenders are cursed, mildly at first. Guards will ask, repeatedly and politely, why anyone wearing armor in town is wearing armor in town.
+
+The exception is **Gull Isle**, in the river below the lake, built up before the decree and packed tight, where the guard doesn't cross the bridges after dark. At its north end stands the **Burnt Mill**, a blackened ruin that fills up with giant insects and has to be cleared out every year or two, which is how many Tairsey adventurers start their careers. The baron's castle, **Lakeward**, stands on the hill; the **Moot Hall** in the middle of town serves as court, armory and dance floor. North of the lake lie the **Old Stones**, the ruins of a town nobody remembers building, with tunnels underneath that the local children dare each other into. **Alessa Varne**, the baron's niece and a cleric of real power, is known in every village for a day's ride around.
+
+### The baronies and estates
+
+**Pelleran**, on the coast east of the bay, is the seat of Baron Andros Pelleran and his family's trading house, with a small harbor full of Pelleran ships. **Dromore**, nearby, is a Tuath fishing town under Lord Lorcan, a good place to grow up and a dull place to visit, and Lord Lorcan likes it that way. **Brannock**, on the West Road, is a farming town of rich soil and bad luck, crowded with families who fled the Iron Crow Barony across the border. It is held together by **Mistress Saoirse**, and by the fact that nobody there has anywhere else to go. **Pennath**, on the North Road below the pass, is a fortified way-station founded by a friend of the Duke's; his daughter, **Lady Aelis Pennath**, rules it now, with a sword she knows how to use.
+
+**Mara's Rest** is Clann Mara's village and their castle, a cheerless pile of towers that Lady Mairéad cannot afford to mend and will not leave. **Rathmore**, on the East Road near the border, is thirty years old and lives off travelers and the garrison at Rathmore Keep; its lord, **Fiachra**, is a druid of the Old Faith. And **Dubhros**, in the woods west of the bay, is a quiet, prosperous village under Lord Ciarán, the latest of a long line of Ciaráns, where everyone goes indoors at dusk and nobody will tell you why.
+
+### Elves and gnomes
+
+**Larrandel**, in the Brackwood, is the Larrani's town and the March's busiest inland market. Humans trade iron, grain and horses there for elvish bows, cloaks and medicines, and stay at the **White Heron**, kept for human guests by a halfling, **Tobin Platterby**, whose pies are worth the journey. Within the town the Larrani keep their own customs; with humans, they keep the Duke's Law, and Saelith keeps the books.
+
+**Brasshollow**, in the Fennick Hills, is the gnomes' town, seven thousand gnomes and a thousand Deepdelve dwarves, most of it underground. Inside, the gnomes live by their own laws, try their own criminals and pay the Duke nothing except on what they sell to humans. Their king, **Dorvin Knobbelthorn**, does not much like humans, and never rides with the Caravan.
+
+### The keeps
+
+The Duke's soldiers hold the frontiers from stone keeps: **Twinwater Keep** in the west, facing the Five Hollows; **Brackwood Keep**, near Brannock, watching the Iron Crow; **Cairnwatch** in the pass to Callowmere; and **Rathmore Keep** on the eastern border, facing the empire, whose garrison is almost all Tuath and very proud of it. A traveler in trouble can ask for shelter at any of them, and will be given it, along with a great many questions.
+
+### The Iron Crow Barony
+
+West of Brannock, beyond Brackwood Keep, lies the barony Duke Aurek gave to his cousin, **Baron Konrad von Raske**, the Iron Crow. Its town was **Hallek**; the baron renamed it **Gallowkeep**, and that tells you most of what you need to know. Refugees say there is no law there but the baron's will, which changes daily; that fishing families must leave a child with the guards before they put to sea; that orcs and bugbears walk the streets in the baron's livery; and that his wizard, **Mordrecht the Black**, keeps a tower nobody leaves. Nobody in Brannock knows why the Duke allows it. Everybody in Brannock has a theory.
 
 ## Government, law and money
 

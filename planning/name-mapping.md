@@ -508,6 +508,49 @@ Greco-Latin; envoys take their homeland's pattern.
 | Lake of Lost Dreams | Lough Aisling (not on the map yet) |
 | Gustos, Magos and Foamfire rivers | not named yet (unlabelled on the map) |
 
+**Town names for ch. 7 and the town plans (approved 2026-12-04)**
+| Original | Proposed |
+|---|---|
+| *Glasshaven (Specularum)* | |
+| the Duke's Stronghold; High Palace; Low Palace | Castle Valdren; the High House; the Lower Court |
+| the Hill (the rich quarter) | the Brow |
+| Bricktop (and its slang: "bricktop" = good quality) | Redbrick ("redbrick" = good quality) |
+| the Nest (the worst slum) | the Warren |
+| the Old Quarter (mostly Traladaran) | the Dún (the old Tuath town of Dún Mara) |
+| North End; South End | Northside; the Strand |
+| the Foreign Quarter | the Strangers' Ward |
+| the Merchant District; the Lesser Merchant District | the Exchange; the Little Exchange |
+| Trader's Corridor (the shore strip of docks and shipyards) | the Long Quay |
+| Westron Alley | Westgate Row |
+| the Street of Dreams (fortune-tellers) | Omen Lane |
+| the Grand Market; Hill Market; North Market | the Broad Market; the Brow Market; the Northside Market |
+| the Hightower (watchtower and lighthouse) | the Beacon |
+| the Sea Gate; the River Fort | the Water Gate; the Tidefort |
+| the Naval Docks; Navy Shipbuilders | the Duke's Docks; the Duke's Yard |
+| the Old Wall; the Duke's Wall | the Mara Wall; the New Wall |
+| the Duke's Park | the Duke's Chase |
+| the Ambassadors' Quarter | Envoys' Row |
+| the Black-Heart Lily (notorious inn) | the Nightshade |
+| Great Church of Karameikos (the Mysteries' cathedral) | the House of Keys |
+| Great Church of Traladara | the Mara Oak (the Old Faith's walled grove in the Dún) |
+| Hall of the Order of the Griffon | the Lantern Hall (the Grey Lantern's chapterhouse) |
+| Magicians' Guild Hall | the Collegium (the Glasshaven Collegium, decided) |
+| "the Palace" (the thieves' hidden hall) | the Undercroft (the Low Court's hall) |
+| *Kestrel (Kelvin)* | |
+| Castle Kelvin | Castle Kestrel |
+| "the Campgrounds" (walled caravan ground) | the Wagon Garth |
+| Fishermen Area | the Weirs |
+| Kelvin Bridge | the Ashbrook Bridge |
+| Tenement Area | the Tangle |
+| *Tairsey (Threshold)* | |
+| Tarnskeep (the baron's castle) | Lakeward |
+| Fogor Isle (the slum island) | Gull Isle (decided) |
+| the Old Mill (burnt ruin) | the Burnt Mill |
+| Town Hall | the Moot Hall |
+| the ruins north of the lake | the Old Stones |
+| *Larrandel* | |
+| the Silver Swan Inn; Stubbs Plattermann (its halfling keeper) | the White Heron; Tobin Platterby |
+
 **Peoples, families and factions**
 | Original | Proposed |
 |---|---|
