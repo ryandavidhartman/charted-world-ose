@@ -1,0 +1,7 @@
+The March of Valdren — Player's Guide: art prompts
+(House style as in GAZ00: pen-and-ink with a light watercolor wash, old-school fantasy illustration. No text in any image.)
+
+1. Welcome to the March — rendered 2026-12-03; used as the chapter opener (cropped to 2:1)
+   File: images/valdren_road_and_forest.png (raw), images/pg01_opener_welcome.jpg (named for prepare_images.py)
+
+   Pen-and-ink with a light watercolor wash, old-school fantasy illustration: a new stone road with an Aurelian milestone runs into the edge of a dark, ancient forest of oak and pine; a Tuath shepherd with a crook and a cloaked Aurelian surveyor with a measuring rod stand on either side of the road, eyeing each other; mist among the trees. No text.

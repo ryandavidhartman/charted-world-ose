@@ -1247,9 +1247,10 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    fonts, a skeleton `pg.md` of the outline, and the draft cover. The map
    page uses the new overview map, `images/valdren_overview_map.png`, our
    own redraw of GAZ1's overview from its geography (`tools/redraw/`).
-   Open: the draft cover's painted map still reads "Marilenev"; the detailed
-   map of Valdren (GAZ1's big hex map) and the city plans are undecided:
-   rebuild with the tools, or prompts for new art.
+   The cover is `images/valdren_cover.jpg`, its painted map relettered
+   "Mara's Rest" (the original kept as `valdren_cover_draft.jpg`).
+   Decided 2026-12-03: the detailed map of Valdren (GAZ1's big hex map) gets
+   redrawn as our own art, like the overview. Open: the Glasshaven city plan.
 3. **Write the Player's Guide**, a chapter at a time, with art prompts.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
