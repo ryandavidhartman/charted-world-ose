@@ -84,6 +84,7 @@ h4 + p { margin-bottom: 4pt; }
 section.mappage { page: mappage; break-before: page; break-after: page; }
 section.mappage figure { margin: 0; text-align: center; }
 section.mappage img { width: 100%; display: block; }
+section.detailmap img { width: auto; height: 9.55in; margin: 0 auto; }
 section.mappage figcaption { font-style: italic; font-size: 8.5pt; margin-top: 5pt; text-align: center; }
 blockquote { margin: 0 0 10pt; padding: 6pt 8pt; background: var(--band); border-left: 3pt solid var(--red); break-inside: avoid; }
 blockquote p { margin: 0; font-style: italic; }

@@ -1261,12 +1261,20 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    and a two-tellings table; with its opener art, trimmed to fit), ch. 4
    *The peoples of Valdren* (drafted 2026-12-04: the Tuath and their great
    clans, the Aurelians, ford-children, what they say about each other, the
-   Larrani and Ithiel, Brasshollow, the halflings; opener prompt written, not
-   yet rendered), ch. 5 *The gods of Valdren* (drafted 2026-12-04: the Old
+   Larrani and Ithiel, Brasshollow, the halflings; opener rendered), ch. 5 *The gods of Valdren* (drafted 2026-12-04: the Old
    Faith, the Temple of the Twelve as the empire's state temple, the
    Mysteries of Hades as the Duke's church, the Cult of the Hound, other
-   gods and spirits, a note for priests; opener prompt written, not yet
-   rendered). Next: the big map, then ch. 6. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
+   gods and spirits, a note for priests; opener rendered). With their openers,
+   ch. 4 and 5 run three pages each (the third about half full). The detailed
+   map is redrawn (2026-12-04, `tools/redraw/extract_detail.py` +
+   `redraw_detail.py` + `gaz01_detail.json` →
+   `images/valdren_detail_map.png`): tinted hexes with ink symbols, the
+   national border only (baronies as labels), a key with the scale bar,
+   Dún Scáith and the Sealed Glen left off; it sits full-page, turned
+   sideways, after ch. 6. Its new place names are approved (2026-12-04, in
+   `planning/name-mapping.md`). Ch. 4 and 5 keep three pages (decided
+   2026-12-04). The caravan opener's gnomes carry muskets: the user will
+   re-render it from the revised prompt 4. Next: ch. 6. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
 5. **DM's Book**: narrator profile and a prototype spread first, then the

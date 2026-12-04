@@ -21,8 +21,14 @@ House style and conventions: `../../../GAZ00 The Known World - OSE/CLAUDE.md`.
   `valdren_cover_draft.jpg`).
 - `img/map.jpg`: `../../images/valdren_overview_map.png`, our own redrawn
   overview (made with `../../../tools/redraw/`).
+- `img/map_detail.jpg`: `../../images/valdren_detail_map.png` turned 90° (north
+  to the page's left), the full-page detailed map after the chapter named in
+  `BOOK['detail_map_after']`. Remake the PNG with
+  `../../../tools/redraw/redraw_detail.py` (spec `gaz01_detail.json`), then
+  rotate it into `img/` again.
 - `prepare_images.py`: turns raw renders in `../images/` into build-ready files
-  in `img/`, as in GAZ00.
+  in `img/`, as in GAZ00. `CROP_TOP` sets an opener's crop offset when the
+  centre crop would cut something off.
 - `fonts/`: Uncial Antiqua and EB Garamond.
 
 ## Building

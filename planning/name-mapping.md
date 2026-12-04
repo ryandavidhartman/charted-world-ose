@@ -483,13 +483,30 @@ Greco-Latin; envoys take their homeland's pattern.
 | Dymrak Forest | the Gloamwood |
 | Radlebb Woods | the Brackwood |
 | Wufwolde Hills | the Fennick Hills |
-| Altan Tepes (mountains) | the Sunspine Mountains |
+| Altan Tepes (mountains) | the Greyspine Mountains (GAZ00's name, Section A; "Sunspine" was a slip, corrected 2026-12-04) |
 | Highreach River | the Glasswater |
 | Hillfollow River (Shutturga) | the Ashbrook |
 | Windrush River; Lake Windrush | the Sweetwater; Sweetwater Lake |
 | Mirror Bay | Silverglass Bay |
 | Fogor Isle | Gull Isle |
 | the Westron Road | the West Road |
+
+**Map names (for the redrawn detailed map; approved 2026-12-04)**
+| Original | Proposed |
+|---|---|
+| Achelos River | the Alderwash |
+| Achelos Woods | Alderwood |
+| the woods at Riverfork Keep | Twinwater Woods |
+| Blight Swamp | the Rotmire |
+| Bay of Halag (west of the Iron Crow Barony) | the Gulf of Hallek (follows Halag → Hallek) |
+| Duke's Road Keep | Cairnwatch |
+| Radlebb Keep | Brackwood Keep |
+| Rugalov Keep | Rathmore Keep |
+| the Duke's Road (Glasshaven to Callowmere) | the North Road |
+| the Eastron Road | the East Road |
+| the Windrush road (Kestrel to Tairsey) | the Sweetwater Road |
+| Lake of Lost Dreams | Lough Aisling (not on the map yet) |
+| Gustos, Magos and Foamfire rivers | not named yet (unlabelled on the map) |
 
 **Peoples, families and factions**
 | Original | Proposed |

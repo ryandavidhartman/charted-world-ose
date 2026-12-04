@@ -14,6 +14,8 @@ BOOK = {
     'cover_blurb': 'The March of Valdren as its people know it, in the year 1000 AC.',
     'map_after': 'Welcome to the March',             # the map page follows this chapter
     'map_caption': 'The March of Valdren and its neighbors, 1000 AC.',
+    'detail_map_after': 'The land',                  # the full-page detailed map (turned sideways) follows this chapter
+    'detail_map_caption': 'The March of Valdren in detail. Turn the book to read it.',
     'same_page': (),                                 # chapters that follow on without a page break
     'toc_subs': ('Towns and baronies', 'The gods of Valdren', 'Making a Valdrenese character'),
     'spots_h3': {},                                  # '### heading text': 'image name'
@@ -106,6 +108,9 @@ for i in range(1, len(chunks), 2):
     chapters.append(f'<section class="chapter{brk}"><h2 id="{cid}">{title}</h2>{top}<div class="cols">{first}{inner}</div></section>')
     if title == BOOK['map_after'] and os.path.exists('img/map.jpg'):
         chapters.append(MAP)
+    if title == BOOK.get('detail_map_after') and os.path.exists('img/map_detail.jpg'):
+        chapters.append('<section class="mappage detailmap" id="the-detail-map"><figure><img src="img/map_detail.jpg">'
+                        f'<figcaption>{BOOK["detail_map_caption"]}</figcaption></figure></section>')
 
 # ---- the index (index.md): a glossed index of what a traveler knows, with pages ----
 def read_index(path='index.md'):

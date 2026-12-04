@@ -13,7 +13,7 @@ SRC_DIR = '../images'
 DST_DIR = 'img'
 PAPER = (0xfb, 0xf6, 0xea)  # #fbf6ea
 # openers whose 2:1 crop must sit off-centre: pixels from the top (default centred)
-CROP_TOP = {'pg03_opener_landing.jpg': 60}
+CROP_TOP = {'pg03_opener_landing.jpg': 60, 'pg05_opener_funeral.jpg': 40}
 
 
 def process_opener(name):

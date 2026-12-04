@@ -8,7 +8,8 @@ outlines and steps are in `../NEXT_STEPS.md` item 12; the names are in
 - `images/`: the user's own art for these books: `valdren_cover.jpg` (the
   cover, its painted map relettered "Mara's Rest"), `valdren_cover_draft.jpg`
   (the original, as painted for the October drafts) and
-  `valdren_overview_map.png` (our redraw of GAZ1's overview map).
+  `valdren_overview_map.png` and `valdren_detail_map.png` (our redraws of
+  GAZ1's overview map and its big hex map).
 - Sources (not in git, in `../reference/gaz01/`): TSR's GAZ1 PDF and map
   scans, the October 2026 drafts (pre-rename; a quarry, not a source of
   canon), and the images those drafts used, which are GAZ1's own art.
