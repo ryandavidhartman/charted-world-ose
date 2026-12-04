@@ -1258,8 +1258,11 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    opener art), ch. 2 *The Song of the Hound* (with its opener art; keeps the
    Irish-myth tales of how the Hound got his name and his marriages), ch. 3
    *History as the Valdrenese tell it* (the Tuath's telling, the Aurelians',
-   and a two-tellings table; opener prompt written, not yet rendered). Art
-   prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
+   and a two-tellings table; with its opener art, trimmed to fit), ch. 4
+   *The peoples of Valdren* (drafted 2026-12-04: the Tuath and their great
+   clans, the Aurelians, ford-children, what they say about each other, the
+   Larrani and Ithiel, Brasshollow, the halflings; opener prompt written, not
+   yet rendered). Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
 5. **DM's Book**: narrator profile and a prototype spread first, then the
@@ -1271,7 +1274,7 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
 3. History as the Valdrenese tell it: the Tuath's story and the Aurelians'
    (2)
 4. The peoples: the Tuath, the Aurelians, the Larrani and Ithiel elves, the
-   gnomes of Brasshollow, the hin near the Hollows (3)
+   gnomes of Brasshollow, the halflings from the Hollows (3)
 5. The gods of Valdren, as a native believes: the Old Faith and its druids,
    the Temple of the Twelve, the Mysteries of Hades, the Cult of the Hound (3)
 6. The land, its roads and its wild places, with the map (2)

@@ -1,6 +1,6 @@
 # The March of Valdren — Player's Guide
 
-Draft · 2026-12-03
+Draft · 2026-12-04
 
 ## Welcome to the March
 
@@ -13,7 +13,7 @@ A Tuath shepherd, to a tax collector
 
 It is the year **1000 AC**. Across the eastern border, the Empire of Aurelion is throwing itself a thousandth birthday. The March of Valdren is thirty, and acts it: brash, hopeful, short of money and not entirely sure who is in charge.
 
-Valdren is a land of deep forests and wolf-haunted hills between the Corrach Mountains and the Sea of Ashmaw. Two peoples share it, the way two cats share a windowsill. The **Tuath** are the old folk of the land. They hang garlic over the door, leave milk out for things nobody names, and can sing the whole of *The Song of the Hound*, which takes a winter evening and most of a barrel. The **Aurelians** came with the empire a century ago and with Duke Aurek Valdren thirty years ago. They built the castles, the courts and the counting-houses, and they keep the ledgers, which in their view settles who runs the place. Around them both live the elf clans of the forests, the gnomes of Brasshollow, who come down from the northern hills once a year in a caravan bristling with crossbows, and a scattering of hin who wandered over from the Five Hollows and liked the cooking.
+Valdren is a land of deep forests and wolf-haunted hills between the Corrach Mountains and the Sea of Ashmaw. Two peoples share it, the way two cats share a windowsill. The **Tuath** are the old folk of the land. They hang garlic over the door, leave milk out for things nobody names, and can sing the whole of *The Song of the Hound*, which takes a winter evening and most of a barrel. The **Aurelians** came with the empire a century ago and with Duke Aurek Valdren thirty years ago. They built the castles, the courts and the counting-houses, and they keep the ledgers, which in their view settles who runs the place. Around them both live the elf clans of the forests, the gnomes of Brasshollow, who come down from the northern hills once a year in a caravan bristling with crossbows, and a scattering of halflings who wandered over from the Five Hollows and liked the cooking.
 
 Most of the March is still wild. Its towns cling to the coast, the rivers and the Duke's new roads like sailors to a rope, and beyond them lie unmapped forests, ruins older than the Song, and the lairs of goblins and worse. Every Tuath village has a story about the thing in the woods. Every village is a little frightened, and a little smug, when the story turns out to be true. And in the southwest, beyond the border town of Brannock, lies the Iron Crow Barony, whose baron, Konrad von Raske, is the Duke's own cousin. Mothers in Brannock don't threaten children with wolves. They threaten them with the baron.
 
@@ -116,7 +116,7 @@ Valdren has one history and two ways of telling it. The Tuath count back two tho
 
 **New neighbors.** About a thousand years ago the world began to come back. Trade opened along the coast. The **Larrani** elves settled the central forests, and the gnomes dug **Brasshollow** into the northern hills and began sending their famous caravan down to the coast to trade. Goblins, hobgoblins and orcs came too, and were less welcome. The Tuath learned to trade with the first two and fight the rest, usually with elves and gnomes beside them.
 
-**Dún Mara.** The fishing village of **Dún Mara**, where a river meets the sea in a calm bay, grew into the busiest trading town on the coast. Its chiefs, **Clann Mara**, grew rich, and the Tuath were proud of it. Furs, timber and amber went out; wine, iron and Aurelian silver came in. Aurelian clerics came too, and wrote the Song down for the first time, and got it wrong.
+**Dún Mara.** The fishing village of **Dún Mara**, where a river meets the sea in a calm bay, grew into the busiest trading town on the coast. Its chiefs, **Clann Mara**, grew rich, and the Tuath were proud of it. Aurelian clerics came with the traders, and wrote the Song down for the first time, and got it wrong.
 
 **The taking.** A hundred years ago, in 900 AC, Aurelian soldiers came to Dún Mara, took it without much of a fight, and renamed it **Glasshaven** for its bay. The Emperor called the whole land Tuathia and his protectorate. Some families fled north to Callowmere rather than live under the empire. In the hills, most people did not notice for a year or two: the Aurelians kept a garrison and a tax collector in the town and left the rest alone.
 
@@ -128,11 +128,11 @@ Valdren has one history and two ways of telling it. The Tuath count back two tho
 
 **A wild province.** For centuries Tuathia was a coast the empire's merchants knew and its emperors ignored: fur, timber and a little amber, a harbor at Dún Mara, and behind it a wilderness of feuding villages, wolves and worse. In 900 AC Emperor **Severinus IV** took Dún Mara under imperial protection, renamed it Glasshaven, and posted a garrison there, chiefly to keep anyone else from taking it. For seventy years the empire did little more.
 
-**The Duke's bargain.** **Aurek Valdren III** was born in 948 AC, heir to the small, rich duchy of Kantakos in the heart of the empire. He served three years as an officer of imperial cavalry, came home, and decided he wanted to build something. In 970 AC, he offered the Emperor almost all his ancestral lands in exchange for Tuathia and a guarantee that he would rule it as his own. The Emperor, the story goes, could not sign quickly enough. Tuathia became **the March of Valdren**, and its new Duke sailed for Glasshaven with his household and a shipload of ambitious friends.
+**The Duke's bargain.** **Aurek Valdren III** was born in 948 AC, heir to the small, rich duchy of Kantakos in the heart of the empire. After three years in the imperial cavalry he came home wanting to build something. In 970 AC, he offered the Emperor almost all his ancestral lands in exchange for Tuathia and a guarantee that he would rule it as his own. The Emperor, the story goes, could not sign quickly enough. Tuathia became **the March of Valdren**, and its new Duke sailed for Glasshaven with his household and a shipload of ambitious friends.
 
-**Hard beginnings.** The Duke had barely unpacked when Clann Mara rose against him. He beat them outside the walls of Glasshaven. Soon after, someone tried to kill him, and failed; no one ever learned who had sent them. He granted baronies to four men he trusted, **von Raske**, **Andros Pelleran**, **Edric Varne** and **Rowan Kestrel**, and Aurelian families followed them, looking for land and a fresh start. Not all of them were honest. The Aurelians admit this more easily than the Tuath expect, and generally add that the Duke punished the worst of them. Von Raske, they don't add, is still a baron.
+**Hard beginnings.** The Duke had barely unpacked when Clann Mara rose against him. He beat them outside the walls of Glasshaven. Soon after, someone tried to kill him, and failed; no one ever learned who had sent them. He granted baronies to four men he trusted, **von Raske**, **Andros Pelleran**, **Edric Varne** and **Rowan Kestrel**, and Aurelian families followed, not all of them honest. The Aurelians admit this more easily than the Tuath expect, and generally add that the Duke punished the worst of them. Von Raske, they don't add, is still a baron.
 
-**Roads and an army.** The Duke spent the trade taxes on roads: broad, paved, Aurelian roads that join villages that had never spoken to one another into one land. He raised an army of Aurelians, Tuath and Larrani elves alike, and paid it on time. He married **Lady Theodora Calvaris** in 979, and their children, **Irina**, **Marcus** and **Teodor**, were born in Glasshaven and have never seen the empire. Today nearly every great nation keeps an ambassador in Glasshaven, which no one would have believed thirty years ago.
+**Roads and an army.** The Duke spent the trade taxes on roads: broad, paved, Aurelian roads that join villages that had never spoken to one another into one land. He raised an army of Aurelians, Tuath and Larrani elves alike, and paid it on time. He married **Lady Theodora Calvaris** in 979, and their children, **Irina**, **Marcus** and **Teodor**, were born in Glasshaven and have never seen the empire.
 
 **And now.** The Aurelians will tell you that the March is young, growing and on the right road, and that the Tuath will come round in time. Most of them believe it. Some of them have been saying it for thirty years.
 
@@ -142,9 +142,9 @@ The same dates, as you'll hear them in a hill village and in a Glasshaven counti
 
 | Year | In the hills | In Glasshaven |
 | --- | --- | --- |
-| 1000&nbsp;BC | The Hound held the ford, and we survived. | Barbarian tribes fought a war of some kind. A colorful epic records it. |
+| 1000&nbsp;BC | The Hound held the ford, and we survived. | Barbarians fought a war. A colorful epic records it. |
 | c. 0 AC | The elves and the gnomes came, and trade with them. | Tuathia begins to appear in merchants' ledgers. |
-| 400 AC | Dún Mara grew rich, and Aurelian priests wrote down the Song wrong. | Imperial clerics first record the native epic, preserving it for posterity. |
+| 400 AC | Dún Mara grew rich. Aurelian priests wrote the Song down wrong. | Imperial clerics first record the native epic, preserving it for posterity. |
 | 900 AC | The Aurelians stole Dún Mara. | The empire brought Tuathia under its protection. |
 | 970 AC | The Emperor sold us to the Duke, and Clann Mara died fighting him. | Duke Aurek founded the March, and put down a rebellion. |
 | 989 AC | The halflings gave the Iron Crow what he deserved, three times. | An unfortunate border incident with the Five Hollows. |
@@ -152,7 +152,72 @@ The same dates, as you'll hear them in a hill village and in a Glasshaven counti
 
 ## The peoples of Valdren
 
-*To be written: the Tuath, the Aurelians, the Larrani and Ithiel elves, the gnomes of Brasshollow, the hin near the Hollows.*
+<div class="epigraph" markdown="1">
+The elves think we're young, the gnomes think we're slow, the Aurelians think we're backward and the halflings think we're hungry. Only the halflings are right.
+
+A Tuath alewife in Kestrel
+{: .attr }
+</div>
+
+Walk through Glasshaven's fish market on a busy morning and you will hear four languages, see five ways of haggling and be cheated in at least two of them. Valdren is a small land with a great many neighbors, most of whom live in it. Each people has its own idea of who the March belongs to, and its own opinion of everybody else, and none of them is shy about sharing it.
+
+> **For your character.** Which of these peoples is yours, and which do you get on with best? Which one does your family warn you about? Have you ever had a friend from the other side of the river, and did your family know?
+
+### The Tuath
+
+The Tuath are the old people of the land: small and wiry, pale-skinned, dark-haired and brown-eyed, quick to laugh and slower than anyone alive to forget. Most still farm, herd, fish or cut timber in the villages their families have lived in since the Song. They speak Tuathian at home, and most under thirty speak Aurelian too, with an accent an Aurelian can hear across a market square. Few can read. Nearly all can recite their family back seven generations, with the name of the field each ancestor was buried beside.
+
+Aurelians call the Tuath superstitious. The Tuath ask whether it counts as superstition when it works. They carry charms against the evil eye, read omens in tea leaves, palms and the flight of crows, and keep a dozen small rules that nobody can explain: never say a dead man's name after dark; turn your coat inside out if you're lost in a wood; nail an iron horseshoe over a cradle and never take it down. Every one of these rules has a grandmother somewhere who can tell you exactly who broke it, and what happened to him, and why you can still see the marks.
+
+Hospitality is sacred. A guest under a Tuath roof is fed first and asked questions after, and a host who harms a guest is cursed by gods and neighbors alike. The reverse holds too: a guest who steals from the house that fed him had better leave the March. The Tuath call themselves clannish, loyal and stubborn, and mean all three as compliments.
+
+**The great clans.** Most Tuath clans are a few villages and a grudge. Three are more. **Clann Ruairc** and **Clann Tighearnach** are the richest Tuath families in Glasshaven, the first in shipping and money-lending, the second in land and the old songs, and each has despised the other for longer than either can remember. The Tighearnachs claim descent from the heroes of the Song and are loyal to the Duke; the Ruaircs are loyal to the Ruaircs. **Clann Mara**, who ruled Dún Mara for centuries, rose against the Duke in 970 and lost nearly all their men. **Lady Mairéad** of Clann Mara still keeps the clan's seat at **Mara's Rest**, and the Tuath still stand when she enters a room.
+
+### The Aurelians
+
+The Aurelians came in two waves: soldiers and tax collectors when the empire took Dún Mara in 900, and nobles, officers, veterans, merchants and clerks when Duke Aurek came in 970. Most of the March's lords are Aurelian, and so are a good share of its townsfolk. They are generally taller than the Tuath and tan where the Tuath burn, and after a thousand years of empire they have no one look: the Duke himself is red-haired.
+
+Aurelians brought baths, wine, the Temple of the Twelve, written law and a deep belief that all four are improvements. Many look down on the Tuath as backward, and on Valdren as a hardship post with good hunting. Their children, though, were born here. Young Aurelians in Glasshaven call themselves Valdrenese first, eat Tuath black pudding without complaint, and know more of the Song than their parents would like. An Aurelian who takes to the old ways altogether is said, by other Aurelians, to have *gone to the groves*. It happens more often than they admit.
+
+Aurelian is the language of the court, the law and trade. The law favors those who speak it; see [Government, law and money](#government-law-and-money).
+
+### Ford-children
+
+In thirty years a great many Aurelian veterans have married Tuath women, and their children are coming of age. They tend to be taller than the Tuath, dark-haired, with blue or light brown eyes, and most move easily between both peoples. The Tuath call them **ford-children**, because they stand in the middle of the river and both banks shout at them. They call themselves Valdrenese, and they are the only people in the March who say it without irony.
+
+### What they say about each other
+
+These opinions are common, not compulsory. Your character can share them, rise above them or be caught between them. Facing the rest of the world, Valdrenese of every people close ranks: their March may lack the polish of Aurelion or Veyrecourt, they say, but too much polish is only another word for rot.
+
+- **The Tuath, of the Aurelians:** "An Aurelian will sell you your own cow, and charge you for the receipt."
+- **The Aurelians, of the Tuath:** "Ask a Tuath the way and you'll get directions, a warning, a story and a curse to avoid. You won't get there before dark."
+- **The Tuath, of the elves:** "Good neighbors. Never race one, never bet against one, and never ask one what she remembers."
+- **The Larrani, of humans:** "So brave! But then, they have so little to lose. Sixty years. You can barely learn the harp in sixty years."
+- **Everyone, of the gnomes:** "If a gnome hands you something, check it for a joke before you check it for a price."
+- **The gnomes, of everyone:** "Tall folk build everything twice: once badly, and once after they've asked us."
+- **The halflings, of the Tuath and Aurelians:** "The Tuath can cook and the Aurelians can pay. Between the two of them, a body does very well."
+
+### The elves
+
+**The Larrani** came over the hills from Sylvaine a thousand years ago and settled the great forests of the March's middle, along the Glasswater. They are a merry, hard-working clan of riders, river-boatmen, hunters and horse-traders, and nobody in Valdren will knowingly sell a Larrani a horse, because nobody wants to watch them inspect it. Most are fair or silver-haired and blue-eyed, and they favor green, embroidered with leaves. They make friends of humans who show honor and a sense of humor, and have no time for the pompous. Their town of **Larrandel** is the March's busiest inland market, where the chief trader, **Saelith**, has been driving hard bargains since before the Duke's grandfather was born. The **Larrani Watch**, their fort on the river, has stood guard against goblins since before the Aurelians came. The Larrani fought beside the Tuath for centuries, and they think well of Duke Aurek, who keeps a company of them in his own guard.
+
+**The Ithiel** are a smaller clan, and much harder to meet. They live deep in the **Gloamwood** of the far east, wear gray and dark green, and trade at the forest's edge or not at all. Ask a Larrani about the Ithiel and you will get a courteous answer and a change of subject. The Ithiel's caution looks odd until you have spent a night in the Gloamwood. After that, it looks like good sense.
+
+### The gnomes of Brasshollow
+
+In the hills east of Tairsey, five clans of gnomes and one of dwarves, the **Deepdelve**, have dug themselves a town called **Brasshollow**, and they are very nearly self-sufficient, which they mention often. Their king is **Dorvin Knobbelthorn**, and their god is Garl Glittergold, the Joker, for whom every Brasshollow craftsman hides a tiny joke somewhere in everything he makes. A Brasshollow lock is the best in the March. A Brasshollow lock with the joke still in it has been known to sing.
+
+Once a year the **Brasshollow Caravan** comes down to the coast: a mile of wagons, ponies and mules, gems, metalwork and clockwork toys going out, and grain, wool and gossip coming back. It bristles with crossbows, because the hills are not safe and the gnomes do not believe in luck. Every town on its road holds a fair when it passes. The gnomes like the Duke's roads very much, and say so; they consider them the first sensible thing humans have done in Valdren.
+
+Other dwarves in the March are mostly newcomers from Deepcairn: engineers, smiths and soldiers in the pay of the Duke or a baron. They tend to prefer the practical Aurelians to the superstitious Tuath, until their first winter in a Tuath village, after which they start hanging garlic like everyone else.
+
+### The halflings
+
+Halflings, who call themselves Hollowfolk, drift over the western border from the Five Hollows and stay for the trade. They are merchants, craftsmen and above all innkeepers, in Glasshaven, Kestrel, Brannock and every market town between, and a halfling-kept inn has the lowest door and the best kitchen in town. Most prefer the Tuath, whom they find warm, musical and properly appreciative of a pie, to the colder Aurelians. Since the Hollowfolk sent the Iron Crow's armies home in pieces in 989, no halfling has had to buy a drink in Brannock, and several have tried hard to.
+
+### The neighbors nobody invited
+
+Not everyone in Valdren is a people you can share a table with. Goblins and hobgoblins hold much of the Gloamwood, orcs and worse lurk in the hills, and every village knows the old stories of wolves that walk like men and lords who do not die. And in the mountains, trappers say, there is a hidden valley where the jackal-headed Sabuti of the Song still live, and still keep Tuath as their servants. Most people think that's a children's story. Most people have never been up the mountains.
 
 ## The gods of Valdren
 

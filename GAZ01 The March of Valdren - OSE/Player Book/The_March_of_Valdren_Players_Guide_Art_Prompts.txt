@@ -11,7 +11,12 @@ The March of Valdren — Player's Guide: art prompts
 
    Pen-and-ink with a light watercolor wash, old-school fantasy illustration, wide landscape: dusk at a shallow river ford in wild hill country; on the near bank a slight, dark-haired young Celtic warrior in a bronze-age tunic and cloak stands dead upright, tied to a tall standing stone by a leather belt across his chest, a long spear still in his hand, a black raven just landing on his shoulder; in the ford lies the body of a huge wolf-headed giant; on the far bank a great horde of hyena-headed gnolls with crude spears and torches hangs back, afraid to cross; red and violet sky, mist on the water. No text.
 
-3. History as the Valdrenese tell it — chapter opener (landscape, cropped to 2:1)
-   File: images/pg03_opener_landing.jpg
+3. History as the Valdrenese tell it — rendered 2026-12-03; used as the chapter opener (cropped to 2:1, 60 px from the top to keep the Duke's head and boots)
+   File: images/pg03_opener_landing.png (raw), images/pg03_opener_landing.jpg
 
    Pen-and-ink with a light watercolor wash, old-school fantasy illustration, wide landscape: 970 AC, an Aurelian galley with a red sail ties up at a small timber-and-stone harbor town on a calm silver bay; a tall, red-haired young duke in a crimson cloak and polished breastplate steps onto the quay with officers and a standard-bearer behind him; on the quayside and the rooftops, dark-haired Tuath townsfolk in plaid cloaks watch in silence, arms folded, a few children curious, one old woman turning her back; gulls, low morning sun. No text.
+
+4. The peoples of Valdren — chapter opener (landscape, cropped to 2:1)
+   File: images/pg04_opener_caravan.jpg
+
+   Pen-and-ink with a light watercolor wash, old-school fantasy illustration, wide landscape: fair day in a small timber-and-stone river town as the gnomes' annual caravan rolls in; a long line of pony-drawn wagons piled with crates and barrels, small bearded gnomes in leather caps riding on top with loaded crossbows across their knees, one gnome grinning and holding up a little brass clockwork bird; on the riverbank a fair-haired elf in green with leaf embroidery poles a long, narrow river boat to the quay; dark-haired Tuath farmers in plaid cloaks crowd to look; a tall Aurelian merchant in a fine tunic writes on a wax tablet; in the low doorway of an inn a plump halfling innkeeper in an apron holds out a tray of pies; bunting, a few children running alongside, warm afternoon light. No text.

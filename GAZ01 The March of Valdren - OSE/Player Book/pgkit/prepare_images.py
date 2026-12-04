@@ -12,13 +12,15 @@ from PIL import Image
 SRC_DIR = '../images'
 DST_DIR = 'img'
 PAPER = (0xfb, 0xf6, 0xea)  # #fbf6ea
+# openers whose 2:1 crop must sit off-centre: pixels from the top (default centred)
+CROP_TOP = {'pg03_opener_landing.jpg': 60}
 
 
 def process_opener(name):
     im = Image.open(f'{SRC_DIR}/{name}').convert('RGB')
     w, h = im.size
     target_h = w // 2  # crop to exactly 2:1
-    top = (h - target_h) // 2
+    top = CROP_TOP.get(name, (h - target_h) // 2)
     im = im.crop((0, top, w, top + target_h))
     im.save(f'{DST_DIR}/{name}', quality=92)
 
