@@ -18,7 +18,7 @@ BOOK = {
     'toc_subs': ('Towns and baronies', 'The gods of Valdren', 'Making a Valdrenese character'),
     'spots_h3': {},                                  # '### heading text': 'image name'
     'spots_h2': {},                                  # '## chapter title': 'image name'
-    'openers': {'Welcome to the March': 'pg01_opener_welcome'},                                   # '## chapter title': 'image name'
+    'openers': {'Welcome to the March': 'pg01_opener_welcome', 'The Song of the Hound': 'pg02_opener_ford'},                                   # '## chapter title': 'image name'
     'sheet_chapter': None,                           # a chapter laid out as a one-page sheet
     'index_intro': 'The places, peoples, gods, figures and events of this book, with a word on each. Bold page numbers mark the section chiefly about the entry.',
 }

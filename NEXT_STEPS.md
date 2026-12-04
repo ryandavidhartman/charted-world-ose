@@ -1252,6 +1252,14 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    Decided 2026-12-03: the detailed map of Valdren (GAZ1's big hex map) gets
    redrawn as our own art, like the overview. Open: the Glasshaven city plan.
 3. **Write the Player's Guide**, a chapter at a time, with art prompts.
+   Decided 2026-12-03: chapters 1–5 first, then the big map before chapter
+   6; epigraphs in local voices (Hesper stays in the DM's Book); above all,
+   make it fun to read. Done so far: ch. 1 *Welcome to the March* (with its
+   opener art), ch. 2 *The Song of the Hound* (with its opener art; keeps the
+   Irish-myth tales of how the Hound got his name and his marriages), ch. 3
+   *History as the Valdrenese tell it* (the Tuath's telling, the Aurelians',
+   and a two-tellings table; opener prompt written, not yet rendered). Art
+   prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
 5. **DM's Book**: narrator profile and a prototype spread first, then the

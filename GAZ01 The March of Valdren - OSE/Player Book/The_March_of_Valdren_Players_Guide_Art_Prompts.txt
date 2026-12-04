@@ -5,3 +5,13 @@ The March of Valdren — Player's Guide: art prompts
    File: images/valdren_road_and_forest.png (raw), images/pg01_opener_welcome.jpg (named for prepare_images.py)
 
    Pen-and-ink with a light watercolor wash, old-school fantasy illustration: a new stone road with an Aurelian milestone runs into the edge of a dark, ancient forest of oak and pine; a Tuath shepherd with a crook and a cloaked Aurelian surveyor with a measuring rod stand on either side of the road, eyeing each other; mist among the trees. No text.
+
+2. The Song of the Hound — rendered 2026-12-03; used as the chapter opener (cropped to 2:1)
+   File: images/pg02_opener_ford.png (raw), images/pg02_opener_ford.jpg
+
+   Pen-and-ink with a light watercolor wash, old-school fantasy illustration, wide landscape: dusk at a shallow river ford in wild hill country; on the near bank a slight, dark-haired young Celtic warrior in a bronze-age tunic and cloak stands dead upright, tied to a tall standing stone by a leather belt across his chest, a long spear still in his hand, a black raven just landing on his shoulder; in the ford lies the body of a huge wolf-headed giant; on the far bank a great horde of hyena-headed gnolls with crude spears and torches hangs back, afraid to cross; red and violet sky, mist on the water. No text.
+
+3. History as the Valdrenese tell it — chapter opener (landscape, cropped to 2:1)
+   File: images/pg03_opener_landing.jpg
+
+   Pen-and-ink with a light watercolor wash, old-school fantasy illustration, wide landscape: 970 AC, an Aurelian galley with a red sail ties up at a small timber-and-stone harbor town on a calm silver bay; a tall, red-haired young duke in a crimson cloak and polished breastplate steps onto the quay with officers and a standard-bearer behind him; on the quayside and the rooftops, dark-haired Tuath townsfolk in plaid cloaks watch in silence, arms folded, a few children curious, one old woman turning her back; gulls, low morning sun. No text.
