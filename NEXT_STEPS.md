@@ -1274,7 +1274,13 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    sideways, after ch. 6. Its new place names are approved (2026-12-04, in
    `planning/name-mapping.md`). Ch. 4 and 5 keep three pages (decided
    2026-12-04). The caravan opener's gnomes carry muskets: the user will
-   re-render it from the revised prompt 4. Next: ch. 6. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
+   re-render it from the revised prompt 4. Ch. 6 *The land* drafted
+   2026-12-04 (the high country, the forests, the wet places, rivers and
+   coast with the Glasswater as the Bolga of the Song (canon, decided
+   2026-12-04; the DM's Book says which of the three villages has the real
+   ford), the Duke's roads with
+   a travel-times table, the ruins; opener prompt 6 written, not yet
+   rendered; fits two pages with an opener). Next: ch. 7. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
 5. **DM's Book**: narrator profile and a prototype spread first, then the

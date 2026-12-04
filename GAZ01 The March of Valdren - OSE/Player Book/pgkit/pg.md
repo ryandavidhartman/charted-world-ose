@@ -278,7 +278,61 @@ Most Tuath find the Cult very funny: an Aurelian with red hair and a tax office,
 
 ## The land
 
-*To be written: regions, roads and the wild places.*
+<div class="epigraph" markdown="1">
+The Duke built the roads so his soldiers could get anywhere in three days. It works the other way too, which nobody mentioned to the Duke.
+
+A carter on the North Road
+{: .attr }
+</div>
+
+Valdren tilts. It starts high in the north, where the mountains wall it off from Callowmere, and slopes south for a hundred miles of hill, forest and pasture until it slides into the Sea of Ashmaw. Rivers run down the slope like rain down a roof, and nearly everyone lives beside one of them, on the coast, or on one of the Duke's roads. The rest of the March is trees, and the trees are not empty.
+
+The weather is kind, by the standards of the Charted World. Sea winds keep the summers from baking and the Greyspine keeps the worst of the northern winters out. The rains come in Floodmoon and stay till Thawmoon, turning every road that isn't paved into a ditch, and every Tuath grandmother says the same thing every spring: it was worse when she was a girl.
+
+> **For your character.** Where did you grow up: on the coast, by a river, on a road, or somewhere the roads don't reach? What is the farthest you have ever traveled from home, and what was waiting there?
+
+### The high country
+
+**The Corrach Mountains** run across the north, steep, pine-dark and full of caves. Nobody farms them. Shepherds and trappers go up in summer, and the Duke's soldiers hold the passes. Every Tuath knows the story of the hidden valley somewhere in the Corrachs where the jackal-folk still live, and every Tuath has a cousin who met a trapper who saw one.
+
+In the west the Corrachs sink into the **Cragmoor Hills**, bare, windy and good for sheep. In the east they broaden into the **Greyspine Mountains**, the wall between Valdren and the empire, where there is gold in the southern peaks and something living in the passes that kills prospectors. Below the Corrachs lie the **Fennick Hills**, rolling and rich: the gnomes of Brasshollow mine iron there, and a little silver, and they will tell you so at length.
+
+### The forests
+
+Most of Valdren is forest, and the forests have names, characters and reputations, much like the clans.
+
+- **The Gloamwood** fills the east, from the moors to the Aurelion border: a hundred miles of old oak so tall and dark that noon looks like evening under it. Goblins and hobgoblins hold most of it, and the Ithiel elves the deepest parts. The East Road runs along its southern edge, and travelers on it keep their eyes on the trees.
+- **The Brackwood** is the March's middle, a kinder forest of oak and ash where the Larrani live. It still has bears, boars and worse, but it is the one wood a Tuath will cross after dark if he must.
+- **Alderwood** and **Twinwater Woods** in the far west are thick, wet and quiet, and nobody lives in them except the soldiers at Twinwater Keep, who drew the short straw.
+
+### The wet places
+
+**The Rotmire**, on the western border, is the March's only swamp and its worst place: grey trees dying on their feet, still black water, fever-flies in clouds, and things moving under the surface that are not fish. Its southern end lies in the Iron Crow Barony, which the Tuath say is only fitting.
+
+**The moors** northeast of Kestrel are open, rolling and treacherous: patches of heather, then patches of bright green bog that will take a horse in a minute and a cart in five. Something howls out there on autumn nights. The people of Kestrel say it is the wind. The people of Kestrel also don't go out there on autumn nights.
+
+### Rivers and coast
+
+Four rivers matter. **The Glasswater** comes down from the Greyspine, forks above Kestrel and runs south to the sea at Glasshaven; the Tuath call it by its old name, **the Bolga**, and somewhere on it is the ford where the Hound held the gnolls. Three villages claim the ford, and all three will show you the stones. **The Ashbrook** joins it from the north, **the Sweetwater** comes down past Larrandel from the Corrachs, and **the Alderwash** drains the west into the Rotmire. Barges work the Glasswater from Kestrel to the sea; above Kestrel, it's boats and stubbornness.
+
+The coast is rocky in the east, low and marshy in the west, and full of coves that smugglers love. **Silverglass Bay** shelters Glasshaven's harbor, with **Gull Isle** at its mouth. Westward lies the **Gulf of Hallek**, and the Five Hollows beyond. Fishermen say there is an island out in the sea mist that you can see only once in your life, with a bridge to it, and a woman waiting on the far side. They do not say it to Aurelians.
+
+### The Duke's roads
+
+Before Duke Aurek there were tracks. Now there are four roads, paved near the towns, graveled beyond, ditched on both sides and marked every mile with a stone the Tuath have already started leaving offerings at.
+
+| Road | Runs | From Glasshaven |
+| --- | --- | --- |
+| The North Road | Glasshaven, Kestrel, Pennath, Cairnwatch, the pass to Callowmere | Kestrel 3 days; Cairnwatch 7 |
+| The West Road | Glasshaven, Brackwood Keep, Brannock, Gallowkeep, the Five Hollows | Brannock 4 days |
+| The East Road | Glasshaven, along the Gloamwood, Rathmore, the empire | Rathmore 6 days |
+| The Sweetwater Road | Kestrel, Larrandel, Edgeford, Tairsey | Tairsey 5 days |
+
+Days are on foot, in good weather, with nobody chasing you. A rider is about twice as fast. The roads are patrolled by day, and the keeps along them will take in travelers at need. After dark, the roads belong to whatever is out there.
+
+### The ruins
+
+The March is full of them: Tuath hill-forts, tombs older than the Song, the stumps of towers nobody remembers building. The most famous is **Varkoszy Keep**, a black ruin on the edge of the Brackwood near Brannock. The family who held it died all together one night two hundred years ago, and the Tuath will not say how. People who wander too close still go missing. Ruins in Valdren are not empty because people have forgotten them. They are empty because people remember.
 
 ## Towns and baronies
 
