@@ -164,6 +164,8 @@ Rathmore Keep | Rathmore Keep | The keep on the eastern border facing the empire
 Twinwater Keep | Twinwater Keep | The keep in the west, toward the Five Hollows. | The keeps
 handfasting | handfasting | A Tuath wedding: a year and a day, then for life. | Customs
 wake | wake | A Tuath funeral: three nights, with singing. | Customs
+house book | house book | An Aurelian family's written record, read aloud on New Year's night. | The Aurelians
+Lamp Supper | Lamp Supper | The Aurelian veterans' supper for their dead, on the eve of the Duke's Birthday. | The Aurelians
 knight | knight; knighted | The rank the Duke gives his useful subjects. | Who rules
 convict | convict | Someone sentenced, who loses his rank until the sentence is served. | The Duke's Law
 levy | levy | The yearly payment the March owes Aurelion. | Government, law and money
