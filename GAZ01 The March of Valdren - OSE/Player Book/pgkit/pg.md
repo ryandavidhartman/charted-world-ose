@@ -814,6 +814,18 @@ Roll, or choose, once for each character and the player on their left. If either
 | 9 | One of you got the other out of debt to the King Below, and never said how. |
 | 10 | You were apprenticed together, and fell out. Decide over what. |
 
+### Four March folk
+
+Four characters made with this chapter. They share no people, faith or side, but they have a ford to hold, a field to buy back, a road to clear, nine gnomes to find, and a secret between two of them. Borrow or change them freely.
+
+**Orla ní Néill, Tuath fighter.** She rolled 44, *struggling*: a hill smallholding above Dromore. *Growing up* gave her the druid's reading: *you will die at a ford*. Orla has decided no ford can hurt her until the right one, and crosses every ford first. The verse she wants: *Orla, who stood at the ford.* She is half afraid she'll get it.
+
+**Stephanos Valens, Aurelian cleric of the Twelve.** He rolled 88, *wealthy and titled*: his father is a court lord in Glasshaven. At fourteen he spoke at open court, and the Duke still knows his name. He loves the March more than the empire he has never seen. His name is struck from the house book in red; the line he wants written there: *who made the Gloamwood road safe.*
+
+**Niall Corvinus, ford-child thief.** His Aurelian father served his twenty years and was given land; the bronze tablet still hangs over the hearth. His roll was 23, *penniless*, and *Growing up* says why: an Aurelian lord took the family's best field with a piece of paper. That lord was Stephanos's father, and Niall hasn't told him. He went out unsung the same night as Orla, and walked the first road with her. The verse he wants: *Niall, who bought back the high field.*
+
+**Brisa Lanternwright, gnome of Brasshollow.** Brisa and her DM chose her family: lampmakers, comfortable and loud. Her uncle Hobb was one of the nine gnomes lost with the Caravan last autumn. Gnomes think going out unsung is cruel, but the Lanternwrights scratch their good deeds into a brass wall, and Brisa means to be on it. She guarded the Caravan with Niall; when raiders came, one of them ran, and each says it was the other.
+
 ## Common knowledge and rumors
 
 <div class="epigraph" markdown="1">
