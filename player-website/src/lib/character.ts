@@ -26,6 +26,8 @@ export const ROLL_METHODS: { id: RollMethod; label: string; note: string }[] = [
 export interface Background {
   trade?: number; family?: number; debt?: number; keepsake?: number;
   story?: number; ancestor?: number; born?: number; heard?: number; oath?: string;
+  /** Regional books: the family-standing d100 roll, the home-town row (and how it was rolled), and the region's background table. */
+  standing?: number; home?: number; homeRoll?: string; regional?: number;
 }
 
 export type Rules = 'classic' | 'advanced';

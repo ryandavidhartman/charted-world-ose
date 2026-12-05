@@ -19,6 +19,10 @@ outlines and steps are in `../NEXT_STEPS.md` item 12; the names are in
 - Kits to come: `Player Book/pgkit/` and `DM Book/dmkit/`, each built the
   GAZ00 way (see `../GAZ00 The Known World - OSE/CLAUDE.md`).
 
+The character generator (`../player-website/`) reads the Player's Guide's
+chapter *Making a Valdrenese character*: after changing that chapter, run
+`npm run extract` and `npm run smoke` there (its README says how).
+
 Canon comes from GAZ00 first: `../planning/cosmology-decisions.md`,
 `../planning/unified-timeline.md`, and the three GAZ00 books. Where GAZ1 and
 GAZ00 disagree, GAZ00 wins; ask the user when it's a new call.

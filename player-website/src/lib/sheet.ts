@@ -5,7 +5,8 @@ import {
 import { classSkills, nextLevelXp, ordinal, rowAt, spellList, spellsPerDay, thiefSkills, turning, type SpellInfo } from '../data/levels';
 import { resilienceBonus, type RaceDef } from '../data/races';
 import { PG } from '../data/pg.generated';
-import { faithById, homelandById, peopleFor } from '../data/setting';
+import { faithById, familyStoryFor, homelandById, peopleFor } from '../data/setting';
+import { regionOf, standingRow } from '../data/regions';
 import {
   armourClass, hitDie, levelCap, raceOf, encumbrance, equipmentWarnings, favoredWeapons, finalScores, freeItems, godOf, hitPoints, itemByName, languages, movement, spent, xpBonus, type Character,
 } from './character';
@@ -112,7 +113,9 @@ export function buildSheet(c: Character): SheetData {
   if (c.gift && h) gear.push(`${plain(h.fromHome)} (gift from home)`);
   const B = PG.background;
   const b = c.background;
-  const story = h ? (B.familyStory as Record<string, readonly string[]>)[h.id] : undefined;
+  const story = h ? familyStoryFor(h.id)?.options : undefined;
+  const reg = regionOf(h?.id);
+  const st = reg ? standingRow(reg.pg, b.standing) : undefined;
   const bg: { label: string; value: string }[] = [
     { label: 'Trade', value: b.trade !== undefined ? B.trade[b.trade] : '' },
     { label: 'Family', value: b.family !== undefined ? B.family[b.family] : '' },
@@ -121,6 +124,11 @@ export function buildSheet(c: Character): SheetData {
     { label: 'Family’s story', value: [story && b.story !== undefined ? story[b.story] : '', b.ancestor !== undefined ? `Your ancestor ${B.ancestor[b.ancestor].replace(/^\.\.\.\s*/, '').replace(/^./, (ch) => ch.toLowerCase())}` : ''].filter(Boolean).join('. ') },
     { label: 'Born under', value: b.born !== undefined ? `${B.bornUnder[b.born].month} (${B.bornUnder[b.born].season}): ${B.bornUnder[b.born].folk}` : '' },
     { label: 'What you’ve heard', value: b.heard !== undefined ? B.heard[b.heard] : '' },
+    ...(reg ? [
+      { label: 'Standing', value: st ? `${st.family.replace(/\*\*([^*]+)\.\*\*.*/, '$1')}; your purse meant ${st.purse}` : '' },
+      { label: 'Home', value: b.home !== undefined ? reg.pg.family.home[b.home]?.home.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1') ?? '' : '' },
+      { label: 'Growing up', value: b.regional !== undefined ? reg.pg.growing.rows[b.regional] : '' },
+    ] : []),
   ].map((x) => ({ ...x, value: plain(x.value) }));
 
   const faith = c.faith ? faithById(c.faith) : undefined;

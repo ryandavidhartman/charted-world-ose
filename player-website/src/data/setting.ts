@@ -1,10 +1,31 @@
 // How the Player's Guide's setting data fits together for character creation.
 import { PG } from './pg.generated';
 import type { Alignment, ClassDef, ClassId } from './ose';
+import { REGIONS, baseHome, regionalClassic, regionalFaiths, regionalPeople, regionalRaces, regionalStory } from './regions';
 
-export type Homeland = (typeof PG.homelands)[number];
+export interface Homeland {
+  id: string; name: string; shortName: string; intro: string;
+  commonClasses: string; othersAssume: string; whyAdventure: string; fromHome: string;
+  tongue: string; faith: string;
+  /** A regional homeland: the region's id, and the book's own "Native tongue and faith" line. */
+  region?: string; tongueFaith?: string;
+}
 export type Faith = (typeof PG.faiths)[number];
-export const HOMELANDS = PG.homelands;
+const CORE: Homeland[] = PG.homelands.map((h) => ({ ...h }));
+/** The regional Player's Guides' homelands, filled out from the homeland each one borrows from. */
+const REGIONAL: Homeland[] = REGIONS.flatMap(({ pg, rules }) => pg.homelands.map((h) => {
+  const x = h as typeof h & Partial<Record<'commonClasses' | 'othersAssume' | 'whyAdventure' | 'fromHome' | 'tongueFaith', string>>;
+  const base = CORE.find((b) => b.id === (rules.homes[h.id] as { base: string }).base)!;
+  return {
+    id: h.id, name: h.name, shortName: h.name, intro: h.intro, region: pg.id, tongueFaith: x.tongueFaith,
+    commonClasses: x.commonClasses ?? base.commonClasses, othersAssume: x.othersAssume ?? base.othersAssume,
+    whyAdventure: x.whyAdventure ?? base.whyAdventure, fromHome: x.fromHome ?? base.fromHome,
+    tongue: base.tongue, faith: base.faith,
+  };
+}));
+/** Every homeland: the Charted World Player's Guide's, then the regional books'. */
+export const HOMELANDS: Homeland[] = [...CORE, ...REGIONAL];
+export const CORE_HOMELANDS = CORE;
 export const homelandById = (id: string) => HOMELANDS.find((h) => h.id === id);
 
 // ---- which faith sections each homeland honors ---------------------------------
@@ -42,6 +63,14 @@ export const HOMELAND_FAITHS: Record<string, string[]> = {
   'the-five-hollows': [F.demihuman],
 };
 export const faithById = (id: string) => PG.faiths.find((f) => f.id === id)!;
+/** The family-story table for a homeland: the Player's Guide's row, or the one its regional book builds. */
+export function familyStoryFor(homeland: string): { dice: number; options: readonly string[] } | undefined {
+  const rows = PG.background.familyStory as Record<string, readonly string[]>;
+  if (rows[homeland]) return { dice: 4, options: rows[homeland] };
+  return regionalStory(homeland, rows);
+}
+/** The faith sections a homeland honors (a regional homeland: its own, or its base homeland's). */
+export const faithsFor = (homeland: string) => regionalFaiths(homeland) ?? HOMELAND_FAITHS[baseHome(homeland)] ?? [];
 
 // ---- the people a character belongs to (names, oaths) ----------------------------------
 const HOMELAND_PEOPLE: Record<string, string> = {
@@ -58,7 +87,7 @@ export function peopleFor(homeland: string, cls?: ClassId, race?: string): strin
   if (cls === 'elf') return 'Elves';
   if (cls === 'dwarf') return 'Dwarves';
   if (cls === 'halfling') return 'Halflings';
-  return HOMELAND_PEOPLE[homeland] ?? 'Aurelians';
+  return regionalPeople(homeland) ?? HOMELAND_PEOPLE[baseHome(homeland)] ?? 'Aurelians';
 }
 export const namesFor = (people: string) => PG.names.find((n) => n.people === people);
 export const sayingsFor = (people: string) => PG.sayings.find((n) => n.people === people);
@@ -70,7 +99,12 @@ const DEMIHUMAN_ALSO: Record<string, string[]> = {
   dwarf: ['callowmere', 'the-fjordlands', 'saltmere'],
   halfling: ['callowmere', 'valdren-the-tuath', 'valdren-the-aurelians', 'corallis', 'saltmere'],
 };
-export function classAllowed(cls: ClassDef, homeland: string, advanced = false): { ok: boolean; why?: string } {
+export function classAllowed(cls: ClassDef, regional: string, advanced = false): { ok: boolean; why?: string } {
+  if (!advanced && !regionalClassic(regional)) return { ok: false, why: 'This homeland’s people are an Advanced race: choose the Advanced rules.' };
+  const homeland = baseHome(regional);
+  const only = regionalRaces(regional);
+  if (only && !advanced && (cls.id === 'elf' || cls.id === 'dwarf' || cls.id === 'halfling') && !only.includes(cls.id))
+    return { ok: false, why: `No ${cls.id} families live in this land.` };
   const home = DEMIHUMAN_HOMES[homeland];
   if (home && !advanced) return home === cls.id ? { ok: true } : { ok: false, why: `Characters from this homeland are ${home}s.` };
   if (cls.homelands && !cls.homelands.includes(homeland))

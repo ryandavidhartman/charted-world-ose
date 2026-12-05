@@ -5,9 +5,10 @@ import {
 } from './data/ose';
 import { PG } from './data/pg.generated';
 import {
-  HOMELANDS, HOMELAND_FAITHS, LANGUAGE_GROUPS, MAP_PINS, languageKey, allowedAlignments, classAllowed, faithById, godsOf, homelandById,
+  CORE_HOMELANDS, LANGUAGE_GROUPS, MAP_PINS, languageKey, allowedAlignments, classAllowed, faithById, faithsFor, familyStoryFor, godsOf, homelandById,
   namesFor, peopleFor, sayingsFor,
 } from './data/setting';
+import { REGIONS, homeModifier, homeRowIndex, regionOf, regionalNames, rollPeople, standingRow } from './data/regions';
 import { RACES, raceAllowed, raceMaxLevel, resilienceBonus, type RaceDef } from './data/races';
 import {
   ROLL_METHODS, UNPLACED, adjustBudget, hitDie, weaponOk, levelCap, raceOf, racedScores, spellSlots, xpBonus, encumbrance, equipmentWarnings, freeItems, baseScores, die, favoredWeapons, finalScores, hitPoints, languages, roll,
@@ -106,7 +107,7 @@ export function AbilitiesStep({ c, set }: StepProps) {
 // ---- 2. Homeland --------------------------------------------------------------------
 export function HomelandStep({ c, set }: StepProps) {
   const h = c.homeland ? homelandById(c.homeland) : undefined;
-  const choose = (id: string) => set({ homeland: id, classId: undefined, faith: undefined, god: undefined, alignment: undefined, lowered: {}, raised: {}, background: { ...c.background, story: undefined } });
+  const choose = (id: string) => set({ homeland: id, classId: undefined, faith: undefined, god: undefined, alignment: undefined, lowered: {}, raised: {}, background: { ...c.background, story: undefined, home: undefined, homeRoll: undefined } });
   const strangers = h && PG.strangers.find((s) => h.shortName.startsWith(s.land.replace(/^The /, '')) || s.land.includes(h.shortName.split(':')[0].replace(/^The /, '')));
   return (
     <section>
@@ -114,7 +115,7 @@ export function HomelandStep({ c, set }: StepProps) {
       <p>Choose where you were born, on the map or from the list. Caelanthe and Amaret lie east, beyond the edge of the map.</p>
       <div className="map">
         <img src={`${import.meta.env?.BASE_URL ?? "/"}map.jpg`} alt="The Charted World, 1000 AC" />
-        {HOMELANDS.map((x) => {
+        {CORE_HOMELANDS.map((x) => {
           const pin = MAP_PINS[x.id];
           if (!pin) return null;
           return (
@@ -127,13 +128,14 @@ export function HomelandStep({ c, set }: StepProps) {
         })}
       </div>
       <div className="grid">
-        {HOMELANDS.map((x) => (
+        {CORE_HOMELANDS.map((x) => (
           <button key={x.id} className={`card ${c.homeland === x.id ? 'on' : ''}`}
             onClick={() => choose(x.id)}>
             {x.name}
           </button>
         ))}
       </div>
+      {REGIONS.map((reg) => <RegionHomes key={reg.pg.id} reg={reg} c={c} set={set} choose={choose} />)}
       {h && (
         <article className="detail">
           <h3>{h.name}</h3>
@@ -143,14 +145,59 @@ export function HomelandStep({ c, set }: StepProps) {
             <dt>Others assume</dt><dd><Inline text={h.othersAssume} /></dd>
             <dt>Why adventure?</dt><dd><Inline text={h.whyAdventure} /></dd>
             <dt>From home</dt><dd><Inline text={h.fromHome} /></dd>
-            <dt>Native tongue</dt><dd>{h.tongue}</dd>
-            <dt>Chief faith</dt><dd>{h.faith}</dd>
+            {h.tongueFaith ? <><dt>Native tongue and faith</dt><dd><Inline text={h.tongueFaith} /></dd></>
+              : <><dt>Native tongue</dt><dd>{h.tongue}</dd><dt>Chief faith</dt><dd>{h.faith}</dd></>}
             {strangers && <><dt>How strangers fare there</dt><dd>Strangers: {strangers.strangers}. Demihumans: {strangers.demihumans}. Spellcasters: {strangers.spellcasters}. Foreign clerics: {strangers.foreignClerics}.</dd></>}
           </dl>
         </article>
       )}
       <p className="note"><Inline text={PG.othersNote} /></p>
     </section>
+  );
+}
+
+const spanText = (sp: readonly number[], d100 = false) => (sp[1] >= 999 ? `${sp[0]}+` : sp[0] === sp[1] ? `${d100 && sp[0] === 100 ? '00' : sp[0]}` : `${d100 ? String(sp[0]).padStart(2, '0') : sp[0]}–${sp[1]}`);
+
+/** A regional Player's Guide's homelands, with its family-standing and people rolls. */
+function RegionHomes({ reg, c, set, choose }: StepProps & { reg: (typeof REGIONS)[number]; choose: (id: string) => void }) {
+  const { pg, rules } = reg;
+  const homes = Object.keys(rules.homes).map((id) => homelandById(id)!).filter(Boolean);
+  const st = standingRow(pg, c.background.standing);
+  const [people, setPeople] = useState<string>();
+  const standing = (n?: number) => set({ background: { ...c.background, standing: n } });
+  return (
+    <article className="detail region">
+      <h3>From <em>{pg.book}</em></h3>
+      <p><Inline text={pg.chapterIntro} /></p>
+      <div className="grid">
+        {homes.map((x) => (
+          <button key={x.id} className={`card ${c.homeland === x.id ? 'on' : ''}`} onClick={() => choose(x.id)}>{x.name}</button>
+        ))}
+      </div>
+      <p className="note"><Inline text={pg.family.intro.join(' ')} /></p>
+      <div className="bg-table">
+        <div className="row">
+          <h4>Your family’s standing</h4>
+          <button onClick={() => standing(die(100))}>Roll 1d100</button>
+          {c.background.standing !== undefined && <span className="result">Rolled {c.background.standing}</span>}
+        </div>
+        <select value={st ? pg.family.standing.indexOf(st) : ''} onChange={(e) => standing(e.target.value === '' ? undefined : pg.family.standing[Number(e.target.value)].span[0])}>
+          <option value="">Choose…</option>
+          {pg.family.standing.map((x, i) => <option key={i} value={i}>{spanText(x.span, true)}. {x.family.replace(/\*/g, '')}</option>)}
+        </select>
+        {st && <p className="note">Your purse meant: {st.purse}. <Inline text={pg.family.standingNote} /></p>}
+      </div>
+      <div className="bg-table">
+        <div className="row">
+          <h4>Your people</h4>
+          <button onClick={() => { const d = die(100); const p = rollPeople(reg, c.background.standing, d); setPeople(`Rolled ${d} + ${Math.floor((c.background.standing ?? 0) / 2)} = ${p.total}: ${p.people}`); choose(p.homeland); }}>
+            Roll 1d100 + half your standing
+          </button>
+          {people && <span className="result">{people}</span>}
+        </div>
+        <p className="note"><Inline text={pg.family.peopleRule} /></p>
+      </div>
+    </article>
   );
 }
 
@@ -386,7 +433,7 @@ export function FaithStep({ c, set }: StepProps) {
   const druids = cls.id === 'druid' || cls.id === 'bard';   // nature priests: the druid-only gods too
   const gods = (id: string) => godsOf(id, druids);
   const demi = raceOf(c).id !== 'human' && !['half-elf', 'half-orc'].includes(raceOf(c).id);
-  const home = [...new Set([...(HOMELAND_FAITHS[c.homeland] ?? []), ...(demi ? ['the-demihumans-and-humanoids'] : [])])].filter((id) => gods(id).length);
+  const home = [...new Set([...faithsFor(c.homeland), ...(demi ? ['the-demihumans-and-humanoids'] : [])])].filter((id) => gods(id).length);
   const everyFaith = showAll || home.length === 0;   // Veyrecourt has no faith of its own
   const faithIds = everyFaith ? PG.faiths.map((f) => f.id).filter((id) => gods(id).length) : home;
   const god = c.faith && c.god && c.god !== 'The Lamp' ? gods(c.faith).find((g) => g.name === c.god) : undefined;
@@ -529,6 +576,18 @@ export function EquipmentStep({ c, set }: StepProps) {
         </button>
         {c.gold !== undefined && <span className="result">Rolled {c.goldDice?.join(' + ')} × 10 = <strong>{c.gold} gp</strong>; <strong>{left} gp</strong> left</span>}
       </div>
+      {(() => {
+        const reg = regionOf(c.homeland);
+        if (!reg) return null;
+        const st = standingRow(reg.pg, c.background.standing);
+        return (
+          <details className="note">
+            <summary><Inline text={reg.pg.unsung.gold} />{st ? ` For your family (${st.family.replace(/\*/g, '').split('.')[0].toLowerCase()}), it meant ${st.purse}.` : ''}</summary>
+            <h4>{reg.pg.unsung.title}</h4>
+            {reg.pg.unsung.text.map((t, i) => <p key={i}><Inline text={t} /></p>)}
+          </details>
+        );
+      })()}
       {h && (
         <label className="check"><input type="checkbox" checked={c.gift} onChange={(e) => set({ gift: e.target.checked })} />
           Optional rule, a gift from home: <Inline text={h.fromHome} /></label>
@@ -659,9 +718,19 @@ export function SpellsStep({ c, set }: StepProps) {
 export function NameStep({ c, set }: StepProps) {
   const people = c.homeland ? peopleFor(c.homeland, c.classId) : undefined;
   const n = people ? namesFor(people) : undefined;
+  const reg = regionOf(c.homeland);
+  const local = regionalNames(c.homeland);
+  const pool = local.flatMap((x) => [...x.given]).length ? local.flatMap((x) => [...x.given]) : n ? [...n.given] : [];
   return (
     <section>
       <h2>Choose your name</h2>
+      {reg && local.map((x) => (
+        <article className="detail" key={x.people}>
+          <h3>{x.people} names, from <em>{reg.pg.book}</em></h3>
+          <p><Inline text={x.how} /></p>
+          {Object.entries(x.lists).map(([k, v]) => <p key={k}><strong>{k}:</strong> <Inline text={v} /></p>)}
+        </article>
+      ))}
       {n && (
         <article className="detail">
           <h3>Names of {n.people === 'Corallis' || n.people === 'Saltmere' ? n.people : `the ${n.people.replace(/^The /, '')}`}</h3>
@@ -672,7 +741,7 @@ export function NameStep({ c, set }: StepProps) {
       )}
       <div className="row">
         <input className="wide" placeholder="Your character’s name" value={c.name} onChange={(e) => set({ name: e.target.value })} />
-        {n && <button onClick={() => set({ name: n.given[die(n.given.length) - 1] })}>Pick a given name</button>}
+        {pool.length > 0 && <button onClick={() => set({ name: pool[die(pool.length) - 1] })}>Pick a name</button>}
       </div>
     </section>
   );
@@ -698,10 +767,12 @@ export function BackgroundStep({ c, set }: StepProps) {
   const b = c.background;
   const B = PG.background;
   const pick = (k: keyof typeof b) => (i?: number) => set({ background: { ...b, [k]: i } });
-  const story = c.homeland ? (B.familyStory as Record<string, readonly string[]>)[c.homeland] : undefined;
+  const story = c.homeland ? familyStoryFor(c.homeland) : undefined;
   const people = c.homeland ? peopleFor(c.homeland, c.classId) : undefined;
   const say = people ? sayingsFor(people) : undefined;
-  const oaths = say ? [...say.oaths.matchAll(/“([^”]+)”|"([^"]+)"/g)].map((m) => m[1] ?? m[2]) : [];
+  const reg = regionOf(c.homeland);
+  const localOaths = (reg?.pg.homelands.find((x) => x.id === c.homeland) as { oaths?: readonly string[] } | undefined)?.oaths ?? [];
+  const oaths = [...localOaths, ...(say ? [...say.oaths.matchAll(/“([^”]+)”|"([^"]+)"/g)].map((m) => m[1] ?? m[2]) : [])];
   return (
     <section>
       <h2>Your Charted World background</h2>
@@ -710,22 +781,54 @@ export function BackgroundStep({ c, set }: StepProps) {
       <Table label="Your family" dice={12} options={B.family} value={b.family} onPick={pick('family')} />
       <Table label="Something you owe, or are owed" dice={12} options={B.debt} value={b.debt} onPick={pick('debt')} />
       <Table label="Something you carry from home" dice={20} options={B.keepsake} value={b.keepsake} onPick={pick('keepsake')} />
-      {story && <Table label="Your family’s story" dice={4} options={story} value={b.story} onPick={pick('story')} />}
+      {story && <Table label="Your family’s story" dice={story.dice} options={story.options} value={b.story} onPick={pick('story')} />}
       <Table label="What your ancestor did" dice={6} options={B.ancestor} value={b.ancestor} onPick={pick('ancestor')} />
       <Table label="Born under" dice={12} options={B.bornUnder.map((m) => `${m.month} (${m.season}): ${m.folk}`)} value={b.born} onPick={pick('born')} />
       <Table label="What you’ve heard" dice={20} options={B.heard} value={b.heard} onPick={pick('heard')} />
-      {say && (
+      {reg && <RegionBackground reg={reg} c={c} set={set} />}
+      {oaths.length > 0 && (
         <div className="bg-table">
           <h4>A favorite oath</h4>
           <select value={b.oath ?? ''} onChange={(e) => set({ background: { ...b, oath: e.target.value || undefined } })}>
             <option value="">Choose…</option>
             {oaths.map((o) => <option key={o} value={o}>{o}</option>)}
           </select>
-          <p className="note"><Inline text={say.oaths} /> Sayings: <Inline text={say.sayings} /></p>
+          {say && <p className="note"><Inline text={say.oaths} /> Sayings: <Inline text={say.sayings} /></p>}
         </div>
       )}
       <h4>Notes</h4>
       <textarea rows={4} value={c.notes} onChange={(e) => set({ notes: e.target.value })} placeholder="Anything else: what the rolls mean together, a secret, a goal." />
     </section>
+  );
+}
+
+/** A regional book's home-town roll and background table. */
+function RegionBackground({ reg, c, set }: StepProps & { reg: (typeof REGIONS)[number] }) {
+  const b = c.background;
+  const { pg, rules } = reg;
+  const human = rules.humans.includes(c.homeland ?? '');
+  const mod = homeModifier(reg, c.classId, b.standing);
+  const rollHome = () => {
+    const d = die(20);
+    set({ background: { ...b, home: homeRowIndex(reg, d + mod), homeRoll: mod ? `rolled ${d} + ${mod} = ${d + mod}` : `rolled ${d}` } });
+  };
+  return (
+    <>
+      <h3>From <em>{pg.book}</em></h3>
+      <div className="bg-table">
+        <div className="row">
+          <h4>Your home town</h4>
+          <button onClick={rollHome}>Roll 1d20{mod ? ` + ${mod}` : ''}</button>
+          {b.homeRoll && <span className="result">{b.homeRoll}</span>}
+        </div>
+        <select value={b.home ?? ''} onChange={(e) => set({ background: { ...b, home: e.target.value === '' ? undefined : Number(e.target.value), homeRoll: undefined } })}>
+          <option value="">Choose…</option>
+          {pg.family.home.map((x, i) => <option key={i} value={i}>{spanText(x.span)}. {x.home.replace(/\*/g, '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')}</option>)}
+        </select>
+        <p className="note"><Inline text={pg.family.homeRule.replace(/^\*\*[^*]+\*\* ?/, '')} />{b.standing === undefined ? ' (Roll your family’s standing on the Homeland step for its modifier.)' : ''}{!human ? ' These rolls are for humans: elves, gnomes and halflings choose with their DM.' : ''}</p>
+      </div>
+      <Table label={pg.growing.title} dice={pg.growing.rows.length} options={pg.growing.rows} value={b.regional} onPick={(i) => set({ background: { ...b, regional: i } })} />
+      <p className="note"><Inline text={pg.growing.intro} /></p>
+    </>
   );
 }

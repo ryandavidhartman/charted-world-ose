@@ -1,6 +1,7 @@
 // OSE Advanced Fantasy races (OSE Player's Book pp. 30-39), and where each fits in the Charted World
 // (the Player's Guide, Classes in the Charted World: Advanced classes).
 import type { Ability, ClassId } from './ose';
+import { baseHome, regionalRaces } from './regions';
 
 export type RaceId = 'human' | 'dwarf' | 'elf' | 'gnome' | 'half-elf' | 'halfling' | 'drow' | 'duergar' | 'half-orc' | 'svirfneblin';
 
@@ -124,7 +125,10 @@ export const raceById = (id: RaceId) => RACES.find((r) => r.id === id)!;
 export function resilienceBonus(con: number) { return con <= 6 ? 0 : con <= 10 ? 2 : con <= 14 ? 3 : con <= 17 ? 4 : 5; }
 
 /** Whether a race can come from a homeland in the Charted World. */
-export function raceAllowed(r: RaceDef, homeland: string): { ok: boolean; why?: string } {
+export function raceAllowed(r: RaceDef, regional: string): { ok: boolean; why?: string } {
+  const only = regionalRaces(regional);
+  if (only) return only.includes(r.id) ? { ok: true } : { ok: false, why: 'Not from this homeland.' };
+  const homeland = baseHome(regional);
   if (r.id === 'human') return DEMIHUMAN_HOMELANDS.includes(homeland) ? { ok: false, why: 'This homeland is a demihuman land.' } : { ok: true };
   if (r.homelands) return r.homelands.includes(homeland) ? { ok: true } : { ok: false, why: `No ${r.name.toLowerCase()} families live in this land.` };
   return DEMIHUMAN_HOMELANDS.includes(homeland) && homeland !== 'deepcairn' ? { ok: false, why: 'Not from this homeland.' } : { ok: true };

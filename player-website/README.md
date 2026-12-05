@@ -60,6 +60,14 @@ own free copy of it in the browser (see below).
   to more pages as the book grows), and the background sheet. Made in the browser with `@react-pdf/renderer`, using the
   books' fonts (Uncial Antiqua and EB Garamond, in `public/fonts/`). The PDF
   library is loaded only when someone exports.
+- **The regional Player's Guides** (so far *The March of Valdren*): their
+  homelands (ford-children, the Larrani, Brasshollow's gnomes, Valdren's
+  halflings) join the homeland step in their own panel, with the book's
+  family-standing and people rolls. Choosing any of the region's homelands
+  (its two Charted World ones included) adds the going-out-unsung note on the
+  Equipment step, the regional names, and the home-town roll (with its class
+  and standing modifiers) and the region's background table on the Background
+  step, and puts standing, home and growing up on the background sheet.
 - Progress is kept in the browser's local storage.
 
 ## The official OSE character sheet
@@ -98,6 +106,18 @@ in EB Garamond, the books' font.
   lines, names, oaths and sayings, and every background table. Don't edit it by
   hand; run `npm run extract` after the book changes. The script asserts the
   tables' sizes, so a layout change in the book fails loudly.
+- `src/data/regions.generated.ts` is **generated** from each regional
+  *Player's Guide*'s character chapter by `scripts/extract_regions.py` (also
+  run by `npm run extract`): the new homelands, the family, people and
+  home-town tables, the background table, the coming-of-age text and the
+  names. The rules that tie them to the site (which Charted World homeland
+  each new one borrows its classes and faiths from, the races it allows, the
+  home-town modifiers) are in `src/data/regions.ts`; the book sentences those
+  rules depend on are listed in the extractor's `expect`, so a change in the
+  book fails the extract. **A new regional book** needs an entry in the
+  extractor's `REGIONS` and one in `regions.ts`'s `RULES`;
+  `npm run smoke` (`scripts/smoke-regions.tsx`) then checks every regional
+  homeland has classes, gods, a full family story and names.
 - `src/data/ose.ts` holds the OSE class rules, ability modifiers, equipment and
   short summaries of the 1st-level spells, from the OSE Player's Book.
 - `src/data/ose-tables.generated.ts` holds the OSE level progression tables and
