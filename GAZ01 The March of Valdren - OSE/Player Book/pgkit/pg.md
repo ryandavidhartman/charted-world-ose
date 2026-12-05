@@ -416,7 +416,102 @@ West of Brannock, beyond Brackwood Keep, lies the barony Duke Aurek gave to his 
 
 ## Government, law and money
 
-*To be written.*
+<div class="epigraph" markdown="1">
+The Duke's Law is the same for everyone. That's why the judge asks your name before he asks what happened.
+
+A Tuath advocate of Kestrel
+{: .attr }
+</div>
+
+Valdren is the Duke's. Under the treaty of 970, Aurek Valdren traded his family's lands in the empire for this one and a promise that the Emperor would leave him alone in it, and the Emperor mostly has. The March owes Aurelion friendship, open ports and a polite letter every Founding Day. It owes no tribute, takes no orders and keeps its own army, which the Duke built from nothing and reviews every spring, so that everyone can see it.
+
+> **For your character.** Have you ever stood before a judge? Who pays your taxes, and do they pay all of them? Is there a lord you would do anything for, or one you would cross the March to avoid?
+
+### Who rules
+
+**Duke Aurek Valdren** and **Duchess Theodora** rule together, and their powers are simple: everything. They grant land and titles, and can take both away. They make the law, judge any case they please, set the taxes, call any subject to arms and deal with foreign powers in the March's name. What stops them doing all of it, all the time, is that thirty years is not long enough to make a people forget a revolt, and the Duke knows it. He listens. He has a council of ministers, a habit of asking the Duchess before he does anything rash, and a quarterly accounting from the **Ministry of Finance** that he reads himself, every line.
+
+Glasshaven and the Duke's Chase are his own fief, run for him by the **Townsmaster**, Lord Lucan Tormaris. The rest of the March is the Duke's directly, wherever no baron or lord holds it, and that is still most of it, though most of the Duke's direct lands are trees. The army is commanded under the Duke by his cousin, **Lord Alexios Korvane**, and the March's little navy by **Admiral Kyros Thessalon**, who commands every fleet action personally because there is only ever one fleet. The Duke's wizard is **Telamon** of the Collegium, and nobody knows what he advises.
+
+**Lords and their lands.** A baron or landed lord holds a fief for the Duke: he keeps order on it, judges its lesser cases, gathers its taxes and raises its soldiers when the Duke calls. Each fief may add laws of its own to the Duke's, as Kestrel and Tairsey have (see [Towns and baronies](#towns-and-baronies)). A village with no lord in residence has a **townsmaster** instead, a freeman chosen by the Duke's officers, who is usually also the innkeeper, the miller or whoever owns the biggest house.
+
+### Ranks and titles
+
+The Duke's subjects stand in eight ranks. Priests and officers are given the courtesy of a rank, as the table shows, though they do not hold it.
+
+| Rank | Addressed as | Given the same courtesy |
+| --- | --- | --- |
+| Convict | "You" | — |
+| Freeman | by name; Master or Mistress, if important | soldiers and sailors (as convicts, but not spat on); sergeants and ensigns |
+| Court Lord or Lady | Lord or Lady | priests; lieutenants |
+| Landed Lord or Lady | Lord or Lady | bishops; captains |
+| Knight | Sir or Dame | patriarchs; generals and admirals |
+| Landed Knight | Sir or Dame | — |
+| Baron or Baroness | My Lord Baron, My Lady Baroness | — |
+| Duke and Duchess | Your Grace | — |
+
+**Freemen** are nearly everyone: farmers, smiths, sailors, the richest merchant in the Exchange. A freeman may own land and leave it to his heirs, travel where he likes, and be tried before he is punished. A **court lord** is a freeman the Duke has thanked: a title, a seat at court, no land. A **landed lord** holds an estate; a **landed knight** holds one and has also been knighted. **Barons** hold the great fiefs, and there are only four.
+
+**Knights** have their own rights and their own burdens. A knight need not peace-tie his sword in any town. He may claim a night's shelter for himself and up to six companions from anyone at all, the Duke included, and it is against the law to refuse him, though a knight who doesn't pay for his supper won't be welcome twice. In return, every frightened farmer for twenty miles will bring him every wolf, ghost and bandit, and he is expected to deal with them. Adventurers who serve the March well are knighted more often than anyone else, which the old Aurelian families find hard to bear.
+
+**Who holds what.** Nearly all the March's lords are Aurelian. The few Tuath lords, Lady Mairéad of Clann Mara, Lord Lorcan of Dromore, Lord Fiachra of Rathmore and Lord Ciarán of Dubhros, are watched, by their own people as closely as by the court, to see whose side they are on. The great Tuath clans of Glasshaven have money instead of titles. They would rather have both.
+
+### The Duke's Law
+
+The Duke's Law is written in Aurelian, judged mostly by Aurelians, and in Glasshaven read aloud in Aurelian, once a year, in the Broad Market, to people who cannot understand it. It favors the Aurelians, and nobody pretends otherwise: an Aurelian lord is tried by his peers, a Tuath farmer by an Aurelian magistrate, and when an Aurelian's word meets a Tuath's, the judge has usually decided before either has finished. The Duke has been known to overturn such judgments. He cannot overturn all of them.
+
+**Crimes.** The law ranks every crime in seven **classes**, and each class has its punishments.
+
+| Class | Crimes | Punishment |
+| --- | --- | --- |
+| 1 | Brawling with fists; threats; theft under 10 gp | a fine of 1d6 gp, or a day in jail, or both |
+| 2 | Brawling with bottles and benches; theft of 11–100 gp | a fine of 10d6 gp, or 1d6 weeks in jail, or both |
+| 3 | Fleeing the law; slander; theft of 101–1,000 gp | a fine of 1d6 × 100 gp, or 1d6 months, or both |
+| 4 | Assault with a weapon or a spell; inciting a riot; a killing by carelessness; theft of 1,001–10,000 gp | a fine of 1d6 × 1,000 gp, or a year, or both |
+| 5 | Attempted murder in hot blood; theft over 10,000 gp | a fine of 1d6 × 5,000 gp, or 1d6 years, or both |
+| 6 | Murder in hot blood; attempted murder, planned; mutiny or disobedience of orders in peacetime | a fine of 1d6 × 10,000 gp, or 5d6 years, or both, or death |
+| 7 | Murder, planned; treason | death |
+
+Cheating someone counts as theft, and so does cheating the Duke of his taxes. Treason is betraying the March to a foreign power, raising a hand against the ducal family, or disobeying the Duke's own command. A **convict** loses his rank and works out his sentence in a chain gang; most of the Duke's roads were built by people who didn't pay their taxes, and the Tuath say you can tell by the curves.
+
+**Special service.** A judge may offer anyone convicted of a crime of Class 1 to 3 a choice: the punishment, or a **special service** to the March, such as a term in the army, or a dangerous job no honest person will take. With the Duke's written leave, he may offer it for any crime at all. A good many adventuring careers in Valdren began this way, and more than one ended there.
+
+**A second chance, and a third.** Judges grow less patient with each conviction. By the fourth for a lesser crime, or the third for a serious one, a judge gives the harshest sentence the law allows, and suggests the army.
+
+**Justified deeds.** A crime is no crime if the accused proves it was the only way to save an innocent life, or the March. Killing a murderer on his way to his victim is justified. Killing him afterwards, in a temper, is Class 6.
+
+### Trials
+
+A crime is reported to the townsmaster in a village, or the nearest guardhouse in a town. The guards question witnesses and look for a bloody dagger, and they are not, as a rule, subtle about it. If they arrest someone, a judge hears the evidence and either drops the charge or sets a trial, usually within a week; a prisoner who has waited six months is set free. The judge may hold the accused in jail or free him on a bond.
+
+At the trial a **prosecutor** speaks for the law, and the accused speaks for himself or hires an **advocate**. In a village, the judge picks a prosecutor from the villagers, someone level-headed with no stake in the case, and the post goes to visiting adventurers more often than it should. The judge may change the charge to a lighter or heavier one as the evidence comes in. If he acquits, he may fine whoever brought a false charge, up to 600 gp, and give the money to the accused; if he convicts, he may split the fine between the March and the victim.
+
+**Trials of the nobility.** A landed lord or anyone above is tried by a jury of seven nobles of his own rank or better. A knight's judge must be a knight or better. A baron is tried before the Duke himself, with a jury of thirteen.
+
+**The Duke's own justice.** The Duke and Duchess cannot be tried. They may also sentence anyone, for any reason or none, to anything short of death. They rarely do; but a subject who annoys the Duke may find himself in jail for a few weeks, or in a cold keep on the northern border for a few years.
+
+**Open court.** Every subject but a convict has the right to put a case to the Duke in person. The way there is long: first a secretary of the **Minister of State**, who explains the proper channels; then, if the petitioner won't take them, a minister, a few days later, who explains them again; and only then a place at **open court**, held in the Lower Court every Nightsday, about three weeks off. The hall is always full: farmers with boundary disputes, widows with grievances, inventors, madmen, Tuath elders with complaints older than the Duke. He hears them all, and every so often he does something about it.
+
+**The old law.** Most Tuath quarrels never reach a judge at all. A village settles its own: before the elders or the druid, by the old law of the groves, which sets every injury a price, a blood-price for a killing and lesser prices for a broken arm or a stolen cow, payable in cattle, silver or service. The Duke's courts don't recognize the old law. They don't interfere with it, either, unless someone complains, and in a Tuath village nobody complains.
+
+### Money
+
+**Coins.** The ducal mint at Glasshaven strikes three coins, to the Charted World's standard weights. The gold **hound** shows the Hound of the Song in his war-helmet, a gift from an Aurelian Duke to the Tuath that the Tuath have never quite decided how to take. The silver **tower** shows Castle Valdren, and the copper **cub** a forest wolf, from which it takes its name. Ten cubs make a tower; ten towers make a hound. Aurelion's coins pass everywhere at their face value, and so do Callowmere's, at a slight discount and a long argument.
+
+**Taxes.** Four times a year, the Duke's tax men assess every household's income and take their share:
+
+- **Townsfolk**, from laborers to merchants, and **adventurers**, pay a quarter of everything they earn, in coin.
+- **Free farmers** pay a quarter of their crops and herds to the Duke's tax men. Farmers on a lord's land pay **half**, to the lord, the extra paying for the lord's soldiers; their families often work it off in the lord's fields or kitchen.
+- **Lords** send a fifth of what they collect to the Duke, and keep the rest, unless the Duke asks for soldiers, or a bridge, or a road, which he always does.
+- Every sale pays a **sales tax** of one part in twenty to the Duke's men, and every cargo landed pays one part in a hundred.
+
+The money goes on the army, the roads, the Duke's household, Glasshaven's walls and ministers' salaries, and the Ministry of Finance can show you the ledgers. Everyone in Valdren has an opinion about the ledgers.
+
+**Taxes and treasure.** The Duke's tax men hold that a dragon's hoard is income like any other. Adventurers who report it pay their quarter. Adventurers who don't must carry it about in secret, spend it carefully and hope nobody notices them living far beyond their means. Somebody always notices. The Ministry of Finance has investigators, patient ones, and tax-dodging is theft.
+
+**Tithes.** No law makes anyone pay a church. The Temple, the Mysteries and the Old Faith each ask their faithful for a tenth. Few can spare it on top of the Duke's quarter, but clerics who adventure are expected to give the full tenth, and most give more.
+
+**Other collectors.** In Glasshaven, a thief who works the Low Court's streets pays the **King Below** a share of his takings, and it is common knowledge that the Shroud asks the same of its own. Neither is a tax, exactly. Both are collected more reliably than the Duke's.
 
 ## The calendar, festivals and customs
 

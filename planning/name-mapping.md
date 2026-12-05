@@ -551,6 +551,13 @@ Greco-Latin; envoys take their homeland's pattern.
 | *Larrandel* | |
 | the Silver Swan Inn; Stubbs Plattermann (its halfling keeper) | the White Heron; Tobin Platterby |
 
+**Coins (approved 2026-12-04, for ch. 8)**
+| Original | Proposed |
+|---|---|
+| royal (gold; King Halav's head) | the hound (the Hound of the Song in his war-helmet) |
+| crona (silver; the royal palace) | the tower (Castle Valdren) |
+| kopec (copper; the forest wolf) | the cub (a forest wolf) |
+
 **Peoples, families and factions**
 | Original | Proposed |
 |---|---|

@@ -1297,7 +1297,13 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    Silverglass Bay (the sea bay; the walled pool inside is "the harbor").
    Kestrel's and Tairsey's plans redrawn too (2026-12-04; `gaz01_kestrel.json`,
    `gaz01_tairsey.json`; Kestrel turned north-up, GAZ1 drew it sideways):
-   all three share one full page after ch. 7. Next: ch. 8. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
+   all three share one full page after ch. 7. Ch. 8 *Government, law and
+   money* drafted 2026-12-04 (who rules, ranks and titles, the Duke's Law
+   with its seven classes of crime, trials, open court, the Tuath's old
+   law of blood-prices, coins and taxes; three pages, the third half
+   full, before its opener; art prompt 8 written, not yet rendered).
+   Coin names approved 2026-12-04: the gold hound, silver tower, copper cub;
+   ch. 8 may run to four pages once its opener is in (decided 2026-12-04). Next: ch. 9. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
 5. **DM's Book**: narrator profile and a prototype spread first, then the
