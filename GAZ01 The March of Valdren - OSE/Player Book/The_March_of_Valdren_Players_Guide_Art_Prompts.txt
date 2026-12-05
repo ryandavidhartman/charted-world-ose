@@ -39,7 +39,7 @@ openers came out paler and more hatched, so:
 
    Pen-and-ink with a light watercolor wash, old-school fantasy illustration, wide landscape: 970 AC, an Aurelian galley with a red sail ties up at a small timber-and-stone harbor town on a calm silver bay; a tall, red-haired young duke in a crimson cloak and polished breastplate steps onto the quay with officers and a standard-bearer behind him; on the quayside and the rooftops, dark-haired Tuath townsfolk in plaid cloaks watch in silence, arms folded, a few children curious, one old woman turning her back; gulls, low morning sun. No text.
 
-4. The peoples of Valdren — rendered 2026-12-04; used as the chapter opener (cropped to 2:1; the gnomes' crossbows came out looking like muskets). Re-rendered 2026-12-04 as images/pg04_opener_caravan.png, not yet placed
+4. The peoples of Valdren — rendered 2026-12-04; used as the chapter opener (cropped to 2:1; the gnomes' crossbows came out looking like muskets). Re-rendered 2026-12-04 as images/pg04_opener_caravan.png, placed 2026-12-04
    File: images/pg04_opener_caravan.jpg
 
    Pen-and-ink with a light watercolor wash, old-school fantasy illustration, wide landscape: fair day in a small timber-and-stone river town as the gnomes' annual caravan rolls in; a long line of pony-drawn wagons piled with crates and barrels, small bearded gnomes in leather caps riding on top with loaded crossbows across their knees (medieval crossbows with a bow and string at the front, no guns, muskets or firearms anywhere), one gnome grinning and holding up a little brass clockwork bird; on the riverbank a fair-haired elf in green with leaf embroidery poles a long, narrow river boat to the quay; dark-haired Tuath farmers in plaid cloaks crowd to look; a tall Aurelian merchant in a fine tunic writes on a wax tablet; in the low doorway of an inn a plump halfling innkeeper in an apron holds out a tray of pies; bunting, a few children running alongside, warm afternoon light. No text.
@@ -60,61 +60,61 @@ openers came out paler and more hatched, so:
    Pen-and-ink with a light watercolor wash, old-school fantasy illustration, wide bird's-eye view of a crowded medieval port city at morning, seen from high above the sea looking inland: a broad river mouth on the right with a small round fort on a rock in the river; a sheltered bay in the middle crowded with masts, piers, warehouses and a shipyard with a half-built warship; on the bay's seaward point a tall stone lighthouse-watchtower with smoke from its fire; behind the harbor a dense maze of red-tiled and thatched roofs and narrow crooked lanes, an older inner ring wall around the oldest quarter, with one huge ancient oak inside its own small walled garden among the roofs; a tall dark church tower; a marble temple with columns; on a hill to the left a grey stone castle with a palace on top and walled gardens and brick streets on the slope below; a newer outer city wall with towers curving around the outskirts, and outside it a scruffier quarter along a road leading north into green forest; fishing boats heading out, gulls, morning haze, warm light. No text.
 
 
-8. Government, law and money — rendered 2026-12-04 (images/pg08_opener_opencourt.png), not yet placed; for the chapter opener (will be cropped to 2:1)
+8. Government, law and money — rendered 2026-12-04 (images/pg08_opener_opencourt.png), placed 2026-12-04; for the chapter opener (will be cropped to 2:1)
    File: images/pg08_opener_opencourt.jpg
 
    Pen-and-ink with a light watercolor wash, old-school fantasy illustration, wide landscape: open court in a long stone hall of a castle, light falling through tall windows; at the far end, on a plain wooden chair on a low dais, a red-haired duke in his fifties with a short grey-streaked beard and a simple gold circlet leans forward to listen, chin on his fist; beside him a dark-haired duchess in an elegant gown speaks quietly into his ear; at a table below, a harried clerk in a black robe writes in a huge ledger, scrolls piled around him; before the dais a dark-haired Tuath farmer in a plaid cloak holds a goat on a rope and points angrily at a well-dressed Aurelian landowner in a tunic and short cape; behind them a long queue of petitioners waits along the wall: an old Tuath woman with a walking stick, a young inventor clutching a strange brass contraption, a widow in black, a grizzled soldier with a bandaged arm, a child holding a puppy; guards with halberds at the doors; a hound dozing at the duke's feet. No text.
 
-9. The calendar, festivals and customs — rendered 2026-12-04 (images/pg09_opener_fordday.png), not yet placed; for the chapter opener (will be cropped to 2:1)
+9. The calendar, festivals and customs — rendered 2026-12-04 (images/pg09_opener_fordday.png), placed 2026-12-04; for the chapter opener (will be cropped to 2:1)
    File: images/pg09_opener_fordday.jpg
 
    Pen-and-ink with a light watercolor wash, old-school fantasy illustration, wide landscape: a summer harvest evening festival at a shallow river ford beside a Celtic village of thatched roundhouses; a band of laughing young villagers in homemade hyena-headed gnoll masks of straw, fur and painted cloth splash across the ford waving wooden spears and torches; on the near bank the rest of the village holds them back in a happy mock battle, an old man with a broom, women with ladles, children with sticks; a tall standing stone by the water hung with garlands of wheat and wildflowers, an upright spear planted beside it; sheaves of the first harvest stacked nearby; a white-robed druid with a gold torc laughs and raises a cup; on a cart at the side an Aurelian tax collector in a neat tunic, a ledger under his arm, watches with an uneasy smile while a village woman hands him a plate of food; bonfire smoke, golden sunset light, a few ravens on the rooftops. No text.
 
-10. Making a Valdrenese character — rendered 2026-12-04 (images/pg10_opener_unsung.png; pg10_opener_raggedcloak.png is the dropped custom), not yet placed; for the chapter opener (will be cropped to 2:1)
+10. Making a Valdrenese character — rendered 2026-12-04 (images/pg10_opener_unsung.png; pg10_opener_raggedcloak.png is the dropped custom), placed 2026-12-04; for the chapter opener (will be cropped to 2:1)
    File: images/pg10_opener_unsung.jpg
 
    Pen-and-ink with a light watercolor wash, old-school fantasy illustration, wide landscape: firelit interior of a Celtic farmhouse at night, a family supper laid on a long table with bread, a ham and candles; at the head of the table a white-haired grandfather stands with his eyes closed and one hand raised, chanting; a dark-haired youth of about sixteen stands very still and solemn in the middle of the room, dressed for travel in boots, a pack and a long green hooded cloak, a short sword at the hip, biting their lip; the father, an older tanned man with a soldier's bearing and short grey hair, holds out a small leather purse; the mother looks away into the fire; around the table aunts, uncles and children listen, a little girl crying, a grandmother in a shawl pointing a finger and muttering, a grinning older brother; a hound lies by the hearth; an iron horseshoe over the door, garlic hanging from the beams; the door stands open on a dark road under the stars. No text.
 
-11. Common knowledge and rumors — rendered 2026-12-04 (images/pg11_opener_quay.png), not yet placed; for the chapter opener (will be cropped to 2:1)
+11. Common knowledge and rumors — rendered 2026-12-04 (images/pg11_opener_quay.png), placed 2026-12-04; for the chapter opener (will be cropped to 2:1)
    File: images/pg11_opener_quay.jpg
 
    Pen-and-ink with a light watercolor wash, old-school fantasy illustration, wide landscape: early morning on a busy harbor quay of a medieval port, fish stalls under striped awnings, barrels, nets and a moored ship's bow behind; at the center a big, red-faced fishwife with her sleeves rolled up leans over her stall of silver fish, one hand cupped to her mouth, whispering to a cluster of eager listeners: a young adventurer with a ragged pack and a sword tied into its sheath with a cord, a halfling cook with a basket, an old dark-haired woman in a plaid shawl crossing herself against the evil eye, a sailor with an earring, and a well-dressed Aurelian clerk pretending not to listen while writing on a wax tablet; behind them a gnome tinkers with a small clockwork device on a crate, and a child runs off to pass the gossip on; gulls overhead, a few ravens on a rooftop, morning mist on the water. No text.
 
 
-BLACK-AND-WHITE SPOTS (proposed 2026-12-04; not yet rendered). One per text-heavy chapter, placed before the
+BLACK-AND-WHITE SPOTS (rendered and placed 2026-12-04; S4 sits before "The forests", where it fits the page, and S7 was turned fully black and white). One per text-heavy chapter, placed before the
 heading named. Each prompt is the SPOT LINE above, then the text given.
 
-S1. The Song of the Hound: The masters who left — not yet rendered
+S1. The Song of the Hound: The masters who left — rendered and placed 2026-12-04
    File: images/pg12_spot_sabuti.jpg
 
    A black ink illustration on a plain white background in the style of 1980s fantasy role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color, no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background. Landscape (3:2). A Bronze Age temple of rough-cut stone in green hill country. Its masters, the Sabuti, tall, lean figures with the heads of jackals, in long pleated linen kilts and broad collars, some carrying spears and some carrying covered shrines on poles, file out of the temple and away up a mountain path without looking back. Below the temple steps, dark-haired Celtic villagers in simple woollen tunics are still kneeling, and one by one are lifting their heads to watch them go. Far off on the horizon, smoke rises where a horde is coming. Bitter, quiet, abandoned mood.
 
-S2. The peoples of Valdren: The gnomes of Brasshollow — not yet rendered
+S2. The peoples of Valdren: The gnomes of Brasshollow — rendered and placed 2026-12-04
    File: images/pg13_spot_brasshollow.jpg
 
    A black ink illustration on a plain white background in the style of 1980s fantasy role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color, no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background. Square (1:1). A cluttered underground workshop lit by lanterns, its walls of dressed stone hung with tools, gears and half-built clockwork toys. A small, bright-eyed gnome craftsman with a long nose, a short beard and magnifying spectacles pushed up on his forehead fits the last gear into a big ornate brass lock, its keyhole worked as a small carved face. Beside him a stout dwarf in a leather apron works at an anvil. A crossbow hangs on a peg, and a clockwork bird perches on the workbench. Absorbed, inventive mood.
 
-S3. The gods of Valdren: Other gods, spirits and the dead — not yet rendered
+S3. The gods of Valdren: Other gods, spirits and the dead — rendered and placed 2026-12-04
    File: images/pg14_spot_good_neighbors.jpg
 
    A black ink illustration on a plain white background in the style of 1980s fantasy role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color, no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background. Portrait (4:5). Dusk at the door of a Celtic farmhouse with a thatched roof. A Tuath farm wife in a shawl bends to set a wooden bowl of milk and an oatcake on the doorstep; an iron horseshoe is nailed over the door and a string of garlic hangs beside it. At the bottom of the garden, half hidden in the long grass and the roots of a hawthorn, a few small, thin, long-fingered figures with bright eyes watch her, too still to be animals. A crescent moon rising. Uncanny, respectful, old-country mood. Inspired by Irish folklore of the good neighbors, no cute fairies, no wings.
 
-S4. The land: The ruins — not yet rendered
+S4. The land: The ruins — rendered and placed 2026-12-04
    File: images/pg15_spot_varkoszy.jpg
 
    A black ink illustration on a plain white background in the style of 1980s fantasy role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color, no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background. Landscape (3:2). A black, broken stone keep on a low rise at the edge of a dark old forest, its walls half fallen, ivy over the gate, crows on the battlements. In one high window that still has its shutters, a single small light burns. In the foreground a Celtic shepherd boy in a plaid cloak hurries his sheep away along the path, glancing back over his shoulder. Late evening, long shadows, a pale sky. Ominous, still mood.
 
-S5. Towns and baronies: Glasshaven — not yet rendered
+S5. Towns and baronies: Glasshaven — rendered and placed 2026-12-04
    File: images/pg16_spot_peace_tied.jpg
 
    A black ink illustration on a plain white background in the style of 1980s fantasy role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color, no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background. Landscape (3:2). The gate of a busy medieval port city in the morning. A city guardsman in a mail shirt and a tabard sits on a stool by the gateway with a basket of cords, knotting a cord tightly around the hilt and scabbard of a young adventurer's sword so it cannot be drawn, while the adventurer waits. Behind them a second guard ties a leather hood over a woodsman's axe-head and a third watches an archer unstring his bow. Carts, pilgrims and a goat pass through the gate. Busy, everyday mood.
 
-S6. Government, law and money: The Duke's Law — not yet rendered
+S6. Government, law and money: The Duke's Law — rendered and placed 2026-12-04
    File: images/pg17_spot_chain_gang.jpg
 
    A black ink illustration on a plain white background in the style of 1980s fantasy role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color, no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background. Landscape (3:2). A gang of convicts in leg-irons, roped in a line, dig and lay paving stones for a new road through hilly forest country. The finished road behind them winds away in long curves over the hills. A full-bearded Aurelian overseer on horseback in a short cape and a plumed helmet watches them, a whip coiled in his hand; a soldier with a spear stands by. Hard, weary, toiling mood. No cruelty shown.
 
-S7. The calendar, festivals and customs: Customs — not yet rendered
+S7. The calendar, festivals and customs: Customs — rendered and placed 2026-12-04
    File: images/pg18_spot_handfasting.jpg
 
    A black ink illustration on a plain white background in the style of 1980s fantasy role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color, no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background. Square (1:1). A wedding at a tall standing stone in a sunlit grove. An old druid in a white robe with a gold torc binds the wrists of the couple together with a braided cord: the bride a dark-haired Tuath woman in a bright patchwork of colors, a yellow dress, a red sash and every bracelet and brooch her family owns, the groom a young Aurelian man with cropped hair and a full beard, in a plain, neat tunic and short cloak in two quiet colors. Behind the bride her big Tuath family cheer and wave cups; behind the groom his Aurelian parents, in sober two-color clothes, stand together, the father holding a sealed marriage contract. Garlands on the stone. Joyful, warm mood. Inspired by Celtic handfasting, respectful, no caricature.

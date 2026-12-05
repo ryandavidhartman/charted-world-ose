@@ -14,7 +14,7 @@ SRC_DIR = '../images'
 DST_DIR = 'img'
 PAPER = (0xfb, 0xf6, 0xea)  # #fbf6ea
 # openers whose 2:1 crop must sit off-centre: pixels from the top (default centred)
-CROP_TOP = {'pg03_opener_landing.jpg': 60, 'pg05_opener_funeral.jpg': 40}
+CROP_TOP = {'pg03_opener_landing.jpg': 60, 'pg05_opener_funeral.jpg': 40, 'pg10_opener_unsung.jpg': 96, 'pg11_opener_quay.jpg': 110}
 
 
 # The colour openers are graded toward GAZ00's: its openers were painted in rich, saturated colour
