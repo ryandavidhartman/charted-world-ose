@@ -112,9 +112,11 @@ A toll-keeper on the river road, 982 AC. He charged me the toll.
 
 ### Callowmere
 
-If I could live anywhere but my own islands, I would live in Callowmere. It is a republic of merchants, run by a standing council of fifteen merchants who govern it the way they run their firms: carefully, profitably, and with an eye on the next quarter. Its chancellor, **Benedict Marrow**, whose great-grandparents wrote its charter, wants what Callowmere has always wanted: the roads open, the wars somewhere else, and everyone's debts payable in Callowmere. Every road in the middle of the world runs through it, and so does every caravan, and so, sooner or later, does everyone.
+If I could live anywhere but my own islands, I would live in Callowmere. It is a republic of merchants, run by a standing council of fifteen who govern it the way they run their firms: carefully, profitably, and with an eye on the next quarter. Its chancellor, **Benedict Marrow**, whose great-grandparents wrote its charter, wants what Callowmere has always wanted: the roads open, the wars somewhere else, and everyone's debts payable in Callowmere.
 
-It sells everything. I bought more of this book in Callowmere than anywhere else: from its booksellers, its sages, its archives, and once from a kobold in its gaol. It has a street where every faith in the world keeps a temple, cheek by jowl, and nobody burns anybody, which is more than I can say for most cities. It hires orcs to guard its caravans from other orcs, and pays them well, and they are loyal.
+This year he cannot have all three. The council is split over the Shattered Reach down the middle, seven and seven. Half would pay King Durgash his tolls and call it trade; half would hire every sword in the west and call it prudence. Marrow, who has never made a decision he could put off, holds the fifteenth vote. He has promised it to both halves, quietly, and when the vote comes, as it must, one half of his council will learn that its chancellor lied to it.
+
+It sells everything. I bought more of this book in Callowmere than anywhere else: from its booksellers, its sages, its archives, and once from a kobold in its gaol. It has a street where every faith in the world keeps a temple, cheek by jowl, and nobody burns anybody, which is more than I can say for most cities. It hires orcs to guard its caravans from other orcs, and pays them well, and they are loyal. So far.
 
 There is no place in the world where a stranger is more welcome, so long as the stranger pays.
 
@@ -125,6 +127,8 @@ There is no place in the world where a stranger is more welcome, so long as the 
 ### Sylvaine
 
 The elves of Sylvaine are the only people in the world who would not sell me a story. I tried for twenty years. They buy my salt and my wine, and they are courteous, and they will tell you anything you like about trees.
+
+I have one way in that I have never dared use. Our own ruling guild master, **Oren Ventrel**, is an elf of the old Ventrel clan, whose people reached the isles before there were any men on them. Once, at a guild dinner, I asked him the meaning of an elvish word I had bought in Callowmere: *Ilvarethi*. He set down his glass and told me, for the first and only time in our acquaintance, that I was dismissed. I have not asked again. A man does not send his best captain away from the table over a word that means nothing.
 
 Their kingdom is a forest, and each of their clans keeps a **Tree of Life** at its heart, which I have not seen and which they hold more sacred than anything in the world. Their king, **Iriel**, was an adventurer before he was a king, and is said to miss it. What he wants is his kin back: the year he was crowned, one faction of his clans went to Veyrecourt and its wizards, and few have come home. In 550 a mad wizard brought an army of beast-men out of another world to take the forest, and the elves' wizards sent it back; you can still see the scar, a wide stretch where the forest was stripped bare, and a town stands on it now.
 
@@ -236,7 +240,7 @@ A Vesthavn harbor-master, welcoming my first ship, 981 AC. He said it to every c
 
 ### Deepcairn
 
-The dwarves of Deepcairn count their years from a battle: Stonegate Pass, where they broke a great horde fourteen hundred and ninety-two years ago, and have kept their mountains ever since. Their king is **Thorvast XV**, and every king before him is carved in the hall where he sits, and there is room on the wall for a great many more. He wants what every dwarven king has wanted: the mountains kept, the halls full, and Veyrecourt sorry.
+The dwarves of Deepcairn count their years from a battle: Stonegate Pass, where they broke a great horde fourteen hundred and ninety-two years ago, and have kept their mountains ever since. Their king is **Thorvast XV**, and every king before him is carved in the hall where he sits, and there is room on the wall for a great many more. He wants what every dwarven king has wanted: the mountains kept, the halls full, and Veyrecourt sorry. Lately he wants one thing more. His watch-priests keep a tally on their walls of every tremor felt in the deep, and in the last twelve years those walls have filled faster than in a grandfather's whole life, most of the marks from under the Shattered Reach (see *How Long the Binding Holds*). The king has asked them what it means. They have told him that they are still counting. I am told he now asks twice a week, and that the answer has not changed, and that no one in the hall believes it.
 
 I have done business with dwarves all my life, and they are the best bargainers I know: hard, fair, and exact to the last copper. A dwarf's word is worth more than most kings' seals. They make the finest steel in the world and charge for it accordingly, and they have not forgiven Veyrecourt for the Years of Shame, and will not sell it so much as a nail. One of their halls keeps a lamp burning at the roots of the mountain for a guest no one wants; I sold it oil for years, and never asked who the guest was (see *The Watch No One Remembers*).
 
@@ -247,6 +251,8 @@ I have done business with dwarves all my life, and they are the best bargainers 
 ### The Fjordlands
 
 Three kingdoms share the cold coasts, and they could not be more different if they tried. **Vesthavn** trades: it is modern, orderly, and keeps an enchanted crown, the Hearthcrown, in its treasury, which it shows to visitors and never lets them touch; its king, **Sigurd Ragnvaldsson**, wants his harbors full and his neighbors quiet. **Austrheim** raids, as its grandfathers did, and is Aurelion's ally, which keeps it in silver and the empire's enemies awake; its king, **Ulfar Ironbrow**, wants both to go on. **Sundvik** feuds: its jarls made a league fifty years ago and have been fighting over who leads it ever since.
+
+In 961 a red dragon came down that coast and asked a fishing village north of Vesthavn a single question: *where are the Pale Lords?* The village could not tell it (*The Dragons' Grudge*). Since that year, the Hearthcrown, which was cold as a coin for as long as Vesthavn has owned it, has grown warm. The king's treasurer told me so one night when he had drunk too much, and came to my ship sober the next morning to beg me to forget it. I have not, as you see.
 
 They all worship the same gods, Odin and Thor and the rest, and their skalds all sing the same end of the world: the long winter, the fire-giant, the wolf that swallows the sun, the gods dying in their last battle. They sing it as a prophecy, the way we sing of the weather. The skald who sang it to me had the decency to look worried.
 
@@ -306,7 +312,7 @@ It has its ugly side. There is a brotherhood, the **Thunder Guard**, that holds 
 
 ### Caelanthe
 
-Caelanthe is an empire of sorcerers, and it has never let anyone forget it. Its **Empress Seraphine** is called the Wise, and seems to deserve it; she has kept the peace with Aurelion for forty years, which is longer than any of her forebears managed. She wants the peace to hold, and her son Lucenne, whom she made King of Frostholm in 992, to stop making it difficult. Its sorcerer-lords govern by rule and record, and a Caelanthine customs house is the slowest and most honest in the world. Its gods are the Lords of Law and the elemental lords, and the one thing it will not forgive is fire-sorcery, which it has crossed half the world to stamp out (see *The War on Heresy*).
+Caelanthe is an empire of sorcerers, and it has never let anyone forget it. Its **Empress Seraphine** is called the Wise, and seems to deserve it; she has kept the peace with Aurelion for forty years, which is longer than any of her forebears managed. She wants the peace to hold. Her trouble is her son. In 992 she made **Lucenne** King of Frostholm, at the new fortress city of Caela, to give him something to do, and he has done it: he keeps his own court, his own fleet and, they say in Caela, his own view of Aurelion, which is that forty years of peace is long enough. His mother's letters are read aloud in his hall. I was there for one. The hall laughed. Lucenne did not. Its sorcerer-lords govern by rule and record, and a Caelanthine customs house is the slowest and most honest in the world. Its gods are the Lords of Law and the elemental lords, and the one thing it will not forgive is fire-sorcery, which it has crossed half the world to stamp out (see *The War on Heresy*).
 
 I sell them nothing that burns. It saves a great deal of paperwork.
 
