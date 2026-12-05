@@ -1420,6 +1420,13 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    cross-gazetteer story is **cancelled**: improving the content itself
    matters more; (3) a fresh-eyes review of this Player's Guide; (4) the same
    for the three GAZ00 books; (5) then the DM's Book (step 5).
+   **Review round 2 (2026-12-05):** reader 8/10, editor 8.5/7.5, canon 8.
+   Mechanical fixes done (prices appendix contradictions, repeats, index +26);
+   the Song no longer names the hill clans (a referee secret); the gnoll king
+   is hyena-headed in canon too (timeline, Gods book, GAZ00 DM's Book). Done: players'
+   questions (*Your class in the March*, *Where the work is found*). Next,
+   one at a time: the flat sections (rivers, ministers, Pelleran, dress and
+   food, Lady Mairéad), Kestrel travel days, then the layout.
    Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.

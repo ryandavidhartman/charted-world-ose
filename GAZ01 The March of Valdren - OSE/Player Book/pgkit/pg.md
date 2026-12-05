@@ -49,7 +49,7 @@ they taught us to trust them, and they did not stay.
 
 ### The gods come home
 
-So the Tuath turned to the gods of their own forests and hills, the gods that, the druids say, the hill clans had never stopped honoring in the groves where the jackals never climbed. And the gods answered. **The Dagda** set his great cauldron over the fire and fed the People through the long war, so that no one who came to it went hungry. **Lugh** of every skill took a young warrior named **Cú Chulainn** and taught him war. **Goibhnie** the smith forged his arms, and taught the Tuath to forge again, so that the People would have spears. **Brigit** taught the warrior-queen **Scáthach** the healer's arts. And the **Morrigan** watched from the trees, as ravens do.
+So the Tuath turned to the gods of their own forests and hills. And the gods answered. **The Dagda** set his great cauldron over the fire and fed the People through the long war, so that no one who came to it went hungry. **Lugh** of every skill took a young warrior named **Cú Chulainn** and taught him war. **Goibhnie** the smith forged his arms, and taught the Tuath to forge again, so that the People would have spears. **Brigit** taught the warrior-queen **Scáthach** the healer's arts. And the **Morrigan** watched from the trees, as ravens do.
 
 The Tuath are touchy about this part. Ask a druid whether the People found new gods, and you will be told that they did no such thing: they came home. The groves were there the whole time.
 
@@ -69,7 +69,7 @@ But he would not fall. He walked to a standing stone at the water's edge and tie
 
 At dusk a raven came down out of the sky and settled on his shoulder.
 
-That is when they knew he was dead. By then they had spent themselves on the ford, and the People were safe across the river, and the gnolls turned back.
+That is when they knew he was dead. By then the gnolls had spent themselves on the ford, and the People were safe across the river, and the gnolls turned back.
 
 Here the singer stops, and the room is quiet. Then everyone drinks to the Hound.
 
@@ -114,7 +114,7 @@ Valdren has one history and two ways of telling it. The Tuath count back two tho
 
 **The Dark Age.** After the ford, the Tuath who were left simply survived, for a thousand years. The clans drifted apart until a hill-farmer from the north could barely understand a fisherman from the coast, and only the Song still held them together. Things moved into the forests in those centuries, and every village learned which hollow not to walk through after dark. Worse came centuries later, on the traders' ships: the lord in the old ruin who did not age, the neighbor's boy who went strange at the full moon. Grandmothers still tell those stories, and they still end with *and that is why we hang garlic*.
 
-**New neighbors.** About a thousand years ago the world began to come back, and new peoples came with it. The Brackwood villages tell how the first **Larrani** rode out of the trees and asked leave to settle, and were told they could have the forest if they could beat the village's best rider to the river. The elf won by half a field, and the two peoples have raced every Lughnasadh since. The gnomes dug **Brasshollow** into the northern hills and began sending their caravan down to the coast. Goblins, hobgoblins and orcs came too, and asked nobody's leave, and the Tuath fought them with elves and gnomes beside them.
+**New neighbors.** About a thousand years ago the world began to come back, and new peoples came with it. The Brackwood villages tell how the first **Larrani** rode out of the trees and asked leave to settle, and were told they could have the forest if they could beat the village's best rider to the river. The elf won by half a field, and the two peoples have raced at every harvest festival since. The gnomes dug **Brasshollow** into the northern hills and began sending their caravan down to the coast. Goblins, hobgoblins and orcs came too, and asked nobody's leave, and the Tuath fought them with elves and gnomes beside them.
 
 **Dún Mara.** **Dún Mara**, the fishing village on the bay, grew into the only harbor town on the coast worth the name. Its chiefs, **Clann Mara**, grew rich. Aurelian clerics came with the traders, and wrote the Song down for the first time, and got it wrong.
 
@@ -229,7 +229,7 @@ A ford-child of Kestrel, raised in both
 {: .attr }
 </div>
 
-Nobody in Valdren doubts that the gods are real. The argument is over whose gods, and where they live, and who gets the dead. The Tuath keep the Old Faith of their groves and standing stones. The Aurelians brought the gods of the empire, and with them the Mysteries of Hades, which has made itself the Old Faith's great rival. And in the hill villages a few young firebrands pray to the Hound in Duke Aurek's name, which troubles the druids more than they admit.
+Nobody in Valdren doubts that the gods are real. The argument is over whose gods, and where they live, and who gets the dead. The Tuath keep the Old Faith of their groves and standing stones. The Aurelians brought the gods of the empire, and with them the Mysteries of Hades, which has made itself the Old Faith's great rival. And in the hill villages a few young firebrands pray to the Hound in Duke Aurek's name, which troubles the druids more than a little.
 
 Most people simply pray to whichever god suits the moment, and there is no shame in it. A Tuath fisherman thanks Manannan for the catch and an Aurelian merchant lights a lamp to Hermes before a sale, and nobody has ever turned down a blessing at a wedding on the grounds that it came from the wrong side of the river.
 
@@ -289,7 +289,7 @@ Most Tuath think the Cult a joke: an Aurelian with red hair and a tax office, th
 
 **The good neighbors.** The Tuath share their land with spirits: the spirit of every hearth, the women in the rivers, and the old ones in the hills, whom the Tuath call **the good neighbors** in case they're listening. All Tuath also know, the way they know the sea is wet, that vampires and werewolves are real, and keep a charm against them. In Valdren, the dead are everyone's business.
 
-**For priests.** A Valdrenese priest can be a druid of the Old Faith, if your DM uses them; a cleric of the Old Faith's **Diancecht**, **Arawn** or **the Hound**, the only powers of the Old Faith who take clerics; a cleric of the Twelve; or a cleric of the Mysteries of Hades, sworn to hunt the undead. A priest of the Cult of the Hound is a cleric of the Hound who prays in the Duke's name. The rules for each are in the Charted World *Player's Guide*. An Aurelian cleric may share a druid's road and fight at his side, but not his prayers.
+**For priests.** A Valdrenese priest can be a druid of the Old Faith, if your DM uses them; a cleric of the Old Faith's **Diancecht**, **Arawn** or **the Hound**, the only powers of the Old Faith who take clerics; a cleric of the Twelve; or a cleric of the Mysteries of Hades, sworn to hunt the undead. A priest of the Cult of the Hound prays to the Hound in the Duke's name; ask your DM how that works. The rules for each are in the Charted World *Player's Guide*. An Aurelian cleric may share a druid's road and fight at his side, but not his prayers.
 
 ## The land
 
@@ -395,7 +395,7 @@ A stranger sees Glasshaven as a maze of quarters; the plan after this chapter sh
 
 **The Exchange.** The city's heart never sleeps. Here are the inns and the sages, the scribes and alchemists, and the mercenaries who stand by the Exchange well with their swords peace-tied and their prices chalked on their shields. The Broad Market beside it belongs, as far as anyone can tell, to **Donnchadh, Prince of Beggars**, who holds court on its steps and never forgets a face. The merchants pay him to keep his people off their doorsteps. Everyone says the City Guard pays him too, more quietly, to tell them who came to town.
 
-**The Dún.** In the middle of the Aurelian city, the old Tuath town survives: lanes that still bend around houses pulled down a century ago, and at their heart the **Mara Oak** in its walled grove, where the druids keep the Old Faith's rites in sight of the Duke's castle. On festival nights the whole Dún turns out with torches, and the Aurelians who live nearby close their shutters. Down **Omen Lane** the fortune-tellers, charm-sellers and hedge-wizards hang out their signs, and ladies of the Brow come there veiled, after dark, to have their palms read.
+**The Dún.** In the middle of the Aurelian city, the old Tuath town survives: lanes that still bend around houses pulled down a century ago, and at their heart the **Mara Oak** in its walled grove, where the druids keep the Old Faith's rites in sight of the Duke's castle. On festival nights the whole Dún turns out with torches, and the Aurelians who live nearby close their shutters. Down **Omen Lane** the fortune-tellers, charm-sellers and hedge-wizards hang out their signs, and ladies of the Brow, the rich quarter under the castle, come there veiled, after dark, to have their palms read.
 
 **The Warren.** Along the Dún's eastern edge lies the oldest, poorest and most crooked quarter in the city, where the City Guard goes in fours or not at all. Everyone knows that the **Low Court**, the thieves of Glasshaven, meets somewhere beneath it, and that a word dropped in the right tavern will reach the **King Below**. Half the city has a guess at the right one, and people who try too many guesses are found in the harbor.
 
@@ -411,7 +411,7 @@ A stranger sees Glasshaven as a maze of quarters; the plan after this chapter sh
 
 Kestrel, the March's second town, stands where the Ashbrook meets the Glasswater and the North Road forks, and it lives by that fork: everything going north, south or upriver passes through, and pays. Inside its round stone walls are markets and warehouses with merchants living above them; **the Tangle**, where the poor are packed close; and **Castle Kestrel**, whose sixty-foot curtain wall holds five hundred soldiers and a mansion the old baron built to entertain the March.
 
-His son, **Baron Rowan Kestrel**, second of the name, is young, hard-working and plainer in his tastes; he says he is growing into the castle. He keeps his father's one law that surprises every visitor: **no wizard's magic within the walls**, none at all. Clerics may pray as they like. Kestrel argues over why: some say a wizard's fire killed the old baron's wife, some that a wizard once held the town to ransom, and the Collegium says the barons are simply afraid of what they don't understand.
+His son, **Baron Rowan Kestrel**, second of the name, is young, hard-working and plainer in his tastes; he says he is growing into the castle. He keeps his father's one law that surprises every visitor: **no wizard's magic within the walls**, none at all. Clerics may pray as they like. Kestrel argues over why: some say a wizard's fire killed the old baron's wife, some that a wizard once held the town to ransom, and the Collegium, Glasshaven's guild of wizards, says the barons are simply afraid of what they don't understand.
 
 So the magic-users wait outside, in the **Wagon Garth**, the palisaded ground where the caravans camp. On a busy night there are more wizards in the Garth than in the Collegium, all of them waiting for morning and some of them for work, and a caravan master who needs a spell for the road knows where to look. Below the bridge lie **the Weirs**, a huddle of Tuath fishermen's huts that were here before the town and intend to be here after it. The Weirs pay the baron's tolls with bad grace, and know every boat on the river, honest or otherwise.
 
@@ -431,7 +431,7 @@ The one crowded corner of Tairsey is **Gull Isle**, in the river below the lake,
 
 **Larrandel**, in the Brackwood, is the Larrani's town and the March's busiest inland market. On market days the meadow below the town fills with wagons, and humans trade iron, grain and wool there for elvish bows, cloaks and medicines, and stay at the **White Heron**, kept for human guests by a halfling, **Tobin Platterby**, whose pies are worth the journey. Within the town the Larrani keep their own customs; with humans, they keep the Duke's Law, and Saelith keeps the books.
 
-**Brasshollow**, in the Fennick Hills, is the gnomes' town, seven thousand gnomes and a thousand Deepdelve dwarves, most of it underground. Inside, the gnomes live by their own laws, try their own criminals and pay the Duke nothing except on what they sell to humans. Humans may trade in the upper halls. Few have seen the lower ones, and the gnomes like it that way. Their king, **Dorvin Knobbelthorn**, does not much like humans, and never rides with the Caravan.
+**Brasshollow**, in the Fennick Hills, is the gnomes' town, seven thousand gnomes and a thousand Deepdelve dwarves, most of it underground. Inside, the gnomes live by their own laws, try their own criminals and pay the Duke nothing except on what they sell to humans. Humans may trade in the upper halls. Few have seen the lower ones, and the gnomes like it that way. King Dorvin does not much like humans, and never rides with the Caravan.
 
 ### The keeps
 
@@ -439,11 +439,11 @@ The Duke's soldiers hold the frontiers from five stone keeps, and in the army a 
 
 ### Brannock
 
-**Brannock**, on the West Road, is a farming town of five thousand on the best soil in the March, with the worst luck. Half its people came over the border with nothing, at night, through the Brackwood, and the other half remember when they did. Every family has a name it does not say aloud, for someone still on the other side.
+**Brannock**, on the West Road, is a farming town of five thousand on the best soil in the March, with the worst luck. Half its people came over the border with nothing, at night, and the other half remember when they did. Every family has a name it does not say aloud, for someone still on the other side.
 
 The town is held together by **Mistress Saoirse**, who grew up watching raiders come out of the trees and decided, at sixteen, that she had watched enough. She talked the town into posting sentries in the forest, taught its farmers to fight, and was on the palisade the night the raiders came, and the next time, and the time after that. Nobody ever made her mistress of anything; one day the town simply started doing what she said. She has no title from the Duke, no money and no soldiers but the town's own, and when the bell on the grain hall rings at night, everyone in Brannock knows where to stand.
 
-Brannock has three neighbors. To the west is the barony. Just to the east, on the edge of the Brackwood, stands **Varkoszy Keep**, and Brannock's children are told never to look at its windows after dark. And to the southeast is **Brackwood Keep**, whose soldiers are meant to protect the town and mostly watch the border instead; Saoirse has opinions about that, and has written them to the Duke. Adventurers find work in Brannock quickly, and find the town grateful in the way only people with nothing can be: a free bed, the best of a thin table, and a long memory.
+Brannock has three neighbors. To the southwest is the barony. Just to the east, on the edge of the Brackwood, stands **Varkoszy Keep**, and Brannock's children are told never to look at its windows after dark. And to the southeast is **Brackwood Keep**, whose soldiers are meant to protect the town and mostly watch the border instead; Saoirse has opinions about that, and has written them to the Duke. Adventurers find work in Brannock quickly, and find the town grateful in the way only people with nothing can be: a free bed, the best of a thin table, and a long memory.
 
 ### The Iron Crow Barony
 
@@ -472,9 +472,9 @@ Valdren is the Duke's. Under the treaty of 970, Aurek Valdren traded his family'
 
 **Duke Aurek Valdren** and **Duchess Theodora** rule together, and their powers are simple: everything. They grant land and titles, and can take both away. They make the law, judge any case they please, set the taxes, call any subject to arms and deal with foreign powers in the March's name. What stops them doing all of it, all the time, is that thirty years is not long enough to make a people forget a revolt, and the Duke knows it. He listens. He has a council of ministers, a habit of asking the Duchess before he does anything rash, and a quarterly accounting from the **Ministry of Finance** that he reads himself, every line.
 
-Glasshaven and the Duke's Chase are his own fief, run for him by the **Lord Reeve**, Lord Lucan Tormaris. The army answers to the Duke's cousin, **Lord Alexios Korvane**, and the March's little navy to **Admiral Kyros Thessalon**, who sails with it himself. The Duke's wizard is **Telamon** of the Collegium, and what he advises, he advises in private.
+Glasshaven and the Duke's Chase, his hunting park, are his own fief, run for him by the **Lord Reeve**, Lord Lucan Tormaris. The army answers to the Duke's cousin, **Lord Alexios Korvane**, and the March's little navy to **Admiral Kyros Thessalon**, who sails with it himself. The Duke's wizard is **Telamon** of the Collegium, and what he advises, he advises in private.
 
-Elsewhere, a baron or landed lord holds a fief for the Duke: he keeps order on it, judges its lesser cases, gathers its taxes and raises its soldiers when the Duke calls, and he may add laws of his own, as Kestrel and Tairsey have. A village with no lord has a **reeve**, a freeman chosen by the Duke's officers, who is usually also the innkeeper, the miller or whoever owns the biggest house. Nearly all the lords are Aurelian. The few Tuath lords, Lady Mairéad of Clann Mara, Lord Lorcan of Dromore, Lord Fiachra of Rathmore and Lord Ciarán of Dubhros, are watched, by their own people as closely as by the court, to see whose side they are on. The great Tuath clans of Glasshaven have money instead of titles. They would rather have both.
+Elsewhere, a baron or landed lord holds a fief for the Duke: he keeps order on it, judges its lesser cases, gathers its taxes and raises its soldiers when the Duke calls, and he may add laws of his own, as Kestrel and Tairsey have. A village with no lord has a **reeve**, a freeman chosen by the Duke's officers, who is usually also the innkeeper, the miller or whoever owns the biggest house. Nearly all the lords are Aurelian. The few Tuath lords (Lady Mairéad of Clann Mara, Lord Lorcan of Dromore, Lord Fiachra of Rathmore and Lord Ciarán of Dubhros) are watched, by their own people as closely as by the court, to see whose side they are on. The great Tuath clans of Glasshaven have money instead of titles. They would rather have both.
 
 **Rising in the world.** Nearly everyone in the March is a **freeman**: free to own land, travel where he likes, and be tried before he is punished. Above the freemen stand the lords and knights, and the Duke makes more of them every year. The quickest road up is the one adventurers take. A **knight** need not peace-tie his sword in any town, and may claim a night's shelter for himself and six companions from anyone at all, the Duke included. In return, every frightened farmer for twenty miles will bring him every wolf, ghost and bandit, and he is expected to deal with them. Adventurers who serve the March well are knighted more often than anyone else, which the old Aurelian families find hard to bear. ([Appendix: Ranks, crimes and taxes](#appendix-ranks-crimes-and-taxes) lists every rank and how to address it.)
 
@@ -486,13 +486,13 @@ Sooner or later, most adventurers meet the Duke's Law. This is how it goes.
 
 **The arrest.** Someone reports you, to the reeve in a village or the nearest guardhouse in a town. The guards question witnesses and look for a bloody dagger, and they are not, as a rule, subtle about it. If they take you, a judge hears the evidence within a week or so and either drops the charge or sets a trial. Until then you wait in the cells, or go free on a bond if you have friends with money. If you are still waiting after six months, they must let you go.
 
-**The trial.** A **prosecutor** speaks for the law. You speak for yourself, or hire an **advocate**, and if you are Tuath, an advocate who speaks good Aurelian is worth every hound. In a village the judge picks the prosecutor from the villagers, someone level-headed with no stake in the case, and the post goes to visiting adventurers more often than it should. The judge may change the charge as the evidence comes in, heavier or lighter. If he acquits you, he may fine your accuser for a false charge and give you the money. A knight or a lord is tried by a jury of nobles instead, and a baron by the Duke himself.
+**The trial.** A **prosecutor** speaks for the law. You speak for yourself, or hire an **advocate**, and if you are Tuath, an advocate who speaks good Aurelian is worth every hound. In a village the judge picks the prosecutor from the villagers, someone level-headed with no stake in the case, and the post goes to visiting adventurers more often than it should. The judge may change the charge as the evidence comes in, heavier or lighter. If he acquits you, he may fine your accuser for a false charge and give you the money. A lord is tried by a jury of nobles instead, a knight before a judge who is a knight, and a baron before the Duke himself.
 
-**The sentence.** The law sorts every crime into seven **classes**. A fistfight, a threat or an untied sword in Glasshaven is Class 1: a few gold pieces, or a night in the cells. Using that sword on someone is Class 4: a year, or a fortune. Planned murder and treason are Class 7, and the only sentence is death. Cheating anyone, the Duke's tax men included, counts as theft. A **convict** loses his rank and works out his sentence on a chain gang; most of the Duke's roads were built by people who didn't pay their taxes. Judges grow less patient with every conviction, and by the third or fourth they give the harshest sentence the law allows. A crime is no crime only if it was the only way to save an innocent life, or the March: killing a murderer on his way to his victim is justified, and killing him afterward, in a temper, is murder.
+**The sentence.** The law sorts every crime into seven **classes**. A fistfight, a threat or an untied sword in Glasshaven is Class 1: a few gold pieces, or a night in the cells. Using that sword on someone is Class 4: a year, or a fortune. Planned murder and treason are Class 7, and the only sentence is death. Cheating anyone, the Duke's tax men included, counts as theft. A **convict** loses his rank and works out his sentence on a chain gang; most of the Duke's roads were built by people who didn't pay their taxes. Judges grow less patient with every conviction, and by the third or fourth they give the harshest sentence the law allows. An act is excused only if it was the only way to save an innocent life, or the March: killing a murderer on his way to his victim is justified, and killing him afterward, in a temper, is murder.
 
 **Special service.** For a lesser crime, a judge may offer you a choice: the punishment, or a **special service** to the March, such as a term in the army, or a dangerous job no honest person will take. With the Duke's written leave, he may offer it for any crime at all. A good many adventuring careers in Valdren began this way, and more than one ended there.
 
-**Open court.** Every subject but a convict has the right to put a case to the Duke in person. The way there is long. First a secretary of the **Minister of State** explains the proper channels; then, if you won't take them, a minister explains them again, a few days later; and only then do you get a place at **open court**, in the Petition Hall, on a Nightsday about three weeks off. The hall is always full, and so is the queue outside it. He hears them all, and every so often he does something about it. He can also sentence anyone, for any reason or none, to anything short of death. He rarely does; but a subject who annoys him may find himself in a cold keep in the mountains for a few years.
+**Open court.** Every subject but a convict has the right to put a case to the Duke in person. The way there is long. First a secretary of the **Minister of State** explains the proper channels; then, if you won't take them, a minister explains them again, a few days later; and only then do you get a place at **open court**, in the Petition Hall, on a Nightsday about three weeks off. The hall is always full, and so is the queue outside it. The Duke hears them all, and every so often he does something about one. He can also sentence anyone, for any reason or none, to anything short of death. He rarely does; but a subject who annoys him may find himself in a cold keep in the mountains for a few years.
 
 **The old law.** Most Tuath quarrels never reach a judge at all. A village settles its own: before the elders or the druid, by the old law of the groves, which sets every injury a price, a blood-price for a killing and lesser prices for a broken arm or a stolen cow, payable in cattle, silver or service. The Duke's courts don't recognize the old law. They don't interfere with it, either, unless someone complains, and in a Tuath village nobody complains.
 
@@ -500,7 +500,7 @@ Sooner or later, most adventurers meet the Duke's Law. This is how it goes.
 
 **Coins.** The ducal mint at Glasshaven strikes three coins, to the Charted World's standard weights. The gold **hound** shows the Hound of the Song in his war-helmet, a gift from an Aurelian Duke to the Tuath that the Tuath have never quite decided how to take. The silver **tower** shows Castle Valdren, and the copper **cub** a forest wolf, from which it takes its name. Ten cubs make a tower; ten towers make a hound. Aurelion's coins pass everywhere at face value; Callowmere's pass too, at a slight discount and a long argument. What they buy is in [Appendix: Prices in the March](#appendix-prices-in-the-march).
 
-**Taxes.** Four times a year, on the mornings of the four great Tuath festivals, the Duke's tax men come to every household and take their share: a quarter of what a townsman or an adventurer earned, in coin, and of what a free farmer grew; and half, for a farmer on a lord's land. Every sale and every cargo pays its part as well; [Appendix: Ranks, crimes and taxes](#appendix-ranks-crimes-and-taxes) has the full schedule. The money goes on the Emperor's levy, the army, the roads and the walls, and the Ministry of Finance can show you the ledgers. Everyone in Valdren has an opinion about the ledgers.
+**Taxes.** Four times a year, on the mornings of the four great Tuath festivals, the Duke's tax men come to every household and take their share: a quarter of what a townsman or an adventurer has earned, in coin, and a quarter of what a free farmer has grown. A farmer on a lord's land pays half, and the lord keeps the extra for his soldiers. Every sale and every cargo pays its part as well; [Appendix: Ranks, crimes and taxes](#appendix-ranks-crimes-and-taxes) has the full schedule. The money goes on the Emperor's levy, the army, the roads and the walls, and the Ministry of Finance can show you the ledgers. Everyone in Valdren has an opinion about the ledgers.
 
 **Taxes and treasure.** The Duke's tax men hold that a dragon's hoard is income like any other. Adventurers who report it pay their quarter. Adventurers who don't must carry it about in secret, spend it carefully and hope nobody notices them living far beyond their means. Somebody always notices. The Ministry of Finance has investigators, patient ones, and tax-dodging is theft.
 
@@ -582,7 +582,7 @@ These add to the homelands of the Charted World *Player's Guide*. For background
 
 **Valdren: the Larrani.** Your clan has ridden the March's middle forests for a thousand years, and you have horses, boats and opinions to match. Humans you treat as delightful, brief, slightly alarming friends. Use the homeland *Sylvaine: the elves* in the Charted World *Player's Guide*, but your clan is the Larrani, and your town is Larrandel. For your family's story, roll 1d4: on 1–2, use that roll on the Sylvaine row; on 3, Clann Mara's revolt (970 AC); on 4, the Iron Crow's war on the Five Hollows (989 AC). The Ithiel of the Gloamwood are rarely seen outside it; ask your DM before playing one.
 
-**Valdren: the gnomes of Brasshollow.** You grew up underground in the Fennick Hills among forges, clocks and locks that sing, and you have ridden the Caravan since you could hold a crossbow. Gnomes are Advanced characters, from the *Advanced Fantasy* rules: ask your DM. You think humans are well-meaning and badly made. 
+**Valdren: the gnomes of Brasshollow.** You grew up underground in the Fennick Hills among forges, clocks and locks that sing, and you have ridden the Caravan since you could hold a crossbow. Gnomes are Advanced characters, from the *Advanced Fantasy* rules: ask your DM. You think humans are well-meaning and badly made.
 
 - **Common classes:** gnome (with your DM's leave), or fighter, thief or cleric of Garl Glittergold if your DM lets gnomes take human classes.
 - **Others assume** that you're joking, even when you aren't.
@@ -591,13 +591,13 @@ These add to the homelands of the Charted World *Player's Guide*. For background
 - **Native tongue and faith:** Gnomish; Garl Glittergold. Your favorite oath is "Garl's grin!"
 - **Your family's story:** roll 1d4: 1, the gnomes settle the northern hills as the ice retreats (c. 2500 BC); 2, the clans come down to dig Brasshollow (c. 0 AC); 3, Clann Mara's revolt (970 AC); 4, the Iron Crow's war on the Five Hollows (989 AC).
 
-**Valdren: halflings.** Your family came over from the Five Hollows, a generation or three ago, for the trade, and stayed for the land. Use the halfling homeland of the Charted World *Player's Guide*; you probably grew up in Glasshaven, Kestrel or Larrandel, in or above a kitchen. For your family's story, use the Five Hollows row.
+**Valdren: halflings.** Your family came over from the Five Hollows, a generation or three ago, for the trade, and stayed for the land. Use the halfling homeland of the Charted World *Player's Guide*; you probably grew up in Glasshaven, Kestrel or Brannock, in or above a kitchen. For your family's story, use the Five Hollows row.
 
 ### Going out unsung
 
 Every Tuath family can sing itself: a long chant of names, parent to child, seven generations back or more, each with a line for what they did. *Fergus, who held the ford against the cattle-raiders. Bríd his daughter, who married the miller and outlived him. Colm her son, who went over the hill and was not sung back.* It is sung at weddings, wakes and the festivals, and every child learns it before they can count.
 
-When a Tuath child comes of age, at sixteen or so, the family holds a supper, and the oldest of them sings the family, and stops before the youth's name, and sings on to the next. The youth stands silent through it. Then the family dresses them for the road, boots, pack, cloak, a weapon if there is one, and a purse with what can be spared, and they go out **unsung**. From that night they are a friend of the family, not a member of it, and must make their own way until the family judges them worthy and sings them back in, with a verse of their own about what they did. Some are sung back in a year. Some never are, and never forgive it. Some don't wait to be asked, and come home with a cart of gold and a verse already written.
+When a Tuath child comes of age, at sixteen or so, the family holds a supper, and the oldest of them sings the family, and stops before the youth's name, and sings on to the next. The youth stands silent through it. Then the family dresses them for the road (boots, pack, cloak, a weapon if there is one, and a purse with what can be spared), and they go out **unsung**. From that night they are a friend of the family, not a member of it, and must make their own way until the family judges them worthy and sings them back in, with a verse of their own about what they did. Some are sung back in a year. Some never are, and never forgive it. Some don't wait to be asked, and come home with a cart of gold and a verse already written.
 
 The custom began in Dún Mara long before the Aurelians came, and the Aurelians liked it so much they took it up themselves, as a way of finding out which of their children were worth the inheritance; having no family songs, they strike the youth's name from the family book in red ink, which the Tuath think is cheating. A noble's child who has gone out unsung holds no title until the family takes them back. Every adventurer in the March is assumed to be unsung, whatever their age, and "Still unsung?" is how half the innkeepers in Valdren say good evening; the unsung get the cheap bed by the fire. The elves, gnomes and halflings think the whole thing is barbaric, and say so, while feeding every unsung youth who comes to their door.
 
@@ -669,6 +669,18 @@ Use this table with the background steps of the Charted World *Player's Guide*, 
 
 </div>
 
+### Your class in the March
+
+**What you speak.** Everyone who goes to market or to law speaks Aurelian, the common tongue, or learns to fast. A Tuath grows up speaking Tuathian as well, and a ford-child grows up with both. The Larrani speak Elvish among themselves, the gnomes of Brasshollow Gnomish, and the halflings their own tongue in their own kitchens. If your Intelligence gives you more languages, the March's useful ones are Tuathian (for any Aurelian who means to be trusted in a village), Elvish (for the Larrani trade), Gnomish (for the Caravan) and Goblin (for the Gloamwood, where it is the only tongue spoken).
+
+**Fighters.** Most learned in a clan's hall or one of the Duke's keeps, and a soldier's posting follows him: a veteran of Rathmore is bought drinks, and a veteran of Greywatch is asked what he did. The March knights the useful, and a sword is still the quickest way to be useful; see *Rising in the world*, under [Who rules](#who-rules).
+
+**Magic-users.** The **Collegium**, in a stone tower in Glasshaven's Strand, is the March's guild of wizards, under the Duke's own wizard, **Telamon**. No law makes you join. Members can train, copy spells from each other's books and call on the guild when a judge asks what a spell was for; outsiders learn from a hedge-master on Omen Lane or in the Wagon Garth, and pay the Garth's prices. Mind the law: Kestrel bans wizard's magic inside its walls, and Tairsey within its limits, and anywhere in the March a spell cast on someone who doesn't want it is assault (Class 4).
+
+**Thieves.** In a Tuath village a thief is punished by the neighbors and then forgiven, once. Under the Duke's Law, theft is a crime by the gold piece, Class 1 for a purse and Class 5 for a fortune. In Glasshaven, the **Low Court** expects every thief who works its streets to pay the **King Below** a share; a stranger who starts work without leave gets one warning, and the warning is polite. Leave is asked for in the Warren, through the kind of innkeeper who knows the right tavern.
+
+**Priests.** See *For priests*, in [The gods of Valdren](#the-gods-of-valdren): druid, cleric of the Old Faith, of the Twelve or of the Mysteries, and what each asks of you.
+
 ### Valdrenese names
 
 The patterns are in the Charted World *Player's Guide*; here are more names to choose from.
@@ -710,14 +722,16 @@ Every adventurer in the March is unsung, and the unsung need work. Plenty of peo
 | --- | --- | --- |
 | **The Duke's officers** | Bounties on goblin raiders and bandits, pay for cleared roads, and the Duke's notice; the March knights its useful adventurers | A quarter of it to the tax men, and the attention of everyone who hates the Duke |
 | **A judge** | Special service instead of a sentence | A job no honest person will take, and no say in which |
-| **The Mysteries of Hades** | Good pay to lay ghosts and hunt the undead, beside the Grey Lantern | They ask what you have done lately, and set a penance if they don't like the answer; the groves will count you an enemy |
+| **The Mysteries of Hades** | Good pay to lay ghosts and hunt the undead, beside the Grey Lantern | A penance, if they don't like your answers; the groves will count you an enemy |
 | **The druids and the villages** | Hospitality in every Tuath village, healing, and a village's gratitude, for a wolf, a haunting or a wrong put right | The druids' bargains are always kept, both ways; the Mysteries will want to know whose side you are on |
-| **The Brasshollow Caravan** | A guard's season on the road from Tairsey, and gnome friends for life | The hills are not safe, and the gnomes remember who stood and who ran |
+| **The Brasshollow Caravan** | A guard's season on the road from Tairsey, and gnome friends for life | The hills are not safe, and a bad season on the road is a long one |
 | **Brannock and Mistress Saoirse** | The thanks of a town that has nothing else, and the best cause in the March | The Iron Crow's attention; and the Duke, for his own reasons, will not back you |
 | **The Cult of the Hound** | Fierce friends in the hill villages, and, some say, the Duke's quiet favor | The druids call the Cult blasphemy, and the Tuath who laugh at it will laugh at you |
 | **The great clans of Glasshaven** | Ruairc money or Tighearnach influence, for a favor done in the city | The other clan's enmity, which has outlasted everyone who ever earned it |
 | **The Low Court** | Work in Glasshaven that the Guard won't hear about | A share of everything to the King Below, and the King remembers |
 | **Pelleran's captains** | A guard's berth by the voyage, no questions about your past | You go where the profit is, and the islands past Corallis are not friendly |
+
+**Where the work is found.** The Duke's bounties are cried in the Broad Market and paid at the Petition Hall, or at any keep for heads brought in from the border. The Mysteries hire at the Lantern Hall, beside the House of Keys. The Caravan hires its guards at Tairsey in Thawmoon. Pelleran's captains drink on the Long Quay. And in a village, the work finds you at the inn, usually before you have taken off your boots.
 
 ### Advice from home
 
@@ -738,7 +752,7 @@ Roll 1d20 for what your character has heard lately, or let your DM roll for what
 | d20 | Rumor |
 | --- | --- |
 | 1 | The Duke is the Hound come again; the Cult of the Hound has seen the light over his head. |
-| 2 | The Duke lets the Iron Crow keep his barony because the baron knows something about the Duke that the Duke would rather nobody did. |
+| 2 | Mistress Saoirse has written to the Emperor about the Iron Crow, over the Duke's head. |
 | 3 | The Emperor means to take the March back once the Millennium's over. The Duke's new warships aren't for pirates. |
 | 4 | Nobody in Dubhros has seen Lord Ciarán by daylight in twenty years. The villagers say he has a skin complaint. |
 | 5 | The Hound's lost city, Dún Laoch, lies under one of the March's towns. Every town says it's theirs, and every town has a cellar to prove it. |
@@ -821,7 +835,7 @@ Cheating someone counts as theft, and so does cheating the Duke of his taxes. Tr
 
 ## Appendix: Prices in the March
 
-Everything on the equipment lists in *Old-School Essentials* can be had in Glasshaven at the listed price, and in the other towns most of the time; in a village, ask, and expect to pay more. This appendix prices what those lists leave out: the March's food and beds, its roads and rivers, its hired help, its faiths' services and its own goods. Prices are in gold pieces, to match the rules. In the March, a gold piece is a **hound**, a silver piece a **tower** and a copper piece a **cub**.
+Everything on the equipment lists in *Old-School Essentials* can be had in Glasshaven at the listed price, and in the other towns most of the time; in a village, ask, and expect to pay more. This appendix prices what those lists leave out: the March's food and beds, its roads and rivers, its hired help, its faiths' services and its own goods. Prices are in the rules' gold, silver and copper pieces. In the March, a gold piece is a **hound**, a silver piece a **tower** and a copper piece a **cub**.
 
 ### Bed and board
 
@@ -830,12 +844,12 @@ Everything on the equipment lists in *Old-School Essentials* can be had in Glass
 | A Tuath farmhouse, a night | Nothing | Hospitality is owed, and refused at the host's peril. A gift is remembered; payment is an insult |
 | Common room, a night | 5 sp | A bench by the fire and whatever the dog has left |
 | Private room, a night | 2 gp | In Glasshaven 4 gp, and 10 gp in the Brow, where the sheets are clean and the walls are thick |
-| The White Heron, Larrandel, a night | 3 gp | The only human inn in an elf village; the halfling who keeps it serves elvish wine at no extra charge |
+| The White Heron, Larrandel, a night | 3 gp | The only human inn in an elf town; the halfling who keeps it serves elvish wine at no extra charge |
 | A plain meal | 2 sp | Oatcakes, mutton broth, black bread |
 | A good meal | 1 gp | In Glasshaven, cooked by a halfling |
-| An Aurelian dinner, reclining | 5 gp | Wine, olives and three garlic sauces, in a house in Redbrick |
+| An Aurelian dinner, reclining | 5 gp | Wine, olives and three garlic sauces, in a house on the Brow |
 | Ale, a jug / mead, a cup | 2 cp / 1 sp | The first drink of the night: spill a little for the house |
-| Aurelian wine, a bottle | 2 gp | Imported; Callowmerian wine is half the price and twice the argument |
+| Aurelian wine, a bottle | 2 gp | Imported; Callowmerian wine costs half as much |
 | The Nightshade, an evening | 10 gp and up | The dancing is free. Everything else is not |
 
 ### On the road and the water
@@ -848,30 +862,30 @@ Everything on the equipment lists in *Old-School Essentials* can be had in Glass
 | A seat on a Brasshollow Caravan wagon, Tairsey to Glasshaven | 5 gp | Or nothing, if you'll guard it |
 | Coastal passage on a Pelleran ship, per day | 1 gp | Food included; the captain decides where you get off |
 | Passage to Aurelion's ports | 20 gp | A week or more east along the coast, and longer if the wind is wrong |
-| A Larrani horse | 150 gp | Twice what a riding horse fetches; the elves sell only to people they like |
+| A Larrani horse | 150 gp | Twice what a riding horse fetches, and worth it |
 | Stabling, a night | 5 sp | In the Wagon Garth at Kestrel, 2 sp and a fight for the hay |
 
 ### Hire and help
 
 | Item | Price | Notes |
 | --- | --- | --- |
-| A local guide, a day | 5 sp | 2 gp into the Gloamwood or the Brackwood, if one will go; none will go near Varkoszy Keep |
+| A local guide, a day | 5 sp | 2 gp into the Gloamwood, if one will go; none will go near Varkoszy Keep |
 | A Tuath bard to sing your deeds | 5 gp | 50 gp for a verse that will still be sung next year |
 | A scribe, a letter | 1 sp | 1 gp to write it in Aurelian well enough to petition the Duke |
 | A petition-writer, Petition Hall | 3 gp | Saves a week in the queue, or says it does |
-| An advocate, a trial | 20 gp a day | Aurelian advocates win more often; Tuath judges remember who hired them |
+| An advocate, a trial | 20 gp a day | Aurelian advocates win more often, before Aurelian judges |
 | A wizard's spell, the Wagon Garth, Kestrel | 50 gp a spell level | Cast at dawn, outside the town line; the Collegium in Glasshaven charges twice that and gives a receipt |
 
 ### The faiths
 
 | Item | Price | Notes |
 | --- | --- | --- |
-| A druid's healing | A gift, or a favor | The druid names it later. It is always kept, both ways |
+| A druid's healing | A gift, or a favor | The druid names it later, and it is never small |
 | A Temple of the Twelve blessing | 1 gp | For a wedding, a voyage or a business |
-| Cure light wounds, Temple or Mysteries | 25 gp | Or a service done for the church; the Mysteries ask what you have done lately first |
+| Cure light wounds, Temple or Mysteries | 25 gp | Or a service done for the church |
 | A ghost laid by the Mysteries | 100 gp | Paid by the village, if the village can pay |
 | A wake | 10 gp | Three nights of ale, food and fiddlers; less in the hills, more in Glasshaven |
-| A burial with a coin for the ferryman | 1 gp | The Mysteries supply the coin. It is a real one |
+| A burial with a coin for the ferryman | 1 gp | The Aurelian way; the Mysteries' rites cost extra |
 
 ### Valdren goods
 
@@ -892,7 +906,7 @@ Every quarter and landmark of the capital, for finding your way. The plan of the
 
 | Place | Where | What's there |
 | --- | --- | --- |
-| **Castle Valdren** | The hill above the bay | The **High House**, the Duke's family's home; the **Petition Hall**, where the March is governed; the Guard's barracks; the stump of the old Mara palace, empty since 900 |
+| **Castle Valdren** | The hill above the bay | The **High House**, the Duke's family's home; the **Petition Hall**, where the March is governed; the Guard's barracks; the stump of the old Mara hall, empty since 900 |
 | **The Brow** | Below the castle | The rich quarter: brick streets, walled gardens, the Temple of the Twelve's marble temple, and the **Brow Market**, where the servants of the rich do their shopping |
 | **Envoys' Row** | The Brow | Where the foreign ambassadors live |
 | **Redbrick** | Below the Brow | Comfortable houses of Aurelian clerks and merchants, on a brick-paved high road; the city's word for anything well made ("that's a redbrick boot") |
@@ -934,7 +948,7 @@ The March's own history is in [History as the Valdrenese tell it](#history-as-th
 | --- | --- |
 | c.&nbsp;2800&nbsp;BC | The elves lose their southern homeland in the War of the Gods, and the elf-lord Thalorien leads those who reject dangerous magic north. |
 | c.&nbsp;2500&nbsp;BC | As the ice retreats, gnomes and dwarves settle the northern hills and mountains. |
-| c.&nbsp;2100&nbsp;BC | **Valdren:** Thalorien's people reach the Eldwood, the forest that will become Sylvaine. Two clans, the Ventrel and the Vasquel, break away and settle in what is now southern Valdren. |
+| c.&nbsp;2100&nbsp;BC | **Valdren:** Thalorien's people reach the Eldwood, the forest that will become Sylvaine. Two clans break away and settle along the southern coast; when the land there splits into islands, they go with it. |
 | 1800&nbsp;BC | Thalorien plants the first Tree of Life and passes from the world. The dwarves say Moradin remade them in the same age. |
 | c.&nbsp;1750–1700&nbsp;BC | Eruptions and earthquakes split off the islands of Corallis and Saltmere. |
 | c.&nbsp;1500&nbsp;BC | **Valdren:** the Tuath, a bronze-working people, live in what is now Valdren and spread into Callowmere. |

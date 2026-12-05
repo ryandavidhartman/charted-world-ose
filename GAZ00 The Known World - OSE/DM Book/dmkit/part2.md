@@ -795,7 +795,7 @@ The druid, in the morning, 983 AC. He did not ask me to stay another night.
 
 The heart of the Song is a single fight. The gnolls drove the Tuath back until there was nowhere left to go but across a river, at a place called **the Ford of the Bolga**, and three people held it while the rest crossed: the warrior-queen **Scáthach**, a huntsman whom the Song does not name, and the champion **Cú Chulainn** of Dún Laoch, called the Hound. The god of every skill had taught him war, the Song says, and the smith-god had forged his arms.
 
-They held for days. At the end the Hound met the gnolls' king, a wolf-headed giant, alone in the ford, and killed him, and took his own death-wound doing it. He would not fall. He tied himself to a standing stone at the water's edge with his own belt, so that he would die on his feet, facing them, and the horde, seeing him there, dared not cross. Not until a raven came down out of the sky and settled on his shoulder did they know that he was dead; and by then they had spent themselves on the ford, and they turned back.
+They held for days. At the end the Hound met the gnolls' king, a hyena-headed giant, alone in the ford, and killed him, and took his own death-wound doing it. He would not fall. He tied himself to a standing stone at the water's edge with his own belt, so that he would die on his feet, facing them, and the horde, seeing him there, dared not cross. Not until a raven came down out of the sky and settled on his shoulder did they know that he was dead; and by then they had spent themselves on the ford, and they turned back.
 
 Only one Tuath in five lived through that war. The Song calls what they lost the Golden Age, and Dún Laoch, the Hound's city, has never been found.
 
@@ -827,7 +827,7 @@ The rest of the Hound's story, after the raven, is told in *Raised by Prayer*; w
 
 - Quarrymen in the hills are cutting up a standing stone by a river. The marks of a belt are worn into it at chest height.
 - A druid hires the party to find Dún Laoch, and asks them to sing the Song's last verse at its gate, if they find one.
-- A gnoll chieftain who claims descent from the wolf-headed king wants his ancestor's skull back from a Tuath barrow, and will pay in Tuath captives.
+- A gnoll chieftain who claims descent from the hyena-headed king wants his ancestor's skull back from a Tuath barrow, and will pay in Tuath captives.
 </div>
 </div>
 
