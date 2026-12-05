@@ -1414,9 +1414,13 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    Oghma (gods list and index); the history appendix cut to Valdren and its
    map's neighbors, its names glossed. Done: the layout (the festival table
    whole, the ruins rebuilt with the Varkoszy spot, early jargon explained, the
-   plan's markets in the text). Every review item is done; next, the user
-   rereads the PDF. The story across the gazetteers waits
-   until after the rework. Next: step 5, the DM's Book. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
+   plan's markets in the text). Every review item is done.
+   **New order (decided 2026-12-05):** (1) an *Appendix: Prices in the March*
+   (done: five tables of local goods and services in gp, 44 pp.); (2) the
+   cross-gazetteer story is **cancelled**: improving the content itself
+   matters more; (3) a fresh-eyes review of this Player's Guide; (4) the same
+   for the three GAZ00 books; (5) then the DM's Book (step 5).
+   Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
 5. **DM's Book**: narrator profile and a prototype spread first, then the

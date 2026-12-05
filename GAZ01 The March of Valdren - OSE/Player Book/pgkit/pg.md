@@ -498,7 +498,7 @@ Sooner or later, most adventurers meet the Duke's Law. This is how it goes.
 
 ### Money
 
-**Coins.** The ducal mint at Glasshaven strikes three coins, to the Charted World's standard weights. The gold **hound** shows the Hound of the Song in his war-helmet, a gift from an Aurelian Duke to the Tuath that the Tuath have never quite decided how to take. The silver **tower** shows Castle Valdren, and the copper **cub** a forest wolf, from which it takes its name. Ten cubs make a tower; ten towers make a hound. Aurelion's coins pass everywhere at face value; Callowmere's pass too, at a slight discount and a long argument.
+**Coins.** The ducal mint at Glasshaven strikes three coins, to the Charted World's standard weights. The gold **hound** shows the Hound of the Song in his war-helmet, a gift from an Aurelian Duke to the Tuath that the Tuath have never quite decided how to take. The silver **tower** shows Castle Valdren, and the copper **cub** a forest wolf, from which it takes its name. Ten cubs make a tower; ten towers make a hound. Aurelion's coins pass everywhere at face value; Callowmere's pass too, at a slight discount and a long argument. What they buy is in [Appendix: Prices in the March](#appendix-prices-in-the-march).
 
 **Taxes.** Four times a year, on the mornings of the four great Tuath festivals, the Duke's tax men come to every household and take their share: a quarter of what a townsman or an adventurer earned, in coin, and of what a free farmer grew; and half, for a farmer on a lord's land. Every sale and every cargo pays its part as well; [Appendix: Ranks, crimes and taxes](#appendix-ranks-crimes-and-taxes) has the full schedule. The money goes on the Emperor's levy, the army, the roads and the walls, and the Ministry of Finance can show you the ledgers. Everyone in Valdren has an opinion about the ledgers.
 
@@ -818,6 +818,73 @@ Cheating someone counts as theft, and so does cheating the Duke of his taxes. Tr
 - **Free farmers** pay a quarter of their crops and herds to the Duke's tax men. Farmers on a lord's land pay **half**, to the lord, the extra paying for his soldiers.
 - **Lords** send a fifth of what they collect to the Duke, and keep the rest, unless the Duke asks for soldiers, or a bridge, or a road, which he always does.
 - Every sale pays a **sales tax** of one part in twenty, and every cargo landed pays one part in a hundred.
+
+## Appendix: Prices in the March
+
+Everything on the equipment lists in *Old-School Essentials* can be had in Glasshaven at the listed price, and in the other towns most of the time; in a village, ask, and expect to pay more. This appendix prices what those lists leave out: the March's food and beds, its roads and rivers, its hired help, its faiths' services and its own goods. Prices are in gold pieces, to match the rules. In the March, a gold piece is a **hound**, a silver piece a **tower** and a copper piece a **cub**.
+
+### Bed and board
+
+| Item | Price | Notes |
+| --- | --- | --- |
+| A Tuath farmhouse, a night | Nothing | Hospitality is owed, and refused at the host's peril. A gift is remembered; payment is an insult |
+| Common room, a night | 5 sp | A bench by the fire and whatever the dog has left |
+| Private room, a night | 2 gp | In Glasshaven 4 gp, and 10 gp in the Brow, where the sheets are clean and the walls are thick |
+| The White Heron, Larrandel, a night | 3 gp | The only human inn in an elf village; the halfling who keeps it serves elvish wine at no extra charge |
+| A plain meal | 2 sp | Oatcakes, mutton broth, black bread |
+| A good meal | 1 gp | In Glasshaven, cooked by a halfling |
+| An Aurelian dinner, reclining | 5 gp | Wine, olives and three garlic sauces, in a house in Redbrick |
+| Ale, a jug / mead, a cup | 2 cp / 1 sp | The first drink of the night: spill a little for the house |
+| Aurelian wine, a bottle | 2 gp | Imported; Callowmerian wine is half the price and twice the argument |
+| The Nightshade, an evening | 10 gp and up | The dancing is free. Everything else is not |
+
+### On the road and the water
+
+| Item | Price | Notes |
+| --- | --- | --- |
+| Gate toll, any walled town | 1 cp | 8 sp at festival times in Glasshaven |
+| Barge on the Glasswater, Kestrel to Glasshaven | 5 sp | A day and a half downstream, three days up; the bargemen sing the Song all the way |
+| Ferry across a river | 1 cp | 1 sp after dark, if the ferryman will cross at all |
+| A seat on a Brasshollow Caravan wagon, Tairsey to Glasshaven | 5 gp | Or nothing, if you'll guard it |
+| Coastal passage on a Pelleran ship, per day | 1 gp | Food included; the captain decides where you get off |
+| Passage to Aurelion's ports | 20 gp | A week or more east along the coast, and longer if the wind is wrong |
+| A Larrani horse | 150 gp | Twice what a riding horse fetches; the elves sell only to people they like |
+| Stabling, a night | 5 sp | In the Wagon Garth at Kestrel, 2 sp and a fight for the hay |
+
+### Hire and help
+
+| Item | Price | Notes |
+| --- | --- | --- |
+| A local guide, a day | 5 sp | 2 gp into the Gloamwood or the Brackwood, if one will go; none will go near Varkoszy Keep |
+| A Tuath bard to sing your deeds | 5 gp | 50 gp for a verse that will still be sung next year |
+| A scribe, a letter | 1 sp | 1 gp to write it in Aurelian well enough to petition the Duke |
+| A petition-writer, Petition Hall | 3 gp | Saves a week in the queue, or says it does |
+| An advocate, a trial | 20 gp a day | Aurelian advocates win more often; Tuath judges remember who hired them |
+| A wizard's spell, the Wagon Garth, Kestrel | 50 gp a spell level | Cast at dawn, outside the town line; the Collegium in Glasshaven charges twice that and gives a receipt |
+
+### The faiths
+
+| Item | Price | Notes |
+| --- | --- | --- |
+| A druid's healing | A gift, or a favor | The druid names it later. It is always kept, both ways |
+| A Temple of the Twelve blessing | 1 gp | For a wedding, a voyage or a business |
+| Cure light wounds, Temple or Mysteries | 25 gp | Or a service done for the church; the Mysteries ask what you have done lately first |
+| A ghost laid by the Mysteries | 100 gp | Paid by the village, if the village can pay |
+| A wake | 10 gp | Three nights of ale, food and fiddlers; less in the hills, more in Glasshaven |
+| A burial with a coin for the ferryman | 1 gp | The Mysteries supply the coin. It is a real one |
+
+### Valdren goods
+
+| Item | Price | Notes |
+| --- | --- | --- |
+| A Tuath brooch, bronze / silver / gold | 2 / 20 / 200 gp | Every Tuath family's wealth is worn, not banked |
+| A hound's-head brooch | 5 gp | Worn by the Cult of the Hound, and sold to anyone in Glasshaven |
+| A clockwork trinket, Caravan Week | 5–50 gp | A bird that sings, a mouse that runs, a box that opens only for its owner. Each does one thing very well |
+| A gnome lock | 100 gp | Brasshollow work; the thieves of the Low Court charge double to open one |
+| An elvish cloak, Larrandel | 25 gp | Green, light, and warm in any rain |
+| An elvish bow, Larrandel | 100 gp | A longbow; sold only to those the elves trust |
+| A charm against the evil eye | 1 sp | From a wise-woman; a good one costs a gold piece and a secret |
+| A reading of your fortune, Omen Lane | 1 gp | 5 gp if you want to hear something good |
 
 ## Appendix: Glasshaven street by street
 
