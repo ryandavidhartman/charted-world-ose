@@ -1472,6 +1472,16 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    land, Wailani in Corallis's line, the earlier Aurelian wave in Valdren, typos, TSR leftovers
    in the name tables (Torson, Ironshield, Abdallah ibn Hamid, Nouvelle Averoigne; Veyrecourt's
    sample principality is now Valmorne, a placeholder until GAZ03), and 26 index entries.
+   Then the content fixes, all done 2026-12-05: a *Choosing a god* table by land, each faith's
+   quarrel up front, the Aurelian rules first, Vidar/Magni/Modi; the **Skaldmark Freeholds** as
+   the 18th realm (a Fjordlands choice, not a 17th homeland: the generator expects 16), each
+   nation's "In brief" as its 1000 AC tension, and a festival table (new names: Sailing Day,
+   the Gathering; the Trial of the Fire Mountain in Brightmoon; Yule's boar oaths); the Hollows
+   in 989, gnomes (Brasshollow) and half-elves, Hesper introduced, Veyrecourt's secret clerics,
+   Callowmere's Death and Old Gods, Siobhan's mace; Saltmere's Merellis/Sylwenna/Ventrels
+   explained, repeated phrases varied; layout (strangers table kept whole, index tightened):
+   38 pp. **The GAZ00 Player's Guide review is finished; next the DM's Book** (include the
+   Black Eagle/Fort Doom/Fools' Ford names in `dm.md`), then the Gods book.
    Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
