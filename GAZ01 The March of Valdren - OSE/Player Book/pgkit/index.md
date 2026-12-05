@@ -27,9 +27,9 @@ Clann Tighearnach | Clann Tighearnach; Tighearnachs | A rich Tuath clan of Glass
 # ---- people ----
 Aurek Valdren, Duke | Aurek; Duke Aurek | Founder and ruler of the March since 970 AC. | Who rules
 Theodora, Duchess | Theodora; Lady Theodora Calvaris | The Duke's wife, of the Calvaris family, married in 979 AC. | Who rules
-Irina | Irina | The Duke's daughter, born 980 AC. | The Aurelians' story
-Marcus | - | The Duke's elder son, born 982 AC. | The Aurelians' story
-Teodor | Teodor | The Duke's younger son, born 986 AC. | The Aurelians' story
+Irina | Irina | The Duke's daughter. | The Aurelians' story
+Marcus | - | The Duke's elder son. | The Aurelians' story
+Teodor | Teodor | The Duke's younger son, fourteen in 1000 AC. | The Aurelians' story
 Alexios Korvane, Lord | Korvane | The Duke's cousin, who commands the army. | Who rules
 Kyros Thessalon, Admiral | Thessalon | Commander of the March's navy. | Who rules
 Lucan Tormaris, Lord | Tormaris | Townsmaster of Glasshaven. | Glasshaven
@@ -38,7 +38,7 @@ Theron Jorvane, Patriarch | Jorvane | Founder of the Mysteries of Hades in Valdr
 Galen Orsinius, Patriarch | Orsinius | A leader of the Mysteries who would outlaw the Old Faith. | The Mysteries of Hades
 Konrad von Raske, Baron | von Raske | The Iron Crow, the Duke's cousin, lord of the Iron Crow Barony. | The Iron Crow Barony
 Mordrecht the Black | Mordrecht | The Iron Crow's wizard. | The Iron Crow Barony
-Rowan Kestrel, Baron | Rowan Kestrel; Baron Kestrel | Lord of Kestrel, second of the name. | Kestrel
+Rowan Kestrel, Baron | Baron Kestrel; Baron Rowan Kestrel | Lord of Kestrel, second of the name. | Kestrel
 Edric Varne, Baron | Varne | Lord of Tairsey, a patriarch of the Mysteries. | Tairsey
 Alessa Varne | Alessa | Baron Varne's niece, a cleric of real power. | Tairsey
 Andros Pelleran, Baron | Andros Pelleran; Baron Andros | Lord of Pelleran and its trading house. | The baronies and estates
@@ -60,8 +60,9 @@ Hound, the | Cú Chulainn; the Hound | Cú Chulainn of Dún Laoch, who held the 
 Scáthach | Scáthach | The warrior-queen of Dún Scáith who held the ford with the Hound. | The ford
 Master of the Hunt, the | Master of the Hunt | The huntsman of the Song, who rides the forests when great evil walks. | After the ford
 Ford of the Bolga | Ford of the Bolga | Where the Hound fell; somewhere on the Glasswater, and three villages claim it. | The ford
+Diancecht | Diancecht | The physician of the gods, who takes clerics. | The Old Faith
 Dún Laoch | Dún Laoch | The Hound's city, lost since the ford. | After the ford
-Old Faith, the | Old Faith | The Tuath faith of the Celtic gods, kept by the druids. | The Old Faith
+Old Faith, the | Old Faith | The Tuath's own faith and gods, kept by the druids. | The Old Faith
 druids | druid; druids | The Old Faith's priests, an order apart. | The Old Faith
 Dagda, the | Dagda | The Good God, father of the Tuath gods. | The Old Faith
 Arawn | Arawn | The Dark One beneath the roots, keeper of the dead. | The Old Faith
@@ -110,7 +111,7 @@ Rotmire, the | Rotmire | The March's only swamp, and its worst place. | The wet 
 Glasswater, the | Glasswater; Bolga | The March's great river, the Bolga of the Song. | Rivers and coast
 Silverglass Bay | | The sea bay at Glasshaven. | Rivers and coast
 Varkoszy Keep | | A black ruin near Brannock, whose family died in one night. | The ruins
-Sealed Glen, the | Sealed Glen | A hidden valley where, it is said, the Sabuti still rule. | The neighbors nobody invited
+Sealed Glen, the | Sealed Glen | The Sabuti's hidden valley in the mountains. | The masters who left
 
 # ---- law, money and custom ----
 Duke's Law, the | Duke's Law | The March's law, with its seven classes of crime. | The Duke's Law

@@ -1328,7 +1328,23 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    openers for ch. 8–11 are rendered). Index filled 2026-12-04 (`index.md`,
    about 120 glossed entries, player-safe; two pages; the book is now 35
    pp.). Still to come: the renders for prompts 4 (re-render), 8, 9, 10 and
-   11 (the user's). Next: step 4, the review. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
+   11 (the user's).
+4 (in progress). **Review round 1** (2026-12-04; new-player walkthrough,
+   editor, canon/secrets checker). Canon clean of secrets and TSR names.
+   Fixed: Cult of the Hound clerics (clerics of the Hound praying in the
+   Duke's name), Diancecht introduced, family-story rows for ford-children,
+   Larrani and gnomes, the people roll only if no homeland chosen, the
+   home-town modifiers, the Dark Age undead, Brasshollow 8,000, Caravan
+   Week, the army review on the Duke's birthday, the elder Rowan Kestrel,
+   Westgate Row and the plan's markets, Vardhold in the keeps, the detail
+   map (Tairsey's lake, Kestrel and Dromore as towns, the Larrani label),
+   index glosses and hyphenation, and a dozen wording slips. Decided: the
+   March is autonomous but pays the Emperor a yearly levy, which the Duke
+   pays early (matches GAZ00); ford-children are "a good many, more every
+   year" (Hesper's line stands as her opinion); the review's coinages are
+   approved (name-mapping). Noted, unchanged: the overview map fills half
+   of p. 4; the Glasshaven opener shows the Beacon on sea rocks. 36 pp.
+   Next: review round 2. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
 5. **DM's Book**: narrator profile and a prototype spread first, then the

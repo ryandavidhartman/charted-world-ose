@@ -565,6 +565,17 @@ Greco-Latin; envoys take their homeland's pattern.
 | Beast's Day (1 Felmont) | Ford Day (on Lughnasadh, 1 Embermoon; approved 2026-12-04) |
 | (the Gnome Caravan's stay in the city) | Caravan Week (approved 2026-12-04) |
 
+**Coinages from the PG review (approved 2026-12-04)**
+| Original | Proposed |
+|---|---|
+| half-breeds (Thyatian-Traladaran children) | ford-children; a ford-child |
+| (Specularum's weapon-tying law) | peace-tied, to peace-tie |
+| (ancestor in examples) | Fergus of the Ford |
+| (extra Tuath clans, ch. 10) | Clann Duibhne, Clann Faoláin, Clann Néill |
+| (Aurelian families, ch. 10) | Albinus, Corvinus, Dorotheos, Faustinus, Galba, Nikephoros, Valens |
+| (Larrani given names, ch. 10) | Aelorin, Elarion, Ilyndra, Lethiel, Miravel, Naeris, Saelith, Thalanor, Vaelin |
+| (gnome names, ch. 10) | Fizzwick Gearwhistle, Nackle Brassbuckle, Orryn Copperkettle, Pimble Sprocketby, Wendle Tinkerfell |
+
 **Peoples, families and factions**
 | Original | Proposed |
 |---|---|
