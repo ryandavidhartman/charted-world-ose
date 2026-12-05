@@ -1279,8 +1279,7 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    coast with the Glasswater as the Bolga of the Song (canon, decided
    2026-12-04; the DM's Book says which of the three villages has the real
    ford), the Duke's roads with
-   a travel-times table, the ruins; opener prompt 6 written, not yet
-   rendered; fits two pages with an opener). Decided 2026-12-04 for ch. 7:
+   a travel-times table, the ruins; opener rendered; fits two pages). Decided 2026-12-04 for ch. 7:
    Glasshaven gets both a redrawn district plan (from GAZ1's Specularum
    plan, drawn fresh in our style) and a painted bird's-eye view; Kestrel
    and Tairsey get small redrawn plans too (from GAZ1's Kelvin and
@@ -1289,9 +1288,15 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    for ch. 7"). Ch. 7 text drafted 2026-12-04 (the towns-at-a-glance table,
    Glasshaven district by district, Kestrel, Tairsey, the baronies and
    estates, Larrandel and Brasshollow, the keeps, the Iron Crow Barony as
-   refugees tell it): three pages before art; opener prompt 7 (Glasshaven
-   from above) written, not yet rendered. Next: the three town plans
-   (Glasshaven, Kestrel, Tairsey), then ch. 8. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
+   refugees tell it): three pages with its opener (Glasshaven from above,
+   rendered). Glasshaven back on the coast on all three maps (fixed
+   2026-12-04): the overview and detailed maps had it inland of the
+   Glasswater's mouth; the city plan (`images/glasshaven_plan.png`, from
+   `tools/redraw/extract_city.py` + `redraw_city.py` +
+   `gaz01_glasshaven.json`) is extended south to show the river mouth and
+   Silverglass Bay (the sea bay; the walled pool inside is "the harbor").
+   Next: the Kestrel and Tairsey plans, then the plans' pages (Glasshaven
+   on its own page, Kestrel and Tairsey on another), then ch. 8. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
 5. **DM's Book**: narrator profile and a prototype spread first, then the

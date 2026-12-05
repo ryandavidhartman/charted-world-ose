@@ -13,6 +13,9 @@ outlines and steps are in `../NEXT_STEPS.md` item 12; the names are in
 - Sources (not in git, in `../reference/gaz01/`): TSR's GAZ1 PDF and map
   scans, the October 2026 drafts (pre-rename; a quarry, not a source of
   canon), and the images those drafts used, which are GAZ1's own art.
+  The maps' work data lives there too: `overview_work/`, `detail_work/` and
+  `city_work/`, as `tools/redraw/` wrote them (rerun its scripts to remake
+  any map).
 - Kits to come: `Player Book/pgkit/` and `DM Book/dmkit/`, each built the
   GAZ00 way (see `../GAZ00 The Known World - OSE/CLAUDE.md`).
 

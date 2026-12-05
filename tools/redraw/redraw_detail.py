@@ -64,7 +64,13 @@ def hex_index(px, py):
     return bi, bj
 
 # ---- land and water, at canvas resolution ---------------------------------------------------
-water = np.load(f'{work}/water.npy')[cy0:cy1, cx0:cx1].astype(np.float32)
+water = np.load(f'{work}/water.npy')
+if spec.get('water_add'):                                # wide water the extraction took for river
+    wa = np.zeros(water.shape, np.uint8)
+    for poly in spec['water_add']:
+        cv2.fillPoly(wa, [np.array(poly, np.int32)], 1)
+    water = water | (wa > 0)
+water = water[cy0:cy1, cx0:cx1].astype(np.float32)
 water = cv2.GaussianBlur(water, (0, 0), 3)
 water = cv2.resize(water, (MW, MH), interpolation=cv2.INTER_LINEAR)
 water = cv2.GaussianBlur(water, (0, 0), 2 * SS) > 0.5
