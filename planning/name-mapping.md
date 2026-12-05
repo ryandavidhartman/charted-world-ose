@@ -512,7 +512,7 @@ Greco-Latin; envoys take their homeland's pattern.
 | Original | Proposed |
 |---|---|
 | *Glasshaven (Specularum)* | |
-| the Duke's Stronghold; High Palace; Low Palace | Castle Valdren; the High House; the Lower Court |
+| the Duke's Stronghold; High Palace; Low Palace | Castle Valdren; the High House; the Petition Hall (was "the Lower Court", renamed 2026-12-04: too close to the thieves' Low Court) |
 | the Hill (the rich quarter) | the Brow |
 | Bricktop (and its slang: "bricktop" = good quality) | Redbrick ("redbrick" = good quality) |
 | the Nest (the worst slum) | the Warren |
@@ -568,6 +568,7 @@ Greco-Latin; envoys take their homeland's pattern.
 **Coinages from the PG review (approved 2026-12-04)**
 | Original | Proposed |
 |---|---|
+| Castellan Keep (GAZ1's eastern keep) | Greywatch (GAZ00's "Vardhold" is a different, northern place on the Steppe Road) |
 | half-breeds (Thyatian-Traladaran children) | ford-children; a ford-child |
 | (Specularum's weapon-tying law) | peace-tied, to peace-tie |
 | (ancestor in examples) | Fergus of the Ford |

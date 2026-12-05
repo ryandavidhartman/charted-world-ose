@@ -56,7 +56,7 @@ King Below, the | King Below | The unseen head of the Low Court. | Glasshaven
 
 # ---- the Song and the gods ----
 Song of the Hound, The | Song of the Hound; the Song | The Tuath epic of the Ford of the Bolga. | The Song of the Hound
-Hound, the | Cú Chulainn; the Hound | Cú Chulainn of Dún Laoch, who held the ford, died, and was raised up by his people's prayers. | The Hound
+Hound, the | Cú Chulainn; the Hound | Cú Chulainn of Dún Laoch, who held the ford and died there, and who, the Song says, was raised up by his people's prayers. | The Hound
 Scáthach | Scáthach | The warrior-queen of Dún Scáith who held the ford with the Hound. | The ford
 Master of the Hunt, the | Master of the Hunt | The huntsman of the Song, who rides the forests when great evil walks. | After the ford
 Ford of the Bolga | Ford of the Bolga | Where the Hound fell; somewhere on the Glasswater, and three villages claim it. | The ford
@@ -77,7 +77,7 @@ Cult of the Hound | Cult of the Hound | Tuath who say the Hound has come again i
 # ---- places ----
 Glasshaven | | Capital of the March, once the Tuath town of Dún Mara. | Glasshaven
 Dún Mara | Dún Mara | The Tuath name for Glasshaven. | Glasshaven
-Castle Valdren | | The Duke's castle: the High House and the Lower Court. | Glasshaven
+Castle Valdren | | The Duke's castle: the High House and the Petition Hall. | Glasshaven
 Dún, the | the Dún | Glasshaven's old Tuath town. | Glasshaven
 Warren, the | Warren | Glasshaven's oldest, poorest quarter. | Glasshaven
 Exchange, the | Exchange | Glasshaven's merchant heart, which never sleeps. | Glasshaven
@@ -100,7 +100,7 @@ Mara's Rest | | Clann Mara's village and castle. | The baronies and estates
 Rathmore | | The village on the East Road near the border. | The baronies and estates
 Dubhros | | A quiet village in the woods, where everyone goes in at dusk. | The baronies and estates
 Larrandel | | The Larrani's town and market, in the Brackwood. | Elves and gnomes
-Iron Crow Barony | | Baron von Raske's barony west of Brannock. | The Iron Crow Barony
+Iron Crow Barony | | Baron von Raske's barony southwest of Brannock. | The Iron Crow Barony
 Gallowkeep | | The Iron Crow's town, once Hallek. | The Iron Crow Barony
 Corrach Mountains | Corrach; Corrachs | The mountains of the north. | The high country
 Greyspine Mountains | Greyspine | The mountain wall between Valdren and the empire. | The high country

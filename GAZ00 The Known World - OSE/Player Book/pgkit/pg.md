@@ -307,7 +307,7 @@ The Tuath, the native people of Valdren whom the Aurelians call Tuathians, honor
 - **Arawn** (C): the dead, the herds and hidden wealth; lord of the Tuath's dead.
 - **Cú Chulainn, the Hound** (L), the hero of *The Song of the Hound*, who the Tuath believe comes to their aid in their darkest hours (his clerics swear never to retreat from a ford, a bridge or a door they have chosen to hold); **Scáthach** (N), warrior-queen of Dún Scáith; and **the Master of the Hunt** (N), who leads the Wild Hunt through the forests.
 
-**Favored weapons.** Dagda club; Lugh spear; Brigit staff; Goibhnie spear; Manannan mac Lir spear; the Morrigan spear; Silvanus club; Nuada sword; Oghma none (spells only); Dunatis sling; Arawn club; Cú Chulainn spear.
+**Favored weapons.** Dagda club; Lugh spear; Brigit staff; Goibhnie spear; Manannan mac Lir spear; the Morrigan spear; Silvanus club; Nuada sword; Oghma none (spells only); Dunatis sling; Diancecht spear; Arawn club; Cú Chulainn spear.
 
 **For clerics.** *Asks:* keep your oaths; honor your kin and the land; leave the first of every harvest. *Forbids:* breaking hospitality; cutting a sacred tree. *Holy symbol:* a knotwork disc, or an oak leaf of bronze. *Enemies:* those who would uproot the Tuath; the Fomorians of legend. Most of the Old Faith's priests are druids: of its gods, only Diancecht (L), Arawn (C) and Cú Chulainn, the Hound (L), take clerics, who must share their god's alignment.
 

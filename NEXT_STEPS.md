@@ -1344,7 +1344,20 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    year" (Hesper's line stands as her opinion); the review's coinages are
    approved (name-mapping). Noted, unchanged: the overview map fills half
    of p. 4; the Glasshaven opener shows the Beacon on sea rocks. 36 pp.
-   Next: review round 2. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
+   **Review round 2** (2026-12-04): nothing serious from the walkthrough;
+   canon clean of TSR names, secrets kept. Fixed: the roll order (standing
+   before homeland, home town after class), the home-town table kept whole,
+   the Kestrel row for magic-users, 00 = 100, name lists cleared of NPC
+   names, a family-story row for halflings, the Iron Crow southwest of
+   Brannock, the p. 21 runover (chapter 7 ends on p. 20 again), the
+   Mysteries' quarter of the March explained, "the old rite", the Sabuti's
+   valley, the druids (not the Song) say the hill gods never left, Tuath
+   weddings sealed before Goibhnie's hearth, and a dozen wording slips.
+   Decided: the castle's Lower Court is now the **Petition Hall**; the
+   eastern keep is **Greywatch** (GAZ00's Vardhold is elsewhere); Larrani
+   family stories roll 1d4 (Sylvaine rows 1–2, Clann Mara's revolt, the
+   Iron Crow's war); GAZ00's Player's Guide gains "Diancecht spear"
+   (rebuilt). 35 pp. Next: review round 3. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
 5. **DM's Book**: narrator profile and a prototype spread first, then the
