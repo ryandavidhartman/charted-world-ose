@@ -558,6 +558,13 @@ Greco-Latin; envoys take their homeland's pattern.
 | crona (silver; the royal palace) | the tower (Castle Valdren) |
 | kopec (copper; the forest wolf) | the cub (a forest wolf) |
 
+**Customs (approved 2026-12-04, for ch. 9–10)**
+| Original | Proposed |
+|---|---|
+| the Shearing (Shearing Ceremony) | going out unsung: the youth is left out of the family's chant of names until sung back in (a new custom, not a renaming; chosen 2026-12-04 over "the Ragged Cloak", too close to the Shearing) |
+| Beast's Day (1 Felmont) | Ford Day (on Lughnasadh, 1 Embermoon; approved 2026-12-04) |
+| (the Gnome Caravan's stay in the city) | Caravan Week (approved 2026-12-04) |
+
 **Peoples, families and factions**
 | Original | Proposed |
 |---|---|

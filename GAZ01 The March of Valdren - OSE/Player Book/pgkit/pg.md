@@ -561,7 +561,120 @@ The **Temple of the Twelve** keeps a festival for each of its gods, and the **My
 
 ## Making a Valdrenese character
 
-*To be written: homeland notes, Valdren background tables, names.*
+<div class="epigraph" markdown="1">
+My grandfather sang the family all the way back to Fergus of the Ford, and stopped at my brother, and skipped me. Then my father gave me a sword and six gold pieces, and my grandmother gave me a curse to use on anyone who tried to take them. I still have the curse.
+
+A ford-child of Brannock, gone out unsung
+{: .attr }
+</div>
+
+Make your character as the Charted World *Player's Guide* describes, and take your homeland notes from it: **Valdren: the Tuath** or **Valdren: the Aurelians**. This chapter adds what that book leaves out: the March's other peoples, its great coming-of-age custom, tables to find your family and your home town, a Valdren table for the background steps, and names.
+
+> **For your character.** Who skipped your name, and what did they sing instead? When you are sung back in, what do you want your verse to say?
+
+### More homelands
+
+Each entry below follows the pattern of the homelands in the Charted World *Player's Guide*.
+
+**Valdren: ford-children.** One of your parents is Tuath and the other Aurelian, most likely a veteran who came with the Duke and married a local girl. You grew up with two languages, two sets of gods, two sets of grandparents who never quite forgave each other, and two banks of the river shouting at you. You call yourself Valdrenese and mean it.
+
+- **Common classes:** any; ford-children are the March's natural go-betweens, and make good thieves, bards of a sort, and clerics of either faith.
+- **Others assume** that you'll take the other side when it matters.
+- **Why adventure?** To find out which side you're on. To make a name nobody can split in half.
+- **From home:** a Tuath charm from one grandmother and an Aurelian coin from the other.
+- **Native tongue and faith:** Tuathian and Aurelian both; the Old Faith, the Twelve or the Mysteries, as your family settled it, or didn't.
+
+**Valdren: the Larrani.** Your clan has ridden the March's middle forests for a thousand years, and you have horses, boats and opinions to match. Humans you treat as delightful, brief, slightly alarming friends. Use the elf homeland of the Charted World *Player's Guide*, but your clan is the Larrani, and your town is Larrandel. The Ithiel of the Gloamwood are rarely seen outside it; ask your DM before playing one.
+
+**Valdren: the gnomes of Brasshollow.** You grew up underground in the Fennick Hills among locks that sing and clocks that argue, and you have ridden the Caravan since you could hold a crossbow. Gnomes are Advanced characters: ask your DM. You think humans are well-meaning and badly made.
+
+**Valdren: halflings.** Your family came over from the Five Hollows, a generation or three ago, for the cooking and the quiet, and found the cooking. Use the halfling homeland of the Charted World *Player's Guide*; you probably grew up in Glasshaven, Kestrel or Larrandel, in or above a kitchen.
+
+### Going out unsung
+
+Every Tuath family can sing itself: a long chant of names, parent to child, seven generations back or more, each with a line for what they did. *Fergus, who held the ford at Rathmore. Bríd his daughter, who married the miller and outlived him. Colm her son, who drank.* It is sung at weddings, wakes and the festivals, and every child learns it before they can count.
+
+When a Tuath child comes of age, at sixteen or so, the family holds a supper, and the oldest of them sings the family, and stops before the youth's name, and sings on to the next. The youth stands silent through it. Then the family dresses them for the road, boots, pack, cloak, a weapon if there is one, and a purse with what can be spared, and they go out **unsung**. From that night they are a friend of the family, not a member of it, and must make their own way until the family judges them worthy and sings them back in, with a verse of their own about what they did. Some are sung back in a year. Some never are, and never forgive it. Some don't wait to be asked, and come home with a cart of gold and a verse already written.
+
+The custom began in Dún Mara long before the Aurelians came, and the Aurelians liked it so much they took it up themselves, as a way of finding out which of their children were worth the inheritance; having no family songs, they strike the youth's name from the family book in red ink, which the Tuath think is cheating. A noble's child who has gone out unsung holds no title until the family takes them back. Every adventurer in the March is assumed to be unsung, whatever their age, and "Still unsung?" is how half the innkeepers in Valdren say good evening; the unsung get the cheap bed by the fire. The elves, gnomes and halflings think the whole thing is barbaric, and say so, while feeding every unsung youth who comes to their door.
+
+**Your starting gold** is what your family put in your purse that night. Whether it was everything they had or loose change depends on the table below.
+
+### Your family and your home
+
+If you don't know enough about Valdren to choose, roll. These rolls are for humans; elves, gnomes and halflings choose with their DM.
+
+**Your family's standing.** Roll 1d100 and note the roll.
+
+| d100 | Your family | What your purse meant |
+| --- | --- | --- |
+| 01–30 | **Penniless.** Laborers who own nothing, and work someone else's fields | every coin the family could beg, borrow or steal; they're counting on you |
+| 31–60 | **Struggling.** A smallholding, a fishing boat, a trade that barely pays | years of scrimping; they're counting on you too |
+| 61–75 | **Comfortable.** Your own farm or shop, a good roof, one fine outfit each | what every child of the family gets |
+| 76–85 | **Wealthy.** Land, property, servants, from trade or a profession | pocket money |
+| 86–95 | **Wealthy and titled.** Your parent is a lord, a court lord or a patriarch | pocket money, and a warning |
+| 96–97 | **Very wealthy.** A great Glasshaven family, such as Clann Tighearnach | an insult, and they know it |
+| 98–99 | **Very wealthy and titled.** A baron's or general's family | the same, with a coat of arms |
+| 00 | **The Duke's own kin**, a cousin or nephew or something nearer; your DM decides | a test, and a bodyguard you are not supposed to notice |
+
+Your standing doesn't change your starting gold; it changes what people expect of you, and what they'll do to you to get at your family.
+
+**Your people.** Roll 1d100 and add half your standing roll (round down). The Duke's kin are Aurelian.
+
+| Total | People |
+| --- | --- |
+| 01–70 | Tuath |
+| 71–90 | A ford-child |
+| 91+ | Aurelian |
+
+**Your home town.** Roll 1d20. Add 2 if you are a cleric, 4 if you are a magic-user, and 2 if your family is comfortable, 4 if wealthy, or 6 if very wealthy.
+
+| Total | Home |
+| --- | --- |
+| 1–3 | **The Iron Crow Barony.** If you are not Chaotic, you fled across the border the night you went out unsung, and your family is still there. If you are Chaotic, you may be the baron's man, and your DM will want a word |
+| 4–10 | **A homestead** in the woods or hills; choose where with your DM |
+| 11–13 | **A village or town**; choose one from [Towns and baronies](#towns-and-baronies) with your DM |
+| 14–16 | **Kestrel** |
+| 17+ | **Glasshaven** |
+
+### Growing up in the March
+
+Use this table with the background steps of the Charted World *Player's Guide*, or instead of *What you've heard*.
+
+| d12 | Something that happened to you |
+| --- | --- |
+| 1 | You played a gnoll on Ford Day and broke a nose, your own. |
+| 2 | You were lost for one night in the Gloamwood, and came out three days later. |
+| 3 | You heard the Master of the Hunt's horn, and got indoors. You still don't know what you'd done. |
+| 4 | Goblins raided your village; you hid in the well and saw where they went. |
+| 5 | An Aurelian lord took your family's best field with a piece of paper. |
+| 6 | You ran away with the Brasshollow Caravan for a summer, and came back with a clockwork bird that only sings at funerals. |
+| 7 | You served a season in a chain gang on the Duke's roads; you know exactly how the curves got there. |
+| 8 | A druid read your future in the smoke: you will die at a ford. |
+| 9 | You spoke at the Duke's open court, and he remembered your name. |
+| 10 | You saw a light in the ruins of Varkoszy Keep, and went to look. You came back. |
+| 11 | A refugee from the Iron Crow Barony lived with your family for a year and never once spoke of it. |
+| 12 | A Grey Lantern knight laid a ghost in your house, and you've wanted to be one ever since. |
+
+### Valdrenese names
+
+The patterns are in the Charted World *Player's Guide*; here are more names to choose from.
+
+**Tuath.** A given name, then *mac* (son of) or *ní* (daughter of) and a parent's name; the clan on formal occasions; and a nickname whether you want one or not, such as the Red, the Quiet, Fergus of the Ford.
+
+- **Men:** Aodh, Bran, Cathal, Colm, Conall, Cormac, Diarmaid, Éamon, Fergus, Niall, Oisín, Rónán, Tadhg
+- **Women:** Aisling, Áine, Bríd, Caoimhe, Deirdre, Eithne, Emer, Gráinne, Muirne, Niamh, Orla, Róisín, Sorcha, Úna
+- **Clans:** the great clans of Mara, Ruairc and Tighearnach, and a hundred small ones, such as Clann Bhriain, Clann Duibhne, Clann Faoláin ("of the wolf") and Clann Néill
+
+**Aurelians.** A given name and a family name; the nobility collect middle names the way the Tuath collect grudges.
+
+- **Men:** Alexios, Basil, Cassian, Demetrios, Florian, Galen, Kyros, Leontios, Lucan, Marcus, Septimus, Teodor
+- **Women:** Aelis, Calliope, Domna, Helena, Irina, Julia, Livia, Melina, Octavia, Severina, Theodora, Zoë
+- **Families:** Albinus, Corvinus, Dorotheos, Faustinus, Galba, Marcellan, Nikephoros, Valens
+
+**Ford-children** take whichever name the stronger grandmother wanted, and often both: Marcus mac Fergusa, Róisín Corvinus.
+
+**Larrani** names are long and musical, and the Larrani shorten them for humans out of kindness: Aelorin, Elarion, Ilyndra, Lethiel, Miravel, Naeris, Saelith, Thalanor, Vaelin. **Brasshollow** gnomes have a given name and a family name that describes something an ancestor did, usually by accident: Fizzwick Gearwhistle, Nackle Brassbuckle, Orryn Copperkettle, Pimble Sprocketby, Wendle Tinkerfell.
 
 ## Common knowledge and rumors
 

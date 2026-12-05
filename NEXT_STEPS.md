@@ -1311,7 +1311,13 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    greetings, weddings, funerals; two full pages before its opener; art
    prompt 9 written, not yet rendered). Ford Day, Caravan Week and the
    tax-day joke kept, and ch. 9 may take three pages with its opener
-   (decided 2026-12-04). Next: ch. 10. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
+   (decided 2026-12-04). Ch. 10 *Making a Valdrenese character* drafted
+   2026-12-04 (more homelands: ford-children, the Larrani, Brasshollow
+   gnomes, halflings; going out unsung, which replaces GAZ1's Shearing
+   (the youth is left out of the family's chant of names until sung back
+   in; chosen 2026-12-04); family standing, people and home-town tables after GAZ1's; a
+   d12 growing-up table; names; three pages, the third half full, before
+   its opener; art prompt 10 written). Next: ch. 11. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
 5. **DM's Book**: narrator profile and a prototype spread first, then the
