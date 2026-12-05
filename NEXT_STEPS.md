@@ -1447,6 +1447,8 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    (all done 2026-12-05; maps.py writes The_March_of_Valdren_Maps.pdf). Next:
    the user rereads the Valdren PDFs; then back to the GAZ00 reviews (the
    Player's Guide's reader and editor reports are in; rerun its canon check).
+   Also for the GAZ00 DM's Book: it still says "Black Eagle Barony", "Fort Doom" and
+   "Fools' Ford" (`dm.md` lines 26, 367, 666), where Valdren has the Iron Crow Barony.
    Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
