@@ -1389,8 +1389,9 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    catalogues, procedure and chronicle (about 8–10 pp., mostly ch. 7–8). The
    fix: chapters keep what has a conflict, a person or a question; complete
    reference moves to appendices. Done: Glasshaven (eight places with something
-   happening; new appendix *Glasshaven street by street*). Next: the law
-   chapter, then the other catalogues (gods list, towns, land), then the
+   happening; new appendix *Glasshaven street by street*); the law chapter
+   (arrest, trial, sentence, open court from the character's side; new appendix
+   *Ranks, crimes and taxes*). Next: the gods list, then the other catalogues (gods list, towns, land), then the
    chronicle parts of the history. The story across the gazetteers waits
    until after the rework. Next: step 5, the DM's Book. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and

@@ -115,7 +115,7 @@ Sealed Glen, the | Sealed Glen | The Sabuti's hidden valley in the mountains. | 
 
 # ---- law, money and custom ----
 Duke's Law, the | Duke's Law | The March's law, with its seven classes of crime. | The Duke's Law
-open court | open court | Every Nightsday, when any subject may put a case to the Duke. | Trials
+open court | open court | Every Nightsday, when any subject may put a case to the Duke. | The Duke's Law
 special service | special service | A sentence served by doing the March a dangerous favor. | The Duke's Law
 peace-tied | peace-tie; peace-tied | A sword tied into its sheath, as Glasshaven's law requires. | Glasshaven
 reeve | reeve; Lord Reeve | The freeman, or in Glasshaven the lord, who runs a town for the Duke. | Who rules
