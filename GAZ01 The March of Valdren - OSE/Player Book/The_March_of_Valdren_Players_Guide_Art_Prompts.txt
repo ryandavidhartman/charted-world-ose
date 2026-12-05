@@ -118,3 +118,28 @@ S7. The calendar, festivals and customs: Customs — rendered and placed 2026-12
    File: images/pg18_spot_handfasting.jpg
 
    A black ink illustration on a plain white background in the style of 1980s fantasy role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color, no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background. Square (1:1). A wedding at a tall standing stone in a sunlit grove. An old druid in a white robe with a gold torc binds the wrists of the couple together with a braided cord: the bride a dark-haired Tuath woman in a bright patchwork of colors, a yellow dress, a red sash and every bracelet and brooch her family owns, the groom a young Aurelian man with cropped hair and a full beard, in a plain, neat tunic and short cloak in two quiet colors. Behind the bride her big Tuath family cheer and wave cups; behind the groom his Aurelian parents, in sober two-color clothes, stand together, the father holding a sealed marriage contract. Garlands on the stone. Joyful, warm mood. Inspired by Celtic handfasting, respectful, no caricature.
+
+
+COVER (new, written 2026-12-05; not yet rendered). It replaces images/valdren_cover.jpg, the user's draft,
+which an outside review scored 7.5/10 for crowding (the face, map, castle, ruin and figures all compete).
+It keeps the nod to TSR's GAZ1 cover, the native warrior and the conqueror's knight, but sets them in one
+real place: the ford. The page is 8.5 x 11 in. portrait, with the title lettered over the top fifth and the
+tagline over the bottom strip, so the prompt keeps both clear. Painted in full color like the openers;
+played straight. When placed: save as images/valdren_cover.jpg (keep the draft as valdren_cover_old.jpg),
+copy it to pgkit/cover.jpg, and check the title still reads against the sky.
+
+   A classic fantasy illustration in the style of 1980s fantasy role-playing book art: fine pen-and-ink
+   linework under rich, saturated painted color and warm golden light. Portrait composition (4:5), a
+   book cover. Dusk at a wide, shallow river ford in wild green hill country. On the near bank, left of
+   center, a dark-haired Tuath warrior woman stands with her feet planted on the river stones: a bronze
+   circlet, long braids, a bronze-studded leather jerkin over a mail shirt, a red and plaid woolen cloak,
+   a long sword held low and a round wooden shield with a bronze boss on her arm. Beside her rises an
+   ancient, lichen-covered standing stone. On the far bank, right of center and a little further off,
+   an Aurelian knight in full plate sits a heavy warhorse at the water's edge, the horse's front hooves
+   in the shallows, his lance upright, a crimson surcoat and crimson plume, his visor raised. They watch
+   each other across the water. Neither moves to attack: wary, proud, tense, a truce that could break.
+   Between them the river runs bright with the last of the sun. Behind the knight, far off on a crag above
+   the woods, a grey stone castle with a light in one window. Dark old oak and pine forest on both sides
+   of the valley; mist on the water; a raven on top of the standing stone. The upper fifth of the picture
+   is open sky, red and violet fading to gold, with nothing important in it; the lower edge is dark
+   riverbank and stones. Solemn, dramatic mood. No text, no lettering, no logos, no frame or border.
