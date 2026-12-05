@@ -1430,6 +1430,14 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    whole, the history title shortened). Round 2 is finished; next, step 4 of
    the new order: fresh-eyes reviews of the GAZ00 Player's Guide, then the DM's
    Book, then the Gods book.
+   **Paused 2026-12-05** after the GAZ00 Player's Guide's reader and editor
+   reports (7.5/10; 8.5/8), canon check stopped, to take up an outside
+   editorial review of the Valdren Player's Guide (8.4/10). Chosen from it, one
+   at a time: a front-of-book briefing (done: *Ten things to know first*, with
+   a hurry-up character box and *Saying the names*); tax, treasure and XP and
+   Kestrel's spellbook question; low-level jobs and a party-connections table;
+   going out unsung for everyone; fewer clever endings; serious gnomes; the
+   Temple of the Twelve's local goals, Lord Ciarán's rumor, maps as files.
    Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.

@@ -21,6 +21,59 @@ For all that, the March is a place of beginnings. Its roads are new, its lords h
 
 **How to use this book.** This guide tells what anyone who grew up in Valdren knows, from the old songs to the latest gossip: the March as its people believe it to be. Not all of it is true, and finding out which parts is up to you. Most chapters open with a shaded box of questions *for your character*: optional prompts for your backstory, not rules. To make a Valdrenese character, start with the Charted World *Player's Guide*, then see [Making a Valdrenese character](#making-a-valdrenese-character) for homeland notes, background tables and names.
 
+## Ten things to know first
+
+If you read nothing else before the first game, read this page. Everything here is told at greater length later in the book, and each point says where.
+
+**1. The March is young. The land is not.** Duke Aurek made the March of Valdren thirty years ago. The Tuath have lived in these valleys for two thousand years, and they remember all of it, mostly in song. ([History as the Valdrenese tell it](#history-as-the-valdrenese-tell-it))
+
+**2. Two peoples share it.** The Tuath keep the Old Faith, the clans and the old law of the groves. The Aurelians brought the roads, the courts and the ledgers, and the law is theirs. Between them stand the ford-children, of both blood, who have started calling themselves Valdrenese, and both sides watch them for it. ([The peoples of Valdren](#the-peoples-of-valdren))
+
+**3. Everyone knows the Hound.** A thousand years ago Cú Chulainn held the Ford of the Bolga against a horde of gnolls, and died on his feet, tied to a standing stone. "Hold the ford" still means *don't give way*. The Song says he will come again; the Cult of the Hound says he already has, and that he is the Duke. ([The Song of the Hound](#the-song-of-the-hound))
+
+**4. You are unsung.** When a Tuath comes of age, the family sings its line and leaves the youth's name out, until they earn a verse of their own. Many Aurelian families have taken up the custom. Most adventurers in the March are, one way or another, trying to be sung back in. ([Going out unsung](#going-out-unsung))
+
+**5. The gods answer.** The druids of the Old Faith, the priests of the Temple of the Twelve and the Mysteries of Hades all work real miracles, and each is sure the others have it wrong. ([The gods of Valdren](#the-gods-of-valdren))
+
+**6. The roads are the Duke's. The woods are not.** The Duke's patrols keep the roads by day. After dark, and off them, the March belongs to the goblins of the Gloamwood, the things in the old rings on the hilltops, and whatever else is out there. ([The land](#the-land))
+
+**7. Mind the Duke's Law.** Peace-tie your sword before you reach the Glasshaven gate. Keep your spells to yourself in Kestrel and Tairsey. And the Duke's tax men take a quarter of everything you earn, treasure included. ([Government, law and money](#government-law-and-money))
+
+**8. Hospitality is holy.** Any Tuath house will feed and shelter a guest, and a guest who steals from the house that fed him had better leave the March. Never offer to pay for it. Bring a gift, and be remembered. ([The peoples of Valdren](#the-peoples-of-valdren))
+
+**9. There is work, and it takes sides.** The Duke pays bounties, the Mysteries pay to have the dead laid, the gnomes hire caravan guards, and every village has a problem it can't solve alone. Every job also puts you on one side of an old quarrel. ([Who's hiring, and whose side you're on](#whos-hiring-and-whose-side-youre-on))
+
+**10. Not everything in this book is true.** This is the March as its people believe it to be. Finding out which parts are true is part of the adventure.
+
+> **Making a character in a hurry.** Follow the steps in the Charted World *Player's Guide*, and choose your people: Tuath, Aurelian, ford-child, Larrani elf, Brasshollow gnome or halfling. Then roll your family's standing, your home town and one thing from growing up, in [Making a Valdrenese character](#making-a-valdrenese-character), and decide one thing more: why you went out unsung, and who you mean to make sing about you. You don't need to know everything about Valdren to begin. Your character doesn't either.
+
+### Saying the names
+
+The Tuath names are Irish, and spelled the Irish way. Near enough:
+
+| Name | Say it |
+| --- | --- |
+| Tuath | TOO-uh |
+| Dún, as in Dún Mara | DOON |
+| Cú Chulainn | koo KHULL-in |
+| Scáthach | SKAW-hakh |
+| Lugh; Lughnasadh | LOO; LOO-nuh-suh |
+| Samhain | SOW-in |
+| Imbolc | IM-olk |
+| Goibhnie | GUV-nyeh |
+| Diancecht | DEE-an-kekht |
+| Saoirse | SEER-shuh |
+| Mairéad | mah-RAID |
+| Ciarán | KEER-awn |
+| Fiachra | FEE-akh-ruh |
+| Donnchadh | DUN-uh-khuh |
+| Tighearnach | TEER-nakh |
+| Ruairc | ROO-ark |
+| Dubhros | DUV-ross |
+| *Dia dhuit* | DEE-uh gwitch |
+
+*Kh* is the *ch* of Scottish *loch*.
+
 ## The Song of the Hound
 
 <div class="epigraph" markdown="1">
