@@ -389,6 +389,7 @@ export const PG = {
     "Nuada": "sword",
     "Oghma": "none (spells only)",
     "Dunatis": "sling",
+    "Diancecht": "spear",
     "Arawn": "club",
     "Cú Chulainn": "spear"
    },
