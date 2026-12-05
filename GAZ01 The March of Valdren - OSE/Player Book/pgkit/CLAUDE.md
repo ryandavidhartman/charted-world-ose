@@ -16,9 +16,10 @@ House style and conventions: `../../../GAZ00 The Known World - OSE/CLAUDE.md`.
   `spots_h3`). A new image needs an entry there.
 - `index.md`: the glossed index (term | names | gloss | home heading), as in
   GAZ00. Glosses use only what this book tells players.
-- `cover.jpg`: `../../images/valdren_cover.jpg`, the user's draft cover with
-  its painted "Marilenev" relettered "Mara's Rest" (original kept as
-  `valdren_cover_draft.jpg`).
+- `cover.jpg`: `../../images/valdren_cover.jpg`, the ford cover (raw render
+  `../images/cover_ford.png`). `style.css` lays a dark wash over its top fifth
+  (the `.cover` background's gradient) so the red title reads on the sunset.
+  The earlier cover is `valdren_cover_old.jpg`.
 - `img/map.jpg`: `../../images/valdren_overview_map.png`, our own redrawn
   overview (`../../../tools/redraw/redraw_hexmap.py` with `gaz01_overview.json`,
   which places the main towns and draws the key and scale bar), saved as JPEG.

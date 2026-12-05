@@ -120,7 +120,8 @@ S7. The calendar, festivals and customs: Customs — rendered and placed 2026-12
    A black ink illustration on a plain white background in the style of 1980s fantasy role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color, no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background. Square (1:1). A wedding at a tall standing stone in a sunlit grove. An old druid in a white robe with a gold torc binds the wrists of the couple together with a braided cord: the bride a dark-haired Tuath woman in a bright patchwork of colors, a yellow dress, a red sash and every bracelet and brooch her family owns, the groom a young Aurelian man with cropped hair and a full beard, in a plain, neat tunic and short cloak in two quiet colors. Behind the bride her big Tuath family cheer and wave cups; behind the groom his Aurelian parents, in sober two-color clothes, stand together, the father holding a sealed marriage contract. Garlands on the stone. Joyful, warm mood. Inspired by Celtic handfasting, respectful, no caricature.
 
 
-COVER (new, written 2026-12-05; not yet rendered). It replaces images/valdren_cover.jpg, the user's draft,
+COVER (written 2026-12-05; rendered and placed 2026-12-05, raw file images/cover_ford.png, with a dark wash
+over its top in style.css so the title reads). It replaces images/valdren_cover.jpg, the user's draft,
 which an outside review scored 7.5/10 for crowding (the face, map, castle, ruin and figures all compete).
 It keeps the nod to TSR's GAZ1 cover, the native warrior and the conqueror's knight, but sets them in one
 real place: the ford. The page is 8.5 x 11 in. portrait, with the title lettered over the top fifth and the

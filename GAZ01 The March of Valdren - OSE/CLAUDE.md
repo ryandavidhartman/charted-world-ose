@@ -6,8 +6,9 @@ outlines and steps are in `../NEXT_STEPS.md` item 12; the names are in
 `../planning/name-mapping.md` ("Valdren (GAZ1 regional books)").
 
 - `images/`: the user's own art for these books: `valdren_cover.jpg` (the
-  cover, its painted map relettered "Mara's Rest"), `valdren_cover_draft.jpg`
-  (the original, as painted for the October drafts) and
+  cover, the ford, 2026-12-05), `valdren_cover_old.jpg` (the earlier cover,
+  its painted map relettered "Mara's Rest"), `valdren_cover_draft.jpg` (that
+  one as painted for the October drafts) and
   `valdren_overview_map.png` and `valdren_detail_map.png` (our redraws of
   GAZ1's overview map and its big hex map).
 - Sources (not in git, in `../reference/gaz01/`): TSR's GAZ1 PDF and map
