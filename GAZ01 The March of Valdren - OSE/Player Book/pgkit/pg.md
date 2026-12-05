@@ -368,19 +368,23 @@ Glasshaven is the capital, the March's only city and its only real port, sprawle
 
 The Duke rules the city directly, through his **Lord Reeve**, Lord Lucan Tormaris, the busiest man in the city. Two rules catch visitors. Every weapon but a dagger must be **peace-tied** into its sheath with a cord, bows unstrung and axes hooded; draw an untied blade in the city and you have committed a Class 1 crime before you've hit anyone, and a Class 4 one the moment you do. And spells may be cast freely, but casting one on someone who doesn't want it is a crime too, and the City Guard will want to know exactly what that spell was for. At festival times, everyone entering the gates pays a toll of eight towers.
 
-**Castle Valdren** stands on the hill above the bay: the **High House**, where the Duke's family lives, and below it the **Petition Hall**, where the March is actually governed and where petitioners who got past the ministers queue from dawn. Down the slope stand the Guard's barracks and the stump of the old Mara palace, empty since the empire took the town. Below the castle spreads **the Brow**, the rich quarter, all brick streets and walled gardens, with **Envoys' Row** where the foreign ambassadors live. Then comes **Redbrick**, named for its brick-paved high road: comfortable houses, Aurelian clerks and merchants, and the city's word for anything well made. ("That's a redbrick boot.")
+A stranger sees Glasshaven as a maze of quarters; the plan after this chapter shows them all, and [Appendix: Glasshaven street by street](#appendix-glasshaven-street-by-street) names every one. A native sees a handful of places where things happen.
 
-**The Exchange** is the heart of the city and never sleeps: inns, taverns, smiths, sages, scribes, alchemists, mercenaries for hire, and shopkeepers who live over their shops and will sell you a rope at midnight if you knock hard enough. The **Broad Market** next to it is all stalls and carts by day and must be swept bare by dark, and smaller markets serve the Brow and Northside. The Broad Market's most famous performer is **Donnchadh, Prince of Beggars**, who holds court there and knows everything that happens in it. The **Little Exchange** to the north is smaller, but it's where to go for spices, foreign food and anything strange.
+**The Petition Hall.** On the hill of **Castle Valdren**, below the High House where the Duke's family lives, stands the hall where the March is actually governed. Petitioners queue at its door from dawn, every day of the week, hoping to reach open court on Nightsday: farmers with a boundary stone in the cart, widows with a dead son's last letter, Tuath elders with complaints older than the Duke. Some have queued for a month. A few have queued for years, and the guards know them by name.
 
-In the middle of the city lies **the Dún**, the old Tuath town: narrow lanes, the **Mara Oak** in its walled grove where the Old Faith keeps its rites, and **Omen Lane**, where fortune-tellers, charm-sellers and hedge-wizards hang out their signs. Along its eastern edge, the **Warren** is the oldest, poorest and most crooked part of the city, a maze where the City Guard goes in fours or not at all. Everyone knows that the **Low Court**, the thieves of Glasshaven, meets somewhere under the Warren, and that a word dropped in the right tavern there will reach the **King Below**.
+**The Exchange.** The city's heart never sleeps. Here are the inns and the sages, the scribes and alchemists, and the mercenaries who stand by the Exchange well with their swords peace-tied and their prices chalked on their shields. The Broad Market beside it belongs, as far as anyone can tell, to **Donnchadh, Prince of Beggars**, who holds court on its steps and never forgets a face. The merchants pay him to keep his people off their doorsteps. Everyone says the City Guard pays him too, more quietly, to tell them who came to town.
 
-The old **Mara Wall**, still sound, rings all of this, and **Northside** and **the Strand** too, the plain streets north and south of the middle where servants, laborers and sailors live. **Westgate Row**, a gauntlet of stables, inns and cookshops, runs the length of the inner city, from the north gate in Northside down to the Strand. Beyond the Mara Wall, the city kept growing, so thirty years ago the Duke built the **New Wall** around the growth: the **Strangers' Ward** by the North Road, where the elves, the dwarves, the halflings, the Callowmerians and everyone else not Tuath or Aurelian end up living, each street with its own gang and its own grudges; more of the Strand, in a ragged strip along the south; and on the west, the **Duke's Chase**, the ducal family's walled hunting park, whose gamekeepers shoot poachers.
+**The Dún.** In the middle of the Aurelian city, the old Tuath town survives: lanes that still bend around houses pulled down a century ago, and at their heart the **Mara Oak** in its walled grove, where the druids keep the Old Faith's rites in sight of the Duke's castle. On festival nights the whole Dún turns out with torches, and the Aurelians who live nearby close their shutters. Down **Omen Lane** the fortune-tellers, charm-sellers and hedge-wizards hang out their signs, and ladies of the Brow come there veiled, after dark, to have their palms read.
 
-The harbor is a sheltered pool inside the walls, opening onto the Glasswater through the **Water Gate**. On its shores stand the **Duke's Docks**, where the warships lie, and the **Beacon**, the watchtower whose fire guides ships in at night. Outside the walls, along the riverbank, runs the **Long Quay** of piers, warehouses, shipyards and fish markets, where passage abroad is booked and every rumor in the Charted World lands first. The **Tidefort** holds an island in the river, facing the Water Gate.
+**The Warren.** Along the Dún's eastern edge lies the oldest, poorest and most crooked quarter in the city, where the City Guard goes in fours or not at all. Everyone knows that the **Low Court**, the thieves of Glasshaven, meets somewhere beneath it, and that a word dropped in the right tavern will reach the **King Below**. Nobody agrees which tavern is the right one. People who ask too often are found in the harbor.
 
-**Temples and halls.** The Temple of the Twelve's marble temple stands in the Brow. The **House of Keys**, the great church of the Mysteries of Hades, towers over the Mysteries' own walled quarter southeast of the harbor, and the Grey Lantern drills behind the walls of the **Lantern Hall** beside it, loudly enough to hear from the street. The **Collegium**, Glasshaven's guild of wizards, keeps a plain stone tower and a barn-sized school in the Strand, and its guildmaster, **Telamon**, is also the Duke's own wizard.
+**The Long Quay.** Outside the walls, along the river, runs a mile of piers, warehouses, shipyards and fish markets. Every ship that comes to the March ties up here, and every rumor in the Charted World lands here first. A captain on the Quay will sell passage anywhere, and a few will not ask what is in your baggage. The Duke's customs men count every barrel that passes the Water Gate, which is why so much of the March's trade comes ashore instead in the coves to the west.
 
-**Where to drink.** Everywhere. But everyone has heard of the **Nightshade**, in Northside a step from the Exchange, the city's most notorious inn, where the dancing is good, the wine is better, and the conversations in the back rooms are best not overheard.
+**The House of Keys.** Southeast of the harbor, the great church of the Mysteries of Hades towers over its own walled quarter, the black iron key above a door three stories high. Next door, behind the walls of the **Lantern Hall**, the knights of the Grey Lantern drill loudly enough to be heard in the street. Every week a cart comes in from some village with a haunting, and when the knights are stretched thin, the Mysteries hire swords. They pay well. They also ask what you have done lately, and they expect an honest answer.
+
+**The Strangers' Ward.** When the city outgrew the old Mara Wall, the Duke built a new wall around the overflow, and everyone who is neither Tuath nor Aurelian ended up inside it: elves, dwarves, halflings, Callowmerians and the rest. Each street has its own gang and its own grudges, and a quarrel between two streets has closed the North Gate for a day.
+
+**The Nightshade.** Glasshaven has more taverns than churches, but everyone has heard of the **Nightshade**, a step from the Exchange: the city's most notorious inn, where the dancing is good, the wine is better, and the conversations in the back rooms are best not overheard.
 
 ### Kestrel
 
@@ -768,6 +772,35 @@ Roll 1d20 for what your character has heard lately, or let your DM roll for what
 | **Tuathian** | The Aurelian word for the Tuath and their tongue |
 | **unsung** | A youth sent out to make their way, not yet sung back into the family; by extension, any adventurer |
 | **Valdrenese** | A native of the March, of whatever people; said most readily by ford-children and by Valdrenese abroad |
+
+## Appendix: Glasshaven street by street
+
+Every quarter and landmark of the capital, for finding your way. The plan of the city follows [Towns and baronies](#towns-and-baronies); the places where things happen are under [Glasshaven](#glasshaven).
+
+| Place | Where | What's there |
+| --- | --- | --- |
+| **Castle Valdren** | The hill above the bay | The **High House**, the Duke's family's home; the **Petition Hall**, where the March is governed; the Guard's barracks; the stump of the old Mara palace, empty since 900 |
+| **The Brow** | Below the castle | The rich quarter: brick streets, walled gardens, the Temple of the Twelve's marble temple |
+| **Envoys' Row** | The Brow | Where the foreign ambassadors live |
+| **Redbrick** | Below the Brow | Comfortable houses of Aurelian clerks and merchants, on a brick-paved high road; the city's word for anything well made ("that's a redbrick boot") |
+| **The Exchange** | The middle of the city | Inns, taverns, smiths, sages, scribes, alchemists and mercenaries for hire; shopkeepers who live over their shops |
+| **The Broad Market** | Beside the Exchange | Stalls and carts by day, swept bare by dark |
+| **The Little Exchange** | North of the Exchange | Spices, foreign food and anything strange |
+| **The Dún** | The middle of the city | The old Tuath town; the **Mara Oak** in its walled grove; **Omen Lane**, of fortune-tellers and charm-sellers |
+| **The Warren** | The Dún's eastern edge | The oldest, poorest, most crooked quarter |
+| **Northside** | North of the middle | Plain streets of servants, laborers and sailors; the North Gate; the **Nightshade** |
+| **The Strand** | South of the middle, and along the south wall | More plain streets; the **Collegium**, Glasshaven's guild of wizards, in a stone tower and a barn-sized school, under **Telamon**, the Duke's wizard |
+| **Westgate Row** | From Northside to the Strand | Stables, inns and cookshops the length of the inner city |
+| **The Mara Wall** | Around the inner city | The old wall, still sound |
+| **The New Wall** | Around the outer city | Built thirty years ago around the city's growth |
+| **The Strangers' Ward** | By the North Road, inside the New Wall | Elves, dwarves, halflings, Callowmerians and everyone else |
+| **The Duke's Chase** | The west, inside the New Wall | The ducal family's walled hunting park; its gamekeepers shoot poachers |
+| **The harbor** | Inside the walls | A sheltered pool, opening onto the Glasswater through the **Water Gate** |
+| **The Duke's Docks** | The harbor | Where the March's warships lie |
+| **The Beacon** | The harbor | The watchtower whose fire guides ships in at night |
+| **The Tidefort** | An island in the river | Facing the Water Gate |
+| **The Long Quay** | Outside the walls, along the river | Piers, warehouses, shipyards and fish markets; passage abroad |
+| **The House of Keys** | Southeast of the harbor | The great church of the Mysteries of Hades, in its own walled quarter, with the Grey Lantern's **Lantern Hall** beside it |
 
 ## Appendix: A short history of the Charted World
 

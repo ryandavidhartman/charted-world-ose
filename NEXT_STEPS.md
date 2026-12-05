@@ -1380,7 +1380,19 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    (re-render) and 8–11. 40 pp.
    **Tone pass (2026-12-04):** 56 lines rewritten to cut gags and comic
    exaggeration (the dye-works, the fish's opinion, the road curves...),
-   keeping the peoples' sayings and the wit that comes from character. Next: step 5, the DM's Book. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
+   keeping the peoples' sayings and the wit that comes from character.
+   **Engagement ideas (decided 2026-12-04):** "People you might meet" (named
+   Valdrenese with reputations and rumors) goes in the DM's Book; "Prices and
+   goods of the March" becomes a Player's Guide appendix; in-world tales
+   become one large story told across all the gazetteers (shape to be settled).
+   **Engagement rework (begun 2026-12-04):** an audit found the dull parts are
+   catalogues, procedure and chronicle (about 8–10 pp., mostly ch. 7–8). The
+   fix: chapters keep what has a conflict, a person or a question; complete
+   reference moves to appendices. Done: Glasshaven (eight places with something
+   happening; new appendix *Glasshaven street by street*). Next: the law
+   chapter, then the other catalogues (gods list, towns, land), then the
+   chronicle parts of the history. The story across the gazetteers waits
+   until after the rework. Next: step 5, the DM's Book. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
 5. **DM's Book**: narrator profile and a prototype spread first, then the

@@ -33,7 +33,7 @@ Teodor | Teodor | The Duke's younger son, fourteen in 1000 AC. | The Aurelians' 
 Alexios Korvane, Lord | Korvane | The Duke's cousin, who commands the army. | Who rules
 Kyros Thessalon, Admiral | Thessalon | Commander of the March's navy. | Who rules
 Lucan Tormaris, Lord | Tormaris | Lord Reeve of Glasshaven. | Glasshaven
-Telamon | Telamon | Guildmaster of the Collegium and the Duke's wizard. | Glasshaven
+Telamon | Telamon | Guildmaster of the Collegium and the Duke's wizard. | Appendix: Glasshaven street by street
 Theron Jorvane, Patriarch | Jorvane | Founder of the Mysteries of Hades in Valdren. | The Mysteries of Hades
 Galen Orsinius, Patriarch | Orsinius | A leader of the Mysteries who would outlaw the Old Faith. | The Mysteries of Hades
 Konrad von Raske, Baron | von Raske | The Iron Crow, the Duke's cousin, lord of the Iron Crow Barony. | The Iron Crow Barony
@@ -85,7 +85,7 @@ Strangers' Ward | | Glasshaven's quarter for foreigners and everyone else. | Gla
 Long Quay | | Glasshaven's riverside of piers, warehouses and fish markets. | Glasshaven
 House of Keys | | The great church of the Mysteries in Glasshaven. | Glasshaven
 Mara Oak | | The Old Faith's walled grove in the Dún. | Glasshaven
-Collegium, the | Collegium | Glasshaven's guild of wizards. | Glasshaven
+Collegium, the | Collegium | Glasshaven's guild of wizards. | Appendix: Glasshaven street by street
 Nightshade, the | Nightshade | Glasshaven's most notorious inn. | Glasshaven
 Low Court, the | Low Court | The thieves of Glasshaven. | Glasshaven
 Shroud, the | Shroud | The masked society the Dún won't discuss. | Money
