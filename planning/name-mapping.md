@@ -705,6 +705,10 @@ Lesser GAZ1 characters are renamed as the books need them.
 |---|---|
 | Golden Court | the Sky Court |
 | Land of Black Sand | the Glass Steppe |
+| the Sonora (Vesthavn's crown, GAZ7) | the Hearthcrown |
+| Fort Runnels (GAZ11) | Fort Harrowell |
+| Haradith of the Tall Cedars (GAZ4) | Haddon Saltblood |
+| Battle of Fire Rock (GAZ8) | Battle of Cinder Tor |
 | the Keshak | the Kheshig (the real Mongol guard) |
 | Overland Trade Route | the Steppe Road |
 | Baka (first khan) | Bayan |

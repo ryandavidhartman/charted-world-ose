@@ -35,7 +35,7 @@ A family that wrote it down, I thought, is a family that went looking.
 
 In 997 a prince of Veyrecourt died suddenly, and his heirs sold his collection at auction, as they do there, in a hall full of wizards bidding through servants. I went, because I go to everything. Lot forty-one was "a small gray star of stone, elven, from the hills". I held it at the viewing. It was the size of my palm and the right shape, and it was warm, as warm as a hand.
 
-The Elder Sign I held in Deepcairn was cold. I do not know which of the two that should frighten me more.
+The Elder Sign I held in Deepcairn was cold. I do not know which of the two should frighten me more.
 
 I bid. So did a servant at the back of the hall, for a master he would not name, and he went to ten times my limit without blinking. Afterward, the heirs told me cheerfully that they had never found their father's body.
 
@@ -331,7 +331,7 @@ I have never seen a picture of our god. We have none.
 
 **A god of the sea.** He brought us over the water, and his sign is a ship's wheel. But every sea god I know of has a name, and a temple, and no reason to hide.
 
-**Maldred himself.** A prophet who promised to return, prayed to for two thousand years: I told in *Raised by Prayer* how that can make a god. But our clerics' spells came from the first year, before anyone prayed to Maldred, and he never once asked to be worshipped.
+**Maldred himself.** A prophet who promised to return, prayed to for two thousand years: I told in *Raised by Prayer* how that can make a god. Half the poor islands believe it now, and the guilds do not like what they hear from them: that when Maldred comes back he will want to see the ledgers. But our clerics' spells came from the first year, before anyone prayed to Maldred, and he never once asked to be worshipped.
 
 **One of Nekhara's gods.** Khaemthot once sent me, at my asking, the names of every god Amaret still keeps: forty-one of them. I have prayed to each of them by name, once, in order, on forty-one nights. Nothing was different on any of them. I do not know whether that means he is none of them, or that he answered every night as he always does, and I did not know what to listen for.
 

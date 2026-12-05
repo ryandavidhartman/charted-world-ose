@@ -68,13 +68,13 @@ A saying of the Saltmere factors, taught to every ship's boy, as it was to me in
 
 My name is Hesper Cadwell. I have been a ship's boy, a mate, a captain and, since 980 AC, a merchant-prince of the Saltmere Compact, which means I have a license, a signet ring, a counting-house in Brinehold, and a great many opinions. I am fifty-five years old and have retired from the sea, more or less. This is the year Aurelion turns a thousand, and my own nation a hundred and fifty, and it seemed a good year to close my accounts.
 
-I have bought a great many things in thirty years at sea: pepper, amber, Deepcairn steel, a Torghul saddle I still cannot sit in. The dearest cargo I ever carried was a story, and I have been buying them ever since. This ledger is the whole hold, opened. You have paid too much for it, I am sure, but you will find nothing in it I did not pay more for first.
+I have bought a great many things in thirty years at sea: pepper, amber, Deepcairn steel, a Torghul saddle I still cannot sit in. The dearest cargo I ever carried was a story, and I have been buying stories ever since. This ledger is the whole hold, opened. You have paid too much for it, I am sure, but you will find nothing in it I did not pay more for first.
 
 ### Why a trader
 
 You may wonder why a Saltmere trader should be the one to sell the world its own history. The answer is that we were the only ones going everywhere.
 
-For a hundred years, from 890 AC until Guild Master Oren Ventrel repealed it, the Closed Harbor Edict kept foreigners out of the Saltmere isles. It did not keep Saltmerers in. Our ships went to every port in the Charted World and to some beyond it, and in every port someone wanted something, and in every port someone had a story to sell. I bought them as I bought pepper: by weight, by quality, and with an eye for forgeries.
+For a hundred years, from 890 AC until ruling guild master Oren Ventrel repealed it, the Closed Harbor Edict kept foreigners out of the Saltmere isles. It did not keep Saltmerers in. Our ships went to every port in the Charted World and to some beyond it, and in every port someone wanted something, and in every port someone had a story to sell. I bought them as I bought pepper: by weight, by quality, and with an eye for forgeries.
 
 Now our harbors are open, and my own people know almost nothing of the world they are sailing into. That is my public reason for writing. Knowledge is a cargo like any other, and I mean to sell this one.
 
@@ -113,4 +113,4 @@ I have put the world beyond the world first, its gods and the things beneath the
 
 Where I am wrong, and I am sure I am wrong in places, I am told that a later hand has marked it. I do not mind. Correct me. That is what a ledger is for.
 
-*Hesper Cadwell, merchant-prince of the Saltmere Compact, at her counting-house in Brinehold, Thawmoon 1000 AC.*
+*Hesper Cadwell, merchant-prince of the Saltmere Compact, at her counting-house in Brinehold, Harvestmoon 1000 AC.*

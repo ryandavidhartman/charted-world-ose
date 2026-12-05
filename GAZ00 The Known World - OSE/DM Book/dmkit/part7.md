@@ -9,7 +9,7 @@ Which powers each people honors, for quick reference. *Gods of the Charted World
 
 ### Principles
 
-- **The Unmade and the demons.** Demons exist, as *Deities & Demigods* describes them (Lolth, Yeenoghu, Demogorgon and the like), but they are lesser powers. The great enemy is the Unmade, bound beneath the world by the gods and loosened by every rite their cults perform. They are the same everywhere, though cultures remember them in their own myths.
+- **The Unmade and the demons.** Demons exist, as *Deities & Demigods* describes them (Yeenoghu, Demogorgon, Orcus and the like; Lolth, once one of them, is now a goddess), but they are lesser powers. The great enemy is the Unmade, bound beneath the world by the gods and loosened by every rite their cults perform. They are the same everywhere, though cultures remember them in their own myths.
 - **Alignment.** Every god's OSE alignment is the one given in *Gods of the Charted World*.
 - **Naming.** Gods keep the names *Gods of the Charted World* gives them. Pantheons drawn from living traditions are presented as fictional cultures of the Charted World and treated with respect.
 - **Speaking a name.** Speaking one of the Unmade's names aloud has a 5% chance of being heard (25% for Hastur). A power that hears its name sends something to kill the speaker.

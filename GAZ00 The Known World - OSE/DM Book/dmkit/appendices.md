@@ -192,6 +192,8 @@ The turning points of the Charted World's history, from the dawn of the sentient
 
 <span class="d">991 AC</span> Oren Ventrel reopens Saltmere.
 
+<span class="d">999 AC</span> Amaret's pharaoh reopens the temple of Set.
+
 <span class="d">1000 AC</span> **The present.** Aurelion's millennium. The Binding is weakening, Nyarlathotep walks free, and Veyrecourt walks Ys-Morath's road.
 
 </div>
@@ -435,7 +437,7 @@ These four centuries make most of the modern nations. Corallis breaks free of Au
 | 841 AC | The dwarves found the port of Hammerhold. |
 | 845–875 AC | Veyrecourt builds its Arcanum of Veyre (845–875). In 858 nobility is restricted to wizards, council members become hereditary princes, and the republic becomes the Principalities of Veyrecourt; in 859 non-wizard nobles are expelled and a rebellion crushed. |
 | 846 AC | An orc horde from the Shattered Reach loots and destroys Alderwick. |
-| 850–862 AC | The Council of Saltmere refines its government and creates the office of ruling guild master; Mirabel Ventrel is the first. Harsh immigration laws pass. Saltmere dates its nationhood from 850. |
+| 850–862 AC | The Council of Saltmere refines its government and creates the office of ruling guild master; Mirabel Ventrel, an elf of the Ventrel clan, is the first. Harsh immigration laws pass. Saltmere dates its nationhood from 850. |
 | 867 AC | Corallis's Council of Lords adopts the Wailani custom of choosing leaders by ordeal. Each year, champions undergo the Trial of the Fire Mountain, a sacred ordeal on the slopes of Pele's volcano overseen by the kahuna, and the man and woman who prevail rule as Fire-King and Fire-Queen for a year alongside the Council. |
 | 880 AC | Fire Island is closed to shipping; the thieves' guild secretly makes Wrecker's Cove a pirate base there. |
 | 890 AC | Ruling guild master Mirabel Ventrel's Closed Harbor Edict bans immigration and most visitors to Saltmere. |
@@ -458,11 +460,11 @@ The last century brings Aurelion's conquest of Tuathia, Callowmere's merchant re
 | 935 AC | Corallis opens the Trial of the Fire Mountain to any outsider who swears allegiance to the kingdom. |
 | 938–956 AC | Hallvard Thorsson is born in Farstrand to an Aurelian mother and a Vesthavn father (938). In 956 he becomes a gladiator in Aurelion, fighting as Galerius Varro and later called Galerius the Brave. |
 | c. 940–950 AC | Every Saltmere trading ship now sails under a merchant-prince with marines aboard. In 950 Saltmere signs neutrality pacts with most mainland nations. |
-| 944 AC | A halfling army surprises an orc horde gathering north of Thistlemoot and routs it at the Battle of Fire Rock. |
+| 944 AC | A halfling army surprises an orc horde gathering north of Thistlemoot and routs it at the Battle of Cinder Tor. |
 | 948 AC | Aurek Valdren III is born, heir to the small but wealthy Aurelian duchy of Kantakos. |
 | 949 AC | Vardon Mercer becomes Chancellor of Callowmere after Rosalind Marrow's death. |
 | 950 AC | The Sundvik jarls, meeting at the Council of Sundvik, form the Hjartar League, creating the Sundvik Jarldoms. Treaties with Vesthavn and Qasirah help secure the Steppe Road through Vardhold and pressure Austrheim to stop raiding the coasts. Austrheim answers by allying with Aurelion. |
-| 957 AC | Haddon of the Tall Cedars becomes the first outsider to survive the Trial of the Fire Mountain and win the Fire Crown, and she prevails in 12 of the next 14 years. |
+| 957 AC | Haddon Saltblood becomes the first outsider to survive the Trial of the Fire Mountain and win the Fire Crown, and she prevails in 12 of the next 14 years. |
 | 959–962 AC | A new war breaks out between Aurelion and Caelanthe. Angered by a broken trade treaty, Caelanthe's Emperor Orlian IV overruns Aurelian holdings on the Isle of Daybreak (959). The next spring his forces storm Aurelion and kill Emperor Severinus V. Galerius the Brave, a gladiator, leads the city's survivors in a wild counterattack that drives the Caelanthines out. He marries Severinus's daughter Severina, assassinates generals until the army is his, has every known knight of the Order of the Silver Wyvern executed, and becomes Emperor Galerius I. He retakes the Isle of Daybreak cities within two years, though Farstrand declares its independence. In Caelanthe, the Grand Council turns against the defeated Orlian IV, and he steps down for his daughter, Seraphine the Wise. |
 | 965 AC | Mirabel Ventrel is assassinated; the guild leaders rule as regents until Oren Ventrel comes of age. |
 | c. 970 AC | Rashid the Lampbearer, a water-carrier, preaches in the markets of Al-Qasir that the gods are powers, not masters, and that the Lamp, the light of truth, lives in every person. The priests of Yarhibol have him exiled to the deep desert, and he is never seen again, but the Path of the Lamp spreads through the cities. Its followers say the Lamp is the Maker's own light. |
@@ -473,7 +475,7 @@ The last century brings Aurelion's conquest of Tuathia, Callowmere's merchant re
 | 977–984 AC | A breakwater is built around the city of Port Corallis. In 980 the Council of Lords becomes the Corallis Tribunal, part elected and part appointed. |
 | 979–986 AC | Duke Aurek marries Lady Theodora Calvaris (979). Their children are born: Irina (980), Marcus (982) and Teodor (986). |
 | 980 AC | Shub-Niggurath's lycanthropes reappear in Saltmere, raising fears that some escaped the Harrowing of Greyholm. |
-| 981 AC | Several thousand orcs and goblins attack Fort Runnels, the last Callowmere fort to come under direct assault. |
+| 981 AC | Several thousand orcs and goblins attack Fort Harrowell, the last Callowmere fort to come under direct assault. |
 | 984–990 AC | Orghai unites the clans of the Merget tribe (984). The Merget defeat the warring Mangut clans and put every Mangut male to the sword (985), and Orghai Khan wipes out the Khajin (986). The other clans band together into tribes for protection and fight one another (987–990). |
 | 985 AC | Empress Seraphine turns west and builds a new fortress city on the ruins of Cape Caela in Frostholm. |
 | 988 AC | After Galloway's death the Merchants' Council names Benedict Marrow, great-grandson of Edmund and Rosalind, Chancellor. |
@@ -482,6 +484,7 @@ The last century brings Aurelion's conquest of Tuathia, Callowmere's merchant re
 | 990 AC | Emperor Galerius I turns on the Southern Wilds of the southern continent and begins conquering its barbarian tribes one by one, a campaign still under way in 1000 AC. |
 | 991–996 AC | Orghai Khan helps the Borgai against the Khoyat; the Borgai accept him as their rightful ruler, and the surviving Khoyat swear allegiance (991). The Ugrai ask his help against settlers from the Skaldmark Freeholds, who are slaughtered (994). When the Tayan attack the Yaghai and lose, Orghai aids them in exchange for vassalage; the Yaghai, fearing defeat, join him too, the other tribes quickly follow, and Orghai is proclaimed Khan of Khans. The Kheshig is formed (996). |
 | 992 AC | Seraphine gives in to her son Lucenne's demands for a kingdom of his own, making him King of Frostholm at the city of Caela, with wide autonomy. |
+| 999 AC | In Amaret, Pharaoh Nebkharu XXIII reopens an old temple of Set, empty since before anyone can remember, for "night rites", and his queen attends him there each night. |
 | 1000 AC | The present. Aurelion celebrates its millennium. Deepcairn counts year 1492 since Stonegate Pass under Thorvast XV. Saltmere marks 150 years of nationhood. Qasirah flourishes under sultans of the Ulema faction, while the Path of the Lamp challenges the temples of the old faith. |
 | 1000 AC | Aurelion is ruled by Emperor Galerius I, Caelanthe by Empress Seraphine the Wise. They squabble in Frostholm, on the Isle of Daybreak and on the eastern sea-routes, but there has been no major war for forty years, and many believe one is due. Amaret, on the Isle of Daybreak, is a Caelanthine subject kingdom ruled by its pharaoh, Nebkharu XXIII. In secret he serves Set, god of evil and the night, whom his hidden cult calls the Black Weaver, and his young queen Tiyanet is Set's centuries-old daughter, part vampire and part giant spider. |
 | 1000 AC | In the Fjordlands, Vesthavn is a modern, independent trading nation. Austrheim is a powerful, warlike and culturally barbaric ally of Aurelion. Sundvik remains a weak league of feuding jarls, preyed on by giant clans and Austrheim pirates. |

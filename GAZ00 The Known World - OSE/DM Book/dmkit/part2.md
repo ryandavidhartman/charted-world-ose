@@ -929,7 +929,7 @@ Carved over the door of an old Morathine house in Veyrecourt. The fire-adept who
 
 Veyrecourt sells nothing I want and buys everything I have. It is a land of wizard-princes, a dozen peoples each in a principality of its own, and every one of them is sure it should rule the rest. One people is surer than all the others, and has been sure for six hundred years: the **Morathine**. In 1000 AC they hold a single principality, under the old house of **Haalendoorn**, and they will still tell you, over a very good dinner that you will pay for later, that the whole land is theirs.
 
-They have a reason, of a kind. They came first, and they came from further away than anyone.
+They have a reason, of a kind. They came first, and they came from farther away than anyone.
 
 ### The edge of the ice
 

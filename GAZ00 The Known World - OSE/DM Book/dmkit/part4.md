@@ -164,7 +164,7 @@ In 550 AC a wizard named **Vellodrin**, working alone, opened gates into another
 The elves burned his papers. They missed one page, which a Callowmere bookseller sold me in 986 for more than it was worth, because the writing on it was in no hand he knew. I showed it to the Morathine fire-adept.
 
 <div class="voice" markdown="1">
-That is the Lords' hand, madam. Put it away. No: put it further away than that.
+That is the Lords' hand, madam. Put it away. No: put it farther away than that.
 
 The Morathine fire-adept, Veyrecourt, 987 AC. Free; he would not touch the page to read more.
 {: .attr }
@@ -444,7 +444,7 @@ What follows is a story, and I bought it as one. The man it happened to is dead,
 
 In 951, a salt caravan of forty camels crossing the deep desert of Qasirah was caught in a sandstorm that blew for three days. Its youngest guide was a Sahruni of nineteen named **Tariq**. When the wind dropped, on the fourth morning, the caravan was standing in the street of a city.
 
-It had not been there on the way out. It was built of black stone, and it went on further than he could see: towers without windows, and walls with no corners, and broad ramps where any city of men would have stairs. The doorways were round, and twice the height of a man, and the lowest of them began a man's height off the ground. Tariq said it looked like a city built by someone who did not walk.
+It had not been there on the way out. It was built of black stone, and it went on farther than he could see: towers without windows, and walls with no corners, and broad ramps where any city of men would have stairs. The doorways were round, and twice the height of a man, and the lowest of them began a man's height off the ground. Tariq said it looked like a city built by someone who did not walk.
 
 I have seen Nekhara's ruins in that desert, the temple doors and the faceless statues. This was not one of them. Nekhara built for men.
 

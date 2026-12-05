@@ -8,7 +8,7 @@ The nations of the Charted World in 1000 AC, for quick reference. The spreads th
 | --- | --- | --- | --- | --- |
 | **March of Valdren** | Duke Aurek Valdren III | The Old Faith of the Tuath (the Celtic gods); the Aurelians' Greek gods and the Mysteries of Hades | A Celtic land being remade by the empire, its two peoples uneasy; vampire-haunted woods and the Iron Crow Barony. | [entry](#the-march-of-valdren)<br>[secrets](#march-of-valdren) |
 | **The Five Hollows** | Council of the five Sheriffs | Yondalla | The halfling homeland, won back from orcs and dwarves in three Risings. | [entry](#the-five-hollows) |
-| **Kingdom of Corallis** | Fire-King and Fire-Queen, chosen yearly by the Trial of the Fire Mountain, with the Tribunal | The akua of the isles; settlers' imported gods | A free island realm of convicts' heirs and privateers; Starwatch Isle's dragon ships. | [entry](#corallis)<br>[secrets](#kingdom-of-corallis) |
+| **Kingdom of Corallis** | Fire-King and Fire-Queen, chosen yearly by the Trial of the Fire Mountain, with the Tribunal | The akua of the isles; settlers' imported gods | The Wailani islanders, with convicts' heirs and privateers beside them; Starwatch Isle's dragon ships. | [entry](#corallis)<br>[secrets](#kingdom-of-corallis) |
 | **Saltmere Compact** | Ruling guild master Oren Ventrel | The Greek gods (Poseidon and Hermes); the elven and dwarven beliefs; Maldredism | An island trading federation of guilds, merchant-princes and secret privateers. | [entry](#saltmere)<br>[secrets](#saltmere-compact) |
 | **Republic of Callowmere** | Merchants' Council; Chancellor Benedict Marrow | The Nehwon gods, and a marketplace of every faith | A merchant republic of every creed, where dark cults hide most easily. | [entry](#callowmere)<br>[secrets](#republic-of-callowmere) |
 | **Elves of Sylvaine** | King Iriel | The elven gods, Rillifane and Corellon above all | The elven forest kingdom of the Tree of Life, with a guilty kinship to the Ysari. | [entry](#sylvaine)<br>[secrets](#elves-of-sylvaine) |
@@ -44,11 +44,11 @@ Painted over the door of a chandler's in Brinehold. He would not sell me the doo
 
 ### The March of Valdren
 
-Valdren is an old land with a new duke, and you can see the join from the harbor. Glasshaven was a Tuath trade town of five hundred souls a century ago; Aurelion took it, renamed it, and in 970 the emperor traded it to **Duke Aurek Valdren** for his ancestral lands, which tells you what the emperor thought it was worth. The duke has spent thirty years proving him wrong. He builds roads, and I sell him the nails. What he wants, I think, is a crown of his own: he pays the emperor's taxes early, and talks a great deal about the autonomy the emperor promised him.
+Valdren is an old land with a new duke, and you can see the join from the harbor. Glasshaven was a Tuath trade town of five hundred souls a century ago; Aurelion took it, renamed it, and in 970 the emperor traded it to **Duke Aurek Valdren** for his ancestral lands, which tells you what the emperor thought it was worth. The duke and his duchess, **Theodora**, have spent thirty years proving him wrong. He builds roads, and I sell him the nails. What he wants, I think, is a crown of his own: he pays the emperor's taxes early, and talks a great deal about the autonomy the emperor promised him.
 
-There are two peoples in Valdren, and they do not marry much. The Aurelians run the towns and the courts. The Tuath, who were here first, farm the valleys, keep the groves, and wait. Some wait for the Aurelians to leave. Some, the **Cult of the Hound**, believe their old champion has come back in the duke himself, which the duke finds very useful and I find very funny.
+There are two peoples in Valdren, and they marry more every year, which neither people's grandmothers like. The Aurelians run the towns and the courts. The Tuath, who were here first, farm the valleys, keep the groves, and wait. Some wait for the Aurelians to leave. Some, the **Cult of the Hound**, believe their old champion has come back in the duke himself, which the duke finds very useful and I find very funny.
 
-Do not travel the woods at night. I am told the vampires are worst in the east; I have not checked. And give the **Iron Crow Barony** a wide berth. Its baron, **Konrad von Raske**, is the only man I have ever refused to sell to, and I am not a fussy woman.
+Do not travel the woods at night. I am told the vampires are worst in the west, toward Brannock; I have not checked. And give the **Iron Crow Barony** a wide berth. Its baron, **Konrad von Raske**, is the only man I have ever refused to sell to, and I am not a fussy woman.
 
 <div class="truth" markdown="1">
 **The Cult of the Hound's spells are real.** They do not come from Cú Chulainn, who has not returned in the duke. They come from the Dagda, in his warlike aspect.
@@ -132,9 +132,9 @@ What the elves will not sell is their past. *The Kin Who Never Speak of It* tell
 
 ### The Clans of Tavoruk
 
-The clans live on a plateau in the southwest, a great table of land with cliffs on every side that, they say, their god-king raised out of the plain with a greater god's power. I have never been up it. Outsiders are not forbidden, exactly. They are simply not helped, and the cliffs do the rest.
+The clans live on a plateau in the southwest, a great table of land with cliffs on every side that, they say, their god-king raised out of the plain with a greater god's power. I have been up it once, in 992, with our horses hauled up the last cliffs in slings, and I was not asked back. Outsiders are not forbidden, exactly. They are simply not helped, and the cliffs do the rest.
 
-I have traded at the foot of the cliffs, for horses, hides and turquoise, and once for a painted hide that the clans call a winter-count, a year on every picture, which is now the best history I own. The clans keep their old gods, Raven and the rest, and above them **Tavoruk**, who was a king, and whom their prayers made a god. *Raised by Prayer* tells how.
+I have traded at the foot of the cliffs, for horses, hides and turquoise, and once for a painted hide that the clans call a winter-count, a year on every picture, which is now the best history I own. The clans keep their old gods, Raven and the rest, and above them **Tavoruk**, who was a king, and whom their prayers made a god. *The King Who Became a God* tells how.
 
 ### Qasirah
 
@@ -246,7 +246,7 @@ I have done business with dwarves all my life, and they are the best bargainers 
 
 ### The Fjordlands
 
-Three kingdoms share the cold coasts, and they could not be more different if they tried. **Vesthavn** trades: it is modern, orderly, and keeps an enchanted crown, the Sonora, in its treasury, which it shows to visitors and never lets them touch; its king, **Sigurd Ragnvaldsson**, wants his harbors full and his neighbors quiet. **Austrheim** raids, as its grandfathers did, and is Aurelion's ally, which keeps it in silver and the empire's enemies awake; its king, **Ulfar Ironbrow**, wants both to go on. **Sundvik** feuds: its jarls made a league fifty years ago and have been fighting over who leads it ever since.
+Three kingdoms share the cold coasts, and they could not be more different if they tried. **Vesthavn** trades: it is modern, orderly, and keeps an enchanted crown, the Hearthcrown, in its treasury, which it shows to visitors and never lets them touch; its king, **Sigurd Ragnvaldsson**, wants his harbors full and his neighbors quiet. **Austrheim** raids, as its grandfathers did, and is Aurelion's ally, which keeps it in silver and the empire's enemies awake; its king, **Ulfar Ironbrow**, wants both to go on. **Sundvik** feuds: its jarls made a league fifty years ago and have been fighting over who leads it ever since.
 
 They all worship the same gods, Odin and Thor and the rest, and their skalds all sing the same end of the world: the long winter, the fire-giant, the wolf that swallows the sun, the gods dying in their last battle. They sing it as a prophecy, the way we sing of the weather. The skald who sang it to me had the decency to look worried.
 
@@ -272,7 +272,7 @@ A freeholder of the Skaldmark, aboard my ship as far as Vesthavn, 989 AC. He pai
 **Seeds.**
 
 - **Deepcairn.** A dwarven guild master offers the party a contract so generous it can only be a test of their honesty. It is not a test.
-- **The Fjordlands.** A Vesthavn treasurer asks the party, quietly, to find out why the Sonora has grown warm to the touch.
+- **The Fjordlands.** A Vesthavn treasurer asks the party, quietly, to find out why the Hearthcrown has grown warm to the touch.
 
 </div>
 <div class="lcol" markdown="1">

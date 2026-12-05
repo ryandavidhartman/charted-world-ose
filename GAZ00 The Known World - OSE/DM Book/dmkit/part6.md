@@ -25,7 +25,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** the wardens, dimly. **Might come out:** a rite no priest can explain; a warden asks the party to help keep a count. **Told in:** *The Watch No One Remembers*.
 {: .meta }
 
-**The Binding is weakening.** Every rite of the Unmade's cults frays it, and the seal over the Black Goat's prison is already gone. How fast it fails, and where first, is the referee's: three answers are given in *How Long the Binding Holds*.
+**The Binding is weakening.** Every rite of the Unmade's cults frays it, and the seal over the Black Goat's prison is cracked, its Elder Sign stolen. How fast it fails, and where first, is the referee's: three answers are given in *How Long the Binding Holds*.
 
 **Who knows:** the cults' inner circles; each warden, about their own door. **Might come out:** the Brinehold underwriters' loss book; a Deepcairn tremor-wall; a druid's silent hollows. **Told in:** *The Binding*; *How Long the Binding Holds*.
 {: .meta }

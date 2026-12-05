@@ -73,7 +73,7 @@ Glasshaven | Glasshaven | Capital of the March of Valdren, once the Tuath town o
 Sky Court | Sky Court | Orghai Khan's court, where foreigners are now welcome.
 Gorvak | Gorvak | Gruumsh's champion, who led the Great Horde east on the Quest for the Obsidian Fang (1725 BC). | The Day the Ground Opened
 Grakmur | Grakmur | Where the runaway beastmen gathered in 2400 BC, on the edge of fallen Ys-Morath.
-Grand Council | Grand Council | Caelanthe's council of master wizards, which rules beside the throne and once deposed an emperor (2 BC).
+Grand Council | Grand Council | Caelanthe's council of master wizards, which rules beside the throne and has deposed emperors (2 BC, and Orlian IV after the war of 959–962).
 Great Horde | Great Horde | Gorvak's horde, buried when the Shattered Reach opened (1700 BC). Queen Mozgra raised another, broken at Stonegate Pass.
 Great Race | Great Race | Masters of the world in the godless age; some froze themselves to wait out their fall.
 Grokhar | Grokhar | King of the Painted Orcs, raised by his tribe's prayers as their own god of war (1263 BC).
@@ -108,7 +108,7 @@ Kestrel | Kestrel | Baron Rowan Kestrel's town in Valdren.
 Khaemthot | Khaemthot | Scribe of Thoth in Edrenne and Hesper's correspondent for thirty years. His fate is the referee's to choose. | The Letter That Never Came
 Kharesh | Kharesh | Priest-ruled land beyond the western desert; home, in time, of the Veiled Master.
 Nasab | Nasab | The Qasiri faction that traces Al-Sahir's succession by blood; rivals of the Ulema.
-Glass Steppe | Glass Steppe | The steppe's western edge, burned to glass and black grit; nothing grows there, and no one knows why.
+Glass Steppe | Glass Steppe | The steppe's western edge, burned to glass and black grit; nothing grows there. The Torghul say it burned the day the Black Goat's prison broke open (1700 BC).
 Lethandrel | Lethandrel | King of Sylvaine from 100 AC, who turned the shadow elves away.
 Livia the Justiciar | Livia | Andrion's widow, who made every free subject an Aurelian citizen (20 AC); secretly a wizard.
 Lolth | Lolth | The Spider Queen, who drowned Umbreth in lava (1290 BC).
@@ -176,7 +176,7 @@ Harrowing of Greyholm | Harrowing of Greyholm | The cleansing of Greyholm's lyca
 Skaldmark Freeholds | Skaldmark | Free farmers' holds to the north, with no king, that held off the Torghul (919–926 AC).
 Slobbertusk | Slobbertusk | Big Chief who united the Shattered Reach (500 AC) and sacked Coldbridge.
 Song of the Hound | Song of the Hound | The Tuath's epic of Cú Chulainn, kept by the druids. | The Song of the Hound
-Sonora | Sonora | Vesthavn's enchanted crown.
+Hearthcrown | Hearthcrown | Vesthavn's enchanted crown.
 Sorrindel | Sorrindel | Elf-lord who founded Sylvaine and passed from the world (250 BC).
 Stonegate Pass | Stonegate | The dwarves' victory over Mozgra's horde (492 BC), year 0 of their count.
 Thunder Guard | Thunder Guard | The Aurelian movement that carries the Hollenfelder creed into 1000 AC.
@@ -229,7 +229,7 @@ Lucenne | Lucenne | Seraphine's son, King of Frostholm at Caela since 992 AC.
 Abbathor | Abbathor | Dwarven god of greed and theft, whose hidden cult survives in Deepcairn.
 Ragnarok | Ragnarok | The Northmen's end of the world, sung as prophecy; truly a memory of Ys-Morath's fall, and a warning of the Binding's failing.
 Muddlesford | Muddlesford | Where the Five Hollows wiped out the Iron Crow's army (989 AC).
-Tavoruk, Clans of | Clans of Tavoruk; Tavoruk clans | The Children of Tavoruk, on their plateau in the southwest. | The Clans of Tavoruk
+Tavoruk, Clans of | Clans of Tavoruk; Tavoruk clans | The Children of Tavoruk, on their plateau in the southwest. | The Heartlands
 Tengri | | See Eternal Sky.
 Allat | Allat | Oasis goddess of protection and sanctuary (Qasirah).
 Arawn | Arawn | Celtic god of the dead, the Tuath's Lord of Death.
