@@ -137,7 +137,8 @@ p.ix-entry .ix-pages { white-space: normal; color: #4a3d30; }
 .epigraph { margin: 0 0.6in 10pt; text-align: center; font-style: italic; font-size: 10.5pt; }
 .epigraph p { margin: 0 0 2pt; }
 .epigraph p.attr { text-align: center; font-style: normal; font-size: 7.9pt; letter-spacing: 0.4pt; text-transform: uppercase; color: #5b4c3c; line-height: 1.25; margin-top: 3pt; }
-.cover .series { font-size: 40pt; }   /* "The March of Valdren" is longer than the series name: keep it on one line */
+.cover .series { font-size: 40pt; color: #f1e2b8; }
+.cover .subtitle { font-size: 30pt; }   /* "The March of Valdren" is longer than the series name: keep it on one line */
 
 /* lines of song or verse quoted in the text */
 .verse { margin: 3pt 0 8pt 12pt; font-style: italic; break-inside: avoid; }

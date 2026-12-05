@@ -59,10 +59,10 @@ The Tuath names are Irish, and spelled the Irish way. Near enough:
 | Scáthach | SKAW-hakh |
 | Lugh; Lughnasadh | LOO; LOO-nuh-suh |
 | Samhain | SOW-in |
-| Imbolc | IM-olk |
 | Goibhnie | GUV-nyeh |
 | Diancecht | DEE-an-kekht |
 | Saoirse | SEER-shuh |
+| Caoimhe; Oisín; Tadhg | KEE-vuh; uh-SHEEN; TYG |
 | Mairéad | mah-RAID |
 | Ciarán | KEER-awn |
 | Fiachra | FEE-akh-ruh |
@@ -549,6 +549,8 @@ Sooner or later, most adventurers meet the Duke's Law. This is how it goes.
 
 **The sentence.** The law sorts every crime into seven **classes**. A fistfight, a threat or an untied sword in Glasshaven is Class 1: a few gold pieces, or a night in the cells. Using that sword on someone is Class 4: a year, or a fortune. Planned murder and treason are Class 7, and the only sentence is death. Cheating anyone, the Duke's tax men included, counts as theft. A **convict** loses his rank and works out his sentence on a chain gang; most of the Duke's roads were built by people who didn't pay their taxes. Judges grow less patient with every conviction, and by the third or fourth they give the harshest sentence the law allows. An act is excused only if it was the only way to save an innocent life, or the March: killing a murderer on his way to his victim is justified, and killing him afterward, in a temper, is murder.
 
+**Spells and the law.** The law treats a spell as it treats a sword: what matters is what you did with it. Healing a stranger, warding a friend or lighting your way breaks no law of the Duke's, though Kestrel and Tairsey have stricter laws of their own. A spell that harms is assault, and fire or sleep cast into a crowd is an assault on each person it touches. Charming someone is assault too, and a worse one if they signed, sold or swore anything while charmed: the bargain is void, and the judge adds fraud. Self-defense is a defense, as it is with a blade, if a witness will say so. When a judge can't tell what a spell was, he asks the Collegium, and its answer usually decides the case.
+
 **Special service.** For a lesser crime, a judge may offer you a choice: the punishment, or a **special service** to the March, such as a term in the army, or a dangerous job no honest person will take. With the Duke's written leave, he may offer it for any crime at all. A good many adventuring careers in Valdren began this way, and more than one ended there.
 
 **Open court.** Every subject but a convict has the right to put a case to the Duke in person. The way there is long. First a secretary of the **Minister of State** explains the proper channels; then, if you won't take them, a minister explains them again, a few days later; and only then do you get a place at **open court**, in the Petition Hall, on a Nightsday about three weeks off. The hall is always full, and so is the queue outside it. The Duke hears them all, and every so often he does something about one. He can also sentence anyone, for any reason or none, to anything short of death. He rarely does; but a subject who annoys him may find himself in a cold keep in the mountains for a few years.
@@ -563,7 +565,7 @@ Sooner or later, most adventurers meet the Duke's Law. This is how it goes.
 
 **Taxes and treasure.** The Duke's tax men hold that a dragon's hoard is income like any other. Adventurers who report it pay their quarter. Adventurers who don't must carry it about in secret, spend it carefully and hope nobody notices them living far beyond their means. Somebody always notices. The Ministry of Finance has investigators, patient ones, and tax-dodging is theft.
 
-**What the tax takes.** Each adventurer owes a quarter of their own share, not the party's, counted when the treasure comes home: coin at its face, gems and jewelry at what a Glasshaven jeweler would pay. A magic item you keep and use is not income, since the Ministry has never found a fair way to value one; sell it, and the price is income like any other. None of this touches your experience. You earn it for treasure when you bring the treasure home, as the rules say, before anyone takes a share.
+**What the tax takes.** Each adventurer owes a quarter of their own share, not the party's, counted when the treasure comes home and paid on the next festival morning: coin at its face, gems and jewelry at what a Glasshaven jeweler would pay. A magic item you keep and use is not income, since the Ministry has never found a fair way to value one; sell it, and the price is income like any other. None of this touches your experience. You earn it for treasure when you bring the treasure home, as the rules say, before anyone takes a share.
 
 **Tithes.** No law makes anyone pay a church. The Temple, the Mysteries and the Old Faith each ask their faithful for a tenth. Few can spare it on top of the Duke's quarter, but clerics who adventure are expected to give the full tenth, and most give more.
 
@@ -699,7 +701,7 @@ If *Your family* in the Charted World *Player's Guide* gives you something that 
 
 | Total | Home |
 | --- | --- |
-| 1–3 | **The Iron Crow Barony.** If you are not Chaotic, you fled across the border the night you went out unsung, and your family is still there. If you are Chaotic, you may be the baron's man, and your DM will want a word |
+| 1–3 | **The Iron Crow Barony.** You fled across the border the night you went out unsung, and your family is still there; or you served the baron, and left him. Either way, tell your DM |
 | 4–10 | **A homestead** in the woods or hills; choose where with your DM |
 | 11–13 | **A village or town**; choose one from [Towns and baronies](#towns-and-baronies) with your DM |
 | 14–16 | **Kestrel**; a magic-user learned the Art outside its walls, or left for Glasshaven's Collegium |
@@ -736,7 +738,7 @@ Use this table with the background steps of the Charted World *Player's Guide*, 
 
 **Fighters.** Most learned in a clan's hall or one of the Duke's keeps, and a soldier's posting follows him: a veteran of Rathmore is bought drinks, and a veteran of Greywatch is asked what he did. The March knights the useful; see [Who rules](#who-rules).
 
-**Magic-users.** The **Collegium**, in a stone tower in Glasshaven's Strand, is the March's guild of wizards, under the Duke's own wizard, **Telamon**. No law makes you join. Members can train, copy spells from each other's books and call on the guild when a judge asks what a spell was for; outsiders learn from a hedge-master on Omen Lane or in the Wagon Garth, and pay the Garth's prices. Mind the law: Kestrel bans wizard's magic inside its walls, and Tairsey within its limits, and anywhere in the March a spell cast on someone who doesn't want it is assault (Class 4).
+**Magic-users.** The **Collegium**, in a stone tower in Glasshaven's Strand, is the March's guild of wizards, under the Duke's own wizard, **Telamon**. No law makes you join. Members can train, copy spells from each other's books and call on the guild when a judge asks what a spell was for; outsiders learn from a hedge-master on Omen Lane or in the Wagon Garth, and pay the Garth's prices. Mind the law: Kestrel bans wizard's magic inside its walls, and Tairsey within its limits; and see [Spells and the law](#the-dukes-law).
 
 **Thieves.** In a Tuath village a thief is punished by the neighbors and then forgiven, once. Under the Duke's Law, theft is a crime by the gold piece, Class 1 for a purse and Class 5 for a fortune. In Glasshaven, the **Low Court** expects every thief who works its streets to pay the **King Below** a share; a stranger who starts work without leave gets one warning, and the warning is polite. Leave is asked for in the Warren, through the kind of innkeeper who knows the right tavern.
 
@@ -762,7 +764,7 @@ The patterns are in the Charted World *Player's Guide*; here are more names to c
 
 ### Before the first game: how you know each other
 
-Roll, or choose, once for each character and the player on their left.
+Roll, or choose, once for each character and the player on their left. If either of you dislikes the result, choose another together.
 
 | 1d10 | How you know each other |
 | --- | --- |
@@ -809,7 +811,7 @@ Every adventurer in the March is unsung, and the unsung need work. Plenty of peo
 
 **Where the work is found.** The Duke's bounties are cried in the Broad Market and paid at the Petition Hall, or at any keep for heads brought in from the border. The Mysteries hire at the Lantern Hall, beside the House of Keys. The Caravan hires its guards at Tairsey in Thawmoon. Pelleran's captains drink on the Long Quay. And in a village, the work finds you at the inn.
 
-**Small jobs going this week.** The great quarrels are where an adventurer ends up; this is where most begin. Roll 1d10.
+**Small jobs going this week.** The great quarrels are where an adventurer ends up; this is where most begin. The posted pay is small; whatever turns up along the way is yours, less the Duke's quarter. Roll 1d10.
 
 | d10 | The job |
 | --- | --- |

@@ -217,7 +217,7 @@ export const REGIONS_PG = [
       1,
       3
      ],
-     "home": "**The Iron Crow Barony.** If you are not Chaotic, you fled across the border the night you went out unsung, and your family is still there. If you are Chaotic, you may be the baron's man, and your DM will want a word"
+     "home": "**The Iron Crow Barony.** You fled across the border the night you went out unsung, and your family is still there; or you served the baron, and left him. Either way, tell your DM"
     },
     {
      "span": [

@@ -1449,6 +1449,22 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    Player's Guide's reader and editor reports are in; rerun its canon check).
    Also for the GAZ00 DM's Book: it still says "Black Eagle Barony", "Fort Doom" and
    "Fools' Ford" (`dm.md` lines 26, 367, 666), where Valdren has the Iron Crow Barony.
+   **Second outside review** (2026-12-05, `Valdren_Revised_Review_and_Commercial_Roadmap.pdf`
+   in the user's Downloads, 9.1/10). Its "chronology error" isn't one (two thousand years since
+   the Hound's 1000 BC). Done: connection consent, the Iron Crow row no longer ties Chaotic to
+   the baron, tax paid on the next festival morning, job pay vs. treasure, "Spells and the law"
+   (Duke's Law), Caoimhe/Oisín/Tadhg in "Saying the names" (Imbolc dropped for room), ivory
+   cover title and larger subtitle. To do, one at a time: an Aurelian counterweight (a family
+   rite, a veterans' tradition, a civic festival); a "going out unsung" play aid (six
+   ambitions, a worked example, a verse record); four sample characters (unsung Tuath,
+   Aurelian loyalist, ford-child, Brasshollow gnome); an every/nobody variety pass.
+   For the GAZ01 DM's Book (from the same review): faction sheets with a public face, private
+   aim, resources, internal split, current action, escalation trigger and two ways to
+   intervene, on a four-step clock; rumor truths and a rumor-to-location index; encounter
+   tables by terrain and road; a calendar of events without the party; a keyed referee map
+   with hex IDs; a starter adventure (the widow's cellar or the dead man who comes home);
+   Iron Crow's truth, officers and backers. Part II (commercial: playtests, rights,
+   storefront) is out of scope for now, by the user's choice.
    Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
