@@ -60,7 +60,7 @@ Each entry tells you how your people see themselves, which classes are common am
 - **Why adventure?** To win back what the Aurelians took. To prove the old songs true. To earn enough to buy your family's land back from an Aurelian lord.
 - **From home:** a bronze torc or cloak-pin with your clan's knotwork.
 
-**Valdren: the Aurelians.** Your family came to Valdren with Duke Aurek thirty years ago, or followed in the years after, chasing land, office or a fresh start. You were raised in Glasshaven or on a new estate carved out of the frontier, among roads still being built and forests no one has mapped. You speak for the empire, whether you want to or not.
+**Valdren: the Aurelians.** Your family came to Valdren with the empire's garrison a century ago, or with Duke Aurek thirty years ago, or in the years since, chasing land, office or a fresh start. You were raised in Glasshaven or on a new estate carved out of the frontier, among roads still being built and forests no one has mapped. You speak for the empire, whether you want to or not.
 
 - **Common classes:** fighters, magic-users, clerics of the Aurelian gods, thieves in Glasshaven.
 - **Others assume** that you are rich, arrogant and new, and that the duke's law will always side with you.
@@ -95,7 +95,7 @@ Each entry tells you how your people see themselves, which classes are common am
 - **Why adventure?** A trading house's debt you mean to clear. A caravan contract that went wrong. A plan to found a trading house of your own.
 - **From home:** a merchant's set of scales and a ledger with one unpaid account in it.
 
-**The Emirates of Qasirah.** You are a child of the desert: of the oasis cities, the caravans and the Sahruni tribes, the old desert people of Qasirah. Your people remember Al-Sahir, who united the emirates and dreamed of turning the sand into a garden. You honor water, hospitality and a sworn word. Some of your kin follow the old temples; some, more each year, follow the Path of the Lamp.
+**The Emirates of Qasirah.** You are a child of the desert: of the oasis cities, the caravans and the Sahruni tribes, the old desert people of Qasirah. Your people remember Al-Sahir, who united the tribes, founded the emirates and dreamed of turning the sand into a garden. You honor water, hospitality and a sworn word. Some of your kin follow the old temples; some, more each year, follow the Path of the Lamp.
 
 - **Common classes:** fighters, clerics of the Oasis Cities or lampkeepers of the Path of the Lamp, thieves; magic-users are rarer and practice quietly.
 - **Others assume** that you are a fanatic, and that you have hidden gold in your saddlebags.
@@ -200,9 +200,9 @@ Your homeland's native tongue and its chief faith. Names and oaths for each peop
 
 **Thieves** have guilds in every great city: Aurelion, Callowmere, Glasshaven, the ports of Saltmere and Corallis. Most guilds charge dues and do not welcome rivals. Thieves outside the cities are poachers, smugglers, scouts and tomb robbers.
 
-**Dwarves** come from Deepcairn, or from dwarf families in Callowmere, the Fjordlands or the Saltmere Compact. In Veyrecourt, a dwarf is unwelcome and may be in danger.
+**Dwarves** come from Deepcairn, or from dwarf families in Callowmere, the Fjordlands, the Saltmere Compact or Valdren's Brasshollow. In Veyrecourt, a dwarf is unwelcome and may be in danger.
 
-**Elves** come from Sylvaine, or from the elf clans of Valdren (the Larrani and the Ithiel), Veyrecourt's Elowan, and the Saltmere Compact.
+**Elves** come from Sylvaine, or from the elf clans of Valdren (the Larrani and the Ithiel), Veyrecourt's Elowan, the Saltmere Compact, Callowmere and Caelanthe.
 
 **Halflings** come from the Five Hollows, or from halfling families in Callowmere, Valdren, Corallis and the Saltmere Compact.
 
@@ -246,7 +246,7 @@ Seventeen realms make up the Charted World and its near neighbors in 1000 AC.
 | **Emirates of Qasirah** | Sultan Nasir al-Hakim, over the emirates | A desert realm united by Al-Sahir, dreaming of a garden in the sand. |
 | **Torghul Khanate** | Orghai Khan, Khan of Khans | Horse clans newly united under one khan. |
 | **The Fjordlands** | King Sigurd Ragnvaldsson of Vesthavn, King Ulfar Ironbrow of Austrheim; the Sundvik jarls' Hjartar League | Vesthavn trades, Austrheim raids and Sundvik feuds. |
-| **Kingdom of Corallis** | A Fire-King and Fire-Queen, chosen each year by the Trial of the Fire Mountain, with the Tribunal | A free island kingdom of convicts' heirs, sailors and privateers. |
+| **Kingdom of Corallis** | A Fire-King and Fire-Queen, chosen each year by the Trial of the Fire Mountain, with the Tribunal | A free island kingdom of Wailani islanders, convicts' heirs, sailors and privateers. |
 | **Saltmere Compact** | Ruling guild master Oren Ventrel | An island trading federation of guilds and merchant-princes. |
 | **The Clans of Tavoruk** | Clan chiefs on the Tavoruk Plateau | The Children of Tavoruk, keepers of the plateau. |
 | **Amaret** | Pharaoh Nebkharu XXIII, under Caelanthine rule | A small, old kingdom on the Isle of Daybreak that keeps a faith found nowhere else. |
@@ -275,7 +275,7 @@ How each land treats travelers. "Welcome" means you will be served and left alon
 | **Corallis** | Welcome; the islands live off visitors | Welcome | Welcome | Welcome |
 | **Saltmere** | Welcome in the ports since 991 AC | Welcome | Watched by the guilds | Welcome |
 | **The Tavoruk clans** | Rarely allowed onto the plateau | Watched | Feared | Watched |
-| **Amaret** | Welcome | Welcome | Welcome | Watched; followers of Set are trouble |
+| **Amaret** | Welcome | Welcome | Welcome | Watched; Set's followers are trouble, though the pharaoh has reopened his temple |
 | **Sylvaine** | Watched; must keep to the roads, with an escort | Elves welcome; others watched | Welcome | Watched |
 | **Deepcairn** | Watched; kept to the trading towns | Dwarves welcome; others watched | Watched | Watched |
 | **The Five Hollows** | Welcome on the roads; watched off them | Welcome | Watched | Welcome |
@@ -294,7 +294,7 @@ A few sages go further. They argue that beneath all the myths there was a single
 
 ### The gods of each land
 
-Every people honors its own gods, and a cleric serves one faith. Alignments are given as Lawful (L), Neutral (N) or Chaotic (C). A Lawful or Chaotic god takes only clerics of its own alignment, though the Lawful Demeter, Tavoruk and Quetzalcoatl and the Chaotic Hel and Tobadzistsini also take Neutral clerics. A Neutral god takes clerics of any alignment, except that Zeus, Apollo, Idun, Isis, Nephthys, Seker, Aglibol, Etügen, Hotoru, the Snake-Man, Corellon, Rillifane, Deep Sashelas, Misha and Kos take no Chaotic clerics; Bast and Coyote take no Lawful ones; and Ra, Geb, Dumathoin and Aelvorn take only Neutral clerics. Some gods take only druids, or no priests at all; the **For clerics** lines below say so where it matters. A cleric or druid may also fight with their god's favored weapon, even if their class does not otherwise allow it; the **Favored weapons** line under each land names them, given as the nearest OSE weapon. Your DM has the full story of every god in *Gods of the Charted World*, a book for the referee alone; what your character knows is what the summaries below give, and what your temple has taught you. Each land's regional Player's Guide tells more of its own gods.
+Every people honors its own gods, and a cleric serves one faith. Alignments are given as Lawful (L), Neutral (N) or Chaotic (C). A Lawful or Chaotic god takes only clerics of its own alignment, though the Lawful Demeter, Tavoruk and Quetzalcoatl and the Chaotic Hel and Tobadzistsini also take Neutral clerics. A Neutral god takes clerics of any alignment, except that Zeus, Apollo, Idun, Isis, Nephthys, Seker, Aglibol, Etügen, Hotoru, the Snake-Man, Corellon, Rillifane, Deep Sashelas, Misha and Kos take no Chaotic clerics; Bast and Coyote take no Lawful ones; and Ra, Geb, Dumathoin and Aelvorn take only Neutral clerics. Some gods take only druids, or no priests at all; the god entries below say so where it matters. A cleric or druid may also fight with their god's favored weapon, even if their class does not otherwise allow it; the **Favored weapons** line under each land names them, given as the nearest OSE weapon. Your DM has the full story of every god in *Gods of the Charted World*, a book for the referee alone; what your character knows is what the summaries below give, and what your temple has taught you. Each land's regional Player's Guide tells more of its own gods.
 
 The lands are listed in the same order as the homelands. Under each, **For clerics** tells you what that faith asks of its priests.
 
@@ -314,11 +314,11 @@ The Tuath, the native people of Valdren whom the Aurelians call Tuathians, honor
 ### Aurelion and Valdren's Aurelians: the Aurelian gods
 
 - **Zeus** (N): the sky and rulership; king of the gods. **Hera** (N): marriage and intrigue.
-- **Athena** (L): wisdom and skilled war; patron of the legions. Her clerics spread her faith zealously and oppose Ares' wherever they meet. **Nike** (L): victory. **Demeter** (L): harvests.
+- **Athena** (L): wisdom and skilled war; patron of the legions. Her clerics spread her faith zealously and oppose Ares' clerics wherever they meet. **Nike** (L): victory. **Demeter** (L): harvests.
 - **Hades** (L): the underworld and the dead; god of the Mysteries of Hades, whose initiates hunt the undead.
 - **Poseidon** (N): the sea; patron of the fleet. **Apollo** (N): the sun and prophecy. **Artemis** (N): the hunt; her clergy are all druids. **Aphrodite** (N): love. **Dionysus** (N): wine. **Hephaestus** (N): smiths. **Hermes** (N): merchants and thieves. **Pan** (N): wild places. **Tyche** (N): luck. **Hecate** (C): magic and the night. **Ares** (C): slaughter.
 
-**Favored weapons.** Zeus spear; Hera club; Athena spear; Nike sword; Demeter spear; Hades sword; Poseidon spear; Apollo bow; Artemis bow; Dionysus staff; Hephaestus war hammer; Hermes club or staff; Pan club; Tyche dagger; Hecate dagger; Ares spear.
+**Favored weapons.** Zeus spear; Hera club; Athena spear; Nike sword; Demeter spear; Hades sword; Poseidon spear; Apollo bow; Artemis bow; Dionysus staff; Hephaestus war hammer; Hermes club or staff; Pan club; Tyche dagger; Hecate dagger; Ares spear; Aphrodite none (spells only).
 
 **For clerics.** *Asks:* serve your god's sphere; give the temple its due. *Forbids:* impiety toward your god's festivals. *Holy symbol:* your god's sign: Zeus's thunderbolt, Athena's owl, Poseidon's trident. *Enemies:* each god has its own; the Lawful gods oppose Chaos. *Rules:* Every Aurelian cleric, including those of the Mysteries of Hades, is bound to one temple or grove and can regain 5th-level spells only there. Only clerics of Poseidon may ride. A cleric who shares rites, spells or counsel with priests of other faiths (druids and shamans included), except in battle, loses spells of 3rd level and higher for a lunar month; traveling and fighting together are allowed.
 
@@ -369,7 +369,7 @@ Shamans speak for the people to the sky and the spirits.
 - **Tengri, the Eternal Blue Sky** (L): fate, justice and the right to rule. **Etügen, the Earth Mother** (N): the grass and herds. **Ülgen** (L): the upper world, goodness and healing.
 - **Umay** (L): mothers and children. **Kizagan** (N): war and horses. **Kün Ana** (L): the sun. **Ay Ata** (N): the moon. **Geser** (L), the hero sent to rid the world of demons.
 - **Erlik Khan, the Judge Below** (C): the dead and the debts of the soul.
-- **The tenggeri**: fifty-five kindly western sky spirits and forty-four cruel eastern ones, the Eastern Host; ancestor spirits, place spirits and household spirits (N).
+- **The tenggeri**: fifty-five kindly western sky spirits and forty-four cruel eastern ones (the Eastern Host); ancestor spirits, place spirits and household spirits (N).
 
 **Favored weapons.** Tengri bow; Etügen staff; Ülgen staff; Umay bow; Kizagan bow or lance; Erlik Khan sword.
 
@@ -383,7 +383,7 @@ Shamans speak for the people to the sky and the spirits.
 - **Idun** (N): youth. **Sif** (N): skill at arms. **Aegir** (N): the sea and storms. **Uller** (N): hunting and winter. **Vidar**, **Magni** and **Modi** (N): strength and courage. **The Norns** (N): fate.
 - **Hel** (C): the dead who do not fall in battle. **Loki** (C): mischief and strife.
 
-**Favored weapons.** Odin spear; Thor war hammer; Frigga staff; Tyr sword; Forseti sword; Heimdall sword; Balder sword; Bragi sword; Frey sword; Freya sword; Idun staff; Sif sword; Aegir club; Uller bow; Vidar club; Magni war hammer; Modi sword; Loki dagger.
+**Favored weapons.** Odin spear; Thor war hammer; Frigga staff; Tyr sword; Forseti sword; Heimdall sword; Balder sword; Bragi sword; Frey sword; Freya sword; Idun staff; Sif sword; Aegir club; Uller bow; Vidar club; Magni war hammer; Modi sword; Hel sword; Loki dagger.
 
 **For clerics.** *Asks:* courage, oaths and open hands. *Forbids:* cowardice; oath-breaking. *Holy symbol:* Thor's hammer, Odin's eye. *Enemies:* the giants, and Loki's brood. *Rules:* The Norse gods grant no *cure* spells, except to clerics of Odin (whose healing leaves its patient asleep for 1d10 days) and Idun, and clerics of Thor fight only with hammers.
 
@@ -401,6 +401,8 @@ The Wailani honor the akua through priests called kahuna: **Pele** (N) of the vo
 
 **For clerics of Maldredism.** *Asks:* work, charity and patience until Maldred returns. *Forbids:* idleness; cruelty to the poor. *Holy symbol:* a ship's wheel. *Enemies:* greed.
 
+**Favored weapons.** Maldredism war hammer.
+
 ### The Tavoruk clans: the gods of the clans
 
 **Raven** (N), the creator and trickster; **Snake-Man** (N), healing and renewal; **Coyote** (N), trickery; **Hastseltsi** (N), speed and horses; **Heng** (L), thunder and rain; **Hotoru** (N), the winds and crops; **Shakak** (C), winter and hunger; **Hastsezini** (C), fire; **Tobadzistsini** (C), war. The clans honor **Tavoruk** (L), who led them to the plateau and who they believe became a god, and **Quetzalcoatl, the Law-Giver** (L), behind him. Their heroes include **Yanauluha**, the First Priest, **Stoneribs** of the Cave Bear Clan and **Qagwaaz** of the Stallion Clan.
@@ -411,9 +413,9 @@ The Wailani honor the akua through priests called kahuna: **Pele** (N) of the vo
 
 ### Amaret: its ancient gods
 
-**Ra** (N), the sun and king of the gods; **Thoth** (N), knowledge, the kingdom's patron; **Ptah** (L), craft; **Osiris** (L), the dead; **Isis** (N), magic; **Horus** (L), rightful kings; **Anubis** (L), guardian of the dead; **Bast** (N), cats and the home; **Bes** (N), luck; **Set** (C), evil and the night, whose worship Amaret forbids; and many more. Amareti priests say their gods came from an ancient homeland across the sea whose people forgot them.
+**Ra** (N), the sun and king of the gods; **Thoth** (N), knowledge, the kingdom's patron; **Ptah** (L), craft; **Osiris** (L), the dead; **Isis** (N), magic; **Horus** (L), rightful kings; **Anubis** (L), guardian of the dead; **Bast** (N), cats and the home; **Bes** (N), luck; **Nephthys** (N), the protection of the dead; **Seker** (N), light against evil; **Geb** (N), the earth and burial; **Set** (C), evil and the night, whose worship Amaret forbade until last year, when the pharaoh reopened an old temple of Set for "night rites"; and many more. Amareti priests say their gods came from an ancient homeland across the sea whose people forgot them.
 
-**Favored weapons.** Ra mace; Thoth staff; Ptah war hammer; Osiris mace; Isis staff; Horus spear; Anubis staff; Bast dagger; Bes sword; Set spear.
+**Favored weapons.** Ra mace; Thoth staff; Ptah war hammer; Osiris mace; Isis staff; Horus spear; Anubis staff; Bast dagger; Bes sword; Nephthys mace; Seker mace; Geb club; Set spear.
 
 **For clerics.** *Asks:* keep the old rites; honor the dead and their tombs. *Forbids:* robbing tombs; worshipping Set. *Holy symbol:* the ankh, or your god's sign. *Enemies:* Set and his followers; tomb robbers.
 
@@ -429,7 +431,7 @@ The Wailani honor the akua through priests called kahuna: **Pele** (N) of the vo
 
 **For clerics of the elven gods.** *Asks:* protect the forests and your kin. *Forbids:* harming the Tree of Life. *Holy symbol:* a silver leaf, or a crescent moon. *Enemies:* orcs; Lolth, the Spider Queen. *Rules:* Under the Advanced rules, elven clerics rise no higher than 7th level (the shadow elves' shamans excepted).
 
-**For clerics of the dwarven gods.** *Asks:* craft, clan and honest work. *Forbids:* shoddy work; betraying the clan. *Holy symbol:* a hammer and anvil. *Enemies:* orcs and goblins; Abbathor's greedy followers. *Rules:* Under the Advanced rules, dwarven clerics rise no higher than 6th or 7th level, as their god allows.
+**For clerics of the dwarven gods.** *Asks:* craft, clan and honest work. *Forbids:* shoddy work; betraying the clan. *Holy symbol:* a hammer and anvil. *Enemies:* orcs and goblins; Abbathor's greedy followers. *Rules:* Under the Advanced rules, dwarven clerics rise no higher than 5th to 7th level, as their god allows (Abbathor's stop at 5th).
 
 **For clerics of Yondalla.** *Asks:* protect the Hollowfolk and their homes; share the harvest. *Forbids:* leaving a hungry guest unfed. *Holy symbol:* a cornucopia, or a shield. *Enemies:* those who would conquer the Hollows again. *Rules:* Under the Advanced rules, halfling clerics rise no higher than 5th level.
 
@@ -500,17 +502,17 @@ A name tells others where you were born and often who your family is. Use these 
 | **The Tuath** | A given name, then "mac" (son of) or "ní" (daughter of) and a parent's name, and the clan for formal occasions | Aodh, Bran, Cormac, Fergus, Brigid, Deirdre, Niamh, Siobhan | mac Fergusa, ní Bhriain; of Clann Mara |
 | **Aurelians** | Given name and family name, long and grand among the nobility | Aurek, Theron, Livia, Cassian, Severina, Galerius | Valdren, Jorvane, Pelleran, Calvaris, Marcellan |
 | **Caelanthines** | A single given name for most; the great add a title or place | Seraphine, Corathen, Orlian, Caelas, Talmir, Lucenne | the Wise; of Caela; Emperor, Queen or Lord before the name |
-| **Veyreans** | Many peoples' names side by side; princes add their principality | Lucien, Kasimir, Agathe, Bogdan | de Maurival, Haalendoorn; Prince of Nouvelle Averoigne |
+| **Veyreans** | Many peoples' names side by side; princes add their principality | Lucien, Kasimir, Agathe, Bogdan | de Maurival, Haalendoorn; Prince of Valmorne |
 | **Callowmerians** | Plain given name and family name, often a trade or a place | Benedict, Edmund, Rosalind, Vardon, Piers, Aldric | Marrow, Galloway, Mercer, Ashwell |
-| **Qasiri** | A given name, "ibn" (son of) or "bint" (daughter of) and the father's name, and often a tribe or place | Idris, Abdallah, Hamid, Yasmin, Fatima | ibn Hamid, al-Sahir, of the Makhrani (a Qasiri people) |
+| **Qasiri** | A given name, "ibn" (son of) or "bint" (daughter of) and the father's name, and often a tribe or place | Idris, Yusuf, Hamid, Yasmin, Fatima | ibn Faris, bint Salim, of the Makhrani (a Qasiri people) |
 | **Torghul** | A single name, with "Khan" for a chief and a clan or tribe for strangers | Orghai, Tolugai, Bayan, Arslan, Toghan | Khan; of the Merget; of the Borgai |
-| **Northmen** | A given name and a father's name: -son for sons, -dottir for daughters | Hakon, Ragnvald, Hrolf, Ingrid, Sigrid, Hallvard | Torson, Haraldsdottir; epithets such as the Bold or the Just |
+| **Northmen** | A given name and a father's name: -son for sons, -dottir for daughters | Hakon, Ragnvald, Hrolf, Ingrid, Sigrid, Hallvard | Eiriksson, Haraldsdottir; epithets such as the Bold or the Just |
 | **Corallis** | Wailani names, or the mixed names of settlers' descendants, with nicknames common | Haddon, Tobias, Mad Garrow, Black Heel | Grenlowe; a nickname earned in the Trial or at sea |
 | **Saltmere** | A given name and a family name, which is usually also the name of the family's guild-clan | Oren, Mirabel, Halric, Galen, Bram | Ventrel, Vasquel, Tarrow, Siveth, Vosk |
 | **The Tavoruk clans** | A given name and a name earned from an animal or deed | Tavoruk, Yanauluha, Kesh, Yaelu, Qagwaaz | Far Walker, Stoneribs, Jaguarclaw, Shellbearer |
 | **Amareti** | Long, solemn names honoring the gods | Nebkharu, Tiyanet | a number for kings: Nebkharu XXIII |
 | **Elves** | A flowing given name and a clan | Lethandrel, Iriel, Sorrindel, Alvendir, Elaria | of the Aerlinn, of the Thornvale, of the Feyrith, of the Larrani (Valdren), Dawnbough |
-| **Dwarves** | A given name, the clan, and often a father's name | Thorvast, Durnhald, Hargal, Harbek, Brandar | Ironshield, Deepdelve; son of Thorvast |
+| **Dwarves** | A given name, the clan, and often a father's name | Thorvast, Durnhald, Hargal, Harbek, Brandar | Anvilborn, Deepdelve; son of Thorvast |
 | **Halflings** | A given name and a homely family name | Gundo, Bram, Tamsin, Pip, Hollis | Quickfinger, Burrowes, Thistlewick, the Clanless |
 
 ## The calendar
@@ -540,7 +542,7 @@ Seasons begin on the first of Thawmoon (spring), Brightmoon (summer), Harvestmoo
 
 **The days of the week** are Moonsday, Earthsday, Windsday, Watersday, Nightsday, Starsday and Sunsday. Every month has exactly four weeks, so each date falls on the same weekday every month: the 1st, 8th, 15th and 22nd are always Moonsday.
 
-**Other reckonings.** Some peoples keep their own count alongside the Aurelian. Deepcairn counts its years from the Battle of Stonegate Pass (1492 in 1000 AC); Saltmere counts its nationhood from 850 AC; and Caelanthe counts from the founding of its empire about 1000 BC, so 1000 AC is the Caelanthine year 2000.
+**Other reckonings.** Some peoples keep their own count alongside the Aurelian. Deepcairn counts its years from the Battle of Stonegate Pass (1,492 in 1000 AC); Saltmere counts its nationhood from 850 AC; and Caelanthe counts from the founding of its empire about 1000 BC, so 1000 AC is the Caelanthine year 2000.
 
 ## The history of the Charted World
 
@@ -621,7 +623,7 @@ Every northern people tells some version of the same tale. Long ago, before the 
 | 21–88 AC | Aldric Callowmere declares himself king (21). Orcs end his line (88), and the elves of Sylvaine back Tobin Ashwell as the first of the Callow Kings. |
 | 100 AC | Toghan Khan drives the Makhrani out of the steppes. Lethandrel becomes king of Sylvaine. |
 | 130 AC | Elves from beneath the earth, the shadow elves, ask Sylvaine for a home; King Lethandrel turns them away. |
-| 150–250 AC | Aurelian, then Caelanthine, colonies spread along Qasirah's coasts, driving the Sahruni into the desert. Caelanthines found New Caelanthe in the Saltmere isles. |
+| 150–250 AC | Aurelian, then Caelanthine, colonies spread along Qasirah's coasts, driving the Sahruni deeper into the desert. Caelanthines found New Caelanthe in the Saltmere isles. |
 | 276–300 AC | The humans and elves of the Saltmere isles meet and trade, clash over slaving (284) and make peace. The water elves found Tidehaven. |
 | 293 AC | The last orc tribes are driven out of Callowmere. |
 | 313 AC | The Hollenfelders, who hold that conquered peoples should be slaves rather than citizens, rebel and besiege Aurelion. Emperor Basilius II defeats them and tears down the walls of Hollenfeld. |
@@ -762,7 +764,7 @@ Every family in the Charted World remembers something: a battle, a flight, a bet
 | **The Tavoruk clans** | Qagwaaz tames the horses (1675 BC) | The Painted Orcs conquer the clans (1257 BC) | Tavoruk raises the plateau (c. 800 BC) | Kesh Jaguarclaw turns the Jaguar Clan (c. 795 BC) |
 | **Amaret** | A tomb opened that should have stayed shut | A priest who defied the Caelanthine governor | The war between Aurelion and Caelanthe (959–962 AC) | A family scroll older than Caelanthe itself |
 | **Sylvaine** | The long journey with Thalorien (c. 2800–2100 BC) | The first Tree of Life (1800 BC) | Vellodrin's beast-men (550 AC) | The shadow elf invasion (560 AC) |
-| **Deepcairn** | Moradin remakes the dwarves (1800 BC) | The Battle of Stonegate Pass (492 BC) | The founding of the Senate (98 BC) | The Years of Shame and the expulsion from Veyrecourt (802–829 AC) |
+| **Deepcairn** | Moradin remakes the dwarves (c. 1800 BC) | The Battle of Stonegate Pass (492 BC) | The founding of the Senate (98 BC) | The Years of Shame and the expulsion from Veyrecourt (802–829 AC) |
 | **The Five Hollows** | The coming to Fennerly (c. 1300 BC) | The three Risings (965–744 BC) | The Battle of Shadowfire (700 AC) | The Iron Crow's invasion (989 AC) |
 
 **What your ancestor did.**

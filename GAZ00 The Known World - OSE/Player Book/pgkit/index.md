@@ -14,7 +14,7 @@
 
 # ---- nations and lands ----
 Amaret | Amaret | An old kingdom on the Isle of Daybreak, under Caelanthe's rule since about 500 BC, keeping a faith found nowhere else. | Amaret: its ancient gods
-Aurelion, Empire of | Aurelion | The old empire to the east, crowned in 0 AC and celebrating its thousandth year. | The nations at a glance
+Aurelion, Empire of | Aurelion | The old empire to the east, founded in 0 AC and celebrating its thousandth year. | The nations at a glance
 Austrheim | Austrheim | The Fjordland realm whose king still sends out the raiding ships.
 Caelanthe, Empire of | Caelanthe | The great sorcerous empire across the sea, where magic is the measure of a person; Aurelion's ancient rival. | Caelanthe: the Lords of Law and the elemental lords
 Callowmere, Republic of | Callowmere | The merchant republic, where everything has a price and every faith keeps a temple. | Callowmere
@@ -59,7 +59,7 @@ Sabuti | Sabuti | The jackal-headed people who ruled the Tuath from about 1400 B
 Sahruni | Sahruni | The old desert people of Qasirah.
 Shadow elves | shadow elves; shadow elf | Elves of the deep caverns beneath the Shattered Reach, seldom seen above.
 Tuath | Tuath | The old people of Valdren, the people of the Hound; the Aurelians call them Tuathians. | Valdren: the Old Faith of the Tuath
-Wailani | Wailani | The people of Corallis whose ancestors lived there since before history.
+Wailani | Wailani | The people of Corallis whose ancestors have lived there since before history.
 Xocani | Xocani | A southern people whose priests are said to serve Tezcatlipoca.
 
 # ---- people ----
@@ -80,7 +80,7 @@ Oren Ventrel | Oren Ventrel | Ruling guild master of Saltmere since 989 AC, who 
 Rashid the Lampbearer | Rashid | The vanished preacher of the Path of the Lamp (c. 970 AC).
 Seraphine the Wise | Seraphine | Empress of Caelanthe.
 Sorrindel | Sorrindel | Acclaimed king of Sylvaine in 700 BC; gave up the throne in 350 BC, and the elves believe he joined Thalorien among the gods.
-Thalorien | Thalorien | Who led the elves north and planted the first Tree of Life (1800 BC); the elves believe he became a god.
+Thalorien | Thalorien | The elf who led his people north and planted the first Tree of Life (1800 BC); the elves believe he became a god.
 
 # ---- gods and faiths ----
 Aelvorn | Aelvorn | The shadow elves' own god, the Light Below.
@@ -93,12 +93,12 @@ Dagda | Dagda | The Good God (N), chief of the Tuath's gods.
 Diancecht | Diancecht | Tuath god of healing (L), whose clerics must be Lawful.
 Donblas | Donblas | The Justice Maker (L), chief of Caelanthe's Lords of Law.
 Erlik Khan | Erlik Khan | The Judge Below (C): the Torghul lord of the dead and the debts of the soul.
-Eternal Sky | Eternal Sky; Eternal Blue Sky; Tengri | The Torghul faith, led by Tengri, the Eternal Blue Sky. | Torghul: the Eternal Sky
+Eternal Sky | Eternal Sky; Eternal Blue Sky | The Torghul faith, led by Tengri, the Eternal Blue Sky. | Torghul: the Eternal Sky
 Gods of Amaret | gods of Amaret | Ra, Thoth, Osiris, Isis, Anubis and the rest, who Amaret's priests say came from a homeland across the sea. | Amaret: its ancient gods
 Gods of the Oasis Cities | Oasis Cities | Bel, Allat, Manat and the other gods of Qasirah's ancient temples. | Qasirah: the gods of the Oasis Cities
 Gruumsh | Gruumsh | The one-eyed god of the orcs (C).
 Hades | Hades | Aurelian god of the underworld (L). See also Mysteries of Hades.
-Halls of the Founders | Halls of the Founders | Veyrecourt's honors to its founding wizards; they grant no spells.
+Halls of the Founders | Halls of the Founders | Veyrecourt's halls honoring its founding wizards; they grant no spells.
 Hermes | Hermes | Aurelian god of merchants and thieves (N), favored in Callowmere.
 Kahuna | kahuna | The priests of the akua in Corallis.
 Lampkeepers | lampkeepers; lampkeeper | The Path of the Lamp's clerics, who draw their power from the Lamp, not a god. | Qasirah: the gods of the Oasis Cities
@@ -114,7 +114,7 @@ Old Faith | Old Faith | The Tuath's faith in the Celtic gods, kept by druids; Au
 Path of the Lamp | Path of the Lamp; the Lamp | Rashid the Lampbearer's teaching that the gods are powers, not masters; the temples call it heresy. | Qasirah: the gods of the Oasis Cities
 Poseidon | Poseidon | Aurelian god of the sea (N), patron of the fleet.
 Quetzalcoatl | Quetzalcoatl; Law-Giver | The Law-Giver (L), honored by the Tavoruk clans and the southern jungle peoples.
-Set | Set | Amaret's god of evil and the night (C), whose worship it forbids.
+Set | Set | Amaret's god of evil and the night (C), long forbidden; the pharaoh reopened a temple of his last year.
 Tavoruk | Tavoruk | The ruler who, the clans tell, led them to the plateau and raised it (c. 800 BC); they believe he became a god. | The Tavoruk clans: the gods of the clans
 Tenggeri | tenggeri | The Torghul sky spirits: fifty-five kindly in the west, forty-four cruel in the east.
 Tezcatlipoca | Tezcatlipoca; Smoking Mirror | The Smoking Mirror (C), god of treachery and night.
@@ -149,6 +149,34 @@ Trial of the Fire Mountain | Trial of the Fire Mountain | The yearly contest tha
 Tengri | Tengri | The Eternal Blue Sky, chief god of the Torghul (L). | Torghul: the Eternal Sky
 Zeus | Zeus | King of the Aurelian gods (N). | Aurelion and Valdren's Aurelians: the Aurelian gods
 Hound, the | | See Cú Chulainn.
-Elves | - | The elves of Sylvaine, of Valdren (the Larrani and the Ithiel), of Veyrecourt and of Saltmere, and their gods; see also Sylvaine. | The demihumans and humanoids
+Elves | - | The elves of Sylvaine, of Valdren (the Larrani and the Ithiel), of Veyrecourt, Saltmere, Callowmere and Caelanthe, and their gods; see also Sylvaine. | The demihumans and humanoids
 Dwarves | - | The dwarves of Deepcairn and its holds, and their gods; see also Deepcairn. | The demihumans and humanoids
 Halflings | | See Hollowfolk.
+
+# ---- added 2026-12-05 (fresh-eyes review) ----
+Hesper Cadwell | Hesper Cadwell | Merchant-prince of Saltmere, whose *Ledger of the Charted World* gives the chapters their opening words. | Welcome to the Charted World
+Elowan | Elowan | Veyrecourt's elven principality. | Homelands of the Charted World
+Larrani | Larrani | The elf clan of Valdren's middle forests. | Classes in the Charted World
+Ithiel | Ithiel | The elf clan of Valdren's Gloamwood, seldom seen. | Classes in the Charted World
+Clann Mara | Clann Mara | The old ruling clan of Dún Mara, now Glasshaven. | Names of the Charted World
+Dún Laoch | Dún Laoch | Cú Chulainn's city, in the Song of the Hound. | The early peoples (to 1000 BC)
+Scáthach | Scáthach | Warrior-queen of Dún Scáith, a god of the Old Faith (N). | Valdren: the Old Faith of the Tuath
+Master of the Hunt | Master of the Hunt | Leader of the Wild Hunt, a god of the Old Faith (N). | Valdren: the Old Faith of the Tuath
+Lugh | Lugh | The Old Faith's god of skill, craft and kingship (N). | Valdren: the Old Faith of the Tuath
+Irzhaldan | Irzhaldan | The Caelanthine wizard who made Veyrecourt a dominion (786–788 AC). | 500–900 AC
+Skaldmark Freeholds | Skaldmark | The northern freeholds the Torghul Horde attacked in 919–926 AC. | 900–1000 AC, the modern age
+Hjartar League | Hjartar League | The league of Sundvik's jarls. | The nations at a glance
+Kakatal | Kakatal | The elemental lord of fire (N), whose worship Caelanthe counts as heresy. | Caelanthe: the Lords of Law and the elemental lords
+Misha | Misha | The elemental lord of the winds and sorcery (N). | Caelanthe: the Lords of Law and the elemental lords
+Hel | Hel | The Norse goddess of the dead who do not fall in battle (C). | The Fjordlands: the Norse gods
+Mictlantecuhtli | Mictlantecuhtli | The southern lord of the dead (C). | The south
+Southern Wilds | Southern Wilds | The lands of the southern continent Caelanthe began conquering in 990 AC. | 900–1000 AC, the modern age
+Slobbertusk | Slobbertusk | The orc chief who united the Shattered Reach and sacked Coldbridge (500–527 AC). | 500–900 AC
+Iriel | Iriel | King of the elves of Sylvaine. | The nations at a glance
+Thorvast XV | Thorvast XV | King of the dwarves of Deepcairn. | The nations at a glance
+Nebkharu XXIII | Nebkharu | Pharaoh of Amaret, under Caelanthine rule. | The nations at a glance
+Ilthenor | Ilthenor | King of the shadow elves. | The nations at a glance
+Sigurd Ragnvaldsson | Sigurd Ragnvaldsson | King of Vesthavn. | The nations at a glance
+Ulfar Ironbrow | Ulfar Ironbrow | King of Austrheim. | The nations at a glance
+Benedict Marrow | Benedict Marrow | Chancellor of the Republic of Callowmere. | The nations at a glance
+Nasir al-Hakim | Nasir al-Hakim | Sultan of Qasirah. | The nations at a glance

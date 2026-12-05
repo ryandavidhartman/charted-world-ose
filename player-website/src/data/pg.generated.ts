@@ -17,7 +17,7 @@ export const PG = {
   {
    "name": "Valdren: the Aurelians",
    "id": "valdren-the-aurelians",
-   "intro": "Your family came to Valdren with Duke Aurek thirty years ago, or followed in the years after, chasing land, office or a fresh start. You were raised in Glasshaven or on a new estate carved out of the frontier, among roads still being built and forests no one has mapped. You speak for the empire, whether you want to or not.",
+   "intro": "Your family came to Valdren with the empire's garrison a century ago, or with Duke Aurek thirty years ago, or in the years since, chasing land, office or a fresh start. You were raised in Glasshaven or on a new estate carved out of the frontier, among roads still being built and forests no one has mapped. You speak for the empire, whether you want to or not.",
    "commonClasses": "fighters, magic-users, clerics of the Aurelian gods, thieves in Glasshaven.",
    "othersAssume": "that you are rich, arrogant and new, and that the duke's law will always side with you.",
    "whyAdventure": "A younger child with no inheritance. A family estate that needs gold, or clearing. A duty to the duke, or to the Mysteries of Hades.",
@@ -77,7 +77,7 @@ export const PG = {
   {
    "name": "The Emirates of Qasirah",
    "id": "qasirah",
-   "intro": "You are a child of the desert: of the oasis cities, the caravans and the Sahruni tribes, the old desert people of Qasirah. Your people remember Al-Sahir, who united the emirates and dreamed of turning the sand into a garden. You honor water, hospitality and a sworn word. Some of your kin follow the old temples; some, more each year, follow the Path of the Lamp.",
+   "intro": "You are a child of the desert: of the oasis cities, the caravans and the Sahruni tribes, the old desert people of Qasirah. Your people remember Al-Sahir, who united the tribes, founded the emirates and dreamed of turning the sand into a garden. You honor water, hospitality and a sworn word. Some of your kin follow the old temples; some, more each year, follow the Path of the Lamp.",
    "commonClasses": "fighters, clerics of the Oasis Cities or lampkeepers of the Path of the Lamp, thieves; magic-users are rarer and practice quietly.",
    "othersAssume": "that you are a fanatic, and that you have hidden gold in your saddlebags.",
    "whyAdventure": "To bring water, or wealth, home to your oasis. A blood-debt to pay, or to collect. A vow made to the Lamp, or to the gods.",
@@ -201,8 +201,8 @@ export const PG = {
   "fighters": "**Fighters** are found everywhere: Aurelian legionaries, Northern huscarls, Torghul horse archers, Callowmerian caravan guards, Corallis marines, Qasiri desert riders, Veyrean princes' household troops and mercenaries of every land. A fighter who served in an army can say which one, and who there still remembers them.",
   "magic-users": "**Magic-users** learn from a master, in a guild, or at a great school. Veyrecourt's Arcanum of Veyre and the tutors of Caelanthe are the most famous. Aurelion, Callowmere and Glasshaven have wizards' guilds, and Amaret has its temple scholars. Magic-users are rulers in Veyrecourt and Caelanthe. In Qasirah they are distrusted, and in Torghul and among the Tavoruk clans they are feared.",
   "thieves": "**Thieves** have guilds in every great city: Aurelion, Callowmere, Glasshaven, the ports of Saltmere and Corallis. Most guilds charge dues and do not welcome rivals. Thieves outside the cities are poachers, smugglers, scouts and tomb robbers.",
-  "dwarves": "**Dwarves** come from Deepcairn, or from dwarf families in Callowmere, the Fjordlands or the Saltmere Compact. In Veyrecourt, a dwarf is unwelcome and may be in danger.",
-  "elves": "**Elves** come from Sylvaine, or from the elf clans of Valdren (the Larrani and the Ithiel), Veyrecourt's Elowan, and the Saltmere Compact.",
+  "dwarves": "**Dwarves** come from Deepcairn, or from dwarf families in Callowmere, the Fjordlands, the Saltmere Compact or Valdren's Brasshollow. In Veyrecourt, a dwarf is unwelcome and may be in danger.",
+  "elves": "**Elves** come from Sylvaine, or from the elf clans of Valdren (the Larrani and the Ithiel), Veyrecourt's Elowan, the Saltmere Compact, Callowmere and Caelanthe.",
   "halflings": "**Halflings** come from the Five Hollows, or from halfling families in Callowmere, Valdren, Corallis and the Saltmere Compact."
  },
  "strangers": [
@@ -288,7 +288,7 @@ export const PG = {
    "strangers": "Welcome",
    "demihumans": "Welcome",
    "spellcasters": "Welcome",
-   "foreignClerics": "Watched; followers of Set are trouble"
+   "foreignClerics": "Watched; Set's followers are trouble, though the pharaoh has reopened his temple"
   },
   {
    "land": "Sylvaine",
@@ -493,7 +493,8 @@ export const PG = {
     "Pan": "club",
     "Tyche": "dagger",
     "Hecate": "dagger",
-    "Ares": "spear"
+    "Ares": "spear",
+    "Aphrodite": "none (spells only)"
    },
    "forClerics": [
     "**For clerics.** *Asks:* serve your god's sphere; give the temple its due. *Forbids:* impiety toward your god's festivals. *Holy symbol:* your god's sign: Zeus's thunderbolt, Athena's owl, Poseidon's trident. *Enemies:* each god has its own; the Lawful gods oppose Chaos. *Rules:* Every Aurelian cleric, including those of the Mysteries of Hades, is bound to one temple or grove and can regain 5th-level spells only there. Only clerics of Poseidon may ride. A cleric who shares rites, spells or counsel with priests of other faiths (druids and shamans included), except in battle, loses spells of 3rd level and higher for a lunar month; traveling and fighting together are allowed.",
@@ -501,7 +502,7 @@ export const PG = {
    ],
    "text": [
     "- **Zeus** (N): the sky and rulership; king of the gods. **Hera** (N): marriage and intrigue.",
-    "- **Athena** (L): wisdom and skilled war; patron of the legions. Her clerics spread her faith zealously and oppose Ares' wherever they meet. **Nike** (L): victory. **Demeter** (L): harvests.",
+    "- **Athena** (L): wisdom and skilled war; patron of the legions. Her clerics spread her faith zealously and oppose Ares' clerics wherever they meet. **Nike** (L): victory. **Demeter** (L): harvests.",
     "- **Hades** (L): the underworld and the dead; god of the Mysteries of Hades, whose initiates hunt the undead.",
     "- **Poseidon** (N): the sea; patron of the fleet. **Apollo** (N): the sun and prophecy. **Artemis** (N): the hunt; her clergy are all druids. **Aphrodite** (N): love. **Dionysus** (N): wine. **Hephaestus** (N): smiths. **Hermes** (N): merchants and thieves. **Pan** (N): wild places. **Tyche** (N): luck. **Hecate** (C): magic and the night. **Ares** (C): slaughter."
    ]
@@ -709,7 +710,7 @@ export const PG = {
     "- **Tengri, the Eternal Blue Sky** (L): fate, justice and the right to rule. **Etügen, the Earth Mother** (N): the grass and herds. **Ülgen** (L): the upper world, goodness and healing.",
     "- **Umay** (L): mothers and children. **Kizagan** (N): war and horses. **Kün Ana** (L): the sun. **Ay Ata** (N): the moon. **Geser** (L), the hero sent to rid the world of demons.",
     "- **Erlik Khan, the Judge Below** (C): the dead and the debts of the soul.",
-    "- **The tenggeri**: fifty-five kindly western sky spirits and forty-four cruel eastern ones, the Eastern Host; ancestor spirits, place spirits and household spirits (N)."
+    "- **The tenggeri**: fifty-five kindly western sky spirits and forty-four cruel eastern ones (the Eastern Host); ancestor spirits, place spirits and household spirits (N)."
    ]
   },
   {
@@ -807,6 +808,7 @@ export const PG = {
     "Vidar": "club",
     "Magni": "war hammer",
     "Modi": "sword",
+    "Hel": "sword",
     "Loki": "dagger"
    },
    "forClerics": [
@@ -882,7 +884,9 @@ export const PG = {
      "alignment": "L"
     }
    ],
-   "favoredWeapons": {},
+   "favoredWeapons": {
+    "Maldredism": "war hammer"
+   },
    "forClerics": [
     "**For clerics of Maldredism.** *Asks:* work, charity and patience until Maldred returns. *Forbids:* idleness; cruelty to the poor. *Holy symbol:* a ship's wheel. *Enemies:* greed."
    ],
@@ -999,6 +1003,18 @@ export const PG = {
      "alignment": "N"
     },
     {
+     "name": "Nephthys",
+     "alignment": "N"
+    },
+    {
+     "name": "Seker",
+     "alignment": "N"
+    },
+    {
+     "name": "Geb",
+     "alignment": "N"
+    },
+    {
      "name": "Set",
      "alignment": "C"
     }
@@ -1013,13 +1029,16 @@ export const PG = {
     "Anubis": "staff",
     "Bast": "dagger",
     "Bes": "sword",
+    "Nephthys": "mace",
+    "Seker": "mace",
+    "Geb": "club",
     "Set": "spear"
    },
    "forClerics": [
     "**For clerics.** *Asks:* keep the old rites; honor the dead and their tombs. *Forbids:* robbing tombs; worshipping Set. *Holy symbol:* the ankh, or your god's sign. *Enemies:* Set and his followers; tomb robbers."
    ],
    "text": [
-    "**Ra** (N), the sun and king of the gods; **Thoth** (N), knowledge, the kingdom's patron; **Ptah** (L), craft; **Osiris** (L), the dead; **Isis** (N), magic; **Horus** (L), rightful kings; **Anubis** (L), guardian of the dead; **Bast** (N), cats and the home; **Bes** (N), luck; **Set** (C), evil and the night, whose worship Amaret forbids; and many more. Amareti priests say their gods came from an ancient homeland across the sea whose people forgot them."
+    "**Ra** (N), the sun and king of the gods; **Thoth** (N), knowledge, the kingdom's patron; **Ptah** (L), craft; **Osiris** (L), the dead; **Isis** (N), magic; **Horus** (L), rightful kings; **Anubis** (L), guardian of the dead; **Bast** (N), cats and the home; **Bes** (N), luck; **Nephthys** (N), the protection of the dead; **Seker** (N), light against evil; **Geb** (N), the earth and burial; **Set** (C), evil and the night, whose worship Amaret forbade until last year, when the pharaoh reopened an old temple of Set for \"night rites\"; and many more. Amareti priests say their gods came from an ancient homeland across the sea whose people forgot them."
    ]
   },
   {
@@ -1100,7 +1119,7 @@ export const PG = {
    },
    "forClerics": [
     "**For clerics of the elven gods.** *Asks:* protect the forests and your kin. *Forbids:* harming the Tree of Life. *Holy symbol:* a silver leaf, or a crescent moon. *Enemies:* orcs; Lolth, the Spider Queen. *Rules:* Under the Advanced rules, elven clerics rise no higher than 7th level (the shadow elves' shamans excepted).",
-    "**For clerics of the dwarven gods.** *Asks:* craft, clan and honest work. *Forbids:* shoddy work; betraying the clan. *Holy symbol:* a hammer and anvil. *Enemies:* orcs and goblins; Abbathor's greedy followers. *Rules:* Under the Advanced rules, dwarven clerics rise no higher than 6th or 7th level, as their god allows.",
+    "**For clerics of the dwarven gods.** *Asks:* craft, clan and honest work. *Forbids:* shoddy work; betraying the clan. *Holy symbol:* a hammer and anvil. *Enemies:* orcs and goblins; Abbathor's greedy followers. *Rules:* Under the Advanced rules, dwarven clerics rise no higher than 5th to 7th level, as their god allows (Abbathor's stop at 5th).",
     "**For clerics of Yondalla.** *Asks:* protect the Hollowfolk and their homes; share the harvest. *Forbids:* leaving a hungry guest unfed. *Holy symbol:* a cornucopia, or a shield. *Enemies:* those who would conquer the Hollows again. *Rules:* Under the Advanced rules, halfling clerics rise no higher than 5th level."
    ],
    "text": [
@@ -1156,7 +1175,7 @@ export const PG = {
    ]
   }
  ],
- "faithRule": "Every people honors its own gods, and a cleric serves one faith. Alignments are given as Lawful (L), Neutral (N) or Chaotic (C). A Lawful or Chaotic god takes only clerics of its own alignment, though the Lawful Demeter, Tavoruk and Quetzalcoatl and the Chaotic Hel and Tobadzistsini also take Neutral clerics. A Neutral god takes clerics of any alignment, except that Zeus, Apollo, Idun, Isis, Nephthys, Seker, Aglibol, Etügen, Hotoru, the Snake-Man, Corellon, Rillifane, Deep Sashelas, Misha and Kos take no Chaotic clerics; Bast and Coyote take no Lawful ones; and Ra, Geb, Dumathoin and Aelvorn take only Neutral clerics. Some gods take only druids, or no priests at all; the **For clerics** lines below say so where it matters. A cleric or druid may also fight with their god's favored weapon, even if their class does not otherwise allow it; the **Favored weapons** line under each land names them, given as the nearest OSE weapon. Your DM has the full story of every god in *Gods of the Charted World*, a book for the referee alone; what your character knows is what the summaries below give, and what your temple has taught you. Each land's regional Player's Guide tells more of its own gods.",
+ "faithRule": "Every people honors its own gods, and a cleric serves one faith. Alignments are given as Lawful (L), Neutral (N) or Chaotic (C). A Lawful or Chaotic god takes only clerics of its own alignment, though the Lawful Demeter, Tavoruk and Quetzalcoatl and the Chaotic Hel and Tobadzistsini also take Neutral clerics. A Neutral god takes clerics of any alignment, except that Zeus, Apollo, Idun, Isis, Nephthys, Seker, Aglibol, Etügen, Hotoru, the Snake-Man, Corellon, Rillifane, Deep Sashelas, Misha and Kos take no Chaotic clerics; Bast and Coyote take no Lawful ones; and Ra, Geb, Dumathoin and Aelvorn take only Neutral clerics. Some gods take only druids, or no priests at all; the god entries below say so where it matters. A cleric or druid may also fight with their god's favored weapon, even if their class does not otherwise allow it; the **Favored weapons** line under each land names them, given as the nearest OSE weapon. Your DM has the full story of every god in *Gods of the Charted World*, a book for the referee alone; what your character knows is what the summaries below give, and what your temple has taught you. Each land's regional Player's Guide tells more of its own gods.",
  "names": [
   {
    "people": "The Tuath",
@@ -1208,7 +1227,7 @@ export const PG = {
     "Agathe",
     "Bogdan"
    ],
-   "family": "de Maurival, Haalendoorn; Prince of Nouvelle Averoigne"
+   "family": "de Maurival, Haalendoorn; Prince of Valmorne"
   },
   {
    "people": "Callowmerians",
@@ -1228,12 +1247,12 @@ export const PG = {
    "how": "A given name, \"ibn\" (son of) or \"bint\" (daughter of) and the father's name, and often a tribe or place",
    "given": [
     "Idris",
-    "Abdallah",
+    "Yusuf",
     "Hamid",
     "Yasmin",
     "Fatima"
    ],
-   "family": "ibn Hamid, al-Sahir, of the Makhrani (a Qasiri people)"
+   "family": "ibn Faris, bint Salim, of the Makhrani (a Qasiri people)"
   },
   {
    "people": "Torghul",
@@ -1258,7 +1277,7 @@ export const PG = {
     "Sigrid",
     "Hallvard"
    ],
-   "family": "Torson, Haraldsdottir; epithets such as the Bold or the Just"
+   "family": "Eiriksson, Haraldsdottir; epithets such as the Bold or the Just"
   },
   {
    "people": "Corallis",
@@ -1326,7 +1345,7 @@ export const PG = {
     "Harbek",
     "Brandar"
    ],
-   "family": "Ironshield, Deepdelve; son of Thorvast"
+   "family": "Anvilborn, Deepdelve; son of Thorvast"
   },
   {
    "people": "Halflings",
@@ -1577,7 +1596,7 @@ export const PG = {
     "The shadow elf invasion (560 AC)"
    ],
    "deepcairn": [
-    "Moradin remakes the dwarves (1800 BC)",
+    "Moradin remakes the dwarves (c. 1800 BC)",
     "The Battle of Stonegate Pass (492 BC)",
     "The founding of the Senate (98 BC)",
     "The Years of Shame and the expulsion from Veyrecourt (802–829 AC)"

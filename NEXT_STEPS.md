@@ -1466,6 +1466,12 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    with hex IDs; a starter adventure (the widow's cellar or the dead man who comes home);
    Iron Crow's truth, officers and backers. Part II (commercial: playtests, rights,
    storefront) is out of scope for now, by the user's choice.
+   **GAZ00 reviews resumed** (2026-12-05). Player's Guide: reader 7.5, editor 8.5/8, canon 9.
+   Mechanical fixes done: Set's temple reopened (999 AC), Nephthys/Seker/Geb listed, Hel's and
+   Aphrodite's and Maldredism's favored weapons, Abbathor's 5th-level cap, elves and dwarves by
+   land, Wailani in Corallis's line, the earlier Aurelian wave in Valdren, typos, TSR leftovers
+   in the name tables (Torson, Ironshield, Abdallah ibn Hamid, Nouvelle Averoigne; Veyrecourt's
+   sample principality is now Valmorne, a placeholder until GAZ03), and 26 index entries.
    Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
