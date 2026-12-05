@@ -734,8 +734,6 @@ Use this table with the background steps of the Charted World *Player's Guide*, 
 
 **Thieves.** In a Tuath village a thief is punished by the neighbors and then forgiven, once. Under the Duke's Law, theft is a crime by the gold piece, Class 1 for a purse and Class 5 for a fortune. In Glasshaven, the **Low Court** expects every thief who works its streets to pay the **King Below** a share; a stranger who starts work without leave gets one warning, and the warning is polite. Leave is asked for in the Warren, through the kind of innkeeper who knows the right tavern.
 
-**Priests.** See *For priests*, in [The gods of Valdren](#the-gods-of-valdren): druid, cleric of the Old Faith, of the Twelve or of the Mysteries, and what each asks of you.
-
 ### Valdrenese names
 
 The patterns are in the Charted World *Player's Guide*; here are more names to choose from.
@@ -787,6 +785,21 @@ Every adventurer in the March is unsung, and the unsung need work. Plenty of peo
 | **Pelleran's captains** | A guard's berth by the voyage, no questions about your past | You go where the profit is, and the islands past Corallis are not friendly |
 
 **Where the work is found.** The Duke's bounties are cried in the Broad Market and paid at the Petition Hall, or at any keep for heads brought in from the border. The Mysteries hire at the Lantern Hall, beside the House of Keys. The Caravan hires its guards at Tairsey in Thawmoon. Pelleran's captains drink on the Long Quay. And in a village, the work finds you at the inn, usually before you have taken off your boots.
+
+**Small jobs going this week.** The great quarrels are where an adventurer ends up. This is where most begin. Roll 1d10, or ask at the inn.
+
+| d10 | The job |
+| --- | --- |
+| 1 | A shepherd near Edgeford has lost eleven sheep in nine nights and found none of the bodies. Ten gold pieces and a ewe. |
+| 2 | The charcoal burners on the Gloamwood's edge haven't brought their sacks to Rathmore in two weeks. The smith who buys them will pay 20 gp to know why. |
+| 3 | A Glasshaven widow's cellar wall has fallen in, and there is a passage behind it. She wants it looked at before her lodgers hear. |
+| 4 | A Larrani horse-trader has had three horses stolen from the meadow below Larrandel, and thinks she knows by whom. She wants it proved before she says so. |
+| 5 | A wine merchant needs four guards for a cart from Glasshaven to Kestrel: three days, 2 gp a day each, and the wine is not to be tasted. |
+| 6 | Something is getting into the fish traps at the Weirs, below Kestrel's bridge, and the fishermen won't say what they think it is. |
+| 7 | The reeve of a hill village wants a wolf killed. The village wise-woman says it isn't a wolf. |
+| 8 | A Grey Lantern knight wants witnesses at a farm where a dead man keeps coming home for supper. She can't pay much; the Mysteries can. |
+| 9 | A ford-child clerk at the Petition Hall will pay 15 gp to have a letter carried to his mother's people in the hills, who stopped speaking to him when he took an Aurelian post. |
+| 10 | Brannock's sentries found a fresh grave in the woods west of town, empty, with the spade still in it. Mistress Saoirse wants to know who dug it, and who climbed out. |
 
 ### Advice from home
 
@@ -849,6 +862,23 @@ Roll 1d20 for what your character has heard lately, or let your DM roll for what
 | **Tuathian** | The Aurelian word for the Tuath and their tongue |
 | **unsung** | A youth sent out to make their way, not yet sung back into the family; by extension, any adventurer |
 | **Valdrenese** | A native of the March, of whatever people; said most readily by ford-children and by Valdrenese abroad |
+
+### Before the first game: how you know each other
+
+Roll, or choose, once for each character and the player on their left.
+
+| d10 | How you know each other |
+| --- | --- |
+| 1 | You went out unsung on the same night, from neighboring villages, and walked the first road together. |
+| 2 | You guarded the same Brasshollow Caravan, and one of you stood when the other ran. Decide which. |
+| 3 | Your families shared one roof the winter the Iron Crow's raiders burned the farms outside Brannock. |
+| 4 | One of you held the ford for the other, on a bad night in a tavern. You have never been even since. |
+| 5 | Your families have hated each other for three generations. You don't, and neither family knows. |
+| 6 | You both owe a favor to the same Grey Lantern knight, and she has just called it in. |
+| 7 | You served in the same keep. Which one says a good deal about you both. |
+| 8 | You spent a night in the same Glasshaven cell, for different crimes. |
+| 9 | One of you got the other out of debt to the King Below, and has never said how. |
+| 10 | You were apprenticed in the same workshop, and fell out over the same thing. |
 
 ## Appendix: Ranks, crimes and taxes
 
