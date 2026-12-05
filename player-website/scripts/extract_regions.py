@@ -26,7 +26,7 @@ REGIONS = [
         "book": "The March of Valdren Player's Guide",
         "pg": ROOT / "GAZ01 The March of Valdren - OSE" / "Player Book" / "pgkit" / "pg.md",
         "chapter": "## Making a Valdrenese character",
-        "sizes": {"homelands": 4, "standing": 8, "people": 3, "home": 5, "growing": 12},
+        "sizes": {"homelands": 4, "standing": 8, "people": 3, "home": 5, "growing": 12, "verse": 6},
         "expect": [
             "Roll 1d20. Add 2 if you are a cleric, 4 if you are a magic-user, and 2 if your family is comfortable, "
             "4 if wealthy (titled or not), or 6 if very wealthy or the Duke's kin.",
@@ -164,6 +164,13 @@ def region(cfg):
     growing = [r[1] for r in table_rows(sub(ch, f"### {grow_title}"))]
     grow_intro = paras(sub(ch, f"### {grow_title}"))[0]
 
+    # ---- the verse you want (optional in a book: a region without the section has none)
+    verse = None
+    vt = next((l[4:] for l in ch if l.startswith("### ") and "verse" in l.lower()), None)
+    if vt:
+        vb = sub(ch, f"### {vt}")
+        verse = {"title": vt, "intro": paras(vb)[0], "rows": [r[1] for r in table_rows(vb)]}
+
     # ---- names
     nb = sub(ch, next(l for l in ch if l.startswith("### ") and "names" in l.lower()))
     names, cur = [], None
@@ -206,9 +213,11 @@ def region(cfg):
                    "standingNote": standing_note, "peopleRule": rules["Your people."], "people": people,
                    "homeRule": rules["Your home town."], "home": home},
         "growing": {"title": grow_title, "intro": grow_intro, "rows": growing},
+        "verse": verse,
         "names": {"intro": names_intro, "peoples": split},
     }
-    got = {"homelands": len(homes), "standing": len(standing), "people": len(people), "home": len(home), "growing": len(growing)}
+    got = {"homelands": len(homes), "standing": len(standing), "people": len(people), "home": len(home), "growing": len(growing),
+           "verse": len(verse["rows"]) if verse else 0}
     assert got == cfg["sizes"], (cfg["id"], got)
     assert all(len(h["story"].get("rows", [1] * 4)) == 4 for h in homes)
     assert all(n["lists"] for n in split), [n["people"] for n in split if not n["lists"]]

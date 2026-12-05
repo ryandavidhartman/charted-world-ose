@@ -8,7 +8,7 @@ import {
   CORE_HOMELANDS, LANGUAGE_GROUPS, MAP_PINS, languageKey, allowedAlignments, classAllowed, faithById, faithsFor, familyStoryFor, godsOf, homelandById,
   namesFor, peopleFor, sayingsFor,
 } from './data/setting';
-import { REGIONS, homeModifier, homeRowIndex, regionOf, regionalNames, rollPeople, standingRow } from './data/regions';
+import { REGIONS, homeModifier, homeRowIndex, regionOf, regionalNames, rollPeople, standingRow, verseLine } from './data/regions';
 import { RACES, raceAllowed, raceMaxLevel, resilienceBonus, type RaceDef } from './data/races';
 import {
   ROLL_METHODS, UNPLACED, adjustBudget, hitDie, weaponOk, levelCap, raceOf, racedScores, spellSlots, xpBonus, encumbrance, equipmentWarnings, freeItems, baseScores, die, favoredWeapons, finalScores, hitPoints, languages, roll,
@@ -829,6 +829,12 @@ function RegionBackground({ reg, c, set }: StepProps & { reg: (typeof REGIONS)[n
       </div>
       <Table label={pg.growing.title} dice={pg.growing.rows.length} options={pg.growing.rows} value={b.regional} onPick={(i) => set({ background: { ...b, regional: i } })} />
       <p className="note"><Inline text={pg.growing.intro} /></p>
+      {pg.verse && (
+        <>
+          <Table label="The verse you want" dice={pg.verse.rows.length} options={pg.verse.rows} value={b.verse} onPick={(i) => set({ background: { ...b, verse: i } })} />
+          <p className="note"><Inline text={pg.verse.intro} />{b.verse !== undefined ? ` On your sheet: ${verseLine(pg.verse.rows[b.verse], c.name)}` : ''}</p>
+        </>
+      )}
     </>
   );
 }

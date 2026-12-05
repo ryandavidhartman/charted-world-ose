@@ -6,7 +6,7 @@ import { classSkills, nextLevelXp, ordinal, rowAt, spellList, spellsPerDay, thie
 import { resilienceBonus, type RaceDef } from '../data/races';
 import { PG } from '../data/pg.generated';
 import { faithById, familyStoryFor, homelandById, peopleFor } from '../data/setting';
-import { regionOf, standingRow } from '../data/regions';
+import { regionOf, standingRow, verseLine } from '../data/regions';
 import {
   armourClass, hitDie, levelCap, raceOf, encumbrance, equipmentWarnings, favoredWeapons, finalScores, freeItems, godOf, hitPoints, itemByName, languages, movement, spent, xpBonus, type Character,
 } from './character';
@@ -128,6 +128,7 @@ export function buildSheet(c: Character): SheetData {
       { label: 'Standing', value: st ? `${st.family.replace(/\*\*([^*]+)\.\*\*.*/, '$1')}; your purse meant ${st.purse}` : '' },
       { label: 'Home', value: b.home !== undefined ? reg.pg.family.home[b.home]?.home.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1') ?? '' : '' },
       { label: 'Growing up', value: b.regional !== undefined ? reg.pg.growing.rows[b.regional] : '' },
+      ...(reg.pg.verse ? [{ label: 'The verse you want', value: b.verse !== undefined ? verseLine(reg.pg.verse.rows[b.verse], c.name) : '' }] : []),
     ] : []),
   ].map((x) => ({ ...x, value: plain(x.value) }));
 

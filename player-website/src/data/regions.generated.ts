@@ -267,6 +267,18 @@ export const REGIONS_PG = [
     "A Grey Lantern knight laid a ghost in your house, and you've wanted to be one ever since."
    ]
   },
+  "verse": {
+   "title": "Earning your verse",
+   "intro": "Before the first game, decide what you want your verse to say when you are sung back in. It is a hope, not a quest: your DM won't hold you to it, and you can change it whenever your character does. Roll 1d6 or choose, and put your own name in front.",
+   "rows": [
+    "\"…who killed the thing in the Gloamwood.\" Something the valley fears, dead, and someone who saw it die.",
+    "\"…who bought back the high field.\" Gold enough to pay what your family owes, or to buy back what it lost.",
+    "\"…who brought home Fergus's sword.\" Something your family lost, or had stolen, found and carried home.",
+    "\"…who stood at the ford.\" Someone defended when it counted, against worse odds than you'd like.",
+    "\"…who found where Colm went.\" The truth about a relative who went out unsung and never came back.",
+    "\"…whose name the Duke spoke in the Petition Hall.\" Fame beyond the valley; the Aurelians call it a line in the house book."
+   ]
+  },
   "names": {
    "intro": "The patterns are in the Charted World *Player's Guide*; here are more names to choose from.",
    "peoples": [

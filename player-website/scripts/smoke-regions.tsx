@@ -48,12 +48,12 @@ for (const k of kits) {
   Object.assign(c, {
     method: 'manual', manual: { STR: 14, INT: 12, WIS: 10, DEX: 15, CON: 13, CHA: 11 }, hpRolls: [4], gold: 90, alignment: 'N',
     bought: { Dagger: 1, Leather: 1 }, ...k,
-    background: { trade: 1, family: 1, story: k.story, standing: 64, home: 3, homeRoll: 'rolled 12 + 2 = 14', regional: 5, oath: 'oath' in k ? k.oath : undefined },
+    background: { trade: 1, family: 1, story: k.story, standing: 64, home: 3, homeRoll: 'rolled 12 + 2 = 14', regional: 5, verse: 3, oath: 'oath' in k ? k.oath : undefined },
   });
   const d = buildSheet(c);
   if (d.complete.length) throw new Error(`${k.homeland}: incomplete ${d.complete}`);
-  const rows = d.background.filter((b) => ['Standing', 'Home', 'Growing up', 'Family’s story'].includes(b.label));
-  if (rows.length !== 4 || rows.some((r) => !r.value)) throw new Error(`${k.homeland}: background ${JSON.stringify(rows)}`);
+  const rows = d.background.filter((b) => ['Standing', 'Home', 'Growing up', 'Family’s story', 'The verse you want'].includes(b.label));
+  if (rows.length !== 5 || rows.some((r) => !r.value)) throw new Error(`${k.homeland}: background ${JSON.stringify(rows)}`);
   const file = resolve(outDir, `region-${k.homeland}.pdf`);
   await renderToFile(<SheetDocument d={d} />, file);
   console.log('ok', d.className, '|', d.homeland, '|', d.people, '|', rows.map((r) => `${r.label}: ${r.value.slice(0, 40)}`).join(' / '), '→', file);

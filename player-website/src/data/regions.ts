@@ -129,3 +129,10 @@ export function homeModifier(reg: (typeof REGIONS)[number], cls: ClassId | undef
 export function homeRowIndex(reg: (typeof REGIONS)[number], total: number) {
   return reg.pg.family.home.findIndex((x) => inSpan(x.span, total));
 }
+
+/** A verse-table row ('"…who stood at the ford." Someone defended…') as the character's own verse: "Orla, who stood at the ford." */
+export function verseLine(row: string, name: string): string {
+  const m = row.match(/^"…(.+?)"/);
+  const first = name.trim().split(/\s+/)[0] || '…';
+  return m ? `“${first}, ${m[1]}”` : row;
+}

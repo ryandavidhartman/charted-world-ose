@@ -66,8 +66,10 @@ own free copy of it in the browser (see below).
   family-standing and people rolls. Choosing any of the region's homelands
   (its two Charted World ones included) adds the going-out-unsung note on the
   Equipment step, the regional names, and the home-town roll (with its class
-  and standing modifiers) and the region's background table on the Background
-  step, and puts standing, home and growing up on the background sheet.
+  and standing modifiers), the region's background table and (where the book
+  has one, as Valdren's *Earning your verse*) the verse-you-want table on the
+  Background step, and puts standing, home, growing up and the verse, in the
+  character's own name, on the background sheet.
 - Progress is kept in the browser's local storage.
 
 ## The official OSE character sheet
