@@ -1325,9 +1325,10 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    condensed from the GAZ00 *Player's Guide* history, not the DM's Book
    Appendix A, which is referee-only (decided 2026-12-04); Valdren's entries
    flagged; two pages. Every chapter is now drafted (34 pp. before the
-   openers for ch. 8–11 are rendered). Still to do before step 4: the
-   index (`index.md` holds only Glasshaven) and the renders for prompts
-   4 (re-render), 8, 9, 10 and 11. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
+   openers for ch. 8–11 are rendered). Index filled 2026-12-04 (`index.md`,
+   about 120 glossed entries, player-safe; two pages; the book is now 35
+   pp.). Still to come: the renders for prompts 4 (re-render), 8, 9, 10 and
+   11 (the user's). Next: step 4, the review. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
 5. **DM's Book**: narrator profile and a prototype spread first, then the

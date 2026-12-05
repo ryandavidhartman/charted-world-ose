@@ -1,3 +1,129 @@
 # Index entries: term | names to look for (; separated, blank = the term) | gloss | home heading
-# Glosses use only what this book tells players. Filled in once the chapters are written.
+# - "names to look for" are matched case-sensitively as whole words (a possessive 's still
+#   matches). Leave it empty to look for the Term itself; "-" looks for nothing, so only the
+#   home heading's page is listed (for words that are on nearly every page).
+# - The home heading is the text of the ## or ### heading chiefly about the entry; its
+#   page prints in bold.
+# - A gloss beginning "See " makes a cross-reference with no page numbers.
+# - Glosses use only what this book tells players: no secrets from the DM's Book.
+
+# ---- the March and its peoples ----
+Valdren, March of | - | The Duke's frontier land between the Corrachs and the sea, founded in 970 AC; thirty years old in 1000 AC. | Welcome to the March
+Tuath, the | - | The old people of the land, the people of the Hound; the Aurelians call them Tuathians. | The Tuath
+Tuathian | | The Aurelian word for the Tuath, and for their tongue. | A Valdrenese glossary
+Aurelians | - | The empire's people, who came in 900 AC and with the Duke in 970 AC; most of the March's lords. | The Aurelians
+ford-children | ford-child; ford-children; Ford-children | Children of one Tuath and one Aurelian parent; the March's go-betweens. | Ford-children
+Valdrenese | | A native of the March, of whatever people. | A Valdrenese glossary
+Larrani, the | Larrani | The merry elf clan of the March's middle forests, riders, boatmen and horse-traders. | The elves
+Ithiel, the | Ithiel | The wary elf clan of the Gloamwood. | The elves
+Brasshollow | | The gnomes' town in the Fennick Hills, mostly underground. | The gnomes of Brasshollow
+Deepdelve, the | Deepdelve | The dwarf clan of Brasshollow. | The gnomes of Brasshollow
+halflings | - | Families from the Five Hollows, settled in the March for the cooking. | The halflings
+Sabuti, the | Sabuti | The jackal-headed masters of the Tuath before the Song, who left them to the gnolls. | The masters who left
+Clann Mara | | The clan that ruled Dún Mara, and rose against the Duke in 970 AC. | The Tuath
+Clann Ruairc | Clann Ruairc; Ruairc; Ruaircs | A rich Tuath clan of Glasshaven, in shipping and money-lending. | The Tuath
+Clann Tighearnach | Clann Tighearnach; Tighearnachs | A rich Tuath clan of Glasshaven, in land and the old songs; loyal to the Duke. | The Tuath
+
+# ---- people ----
+Aurek Valdren, Duke | Aurek; Duke Aurek | Founder and ruler of the March since 970 AC. | Who rules
+Theodora, Duchess | Theodora; Lady Theodora Calvaris | The Duke's wife, of the Calvaris family, married in 979 AC. | Who rules
+Irina | Irina | The Duke's daughter, born 980 AC. | The Aurelians' story
+Marcus | - | The Duke's elder son, born 982 AC. | The Aurelians' story
+Teodor | Teodor | The Duke's younger son, born 986 AC. | The Aurelians' story
+Alexios Korvane, Lord | Korvane | The Duke's cousin, who commands the army. | Who rules
+Kyros Thessalon, Admiral | Thessalon | Commander of the March's navy. | Who rules
+Lucan Tormaris, Lord | Tormaris | Townsmaster of Glasshaven. | Glasshaven
+Telamon | Telamon | Guildmaster of the Collegium and the Duke's wizard. | Glasshaven
+Theron Jorvane, Patriarch | Jorvane | Founder of the Mysteries of Hades in Valdren. | The Mysteries of Hades
+Galen Orsinius, Patriarch | Orsinius | A leader of the Mysteries who would outlaw the Old Faith. | The Mysteries of Hades
+Konrad von Raske, Baron | von Raske | The Iron Crow, the Duke's cousin, lord of the Iron Crow Barony. | The Iron Crow Barony
+Mordrecht the Black | Mordrecht | The Iron Crow's wizard. | The Iron Crow Barony
+Rowan Kestrel, Baron | Rowan Kestrel; Baron Kestrel | Lord of Kestrel, second of the name. | Kestrel
+Edric Varne, Baron | Varne | Lord of Tairsey, a patriarch of the Mysteries. | Tairsey
+Alessa Varne | Alessa | Baron Varne's niece, a cleric of real power. | Tairsey
+Andros Pelleran, Baron | Andros Pelleran; Baron Andros | Lord of Pelleran and its trading house. | The baronies and estates
+Mairéad, Lady | Mairéad | Head of Clann Mara, at Mara's Rest. | The baronies and estates
+Lorcan, Lord | Lorcan | Tuath lord of Dromore. | The baronies and estates
+Fiachra, Lord | Fiachra | Tuath lord of Rathmore, a druid of the Old Faith. | The baronies and estates
+Ciarán, Lord | Ciarán | Lord of Dubhros, latest of a long line of Ciaráns. | The baronies and estates
+Aelis Pennath, Lady | Aelis | Lady of Pennath, with a sword she knows how to use. | The baronies and estates
+Saoirse, Mistress | Saoirse | The woman who holds Brannock together. | The baronies and estates
+Saelith | Saelith | Chief trader of Larrandel. | Elves and gnomes
+Dorvin Knobbelthorn | Knobbelthorn | King of the Brasshollow gnomes. | The gnomes of Brasshollow
+Tobin Platterby | Platterby | Halfling keeper of the White Heron in Larrandel. | Elves and gnomes
+Donnchadh, Prince of Beggars | Donnchadh | The Broad Market's most famous performer. | Glasshaven
+King Below, the | King Below | The unseen head of the Low Court. | Glasshaven
+
+# ---- the Song and the gods ----
+Song of the Hound, The | Song of the Hound; the Song | The Tuath epic of the Ford of the Bolga. | The Song of the Hound
+Hound, the | Cú Chulainn; the Hound | Cú Chulainn of Dún Laoch, who held the ford, died, and was raised up by his people's prayers. | The Hound
+Scáthach | Scáthach | The warrior-queen of Dún Scáith who held the ford with the Hound. | The ford
+Master of the Hunt, the | Master of the Hunt | The huntsman of the Song, who rides the forests when great evil walks. | After the ford
+Ford of the Bolga | Ford of the Bolga | Where the Hound fell; somewhere on the Glasswater, and three villages claim it. | The ford
+Dún Laoch | Dún Laoch | The Hound's city, lost since the ford. | After the ford
+Old Faith, the | Old Faith | The Tuath faith of the Celtic gods, kept by the druids. | The Old Faith
+druids | druid; druids | The Old Faith's priests, an order apart. | The Old Faith
+Dagda, the | Dagda | The Good God, father of the Tuath gods. | The Old Faith
+Arawn | Arawn | The Dark One beneath the roots, keeper of the dead. | The Old Faith
+Brigit | Brigit | Goddess of hearth, forge and healing. | The Old Faith
+Lugh | Lugh | Master of every skill, who taught the Hound war. | The Old Faith
+Morrigan, the | Morrigan | The raven who knows how every battle ends. | The Old Faith
+Temple of the Twelve | Temple of the Twelve; the Twelve | The empire's state religion: the gods of Olympus. | The Temple of the Twelve
+Mysteries of Hades | Mysteries of Hades; Mysteries | The Duke's own faith: a mystery faith of Hades that hunts the undead. | The Mysteries of Hades
+Grey Lantern, Order of the | Grey Lantern | The Mysteries' knights, hunters of the dead. | The Mysteries of Hades
+Cult of the Hound | Cult of the Hound | Tuath who say the Hound has come again in Duke Aurek. | The Cult of the Hound
+
+# ---- places ----
 Glasshaven | | Capital of the March, once the Tuath town of Dún Mara. | Glasshaven
+Dún Mara | Dún Mara | The Tuath name for Glasshaven. | Glasshaven
+Castle Valdren | | The Duke's castle: the High House and the Lower Court. | Glasshaven
+Dún, the | the Dún | Glasshaven's old Tuath town. | Glasshaven
+Warren, the | Warren | Glasshaven's oldest, poorest quarter. | Glasshaven
+Exchange, the | Exchange | Glasshaven's merchant heart, which never sleeps. | Glasshaven
+Strangers' Ward | | Glasshaven's quarter for foreigners and everyone else. | Glasshaven
+Long Quay | | Glasshaven's riverside of piers, warehouses and fish markets. | Glasshaven
+House of Keys | | The great church of the Mysteries in Glasshaven. | Glasshaven
+Mara Oak | | The Old Faith's walled grove in the Dún. | Glasshaven
+Collegium, the | Collegium | Glasshaven's guild of wizards. | Glasshaven
+Nightshade, the | Nightshade | Glasshaven's most notorious inn. | Glasshaven
+Low Court, the | Low Court | The thieves of Glasshaven. | Glasshaven
+Shroud, the | Shroud | The masked society the Dún won't discuss. | Money
+Kestrel | Kestrel | The March's second town, at the fork of the North Road. | Kestrel
+Tairsey | | The orderly logging town on Sweetwater Lake. | Tairsey
+Gull Isle | | Tairsey's crowded island, beyond the guard after dark. | Tairsey
+Pelleran | Pelleran | Baron Pelleran's coastal town. | The baronies and estates
+Dromore | | A Tuath fishing town under Lord Lorcan. | The baronies and estates
+Brannock | | The farming town of refugees on the Iron Crow border. | The baronies and estates
+Pennath | | The fortified way-station on the North Road. | The baronies and estates
+Mara's Rest | | Clann Mara's village and castle. | The baronies and estates
+Rathmore | | The village on the East Road near the border. | The baronies and estates
+Dubhros | | A quiet village in the woods, where everyone goes in at dusk. | The baronies and estates
+Larrandel | | The Larrani's town and market, in the Brackwood. | Elves and gnomes
+Iron Crow Barony | | Baron von Raske's barony west of Brannock. | The Iron Crow Barony
+Gallowkeep | | The Iron Crow's town, once Hallek. | The Iron Crow Barony
+Corrach Mountains | Corrach; Corrachs | The mountains of the north. | The high country
+Greyspine Mountains | Greyspine | The mountain wall between Valdren and the empire. | The high country
+Fennick Hills | | The rich hills of the gnomes. | The high country
+Gloamwood | | The great forest of the far east, home of the Ithiel. | The forests
+Brackwood | | The forest of the Larrani. | The forests
+Rotmire, the | Rotmire | The March's only swamp, and its worst place. | The wet places
+Glasswater, the | Glasswater; Bolga | The March's great river, the Bolga of the Song. | Rivers and coast
+Silverglass Bay | | The sea bay at Glasshaven. | Rivers and coast
+Varkoszy Keep | | A black ruin near Brannock, whose family died in one night. | The ruins
+Sealed Glen, the | Sealed Glen | A hidden valley where, it is said, the Sabuti still rule. | The neighbors nobody invited
+
+# ---- law, money and custom ----
+Duke's Law, the | Duke's Law | The March's law, with its seven classes of crime. | The Duke's Law
+open court | open court | Every Nightsday, when any subject may put a case to the Duke. | Trials
+special service | special service | A sentence served by doing the March a dangerous favor. | The Duke's Law
+peace-tied | peace-tie; peace-tied | A sword tied into its sheath, as Glasshaven's law requires. | Glasshaven
+townsmaster | townsmaster; Townsmaster | The freeman, or in Glasshaven the lord, who runs a town for the Duke. | Who rules
+hound, tower and cub | - | The March's gold, silver and copper coins. | Money
+taxes | - | A quarter of income, collected on the four Tuath festivals. | Money
+going out unsung | unsung | The Tuath coming of age: a youth left out of the family's chant of names until sung back in. | Going out unsung
+Ford Day | Ford Day | Lughnasadh, the day the Hound fell, kept with gnoll costumes. | The festival year
+Samhain | Samhain | 1 Mistmoon, when the door between the worlds opens. | The festival year
+Beltane | Beltane | 1 Seedmoon, the bonfires and the start of courting. | The festival year
+Imbolc | Imbolc | 1 Floodmoon, Brigit's feast. | The festival year
+Caravan Week | | 11–15 Thawmoon, when the Brasshollow Caravan trades in Glasshaven. | The festival year
+Brasshollow Caravan | Brasshollow Caravan; the Caravan | The gnomes' yearly caravan to the coast. | The gnomes of Brasshollow
