@@ -109,7 +109,7 @@ Each entry tells you how your people see themselves, which classes are common am
 - **Why adventure?** Your clan lost its herds. You are sent to see the world the Great Khan means to ride against. A spirit told you to go.
 - **From home:** a short composite bow (a shaman whose god does not favor the bow carries it as a keepsake), or a felt charm against evil spirits.
 
-**The Fjordlands.** You come from the fjords. Choose your realm: **Vesthavn**, whose king trades with all comers; **Austrheim**, Aurelion's ally, whose king still sends out the raiding ships; or **Sundvik**, whose jarls feud without end and unite only against outsiders. Your people honor courage, oaths, open hands and a good death. The skalds will remember you, or they will not.
+**The Fjordlands.** You come from the fjords. Choose your realm: **Vesthavn**, whose king trades with all comers; **Austrheim**, Aurelion's ally, whose king still sends out the raiding ships; **Sundvik**, whose jarls feud without end and unite only against outsiders; or the **Skaldmark Freeholds** to the north, where every farmer is master of his own hold and there is no king at all. Your people honor courage, oaths, open hands and a good death. The skalds will remember you, or they will not.
 
 - **Common classes:** fighters (and barbarians, if your DM uses them), clerics of the Norse gods, thieves; dwarves of the mountains nearby.
 - **Others assume** that you are a raider, a drunkard and a danger to anyone with a monastery.
@@ -234,26 +234,27 @@ Hesper Cadwell
 
 > **For your character.** Find your homeland on the map. Which neighbor does your family trust, and which do they fear? Have you ever crossed the border?
 
-Seventeen realms make up the Charted World and its near neighbors in 1000 AC.
+Eighteen realms make up the Charted World and its near neighbors in 1000 AC.
 
 | Nation | Ruled by in 1000 AC | In brief |
 | --- | --- | --- |
-| **March of Valdren** | Duke Aurek Valdren III | A young frontier march of two uneasy peoples, the native Tuath and their Aurelian rulers; haunted woods and the Iron Crow Barony. |
-| **Empire of Aurelion** | Emperor Galerius I, with the Senate | The old empire to the east, celebrating its thousandth year. |
-| **Empire of Caelanthe** | Empress Seraphine the Wise, with the Grand Council | An empire of sorcerers, Aurelion's ancient rival. |
-| **Principalities of Veyrecourt** | The Council of wizard-princes | A proud, decadent realm where only wizards may rule. |
-| **Republic of Callowmere** | The Merchants' Council and Chancellor Benedict Marrow | A merchant republic where every creed keeps a temple. |
-| **Emirates of Qasirah** | Sultan Nasir al-Hakim, over the emirates | A desert realm united by Al-Sahir, dreaming of a garden in the sand. |
-| **Torghul Khanate** | Orghai Khan, Khan of Khans | Horse clans newly united under one khan. |
-| **The Fjordlands** | King Sigurd Ragnvaldsson of Vesthavn, King Ulfar Ironbrow of Austrheim; the Sundvik jarls' Hjartar League | Vesthavn trades, Austrheim raids and Sundvik feuds. |
-| **Kingdom of Corallis** | A Fire-King and Fire-Queen, chosen each year by the Trial of the Fire Mountain, with the Tribunal | A free island kingdom of Wailani islanders, convicts' heirs, sailors and privateers. |
-| **Saltmere Compact** | Ruling guild master Oren Ventrel | An island trading federation of guilds and merchant-princes. |
-| **The Clans of Tavoruk** | Clan chiefs on the Tavoruk Plateau | The Children of Tavoruk, keepers of the plateau. |
-| **Amaret** | Pharaoh Nebkharu XXIII, under Caelanthine rule | A small, old kingdom on the Isle of Daybreak that keeps a faith found nowhere else. |
-| **Elves of Sylvaine** | King Iriel | The elven forest kingdom of the Tree of Life. |
-| **Dwarves of Deepcairn** | King Thorvast XV | The dwarven mountain kingdom, 1,492 years since the Battle of Stonegate Pass. |
-| **The Five Hollows** | The Council of the five Sheriffs | The halfling homeland, won back from its conquerors in three Risings. |
-| **The Shattered Reach** | King Durgash and his Legion | A maze of canyons crowded with orcs, goblins and worse. |
+| **March of Valdren** | Duke Aurek Valdren III | Thirty years old, with two peoples who have not yet decided whose it is, and a baron in the west whom the Duke will not touch. |
+| **Empire of Aurelion** | Emperor Galerius I, with the Senate | A thousand years old this year, conquering the Southern Wilds and quarrelling with Caelanthe everywhere else. |
+| **Empire of Caelanthe** | Empress Seraphine the Wise, with the Grand Council | An empire of sorcerers and Aurelion's rival, pushing west into Frostholm, where the Empress's son is now a king with ideas of his own. |
+| **Principalities of Veyrecourt** | The Council of wizard-princes | Only wizards may rule and clerics hang; the Morathine, down to one principality, still say the land is theirs. |
+| **Republic of Callowmere** | The Merchants' Council and Chancellor Benedict Marrow | Rich on trade that the Shattered Reach's new Legion threatens; every creed keeps a temple there, and some keep cellars. |
+| **Emirates of Qasirah** | Sultan Nasir al-Hakim, over the emirates | Al-Sahir's desert realm, where the old temples are losing the cities to the Path of the Lamp. |
+| **Torghul Khanate** | Orghai Khan, Khan of Khans | Horse clans newly united under Orghai Khan, who welcomes foreign envoys and tests his neighbors' borders. |
+| **The Fjordlands** | King Sigurd Ragnvaldsson of Vesthavn, King Ulfar Ironbrow of Austrheim; the Sundvik jarls' Hjartar League | Vesthavn trades, Austrheim raids for Aurelion, and Sundvik's feuding jarls cannot keep out the giants. |
+| **The Skaldmark Freeholds** | The freeholders' council, and no king | Kingless farmers who broke a Torghul horde in 926 and keep its khan's helmet; the Torghul killed their settlers in 994, and neither side forgets. |
+| **Kingdom of Corallis** | A Fire-King and Fire-Queen, chosen each year by the Trial of the Fire Mountain, with the Tribunal | Wailani islanders, convicts' heirs and privateers, who choose their rulers each year by ordeal. |
+| **Saltmere Compact** | Ruling guild master Oren Ventrel | An island federation of guilds, a hundred and fifty years old, whose ruling guild master has survived two assassins in five years. |
+| **The Clans of Tavoruk** | Clan chiefs on the Tavoruk Plateau | The Children of Tavoruk keep his laws on their plateau, and watch what the Jaguar Clan worships. |
+| **Amaret** | Pharaoh Nebkharu XXIII, under Caelanthine rule | An old kingdom under Caelanthine rule, whose pharaoh has just reopened the temple of Set. |
+| **Elves of Sylvaine** | King Iriel | The elven forest kingdom of the Tree of Life, which guards its borders closely. |
+| **Dwarves of Deepcairn** | King Thorvast XV | The dwarven mountain kingdom, 1,492 years since Stonegate Pass, and not forgetting Veyrecourt, which drove its people out. |
+| **The Five Hollows** | The Council of the five Sheriffs | The halfling homeland, won back in three Risings; it broke the Iron Crow's invasion in 989, and trouble is stirring again. |
+| **The Shattered Reach** | King Durgash and his Legion | Canyons full of orcs and goblins, whom King Durgash has hammered into a Legion; Callowmere and Aurelion watch it closely. |
 | **The Shadow Elves** | King Ilthenor | Elves of the deep caverns beneath the Shattered Reach, seldom seen above. |
 
 Beyond these lie **Kesaria**, a land of many gods beyond Callowmere, and distant **Kharesh**, a realm ruled by its priests.
@@ -568,6 +569,21 @@ Most of the Charted World uses the **Aurelian calendar**, counting years **AC** 
 Seasons begin on the first of Thawmoon (spring), Brightmoon (summer), Harvestmoon (autumn) and Frostmoon (winter), whatever the weather. New Year's Day, 1 Dawnmoon, is a holiday almost everywhere.
 
 **The days of the week** are Moonsday, Earthsday, Windsday, Watersday, Nightsday, Starsday and Sunsday. Every month has exactly four weeks, so each date falls on the same weekday every month: the 1st, 8th, 15th and 22nd are always Moonsday.
+
+**Festivals.** Every land keeps its own holy days; these are the ones a traveler hears of most.
+
+| When | Festival | Kept in | What happens |
+| --- | --- | --- | --- |
+| 1 Dawnmoon | **New Year** | Almost everywhere | Shops shut and parades; this year Aurelion keeps its **Millennium**, with a year of games in the capital |
+| 1 Floodmoon | **Imbolc** | Valdren's Tuath | Brigit's feast: the hearth swept and relit |
+| 1 Thawmoon | **Sailing Day** | Saltmere, Callowmere's ports | The guilds bless the fleet in Poseidon's and Hermes' names, and the ships put to sea |
+| 1 Seedmoon | **Beltane** | Valdren's Tuath | Bonfires on every hill; cattle driven between two fires |
+| Brightmoon | **The Trial of the Fire Mountain** | Corallis | Champions climb the volcano, and the islands choose the year's Fire-King and Fire-Queen |
+| Haymoon | **The Gathering** | The Torghul | The clans meet for horse races, wrestling and archery before the khan |
+| 1 Embermoon | **Lughnasadh** and **Ford Day** | Valdren | The first harvest, and the night the Song of the Hound is sung from dusk to dawn |
+| Harvestmoon | **Harvest feasts** | Everywhere | Demeter's in Aurelion, Frey's in the Fjordlands, Yondalla's in the Hollows |
+| 1 Mistmoon | **Samhain** | Valdren, and beyond | The door between the worlds opens; the Tuath set a place for their dead and the Mysteries keep vigil |
+| Frostmoon | **Yule** | The Fjordlands and the Skaldmark | Midwinter fires, oaths sworn on the boar, and the year's sagas told |
 
 **Other reckonings.** Some peoples keep their own count alongside the Aurelian. Deepcairn counts its years from the Battle of Stonegate Pass (1,492 in 1000 AC); Saltmere counts its nationhood from 850 AC; and Caelanthe counts from the founding of its empire about 1000 BC, so 1000 AC is the Caelanthine year 2000.
 

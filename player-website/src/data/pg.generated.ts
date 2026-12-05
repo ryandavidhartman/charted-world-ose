@@ -101,7 +101,7 @@ export const PG = {
   {
    "name": "The Fjordlands",
    "id": "the-fjordlands",
-   "intro": "You come from the fjords. Choose your realm: **Vesthavn**, whose king trades with all comers; **Austrheim**, Aurelion's ally, whose king still sends out the raiding ships; or **Sundvik**, whose jarls feud without end and unite only against outsiders. Your people honor courage, oaths, open hands and a good death. The skalds will remember you, or they will not.",
+   "intro": "You come from the fjords. Choose your realm: **Vesthavn**, whose king trades with all comers; **Austrheim**, Aurelion's ally, whose king still sends out the raiding ships; **Sundvik**, whose jarls feud without end and unite only against outsiders; or the **Skaldmark Freeholds** to the north, where every farmer is master of his own hold and there is no king at all. Your people honor courage, oaths, open hands and a good death. The skalds will remember you, or they will not.",
    "commonClasses": "fighters (and barbarians, if your DM uses them), clerics of the Norse gods, thieves; dwarves of the mountains nearby.",
    "othersAssume": "that you are a raider, a drunkard and a danger to anyone with a monastery.",
    "whyAdventure": "To earn a name the skalds will sing. An outlawry for a killing that was not your fault. A sea-chest of silver to bring home and buy a farm with.",
