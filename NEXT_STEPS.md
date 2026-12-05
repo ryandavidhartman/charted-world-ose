@@ -1295,8 +1295,9 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    `tools/redraw/extract_city.py` + `redraw_city.py` +
    `gaz01_glasshaven.json`) is extended south to show the river mouth and
    Silverglass Bay (the sea bay; the walled pool inside is "the harbor").
-   Next: the Kestrel and Tairsey plans, then the plans' pages (Glasshaven
-   on its own page, Kestrel and Tairsey on another), then ch. 8. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
+   Kestrel's and Tairsey's plans redrawn too (2026-12-04; `gaz01_kestrel.json`,
+   `gaz01_tairsey.json`; Kestrel turned north-up, GAZ1 drew it sideways):
+   all three share one full page after ch. 7. Next: ch. 8. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
 5. **DM's Book**: narrator profile and a prototype spread first, then the

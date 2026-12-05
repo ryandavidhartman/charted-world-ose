@@ -1,0 +1,806 @@
+{
+ "work_scale": 0.5,
+ "fonts": {
+  "uncial": "GAZ01 The March of Valdren - OSE/Player Book/pgkit/fonts/UncialAntiqua-Regular.ttf",
+  "serif": "GAZ01 The March of Valdren - OSE/Player Book/pgkit/fonts/EBGaramond-Regular.ttf",
+  "serif_bold": "GAZ01 The March of Valdren - OSE/Player Book/pgkit/fonts/EBGaramond-Bold.ttf",
+  "serif_italic": "GAZ01 The March of Valdren - OSE/Player Book/pgkit/fonts/EBGaramond-Italic.ttf"
+ },
+ "supersample": 2,
+ "wall_max": 60,
+ "wall_min_width": 9,
+ "wall_min_area": 1500,
+ "tower_radius": 13,
+ "smooth": 7,
+ "title": "Tairsey",
+ "source_note": "GAZ1's plan of Threshold: bottom-right panel of GAZ1-9193-MAP.jpg, crop (4930, 2150, 6590, 4330)",
+ "classes": {
+  "country": [
+   146,
+   194,
+   117
+  ],
+  "fields": [
+   173,
+   208,
+   149
+  ],
+  "country2": [
+   164,
+   202,
+   112
+  ],
+  "woods": [
+   124,
+   178,
+   110
+  ],
+  "water": [
+   154,
+   201,
+   230
+  ],
+  "town": [
+   220,
+   152,
+   99
+  ],
+  "street": [
+   255,
+   0,
+   255
+  ],
+  "margin": [
+   250,
+   250,
+   247
+  ],
+  "ink": [
+   35,
+   32,
+   24
+  ],
+  "ink2": [
+   76,
+   69,
+   49
+  ],
+  "ink3": [
+   127,
+   112,
+   85
+  ]
+ },
+ "ink": [
+  "ink",
+  "ink2",
+  "ink3",
+  "margin"
+ ],
+ "colors": {
+  "paper": [
+   251,
+   246,
+   234
+  ],
+  "country": [
+   231,
+   235,
+   212
+  ],
+  "woods": [
+   214,
+   224,
+   196
+  ],
+  "water": [
+   206,
+   222,
+   224
+  ],
+  "street": [
+   246,
+   240,
+   226
+  ],
+  "ink": [
+   58,
+   46,
+   36
+  ],
+  "wall": [
+   70,
+   56,
+   44
+  ],
+  "red": [
+   139,
+   26,
+   26
+  ],
+  "tree": [
+   120,
+   145,
+   100
+  ],
+  "districts": {
+   "town": [
+    228,
+    208,
+    180
+   ]
+  }
+ },
+ "country_classes": [
+  "country",
+  "country2",
+  "fields",
+  "woods"
+ ],
+ "woods_classes": [
+  "woods"
+ ],
+ "district_classes": [
+  "town"
+ ],
+ "lot_size": {
+  "town": 22
+ },
+ "lot_zones": [
+  {
+   "poly": [
+    [
+     495,
+     745
+    ],
+    [
+     530,
+     740
+    ],
+    [
+     560,
+     800
+    ],
+    [
+     570,
+     880
+    ],
+    [
+     540,
+     905
+    ],
+    [
+     495,
+     900
+    ],
+    [
+     480,
+     820
+    ]
+   ],
+   "size": 9
+  }
+ ],
+ "cleanup": {
+  "street_min": 1200,
+  "district_min": 900,
+  "woods_blur": 4
+ },
+ "crop": [
+  26,
+  42,
+  780,
+  1004
+ ],
+ "out_scale": 1.6,
+ "print_width_in": 2.45,
+ "walls": [],
+ "streets": [
+  {
+   "name": "Sweetwater Road",
+   "pts": [
+    [
+     90,
+     40
+    ],
+    [
+     120,
+     110
+    ],
+    [
+     150,
+     180
+    ],
+    [
+     170,
+     260
+    ],
+    [
+     195,
+     340
+    ],
+    [
+     240,
+     420
+    ],
+    [
+     290,
+     480
+    ],
+    [
+     325,
+     540
+    ],
+    [
+     360,
+     600
+    ],
+    [
+     400,
+     660
+    ],
+    [
+     430,
+     700
+    ],
+    [
+     440,
+     760
+    ],
+    [
+     440,
+     830
+    ],
+    [
+     445,
+     900
+    ],
+    [
+     450,
+     1006
+    ]
+   ],
+   "width": 5
+  },
+  {
+   "name": "lake road",
+   "pts": [
+    [
+     250,
+     445
+    ],
+    [
+     300,
+     462
+    ],
+    [
+     355,
+     460
+    ],
+    [
+     400,
+     448
+    ],
+    [
+     440,
+     432
+    ],
+    [
+     490,
+     432
+    ],
+    [
+     548,
+     440
+    ],
+    [
+     546,
+     520
+    ],
+    [
+     546,
+     600
+    ],
+    [
+     540,
+     650
+    ],
+    [
+     555,
+     670
+    ]
+   ],
+   "width": 3.5
+  },
+  {
+   "name": "farm lane",
+   "pts": [
+    [
+     360,
+     600
+    ],
+    [
+     290,
+     640
+    ],
+    [
+     230,
+     690
+    ],
+    [
+     160,
+     760
+    ],
+    [
+     160,
+     880
+    ],
+    [
+     125,
+     885
+    ]
+   ],
+   "width": 3
+  },
+  {
+   "name": "farm lane 2",
+   "pts": [
+    [
+     230,
+     690
+    ],
+    [
+     180,
+     640
+    ],
+    [
+     130,
+     600
+    ],
+    [
+     130,
+     525
+    ]
+   ],
+   "width": 3
+  },
+  {
+   "name": "Gull Isle bridge",
+   "pts": [
+    [
+     462,
+     752
+    ],
+    [
+     505,
+     752
+    ]
+   ],
+   "width": 4
+  },
+  {
+   "name": "Gull Isle bridge 2",
+   "pts": [
+    [
+     470,
+     900
+    ],
+    [
+     510,
+     895
+    ]
+   ],
+   "width": 4
+  }
+ ],
+ "castle": {
+  "poly": [
+   [
+    234,
+    424
+   ],
+   [
+    262,
+    424
+   ],
+   [
+    262,
+    452
+   ],
+   [
+    234,
+    452
+   ]
+  ],
+  "keep": [
+   [
+    242,
+    432
+   ],
+   [
+    256,
+    432
+   ],
+   [
+    256,
+    446
+   ],
+   [
+    242,
+    446
+   ]
+  ]
+ },
+ "huts": [
+  [
+   440,
+   425
+  ],
+  [
+   452,
+   432
+  ],
+  [
+   464,
+   424
+  ],
+  [
+   476,
+   433
+  ],
+  [
+   488,
+   426
+  ],
+  [
+   555,
+   648
+  ],
+  [
+   566,
+   660
+  ],
+  [
+   575,
+   646
+  ],
+  [
+   580,
+   670
+  ],
+  [
+   568,
+   682
+  ],
+  [
+   128,
+   530
+  ],
+  [
+   133,
+   545
+  ],
+  [
+   140,
+   882
+  ],
+  [
+   152,
+   878
+  ],
+  [
+   512,
+   752
+  ],
+  [
+   365,
+   765
+  ]
+ ],
+ "district_labels": [
+  {
+   "text": [
+    "TAIRSEY"
+   ],
+   "at": [
+    372,
+    835
+   ],
+   "angle": 0
+  }
+ ],
+ "labels": [
+  {
+   "text": [
+    "Lakeward"
+   ],
+   "at": [
+    205,
+    410
+   ],
+   "style": "place"
+  },
+  {
+   "text": [
+    "Sweetwater Lake"
+   ],
+   "at": [
+    440,
+    230
+   ],
+   "style": "water_big"
+  },
+  {
+   "text": [
+    "the Sweetwater"
+   ],
+   "at": [
+    640,
+    960
+   ],
+   "style": "water"
+  },
+  {
+   "text": [
+    "Gull Isle"
+   ],
+   "at": [
+    560,
+    925
+   ],
+   "style": "minor"
+  },
+  {
+   "text": [
+    "the Burnt Mill"
+   ],
+   "at": [
+    575,
+    740
+   ],
+   "style": "minor"
+  },
+  {
+   "text": [
+    "the Moot Hall"
+   ],
+   "at": [
+    330,
+    725
+   ],
+   "style": "minor"
+  },
+  {
+   "text": [
+    "the dam"
+   ],
+   "at": [
+    372,
+    440
+   ],
+   "style": "minor"
+  },
+  {
+   "text": [
+    "fishermen"
+   ],
+   "at": [
+    465,
+    408
+   ],
+   "style": "minor"
+  },
+  {
+   "text": [
+    "the weir"
+   ],
+   "at": [
+    495,
+    690
+   ],
+   "style": "minor"
+  },
+  {
+   "text": [
+    "loggers"
+   ],
+   "at": [
+    610,
+    665
+   ],
+   "style": "minor"
+  },
+  {
+   "text": [
+    "farms"
+   ],
+   "at": [
+    135,
+    500
+   ],
+   "style": "minor"
+  },
+  {
+   "text": [
+    "farms"
+   ],
+   "at": [
+    145,
+    860
+   ],
+   "style": "minor"
+  },
+  {
+   "text": [
+    "to the Old Stones"
+   ],
+   "at": [
+    75,
+    175
+   ],
+   "style": "road",
+   "angle": 72
+  },
+  {
+   "text": [
+    "to Kestrel"
+   ],
+   "at": [
+    468,
+    955
+   ],
+   "style": "road",
+   "angle": 88
+  }
+ ],
+ "numbered": [],
+ "title_at": [
+  640,
+  90
+ ],
+ "title_pt": 13,
+ "compass": {
+  "at": [
+   730,
+   880
+  ],
+  "r": 30
+ },
+ "fields": [
+  {
+   "poly": [
+    [
+     60,
+     470
+    ],
+    [
+     120,
+     465
+    ],
+    [
+     150,
+     500
+    ],
+    [
+     150,
+     560
+    ],
+    [
+     95,
+     580
+    ],
+    [
+     55,
+     560
+    ]
+   ],
+   "angle": 15
+  },
+  {
+   "poly": [
+    [
+     150,
+     470
+    ],
+    [
+     215,
+     480
+    ],
+    [
+     225,
+     540
+    ],
+    [
+     160,
+     550
+    ]
+   ],
+   "angle": -60
+  },
+  {
+   "poly": [
+    [
+     60,
+     800
+    ],
+    [
+     140,
+     795
+    ],
+    [
+     150,
+     860
+    ],
+    [
+     70,
+     870
+    ]
+   ],
+   "angle": 0
+  },
+  {
+   "poly": [
+    [
+     175,
+     790
+    ],
+    [
+     250,
+     780
+    ],
+    [
+     255,
+     860
+    ],
+    [
+     180,
+     870
+    ]
+   ],
+   "angle": 80
+  },
+  {
+   "poly": [
+    [
+     60,
+     880
+    ],
+    [
+     115,
+     890
+    ],
+    [
+     120,
+     950
+    ],
+    [
+     55,
+     955
+    ]
+   ],
+   "angle": 40
+  }
+ ],
+ "water_lines": [
+  [
+   [
+    502,
+    664
+   ],
+   [
+    540,
+    664
+   ]
+  ],
+  [
+   [
+    352,
+    462
+   ],
+   [
+    400,
+    450
+   ]
+  ]
+ ]
+}

@@ -15,6 +15,8 @@ BOOK = {
     'map_after': 'Welcome to the March',             # the map page follows this chapter
     'map_caption': 'The March of Valdren and its neighbors, 1000 AC.',
     'detail_map_after': 'The land',                  # the full-page detailed map (turned sideways) follows this chapter
+    'plans_after': 'Towns and baronies',             # the town plans' page follows this chapter
+    'plans_caption': 'Glasshaven, with Kestrel and Tairsey below.',
     'detail_map_caption': 'The March of Valdren in detail. Turn the book to read it.',
     'same_page': (),                                 # chapters that follow on without a page break
     'toc_subs': ('Towns and baronies', 'The gods of Valdren', 'Making a Valdrenese character'),
@@ -108,6 +110,11 @@ for i in range(1, len(chunks), 2):
     chapters.append(f'<section class="chapter{brk}"><h2 id="{cid}">{title}</h2>{top}<div class="cols">{first}{inner}</div></section>')
     if title == BOOK['map_after'] and os.path.exists('img/map.jpg'):
         chapters.append(MAP)
+    if title == BOOK.get('plans_after') and os.path.exists('img/plan_glasshaven.jpg'):
+        chapters.append('<section class="mappage planspage" id="the-town-plans"><figure>'
+                        '<img class="plan-big" src="img/plan_glasshaven.jpg"><div class="plan-row">'
+                        '<img src="img/plan_kestrel.jpg"><img src="img/plan_tairsey.jpg"></div>'
+                        f'<figcaption>{BOOK["plans_caption"]}</figcaption></figure></section>')
     if title == BOOK.get('detail_map_after') and os.path.exists('img/map_detail.jpg'):
         chapters.append('<section class="mappage detailmap" id="the-detail-map"><figure><img src="img/map_detail.jpg">'
                         f'<figcaption>{BOOK["detail_map_caption"]}</figcaption></figure></section>')

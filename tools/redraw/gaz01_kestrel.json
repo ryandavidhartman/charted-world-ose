@@ -1,0 +1,536 @@
+{
+ "work_scale": 0.5,
+ "classes": {
+  "country": [
+   141,
+   191,
+   106
+  ],
+  "country2": [
+   169,
+   206,
+   143
+  ],
+  "country3": [
+   110,
+   171,
+   95
+  ],
+  "water": [
+   151,
+   197,
+   227
+  ],
+  "white": [
+   252,
+   251,
+   246
+  ],
+  "brown": [
+   198,
+   148,
+   88
+  ],
+  "street": [
+   238,
+   159,
+   98
+  ],
+  "teal": [
+   141,
+   189,
+   148
+  ],
+  "purple": [
+   198,
+   109,
+   159
+  ],
+  "red": [
+   229,
+   104,
+   69
+  ],
+  "ink": [
+   32,
+   31,
+   22
+  ],
+  "ink2": [
+   63,
+   46,
+   31
+  ],
+  "ink3": [
+   87,
+   78,
+   64
+  ],
+  "ink4": [
+   129,
+   110,
+   92
+  ]
+ },
+ "ink": [
+  "ink",
+  "ink2",
+  "ink3",
+  "ink4"
+ ],
+ "wall_max": 60,
+ "wall_min_width": 9,
+ "wall_min_area": 1500,
+ "tower_radius": 13,
+ "smooth": 7,
+ "fonts": {
+  "uncial": "GAZ01 The March of Valdren - OSE/Player Book/pgkit/fonts/UncialAntiqua-Regular.ttf",
+  "serif": "GAZ01 The March of Valdren - OSE/Player Book/pgkit/fonts/EBGaramond-Regular.ttf",
+  "serif_bold": "GAZ01 The March of Valdren - OSE/Player Book/pgkit/fonts/EBGaramond-Bold.ttf",
+  "serif_italic": "GAZ01 The March of Valdren - OSE/Player Book/pgkit/fonts/EBGaramond-Italic.ttf"
+ },
+ "title": "Kestrel",
+ "source_note": "GAZ1's plan of Kelvin: bottom-left panel of GAZ1-9193-MAP.jpg, crop (3270, 2150, 4900, 4330), turned 90 degrees clockwise so north is up",
+ "colors": {
+  "paper": [
+   251,
+   246,
+   234
+  ],
+  "country": [
+   231,
+   235,
+   212
+  ],
+  "woods": [
+   214,
+   224,
+   196
+  ],
+  "water": [
+   206,
+   222,
+   224
+  ],
+  "street": [
+   246,
+   240,
+   226
+  ],
+  "ink": [
+   58,
+   46,
+   36
+  ],
+  "wall": [
+   70,
+   56,
+   44
+  ],
+  "red": [
+   139,
+   26,
+   26
+  ],
+  "tree": [
+   120,
+   145,
+   100
+  ],
+  "districts": {
+   "white": [
+    236,
+    228,
+    210
+   ],
+   "brown": [
+    228,
+    208,
+    180
+   ],
+   "teal": [
+    218,
+    224,
+    204
+   ],
+   "purple": [
+    230,
+    210,
+    208
+   ],
+   "red": [
+    234,
+    200,
+    182
+   ]
+  }
+ },
+ "country_classes": [
+  "country",
+  "country2",
+  "country3"
+ ],
+ "woods_classes": [
+  "country3"
+ ],
+ "district_classes": [
+  "white",
+  "brown",
+  "teal",
+  "purple",
+  "red"
+ ],
+ "supersample": 2,
+ "cleanup": {
+  "street_min": 1200,
+  "district_min": 900
+ },
+ "lot_size": {
+  "white": 17,
+  "brown": 12,
+  "teal": 15,
+  "purple": 20,
+  "red": 18
+ },
+ "crop": [
+  82,
+  0,
+  1040,
+  800
+ ],
+ "out_scale": 1.6,
+ "print_width_in": 3.6,
+ "walls": [
+  {
+   "name": "the town wall",
+   "pts": [
+    [
+     333,
+     118
+    ],
+    [
+     482,
+     115
+    ],
+    [
+     652,
+     127
+    ],
+    [
+     773,
+     163
+    ],
+    [
+     847,
+     227
+    ],
+    [
+     852,
+     342
+    ],
+    [
+     852,
+     450
+    ],
+    [
+     800,
+     546
+    ],
+    [
+     780,
+     603
+    ],
+    [
+     672,
+     690
+    ],
+    [
+     542,
+     690
+    ],
+    [
+     375,
+     697
+    ],
+    [
+     262,
+     635
+    ],
+    [
+     240,
+     582
+    ],
+    [
+     215,
+     448
+    ],
+    [
+     197,
+     284
+    ],
+    [
+     228,
+     158
+    ],
+    [
+     333,
+     118
+    ]
+   ],
+   "towers": 75
+  }
+ ],
+ "palisades": [
+  {
+   "pts": [
+    [
+     847,
+     227
+    ],
+    [
+     968,
+     270
+    ],
+    [
+     968,
+     435
+    ],
+    [
+     905,
+     577
+    ],
+    [
+     830,
+     594
+    ],
+    [
+     780,
+     603
+    ]
+   ]
+  }
+ ],
+ "castle": {
+  "poly": [
+   [
+    470,
+    302
+   ],
+   [
+    508,
+    296
+   ],
+   [
+    540,
+    315
+   ],
+   [
+    548,
+    352
+   ],
+   [
+    530,
+    388
+   ],
+   [
+    492,
+    398
+   ],
+   [
+    458,
+    382
+   ],
+   [
+    446,
+    345
+   ],
+   [
+    452,
+    318
+   ]
+  ],
+  "keep": [
+   [
+    478,
+    330
+   ],
+   [
+    520,
+    330
+   ],
+   [
+    520,
+    370
+   ],
+   [
+    478,
+    370
+   ]
+  ]
+ },
+ "district_labels": [
+  {
+   "text": [
+    "THE TANGLE"
+   ],
+   "at": [
+    500,
+    600
+   ],
+   "angle": 0
+  }
+ ],
+ "labels": [
+  {
+   "text": [
+    "Castle Kestrel"
+   ],
+   "at": [
+    495,
+    420
+   ],
+   "style": "place"
+  },
+  {
+   "text": [
+    "markets"
+   ],
+   "at": [
+    350,
+    520
+   ],
+   "style": "minor"
+  },
+  {
+   "text": [
+    "markets"
+   ],
+   "at": [
+    700,
+    470
+   ],
+   "style": "minor"
+  },
+  {
+   "text": [
+    "the Wagon",
+    "Garth"
+   ],
+   "at": [
+    908,
+    400
+   ],
+   "style": "minor"
+  },
+  {
+   "text": [
+    "the Weirs"
+   ],
+   "at": [
+    154,
+    500
+   ],
+   "style": "minor",
+   "angle": 82
+  },
+  {
+   "text": [
+    "the Ashbrook Bridge",
+    "(to Glasshaven)"
+   ],
+   "at": [
+    178,
+    700
+   ],
+   "style": "minor",
+   "angle": 28
+  },
+  {
+   "text": [
+    "the Ashbrook"
+   ],
+   "at": [
+    105,
+    300
+   ],
+   "style": "water",
+   "angle": 88
+  },
+  {
+   "text": [
+    "the Glasswater"
+   ],
+   "at": [
+    900,
+    735
+   ],
+   "style": "water",
+   "angle": 22
+  },
+  {
+   "text": [
+    "to Tairsey"
+   ],
+   "at": [
+    160,
+    40
+   ],
+   "style": "road",
+   "angle": 80
+  },
+  {
+   "text": [
+    "to Pennath"
+   ],
+   "at": [
+    1000,
+    470
+   ],
+   "style": "road",
+   "angle": 30
+  }
+ ],
+ "numbered": [],
+ "title_at": [
+  640,
+  50
+ ],
+ "compass": {
+  "at": [
+   1000,
+   110
+  ],
+  "r": 30
+ },
+ "title_pt": 13,
+ "huts": [
+  [
+   178,
+   538
+  ],
+  [
+   193,
+   552
+  ],
+  [
+   176,
+   566
+  ],
+  [
+   196,
+   580
+  ],
+  [
+   181,
+   594
+  ],
+  [
+   200,
+   606
+  ],
+  [
+   186,
+   520
+  ]
+ ]
+}

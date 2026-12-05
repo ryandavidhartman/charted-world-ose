@@ -26,6 +26,10 @@ House style and conventions: `../../../GAZ00 The Known World - OSE/CLAUDE.md`.
   `BOOK['detail_map_after']`. Remake the PNG with
   `../../../tools/redraw/redraw_detail.py` (spec `gaz01_detail.json`), then
   rotate it into `img/` again.
+- `img/plan_glasshaven.jpg`, `plan_kestrel.jpg`, `plan_tairsey.jpg`: the town
+  plans (`../../images/*_plan.png`, from `../../../tools/redraw/redraw_city.py`
+  with `gaz01_glasshaven.json`, `gaz01_kestrel.json`, `gaz01_tairsey.json`),
+  sharing one page after the chapter in `BOOK['plans_after']`.
 - `prepare_images.py`: turns raw renders in `../images/` into build-ready files
   in `img/`, as in GAZ00. `CROP_TOP` sets an opener's crop offset when the
   centre crop would cut something off.

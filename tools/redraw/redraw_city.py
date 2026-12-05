@@ -99,10 +99,17 @@ img[coast] = (110, 140, 150)
 rng = np.random.default_rng(7)
 lots = np.zeros((H, W), bool)
 yy, xx = np.mgrid[0:H, 0:W]
-for k in spec['district_classes']:
-    m = m_of(k)
+zones = []
+for z in spec.get('lot_zones', []):
+    zm = np.zeros((H, W), np.uint8); cv2.fillPoly(zm, [np.array([P(*p) for p in z['poly']], np.int32)], 1)
+    zones.append((zm > 0, z['size']))
+zone_any = np.zeros((H, W), bool)
+for zm, _ in zones: zone_any |= zm
+passes = [(k, m_of(k) & ~zone_any, spec['lot_size'][k]) for k in spec['district_classes']]
+passes += [(None, zm & m_of(*spec['district_classes']), sz_) for zm, sz_ in zones]
+for k, m, size in passes:
     if not m.any(): continue
-    step = u(spec['lot_size'][k])
+    step = u(size)
     gx, gy = np.meshgrid(np.arange(0, W, step), np.arange(0, H, step))
     pts = np.c_[gx.ravel() + rng.uniform(-0.38, 0.38, gx.size) * step, gy.ravel() + rng.uniform(-0.38, 0.38, gy.size) * step]
     ys, xs = np.nonzero(m)
@@ -127,6 +134,23 @@ for _ in range(int(woods.sum() / (u(9) ** 2))):
     if not woods[y, x]: continue
     r = u(rng.uniform(3.2, 4.6))
     d.ellipse((x - r, y - r, x + r, y + r), fill=tuple(C['tree']) + (150,), outline=INK + (120,), width=max(1, SS))
+
+# ---- fields: hatched plots, and lines across water (weirs, dams) ------------------------------------
+for f in spec.get('fields', []):
+    Q = [P(*p) for p in f['poly']]
+    d.polygon(Q, fill=(226, 230, 196, 255), outline=(150, 140, 100, 200))
+    xs_ = [q[0] for q in Q]; ys_ = [q[1] for q in Q]; ang = math.radians(f.get('angle', 0))
+    mask_ = Image.new('L', (W, H), 0); ImageDraw.Draw(mask_).polygon(Q, fill=255)
+    hatch = Image.new('RGBA', (W, H), (0, 0, 0, 0)); hd = ImageDraw.Draw(hatch)
+    cx_, cy_ = sum(xs_) / len(xs_), sum(ys_) / len(ys_); R_ = max(max(xs_) - min(xs_), max(ys_) - min(ys_))
+    k_ = -R_
+    while k_ < R_:
+        dx, dy = math.cos(ang), math.sin(ang); nx, ny = -dy, dx
+        hd.line([(cx_ + nx * k_ - dx * R_, cy_ + ny * k_ - dy * R_), (cx_ + nx * k_ + dx * R_, cy_ + ny * k_ + dy * R_)], fill=(150, 140, 100, 140), width=max(1, SS))
+        k_ += u(4)
+    im.alpha_composite(Image.composite(hatch, Image.new('RGBA', (W, H), (0, 0, 0, 0)), mask_))
+for ln in spec.get('water_lines', []):
+    d.line([P(*p) for p in ln], fill=tuple(C['wall']), width=round(u(2.2)))
 
 # ---- main streets (traced in the spec) ----------------------------------------------------------
 for st_ in spec.get('streets', []):
@@ -158,10 +182,12 @@ def polyline(pts, width, towers_every, tower_r):
 
 # the old wall: the outline of the inner city (everything not country or water around the centre)
 inner = (~country & ~water).astype(np.uint8)
-inner = cv2.morphologyEx(inner, cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (round(u(spec['old_wall'].get('open', 31))),) * 2))
+inner = cv2.morphologyEx(inner, cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (round(u(spec.get('old_wall', {}).get('open', 31))),) * 2))
 lab, n = nd.label(inner)
 c0 = 1 + int(np.argmax(nd.sum(inner, lab, range(1, n + 1)))) if n else 0
-if 'pts' in spec['old_wall']:
+if not spec.get('old_wall'):
+    pass
+elif 'pts' in spec['old_wall']:
     ow = spec['old_wall']; polyline(ow['pts'], ow['width'], ow['towers'], ow['width'] * 0.95)
 elif c0:
     blob = (lab == c0).astype(np.uint8)
@@ -188,10 +214,18 @@ elif c0:
         polyline(pts, ow['width'], ow['towers'], ow['width'] * 0.95)
 for w_ in spec['walls']:
     polyline(w_['pts'], 5.0, w_['towers'], 5.2)
-(gx0, gy0), (gx1, gy1) = [P(*p) for p in spec['gate']]
-d.line([(gx0, gy0), (gx1, gy1)], fill=WALL, width=round(u(3)))
-for gx in (gx0, gx1):
-    r = u(6.5); d.ellipse((gx - r, gy0 - r, gx + r, gy0 + r), fill=WALL, outline=PAPER, width=max(1, SS))
+if spec.get('gate'):
+    (gx0, gy0), (gx1, gy1) = [P(*p) for p in spec['gate']]
+    d.line([(gx0, gy0), (gx1, gy1)], fill=WALL, width=round(u(3)))
+    for gx in (gx0, gx1):
+        r = u(6.5); d.ellipse((gx - r, gy0 - r, gx + r, gy0 + r), fill=WALL, outline=PAPER, width=max(1, SS))
+for pl in spec.get('palisades', []):                   # wooden stockades: a dashed line of posts
+    Q = [P(*p) for p in pl['pts']]
+    for (ax, ay), (bx, by) in zip(Q, Q[1:]):
+        L = math.hypot(bx - ax, by - ay); n_ = max(1, int(L / u(7)))
+        for i in range(n_):
+            t0, t1 = i / n_, (i + 0.6) / n_
+            d.line([(ax + t0 * (bx - ax), ay + t0 * (by - ay)), (ax + t1 * (bx - ax), ay + t1 * (by - ay))], fill=(110, 80, 50), width=round(u(2.6)))
 
 # ---- castle, towers, fort -------------------------------------------------------------------------
 cs_ = spec['castle']
@@ -201,15 +235,21 @@ for p in cs_['poly']:
 d.polygon([P(*p) for p in cs_['keep']], fill=(150, 128, 104, 255), outline=WALL, width=round(u(2)))
 kx = sum(P(*p)[0] for p in cs_['keep']) / 4; ky = sum(P(*p)[1] for p in cs_['keep']) / 4
 r = u(9); d.ellipse((kx - r, ky - r, kx + r, ky + r), fill=WALL)
-for t in spec['tower_icons']:
+for t in spec.get('tower_icons', []):
     x, y = P(*t['at']); r = u(t['r'])
     d.ellipse((x - r, y - r, x + r, y + r), fill=WALL, outline=PAPER, width=max(1, SS))
     d.ellipse((x - r * 0.4, y - r * 0.4, x + r * 0.4, y + r * 0.4), fill=(230, 150, 60))
-f_ = spec['fort']; x, y = P(*f_['at']); R = u(f_['r'])
-star = [(x + (R if i % 2 == 0 else R * 0.62) * math.cos(math.pi * i / 5 - math.pi / 2),
+f_ = spec.get('fort')
+if f_:
+  x, y = P(*f_['at']); R = u(f_['r'])
+  star = [(x + (R if i % 2 == 0 else R * 0.62) * math.cos(math.pi * i / 5 - math.pi / 2),
          y + (R if i % 2 == 0 else R * 0.62) * math.sin(math.pi * i / 5 - math.pi / 2)) for i in range(10)]
-d.polygon(star, fill=(214, 200, 176, 255), outline=WALL, width=round(u(3)))
-r = R * 0.3; d.ellipse((x - r, y - r, x + r, y + r), fill=WALL)
+  d.polygon(star, fill=(214, 200, 176, 255), outline=WALL, width=round(u(3)))
+  r = R * 0.3; d.ellipse((x - r, y - r, x + r, y + r), fill=WALL)
+
+for hx, hy in spec.get('huts', []):                      # small buildings outside the walls
+    x, y = P(hx, hy); w_, h_ = u(5), u(3.6)
+    d.rectangle((x - w_, y - h_, x + w_, y + h_), fill=(150, 128, 104), outline=INK, width=max(1, SS))
 
 # ---- text -----------------------------------------------------------------------------------------
 def text(xy, s, f, fill, anchor='mm', halo=True, angle=0):
@@ -239,25 +279,28 @@ STY = {'place': ('serif_bold', 7.5, INK), 'minor': ('serif_italic', 6.4, (80, 62
 for L in spec['labels']:
     k_, pt, col = STY[L['style']]
     lines(L['at'], L['text'], font(k_, pt), col, angle=L.get('angle', 0))
-for t in spec['tower_icons']:
+for t in spec.get('tower_icons', []):
     x, y = P(*t['at']); left = t.get('side', 'right') == 'left'
     text((x - u(14) if left else x + u(14), y), t['name'], font('serif_italic', 6.4), (80, 62, 46), anchor='rm' if left else 'lm')
-x, y = P(*f_['at']); text((x, y + u(f_['r'] + 10)), f_['name'], font('serif_italic', 6.4), (80, 62, 46))
+if f_:
+    x, y = P(*f_['at']); text((x, y + u(f_['r'] + 10)), f_['name'], font('serif_italic', 6.4), (80, 62, 46))
 
 # numbered places and their key
 fn = font('serif_bold', 6.2)
-for N in spec['numbered']:
+for N in spec.get('numbered', []):
     x, y = P(*N['at']); r = u(8.5)
     d.ellipse((x - r, y - r, x + r, y + r), fill=PAPER + (255,), outline=RED, width=round(u(1.4)))
     d.text((x, y + u(0.5)), str(N['n']), font=fn, fill=RED, anchor='mm')
 fk, fkh = font('serif', 6.6), font('serif_bold', 7.4)
+if not spec.get('numbered'): spec['key_at'] = None
 row = fk.size * 1.45
-kx, ky = P(*spec['key_at'])
-kw = max(fk.getlength(f"{N['n']}  {N['name']}") for N in spec['numbered']) + u(30)
-kh = row * (len(spec['numbered']) + 1.6)
-d.rectangle((kx, ky, kx + kw, ky + kh), fill=PAPER + (245,), outline=RED, width=round(u(1.2)))
-text((kx + kw / 2, ky + row * 0.8), 'Key', fkh, RED, halo=False)
-for i, N in enumerate(spec['numbered']):
+if spec['key_at']:
+  kx, ky = P(*spec['key_at'])
+  kw = max(fk.getlength(f"{N['n']}  {N['name']}") for N in spec['numbered']) + u(30)
+  kh = row * (len(spec['numbered']) + 1.6)
+  d.rectangle((kx, ky, kx + kw, ky + kh), fill=PAPER + (245,), outline=RED, width=round(u(1.2)))
+  text((kx + kw / 2, ky + row * 0.8), 'Key', fkh, RED, halo=False)
+  for i, N in enumerate(spec['numbered']):
     y = ky + row * (i + 1.9); x = kx + u(14); r = u(6.5)
     d.ellipse((x - r, y - r, x + r, y + r), outline=RED, width=round(u(1.1)), fill=PAPER)
     d.text((x, y + u(0.4)), str(N['n']), font=font('serif_bold', 5.2), fill=RED, anchor='mm')
@@ -265,7 +308,7 @@ for i, N in enumerate(spec['numbered']):
 
 # title and compass
 tx, ty = P(*spec['title_at'])
-text((tx, ty), spec['title'], font('uncial', 18), RED)
+text((tx, ty), spec['title'], font('uncial', spec.get('title_pt', 18)), RED)
 cp = spec['compass']; x, y = P(*cp['at']); R = u(cp['r'])
 d.polygon([(x, y - R), (x + R * 0.22, y), (x, y + R * 0.55), (x - R * 0.22, y)], fill=INK)
 d.polygon([(x, y - R), (x + R * 0.22, y), (x, y)], fill=RED)
