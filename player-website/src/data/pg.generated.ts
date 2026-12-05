@@ -185,10 +185,10 @@ export const PG = {
   {
    "name": "The Five Hollows: the halflings",
    "id": "the-five-hollows",
-   "intro": "You are Hollowfolk, as halflings call themselves, from the land your people won back from orcs and dwarves in three Risings. You love food, comfort, family and a good joke, and you will fight like a cornered badger for any of them. Hollowfolk are friendly, curious, and far tougher than they look.",
+   "intro": "You are Hollowfolk, as halflings call themselves, from the land your people won back from orcs and dwarves in three Risings, and kept in 989 AC, when the Iron Crow's soldiers came over the border from Valdren three times and none of them went home alive. You love food, comfort and family, and your people have learned what it costs to keep them. Hollowfolk are friendly, curious, and far tougher than they look.",
    "commonClasses": "halfling. Under the Advanced rules, halflings may also be other classes; thieves and fighters are common.",
    "othersAssume": "that you are harmless, which you are free to use.",
-   "whyAdventure": "Curiosity. A relative's mysterious inheritance. To prove your clan's courage, or to escape your clan's matchmaking.",
+   "whyAdventure": "The Iron Crow has not forgotten 989, and someone must watch the border and the refugees who still cross it. A relative's mysterious inheritance. To prove your clan's courage.",
    "fromHome": "a pipe and a pouch of good Hollow leaf, or a sling and a bag of smooth stones.",
    "shortName": "The Five Hollows",
    "tongue": "As the halfling class",
@@ -563,7 +563,7 @@ export const PG = {
    },
    "forClerics": [],
    "text": [
-    "Clerics, druids and shamans are outlawed and executed if found. The **Halls of the Founders** honor the wizards who founded the realm, said to sleep beneath Veyre, and grant no spells. Secret faiths of every kind survive behind closed shutters, and the city whispers that some wizard-princes bargain with dark powers such as **Arioch** and **Xiombarg**, the Lords of Chaos, or with the elemental lords, for power."
+    "Clerics, druids and shamans are outlawed and executed if found. A Veyrean who serves a god anyway keeps no holy symbol where it can be found, prays behind shutters, and trusts no one who has not prayed beside them; the princes' agents pay well for names, and some of those agents pray too. The **Halls of the Founders** honor the wizards who founded the realm, said to sleep beneath Veyre, and grant no spells. Secret faiths of every kind survive behind closed shutters, and the city whispers that some wizard-princes bargain with dark powers such as **Arioch** and **Xiombarg**, the Lords of Chaos, or with the elemental lords, for power."
    ]
   },
   {
@@ -591,7 +591,8 @@ export const PG = {
     "**For clerics.** Callowmere's temples train clerics of almost every faith in this chapter; serve whichever your family follows. The city's own gods have few priests, and they keep their rites to themselves."
    ],
    "text": [
-    "**Callowmere** honors the strange old gods of its cities, such as **Death** (N), **Kos** (N) of doom and courage and the **Old Gods of the City** (C), but every faith keeps a temple there too, and merchants favor Hermes, Tyche and Manannan."
+    "**Callowmere** honors the strange old gods of its cities, such as **Death** (N), **Kos** (N) of doom and courage and the **Old Gods of the City** (C), but every faith keeps a temple there too, and merchants favor Hermes, Tyche and Manannan.",
+    "Callowmerians say Death is a minor god with a quota of deaths to meet, and that a man who has cheated him once should stay out of the city. The Old Gods' temple, at the end of the Street of the Gods, has no priests and an open door: citizens toss gifts through it in bad years and hope for the best, and the other gods' priests do not walk past it after dark."
    ]
   },
   {

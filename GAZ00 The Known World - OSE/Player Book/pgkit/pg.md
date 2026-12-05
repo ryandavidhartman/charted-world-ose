@@ -15,6 +15,8 @@ This primer is the common ground of every campaign set in the Charted World in t
 
 It is the world as its people believe it. Some of what they believe is true, some is half-true, and some is simply wrong; finding out which is part of the adventure.
 
+The words that open most chapters are **Hesper Cadwell**'s: a merchant-prince of Saltmere who has traded in every port in this book, and whose *Ledger of the Charted World* says what she thinks of each of them. She is usually right about prices.
+
 **How to use this book.** Start with [Making a character of the Charted World](#making-a-character-of-the-charted-world): it walks you through your character step by step and points you to the pages your character would know. The chapters after it describe the world your character grew up in. Most open with a shaded box of questions *for your character*: optional prompts for your backstory, not rules. The background tables, a worked example and a blank background sheet are at the back of the book. Your DM may also have a regional *Player's Guide* for your homeland, which goes deeper.
 
 ### The map
@@ -158,11 +160,11 @@ Each entry tells you how your people see themselves, which classes are common am
 - **Why adventure?** To find a lost dwarf-hold, or a lost dwarf. To make your fortune and found your own line. To repay a debt your clan owes.
 - **From home:** a well-made tool of your clan's trade: a hammer, a pick or a set of chisels.
 
-**The Five Hollows: the halflings.** You are Hollowfolk, as halflings call themselves, from the land your people won back from orcs and dwarves in three Risings. You love food, comfort, family and a good joke, and you will fight like a cornered badger for any of them. Hollowfolk are friendly, curious, and far tougher than they look.
+**The Five Hollows: the halflings.** You are Hollowfolk, as halflings call themselves, from the land your people won back from orcs and dwarves in three Risings, and kept in 989 AC, when the Iron Crow's soldiers came over the border from Valdren three times and none of them went home alive. You love food, comfort and family, and your people have learned what it costs to keep them. Hollowfolk are friendly, curious, and far tougher than they look.
 
 - **Common class:** halfling. Under the Advanced rules, halflings may also be other classes; thieves and fighters are common.
 - **Others assume** that you are harmless, which you are free to use.
-- **Why adventure?** Curiosity. A relative's mysterious inheritance. To prove your clan's courage, or to escape your clan's matchmaking.
+- **Why adventure?** The Iron Crow has not forgotten 989, and someone must watch the border and the refugees who still cross it. A relative's mysterious inheritance. To prove your clan's courage.
 - **From home:** a pipe and a pouch of good Hollow leaf, or a sling and a bag of smooth stones.
 
 **Others.** Characters from the Shattered Reach (humanoids), the shadow elves, Kesaria, Kharesh or the far southern jungles need your DM's permission. Few surface folk have ever met a shadow elf, and fewer still have trusted one.
@@ -211,7 +213,7 @@ Your homeland's native tongue and its chief faith. Names and oaths for each peop
 | Class or race | Where it fits |
 | --- | --- |
 | Acrobat, assassin | Any great city; Aurelion's arena and Veyrecourt's court are full of both |
-| Barbarian | The Fjordlands, the Torghul steppe, the far north |
+| Barbarian | The Fjordlands, the Skaldmark Freeholds, the Torghul steppe |
 | Bard | The Tuath (the bards of the Old Faith), the Northern skalds, Aurelion, Callowmere |
 | Druid | The Tuath groves of Valdren, the elves (the Tavoruk clans' priests use the shaman class) |
 | Illusionist | Caelanthe, Veyrecourt |
@@ -221,7 +223,7 @@ Your homeland's native tongue and its chief faith. Names and oaths for each peop
 | Gnome | The hills of Valdren and Deepcairn |
 | Half-elf | Valdren, Callowmere, Veyrecourt, the Saltmere Compact |
 
-Gnomes and half-elves use the homeland they grew up in. Ask your DM before playing any other Advanced class or race.
+**Gnomes** come mostly from **Brasshollow**, in Valdren's Fennick Hills: five gnome clans and a dwarf clan who govern themselves under the Duke's charter, send a great caravan down to the coast each spring, and make the best locks in the March. A Brasshollow gnome is a craftsman first and a long way from home; Valdren's *Player's Guide* has their homeland. **Half-elves** belong to both peoples and neither. In Valdren most are children of the Tuath and the Larrani, who fought side by side for centuries; in Callowmere and the Saltmere ports they grow up in cities where nobody asks. Gnomes and half-elves use the homeland they grew up in. Ask your DM before playing any other Advanced class or race.
 
 ## The nations at a glance
 
@@ -362,7 +364,7 @@ The Lords of Law are the empire's faith, and its quarrel is with fire: Kakatal's
 
 ### Veyrecourt
 
-Clerics, druids and shamans are outlawed and executed if found. The **Halls of the Founders** honor the wizards who founded the realm, said to sleep beneath Veyre, and grant no spells. Secret faiths of every kind survive behind closed shutters, and the city whispers that some wizard-princes bargain with dark powers such as **Arioch** and **Xiombarg**, the Lords of Chaos, or with the elemental lords, for power.
+Clerics, druids and shamans are outlawed and executed if found. A Veyrean who serves a god anyway keeps no holy symbol where it can be found, prays behind shutters, and trusts no one who has not prayed beside them; the princes' agents pay well for names, and some of those agents pray too. The **Halls of the Founders** honor the wizards who founded the realm, said to sleep beneath Veyre, and grant no spells. Secret faiths of every kind survive behind closed shutters, and the city whispers that some wizard-princes bargain with dark powers such as **Arioch** and **Xiombarg**, the Lords of Chaos, or with the elemental lords, for power.
 
 **Favored weapons** (for their few clerics beyond Veyrecourt)**.** Arioch sword; Xiombarg battle axe.
 
@@ -371,6 +373,8 @@ Clerics, druids and shamans are outlawed and executed if found. The **Halls of t
 **Callowmere** honors the strange old gods of its cities, such as **Death** (N), **Kos** (N) of doom and courage and the **Old Gods of the City** (C), but every faith keeps a temple there too, and merchants favor Hermes, Tyche and Manannan.
 
 **Favored weapons.** Death sword; Kos sword or battle axe.
+
+Callowmerians say Death is a minor god with a quota of deaths to meet, and that a man who has cheated him once should stay out of the city. The Old Gods' temple, at the end of the Street of the Gods, has no priests and an open door: citizens toss gifts through it in bad years and hope for the best, and the other gods' priests do not walk past it after dark.
 
 **For clerics.** Callowmere's temples train clerics of almost every faith in this chapter; serve whichever your family follows. The city's own gods have few priests, and they keep their rites to themselves.
 
@@ -885,7 +889,7 @@ Here is one character made with this book, step by step.
 
 **5. Languages.** Aurelian, Lawful, and the Tuath tongue.
 
-**6. Equipment.** She has 110 gp to spend, and buys a mace, chain mail, a shield, a holy symbol, a backpack, iron rations, a waterskin, torches, rope and a tinder box. Her Armor Class is 4 \[15\].
+**6. Equipment.** She has 110 gp to spend, and buys a mace, chain mail, a shield, a holy symbol, a backpack, iron rations, a waterskin, torches, rope and a tinder box. Her Armor Class is 4 \[15\]. She took the mace, a cleric's usual weapon; she could as well have taken Diancecht's favored spear, which his clerics may use.
 
 **7. Name.** **Siobhan ní Bhriain**, daughter of Brian, of a hill clan that claims descent from the Hound's own warriors.
 
