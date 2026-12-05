@@ -33,6 +33,10 @@ House style and conventions: `../../../GAZ00 The Known World - OSE/CLAUDE.md`.
   plans (`../../images/*_plan.png`, from `../../../tools/redraw/redraw_city.py`
   with `gaz01_glasshaven.json`, `gaz01_kestrel.json`, `gaz01_tairsey.json`),
   sharing one page after the chapter in `BOOK['plans_after']`.
+- `maps.py`: writes `The_March_of_Valdren_Maps.pdf` (gitignored), the five maps
+  (overview, detail, three town plans) one to a page, upright, from
+  `../../images/`. Rerun it after remaking any map, and copy it up beside the
+  guide.
 - `prepare_images.py`: turns raw renders in `../images/` into build-ready files
   in `img/`, as in GAZ00. `CROP_TOP` sets an opener's crop offset when the
   centre crop would cut something off. Unlike GAZ00's, it also **grades every

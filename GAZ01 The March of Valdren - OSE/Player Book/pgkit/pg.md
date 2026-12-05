@@ -322,6 +322,8 @@ The **Temple of the Twelve** is the empire's state religion and, officially, the
 
 In daily life, the Twelve are honored the way the Emperor is obeyed: correctly, and from a distance. Sailors swear by **Poseidon**, soldiers by **Athena**, merchants by **Hermes** and gamblers by **Tyche**, who is not one of the Twelve but is prayed to more often than the rest of them put together. On a festival day the Temple is full of Aurelian officials in their best togas. On other days it stands nearly empty.
 
+A few of its priests want things of the March. **Hermes**'s want the roads safe, and quietly pay adventurers to clear stretches the patrols don't reach. **Athena**'s priests keep the chapels at the keeps, and want the Tuath soldiers of Rathmore to swear by her instead of by Nuada's silver arm; so far, few do. And the Temple as a whole wants what it has never had, the Tuath: its priests in Glasshaven have proposed a shrine of the Twelve beside every sacred grove, and the druids have heard about it.
+
 ### The Mysteries of Hades
 
 Hades, lord of the dead, is not one of the Twelve: he does not live on Olympus, and he answers to none of them. His worship is a faith of its own, and in Valdren it is the faith that matters. About one Valdrenese in four belongs to the **Mysteries of Hades**: most of the Aurelians, nearly all the nobility, many ford-children, and a good many townsfolk who like to stand where the lords can see them. **Patriarch Theron Jorvane** founded it here when he came over with the Duke, and the Duke is among its members. Its great church, the **House of Keys**, stands in Glasshaven, with smaller churches in every Aurelian town, each with a black iron key above the door: the key to the door of the dead, which only Hades may open.
@@ -732,7 +734,7 @@ Use this table with the background steps of the Charted World *Player's Guide*, 
 
 **What you speak.** Everyone who goes to market or to law speaks Aurelian, the common tongue, or learns to fast. A Tuath grows up speaking Tuathian as well, and a ford-child grows up with both. The Larrani speak Elvish among themselves, the gnomes of Brasshollow Gnomish, and the halflings their own tongue in their own kitchens. If your Intelligence gives you more languages, the March's useful ones are Tuathian (for any Aurelian who means to be trusted in a village), Elvish (for the Larrani trade), Gnomish (for the Caravan) and Goblin (for the Gloamwood, where it is the only tongue spoken).
 
-**Fighters.** Most learned in a clan's hall or one of the Duke's keeps, and a soldier's posting follows him: a veteran of Rathmore is bought drinks, and a veteran of Greywatch is asked what he did. The March knights the useful, and a sword is still the quickest way to be useful; see *Rising in the world*, under [Who rules](#who-rules).
+**Fighters.** Most learned in a clan's hall or one of the Duke's keeps, and a soldier's posting follows him: a veteran of Rathmore is bought drinks, and a veteran of Greywatch is asked what he did. The March knights the useful; see [Who rules](#who-rules).
 
 **Magic-users.** The **Collegium**, in a stone tower in Glasshaven's Strand, is the March's guild of wizards, under the Duke's own wizard, **Telamon**. No law makes you join. Members can train, copy spells from each other's books and call on the guild when a judge asks what a spell was for; outsiders learn from a hedge-master on Omen Lane or in the Wagon Garth, and pay the Garth's prices. Mind the law: Kestrel bans wizard's magic inside its walls, and Tairsey within its limits, and anywhere in the March a spell cast on someone who doesn't want it is assault (Class 4).
 
@@ -757,6 +759,23 @@ The patterns are in the Charted World *Player's Guide*; here are more names to c
 **Ford-children** take whichever name the stronger grandmother wanted, and often both: Titus mac Fergusa, Róisín Corvinus.
 
 **Larrani** names are long and musical, and the Larrani shorten them for humans out of kindness: Aelorin, Elarion, Ilyndra, Lethiel, Miravel, Naeris, Sorwen, Thalanor, Vaelin. **Brasshollow** gnomes have a given name and a family name for something an ancestor made or did: Brisa Lanternwright, Dalla Ironvein, Fenn Deepcutter, Orryn Copperkettle, Wendel Stoneward.
+
+### Before the first game: how you know each other
+
+Roll, or choose, once for each character and the player on their left.
+
+| 1d10 | How you know each other |
+| --- | --- |
+| 1 | You went out unsung on the same night, and walked the first road together. |
+| 2 | You guarded the same Brasshollow Caravan, and one of you stood when the other ran. Decide which. |
+| 3 | Your families shared a roof the winter the Iron Crow's raiders burned Brannock's farms. |
+| 4 | One of you held the ford for the other, on a bad night in a tavern. You have never been even since. |
+| 5 | Your families have hated each other for three generations. You don't, and neither family knows. |
+| 6 | You both owe the same Grey Lantern knight a favor, and she has called it in. |
+| 7 | You served in the same keep. Which one says a good deal about you both. |
+| 8 | You spent a night in the same Glasshaven cell, for different crimes. |
+| 9 | One of you got the other out of debt to the King Below, and never said how. |
+| 10 | You were apprenticed together, and fell out. Decide over what. |
 
 ## Common knowledge and rumors
 
@@ -790,7 +809,7 @@ Every adventurer in the March is unsung, and the unsung need work. Plenty of peo
 
 **Where the work is found.** The Duke's bounties are cried in the Broad Market and paid at the Petition Hall, or at any keep for heads brought in from the border. The Mysteries hire at the Lantern Hall, beside the House of Keys. The Caravan hires its guards at Tairsey in Thawmoon. Pelleran's captains drink on the Long Quay. And in a village, the work finds you at the inn.
 
-**Small jobs going this week.** The great quarrels are where an adventurer ends up. This is where most begin. Roll 1d10, or ask at the inn.
+**Small jobs going this week.** The great quarrels are where an adventurer ends up; this is where most begin. Roll 1d10.
 
 | d10 | The job |
 | --- | --- |
@@ -826,7 +845,7 @@ Roll 1d20 for what your character has heard lately, or let your DM roll for what
 | 1 | The Duke is the Hound come again; the Cult of the Hound has seen the light over his head. |
 | 2 | Mistress Saoirse has written to the Emperor about the Iron Crow, over the Duke's head. |
 | 3 | The Emperor means to take the March back once the Millennium's over. The Duke's new warships aren't for pirates. |
-| 4 | Nobody in Dubhros has seen Lord Ciarán by daylight in twenty years. The villagers say he has a skin complaint. |
+| 4 | No one in Dubhros has seen Lord Ciarán by daylight in twenty years. The villagers say a skin complaint. The Ruaircs say he died ten years ago, and his steward rules in his name. |
 | 5 | The Hound's lost city, Dún Laoch, lies under one of the March's towns. Every town says it's theirs, and every town has a cellar to prove it. |
 | 6 | Irina, the Duke's daughter, has turned down every suitor the Duchess has found her, and the two haven't spoken since Mistmoon. |
 | 7 | Young Teodor, the Duke's youngest, is only fourteen and keeps asking to go out unsung. |
@@ -866,23 +885,6 @@ Roll 1d20 for what your character has heard lately, or let your DM roll for what
 | **Tuathian** | The Aurelian word for the Tuath and their tongue |
 | **unsung** | A youth sent out to make their way, not yet sung back into the family; by extension, any adventurer |
 | **Valdrenese** | A native of the March, of whatever people; said most readily by ford-children and by Valdrenese abroad |
-
-### Before the first game: how you know each other
-
-Roll, or choose, once for each character and the player on their left.
-
-| d10 | How you know each other |
-| --- | --- |
-| 1 | You went out unsung on the same night, from neighboring villages, and walked the first road together. |
-| 2 | You guarded the same Brasshollow Caravan, and one of you stood when the other ran. Decide which. |
-| 3 | Your families shared one roof the winter the Iron Crow's raiders burned the farms outside Brannock. |
-| 4 | One of you held the ford for the other, on a bad night in a tavern. You have never been even since. |
-| 5 | Your families have hated each other for three generations. You don't, and neither family knows. |
-| 6 | You both owe a favor to the same Grey Lantern knight, and she has just called it in. |
-| 7 | You served in the same keep. Which one says a good deal about you both. |
-| 8 | You spent a night in the same Glasshaven cell, for different crimes. |
-| 9 | One of you got the other out of debt to the King Below, and has never said how. |
-| 10 | You were apprenticed in the same workshop, and fell out over the same thing. |
 
 ## Appendix: Ranks, crimes and taxes
 

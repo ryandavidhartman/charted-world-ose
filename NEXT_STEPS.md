@@ -1441,7 +1441,10 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    going out unsung for everyone (done); fewer clever endings (done: 14 of ~27 quips cut or made plain, sad or
    frightening); serious gnomes (done: Brasshollow's three worries, no singing locks or comic
    names); the
-   Temple of the Twelve's local goals, Lord Ciarán's rumor, maps as files.
+   Temple of the Twelve's local goals, Lord Ciarán's rumor, maps as files
+   (all done 2026-12-05; maps.py writes The_March_of_Valdren_Maps.pdf). Next:
+   the user rereads the Valdren PDFs; then back to the GAZ00 reviews (the
+   Player's Guide's reader and editor reports are in; rerun its canon check).
    Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
