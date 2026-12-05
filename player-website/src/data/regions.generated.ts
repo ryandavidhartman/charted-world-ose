@@ -50,7 +50,7 @@ export const REGIONS_PG = [
    {
     "name": "Valdren: the gnomes of Brasshollow",
     "id": "valdren-the-gnomes-of-brasshollow",
-    "intro": "You grew up underground in the Fennick Hills among forges, clocks and locks that sing, and you have ridden the Caravan since you could hold a crossbow. Gnomes are Advanced characters: ask your DM. You think humans are well-meaning and badly made.",
+    "intro": "You grew up underground in the Fennick Hills among forges, clocks and locks that sing, and you have ridden the Caravan since you could hold a crossbow. Gnomes are Advanced characters, from the *Advanced Fantasy* rules: ask your DM. You think humans are well-meaning and badly made.",
     "commonClasses": "gnome (with your DM's leave), or fighter, thief or cleric of Garl Glittergold if your DM lets gnomes take human classes.",
     "othersAssume": "that you're joking, even when you aren't.",
     "whyAdventure": "To find a gem, a secret or a mechanism nobody has seen before, and take it apart.",

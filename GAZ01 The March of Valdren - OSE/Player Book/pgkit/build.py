@@ -21,7 +21,7 @@ BOOK = {
     'same_page': (),                                 # chapters that follow on without a page break
     'toc_subs': ('Towns and baronies', 'The gods of Valdren', 'Making a Valdrenese character'),
     'spots_h3': {'The masters who left': 'pg12_spot_sabuti', 'The gnomes of Brasshollow': 'pg13_spot_brasshollow',
-                 'Other gods, spirits and the dead': 'pg14_spot_good_neighbors', 'The forests': 'pg15_spot_varkoszy',
+                 'Other gods, spirits and the dead': 'pg14_spot_good_neighbors', 'The ruins': 'pg15_spot_varkoszy',
                  'Glasshaven': 'pg16_spot_peace_tied', "The Duke's Law": 'pg17_spot_chain_gang', 'Customs': 'pg18_spot_handfasting'},                                  # '### heading text': 'image name'
     'spots_h2': {},                                  # '## chapter title': 'image name'
     'openers': {'Welcome to the March': 'pg01_opener_welcome', 'The Song of the Hound': 'pg02_opener_ford', 'History as the Valdrenese tell it': 'pg03_opener_landing', 'The peoples of Valdren': 'pg04_opener_caravan', 'The gods of Valdren': 'pg05_opener_funeral', 'The land': 'pg06_opener_milestone', 'Towns and baronies': 'pg07_opener_glasshaven', 'Government, law and money': 'pg08_opener_opencourt', 'The calendar, festivals and customs': 'pg09_opener_fordday', 'Making a Valdrenese character': 'pg10_opener_unsung', 'Common knowledge and rumors': 'pg11_opener_quay'},                                   # '## chapter title': 'image name'

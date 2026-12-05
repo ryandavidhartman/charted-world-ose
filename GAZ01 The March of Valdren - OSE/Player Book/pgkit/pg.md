@@ -347,7 +347,13 @@ Days are on foot, in good weather, with nobody chasing you. A rider is about twi
 
 ### The ruins
 
-The March is full of them: Tuath hill-forts, tombs older than the Song, the stumps of towers nobody remembers building. The most famous is **Varkoszy Keep**, a black ruin on the edge of the Brackwood near Brannock. The family who held it died all together one night two hundred years ago, and the Tuath tell it three ways: a plague, a curse, or a guest they should never have let in. People who wander too close still go missing. Ruins in Valdren are not empty because people have forgotten them. They are empty because people remember.
+The March is full of ruins, and each kind has its own story.
+
+**The rings.** On half the hilltops in the March stands a ring of earth bank and ditch, grown over with gorse: the forts of the dark-age clans, when every Tuath valley fought the next. The clans buried their chiefs inside, with their swords and their gold, and the druids laid a curse on each grave. Treasure-hunters still dig. The druids say the curses still work, and the villagers below say they have seen the proof walk.
+
+**The masters' stone.** Here and there in the hills is work the Tuath never did: a stair cut into a cliff that goes down into the rock and stops at a blank wall, a door carved with a jackal's head that no crowbar has moved. Tuath grandmothers spit when they pass one. Aurelian scholars measure them and argue in letters. The Sealed Glen, where the Song says the Sabuti went, has never been found by anyone from the March, but everyone who has climbed to one of those doors has wondered what is behind it.
+
+**The keeps.** The most famous ruin in the March is **Varkoszy Keep**, a black ruin on the edge of the Brackwood near Brannock. The family who held it died all together one night two hundred years ago, and the Tuath tell it three ways: a plague, a curse, or a guest they should never have let in. People who wander too close still go missing. Ruins in Valdren are not empty because people have forgotten them. They are empty because people remember.
 
 ## Towns and baronies
 
@@ -381,11 +387,11 @@ Valdren has one city, one big town and a scattering of smaller ones, each sittin
 
 Glasshaven is the capital, the March's only city and its great port, sprawled around Silverglass Bay where the Glasswater meets the sea. It was **Dún Mara**, the Tuath's town, for a thousand years, and the Tuath still call it that when no Aurelian is listening. It is crowded, noisy, dirty and alive: streets of packed earth with a gutter down the middle, houses of brick and timber leaning together overhead, and a smell that newcomers notice for a week and natives never. The census fifteen years ago found fifty thousand people. There are more now. You can tell by the rents.
 
-The Duke rules the city directly, through his **Lord Reeve**, Lord Lucan Tormaris, the busiest man in the city. Two rules catch visitors. Every weapon but a dagger must be **peace-tied** into its sheath with a cord, bows unstrung and axes hooded; draw an untied blade in the city and you have committed a Class 1 crime before you've hit anyone, and a Class 4 one the moment you do. And spells may be cast freely, but casting one on someone who doesn't want it is a crime too, and the City Guard will want to know exactly what that spell was for. At festival times, everyone entering the gates pays a toll of eight towers.
+The Duke rules the city directly, through his **Lord Reeve**, Lord Lucan Tormaris, the busiest man in the city. Two rules catch visitors. Every weapon but a dagger must be **peace-tied** into its sheath with a cord, bows unstrung and axes hooded; draw an untied blade in the city and you have broken the Duke's peace before you've hit anyone, and committed a far worse crime the moment you do. And spells may be cast freely, but casting one on someone who doesn't want it is a crime too, and the City Guard will want to know exactly what that spell was for. At festival times, everyone entering the gates pays a toll of eight silver towers.
 
 A stranger sees Glasshaven as a maze of quarters; the plan after this chapter shows them all, and [Appendix: Glasshaven street by street](#appendix-glasshaven-street-by-street) names every one. A native sees a handful of places where things happen.
 
-**The Petition Hall.** On the hill of **Castle Valdren**, below the High House where the Duke's family lives, stands the hall where the March is actually governed. Petitioners queue at its door from dawn, every day of the week, hoping to reach open court on Nightsday: farmers with a boundary stone in the cart, widows with a dead son's last letter, Tuath elders with complaints older than the Duke. Some have queued for a month. A few have queued for years, and the guards know them by name.
+**The Petition Hall.** On the hill of **Castle Valdren**, below the High House where the Duke's family lives, stands the hall where the March is actually governed. Petitioners queue at its door from dawn, every day of the week, hoping to reach open court on Nightsday, the fifth day of the week: farmers with a boundary stone in the cart, widows with a dead son's last letter, Tuath elders with complaints older than the Duke. Some have queued for a month. A few have queued for years, and the guards know them by name.
 
 **The Exchange.** The city's heart never sleeps. Here are the inns and the sages, the scribes and alchemists, and the mercenaries who stand by the Exchange well with their swords peace-tied and their prices chalked on their shields. The Broad Market beside it belongs, as far as anyone can tell, to **Donnchadh, Prince of Beggars**, who holds court on its steps and never forgets a face. The merchants pay him to keep his people off their doorsteps. Everyone says the City Guard pays him too, more quietly, to tell them who came to town.
 
@@ -517,6 +523,10 @@ Valdren keeps the Aurelian calendar, with its twelve moons of twenty-eight days 
 
 **Weather.** The March is mild, as [The land](#the-land) describes, though Embermoon in Glasshaven can grow hot enough to make the harbor stink for a month. Snow lies in the Corrachs and the high north every winter, and in Glasshaven perhaps one year in five, when the children talk of nothing else.
 
+**The tax days.** The Duke's tax men collect each quarter's taxes on the first of Floodmoon, Seedmoon, Embermoon and Mistmoon, which are the very days of the four great Tuath festivals. The Aurelians swear it is the calendar's doing. By custom the tax man is asked to stay for the feast, and most do; a tax man who stays the night on Samhain is said to be the bravest man in the Duke's service, or the newest.
+
+**Ford Day** is the March's favorite festival, and the Aurelians have taken to it too, though they find the gnoll costumes alarming in a crowd. In Glasshaven it ends with the whole Dún pouring down to the Glasswater with torches, to hold the river against nobody at all. In the villages that claim the real ford, it ends in a fight with the next village that claims it.
+
 ### The festival year
 
 | Date | Festival | Kept by | What happens |
@@ -530,23 +540,19 @@ Valdren keeps the Aurelian calendar, with its twelve moons of twenty-eight days 
 | 28 Windmoon | **The Duke's Birthday** | Glasshaven | A holiday in the capital, like New Year but with more speeches; the Duke reviews the army, and the Cult of the Hound turns out in force |
 | 1 Mistmoon | **Samhain**; tax day | Everyone, whether they admit it or not | The door between the worlds opens. The Tuath bar their doors, set a place at table for their dead, and leave turnip lanterns in the windows; the Mysteries keep vigil in every churchyard; nobody sensible travels |
 
-**The tax days.** The Duke's tax men collect each quarter's taxes on the first of Floodmoon, Seedmoon, Embermoon and Mistmoon, which are the very days of the four great Tuath festivals. The Aurelians swear it is the calendar's doing. By custom the tax man is asked to stay for the feast, and most do; a tax man who stays the night on Samhain is said to be the bravest man in the Duke's service, or the newest.
-
-**Ford Day** is the March's favorite festival, and the Aurelians have taken to it too, though they find the gnoll costumes alarming in a crowd. In Glasshaven it ends with the whole Dún pouring down to the Glasswater with torches, to hold the river against nobody at all. In the villages that claim the real ford, it ends in a fight with the next village that claims it.
-
 The **Temple of the Twelve** keeps a festival for each of its gods, and the **Mysteries** keep feasts of their own that outsiders aren't told about; to most Valdrenese these are a sound of singing from behind a temple wall, and a good day to sell sausages outside it.
 
 ### Customs
 
-**Dress.** Aurelians dress simply and well, in two or three colors that go together, and wear little jewelry; the men crop their hair and grow their beards full. The Tuath wear every color they can get: a yellow tunic, a red sash, a blue cloak and a green scarf, all on one farmer, with every ring, earring, armlet and brooch the family owns. Tuath men wear their hair long and tied back, and their beards short or not at all. In winter Tuath and Aurelian alike wear a long hooded cloak. At court, a landed lord or lady may wear a plain coronet; a baron's is set with stones.
+**Dress.** Aurelians dress simply and well, in two or three colors that go together, and wear little jewelry. The Tuath wear every color they can get: a yellow tunic, a red sash, a blue cloak and a green scarf, all on one farmer, with every ring, earring, armlet and brooch the family owns.
 
-**Food and drink.** The Tuath eat oatcakes, black pudding, mutton, river fish, plenty of butter, and drink ale and mead; before the first drink of the night, they spill a little on the floor for the house. The Aurelians brought wine, olives (expensive), garlic sauces and the custom of reclining at dinner, which only the nobility has kept up. Glasshaven's taverns serve both, and their cooks are mostly halflings.
+**Food and drink.** The Tuath eat oatcakes, black pudding, mutton, river fish, plenty of butter, and drink ale and mead; before the first drink of the night, they spill a little on the floor for the house. The Aurelians brought wine, olives (expensive), garlic sauces and the custom of reclining at dinner, which only the nobility has kept up. Glasshaven's taverns serve both, cooked mostly by halflings.
 
 **Greetings.** Aurelians clasp forearms. The Tuath press palms, and say *Dia dhuit*, "God with you," to which the answer is "God and the Hound with you." An Aurelian who answers correctly makes a friend for life.
 
 **Weddings.** A Tuath couple are **handfasted** at a grove or a standing stone, their wrists bound with a cord, and go home to seal the match before the hearth, under Goibhnie's eye. The handfasting lasts a year and a day; at the end of it they may part as friends or swear for life, and nearly all swear. An Aurelian wedding is a contract, signed before witnesses, with a dowry, a feast and a great deal of advice from both mothers. A wedding between the two peoples does both, and the families usually agree that the handfasting was the better party.
 
-**Funerals.** The Tuath hold a **wake**: the body lies in the house for three nights, the doors stand open, the whole village calls, and there is singing, drinking, games and at least one fight, so that the dead go off cheered. Then they bury them beside the family's field, with a little food for the road. The Aurelians burn or bury their dead quietly, with a coin for the ferryman, and members of the Mysteries go with rites of their own. When a ford-child dies, both families come. The priests of the two faiths have been known to argue over the body. The family generally lets them, and goes on with the wake.
+**Funerals.** The Tuath hold a **wake**: the body lies in the house for three nights, the doors stand open, the whole village calls, and there is singing, drinking and at least one fight, so the dead go off cheered. Then they bury them beside the family's field, with a little food for the road. The Aurelians burn or bury their dead quietly, with a coin for the ferryman, and members of the Mysteries go with rites of their own. When a ford-child dies, both families come. The two faiths' priests sometimes argue over the body; the family lets them, and goes on with the wake.
 
 ## Making a Valdrenese character
 
@@ -576,7 +582,7 @@ These add to the homelands of the Charted World *Player's Guide*. For background
 
 **Valdren: the Larrani.** Your clan has ridden the March's middle forests for a thousand years, and you have horses, boats and opinions to match. Humans you treat as delightful, brief, slightly alarming friends. Use the homeland *Sylvaine: the elves* in the Charted World *Player's Guide*, but your clan is the Larrani, and your town is Larrandel. For your family's story, roll 1d4: on 1–2, use that roll on the Sylvaine row; on 3, Clann Mara's revolt (970 AC); on 4, the Iron Crow's war on the Five Hollows (989 AC). The Ithiel of the Gloamwood are rarely seen outside it; ask your DM before playing one.
 
-**Valdren: the gnomes of Brasshollow.** You grew up underground in the Fennick Hills among forges, clocks and locks that sing, and you have ridden the Caravan since you could hold a crossbow. Gnomes are Advanced characters: ask your DM. You think humans are well-meaning and badly made. 
+**Valdren: the gnomes of Brasshollow.** You grew up underground in the Fennick Hills among forges, clocks and locks that sing, and you have ridden the Caravan since you could hold a crossbow. Gnomes are Advanced characters, from the *Advanced Fantasy* rules: ask your DM. You think humans are well-meaning and badly made. 
 
 - **Common classes:** gnome (with your DM's leave), or fighter, thief or cleric of Garl Glittergold if your DM lets gnomes take human classes.
 - **Others assume** that you're joking, even when you aren't.
@@ -820,7 +826,7 @@ Every quarter and landmark of the capital, for finding your way. The plan of the
 | Place | Where | What's there |
 | --- | --- | --- |
 | **Castle Valdren** | The hill above the bay | The **High House**, the Duke's family's home; the **Petition Hall**, where the March is governed; the Guard's barracks; the stump of the old Mara palace, empty since 900 |
-| **The Brow** | Below the castle | The rich quarter: brick streets, walled gardens, the Temple of the Twelve's marble temple |
+| **The Brow** | Below the castle | The rich quarter: brick streets, walled gardens, the Temple of the Twelve's marble temple, and the **Brow Market**, where the servants of the rich do their shopping |
 | **Envoys' Row** | The Brow | Where the foreign ambassadors live |
 | **Redbrick** | Below the Brow | Comfortable houses of Aurelian clerks and merchants, on a brick-paved high road; the city's word for anything well made ("that's a redbrick boot") |
 | **The Exchange** | The middle of the city | Inns, taverns, smiths, sages, scribes, alchemists and mercenaries for hire; shopkeepers who live over their shops |
@@ -828,7 +834,7 @@ Every quarter and landmark of the capital, for finding your way. The plan of the
 | **The Little Exchange** | North of the Exchange | Spices, foreign food and anything strange |
 | **The Dún** | The middle of the city | The old Tuath town; the **Mara Oak** in its walled grove; **Omen Lane**, of fortune-tellers and charm-sellers |
 | **The Warren** | The Dún's eastern edge | The oldest, poorest, most crooked quarter |
-| **Northside** | North of the middle | Plain streets of servants, laborers and sailors; the North Gate; the **Nightshade** |
+| **Northside** | North of the middle | Plain streets of servants, laborers and sailors; the North Gate; the **Northside Market**; the **Nightshade** |
 | **The Strand** | South of the middle, and along the south wall | More plain streets; the **Collegium**, Glasshaven's guild of wizards, in a stone tower and a barn-sized school, under **Telamon**, the Duke's wizard |
 | **Westgate Row** | From Northside to the Strand | Stables, inns and cookshops the length of the inner city |
 | **The Mara Wall** | Around the inner city | The old wall, still sound |
