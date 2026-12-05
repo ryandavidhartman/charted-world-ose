@@ -47,7 +47,7 @@ Lorcan, Lord | Lorcan | Tuath lord of Dromore. | The baronies and estates
 Fiachra, Lord | Fiachra | Tuath lord of Rathmore, a druid of the Old Faith. | The baronies and estates
 Ciarán, Lord | Ciarán | Lord of Dubhros, latest of a long line of Ciaráns. | The baronies and estates
 Aelis Pennath, Lady | Aelis | Lady of Pennath, with a sword she knows how to use. | The baronies and estates
-Saoirse, Mistress | Saoirse | The woman who holds Brannock together. | The baronies and estates
+Saoirse, Mistress | Saoirse | The woman who holds Brannock together. | Brannock
 Saelith | Saelith | Chief trader of Larrandel. | Elves and gnomes
 Dorvin Knobbelthorn | Knobbelthorn | King of the Brasshollow gnomes. | The gnomes of Brasshollow
 Tobin Platterby | Platterby | Halfling keeper of the White Heron in Larrandel. | Elves and gnomes
@@ -70,6 +70,8 @@ Goibhnie | Goibhnie | The smith of the gods, who seals Tuath weddings at the hea
 Manannan mac Lir | Manannan | Lord of the sea and its mists. | The Old Faith
 Edgeford | Edgeford | A village on the Sweetwater Road. | The Duke's roads
 Hallek | Hallek | The old name of Gallowkeep. | The Iron Crow Barony
+Crow's Talons | Crow's Talons | The Iron Crow's black-cloaked guard. | The Iron Crow Barony
+Muddlesford | Muddlesford | Where the halflings destroyed the Iron Crow's army in 989. | The Iron Crow Barony
 Dunatis | Dunatis | God of the peaks, honored by the shepherds of the northern hills. | The Old Faith
 Brigit | Brigit | Goddess of the sacred flame, healing and poetry. | The Old Faith
 Lugh | Lugh | Master of every skill, who taught the Hound war. | The Old Faith
@@ -99,7 +101,7 @@ Tairsey | | The orderly logging town on Sweetwater Lake. | Tairsey
 Gull Isle | | Tairsey's crowded island, beyond the guard after dark. | Tairsey
 Pelleran | Pelleran | Baron Pelleran's coastal town. | The baronies and estates
 Dromore | | A Tuath fishing town under Lord Lorcan. | The baronies and estates
-Brannock | | The farming town of refugees on the Iron Crow border. | The baronies and estates
+Brannock | | The farming town of refugees on the Iron Crow border. | Brannock
 Pennath | | The fortified way-station on the North Road. | The baronies and estates
 Mara's Rest | | Clann Mara's village and castle. | The baronies and estates
 Rathmore | | The village on the East Road near the border. | The baronies and estates
