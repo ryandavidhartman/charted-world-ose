@@ -131,6 +131,10 @@ for f in faiths:
     del f["lines"]
 
 rule_par = next(l for l in section("### The gods of each land", "### Valdren") if l.startswith("Every people honors"))
+# the book points to its "Choosing a god" table; the site lists only the gods you may serve instead
+TABLE = ": the table below lists every god who takes clerics, who may serve them and their favored weapon."
+assert TABLE in rule_par, "the gods rule no longer points to its table"
+rule_par = rule_par.replace(TABLE, ". The gods offered here are the ones your alignment may serve.")
 
 # ---- names and sayings -------------------------------------------------------
 names = []

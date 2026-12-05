@@ -174,7 +174,7 @@ Your homeland's native tongue and its chief faith. Names and oaths for each peop
 | Homeland | Native tongue | Chief faith |
 | --- | --- | --- |
 | **Valdren: the Tuath** | Tuath (Tuathian) | The Old Faith |
-| **Valdren: the Aurelians** | None beyond Aurelian | The Aurelian gods |
+| **Valdren: the Aurelians** | None beyond Aurelian | The Mysteries of Hades, or the Temple of the Twelve |
 | **Aurelion** | None beyond Aurelian | The Aurelian gods |
 | **Caelanthe** | Caelanthine | The Lords of Law |
 | **Veyrecourt** | Your principality's tongue, such as Averoignian or Morathine | None openly: clerics are outlawed |
@@ -294,13 +294,32 @@ A few sages go further. They argue that beneath all the myths there was a single
 
 ### The gods of each land
 
-Every people honors its own gods, and a cleric serves one faith. Alignments are given as Lawful (L), Neutral (N) or Chaotic (C). A Lawful or Chaotic god takes only clerics of its own alignment, though the Lawful Demeter, Tavoruk and Quetzalcoatl and the Chaotic Hel and Tobadzistsini also take Neutral clerics. A Neutral god takes clerics of any alignment, except that Zeus, Apollo, Idun, Isis, Nephthys, Seker, Aglibol, Etügen, Hotoru, the Snake-Man, Corellon, Rillifane, Deep Sashelas, Misha and Kos take no Chaotic clerics; Bast and Coyote take no Lawful ones; and Ra, Geb, Dumathoin and Aelvorn take only Neutral clerics. Some gods take only druids, or no priests at all; the god entries below say so where it matters. A cleric or druid may also fight with their god's favored weapon, even if their class does not otherwise allow it; the **Favored weapons** line under each land names them, given as the nearest OSE weapon. Your DM has the full story of every god in *Gods of the Charted World*, a book for the referee alone; what your character knows is what the summaries below give, and what your temple has taught you. Each land's regional Player's Guide tells more of its own gods.
+Every people honors its own gods, and a cleric serves one faith. Alignments are given as Lawful (L), Neutral (N) or Chaotic (C). A Lawful or Chaotic god usually takes only clerics of its own alignment, and a Neutral god clerics of any, but many gods make exceptions, and some take only druids or no priests at all: the table below lists every god who takes clerics, who may serve them and their favored weapon. A cleric or druid may fight with their god's favored weapon even if their class does not otherwise allow it (weapons are given as the nearest OSE weapon). Your DM has the full story of every god in *Gods of the Charted World*, a book for the referee alone; what your character knows is what the summaries below give, and what your temple has taught you. Each land's regional Player's Guide tells more of its own gods.
+
+**Choosing a god.** Find your land, then a god your alignment may serve. *Any* means any alignment.
+
+| Land | Gods who take clerics: who may serve, and the favored weapon |
+| --- | --- |
+| Valdren, the Old Faith | Diancecht (L; spear), Arawn (C; club), Cú Chulainn (L; spear). Druids serve the rest |
+| Aurelion and Valdren's Aurelians | Zeus (L or N; spear), Hera (any; club), Athena (L; spear), Nike (L; sword), Demeter (L or N; spear), Hades (L; sword), Poseidon (any; spear), Apollo (L or N; bow), Aphrodite (any; spells only), Dionysus (any; staff), Hephaestus (any; war hammer), Hermes (any; club or staff), Pan (any; club), Tyche (any; dagger), Hecate (C; dagger), Ares (C; spear) |
+| Caelanthe | Donblas (L; mace), Misha (L or N; staff), Kakatal (any; mace), a heresy |
+| Veyrecourt | None: clerics are outlawed |
+| Callowmere | Death (any; sword), Kos (L or N; sword or battle axe), and the gods of every temple in the city |
+| Qasirah | Bel (L; mace), Yarhibol (L; spear), Aglibol (L or N; sword), Baalshamin (any; spear), Dushara (L; mace), Allat (L; spear), Al-ʻUzza (any; bow), Manat (any; spells only); or the Path of the Lamp (L or N; lampkeepers) |
+| Torghul (shamans) | Tengri (L; bow), Etügen (L or N; staff), Ülgen (L; staff), Umay (L; bow), Kizagan (any; bow or lance), Kün Ana (L), Ay Ata (any), Erlik Khan (C; sword) |
+| The Fjordlands | Odin (L; spear), Frigga (L; staff), Thor (any; war hammer), Tyr (L; sword), Forseti (L; sword), Heimdall (L; sword), Balder (L; sword), Bragi (L; sword), Frey (L; sword), Freya (L; sword), Idun (L or N; staff), Sif (any; sword), Aegir (any; club), Uller (any; bow), Vidar (any; club), Magni (any; war hammer), Modi (any; sword), Hel (N or C; sword), Loki (C; dagger) |
+| Corallis (kahuna) | Pele (any; spells only), Kanaloa (any; spear), Kāne (L; staff), Lono (L; staff), Kū (any; club), Hina (L; club), Milu (C; club) |
+| Saltmere | Maldredism (L; war hammer), and the Aurelian gods |
+| The Tavoruk clans (shamans) | Raven (any; club), Snake-Man (L or N; staff), Coyote (N or C; dagger), Hastseltsi (any; hand axe), Heng (L; bow), Hotoru (L or N; spear), Hastsezini (C; hand axe), Tobadzistsini (N or C; spear), Tavoruk (L or N; spear), Quetzalcoatl (L or N; club) |
+| Amaret | Ra (N; mace), Thoth (any; staff), Ptah (L; war hammer), Osiris (L; mace), Isis (L or N; staff), Horus (L; spear), Anubis (L; staff), Bast (N or C; dagger), Bes (any; sword), Nephthys (L or N; mace), Seker (L or N; mace), Geb (N; club), Set (C; spear) |
+| Elves, dwarves, halflings, gnomes | Corellon Larethian (L or N; sword), Rillifane Rallathil (L or N; bow), Deep Sashelas (L or N; spear), Aelvorn (N; staff), Moradin (L; war hammer), Clanggedin (L; battle axe), Dumathoin (N; war hammer), Abbathor (C; dagger), Yondalla (L; short sword), Garl Glittergold (L; battle axe) |
+| The south | Quetzalcoatl (L or N; club), Mictlantecuhtli (C; club), Tezcatlipoca (C; club), Huitzilopochtli (any; battle axe) |
 
 The lands are listed in the same order as the homelands. Under each, **For clerics** tells you what that faith asks of its priests.
 
 ### Valdren: the Old Faith of the Tuath
 
-The Tuath, the native people of Valdren whom the Aurelians call Tuathians, honor the Celtic gods through the Old Faith, which Aurelian officials call the Church of Tuathia. Its druids tend the sacred groves.
+The Tuath, the native people of Valdren whom the Aurelians call Tuathians, honor the Celtic gods through the Old Faith, which Aurelian officials call the Church of Tuathia. Its druids tend the sacred groves, and its quarrel is with the newcomers' faiths: the Temple of the Twelve wants a shrine beside every grove, and the druids and the Mysteries of Hades have never agreed who keeps the dead.
 
 - **Dagda, the Good God** (N): plenty, the oak, oaths and the protection of the People; chief of the gods. **Lugh** (N): skill, craft and kingship. **Brigit** (N): fire, poetry, healing and the hearth.
 - **Goibhnie** (N): smithing and weapons. **Manannan mac Lir** (N): the sea and its mists. **The Morrigan** (N): war and fate. **Silvanus** (N): the forests and groves. **Nuada** (N): war and kingship. **Oghma** (N): knowledge and song. **Diancecht** (L): healing. **Dunatis** (N): mountains.
@@ -313,18 +332,24 @@ The Tuath, the native people of Valdren whom the Aurelians call Tuathians, honor
 
 ### Aurelion and Valdren's Aurelians: the Aurelian gods
 
+The empire's state faith is the **Temple of the Twelve**, the great gods of Olympus under Zeus, and every city has its marble temple and its festival days. Hades is not one of the Twelve and answers to none of them: his **Mysteries** keep their own churches and their own initiates, and in Valdren they count most of the Aurelians and nearly all the nobility. The two faiths are polite in public. Athena's clerics and Ares' are not even that.
+
+**Before you pick an Aurelian god** (these rules bind every Aurelian cleric, the Mysteries' included)**.** You are bound to one temple or grove, and can regain 5th-level spells only there. Only clerics of Poseidon may ride. Share rites, spells or counsel with priests of another faith (druids and shamans included), except in battle, and you lose spells of 3rd level and higher for a lunar month; traveling and fighting together are allowed.
+
 - **Zeus** (N): the sky and rulership; king of the gods. **Hera** (N): marriage and intrigue.
-- **Athena** (L): wisdom and skilled war; patron of the legions. Her clerics spread her faith zealously and oppose Ares' clerics wherever they meet. **Nike** (L): victory. **Demeter** (L): harvests.
+- **Athena** (L): wisdom and skilled war; patron of the legions. Her clerics spread her faith zealously and oppose Ares' clerics wherever they meet. **Nike** (L): victory; a cleric of Nike who breaks her alignment or her sect's rules even once is struck dead by lightning. **Demeter** (L): harvests.
 - **Hades** (L): the underworld and the dead; god of the Mysteries of Hades, whose initiates hunt the undead.
-- **Poseidon** (N): the sea; patron of the fleet. **Apollo** (N): the sun and prophecy. **Artemis** (N): the hunt; her clergy are all druids. **Aphrodite** (N): love. **Dionysus** (N): wine. **Hephaestus** (N): smiths. **Hermes** (N): merchants and thieves. **Pan** (N): wild places. **Tyche** (N): luck. **Hecate** (C): magic and the night. **Ares** (C): slaughter.
+- **Poseidon** (N): the sea; patron of the fleet. **Apollo** (N): the sun and prophecy. **Artemis** (N): the hunt; her clergy are all druids. **Aphrodite** (N): love; her clerics sacrifice doves every ten days and break works of art and jewelry on her altar each new moon. **Dionysus** (N): wine. **Hephaestus** (N): smiths. **Hermes** (N): merchants and thieves; his clerics carry a white rod, must be able to run all day, and are trusted as arbitrators, so a bribe can bring the god's anger. **Pan** (N): wild places. **Tyche** (N): luck. **Hecate** (C): magic and the night; her clerics sacrifice to her at the full moon, and hell hounds will not touch them. **Ares** (C): slaughter.
 
 **Favored weapons.** Zeus spear; Hera club; Athena spear; Nike sword; Demeter spear; Hades sword; Poseidon spear; Apollo bow; Artemis bow; Dionysus staff; Hephaestus war hammer; Hermes club or staff; Pan club; Tyche dagger; Hecate dagger; Ares spear; Aphrodite none (spells only).
 
-**For clerics.** *Asks:* serve your god's sphere; give the temple its due. *Forbids:* impiety toward your god's festivals. *Holy symbol:* your god's sign: Zeus's thunderbolt, Athena's owl, Poseidon's trident. *Enemies:* each god has its own; the Lawful gods oppose Chaos. *Rules:* Every Aurelian cleric, including those of the Mysteries of Hades, is bound to one temple or grove and can regain 5th-level spells only there. Only clerics of Poseidon may ride. A cleric who shares rites, spells or counsel with priests of other faiths (druids and shamans included), except in battle, loses spells of 3rd level and higher for a lunar month; traveling and fighting together are allowed.
+**For clerics.** *Asks:* keep your god's festivals and your temple's dues, and whatever your god demands above. *Forbids:* impiety toward the festivals; serving two temples. *Holy symbol:* your god's sign: Zeus's thunderbolt, Athena's owl, Poseidon's trident. *Enemies:* each god has its own; the Lawful gods oppose Chaos. *Rules:* Every Aurelian cleric, including those of the Mysteries of Hades, is bound to one temple or grove and can regain 5th-level spells only there. Only clerics of Poseidon may ride. A cleric who shares rites, spells or counsel with priests of other faiths (druids and shamans included), except in battle, loses spells of 3rd level and higher for a lunar month; traveling and fighting together are allowed.
 
 **For clerics of the Mysteries of Hades** (in addition to the Aurelian rules above)**.** *Asks:* hunt the undead and give the dead their rest. *Forbids:* raising the dead against Hades' will. *Holy symbol:* a black key. *Enemies:* the undead, and those who make them.
 
 ### Caelanthe: the Lords of Law and the elemental lords
+
+The Lords of Law are the empire's faith, and its quarrel is with fire: Kakatal's cults call him the equal of the Lords of Law, and Caelanthe calls that heresy.
 
 - **Donblas, the Justice Maker** (L): law and justice; chief of the Lords of Law.
 - **Misha** (N): the winds and sorcery. **Grome** (N): the earth. **Straasha** (N): the waters. **Kakatal** (N): fire, whose worship Caelanthe counts as heresy.
@@ -350,7 +375,7 @@ Clerics, druids and shamans are outlawed and executed if found. The **Halls of t
 
 ### Qasirah: the gods of the Oasis Cities
 
-Honored in the ancient temples of the oasis cities.
+Honored in the ancient temples of the oasis cities, which are losing worshippers every year to the Path of the Lamp, and know it.
 
 - **Bel** (L): the ordered heavens, the stars and fate; first of the gods. **Yarhibol** (L): the sun and the sacred springs. **Aglibol** (N): the moon and the calendar. **Baalshamin** (N): storms and rain. **Dushara** (L): mountains and kingship.
 - **Allat** (L): protection and sanctuary. **Al-ʻUzza** (N): the morning star and victory. **Arsu and Azizu** (L): the caravan twins, who have no priests. **Manat** (N): fate, time and death.
@@ -380,7 +405,7 @@ Shamans speak for the people to the sky and the spirits.
 - **Odin, the All-Father** (L): rulership, wisdom and the honored dead. **Frigga** (L): marriage and the household.
 - **Thor** (N): thunder, strength and the common folk; the giants' enemy.
 - **Tyr** (L): war, law and oaths. **Forseti** (L): justice. **Heimdall** (L): watchfulness. **Balder** (L): beauty and light. **Bragi** (L): poetry. **Frey** (L): harvests. **Freya** (L): love and the chosen slain.
-- **Idun** (N): youth. **Sif** (N): skill at arms. **Aegir** (N): the sea and storms. **Uller** (N): hunting and winter. **Vidar**, **Magni** and **Modi** (N): strength and courage. **The Norns** (N): fate.
+- **Idun** (N): youth. **Sif** (N): skill at arms. **Aegir** (N): the sea and storms. **Uller** (N): hunting and winter. **Vidar** (N), **Magni** (N) and **Modi** (N): strength and courage (Vidar's clerics take a vow of silence). **The Norns** (N): fate.
 - **Hel** (C): the dead who do not fall in battle. **Loki** (C): mischief and strife.
 
 **Favored weapons.** Odin spear; Thor war hammer; Frigga staff; Tyr sword; Forseti sword; Heimdall sword; Balder sword; Bragi sword; Frey sword; Freya sword; Idun staff; Sif sword; Aegir club; Uller bow; Vidar club; Magni war hammer; Modi sword; Hel sword; Loki dagger.
@@ -397,7 +422,7 @@ The Wailani honor the akua through priests called kahuna: **Pele** (N) of the vo
 
 ### Saltmere: the guild faiths
 
-**Saltmere**'s official faith is the Aurelian gods, **Poseidon** and **Hermes** above all. Its water elves, wood elves and dwarves keep their own beliefs (**Merellis**, **Sylwenna** and **the Anvil Creed**), and on the poorer islands **Maldredism** (L) is spreading: it honors Maldred, the founder of the first colony, who its followers say will return.
+**Saltmere**'s official faith is the Aurelian gods, **Poseidon** and **Hermes** above all. Its water elves, wood elves and dwarves keep their own beliefs (**Merellis**, **Sylwenna** and **the Anvil Creed**), and on the poorer islands **Maldredism** (L) is spreading, to the guilds' alarm: it honors Maldred, the founder of the first colony, who its followers say will return.
 
 **For clerics of Maldredism.** *Asks:* work, charity and patience until Maldred returns. *Forbids:* idleness; cruelty to the poor. *Holy symbol:* a ship's wheel. *Enemies:* greed.
 
@@ -413,7 +438,9 @@ The Wailani honor the akua through priests called kahuna: **Pele** (N) of the vo
 
 ### Amaret: its ancient gods
 
-**Ra** (N), the sun and king of the gods; **Thoth** (N), knowledge, the kingdom's patron; **Ptah** (L), craft; **Osiris** (L), the dead; **Isis** (N), magic; **Horus** (L), rightful kings; **Anubis** (L), guardian of the dead; **Bast** (N), cats and the home; **Bes** (N), luck; **Nephthys** (N), the protection of the dead; **Seker** (N), light against evil; **Geb** (N), the earth and burial; **Set** (C), evil and the night, whose worship Amaret forbade until last year, when the pharaoh reopened an old temple of Set for "night rites"; and many more. Amareti priests say their gods came from an ancient homeland across the sea whose people forgot them.
+Amaret's priests have a quarrel no one expected: last year their own pharaoh reopened a temple of Set, the god their rites were written against, and the queen goes there with him every night.
+
+**Ra** (N), the sun and king of the gods; **Thoth** (N), knowledge, the kingdom's patron; **Ptah** (L), craft; **Osiris** (L), the dead; **Isis** (N), magic; **Horus** (L), rightful kings; **Anubis** (L), guardian of the dead; **Bast** (N), cats and the home; **Bes** (N), luck; **Nephthys** (N), the protection of the dead; **Seker** (N), light against evil; **Geb** (N), the earth and burial; **Set** (C), evil and the night, whose worship Amaret forbade until the pharaoh reopened his temple for "night rites"; and many more. Amareti priests say their gods came from an ancient homeland across the sea whose people forgot them.
 
 **Favored weapons.** Ra mace; Thoth staff; Ptah war hammer; Osiris mace; Isis staff; Horus spear; Anubis staff; Bast dagger; Bes sword; Nephthys mace; Seker mace; Geb club; Set spear.
 

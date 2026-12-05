@@ -129,7 +129,7 @@ const WARNINGS: Record<string, string> = {
   'Erlik Khan': 'His few shamans are feared outcasts: play one only with your DM’s permission.',
   Hastsezini: 'His shamans are Chaotic and feared: play one only with your DM’s permission.',
   Tobadzistsini: 'His shamans are feared: play one only with your DM’s permission.',
-  Set: 'Amaret forbids his worship.',
+  Set: 'Amaret forbade his worship until the pharaoh reopened his temple last year; his priests still forbid it.',
   Abbathor: 'His clerics must keep their faith secret.',
   Loki: 'His cults hide; ask your DM.',
 };
