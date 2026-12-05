@@ -664,7 +664,7 @@ Every Tuath family can sing itself: a long chant of names, parent to child, seve
 
 When a Tuath child comes of age, at sixteen or so, the family holds a supper, and the oldest of them sings the family, and stops before the youth's name, and sings on to the next. The youth stands silent through it. Then the family dresses them for the road (boots, pack, cloak, a weapon if there is one, and a purse with what can be spared), and they go out **unsung**. From that night they are a friend of the family, not a member of it, and must make their own way until the family judges them worthy and sings them back in, with a verse of their own about what they did. Some are sung back in a year. Some never are, and never forgive it. Some don't wait to be asked, and come home with a cart of gold and a verse already written.
 
-The custom began in Dún Mara long before the Aurelians came, and the Aurelians liked it so much they took it up themselves, as a way of finding out which of their children were worth the inheritance; having no family songs, they strike the youth's name from the family book in red ink, which the Tuath think is cheating. A noble's child who has gone out unsung holds no title until the family takes them back. Every adventurer in the March is assumed to be unsung, whatever their age, and "Still unsung?" is how half the innkeepers in Valdren say good evening; the unsung get the cheap bed by the fire. The elves, gnomes and halflings think the whole thing is barbaric, and say so, while feeding every unsung youth who comes to their door.
+The custom began in Dún Mara long before the Aurelians came, and the Aurelians liked it so much they took it up themselves, as a way of finding out which of their children were worth the inheritance; having no family songs, they strike the youth's name from the house book in red ink, which the Tuath think is cheating. A noble's child who has gone out unsung holds no title until the family takes them back. Every adventurer in the March is assumed to be unsung, whatever their age, and "Still unsung?" is how half the innkeepers in Valdren say good evening; the unsung get the cheap bed by the fire. The elves, gnomes and halflings think the whole thing is barbaric, and say so, while feeding every unsung youth who comes to their door.
 
 Most who go out unsung don't go far. They walk to the next valley and take work: a girl apprenticed to a weaver in Kestrel, a boy who signs on with the Duke's army for three years, a son hired out to a farmer with more land than sons. A verse can be earned at a loom or behind a plough as well as with a sword, and most are: *Áine, who wove the baron's banner. Tomás, who brought the harvest in the year of the flood.* A family that can't spare the hands keeps the youth at home and leaves them unsung all the same; they work the family's land for a hired hand's wage, and are sung back in when they marry, buy a field of their own, or do something the valley talks about. Not every Aurelian family keeps the custom, either; the old houses of the Brow call it a peasant fashion. Adventuring is only the fastest road back, and the most dangerous.
 
@@ -734,6 +734,37 @@ Use this table with the background steps of the Charted World *Player's Guide*, 
 | 11 | A refugee from the Iron Crow Barony lived with your family for a year and never once spoke of it. |
 | 12 | A Grey Lantern knight laid a ghost in your house, and you've wanted to be one ever since. |
 
+</div>
+
+### Earning your verse
+
+Before the first game, decide what you want your verse to say when you are sung back in. It is a hope, not a quest: your DM won't hold you to it, and you can change it whenever your character does. Roll 1d6 or choose, and put your own name in front.
+
+| d6 | The verse you want |
+| --- | --- |
+| 1 | "…who killed the thing in the Gloamwood." Something the valley fears, dead, and someone who saw it die. |
+| 2 | "…who bought back the high field." Gold enough to pay what your family owes, or to buy back what it lost. |
+| 3 | "…who brought home Fergus's sword." Something your family lost, or had stolen, found and carried home. |
+| 4 | "…who stood at the ford." Someone defended when it counted, against worse odds than you'd like. |
+| 5 | "…who found where Colm went." The truth about a relative who went out unsung and never came back. |
+| 6 | "…whose name the Duke spoke in the Petition Hall." Fame beyond the valley; the Aurelians call it a line in the house book. |
+
+**Who sings it.** You don't write your own verse; your family does, and they want to hear it from someone besides you. Keep a note of what you do and who saw it. When you think you have earned it, go home and ask, and your DM will play your family. They may sing you a different verse from the one you wanted.
+
+*For example:* Nessa ní Bhriain went out to kill something in the Gloamwood. She spent her first autumn finding out why the charcoal burners had stopped coming to Rathmore, and carried the dead men's wages home to their widows. When she went home at Samhain, her grandmother sang *Nessa, who brought the burners' pay home*. Nessa can take that verse and sit down at the family table, or thank them and go back out until the Gloamwood gives her the one she wanted.
+
+**What changes.** Sung back in, you are family again, with a share of the land, a voice at the table and the family's feuds as well as its friends. While you are unsung, your clan won't avenge you or claim your blood-price; once you are sung, it will. Many adventurers stay out on purpose for years. An Aurelian, an elf, a gnome or a halfling can keep a verse record too, for a line in the house book, a memorial tree or a guild's good word, or skip it altogether.
+
+<div class="verse-record">
+<p class="vr-title">Your verse record</p>
+<p>Name, family and home</p>
+<p>Who skipped you, and what they sang instead</p>
+<p>The verse you want</p>
+<p>Deeds, and who saw them</p>
+<p class="vr-more"></p>
+<p class="vr-more"></p>
+<p>Debts and promises</p>
+<p>Sung back in: when, and the verse</p>
 </div>
 
 ### Your class in the March

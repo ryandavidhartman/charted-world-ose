@@ -1455,9 +1455,8 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    the baron, tax paid on the next festival morning, job pay vs. treasure, "Spells and the law"
    (Duke's Law), Caoimhe/Oisín/Tadhg in "Saying the names" (Imbolc dropped for room), ivory
    cover title and larger subtitle; the Aurelian counterweight (the house book and the Lamp
-   Supper, in The Aurelians; the first winter's fever is new canon, approved). To do, one at a
-   time: a "going out unsung" play aid (six
-   ambitions, a worked example, a verse record); four sample characters (unsung Tuath,
+   Supper, in The Aurelians; the first winter's fever is new canon, approved). Then "Earning your verse" (six verses, the Nessa example,
+   a ruled verse record; 46 pp.). To do, one at a time: four sample characters (unsung Tuath,
    Aurelian loyalist, ford-child, Brasshollow gnome); an every/nobody variety pass.
    For the GAZ01 DM's Book (from the same review): faction sheets with a public face, private
    aim, resources, internal split, current action, escalation trigger and two ways to

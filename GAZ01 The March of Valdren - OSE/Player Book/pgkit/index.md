@@ -133,6 +133,7 @@ reeve | reeve; Lord Reeve | The freeman who runs a village with no lord; in Glas
 hound, tower and cub | - | The March's gold, silver and copper coins. | Money
 taxes | - | A quarter of income (half for a lord's farmers), collected on the four Tuath festivals. | Money
 going out unsung | unsung | The Tuath coming of age: a youth left out of the family's chant of names until sung back in. | Going out unsung
+verse, earning your | verse record | What you hope to be sung back in for, and a record to keep of it. | Earning your verse
 Ford Day | Ford Day | Lughnasadh, the day the Song says the Hound died, kept with gnoll costumes. | The festival year
 Samhain | Samhain | 1 Mistmoon, when the door between the worlds opens. | The festival year
 Beltane | Beltane | 1 Seedmoon, the bonfires and the start of courting. | The festival year

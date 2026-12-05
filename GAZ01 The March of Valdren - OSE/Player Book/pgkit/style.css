@@ -146,3 +146,9 @@ p.ix-entry .ix-pages { white-space: normal; color: #4a3d30; }
 section.mappage .mapnote { columns: 2; column-gap: 0.3in; text-align: justify; hyphens: auto; margin-top: 12pt; font-size: 9pt; }
 section.mappage .mapnote h3 { column-span: all; margin-top: 0; }
 section.mappage .mapnote p { margin: 0 0 4pt; }
+
+/* the verse record: a form to fill in */
+.verse-record { border: 1pt solid var(--red); padding: 0 8pt 8pt; margin: 4pt 0 10pt; break-inside: avoid; background: #fffdf6; }
+.verse-record p { margin: 0; padding: 4pt 0 13pt; border-bottom: 0.6pt solid var(--rule); font-size: 8pt; font-style: italic; color: #5a4a3a; }
+.verse-record p.vr-more { padding: 0 0 19pt; }
+.verse-record p.vr-title { font-family: "Uncial", "EBG"; font-style: normal; font-size: 10.5pt; color: #fff; background: var(--red); margin: 0 -8pt; padding: 3pt 8pt; border: none; }
