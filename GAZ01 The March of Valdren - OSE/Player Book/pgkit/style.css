@@ -142,3 +142,6 @@ p.ix-entry .ix-pages { white-space: normal; color: #4a3d30; }
 /* lines of song or verse quoted in the text */
 .verse { margin: 3pt 0 8pt 12pt; font-style: italic; break-inside: avoid; }
 .verse p { margin: 0; }
+section.mappage .mapnote { columns: 2; column-gap: 0.3in; text-align: justify; hyphens: auto; margin-top: 12pt; font-size: 9pt; }
+section.mappage .mapnote h3 { column-span: all; margin-top: 0; }
+section.mappage .mapnote p { margin: 0 0 4pt; }

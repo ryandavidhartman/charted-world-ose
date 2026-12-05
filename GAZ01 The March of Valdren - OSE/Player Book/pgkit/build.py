@@ -72,9 +72,12 @@ def keep(m):
     return t
 body = re.sub(r'<table class="[^"]*">.*?</table>', keep, body, flags=re.S)
 
+# map_note.md, if present, is a short text under the overview map (the neighbors, in GAZ01)
+MAP_NOTE = (markdown.markdown(open('map_note.md', encoding='utf-8').read(), extensions=['attr_list'])
+            if os.path.exists('map_note.md') else '')
 MAP = ('<section class="mappage" id="the-map"><figure><img src="img/map.jpg">'
        f'<figcaption>{BOOK["map_caption"]}</figcaption>'
-       '</figure></section>')
+       '</figure>' + (f'<div class="mapnote">{MAP_NOTE}</div>' if MAP_NOTE else '') + '</section>')
 SAME_PAGE = BOOK['same_page']
 
 # art: spots before an h3, spots at the start of a chapter, openers under a chapter title

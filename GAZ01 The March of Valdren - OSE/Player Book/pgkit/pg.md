@@ -743,9 +743,7 @@ Roll 1d20 for what your character has heard lately, or let your DM roll for what
 
 ## Appendix: Ranks, crimes and taxes
 
-The Duke's Law in full, for reference; [Government, law and money](#government-law-and-money) tells how it works in practice.
-
-**Ranks.** Priests and officers are given the courtesy of a rank, though they do not hold it.
+The Duke's Law in full, for reference; [Government, law and money](#government-law-and-money) tells how it works in practice. First, the ranks: priests and officers are given the courtesy of a rank, though they do not hold it.
 
 | Rank | Addressed as | Given the same courtesy |
 | --- | --- | --- |

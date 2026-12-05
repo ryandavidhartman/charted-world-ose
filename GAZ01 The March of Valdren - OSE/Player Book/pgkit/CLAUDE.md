@@ -20,7 +20,10 @@ House style and conventions: `../../../GAZ00 The Known World - OSE/CLAUDE.md`.
   its painted "Marilenev" relettered "Mara's Rest" (original kept as
   `valdren_cover_draft.jpg`).
 - `img/map.jpg`: `../../images/valdren_overview_map.png`, our own redrawn
-  overview (made with `../../../tools/redraw/`).
+  overview (`../../../tools/redraw/redraw_hexmap.py` with `gaz01_overview.json`,
+  which places the main towns and draws the key and scale bar), saved as JPEG.
+- `map_note.md`: the short *Valdren and its neighbors* text the build sets under
+  the overview map, on the same page. Not indexed.
 - `img/map_detail.jpg`: `../../images/valdren_detail_map.png` turned 90° (north
   to the page's left), the full-page detailed map after the chapter named in
   `BOOK['detail_map_after']`. Remake the PNG with

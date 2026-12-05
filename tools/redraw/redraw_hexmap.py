@@ -58,7 +58,7 @@ def hex_index(px, py):
 # ---- the canvas ----------------------------------------------------------------------------
 mw, mh = (x1 - x0) * K, (y1 - y0) * K               # the map panel
 pad, band = spec.get('margin', 18) * K, spec.get('title_band', 34) * K
-CW, CH = mw + 2 * pad, mh + 2 * pad + band
+CW, CH = mw + 2 * pad, mh + 2 * pad + band + (spec.get('key', {}).get('room', 10) * K if spec.get('key') else 0)
 PAPER = tuple(spec['colors']['paper'])
 canvas = np.zeros((CH, CW, 3), np.uint8); canvas[:] = PAPER
 ox, oy = pad, pad + band                            # where the map panel's top-left sits
@@ -143,6 +143,27 @@ for cap in spec.get('capitals', []):
     draw.ellipse([cx - r, cy - r, cx + r, cy + r], fill=PAPER, outline=RED, width=int(K * 0.9))
     draw.ellipse([cx - r * 0.42, cy - r * 0.42, cx + r * 0.42, cy + r * 0.42], fill=RED)
 
+# towns: a small ink dot (a square for a keep); placed on land, nudged off the sea if the
+# source's coarse coastline puts a coastal town just offshore
+land_mask = ~sea
+def on_land(px, py, inset=3 * K):
+    px, py = int(px), int(py)
+    if 0 <= py < mh and 0 <= px < mw and land_mask[py, px]:
+        d = cv2.distanceTransform(land_mask.astype(np.uint8), cv2.DIST_L2, 5)
+        if d[py, px] >= inset: return px, py
+    d = cv2.distanceTransform(land_mask.astype(np.uint8), cv2.DIST_L2, 5)
+    ys_, xs_ = np.nonzero(d >= inset)
+    k = np.argmin((xs_ - px) ** 2 + (ys_ - py) ** 2)
+    return int(xs_[k]), int(ys_[k])
+TOWNS = []
+for t in spec.get('towns', []):
+    cx, cy = on_land(*to_panel(t['at'])); r = K * 1.9
+    if t.get('kind') == 'keep':
+        draw.rectangle([cx - r, cy - r, cx + r, cy + r], fill=INK, outline=PAPER, width=max(1, K // 3))
+    else:
+        draw.ellipse([cx - r, cy - r, cx + r, cy + r], fill=INK, outline=PAPER, width=max(1, K // 3))
+    TOWNS.append((t, cx, cy))
+
 # lettering
 def font(key, size): return ImageFont.truetype(FONTS[key], int(size * K))
 def small_caps(text, size, fill, at, spacing=0.06, anchor='mm'):
@@ -174,6 +195,14 @@ for lab in spec['labels']:
         else:
             small_caps(line, size, tuple(lab.get('color', INK)), (cx, y))
 
+# town names: small italic beside the dot
+for t, cx, cy in TOWNS:
+    f = font('serif_italic', t.get('size', spec.get('town_size', 6)))
+    gap = K * 3.8; side = t.get('side', 'right')
+    at, anchor = {'right': ((cx + gap, cy), 'lm'), 'left': ((cx - gap, cy), 'rm'),
+                  'above': ((cx, cy - gap), 'mb'), 'below': ((cx, cy + gap), 'mt')}[side]
+    draw.text(at, t['name'], font=f, fill=INK, anchor=anchor, stroke_width=int(K * 0.8), stroke_fill=PAPER)
+
 # compass: a simple north star
 cmp = spec.get('compass')
 if cmp:
@@ -193,7 +222,36 @@ d.rectangle([ox - K * 2, oy - K * 2, ox + mw + K * 2, oy + mh + K * 2], outline=
 d.rectangle([ox - K * 5, oy - K * 5, ox + mw + K * 5, oy + mh + K * 5], outline=RED, width=max(1, K // 2))
 # title band and scale note
 d.text((CW / 2, pad + band / 2 - K * 2), spec['title'], font=ImageFont.truetype(FONTS['uncial'], int(spec.get('title_size', 17) * K)), fill=RED, anchor='mm')
-if spec.get('note'):
+key = spec.get('key')
+if key:
+    # a band under the frame: the symbols, then a scale bar in hexes
+    ky = oy + mh + K * 15; fi = ImageFont.truetype(FONTS['serif_italic'], int(7.5 * K)); x = ox
+    def item(draw_sym, label):
+        global x
+        draw_sym(x + K * 6, ky); x += K * 14
+        d.text((x, ky), label, font=fi, fill=INK, anchor='lm'); x += d.textlength(label, font=fi) + K * 12
+    r = K * 3.2
+    item(lambda cx, cy: (d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=PAPER, outline=RED, width=int(K * 0.9)),
+                         d.ellipse([cx - r * .42, cy - r * .42, cx + r * .42, cy + r * .42], fill=RED)), 'Capital')
+    r2 = K * 1.9
+    item(lambda cx, cy: d.ellipse([cx - r2, cy - r2, cx + r2, cy + r2], fill=INK), 'Town')
+    if any(t.get('kind') == 'keep' for t in spec.get('towns', [])):
+        item(lambda cx, cy: d.rectangle([cx - r2, cy - r2, cx + r2, cy + r2], fill=INK), 'Keep')
+    item(lambda cx, cy: d.line([(cx - K * 6, cy), (cx + K * 6, cy)], fill=RED, width=int(K * 1.3)), 'Border')
+    def sea_border(cx, cy):
+        for k in range(3): d.line([(cx - K * 6 + k * K * 5, cy), (cx - K * 6 + k * K * 5 + K * 3, cy)], fill=RED, width=int(K * 0.8))
+    item(sea_border, 'Border at sea')
+    item(lambda cx, cy: d.line([(cx - K * 6, cy + K), (cx - K * 2, cy - K), (cx + K * 2, cy + K), (cx + K * 6, cy - K)], fill=tuple(spec['colors']['river']), width=int(K * 1.1)), 'River')
+    # scale bar, right-aligned: n hexes, alternate segments filled
+    n, per = key.get('hexes', 4), key.get('miles_per_hex', 24)
+    seg = float(np.linalg.norm(A)) * K; bw = seg * n; bx1 = ox + mw; bx0 = bx1 - bw
+    for k in range(n):
+        d.rectangle([bx0 + k * seg, ky - K * 1.4, bx0 + (k + 1) * seg, ky + K * 1.4], fill=INK if k % 2 == 0 else PAPER, outline=INK, width=max(1, K // 3))
+    fs = ImageFont.truetype(FONTS['serif_italic'], int(6.5 * K))
+    for k in range(n + 1):
+        d.text((bx0 + k * seg, ky - K * 3), str(k * per), font=fs, fill=INK, anchor='mb')
+    d.text((bx0 - K * 4, ky), 'Miles', font=fi, fill=INK, anchor='rm')
+elif spec.get('note'):
     d.text((ox + mw, oy + mh + K * 11), spec['note'], font=ImageFont.truetype(FONTS['serif_italic'], int(7.5 * K)), fill=INK, anchor='rm')
 out.save(out_path)
 print('wrote', out_path, out.size)

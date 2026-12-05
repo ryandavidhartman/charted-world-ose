@@ -199,8 +199,8 @@
     "of Valdren"
    ],
    "at": [
-    395,
-    245
+    452,
+    286
    ],
    "style": "uncial",
    "size": 13
@@ -210,11 +210,11 @@
     "Glasshaven"
    ],
    "at": [
-    329,
-    328
+    322,
+    329
    ],
    "style": "italic",
-   "size": 7.5
+   "size": 9
   },
   {
    "text": [
@@ -334,5 +334,93 @@
  "river_close": 7,
  "river_bridge": 16,
  "river_to_coast": 12,
- "river_width": 1.1
+ "river_width": 1.1,
+ "towns": [
+  {
+   "name": "Kestrel",
+   "at": [
+    386,
+    273
+   ],
+   "side": "right"
+  },
+  {
+   "name": "Tairsey",
+   "at": [
+    369,
+    224
+   ],
+   "side": "left"
+  },
+  {
+   "name": "Brasshollow",
+   "at": [
+    378,
+    259
+   ],
+   "side": "right"
+  },
+  {
+   "name": "Larrandel",
+   "at": [
+    361,
+    278
+   ],
+   "side": "left"
+  },
+  {
+   "name": "Pennath",
+   "at": [
+    420,
+    234
+   ],
+   "side": "right"
+  },
+  {
+   "name": "Pelleran",
+   "at": [
+    370,
+    410
+   ],
+   "side": "left"
+  },
+  {
+   "name": "Dromore",
+   "at": [
+    412,
+    405
+   ],
+   "side": "right"
+  },
+  {
+   "name": "Brannock",
+   "at": [
+    257,
+    290
+   ],
+   "side": "above"
+  },
+  {
+   "name": "Gallowkeep",
+   "at": [
+    238,
+    308
+   ],
+   "side": "below"
+  },
+  {
+   "name": "Rathmore",
+   "at": [
+    489,
+    332
+   ],
+   "side": "left"
+  }
+ ],
+ "key": {
+  "hexes": 4,
+  "miles_per_hex": 24,
+  "room": 12
+ },
+ "town_size": 8
 }
