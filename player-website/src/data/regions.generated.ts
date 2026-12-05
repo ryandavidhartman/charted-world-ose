@@ -50,11 +50,11 @@ export const REGIONS_PG = [
    {
     "name": "Valdren: the gnomes of Brasshollow",
     "id": "valdren-the-gnomes-of-brasshollow",
-    "intro": "You grew up underground in the Fennick Hills among locks that sing and clocks that argue, and you have ridden the Caravan since you could hold a crossbow. Gnomes are Advanced characters: ask your DM. You think humans are well-meaning and badly made.",
+    "intro": "You grew up underground in the Fennick Hills among forges, clocks and locks that sing, and you have ridden the Caravan since you could hold a crossbow. Gnomes are Advanced characters: ask your DM. You think humans are well-meaning and badly made.",
     "commonClasses": "gnome (with your DM's leave), or fighter, thief or cleric of Garl Glittergold if your DM lets gnomes take human classes.",
-    "othersAssume": "that you're joking, even when you aren't, and that whatever you're holding will go off.",
+    "othersAssume": "that you're joking, even when you aren't.",
     "whyAdventure": "To find a gem, a secret or a mechanism nobody has seen before, and take it apart.",
-    "fromHome": "a clockwork trinket that does one small thing very well, most days.",
+    "fromHome": "a clockwork trinket that does one small thing very well.",
     "tongueFaith": "Gnomish; Garl Glittergold. Your favorite oath is \"Garl's grin!\"",
     "storyText": "roll 1d4: 1, the gnomes settle the northern hills as the ice retreats (c. 2500 BC); 2, the clans come down to dig Brasshollow (c. 0 AC); 3, Clann Mara's revolt (970 AC); 4, the Iron Crow's war on the Five Hollows (989 AC).",
     "story": {
@@ -80,7 +80,7 @@ export const REGIONS_PG = [
    {
     "name": "Valdren: halflings",
     "id": "valdren-halflings",
-    "intro": "Your family came over from the Five Hollows, a generation or three ago, for the cooking and the quiet, and found the cooking. Use the halfling homeland of the Charted World *Player's Guide*; you probably grew up in Glasshaven, Kestrel or Larrandel, in or above a kitchen. For your family's story, use the Five Hollows row.",
+    "intro": "Your family came over from the Five Hollows, a generation or three ago, for the trade, and stayed for the land. Use the halfling homeland of the Charted World *Player's Guide*; you probably grew up in Glasshaven, Kestrel or Larrandel, in or above a kitchen. For your family's story, use the Five Hollows row.",
     "story": {
      "rows": [
       {
@@ -106,7 +106,7 @@ export const REGIONS_PG = [
   "unsung": {
    "title": "Going out unsung",
    "text": [
-    "Every Tuath family can sing itself: a long chant of names, parent to child, seven generations back or more, each with a line for what they did. *Fergus, who held the ford against the cattle-raiders. Bríd his daughter, who married the miller and outlived him. Colm her son, who drank.* It is sung at weddings, wakes and the festivals, and every child learns it before they can count.",
+    "Every Tuath family can sing itself: a long chant of names, parent to child, seven generations back or more, each with a line for what they did. *Fergus, who held the ford against the cattle-raiders. Bríd his daughter, who married the miller and outlived him. Colm her son, who went over the hill and was not sung back.* It is sung at weddings, wakes and the festivals, and every child learns it before they can count.",
     "When a Tuath child comes of age, at sixteen or so, the family holds a supper, and the oldest of them sings the family, and stops before the youth's name, and sings on to the next. The youth stands silent through it. Then the family dresses them for the road, boots, pack, cloak, a weapon if there is one, and a purse with what can be spared, and they go out **unsung**. From that night they are a friend of the family, not a member of it, and must make their own way until the family judges them worthy and sings them back in, with a verse of their own about what they did. Some are sung back in a year. Some never are, and never forgive it. Some don't wait to be asked, and come home with a cart of gold and a verse already written.",
     "The custom began in Dún Mara long before the Aurelians came, and the Aurelians liked it so much they took it up themselves, as a way of finding out which of their children were worth the inheritance; having no family songs, they strike the youth's name from the family book in red ink, which the Tuath think is cheating. A noble's child who has gone out unsung holds no title until the family takes them back. Every adventurer in the March is assumed to be unsung, whatever their age, and \"Still unsung?\" is how half the innkeepers in Valdren say good evening; the unsung get the cheap bed by the fire. The elves, gnomes and halflings think the whole thing is barbaric, and say so, while feeding every unsung youth who comes to their door."
    ],
@@ -252,13 +252,13 @@ export const REGIONS_PG = [
    "title": "Growing up in the March",
    "intro": "Use this table with the background steps of the Charted World *Player's Guide*, or instead of *What you've heard*. If an entry can't sit with your standing or your people, reroll it.",
    "rows": [
-    "You played a gnoll on Ford Day and broke a nose, your own.",
+    "You played a gnoll on Ford Day and were driven into the river so hard you nearly drowned.",
     "You were lost for one night in the Gloamwood, and came out three days later.",
     "You heard the Master of the Hunt's horn, and got indoors. You still don't know what you'd done.",
     "Goblins raided your village; you hid in the well and saw where they went.",
     "An Aurelian lord took your family's best field with a piece of paper.",
     "You ran away with the Brasshollow Caravan for a summer, and came back with a clockwork bird that only sings at funerals.",
-    "You served a season in a chain gang on the Duke's roads; you know exactly how the curves got there.",
+    "You served a season in a chain gang on the Duke's roads; you know every mile of that road.",
     "A druid read your future in the smoke: you will die at a ford.",
     "You spoke at the Duke's open court, and he remembered your name.",
     "You saw a light in the ruins of Varkoszy Keep, and went to look. You came back.",
