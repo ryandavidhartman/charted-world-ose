@@ -1435,7 +1435,8 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    editorial review of the Valdren Player's Guide (8.4/10). Chosen from it, one
    at a time: a front-of-book briefing (done: *Ten things to know first*, with
    a hurry-up character box and *Saying the names*); tax, treasure and XP and
-   Kestrel's spellbook question; low-level jobs and a party-connections table;
+   Kestrel's spellbook question (done: each share taxed, kept magic items not,
+   XP before tax; Kestrel seals spellbooks at the gate); low-level jobs and a party-connections table;
    going out unsung for everyone; fewer clever endings; serious gnomes; the
    Temple of the Twelve's local goals, Lord Ciarán's rumor, maps as files.
    Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
