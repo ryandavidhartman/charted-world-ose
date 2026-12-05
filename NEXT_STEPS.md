@@ -1357,7 +1357,20 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    eastern keep is **Greywatch** (GAZ00's Vardhold is elsewhere); Larrani
    family stories roll 1d4 (Sylvaine rows 1–2, Clann Mara's revolt, the
    Iron Crow's war); GAZ00's Player's Guide gains "Diancecht spear"
-   (rebuilt). 35 pp. Next: review round 3. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
+   (rebuilt). 35 pp.
+   **Review round 3** (2026-12-04, the last): nothing serious from the
+   walkthrough (all seven first-session questions answerable from the
+   contents, index and maps). Fixed: the Song's Hound "died", not "fell";
+   the wedding order; the Brasshollow gnome homeland given its bullets, an
+   oath and a 1d4 family-story row from the book's own history; peace-tying
+   made a Class 1 crime; Tairsey 6 days; the House of Keys southeast of the
+   harbor; two appendix slips against GAZ00 (the halflings' Risings, the
+   Ventrel and Vasquel islands); "the Tuath say" the Hound comes; index
+   entries for newcomers (coins, festivals, petitions, thieves' guild,
+   Petition Hall); the Fennick Hills label by Brasshollow; a dozen wording
+   slips. Index page numbers mark where a paragraph starts, by design.
+   Decided: GAZ1's "townsmaster" becomes the **reeve** (Glasshaven's Lord
+   Reeve). **Step 4 done.** Next: step 5, the DM's Book. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
 5. **DM's Book**: narrator profile and a prototype spread first, then the

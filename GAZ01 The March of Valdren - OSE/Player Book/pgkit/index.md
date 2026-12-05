@@ -32,7 +32,7 @@ Marcus | - | The Duke's elder son. | The Aurelians' story
 Teodor | Teodor | The Duke's younger son, fourteen in 1000 AC. | The Aurelians' story
 Alexios Korvane, Lord | Korvane | The Duke's cousin, who commands the army. | Who rules
 Kyros Thessalon, Admiral | Thessalon | Commander of the March's navy. | Who rules
-Lucan Tormaris, Lord | Tormaris | Townsmaster of Glasshaven. | Glasshaven
+Lucan Tormaris, Lord | Tormaris | Lord Reeve of Glasshaven. | Glasshaven
 Telamon | Telamon | Guildmaster of the Collegium and the Duke's wizard. | Glasshaven
 Theron Jorvane, Patriarch | Jorvane | Founder of the Mysteries of Hades in Valdren. | The Mysteries of Hades
 Galen Orsinius, Patriarch | Orsinius | A leader of the Mysteries who would outlaw the Old Faith. | The Mysteries of Hades
@@ -59,7 +59,7 @@ Song of the Hound, The | Song of the Hound; the Song | The Tuath epic of the For
 Hound, the | Cú Chulainn; the Hound | Cú Chulainn of Dún Laoch, who held the ford and died there, and who, the Song says, was raised up by his people's prayers. | The Hound
 Scáthach | Scáthach | The warrior-queen of Dún Scáith who held the ford with the Hound. | The ford
 Master of the Hunt, the | Master of the Hunt | The huntsman of the Song, who rides the forests when great evil walks. | After the ford
-Ford of the Bolga | Ford of the Bolga | Where the Hound fell; somewhere on the Glasswater, and three villages claim it. | The ford
+Ford of the Bolga | Ford of the Bolga | Where the Hound held the gnolls and died; somewhere on the Glasswater, and three villages claim it. | The ford
 Diancecht | Diancecht | The physician of the gods, who takes clerics. | The Old Faith
 Dún Laoch | Dún Laoch | The Hound's city, lost since the ford. | After the ford
 Old Faith, the | Old Faith | The Tuath's own faith and gods, kept by the druids. | The Old Faith
@@ -118,13 +118,21 @@ Duke's Law, the | Duke's Law | The March's law, with its seven classes of crime.
 open court | open court | Every Nightsday, when any subject may put a case to the Duke. | Trials
 special service | special service | A sentence served by doing the March a dangerous favor. | The Duke's Law
 peace-tied | peace-tie; peace-tied | A sword tied into its sheath, as Glasshaven's law requires. | Glasshaven
-townsmaster | townsmaster; Townsmaster | The freeman, or in Glasshaven the lord, who runs a town for the Duke. | Who rules
+reeve | reeve; Lord Reeve | The freeman, or in Glasshaven the lord, who runs a town for the Duke. | Who rules
 hound, tower and cub | - | The March's gold, silver and copper coins. | Money
-taxes | - | A quarter of income, collected on the four Tuath festivals. | Money
+taxes | - | A quarter of income (half for a lord's farmers), collected on the four Tuath festivals. | Money
 going out unsung | unsung | The Tuath coming of age: a youth left out of the family's chant of names until sung back in. | Going out unsung
-Ford Day | Ford Day | Lughnasadh, the day the Hound fell, kept with gnoll costumes. | The festival year
+Ford Day | Ford Day | Lughnasadh, the day the Song says the Hound died, kept with gnoll costumes. | The festival year
 Samhain | Samhain | 1 Mistmoon, when the door between the worlds opens. | The festival year
 Beltane | Beltane | 1 Seedmoon, the bonfires and the start of courting. | The festival year
 Imbolc | Imbolc | 1 Floodmoon, Brigit's feast. | The festival year
 Caravan Week | | 11–15 Thawmoon, when the Brasshollow Caravan trades in Glasshaven. | The festival year
 Brasshollow Caravan | Brasshollow Caravan; the Caravan | The gnomes' yearly caravan to the coast. | The gnomes of Brasshollow
+
+# ---- cross-references for newcomers ----
+thieves' guild | - | See *Low Court*. |
+coins | - | The gold hound, silver tower and copper cub. | Money
+petitions | - | See *open court* and *Petition Hall*. |
+Petition Hall | Petition Hall | The castle hall where the March is governed and petitioners queue for the Duke. | Glasshaven
+festivals | - | The March's great days, Tuath and Aurelian. | The festival year
+Lughnasadh | - | See *Ford Day*. |

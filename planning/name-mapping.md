@@ -568,6 +568,7 @@ Greco-Latin; envoys take their homeland's pattern.
 **Coinages from the PG review (approved 2026-12-04)**
 | Original | Proposed |
 |---|---|
+| townsmaster (GAZ1's village headman; Specularum's Townsmaster) | reeve; Glasshaven's **Lord Reeve** |
 | Castellan Keep (GAZ1's eastern keep) | Greywatch (GAZ00's "Vardhold" is a different, northern place on the Steppe Road) |
 | half-breeds (Thyatian-Traladaran children) | ford-children; a ford-child |
 | (Specularum's weapon-tying law) | peace-tied, to peace-tie |
