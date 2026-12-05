@@ -675,9 +675,26 @@ A fishwife of the Long Quay
 {: .attr }
 </div>
 
-Everyone in Valdren knows a great many things, and a fair number of them are true. This chapter gathers the March's gossip: the advice every Valdrenese child is given, the rumors going round the taverns this year, and the words a stranger will need in order to follow any of it.
+Everyone in Valdren knows a great many things, and a fair number of them are true. This chapter gathers what an adventurer needs to know: who is hiring and what they want for it, the advice every Valdrenese child is given, the rumors going round the taverns this year, and the words a stranger will need in order to follow any of it.
 
 > **For your character.** Which of these rumors does your character believe, and who told it to them? Which one would they stake their life on being a lie?
+
+### Who's hiring, and whose side you're on
+
+Every adventurer in the March is unsung, and the unsung need work. Plenty of people will pay for a sword or a spell, and nearly all of them want something besides. The March has four old quarrels, and sooner or later every job puts you on one side of one of them: Tuath against Aurelian, the Old Faith against the Mysteries, the Duke against his cousin the Iron Crow, and Clann Ruairc against Clann Tighearnach.
+
+| Who | What they offer | What it costs |
+| --- | --- | --- |
+| **The Duke's officers** | Bounties on goblin raiders and bandits, pay for cleared roads, and the Duke's notice; the March knights its useful adventurers | A quarter of it to the tax men, and the attention of everyone who hates the Duke |
+| **A judge** | Special service instead of a sentence | A job no honest person will take, and no say in which |
+| **The Mysteries of Hades** | Good pay to lay ghosts and hunt the undead, beside the Grey Lantern | They ask what you have done lately, and set a penance if they don't like the answer; the groves will count you an enemy |
+| **The druids and the villages** | Hospitality in every Tuath village, healing, and a village's gratitude, for a wolf, a haunting or a wrong put right | The druids' bargains are always kept, both ways; the Mysteries will want to know whose side you are on |
+| **The Brasshollow Caravan** | A guard's season on the road from Tairsey, and gnome friends for life | The hills are not safe, and the gnomes remember who stood and who ran |
+| **Brannock and Mistress Saoirse** | The thanks of a town that has nothing else, and the best cause in the March | The Iron Crow's attention; and the Duke, for his own reasons, will not back you |
+| **The Cult of the Hound** | Fierce friends in the hill villages, and, some say, the Duke's quiet favor | The druids call the Cult blasphemy, and the Tuath who laugh at it will laugh at you |
+| **The great clans of Glasshaven** | Ruairc money or Tighearnach influence, for a favor done in the city | The other clan's enmity, which has outlasted everyone who ever earned it |
+| **The Low Court** | Work in Glasshaven that the Guard won't hear about | A share of everything to the King Below, and the King remembers |
+| **Pelleran's captains** | A guard's berth by the voyage, no questions about your past | You go where the profit is, and the islands past Corallis are not friendly |
 
 ### Advice from home
 
