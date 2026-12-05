@@ -10,7 +10,7 @@ The March is small, and everyone around it is older.
 
 **Sylvaine**, beyond Callowmere, is the elves' kingdom of the Tree of Life and the Larrani's old home. Strangers there must keep to the roads, with an escort; the Larrani say that is the friendly version.
 
-**Deepcairn**, in the northern mountains, is the dwarves' kingdom. Its engineers and soldiers hire on with the Duke and his barons, and hang garlic like everyone else after their first winter.
+**Deepcairn**, in the northern mountains, is the dwarves' kingdom. Its engineers and soldiers hire on with the Duke and his barons, and build most of what the Aurelians take credit for.
 
 **The Emirates of Qasirah**, beyond the mountains to the northeast, reach Valdren as spices in Glasshaven's Little Exchange and stories of a desert that is learning to bloom.
 

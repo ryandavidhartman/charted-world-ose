@@ -18,7 +18,7 @@ Larrani, the | Larrani | The merry elf clan of the March's middle forests, rider
 Ithiel, the | Ithiel | The wary elf clan of the Gloamwood. | The elves
 Brasshollow | | The gnomes' town in the Fennick Hills, mostly underground. | The gnomes of Brasshollow
 Deepdelve, the | Deepdelve | The dwarf clan of Brasshollow. | The gnomes of Brasshollow
-halflings | - | Families from the Five Hollows, settled in the March for the cooking. | The halflings
+halflings | - | Families from the Five Hollows, settled in the March for the trade. | The halflings
 Sabuti, the | Sabuti | The jackal-headed masters of the Tuath before the Song, who left them to the gnolls. | The masters who left
 Clann Mara | | The clan that ruled Dún Mara, and rose against the Duke in 970 AC. | The Tuath
 Clann Ruairc | Clann Ruairc; Ruairc; Ruaircs | A rich Tuath clan of Glasshaven, in shipping and money-lending. | The Tuath
@@ -51,7 +51,7 @@ Saoirse, Mistress | Saoirse | The woman who holds Brannock together. | The baron
 Saelith | Saelith | Chief trader of Larrandel. | Elves and gnomes
 Dorvin Knobbelthorn | Knobbelthorn | King of the Brasshollow gnomes. | The gnomes of Brasshollow
 Tobin Platterby | Platterby | Halfling keeper of the White Heron in Larrandel. | Elves and gnomes
-Donnchadh, Prince of Beggars | Donnchadh | The Broad Market's most famous performer. | Glasshaven
+Donnchadh, Prince of Beggars | Donnchadh | Prince of Beggars, who holds the Broad Market and never forgets a face. | Glasshaven
 King Below, the | King Below | The unseen head of the Low Court. | Glasshaven
 
 # ---- the Song and the gods ----
@@ -66,8 +66,12 @@ Old Faith, the | Old Faith | The Tuath's own faith and gods, kept by the druids.
 druids | druid; druids | The Old Faith's priests, an order apart. | The Old Faith
 Dagda, the | Dagda | The Good God, father of the Tuath gods. | The Old Faith
 Arawn | Arawn | The Dark One beneath the roots, keeper of the dead. | The Old Faith
+Goibhnie | Goibhnie | The smith of the gods, who seals Tuath weddings at the hearth. | The Old Faith
+Manannan mac Lir | Manannan | Lord of the sea and its mists. | The Old Faith
+Edgeford | Edgeford | A village on the Sweetwater Road. | The Duke's roads
+Hallek | Hallek | The old name of Gallowkeep. | The Iron Crow Barony
 Dunatis | Dunatis | God of the peaks, honored by the shepherds of the northern hills. | The Old Faith
-Brigit | Brigit | Goddess of hearth, forge and healing. | The Old Faith
+Brigit | Brigit | Goddess of the sacred flame, healing and poetry. | The Old Faith
 Lugh | Lugh | Master of every skill, who taught the Hound war. | The Old Faith
 Morrigan, the | Morrigan | The raven who knows how every battle ends. | The Old Faith
 Temple of the Twelve | Temple of the Twelve; the Twelve | The empire's state religion: the gods of Olympus. | The Temple of the Twelve

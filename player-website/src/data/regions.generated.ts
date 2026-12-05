@@ -258,7 +258,7 @@ export const REGIONS_PG = [
     "Goblins raided your village; you hid in the well and saw where they went.",
     "An Aurelian lord took your family's best field with a piece of paper.",
     "You ran away with the Brasshollow Caravan for a summer, and came back with a clockwork bird that only sings at funerals.",
-    "You served a season in a chain gang on the Duke's roads; you know every mile of that road.",
+    "You served a season in a chain gang on the Duke's roads; you know every mile of those roads.",
     "A druid read your future in the smoke: you will die at a ford.",
     "You spoke at the Duke's open court, and he remembered your name.",
     "You saw a light in the ruins of Varkoszy Keep, and went to look. You came back.",

@@ -1399,7 +1399,17 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    ride; the two-tellings table's c. 0 AC row dropped to fit); ch. 4's peoples
    (the Larrani's trees for dead human friends, the Caravan's guard season,
    the halfling inns' room that is never let). Every flagged section is done
-   (41 pp.); next, the user rereads the whole PDF. The story across the gazetteers waits
+   (41 pp.). The overview map gained towns, a key, a scale bar and a
+   *Valdren and its neighbors* text (map_note.md).
+   **Fresh-eyes review (2026-12-04):** reader 7.5/10 overall ("a strong
+   small-press OSE regional book"), editor 8 prose / 7.5 consistency, canon
+   9 with secrets clean. Mechanical fixes done (the peace-tie class, index
+   glosses, Brigit's sacred flame, the Song's summer night, Dún Mara's size,
+   repeats); the gnoll king is hyena-headed and rumor 5 no longer hints at
+   Kestrel. Next, in order: a "ways in" page (who's hiring, whose side),
+   the Iron Crow Barony and Brannock, thinning the "nobody" tic, Silvanus,
+   Nuada and Oghma plus the history appendix's names, then the layout
+   (half-empty pages, the split festival table, the stranded roads note). The story across the gazetteers waits
    until after the rework. Next: step 5, the DM's Book. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
