@@ -1370,7 +1370,14 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    Petition Hall); the Fennick Hills label by Brasshollow; a dozen wording
    slips. Index page numbers mark where a paragraph starts, by design.
    Decided: GAZ1's "townsmaster" becomes the **reeve** (Glasshaven's Lord
-   Reeve). **Step 4 done.** Next: step 5, the DM's Book. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
+   Reeve). **Step 4 done.**
+   **Art matched to GAZ00** (2026-12-04): the prompts file's "house style as in
+   GAZ00" was wrong (GAZ00's openers are saturated oil-painting style, ours
+   ink and wash), so `prepare_images.py` now grades every opener toward
+   GAZ00's colour (openers 1–7 regraded), the prompts file gives a corrected
+   opener line, and seven black-and-white spots in GAZ00's spot style are
+   proposed (S1–S7), one per text-heavy chapter. Openers 4 (re-render) and
+   8–11 are rendered but not yet placed. Next: step 5, the DM's Book. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
 5. **DM's Book**: narrator profile and a prototype spread first, then the

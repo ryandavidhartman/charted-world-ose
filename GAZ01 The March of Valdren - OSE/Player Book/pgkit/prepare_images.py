@@ -7,7 +7,8 @@ to img/ under the same filename. The cover and map.jpg are used unchanged
 and should not be passed to this script.
 """
 import sys
-from PIL import Image
+import numpy as np
+from PIL import Image, ImageEnhance
 
 SRC_DIR = '../images'
 DST_DIR = 'img'
@@ -16,12 +17,30 @@ PAPER = (0xfb, 0xf6, 0xea)  # #fbf6ea
 CROP_TOP = {'pg03_opener_landing.jpg': 60, 'pg05_opener_funeral.jpg': 40}
 
 
+# The colour openers are graded toward GAZ00's: its openers were painted in rich, saturated colour
+# (mean HSV saturation 90-151, most 115-150); ours come out of the ink-and-wash prompts paler.
+# Each opener's saturation is scaled toward TARGET_SAT (at most doubled, never lowered), then a
+# small contrast lift and a touch of warmth, as GAZ00's golden light has.
+TARGET_SAT = 112
+
+
+def grade(im):
+    hsv = np.asarray(im.convert('HSV')).astype(np.float32)
+    k = float(np.clip(TARGET_SAT / max(hsv[..., 1].mean(), 1), 1.0, 2.0))
+    hsv[..., 1] = np.clip(hsv[..., 1] * k, 0, 255)
+    out = ImageEnhance.Contrast(Image.fromarray(hsv.astype(np.uint8), 'HSV').convert('RGB')).enhance(1.06)
+    a = np.asarray(out).astype(np.float32)
+    a[..., 0] *= 1.03
+    a[..., 2] *= 0.96
+    return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+
+
 def process_opener(name):
     im = Image.open(f'{SRC_DIR}/{name}').convert('RGB')
     w, h = im.size
     target_h = w // 2  # crop to exactly 2:1
     top = CROP_TOP.get(name, (h - target_h) // 2)
-    im = im.crop((0, top, w, top + target_h))
+    im = grade(im.crop((0, top, w, top + target_h)))
     im.save(f'{DST_DIR}/{name}', quality=92)
 
 

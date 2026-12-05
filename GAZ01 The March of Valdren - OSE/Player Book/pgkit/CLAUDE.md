@@ -32,7 +32,12 @@ House style and conventions: `../../../GAZ00 The Known World - OSE/CLAUDE.md`.
   sharing one page after the chapter in `BOOK['plans_after']`.
 - `prepare_images.py`: turns raw renders in `../images/` into build-ready files
   in `img/`, as in GAZ00. `CROP_TOP` sets an opener's crop offset when the
-  centre crop would cut something off.
+  centre crop would cut something off. Unlike GAZ00's, it also **grades every
+  opener** toward GAZ00's colour (`grade()`: saturation scaled toward
+  `TARGET_SAT`, a little contrast and warmth), since our openers render paler;
+  always place openers through it, never by copying a render into `img/`.
+  The art's style lines (openers, and GAZ00's black-and-white spot line) are
+  at the top of `../The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 - `fonts/`: Uncial Antiqua and EB Garamond.
 
 ## Building
