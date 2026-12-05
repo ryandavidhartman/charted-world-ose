@@ -1394,8 +1394,10 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    *Ranks, crimes and taxes*); the gods list (customs and sayings per god,
    from the Gods book; Dunatis added); the rest of ch. 7 (Kestrel, the baronies,
    the towns, the keeps sharpened to their hooks); the land chapter (the high
-   country and forests). Next: the
-   chronicle parts of the history. The story across the gazetteers waits
+   country and forests); the history (summaries turned into moments: Conaire
+   and the Sabuti's hill, the Larrani race, the captain's report, the Duke's
+   ride; the two-tellings table's c. 0 AC row dropped to fit). Next: ch. 4's
+   middling peoples (Larrani, gnomes, halflings). The story across the gazetteers waits
    until after the rework. Next: step 5, the DM's Book. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
