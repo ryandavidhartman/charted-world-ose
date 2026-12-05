@@ -1407,7 +1407,10 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    glosses, Brigit's sacred flame, the Song's summer night, Dún Mara's size,
    repeats); the gnoll king is hyena-headed and rumor 5 no longer hints at
    Kestrel. Done: *Who's hiring, and whose side you're on* (ch. 11: the
-   four old quarrels and ten employers). Next, in order: the Iron Crow Barony and Brannock, thinning the "nobody" tic, Silvanus,
+   four old quarrels and ten employers). Done: Brannock (its own section,
+   Saoirse's story) and the Iron Crow Barony (refugees' accounts, the Crow's
+   Talons, Muddlesford, four theories of why the Duke allows it). Next, in
+   order: thinning the "nobody" tic, Silvanus,
    Nuada and Oghma plus the history appendix's names, then the layout
    (half-empty pages, the split festival table, the stranded roads note). The story across the gazetteers waits
    until after the rework. Next: step 5, the DM's Book. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
