@@ -13,7 +13,7 @@ A Tuath shepherd, to a tax collector
 
 It is the year **1000 AC**. Across the eastern border, the Empire of Aurelion is keeping its thousandth year. The March of Valdren is thirty: young, hopeful, short of money, and still deciding whose it is.
 
-Valdren is a land of deep forests and wolf-haunted hills between the Corrach Mountains and the Sea of Ashmaw. Two peoples share it, and neither has ever quite agreed to. The **Tuath** are the old folk of the land. They hang garlic over the door, leave milk out for things nobody names, and can sing the whole of *The Song of the Hound*, which lasts a winter's night. The **Aurelians** came with the empire a century ago and with Duke Aurek Valdren thirty years ago. They built the castles, the courts and the counting-houses, and they keep the ledgers, which in their view settles who runs the place. Around them both live the elf clans of the forests, the gnomes of Brasshollow, who come down from the northern hills once a year in a caravan bristling with crossbows, and a scattering of halflings who crossed from the Five Hollows to trade and stayed.
+Valdren is a land of deep forests and wolf-haunted hills between the Corrach Mountains and the Sea of Ashmaw. Two peoples share it, and neither has ever quite agreed to. The **Tuath** are the old folk of the land. They hang garlic over the door, leave milk out for things nobody names, and their grandparents can sing the whole of *The Song of the Hound*, which lasts a winter's night. The **Aurelians** came with the empire a century ago and with Duke Aurek Valdren thirty years ago. They built the castles, the courts and the counting-houses, and they keep the ledgers, which in their view settles who runs the place. Around them both live the elf clans of the forests, the gnomes of Brasshollow, who come down from the northern hills once a year in a caravan bristling with crossbows, and a scattering of halflings who crossed from the Five Hollows to trade and stayed.
 
 Most of the March is still wild. Its towns cling to the coast, the rivers and the Duke's new roads like sailors to a rope, and beyond them lie unmapped forests, ruins older than the Song, and the lairs of goblins and worse. Every Tuath village has a story about the thing in the woods. Every village is a little frightened, and a little smug, when the story turns out to be true. And in the southwest, beyond the border town of Brannock, lies the Iron Crow Barony, whose baron, Konrad von Raske, is the Duke's own cousin. Mothers in Brannock don't threaten children with wolves. They threaten them with the baron.
 
@@ -83,9 +83,9 @@ A Tuath grandmother, to a doubting grandchild
 {: .attr }
 </div>
 
-Every Tuath knows *The Song of the Hound*. It is sung on winter nights by the hearth, by a druid if one can be had and by the oldest person in the house if not, and it takes from dusk to cockcrow. The singer gets the best chair and the first cup; the children get to stay up, and every one of them stays awake to the end, because the end is the best part. A guest who falls asleep during the Song is forgiven. A guest who talks through it is not invited back.
+Every Tuath knows pieces of *The Song of the Hound*, and the old know all of it. It is sung on winter nights by the hearth, by a druid if one can be had and by the oldest person in the house if not, and it takes from dusk to cockcrow. The singer gets the best chair and the first cup; the children get to stay up, and every one of them stays awake to the end, because the end is the best part. A guest who falls asleep during the Song is forgiven. A guest who talks through it is not invited back.
 
-The Song is two thousand years old, and the Tuath will tell you that every word of it is true. This is the story as they sing it.
+The Song is two thousand years old, and the old will tell you that every word of it is true; the young say most of it, and lower their voices for the rest. This is the story as they sing it.
 
 > **For your character.** Who sang you the Song when you were small, and which part did you ask for again? Have you ever stood at a ford and wondered whether it was *the* ford? If you are an Aurelian, have you ever heard it sung, or only read the Temple's copy?
 
@@ -217,9 +217,9 @@ Walk through Glasshaven's fish market on a busy morning and you will hear four l
 
 ### The Tuath
 
-The Tuath are the old people of the land: small and wiry, pale-skinned, dark-haired and brown-eyed, quick to laugh and slower than anyone alive to forget. Most still farm, herd, fish or cut timber in the villages their families have lived in since the Song. They speak Tuathian at home, and most under thirty speak Aurelian too, with an accent an Aurelian can hear across a market square. Few can read. Nearly all can recite their family back seven generations, with the name of the field each ancestor was buried beside.
+The Tuath are the old people of the land: mostly small and wiry, pale-skinned, dark-haired and brown-eyed (the northern clans run taller and fairer), quick to laugh and slower than anyone alive to forget. Most still farm, herd, fish or cut timber in the villages their families have lived in since the Song. They speak Tuathian at home, and most under thirty speak Aurelian too, with an accent an Aurelian can hear across a market square. Few can read. Nearly all can recite their family back seven generations, with the name of the field each ancestor was buried beside.
 
-Aurelians call the Tuath superstitious. The Tuath ask whether it counts as superstition when it works. They carry charms against the evil eye, read omens in tea leaves, palms and the flight of crows, and keep a dozen small rules older than anyone's reasons for them: never say a dead man's name after dark; turn your coat inside out if you're lost in a wood; nail an iron horseshoe over a cradle and never take it down. Every one of these rules has a grandmother somewhere who can tell you exactly who broke it, and what happened to him, and why you can still see the marks.
+Aurelians call the Tuath superstitious. The Tuath ask whether it counts as superstition when it works. They carry charms against the evil eye, read omens in tea leaves, palms and the flight of crows, and keep a dozen small rules older than anyone's reasons for them: never say a dead man's name after dark; turn your coat inside out if you're lost in a wood; nail an iron horseshoe over a cradle and never take it down. Their grandchildren in Glasshaven laugh at the rules, and keep them anyway. Every one of these rules has a grandmother somewhere who can tell you exactly who broke it, and what happened to him, and why you can still see the marks.
 
 Hospitality is sacred. A guest under a Tuath roof is fed first and asked questions after, and a host who harms a guest is cursed by gods and neighbors alike. The reverse holds too: a guest who steals from the house that fed him had better leave the March. The Tuath call themselves clannish, loyal and stubborn, and mean all three as compliments.
 
@@ -231,9 +231,9 @@ The Aurelians came in two waves: soldiers and tax collectors when the empire too
 
 Aurelians brought baths, wine, the Temple of the Twelve, written law and a deep belief that all four are improvements. Many look down on the Tuath as backward, and on Valdren as a hardship post with good hunting. Their children, though, were born here. Young Aurelians in Glasshaven call themselves Valdrenese first, eat Tuath black pudding without complaint, and know more of the Song than their parents would like. An Aurelian who takes to the old ways altogether is said, by other Aurelians, to have *gone to the groves*. Their families seldom speak of them again.
 
-**The house book.** The Tuath sing their dead; the Aurelians write them down. Every Aurelian household keeps a **house book** in its best chest, and in it each birth, marriage and death, and each deed the family thinks worth remembering. At sixteen a son or daughter signs it for the first time, before the whole household, and from then on may write in it. On New Year's night the head of the house reads the year's lines aloud, and then the old ones. Most of the March's house books start a fresh page in 970, headed *Valdren*; the pages before it are full of Kantakos, and of the villas and vineyards the families gave up to follow the Duke. That is the part of the night the children remember: a grandmother reading the name of a vineyard she will never see again, and stopping.
+**The house book.** The Tuath sing their dead; the Aurelians write them down. Most Aurelian households keep a **house book** in the best chest, and in it each birth, marriage and death, and each deed the family thinks worth remembering. At sixteen a son or daughter signs it for the first time, before the whole household, and from then on may write in it. On New Year's night the head of the house reads the year's lines aloud, and then the old ones. Most of the March's house books start a fresh page in 970, headed *Valdren*; the pages before it are full of Kantakos, and of the villas and vineyards the families gave up to follow the Duke. That is the part of the night the children remember: a grandmother reading the name of a vineyard she will never see again, and stopping.
 
-**The Lamp Supper.** A soldier who served his twenty years in the Duke's army was given land, and the bronze tablet that says so hangs over his hearth. On the eve of the Duke's Birthday the old soldiers meet for the **Lamp Supper**: bread, salt and sour wine, the soldier's ration, and a lamp lit at an empty place for each comrade who died in the March, in the revolt, on the roads or in the fever of the first winter. Many bring Tuath wives, and some bring Tuath comrades, and at the Lamp Supper nobody asks who stood where in 970. That night every Aurelian house in Glasshaven sets a lamp in its window for the March's first dead, and lately a few Tuath houses do the same, for their own.
+**The Lamp Supper.** A soldier who served his twenty years in the Duke's army was given land, and the bronze tablet that says so hangs over his hearth. On the eve of the Duke's Birthday the old soldiers meet for the **Lamp Supper**: bread, salt and sour wine, the soldier's ration, and a lamp lit at an empty place for each comrade who died in the March, in the revolt, on the roads or in the fever of the first winter. Many bring Tuath wives, and some bring Tuath comrades, and at the Lamp Supper nobody asks who stood where in 970. That night most Aurelian houses in Glasshaven set a lamp in the window for the March's first dead, and lately a few Tuath houses do the same, for their own.
 
 Aurelian is the language of the court, the law and trade. The law favors those who speak it; see [Government, law and money](#government-law-and-money).
 
@@ -277,7 +277,7 @@ Halflings, who call themselves Hollowfolk, drift over the western border from th
 
 ### The neighbors nobody invited
 
-Not everyone in Valdren is a people you can share a table with. Goblins and hobgoblins hold much of the Gloamwood, orcs and worse lurk in the hills, and every village knows the old stories of wolves that walk like men and lords who do not die. And in the mountains, trappers say, there is a hidden valley where the jackal-headed Sabuti of the Song still live, still at war with the children of the Tuath they took. Most people think that's a children's story, though the scholars of Glasshaven write it down as history.
+Not everyone in Valdren is a people you can share a table with. Goblins and hobgoblins hold much of the Gloamwood, orcs and worse lurk in the hills, and the grandmothers still tell of wolves that walk like men and lords who do not die. And in the mountains, trappers say, there is a hidden valley where the jackal-headed Sabuti of the Song still live, still at war with the children of the Tuath they took. Most people think that's a children's story, though the scholars of Glasshaven write it down as history.
 
 ## The gods of Valdren
 
@@ -304,15 +304,15 @@ Its priests are the **druids**: a learned order set apart from other people, who
 
 - **The Dagda**, the Good God, father of them all, is enormous, generous and slow to forgive. An oak struck by lightning is his shrine, and a village's militia swear their oath on a club laid at its foot. A man who breaks that oath had better be out of the valley before the next storm.
 - **Silvanus**, the long-legged lord of the forest, is the druids' first god, and the groves are his. When Aurelian settlers clear a wood for farms, his druids are the first to stand in the way.
-- **Lugh** of every skill is called on at the start of any great work, and his harvest feast is the Tuath's great fair. He respects mastery above birth, and every village has a story about a harper who claimed more than he had earned, and never played again.
+- **Lugh** of every skill is called on at the start of any great work, and his harvest feast is the Tuath's great fair. He respects mastery above birth, and half the hill villages have a story about a harper who claimed more than he had earned, and never played again.
 - **Oghma** the Binder, an old white-haired wrestler, is the patron of bards and of every beautiful made thing. He walks from hall to hall in human form, and a harper playing a new song for the first time leaves a seat empty, in case he has come to listen.
 - **Brigit** keeps the sacred flame, the healer's hand and the poet's tongue. On her feast at Imbolc no one spins, and every grandmother knows what happened to the girl who did.
 - **Diancecht**, the physician of the gods, heals friend and foe alike. "Diancecht can mend anything but a head," the Tuath say, and it is why a Tuath warrior who takes an enemy's head has truly killed him.
 - **Goibhnie** the smith seals every Tuath wedding before the hearth. A house whose hearth-fire dies is a house he has left, and nobody in it sleeps until it burns again.
-- **Manannan mac Lir**, lord of the sea and its mists, keeps islands in the west that appear only in fog. Fishers pour milk into the sea at the turn of the year, and every Tuath boat carries a branch of apple at the prow.
+- **Manannan mac Lir**, lord of the sea and its mists, keeps islands in the west that appear only in fog. Fishers pour milk into the sea at the turn of the year, and most Tuath boats carry a branch of apple at the prow.
 - **The Morrigan**, the raven, knows how every battle ends and is never thanked for saying so. Warriors pray to her before a fight, chiefly that she will not see them run.
 - **Nuada** of the silver arm, the war god of the old ways, lost his own arm in battle and wears one Diancecht made him. Tuath war leaders still swear by the silver arm.
-- **Arawn**, the Dark One beneath the roots, keeps the dead, the herds and the hidden wealth of the earth, and he likes to be met at crossroads after dark. He bargains, and every village has someone who bargained with him and won, once. Every thunderstorm is a round in his old fight with the Dagda.
+- **Arawn**, the Dark One beneath the roots, keeps the dead, the herds and the hidden wealth of the earth, and he likes to be met at crossroads after dark. He bargains, and there is always somebody's uncle who bargained with him and won, once. Every thunderstorm is a round in his old fight with the Dagda.
 
 The Old Faith also honors the heroes of the Song. Spears stand upright for **the Hound** at fords and village gates. Young warriors swear their first oath of arms in **Scáthach**'s name, and women who take up the spear leave a ring of braided hair on the shore facing her island. **The Master of the Hunt** nobody honors loudly. And in the northern hills, shepherds leave offerings on the high places for **Dunatis** of the peaks, a god the lowland Tuath barely know.
 
@@ -369,7 +369,7 @@ The weather is kind, by the standards of the Charted World. Sea winds keep the s
 
 ### The high country
 
-**The Corrach Mountains** run across the north, steep, pine-dark and full of caves. Nobody farms them. Shepherds and trappers go up in summer and come down before the first snow, and every year one or two of them don't. The Duke's soldiers hold the passes. Every Tuath knows the story of the hidden valley somewhere in the Corrachs where the jackal-folk still live, and the soldiers in the passes do not like to be asked about it.
+**The Corrach Mountains** run across the north, steep, pine-dark and full of caves. Nobody farms them. Shepherds and trappers go up in summer and come down before the first snow, and every year one or two of them don't. The Duke's soldiers hold the passes. Shepherds tell of a hidden valley somewhere in the Corrachs where the jackal-folk still live, and the soldiers in the passes do not like to be asked about it.
 
 In the west the Corrachs sink into the **Cragmoor Hills**, bare and windy, where the sheep outnumber the people a hundred to one and the shepherds still leave offerings for Dunatis on the high places. In the east they broaden into the **Greyspine Mountains**, the wall between Valdren and the empire. There is gold in the southern peaks, and something in the passes that kills prospectors. The trappers say a troll, the prospectors say a dragon, and the soldiers at Greywatch don't say. Below the Corrachs lie the **Fennick Hills**, rolling and rich, where the gnomes of Brasshollow mine iron and a little silver. A human who goes digging there without their leave meets the gnomes' crossbows before he meets any ore.
 
@@ -502,7 +502,7 @@ The Duke's soldiers hold the frontiers from five stone keeps, and in the army a 
 
 ### Brannock
 
-**Brannock**, on the West Road, is a farming town of five thousand on the best soil in the March, with the worst luck. Half its people came over the border with nothing, at night, and the other half remember when they did. Every family has a name it does not say aloud, for someone still on the other side.
+**Brannock**, on the West Road, is a farming town of five thousand on the best soil in the March, with the worst luck. Half its people came over the border with nothing, at night, and the other half remember when they did. Half the families in Brannock have a name they do not say aloud, for someone still on the other side.
 
 The town is held together by **Mistress Saoirse**, who grew up watching raiders come out of the trees and decided, at sixteen, that she had watched enough. She talked the town into posting sentries in the forest, taught its farmers to fight, and was on the palisade the night the raiders came, and the next time, and the time after that. Nobody ever made her mistress of anything; one day the town simply started doing what she said. She has no title from the Duke, no money and no soldiers but the town's own, and when the bell on the grain hall rings at night, everyone in Brannock knows where to stand.
 
@@ -543,7 +543,7 @@ Elsewhere, a baron or landed lord holds a fief for the Duke: he keeps order on i
 
 ### The Duke's Law
 
-The Duke's Law is written in Aurelian, judged mostly by Aurelians, and in Glasshaven read aloud in Aurelian, once a year, in the Broad Market, to people who cannot understand it. It favors the Aurelians, and nobody pretends otherwise: an Aurelian lord is tried by his peers, a Tuath farmer by an Aurelian magistrate, and when an Aurelian's word meets a Tuath's, the judge has usually decided before either has finished. The Duke has been known to overturn such judgments. He cannot overturn all of them.
+The Duke's Law is written in Aurelian, judged mostly by Aurelians, and in Glasshaven read aloud in Aurelian, once a year, in the Broad Market, to people who cannot understand it. It favors the Aurelians, and few pretend otherwise: an Aurelian lord is tried by his peers, a Tuath farmer by an Aurelian magistrate, and when an Aurelian's word meets a Tuath's, the judge has usually decided before either has finished. The Duke has been known to overturn such judgments. He cannot overturn all of them.
 
 Sooner or later, most adventurers meet the Duke's Law. This is how it goes.
 
@@ -660,7 +660,7 @@ These add to the homelands of the Charted World *Player's Guide*. For background
 
 ### Going out unsung
 
-Every Tuath family can sing itself: a long chant of names, parent to child, seven generations back or more, each with a line for what they did. *Fergus, who held the ford against the cattle-raiders. Bríd his daughter, who married the miller and outlived him. Colm her son, who went over the hill and was not sung back.* It is sung at weddings, wakes and the festivals, and every child learns it before they can count.
+Every Tuath family can sing itself: a long chant of names, parent to child, seven generations back or more, each with a line for what they did. *Fergus, who held the ford against the cattle-raiders. Bríd his daughter, who married the miller and outlived him. Colm her son, who went over the hill and was not sung back.* It is sung at weddings, wakes and the festivals, and most children learn it before they can count; a Glasshaven Tuath may learn it only for their wedding.
 
 When a Tuath child comes of age, at sixteen or so, the family holds a supper, and the oldest of them sings the family, and stops before the youth's name, and sings on to the next. The youth stands silent through it. Then the family dresses them for the road (boots, pack, cloak, a weapon if there is one, and a purse with what can be spared), and they go out **unsung**. From that night they are a friend of the family, not a member of it, and must make their own way until the family judges them worthy and sings them back in, with a verse of their own about what they did. Some are sung back in a year. Some never are, and never forgive it. Some don't wait to be asked, and come home with a cart of gold and a verse already written.
 
@@ -841,7 +841,7 @@ Everyone in Valdren knows a great many things, and a fair number of them are tru
 
 ### Who's hiring, and whose side you're on
 
-Every adventurer in the March is unsung, and the unsung need work. Plenty of people will pay for a sword or a spell, and nearly all of them want something besides. The March has four old quarrels, and sooner or later every job puts you on one side of one of them: Tuath against Aurelian, the Old Faith against the Mysteries, the Duke against his cousin the Iron Crow, and Clann Ruairc against Clann Tighearnach.
+Most adventurers in the March are unsung, and the unsung need work. Plenty of people will pay for a sword or a spell, and nearly all of them want something besides. The March has four old quarrels, and sooner or later every job puts you on one side of one of them: Tuath against Aurelian, the Old Faith against the Mysteries, the Duke against his cousin the Iron Crow, and Clann Ruairc against Clann Tighearnach.
 
 | Who | What they offer | What it costs |
 | --- | --- | --- |
