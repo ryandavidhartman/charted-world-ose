@@ -754,4 +754,81 @@ Roll 1d20 for what your character has heard lately, or let your DM roll for what
 
 ## Appendix: A short history of the Charted World
 
-*To be written: the condensed timeline, from the GAZ00 DM's Book, Appendix A.*
+<div class="epigraph" markdown="1">
+Aurelian children learn a thousand years of history, and Tuath children three thousand and a song. My pupils learn both, and are examined in neither, because their grandmothers would never agree on the answers.
+
+A tutor of ford-children in Glasshaven
+{: .attr }
+</div>
+
+The March's own history is in [History as the Valdrenese tell it](#history-as-the-valdrenese-tell-it). This is the rest of the world's, as the scholars of Aurelion, Callowmere and Sylvaine teach it, cut down from the Charted World *Player's Guide*. Entries that touch Valdren begin **Valdren**. The older an entry, the more of it rests on legend.
+
+**Before history.** Every northern people tells of the **Pale Lords** of **Ys-Morath**, a cold, beautiful race older than humankind, who rode dragons and kept the northern humans' ancestors as slaves, until **fire fell from the sky**, their cities burned, the north froze and the gods fought the War of the Gods. Scholars place it some three thousand years before the Crowning.
+
+### The early peoples (to 1000&nbsp;BC)
+
+| Date | Event |
+| --- | --- |
+| c.&nbsp;2800&nbsp;BC | The elves lose their southern homeland in the War of the Gods, and Thalorien leads those who reject dangerous magic north. |
+| c.&nbsp;2500&nbsp;BC | As the ice retreats, gnomes and dwarves settle the northern hills and mountains. |
+| c.&nbsp;2100&nbsp;BC | **Valdren:** Thalorien's people reach the Eldwood. The Ventrel and Vasquel clans break away and settle in what is now southern Valdren. |
+| c.&nbsp;2000&nbsp;BC | The Torghul reach the steppes, the first humans settle the Fjordlands, and the humanoid tribes spread across the wild lands. |
+| 1800&nbsp;BC | Thalorien plants the first Tree of Life and passes from the world. The dwarves say Moradin remade them in the same age. |
+| c.&nbsp;1750–1700&nbsp;BC | Eruptions and earthquakes split off the islands of Corallis and Saltmere. |
+| 1725–1681&nbsp;BC | King Gorvak's Great Horde ravages the north until Ulzhai-Khan betrays it at Tsagaan (1709). Bayan becomes first Khan of the Torghul. |
+| 1700&nbsp;BC | **A great cataclysm** tears the Shattered Reach into canyons and scorches the Glass Steppe. No one knows what caused it. |
+| c.&nbsp;1500&nbsp;BC | **Valdren:** the Tuath, a bronze-working people, live in what is now Valdren and spread into Callowmere. |
+| c.&nbsp;1400&nbsp;BC | **Valdren:** the Tuath fall under the rule of the jackal-headed Sabuti. Tavoruk unites the southern peoples. |
+| c.&nbsp;1300&nbsp;BC | The halflings reach Fennerly. |
+| 1000&nbsp;BC | **Valdren: the Song of the Hound.** Gnolls invade, the Sabuti abandon the Tuath, and the Hound, Scáthach and the huntsman hold the Ford of the Bolga. Only a fifth of the Tuath survive. In the same age orcs conquer the halflings, and Corathen becomes the first Emperor of Caelanthe. |
+
+### The age of risings (1000&nbsp;BC–0&nbsp;AC)
+
+| Date | Event |
+| --- | --- |
+| 965–572&nbsp;BC | The halflings rise three times against the orcs, win back their land and divide it into the Five Hollows (572). |
+| c.&nbsp;800&nbsp;BC | Tavoruk raises the Tavoruk Plateau. The followers of Sorrindel settle Sylvaine, and Callowmere's human clans build their first towns. |
+| c.&nbsp;500&nbsp;BC | **Valdren:** the Tuath, deep in a dark age, drift apart into clans, held together only by the Song. The Aurelians and two kindred tribes cross the sea from the south with the gods of Olympus. |
+| 492&nbsp;BC | The **Battle of Stonegate Pass** destroys a Great Horde and secures Deepcairn. |
+| 192–190&nbsp;BC | Caelanthe conquers the Aurelian tribes, and its wizards rule them for nearly two centuries. |
+| c.&nbsp;100&nbsp;BC | **Valdren:** in the Sealed Glen, descendants of the Tuath rise against the Sabuti, beginning a war that still goes on. |
+| 2&nbsp;BC | Cassian Marcellan and the general Andrion lead Aurelion in revolt against Caelanthe. |
+| **0&nbsp;AC** | **The Crowning.** Andrion is crowned first Emperor of Aurelion. **Valdren:** the Tuath begin to recover, and the Larrani elves and Brasshollow gnomes settle among them. |
+
+### Empires and nations (0–900&nbsp;AC)
+
+| Date | Event |
+| --- | --- |
+| 20&nbsp;AC | Livia the Justiciar makes every free subject of Aurelion a citizen and founds the Senate. |
+| 21–88&nbsp;AC | Callowmere has its first kings. |
+| 130&nbsp;AC | The shadow elves ask Sylvaine for a home, and are turned away. |
+| 150–250&nbsp;AC | Aurelian and Caelanthine colonies spread along Qasirah's coasts. |
+| 313&nbsp;AC | The Hollenfelders rebel against Aurelion and are crushed. |
+| 395&nbsp;AC | The Morathine, a people of wizards, settle Veyrecourt. |
+| 400&nbsp;AC | **Valdren:** Dún Mara grows into a trading port, and Aurelian clerics first write down *The Song of the Hound*. Traders bring lycanthropy and vampirism to the Tuath's woods. |
+| 500–527&nbsp;AC | Aurelion and Caelanthe begin three centuries of colonial wars in Qasirah. Slobbertusk unites the Shattered Reach and sacks Coldbridge (523). |
+| 550–560&nbsp;AC | Sylvaine drives out a renegade wizard's beast-men, then, with Callowmere, a shadow elf invasion. |
+| 600–602&nbsp;AC | Prisoners and the Wailani drive out Aurelion and found the Kingdom of Corallis. |
+| 614&nbsp;AC | Ragnvald the Just founds the Kingdom of Vesthavn. |
+| 691&nbsp;AC | Galen Vasquel founds the Saltmere Compact. |
+| 788&nbsp;AC | Caelanthe's wizard Irzhaldan crushes the Morathine and makes Veyrecourt a dominion. |
+| 802–803&nbsp;AC | Plague sweeps Veyrecourt; the dwarves are blamed and hunted in the Years of Shame. |
+| 825–831&nbsp;AC | Al-Sahir unites the desert tribes, drives out both empires and founds the **Emirates of Qasirah**. |
+| 829–858&nbsp;AC | Lord Veyre founds the Republic of Veyrecourt, which becomes the **Principalities of Veyrecourt**, ruled by wizard-princes. |
+| 850–890&nbsp;AC | Saltmere's guilds make themselves a government (850) and close its borders (890). |
+
+### The modern age (900–1000&nbsp;AC)
+
+| Date | Event |
+| --- | --- |
+| 900&nbsp;AC | **Valdren:** Aurelion conquers Dún Mara, renames it Glasshaven and claims the Tuath's lands as Tuathia. |
+| 919–926&nbsp;AC | Tolugai Khan's horde attacks the Skaldmark Freeholds. |
+| 927–934&nbsp;AC | The Great Charter makes Callowmere a merchant republic. |
+| 959–962&nbsp;AC | **War between Aurelion and Caelanthe.** The gladiator Galerius the Brave drives out the Caelanthines and takes Aurelion's throne. |
+| 970&nbsp;AC | **Valdren:** Aurek Valdren trades his family lands to the Emperor for Tuathia, which becomes the **March of Valdren**, and puts down Clann Mara's revolt. Rashid the Lampbearer preaches the Path of the Lamp in Qasirah. |
+| 975&nbsp;AC | King Durgash unites the Shattered Reach and creates the Legion. |
+| 989&nbsp;AC | **Valdren:** Baron von Raske of the Iron Crow Barony invades the Five Hollows and is beaten three times. |
+| 991&nbsp;AC | Saltmere reopens its borders. |
+| 992&nbsp;AC | Caelanthe's Empress Seraphine makes her son king of a new fortress city at Caela, in Frostholm. |
+| 996&nbsp;AC | Orghai becomes **Khan of Khans** of the Torghul. |
+| **1000&nbsp;AC** | **The present.** Aurelion celebrates its thousandth year under Galerius I. Caelanthe watches; there has been no great war between them for forty years, and many believe one is due. **Valdren:** the March is thirty years old. |
