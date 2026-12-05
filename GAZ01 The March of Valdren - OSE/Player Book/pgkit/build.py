@@ -43,9 +43,6 @@ body = re.sub(r'<a href="#([^"]+)">', r'<a class="xref" href="#\1">', body)
 body = re.sub(r'<p>(<strong>[^<]{1,60}</strong>[^<]{0,80})</p>\s*<table>', r'<table><caption>\1</caption>', body)
 # the map link goes to the map page itself
 body = body.replace('<h3 id="the-map">', '<h3 id="the-map-note">')
-# short tables (not the history) are kept whole
-
-
 # wide tables: 4+ columns, or long-text tables, span both columns
 WIDE_AFTER = ('The secrets register',)
 def widen(m):
@@ -62,6 +59,7 @@ def keep(m):
     t = m.group(0)
     first = re.search(r'<th(?:\s[^>]*)?>(.*?)</th>', t, flags=re.S)
     if not first or not re.fullmatch(r'd\d+|Homeland|Class or race', first.group(1).strip()): return t
+    if t.count('<tr') > 13: return t                  # long dice tables may break across columns
     t = re.sub(r'<table class="([^"]*)">', lambda k: f'<table class="{(k.group(1) + " keep").strip()}">', t, 1)
     cap = re.search(r'<caption>(.*?)</caption>', t, flags=re.S)
     if cap:

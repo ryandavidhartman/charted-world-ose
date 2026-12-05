@@ -511,7 +511,7 @@ The money goes on the army, the roads, the Duke's household, Glasshaven's walls 
 
 **Tithes.** No law makes anyone pay a church. The Temple, the Mysteries and the Old Faith each ask their faithful for a tenth. Few can spare it on top of the Duke's quarter, but clerics who adventure are expected to give the full tenth, and most give more.
 
-**Other collectors.** In Glasshaven, a thief who works the Low Court's streets pays the **King Below** a share of his takings, and it is common knowledge that the Shroud asks the same of its own. Neither is a tax, exactly. Both are collected more reliably than the Duke's.
+**Other collectors.** In Glasshaven, a thief who works the Low Court's streets pays the **King Below** a share of his takings, and it is common knowledge that the **Shroud**, the masked society that the Dún fears and will not discuss, asks the same of its own. Neither is a tax, exactly. Both are collected more reliably than the Duke's.
 
 ## The calendar, festivals and customs
 
@@ -678,7 +678,79 @@ The patterns are in the Charted World *Player's Guide*; here are more names to c
 
 ## Common knowledge and rumors
 
-*To be written; with a glossary.*
+<div class="epigraph" markdown="1">
+I don't spread rumors. I hear them, and then I tell people what I heard, which is a different thing entirely, and cheaper.
+
+A fishwife of the Long Quay
+{: .attr }
+</div>
+
+Everyone in Valdren knows a great many things, and a fair number of them are true. This chapter gathers the March's gossip: the advice every Valdrenese child is given, the rumors going round the taverns this year, and the words a stranger will need in order to follow any of it.
+
+> **For your character.** Which of these rumors does your character believe, and who told it to them? Which one would they stake their life on being a lie?
+
+### Advice from home
+
+What every Valdrenese grandmother tells every grandchild going out unsung:
+
+- Tie your sword before you reach the Glasshaven gate, and keep your spells to yourself in Kestrel.
+- Never accept the first price, the first drink or the first offer of a guide. Accept the second drink.
+- If a lord's man asks your name, give it. If a Tuath asks your clan, give that too, and see if you're related.
+- Stay out of the Gloamwood after dark, out of the Rotmire at any hour, and out of the Iron Crow Barony entirely.
+- Answer a tax man politely; he remembers. Answer a druid truthfully; she knows.
+- If a stranger in a lonely house offers you shelter and won't eat with you, don't stay the night.
+- If you hear a horn in the forest and see no hunter, go indoors.
+- Never laugh at a gnome's invention while it's switched on.
+
+### What they're saying this year
+
+Roll 1d20 for what your character has heard lately, or let your DM roll for what the tavern is talking about. Some of these are true. Some were true once. Some are lies that someone is paying to have spread. Your DM knows which.
+
+| d20 | Rumor |
+| --- | --- |
+| 1 | The Duke is the Hound come again; the Cult of the Hound has seen the light over his head. |
+| 2 | The Duke lets the Iron Crow keep his barony because the baron knows something about the Duke that the Duke would rather nobody did. |
+| 3 | The Emperor means to take the March back once the Millennium's over. The Duke's new warships aren't for pirates. |
+| 4 | Nobody in Dubhros has seen Lord Ciarán by daylight in twenty years. The villagers say he has a skin complaint. |
+| 5 | The Hound's lost city, Dún Laoch, lies under one of the March's towns. Every town says it's theirs; Kestrel says so loudest. |
+| 6 | Irina, the Duke's daughter, has turned down every suitor the Duchess has found her, and the two haven't spoken since Mistmoon. |
+| 7 | Young Teodor, the Duke's youngest, is only fourteen and keeps asking to go out unsung. |
+| 8 | The King Below is a woman. Or a child. Or three people taking turns. Nobody who's met the King Below will say. |
+| 9 | The Shroud, the masked society the Dún won't talk about, takes its orders from Clann Ruairc. Say so in a Ruairc tavern and see what happens. |
+| 10 | People are going missing on the coast road at night, and a ship with no flag has been seen off Dromore. |
+| 11 | Patriarch Orsinius keeps a list of every grove in the March, and means to burn them in order. |
+| 12 | The old lord of Varkoszy Keep still walks its walls, counting gold that isn't there. |
+| 13 | A prospector came down from the Greyspine with a nugget the size of a fist, and was dead in a ditch the next morning. |
+| 14 | The Master of the Hunt has been heard every night this summer, and that means great evil walks the land. |
+| 15 | Somewhere in the hills is **Lough Aisling**, a lake where you see your heart's desire, and some who see it never leave. |
+| 16 | Telamon, the Duke's wizard, is two hundred years old and was here before the Aurelians. |
+| 17 | The gnomes of Brasshollow have built a man of clockwork who walks, talks and plays a fair game of cards. |
+| 18 | A boy at one of the villages that claim the ford pulled a bronze spearhead out of the river, and it was warm. |
+| 19 | The Sabuti have been seen on the Corrach passes, jackal-headed and tall, watching the roads. |
+| 20 | Mordrecht the Black has left Gallowkeep, and nobody knows where he's gone, which is worse. |
+
+### A Valdrenese glossary
+
+| Word | Meaning |
+| --- | --- |
+| **Bolga** | The Tuath name for the Glasswater, the river of the Song's ford |
+| **Clann** | A Tuath clan: a family, its land, its grudges |
+| **cub, tower, hound** | The March's copper, silver and gold coins |
+| ***Dia dhuit*** | "God with you": the Tuath greeting. The answer is "God and the Hound with you" |
+| **Dún** | A fort, or a fortified town; in Glasshaven, *the* Dún, the old Tuath town |
+| **ford-child** | A child of one Tuath and one Aurelian parent |
+| **gone to the groves** | Said of an Aurelian who has taken up the Old Faith |
+| **hold the ford** | To stand firm when others run; *he held the ford for me*, he covered for me |
+| **mac, ní** | "Son of," "daughter of" |
+| **Master, Mistress** | The courtesy for an important freeman: a townsmaster, a rich merchant, a famous adventurer |
+| **peace-tied** | A sword tied into its sheath, as Glasshaven's law requires |
+| **redbrick** | Good quality; *that's a redbrick boot* |
+| **Song, the** | *The Song of the Hound*, the Tuath epic |
+| **torc** | A neck ring of twisted metal, worn by druids and Tuath nobles |
+| **townsmaster** | The freeman who runs a village for the Duke |
+| **Tuathian** | The Aurelian word for the Tuath and their tongue |
+| **unsung** | A youth sent out to make their way, not yet sung back into the family; by extension, any adventurer |
+| **Valdrenese** | A native of the March, of whatever people; mostly said by ford-children and by Valdrenese abroad |
 
 ## Appendix: A short history of the Charted World
 
