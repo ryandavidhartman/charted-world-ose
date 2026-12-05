@@ -66,6 +66,7 @@ Old Faith, the | Old Faith | The Tuath's own faith and gods, kept by the druids.
 druids | druid; druids | The Old Faith's priests, an order apart. | The Old Faith
 Dagda, the | Dagda | The Good God, father of the Tuath gods. | The Old Faith
 Arawn | Arawn | The Dark One beneath the roots, keeper of the dead. | The Old Faith
+Dunatis | Dunatis | God of the peaks, honored by the shepherds of the northern hills. | The Old Faith
 Brigit | Brigit | Goddess of hearth, forge and healing. | The Old Faith
 Lugh | Lugh | Master of every skill, who taught the Hound war. | The Old Faith
 Morrigan, the | Morrigan | The raven who knows how every battle ends. | The Old Faith
