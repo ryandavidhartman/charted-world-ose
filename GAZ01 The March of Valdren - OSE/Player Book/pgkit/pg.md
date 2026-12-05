@@ -423,7 +423,7 @@ A Tuath advocate of Kestrel
 {: .attr }
 </div>
 
-Valdren is the Duke's. Under the treaty of 970, Aurek Valdren traded his family's lands in the empire for this one and a promise that the Emperor would leave him alone in it, and the Emperor mostly has. The March owes Aurelion friendship, open ports and a polite letter every Founding Day. It owes no tribute, takes no orders and keeps its own army, which the Duke built from nothing and reviews every spring, so that everyone can see it.
+Valdren is the Duke's. Under the treaty of 970, Aurek Valdren traded his family's lands in the empire for this one and a promise that the Emperor would leave him alone in it, and the Emperor mostly has. The March owes Aurelion friendship, open ports and a polite letter every New Year. It owes no tribute, takes no orders and keeps its own army, which the Duke built from nothing and reviews every spring, so that everyone can see it.
 
 > **For your character.** Have you ever stood before a judge? Who pays your taxes, and do they pay all of them? Is there a lord you would do anything for, or one you would cross the March to avoid?
 
@@ -515,7 +515,49 @@ The money goes on the army, the roads, the Duke's household, Glasshaven's walls 
 
 ## The calendar, festivals and customs
 
-*To be written.*
+<div class="epigraph" markdown="1">
+Four times a year the gods come down to the groves, and four times a year, on the very same mornings, the Duke's tax men come up the lane. My grandmother says one of them is a coincidence. She won't say which.
+
+A Tuath girl of Edgeford
+{: .attr }
+</div>
+
+Valdren keeps the Aurelian calendar, with its twelve moons of twenty-eight days, because the Duke's clerks do and the Duke's clerks collect the taxes (see the Charted World *Player's Guide*). The Tuath keep it too, for business, and keep their own year underneath it: a **dark half** from Samhain to Beltane, when the dead are near and the doors are shut early, and a **bright half** from Beltane back to Samhain, when the cattle go up to the hill pastures and courting is allowed.
+
+> **For your character.** Which festival does your family love best, and which do you dread? What did you dress up as on Ford Day? Have you ever been out of doors on Samhain night, and what did you see?
+
+**Weather.** The March is mild. The Greyspine Mountains keep the northern cold off, and the southern sea keeps the summers bearable, though Embermoon in Glasshaven can grow hot enough to make the harbor smell like a fish's opinion of itself. Rain comes in Floodmoon, as the name promises, and does not leave until the end of Thawmoon. Snow lies in the Corrachs and the high north every winter, and in Glasshaven perhaps one year in five, when the children talk of nothing else.
+
+### The festival year
+
+| Date | Festival | Kept by | What happens |
+| --- | --- | --- | --- |
+| 1 Dawnmoon | **New Year** | Everyone | Shops shut, parades, races on the ice if there's ice. This year it is the **Millennium** of Aurelion, and Glasshaven means to be louder than any city in the empire |
+| 1 Floodmoon | **Imbolc**; tax day | The Old Faith | Brigit's feast: the hearth swept and relit, a bed of rushes laid for the goddess by the fire, ewes' milk poured on the fields |
+| 1 Thawmoon | First day of spring | Everyone | The ships put to sea, and the Brasshollow Caravan sets out from the hills |
+| 11–15 Thawmoon | **Caravan Week** | Glasshaven | The Caravan reaches the city and trades for four days. Every child in the March wants a clockwork bird, and some of them get one |
+| 1 Seedmoon | **Beltane**; tax day | The Old Faith | Bonfires on every hill; the cattle are driven between two fires for luck, and young couples jump the embers together. Courting season opens |
+| 1 Embermoon | **Lughnasadh** and **Ford Day**; tax day | The Tuath, and most Aurelians | The first of the harvest, and the day the Song says the Hound fell. Young Tuath dress up as gnolls and storm every ford, bridge and stepping-stone, and are driven back by the rest of the village. The Song is sung all night |
+| 28 Windmoon | **The Duke's Birthday** | Glasshaven | A holiday in the capital, like New Year but with more speeches; the Duke reviews the army, and the Cult of the Hound turns out in force |
+| 1 Mistmoon | **Samhain**; tax day | Everyone, whether they admit it or not | The door between the worlds opens. The Tuath bar their doors, set a place at table for their dead, and leave turnip lanterns in the windows; the Mysteries keep vigil in every churchyard; nobody sensible travels |
+
+**The tax days.** The Duke's tax men collect each quarter's taxes on the first of Floodmoon, Seedmoon, Embermoon and Mistmoon, which are the very days of the four great Tuath festivals. The Aurelians say this is a coincidence of the calendar, and it is. The Tuath do not believe that for a moment, and the joke at every festival is to ask the tax man to stay for supper. Most do. A tax man who stays the night on Samhain is said to be the bravest man in the Duke's service, or the newest.
+
+**Ford Day** is the March's favorite festival, and the Aurelians have taken to it too, though they find the gnoll costumes alarming in a crowd. In Glasshaven it ends with the whole Dún pouring down to the Glasswater with torches, to hold the river against nobody at all. In the villages that claim the real ford, it ends in a fight with the next village that claims it.
+
+The **Temple of the Twelve** keeps a festival for each of its gods, and the **Mysteries** keep feasts of their own that outsiders aren't told about; to most Valdrenese these are a sound of singing from behind a temple wall, and a good day to sell sausages outside it.
+
+### Customs
+
+**Dress.** Aurelians dress simply and well, in two or three colors that go together, and wear little jewelry; the men crop their hair and grow their beards full. The Tuath dress like a fight in a dye-works: a yellow tunic, a red sash, a blue cloak and a green scarf, all on one farmer, with every ring, earring, armlet and brooch the family owns. Tuath men wear their hair long and tied back, and their beards short or not at all. In winter everyone wears the same thing, which is a long hooded cloak and a resentful expression. At court, a lord or landed lady may wear a plain coronet; a baron's is set with stones.
+
+**Food and drink.** The Tuath eat oatcakes, black pudding, mutton, river fish, butter and more butter, and drink ale and mead; before the first drink of the night, they spill a little on the floor for the house. The Aurelians brought wine, olives (expensive), garlic sauces (unwelcome) and the custom of reclining at dinner, which nobody but the nobility has kept up. Glasshaven's taverns serve both, and the cooks are mostly halflings, which settles any argument about whose food is better.
+
+**Greetings.** Aurelians clasp forearms. The Tuath press palms, and say *Dia dhuit*, "God with you," to which the answer is "God and the Hound with you." An Aurelian who answers correctly makes a friend for life, or at least for the evening.
+
+**Weddings.** A Tuath couple are **handfasted** at a grove or a standing stone, their wrists bound with a cord, for a year and a day; at the end of it they may part as friends or swear for life, and nearly all swear. An Aurelian wedding is a contract, signed before witnesses, with a dowry, a feast and a great deal of advice from both mothers. A wedding between the two peoples does both, and the families usually agree that the handfasting was the better party.
+
+**Funerals.** The Tuath hold a **wake**: the body lies in the house for three nights, the doors stand open, the whole village calls, and there is singing, drinking, games and at least one fight, so that the dead go off cheered. Then they bury them beside the family's field, with a little food for the road. The Aurelians burn or bury their dead quietly, with a coin for the ferryman, and members of the Mysteries go with rites of their own. When a ford-child dies, both families come. The priests of the two faiths have been known to argue over the body. The family generally lets them, and goes on with the wake.
 
 ## Making a Valdrenese character
 

@@ -1303,7 +1303,15 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    law of blood-prices, coins and taxes; three pages, the third half
    full, before its opener; art prompt 8 written, not yet rendered).
    Coin names approved 2026-12-04: the gold hound, silver tower, copper cub;
-   ch. 8 may run to four pages once its opener is in (decided 2026-12-04). Next: ch. 9. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
+   ch. 8 may run to four pages once its opener is in (decided 2026-12-04).
+   Ch. 9 *The calendar, festivals and customs* drafted 2026-12-04 (the dark
+   and bright halves, the weather, a festival table: New Year and the
+   Millennium, the four Tuath festivals, which are also the Duke's tax days,
+   Caravan Week, Ford Day on Lughnasadh, the Duke's Birthday; dress, food,
+   greetings, weddings, funerals; two full pages before its opener; art
+   prompt 9 written, not yet rendered). Ford Day, Caravan Week and the
+   tax-day joke kept, and ch. 9 may take three pages with its opener
+   (decided 2026-12-04). Next: ch. 10. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
 5. **DM's Book**: narrator profile and a prototype spread first, then the
