@@ -1392,7 +1392,8 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    happening; new appendix *Glasshaven street by street*); the law chapter
    (arrest, trial, sentence, open court from the character's side; new appendix
    *Ranks, crimes and taxes*); the gods list (customs and sayings per god,
-   from the Gods book; Dunatis added). Next: the rest of ch. 7, then the other catalogues (gods list, towns, land), then the
+   from the Gods book; Dunatis added); the rest of ch. 7 (Kestrel, the baronies,
+   the towns, the keeps sharpened to their hooks). Next: the land chapter's lists, then the
    chronicle parts of the history. The story across the gazetteers waits
    until after the rework. Next: step 5, the DM's Book. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
