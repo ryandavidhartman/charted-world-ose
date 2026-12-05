@@ -343,7 +343,9 @@ Before Duke Aurek there were tracks. Now there are four roads, paved near the to
 | The East Road | Glasshaven, along the Gloamwood, Rathmore, the empire | Rathmore 6 days |
 | The Sweetwater Road | Kestrel, Larrandel, Edgeford, Tairsey | Tairsey 6 days |
 
-Days are on foot, in good weather, with nobody chasing you. A rider is about twice as fast. The roads are patrolled by day, and the keeps along them will take in travelers at need. After dark, the roads belong to whatever is out there.
+**Kestrel**, where the North and Sweetwater Roads meet, is the March's crossroads: Glasshaven is 3 days down the North Road, Tairsey 3 days up the Sweetwater, and Brannock 7, by way of the capital, since no road runs west from Kestrel.
+
+Days are on foot, in good weather, with no one chasing you. A rider is about twice as fast. The roads are patrolled by day, and the keeps along them will take in travelers at need. After dark, the roads belong to whatever is out there.
 
 ### The ruins
 
@@ -927,7 +929,7 @@ Every quarter and landmark of the capital, for finding your way. The plan of the
 | **The Long Quay** | Outside the walls, along the river | Piers, warehouses, shipyards and fish markets; passage abroad |
 | **The House of Keys** | Southeast of the harbor | The great church of the Mysteries of Hades, in its own walled quarter, with the Grey Lantern's **Lantern Hall** beside it |
 
-## Appendix: A short history of the Charted World
+## Appendix: A short history of the world
 
 <div class="epigraph" markdown="1">
 Aurelian children learn a thousand years of history, and Tuath children two thousand and a song. My pupils learn both, and are examined in neither, because their grandmothers would never agree on the answers.

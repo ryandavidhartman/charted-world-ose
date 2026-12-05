@@ -1426,7 +1426,10 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    is hyena-headed in canon too (timeline, Gods book, GAZ00 DM's Book). Done: players'
    questions (*Your class in the March*, *Where the work is found*). Done: the flat
    sections (rivers, ministers, Pelleran's lost ship, Lady Mairéad's family
-   business, dress and table). Next: Kestrel travel days, then the layout.
+   business, dress and table). Done: Kestrel travel days and the layout (price tables kept
+   whole, the history title shortened). Round 2 is finished; next, step 4 of
+   the new order: fresh-eyes reviews of the GAZ00 Player's Guide, then the DM's
+   Book, then the Gods book.
    Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.

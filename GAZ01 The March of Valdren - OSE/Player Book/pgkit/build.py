@@ -60,7 +60,7 @@ body = re.sub(r'<table>.*?</table>', widen, body, flags=re.S)
 def keep(m):
     t = m.group(0)
     first = re.search(r'<th(?:\s[^>]*)?>(.*?)</th>', t, flags=re.S)
-    if not first or not re.fullmatch(r'd\d+|Homeland|Class or race', first.group(1).strip()): return t
+    if not first or not re.fullmatch(r'd\d+|Homeland|Class or race|Item', first.group(1).strip()): return t
     if t.count('<tr') > 13: return t                  # long dice tables may break across columns
     t = re.sub(r'<table class="([^"]*)">', lambda k: f'<table class="{(k.group(1) + " keep").strip()}">', t, 1)
     cap = re.search(r'<caption>(.*?)</caption>', t, flags=re.S)
