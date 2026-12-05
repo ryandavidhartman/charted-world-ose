@@ -146,7 +146,7 @@ Each entry tells you how your people see themselves, which classes are common am
 - **Why adventure?** To find lost temples of your gods. To win back your family's honor from the Caelanthines. To learn what lies beyond the Isle of Daybreak.
 - **From home:** a small amulet of your god, and a scroll of your family's names.
 
-**Sylvaine: the elves.** You are an elf of the forest kingdom of the Tree of Life, of one of its great clans, such as the Aerlinn, the Thornvale or the Feyrith. Sylvaine's woods are guarded, its roads watched, and few outsiders ever see its heart. Your people live a long time and remember everything. You may be young for an elf, which means older than most humans you meet.
+**Sylvaine: the elves.** You are an elf of the forest kingdom of the Tree of Life, of one of its great clans, such as the Aerlinn, the Thornvale or the Feyrith. Sylvaine's woods are guarded, its roads watched, and few strangers see its heart. Your people live a long time and remember everything. You may be young for an elf, which means older than most humans you meet.
 
 - **Common class:** elf. Under the Advanced rules, elves may also be other classes.
 - **Others assume** that you are aloof, ageless and secretly laughing at them.
@@ -364,7 +364,7 @@ The Lords of Law are the empire's faith, and its quarrel is with fire: Kakatal's
 
 ### Veyrecourt
 
-Clerics, druids and shamans are outlawed and executed if found. A Veyrean who serves a god anyway keeps no holy symbol where it can be found, prays behind shutters, and trusts no one who has not prayed beside them; the princes' agents pay well for names, and some of those agents pray too. The **Halls of the Founders** honor the wizards who founded the realm, said to sleep beneath Veyre, and grant no spells. Secret faiths of every kind survive behind closed shutters, and the city whispers that some wizard-princes bargain with dark powers such as **Arioch** and **Xiombarg**, the Lords of Chaos, or with the elemental lords, for power.
+Clerics, druids and shamans are outlawed and executed if found. A Veyrean who serves a god anyway keeps no holy symbol where it can be found, prays behind shutters, and trusts no one who has not prayed beside them; the princes' agents pay well for names, and some of those agents pray too. The **Halls of the Founders** honor the wizards who founded the realm, said to sleep beneath Veyre, and grant no spells. Secret faiths of every kind survive behind closed shutters, and Veyre, the capital, whispers that some wizard-princes bargain with dark powers such as **Arioch** and **Xiombarg**, the Lords of Chaos, or with the elemental lords, for power.
 
 **Favored weapons** (for their few clerics beyond Veyrecourt)**.** Arioch sword; Xiombarg battle axe.
 
@@ -427,7 +427,7 @@ The Wailani honor the akua through priests called kahuna: **Pele** (N) of the vo
 
 ### Saltmere: the guild faiths
 
-**Saltmere**'s official faith is the Aurelian gods, **Poseidon** and **Hermes** above all. Its water elves, wood elves and dwarves keep their own beliefs (**Merellis**, **Sylwenna** and **the Anvil Creed**), and on the poorer islands **Maldredism** (L) is spreading, to the guilds' alarm: it honors Maldred, the founder of the first colony, who its followers say will return.
+**Saltmere**'s official faith is the Aurelian gods, **Poseidon** and **Hermes** above all. Its water elves keep the **Merellis**, which honors Nerissa Wavecrest, who taught them the sea, as Deep Sashelas's servant; its wood elves keep the **Sylwenna**, under Rillifane; and its dwarves keep **the Anvil Creed**. The Compact's oldest families, the Ventrels and the Vasquels, are elves of the two clans that first reached the isles, and Oren Ventrel, its ruling guild master, is one of them. On the poorer islands **Maldredism** (L) is spreading, to the guilds' alarm: it honors Maldred, the founder of the first colony, who its followers say will return.
 
 **For clerics of Maldredism.** *Asks:* work, charity and patience until Maldred returns. *Forbids:* idleness; cruelty to the poor. *Holy symbol:* a ship's wheel. *Enemies:* greed.
 
@@ -435,7 +435,7 @@ The Wailani honor the akua through priests called kahuna: **Pele** (N) of the vo
 
 ### The Tavoruk clans: the gods of the clans
 
-**Raven** (N), the creator and trickster; **Snake-Man** (N), healing and renewal; **Coyote** (N), trickery; **Hastseltsi** (N), speed and horses; **Heng** (L), thunder and rain; **Hotoru** (N), the winds and crops; **Shakak** (C), winter and hunger; **Hastsezini** (C), fire; **Tobadzistsini** (C), war. The clans honor **Tavoruk** (L), who led them to the plateau and who they believe became a god, and **Quetzalcoatl, the Law-Giver** (L), behind him. Their heroes include **Yanauluha**, the First Priest, **Stoneribs** of the Cave Bear Clan and **Qagwaaz** of the Stallion Clan.
+**Raven** (N), the creator and trickster; **Snake-Man** (N), healing and renewal; **Coyote** (N), trickery; **Hastseltsi** (N), speed and horses; **Heng** (L), thunder and rain; **Hotoru** (N), the winds and crops; **Shakak** (C), winter and hunger; **Hastsezini** (C), fire; **Tobadzistsini** (C), war. The clans honor **Tavoruk** (L), who led them to the plateau and who, they say, now sits among the gods, and **Quetzalcoatl, the Law-Giver** (L), behind him. Their heroes include **Yanauluha**, the First Priest, **Stoneribs** of the Cave Bear Clan and **Qagwaaz** of the Stallion Clan.
 
 **Favored weapons.** Raven club; Snake-Man staff; Coyote dagger; Hastseltsi hand axe; Heng bow; Hotoru spear; Hastsezini hand axe; Tobadzistsini spear; Tavoruk spear; Quetzalcoatl club.
 
@@ -453,11 +453,11 @@ Amaret's priests have a quarrel no one expected: last year their own pharaoh reo
 
 ### The demihumans and humanoids
 
-- Elves: **Corellon Larethian** (N), creator of the elves; **Rillifane Rallathil** (N), the forest and the Tree of Life; **Deep Sashelas** (N), the sea. Beside them the elves honor **Thalorien**, who led them north and planted the first Tree of Life with Rillifane's blessing; they believe he became a god, but he takes no clerics. The shadow elves honor **Aelvorn, the Light Below** (N), their own god.
+- Elves: **Corellon Larethian** (N), creator of the elves; **Rillifane Rallathil** (N), the forest and the Tree of Life; **Deep Sashelas** (N), the sea. Beside them the elves honor **Thalorien**, who led them north and planted the first Tree of Life with Rillifane's blessing; they hold that he rose to join the gods, though he takes no clerics. The shadow elves honor **Aelvorn, the Light Below** (N), their own god.
 - Dwarves: **Moradin, the Soul Forger** (L), maker of the dwarves; **Clanggedin** (L), battle; **Dumathoin** (N), the secrets beneath the mountains; **Abbathor** (C), greed.
 - Halflings: **Yondalla** (L), the Provider and Protector.
 - Gnomes: **Garl Glittergold** (L), humor and gemcutting.
-- Humanoids: **Gruumsh** (C), the one-eyed god of the orcs; **Maglubiyet** (C) of the goblins; **Kurtulmak** (C) of the kobolds; **Grokhar** (C), the Painted Orcs' king, who they believe became a god.
+- Humanoids: **Gruumsh** (C), the one-eyed god of the orcs; **Maglubiyet** (C) of the goblins; **Kurtulmak** (C) of the kobolds; **Grokhar** (C), the Painted Orcs' king, whom his orcs prayed into a god.
 
 **Favored weapons.** Corellon Larethian sword; Rillifane Rallathil bow; Deep Sashelas spear; Aelvorn staff; Moradin war hammer; Clanggedin battle axe; Dumathoin war hammer; Abbathor dagger; Yondalla short sword; Garl Glittergold battle axe; Gruumsh spear; Maglubiyet battle axe; Kurtulmak spear.
 
@@ -616,7 +616,7 @@ Every northern people tells some version of the same tale. Long ago, before the 
 | c. 2500 BC | As the ice retreats, gnomes and dwarves settle the hills and mountains of the north. |
 | c. 2100 BC | Thalorien's people reach the Eldwood. The Ventrel and Vasquel clans break away and settle in what is now southern Valdren. |
 | c. 2000 BC | The Torghul arrive on the steppes. The first humans settle the coasts and islands of the Fjordlands. The humanoid tribes, orcs, goblins, ogres, giants and trolls, spread across the wild lands. |
-| 1800 BC | Thalorien plants the first Tree of Life and passes from the world; the elves believe he became a god. The dwarves say that in the same age Moradin remade their people at his forge, to resist sorcery and corruption. |
+| 1800 BC | Thalorien plants the first Tree of Life and is seen no more; the elves say he went to the gods. The dwarves say that in the same age Moradin remade their people at his forge, to resist sorcery and corruption. |
 | c. 1750–1700 BC | Eruptions and earthquakes split land away from the southern coast, forming the islands of Corallis and Saltmere. The Wailani and the Ventrel elves are left on the new islands, and the Vasquel later sail to join them. |
 | 1725–1709 BC | King Gorvak raises the Great Horde of the humanoids and ravages Frostholm and the steppes, where the warlord Ulzhai-Khan joins him. Ulzhai-Khan betrays Gorvak at the Battle of Tsagaan (1709), and the horde splinters into the land that becomes the Shattered Reach. |
 | 1701–1681 BC | Faith in the Eternal Sky revives, and the Torghul turn on Ulzhai-Khan. He builds a fortress in the Shattered Reach and raids the borders of Veyrecourt and Torghul until 1688, when he disappears and is believed dead. Bayan becomes the first Khan of all the Torghul; his poisoning (1681) begins the first War of Succession. |
@@ -639,7 +639,7 @@ Every northern people tells some version of the same tale. Long ago, before the 
 | --- | --- |
 | 965–912 BC | The halflings rise against the orcs (965) and found Brackenford. The orcs return (938), dwarves under Hargal Stonemantle take the land (929), and in the Second Rising (912) the halflings free themselves again. |
 | 811–784 BC | The halfling lords fall to feuding, and the orcs enslave the halflings under the orc-king Ghurzak. |
-| c. 800 BC | Tavoruk returns, breaks the Painted Orcs and raises the Tavoruk Plateau by the power of Quetzalcoatl, the Law-Giver. He then passes from the world, and his people believe he became a god. The Shaela elves settle in Caelanthe. The followers of Sorrindel settle Sylvaine, and Callowmere's human clans build their first towns. |
+| c. 800 BC | Tavoruk returns, breaks the Painted Orcs and raises the Tavoruk Plateau by the power of Quetzalcoatl, the Law-Giver. Then he is gone, and the clans say the Law-Giver took him up. The Shaela elves settle in Caelanthe. The followers of Sorrindel settle Sylvaine, and Callowmere's human clans build their first towns. |
 | c. 795 BC | Kesh Jaguarclaw turns the Jaguar Clan to the worship of Tezcatlipoca. Stoneribs of the Cave Bear Clan dies fighting him, and the clans say he still wanders the plateau, testing their champions. |
 | 747–572 BC | The halflings win their Third Rising (744) and, in the Time of Heroes, take back their land. Gundo the Clanless becomes the first Sheriff (609), and at his death the land is divided into five Hollows under a Council of Sheriffs (572). |
 | 700 BC | Sorrindel is acclaimed king of Sylvaine. |
@@ -793,7 +793,7 @@ Roll on these tables, or choose. They are meant to suggest a story, not to tie y
 
 ### Your family's story
 
-Every family in the Charted World remembers something: a battle, a flight, a betrayal, a fortune made or lost. Roll 1d4 on your homeland's row, or choose, then roll 1d6 on *What your ancestor did*. You can read the event in [The history of the Charted World](#the-history-of-the-charted-world).
+Every family in the Charted World remembers something: a battle, a flight, a betrayal, a fortune made or lost. Roll 1d4 on your homeland's row, or choose, then roll 1d6 on *What your ancestor did*. Dated events are in [The history of the Charted World](#the-history-of-the-charted-world); the few without a date are family stories, yours to tell.
 
 | Homeland | 1 | 2 | 3 | 4 |
 | --- | --- | --- | --- | --- |

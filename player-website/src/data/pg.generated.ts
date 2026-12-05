@@ -161,7 +161,7 @@ export const PG = {
   {
    "name": "Sylvaine: the elves",
    "id": "sylvaine",
-   "intro": "You are an elf of the forest kingdom of the Tree of Life, of one of its great clans, such as the Aerlinn, the Thornvale or the Feyrith. Sylvaine's woods are guarded, its roads watched, and few outsiders ever see its heart. Your people live a long time and remember everything. You may be young for an elf, which means older than most humans you meet.",
+   "intro": "You are an elf of the forest kingdom of the Tree of Life, of one of its great clans, such as the Aerlinn, the Thornvale or the Feyrith. Sylvaine's woods are guarded, its roads watched, and few strangers see its heart. Your people live a long time and remember everything. You may be young for an elf, which means older than most humans you meet.",
    "commonClasses": "elf. Under the Advanced rules, elves may also be other classes.",
    "othersAssume": "that you are aloof, ageless and secretly laughing at them.",
    "whyAdventure": "To see the world beyond the trees before it changes. To track humanoid raiders back to their lairs. Your clan elders sent you on a quest you do not fully understand.",
@@ -563,7 +563,7 @@ export const PG = {
    },
    "forClerics": [],
    "text": [
-    "Clerics, druids and shamans are outlawed and executed if found. A Veyrean who serves a god anyway keeps no holy symbol where it can be found, prays behind shutters, and trusts no one who has not prayed beside them; the princes' agents pay well for names, and some of those agents pray too. The **Halls of the Founders** honor the wizards who founded the realm, said to sleep beneath Veyre, and grant no spells. Secret faiths of every kind survive behind closed shutters, and the city whispers that some wizard-princes bargain with dark powers such as **Arioch** and **Xiombarg**, the Lords of Chaos, or with the elemental lords, for power."
+    "Clerics, druids and shamans are outlawed and executed if found. A Veyrean who serves a god anyway keeps no holy symbol where it can be found, prays behind shutters, and trusts no one who has not prayed beside them; the princes' agents pay well for names, and some of those agents pray too. The **Halls of the Founders** honor the wizards who founded the realm, said to sleep beneath Veyre, and grant no spells. Secret faiths of every kind survive behind closed shutters, and Veyre, the capital, whispers that some wizard-princes bargain with dark powers such as **Arioch** and **Xiombarg**, the Lords of Chaos, or with the elemental lords, for power."
    ]
   },
   {
@@ -903,7 +903,7 @@ export const PG = {
     "**For clerics of Maldredism.** *Asks:* work, charity and patience until Maldred returns. *Forbids:* idleness; cruelty to the poor. *Holy symbol:* a ship's wheel. *Enemies:* greed."
    ],
    "text": [
-    "**Saltmere**'s official faith is the Aurelian gods, **Poseidon** and **Hermes** above all. Its water elves, wood elves and dwarves keep their own beliefs (**Merellis**, **Sylwenna** and **the Anvil Creed**), and on the poorer islands **Maldredism** (L) is spreading, to the guilds' alarm: it honors Maldred, the founder of the first colony, who its followers say will return."
+    "**Saltmere**'s official faith is the Aurelian gods, **Poseidon** and **Hermes** above all. Its water elves keep the **Merellis**, which honors Nerissa Wavecrest, who taught them the sea, as Deep Sashelas's servant; its wood elves keep the **Sylwenna**, under Rillifane; and its dwarves keep **the Anvil Creed**. The Compact's oldest families, the Ventrels and the Vasquels, are elves of the two clans that first reached the isles, and Oren Ventrel, its ruling guild master, is one of them. On the poorer islands **Maldredism** (L) is spreading, to the guilds' alarm: it honors Maldred, the founder of the first colony, who its followers say will return."
    ]
   },
   {
@@ -971,7 +971,7 @@ export const PG = {
     "**For shamans.** *Asks:* keep Tavoruk's laws; honor the animals and your clan. *Forbids:* wasteful killing; betraying the clan. *Holy symbol:* a drum painted with your clan's animal. *Enemies:* Shakak, Hastsezini and Tobadzistsini; the Jaguar Clan's dark worship."
    ],
    "text": [
-    "**Raven** (N), the creator and trickster; **Snake-Man** (N), healing and renewal; **Coyote** (N), trickery; **Hastseltsi** (N), speed and horses; **Heng** (L), thunder and rain; **Hotoru** (N), the winds and crops; **Shakak** (C), winter and hunger; **Hastsezini** (C), fire; **Tobadzistsini** (C), war. The clans honor **Tavoruk** (L), who led them to the plateau and who they believe became a god, and **Quetzalcoatl, the Law-Giver** (L), behind him. Their heroes include **Yanauluha**, the First Priest, **Stoneribs** of the Cave Bear Clan and **Qagwaaz** of the Stallion Clan."
+    "**Raven** (N), the creator and trickster; **Snake-Man** (N), healing and renewal; **Coyote** (N), trickery; **Hastseltsi** (N), speed and horses; **Heng** (L), thunder and rain; **Hotoru** (N), the winds and crops; **Shakak** (C), winter and hunger; **Hastsezini** (C), fire; **Tobadzistsini** (C), war. The clans honor **Tavoruk** (L), who led them to the plateau and who, they say, now sits among the gods, and **Quetzalcoatl, the Law-Giver** (L), behind him. Their heroes include **Yanauluha**, the First Priest, **Stoneribs** of the Cave Bear Clan and **Qagwaaz** of the Stallion Clan."
    ]
   },
   {
@@ -1136,11 +1136,11 @@ export const PG = {
     "**For clerics of Yondalla.** *Asks:* protect the Hollowfolk and their homes; share the harvest. *Forbids:* leaving a hungry guest unfed. *Holy symbol:* a cornucopia, or a shield. *Enemies:* those who would conquer the Hollows again. *Rules:* Under the Advanced rules, halfling clerics rise no higher than 5th level."
    ],
    "text": [
-    "- Elves: **Corellon Larethian** (N), creator of the elves; **Rillifane Rallathil** (N), the forest and the Tree of Life; **Deep Sashelas** (N), the sea. Beside them the elves honor **Thalorien**, who led them north and planted the first Tree of Life with Rillifane's blessing; they believe he became a god, but he takes no clerics. The shadow elves honor **Aelvorn, the Light Below** (N), their own god.",
+    "- Elves: **Corellon Larethian** (N), creator of the elves; **Rillifane Rallathil** (N), the forest and the Tree of Life; **Deep Sashelas** (N), the sea. Beside them the elves honor **Thalorien**, who led them north and planted the first Tree of Life with Rillifane's blessing; they hold that he rose to join the gods, though he takes no clerics. The shadow elves honor **Aelvorn, the Light Below** (N), their own god.",
     "- Dwarves: **Moradin, the Soul Forger** (L), maker of the dwarves; **Clanggedin** (L), battle; **Dumathoin** (N), the secrets beneath the mountains; **Abbathor** (C), greed.",
     "- Halflings: **Yondalla** (L), the Provider and Protector.",
     "- Gnomes: **Garl Glittergold** (L), humor and gemcutting.",
-    "- Humanoids: **Gruumsh** (C), the one-eyed god of the orcs; **Maglubiyet** (C) of the goblins; **Kurtulmak** (C) of the kobolds; **Grokhar** (C), the Painted Orcs' king, who they believe became a god."
+    "- Humanoids: **Gruumsh** (C), the one-eyed god of the orcs; **Maglubiyet** (C) of the goblins; **Kurtulmak** (C) of the kobolds; **Grokhar** (C), the Painted Orcs' king, whom his orcs prayed into a god."
    ]
   },
   {
