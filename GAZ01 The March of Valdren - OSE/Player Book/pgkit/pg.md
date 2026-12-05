@@ -244,12 +244,15 @@ Its priests are the **druids**: a learned order set apart from other people, who
 **The gods.** The Tuath speak of their gods the way they speak of a large and difficult family, and they meet them in the course of an ordinary year.
 
 - **The Dagda**, the Good God, father of them all, is enormous, generous and slow to forgive. An oak struck by lightning is his shrine, and a village's militia swear their oath on a club laid at its foot. A man who breaks that oath had better be out of the valley before the next storm.
+- **Silvanus**, the long-legged lord of the forest, is the druids' first god, and the groves are his. When Aurelian settlers clear a wood for farms, his druids are the first to stand in the way.
 - **Lugh** of every skill is called on at the start of any great work, and his harvest feast is the Tuath's great fair. He respects mastery above birth, and every village has a story about a harper who claimed more than he had earned, and never played again.
+- **Oghma** the Binder, an old white-haired wrestler, is the patron of bards and of every beautiful made thing. He walks from hall to hall in human form, and a harper playing a new song for the first time leaves a seat empty, in case he has come to listen.
 - **Brigit** keeps the sacred flame, the healer's hand and the poet's tongue. On her feast at Imbolc no one spins, and every grandmother knows what happened to the girl who did.
 - **Diancecht**, the physician of the gods, heals friend and foe alike. "Diancecht can mend anything but a head," the Tuath say, and it is why a Tuath warrior who takes an enemy's head has truly killed him.
 - **Goibhnie** the smith seals every Tuath wedding before the hearth. A house whose hearth-fire dies is a house he has left, and nobody in it sleeps until it burns again.
 - **Manannan mac Lir**, lord of the sea and its mists, keeps islands in the west that appear only in fog. Fishers pour milk into the sea at the turn of the year, and every Tuath boat carries a branch of apple at the prow.
 - **The Morrigan**, the raven, knows how every battle ends and is never thanked for saying so. Warriors pray to her before a fight, chiefly that she will not see them run.
+- **Nuada** of the silver arm, the war god of the old ways, lost his own arm in battle and wears one Diancecht made him. Tuath war leaders still swear by the silver arm.
 - **Arawn**, the Dark One beneath the roots, keeps the dead, the herds and the hidden wealth of the earth, and he likes to be met at crossroads after dark. He bargains, and every village has someone who bargained with him and won, once. Every thunderstorm is a round in his old fight with the Dagda.
 
 The Old Faith also honors the heroes of the Song. Spears stand upright for **the Hound** at fords and village gates. Young warriors swear their first oath of arms in **Scáthach**'s name, and women who take up the spear leave a ring of braided hair on the shore facing her island. **The Master of the Hunt** nobody honors loudly. And in the northern hills, shepherds leave offerings on the high places for **Dunatis** of the peaks, a god the lowland Tuath barely know.
@@ -848,7 +851,7 @@ A tutor of ford-children in Glasshaven
 {: .attr }
 </div>
 
-The March's own history is in [History as the Valdrenese tell it](#history-as-the-valdrenese-tell-it). This is the rest of the world's, as the scholars of Aurelion, Callowmere and Sylvaine teach it, cut down from the Charted World *Player's Guide*. Entries that touch Valdren begin **Valdren**. The older an entry, the more of it rests on legend.
+The March's own history is in [History as the Valdrenese tell it](#history-as-the-valdrenese-tell-it). This is the rest of the world's, as the scholars of Aurelion, Callowmere and Sylvaine teach it, cut down to the March and the neighbors on its map; the Charted World *Player's Guide* has the whole of it. Entries that touch Valdren begin **Valdren**. The older an entry, the more of it rests on legend.
 
 **Before history.** Every northern people tells of the **Pale Lords** of **Ys-Morath**, a cold, beautiful race older than humankind, who rode dragons and kept the northern humans' ancestors as slaves, until **fire fell from the sky**, their cities burned, the north froze and the gods fought the War of the Gods. Scholars place it some three thousand years before the Crowning.
 
@@ -856,17 +859,14 @@ The March's own history is in [History as the Valdrenese tell it](#history-as-th
 
 | Date | Event |
 | --- | --- |
-| c.&nbsp;2800&nbsp;BC | The elves lose their southern homeland in the War of the Gods, and Thalorien leads those who reject dangerous magic north. |
+| c.&nbsp;2800&nbsp;BC | The elves lose their southern homeland in the War of the Gods, and the elf-lord Thalorien leads those who reject dangerous magic north. |
 | c.&nbsp;2500&nbsp;BC | As the ice retreats, gnomes and dwarves settle the northern hills and mountains. |
-| c.&nbsp;2100&nbsp;BC | **Valdren:** Thalorien's people reach the Eldwood. The Ventrel and Vasquel clans break away and settle in what is now southern Valdren; when the land there splits into islands, the Ventrel go with it. |
-| c.&nbsp;2000&nbsp;BC | The Torghul reach the steppes, the first humans settle the Fjordlands, and the humanoid tribes spread across the wild lands. |
+| c.&nbsp;2100&nbsp;BC | **Valdren:** Thalorien's people reach the Eldwood, the forest that will become Sylvaine. Two clans, the Ventrel and the Vasquel, break away and settle in what is now southern Valdren. |
 | 1800&nbsp;BC | Thalorien plants the first Tree of Life and passes from the world. The dwarves say Moradin remade them in the same age. |
 | c.&nbsp;1750–1700&nbsp;BC | Eruptions and earthquakes split off the islands of Corallis and Saltmere. |
-| 1725–1681&nbsp;BC | King Gorvak's Great Horde ravages the north until Ulzhai-Khan betrays it at Tsagaan (1709). Bayan becomes first Khan of the Torghul. |
-| 1700&nbsp;BC | **A great cataclysm** tears the Shattered Reach into canyons and scorches the Glass Steppe. No one knows what caused it. |
 | c.&nbsp;1500&nbsp;BC | **Valdren:** the Tuath, a bronze-working people, live in what is now Valdren and spread into Callowmere. |
 | c.&nbsp;1400&nbsp;BC | **Valdren:** the Tuath fall under the rule of the jackal-headed Sabuti. Tavoruk unites the southern peoples. |
-| c.&nbsp;1300&nbsp;BC | The halflings reach Fennerly. |
+| c.&nbsp;1300&nbsp;BC | The halflings reach the lands that will become the Five Hollows. |
 | 1000&nbsp;BC | **Valdren: the Song of the Hound.** Gnolls invade, the Sabuti abandon the Tuath, and the Hound, Scáthach and the huntsman hold the Ford of the Bolga. Only a fifth of the Tuath survive. In the same age orcs conquer the halflings, and Corathen becomes the first Emperor of Caelanthe. |
 
 ### The age of risings (1000&nbsp;BC–0&nbsp;AC)
@@ -874,9 +874,9 @@ The March's own history is in [History as the Valdrenese tell it](#history-as-th
 | Date | Event |
 | --- | --- |
 | 965–572&nbsp;BC | The halflings rise three times, against orcs and dwarves, win back their land and divide it into the Five Hollows (572). |
-| c.&nbsp;800&nbsp;BC | Tavoruk raises the Tavoruk Plateau. The followers of Sorrindel settle Sylvaine, and Callowmere's human clans build their first towns. |
+| c.&nbsp;800&nbsp;BC | Tavoruk raises the Tavoruk Plateau. Elves from the far south settle Sylvaine, and Callowmere's human clans build their first towns. |
 | c.&nbsp;500&nbsp;BC | **Valdren:** the Tuath, deep in a dark age, drift apart into clans, held together only by the Song. The Aurelians and two kindred tribes cross the sea from the south with the gods of Olympus. |
-| 492&nbsp;BC | The **Battle of Stonegate Pass** destroys a Great Horde and secures Deepcairn. |
+| 492&nbsp;BC | The **Battle of Stonegate Pass** destroys a great horde of orcs and secures Deepcairn, the dwarves' kingdom. |
 | 192–190&nbsp;BC | Caelanthe conquers the Aurelian tribes, and its wizards rule them for nearly two centuries. |
 | c.&nbsp;100&nbsp;BC | **Valdren:** in the Sealed Glen, the scholars say, descendants of the Tuath rise against the Sabuti, beginning a war that still goes on. |
 | 2&nbsp;BC | Cassian Marcellan and the general Andrion lead Aurelion in revolt against Caelanthe. |
@@ -888,20 +888,13 @@ The March's own history is in [History as the Valdrenese tell it](#history-as-th
 | --- | --- |
 | 20&nbsp;AC | Livia the Justiciar makes every free subject of Aurelion a citizen and founds the Senate. |
 | 21–88&nbsp;AC | Callowmere has its first kings. |
-| 130&nbsp;AC | The shadow elves ask Sylvaine for a home, and are turned away. |
 | 150–250&nbsp;AC | Aurelian and Caelanthine colonies spread along Qasirah's coasts. |
-| 313&nbsp;AC | The Hollenfelders rebel against Aurelion and are crushed. |
-| 395&nbsp;AC | The Morathine, a people of wizards, settle Veyrecourt. |
 | 400&nbsp;AC | **Valdren:** Dún Mara grows into a trading port, and Aurelian clerics first write down *The Song of the Hound*. Traders bring lycanthropy and vampirism to the Tuath's woods. |
-| 500–527&nbsp;AC | Aurelion and Caelanthe begin three centuries of colonial wars in Qasirah. Slobbertusk unites the Shattered Reach and sacks Coldbridge (523). |
+| 500–527&nbsp;AC | Aurelion and Caelanthe begin three centuries of colonial wars in Qasirah. An orc warlord unites the Shattered Reach and sacks a Callowmere city (523). |
 | 550–560&nbsp;AC | Sylvaine drives out a renegade wizard's beast-men, then, with Callowmere, a shadow elf invasion. |
-| 600–602&nbsp;AC | Prisoners and the Wailani drive out Aurelion and found the Kingdom of Corallis. |
-| 614&nbsp;AC | Ragnvald the Just founds the Kingdom of Vesthavn. |
+| 600–602&nbsp;AC | Convicts and the islands' native Wailani drive out Aurelion and found the Kingdom of Corallis. |
 | 691&nbsp;AC | Galen Vasquel founds the Saltmere Compact. |
-| 788&nbsp;AC | Caelanthe's wizard Irzhaldan crushes the Morathine and makes Veyrecourt a dominion. |
-| 802–803&nbsp;AC | Plague sweeps Veyrecourt; the dwarves are blamed and hunted in the Years of Shame. |
 | 825–831&nbsp;AC | Al-Sahir unites the desert tribes, drives out both empires and founds the **Emirates of Qasirah**. |
-| 829–858&nbsp;AC | Lord Veyre founds the Republic of Veyrecourt, which becomes the **Principalities of Veyrecourt**, ruled by wizard-princes. |
 | 850–890&nbsp;AC | Saltmere's guilds make themselves a government (850) and close its borders (890). |
 
 ### The modern age (900–1000&nbsp;AC)
@@ -909,13 +902,9 @@ The March's own history is in [History as the Valdrenese tell it](#history-as-th
 | Date | Event |
 | --- | --- |
 | 900&nbsp;AC | **Valdren:** Aurelion conquers Dún Mara, renames it Glasshaven and claims the Tuath's lands as Tuathia. |
-| 919–926&nbsp;AC | Tolugai Khan's horde attacks the Skaldmark Freeholds. |
 | 927–934&nbsp;AC | The Great Charter makes Callowmere a merchant republic. |
 | 959–962&nbsp;AC | **War between Aurelion and Caelanthe.** The gladiator Galerius the Brave drives out the Caelanthines and takes Aurelion's throne. |
 | 970&nbsp;AC | **Valdren:** Aurek Valdren trades his family lands to the Emperor for Tuathia, which becomes the **March of Valdren**, and puts down Clann Mara's revolt. Rashid the Lampbearer preaches the Path of the Lamp in Qasirah. |
-| 975&nbsp;AC | King Durgash unites the Shattered Reach and creates the Legion. |
 | 989&nbsp;AC | **Valdren:** Baron von Raske of the Iron Crow Barony invades the Five Hollows and is beaten three times. |
 | 991&nbsp;AC | Saltmere reopens its borders. |
-| 992&nbsp;AC | Caelanthe's Empress Seraphine makes her son king of a new fortress city at Caela, in Frostholm. |
-| 996&nbsp;AC | Orghai becomes **Khan of Khans** of the Torghul. |
 | **1000&nbsp;AC** | **The present.** Aurelion celebrates its thousandth year under Galerius I. Caelanthe watches; there has been no great war between them for nearly forty years, and many believe one is due. **Valdren:** the March is thirty years old. |

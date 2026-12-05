@@ -1410,8 +1410,9 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    four old quarrels and ten employers). Done: Brannock (its own section,
    Saoirse's story) and the Iron Crow Barony (refugees' accounts, the Crow's
    Talons, Muddlesford, four theories of why the Duke allows it). Done: the "nobody"
-   tic (38 → 28; the shrugs became competing beliefs). Next, in order: Silvanus,
-   Nuada and Oghma plus the history appendix's names, then the layout
+   tic (38 → 28; the shrugs became competing beliefs). Done: Silvanus, Nuada and
+   Oghma (gods list and index); the history appendix cut to Valdren and its
+   map's neighbors, its names glossed. Next: the layout
    (half-empty pages, the split festival table, the stranded roads note). The story across the gazetteers waits
    until after the rework. Next: step 5, the DM's Book. Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and

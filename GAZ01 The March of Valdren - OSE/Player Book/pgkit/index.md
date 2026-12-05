@@ -74,6 +74,9 @@ Crow's Talons | Crow's Talons | The Iron Crow's black-cloaked guard. | The Iron 
 Muddlesford | Muddlesford | Where the halflings destroyed the Iron Crow's army in 989. | The Iron Crow Barony
 Dunatis | Dunatis | God of the peaks, honored by the shepherds of the northern hills. | The Old Faith
 Brigit | Brigit | Goddess of the sacred flame, healing and poetry. | The Old Faith
+Silvanus | Silvanus | Lord of the forest, the druids' first god. | The Old Faith
+Oghma | Oghma | The Binder, patron of bards. | The Old Faith
+Nuada | Nuada | The war god of the silver arm. | The Old Faith
 Lugh | Lugh | Master of every skill, who taught the Hound war. | The Old Faith
 Morrigan, the | Morrigan | The raven who knows how every battle ends. | The Old Faith
 Temple of the Twelve | Temple of the Twelve; the Twelve | The empire's state religion: the gods of Olympus. | The Temple of the Twelve
