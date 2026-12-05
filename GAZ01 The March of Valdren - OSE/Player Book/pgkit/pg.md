@@ -304,17 +304,17 @@ The weather is kind, by the standards of the Charted World. Sea winds keep the s
 
 ### The high country
 
-**The Corrach Mountains** run across the north, steep, pine-dark and full of caves. Nobody farms them. Shepherds and trappers go up in summer, and the Duke's soldiers hold the passes. Every Tuath knows the story of the hidden valley somewhere in the Corrachs where the jackal-folk still live, and the soldiers in the passes do not like to be asked about it.
+**The Corrach Mountains** run across the north, steep, pine-dark and full of caves. Nobody farms them. Shepherds and trappers go up in summer and come down before the first snow, and every year one or two of them don't. The Duke's soldiers hold the passes. Every Tuath knows the story of the hidden valley somewhere in the Corrachs where the jackal-folk still live, and the soldiers in the passes do not like to be asked about it.
 
-In the west the Corrachs sink into the **Cragmoor Hills**, bare, windy and good for sheep. In the east they broaden into the **Greyspine Mountains**, the wall between Valdren and the empire, where there is gold in the southern peaks and something living in the passes that kills prospectors. Below the Corrachs lie the **Fennick Hills**, rolling and rich: the gnomes of Brasshollow mine iron there, and a little silver.
+In the west the Corrachs sink into the **Cragmoor Hills**, bare and windy, where the sheep outnumber the people a hundred to one and the shepherds still leave offerings for Dunatis on the high places. In the east they broaden into the **Greyspine Mountains**, the wall between Valdren and the empire. There is gold in the southern peaks, and something in the passes that kills prospectors; nobody who has seen it has come down to say what it is. Below the Corrachs lie the **Fennick Hills**, rolling and rich, where the gnomes of Brasshollow mine iron and a little silver. A human who goes digging there without their leave meets the gnomes' crossbows before he meets any ore.
 
 ### The forests
 
 Most of Valdren is forest, and the forests have names, characters and reputations, much like the clans.
 
-- **The Gloamwood** fills the east, from the moors to the Aurelion border: a hundred miles of old oak so tall and dark that noon looks like evening under it. Goblins and hobgoblins hold most of it, and the Ithiel elves the deepest parts. The East Road runs along its southern edge, and travelers on it keep their eyes on the trees.
-- **The Brackwood** is the March's middle, a kinder forest of oak and ash where the Larrani live. It still has bears, boars and worse, but it is the one wood a Tuath will cross after dark if he must.
-- **Alderwood** and **Twinwater Woods** in the far west are thick, wet and quiet, and nobody lives in them except the soldiers at Twinwater Keep, who watch the Five Hollows border.
+- **The Gloamwood** fills the east, from the moors to the Aurelion border: a hundred miles of old oak so tall and dark that noon looks like evening under it. Goblins and hobgoblins hold most of it, and the Ithiel elves the deepest parts. The East Road runs along its southern edge, and travelers on it keep their eyes on the trees: the goblins raid the road every summer, and the Duke pays a bounty for every raider brought in.
+- **The Brackwood** is the March's middle, a kinder forest of oak and ash where the Larrani live. It still has bears, boars and worse, but it is the one wood a Tuath will cross after dark if he must. The Larrani ride its paths, and a traveler lost in the Brackwood is more likely to be found by an elf than by anything else.
+- **Alderwood** and **Twinwater Woods** in the far west are thick, wet and quiet. Nobody lives in them except the soldiers at Twinwater Keep, and Brannock's woodcutters work their edges in pairs and come out before dark.
 
 ### The wet places
 
