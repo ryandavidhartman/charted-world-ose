@@ -1439,7 +1439,8 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    XP before tax; Kestrel seals spellbooks at the gate); low-level jobs and a party-connections table (done: *Small jobs going this
    week*, d10; *Before the first game: how you know each other*, d10);
    going out unsung for everyone (done); fewer clever endings (done: 14 of ~27 quips cut or made plain, sad or
-   frightening); serious gnomes; the
+   frightening); serious gnomes (done: Brasshollow's three worries, no singing locks or comic
+   names); the
    Temple of the Twelve's local goals, Lord Ciarán's rumor, maps as files.
    Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and

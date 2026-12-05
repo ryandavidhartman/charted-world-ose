@@ -259,9 +259,11 @@ A Larrani who makes a friend of a human knows how it will end, and makes the fri
 
 ### The gnomes of Brasshollow
 
-In the Fennick Hills between Tairsey and Kestrel, five clans of gnomes and one of dwarves, the **Deepdelve**, have dug themselves a town called **Brasshollow**, and they are very nearly self-sufficient. Their king is **Dorvin Knobbelthorn**, and their god is Garl Glittergold, the Joker, for whom every Brasshollow craftsman hides a tiny joke somewhere in everything he makes. A Brasshollow lock is the best in the March. A Brasshollow lock with the joke still in it has been known to sing.
+In the Fennick Hills between Tairsey and Kestrel, five clans of gnomes and one of dwarves, the **Deepdelve**, have dug themselves a town called **Brasshollow**, and they are very nearly self-sufficient, and mean to stay that way. Their king is **Dorvin Knobbelthorn**. Their god is Garl Glittergold, the Joker, whose priests teach that a gnome who can't laugh at a cave-in won't live through the next one, and every Brasshollow craftsman hides a small mark for him somewhere in his work. A Brasshollow lock is the best in the March.
 
-Once a year the **Brasshollow Caravan** comes down to the coast: a mile of wagons, ponies and mules, gems, metalwork and clockwork toys going out, and grain, wool and gossip coming back. It bristles with crossbows, because the hills are not safe and the gnomes do not believe in luck. Every town on its road holds a fair when it passes, and at Tairsey the Caravan hires human guards for the journey; a season riding with it is a famous first job for a young adventurer, and the gnomes remember who stood and who ran. The gnomes like the Duke's roads very much, and say so; they consider them the first sensible thing humans have done in Valdren.
+Brasshollow has three worries this year, and any gnome you meet will raise at least one. Last autumn the Caravan lost eleven wagons and nine gnomes in the hills to raiders no one has put a name to, and the clans blame each other's scouts. The Deepdelve dwarves have dug deeper than the gnomes think wise, and won't say what they found. And Brasshollow governs itself only because Duke Aurek's charter says so; the gnomes have read the charter, and know how easily the next duke could rewrite it.
+
+Once a year the **Brasshollow Caravan** comes down to the coast: a mile of wagons, ponies and mules, gems, metalwork and clockwork toys going out, and grain, wool and gossip coming back. It bristles with crossbows, because the hills are not safe and the gnomes do not believe in luck. Every town on its road holds a fair when it passes, and at Tairsey the Caravan hires human guards for the journey; a season riding with it is a famous first job for a young adventurer, and the gnomes remember who stood and who ran. They like the Duke's roads: a journey that took the Caravan two months now takes three weeks.
 
 Other dwarves in the March are mostly newcomers from Deepcairn: engineers, smiths and soldiers in the pay of the Duke or a baron. They tend to prefer the practical Aurelians to the superstitious Tuath, until their first winter in a Tuath village, after which they start hanging garlic like everyone else.
 
@@ -338,7 +340,7 @@ Most Tuath think the Cult a joke: an Aurelian with red hair and a tax office, th
 
 ### Other gods, spirits and the dead
 
-**The other peoples' gods.** The Larrani and Ithiel honor the elf gods, **Corellon Larethian** and **Rillifane Rallathil** above all. Brasshollow's gnomes honor **Garl Glittergold**, whose joke is hidden in everything they make, and its dwarves **Moradin**; the halflings keep **Yondalla**'s blessing over every kitchen. Glasshaven has a shrine or two for nearly every faith in the Charted World, mostly near the docks, where sailors thank whatever god got them home.
+**The other peoples' gods.** The Larrani and Ithiel honor the elf gods, **Corellon Larethian** and **Rillifane Rallathil** above all. Brasshollow's gnomes honor **Garl Glittergold**, whose mark is hidden in everything they make, and its dwarves **Moradin**; the halflings keep **Yondalla**'s blessing over every kitchen. Glasshaven has a shrine or two for nearly every faith in the Charted World, mostly near the docks, where sailors thank whatever god got them home.
 
 **The good neighbors.** The Tuath share their land with spirits: the spirit of every hearth, the women in the rivers, and the old ones in the hills, whom the Tuath call **the good neighbors** in case they're listening. All Tuath also know, the way they know the sea is wet, that vampires and werewolves are real, and keep a charm against them. In Valdren, the dead are everyone's business.
 
@@ -637,7 +639,7 @@ These add to the homelands of the Charted World *Player's Guide*. For background
 
 **Valdren: the Larrani.** Your clan has ridden the March's middle forests for a thousand years, and you have horses, boats and opinions to match. Humans you treat as delightful, brief, slightly alarming friends. Use the homeland *Sylvaine: the elves* in the Charted World *Player's Guide*, but your clan is the Larrani, and your town is Larrandel. For your family's story, roll 1d4: on 1–2, use that roll on the Sylvaine row; on 3, Clann Mara's revolt (970 AC); on 4, the Iron Crow's war on the Five Hollows (989 AC). The Ithiel of the Gloamwood are rarely seen outside it; ask your DM before playing one.
 
-**Valdren: the gnomes of Brasshollow.** You grew up underground in the Fennick Hills among forges, clocks and locks that sing, and you have ridden the Caravan since you could hold a crossbow. Gnomes are Advanced characters, from the *Advanced Fantasy* rules: ask your DM. You think humans are well-meaning and badly made.
+**Valdren: the gnomes of Brasshollow.** You grew up underground in the Fennick Hills among forges, clockwork and long tunnels, and you have ridden the Caravan since you could hold a crossbow. Gnomes are Advanced characters, from the *Advanced Fantasy* rules: ask your DM. You think humans are well-meaning and badly made.
 
 - **Common classes:** gnome (with your DM's leave), or fighter, thief or cleric of Garl Glittergold if your DM lets gnomes take human classes.
 - **Others assume** that you're joking, even when you aren't.
@@ -754,7 +756,7 @@ The patterns are in the Charted World *Player's Guide*; here are more names to c
 
 **Ford-children** take whichever name the stronger grandmother wanted, and often both: Titus mac Fergusa, Róisín Corvinus.
 
-**Larrani** names are long and musical, and the Larrani shorten them for humans out of kindness: Aelorin, Elarion, Ilyndra, Lethiel, Miravel, Naeris, Sorwen, Thalanor, Vaelin. **Brasshollow** gnomes have a given name and a family name that describes something an ancestor did, usually by accident: Fizzwick Gearwhistle, Nackle Brassbuckle, Orryn Copperkettle, Pimble Sprocketby, Wendle Tinkerfell.
+**Larrani** names are long and musical, and the Larrani shorten them for humans out of kindness: Aelorin, Elarion, Ilyndra, Lethiel, Miravel, Naeris, Sorwen, Thalanor, Vaelin. **Brasshollow** gnomes have a given name and a family name for something an ancestor made or did: Brisa Lanternwright, Dalla Ironvein, Fenn Deepcutter, Orryn Copperkettle, Wendel Stoneward.
 
 ## Common knowledge and rumors
 
@@ -837,7 +839,7 @@ Roll 1d20 for what your character has heard lately, or let your DM roll for what
 | 14 | The Master of the Hunt has been heard every night this summer, and that means great evil walks the land. |
 | 15 | Somewhere in the hills is **Lough Aisling**, a lake where you see your heart's desire, and some who see it never leave. |
 | 16 | Telamon, the Duke's wizard, is two hundred years old and was here before the Aurelians. |
-| 17 | The gnomes of Brasshollow have built a man of clockwork who walks, talks and plays a fair game of cards. |
+| 17 | The Caravan's losses last autumn weren't raiders. The gnomes found the wagons, and what was left in them, and have told no one. |
 | 18 | A boy at one of the villages that claim the ford pulled a bronze spearhead out of the river, and it was warm. |
 | 19 | The Sabuti have been seen on the Corrach passes, jackal-headed and tall, watching the roads. |
 | 20 | Mordrecht the Black has left Gallowkeep, and nobody knows where he's gone, which is worse. |
