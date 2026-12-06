@@ -5278,6 +5278,10 @@ The Red God is a massive dark-skinned man in red studded leather, carrying a bro
 
 **Clerics.** Any alignment. Favored weapon: saber.
 
+**In the Charted World.** The eastern caravans that bring his worship to Callowmere now cross the edge of the Shattered Reach, and pay King Durgash's tolls on the way. The Red God protects his important worshippers abroad, and his merchants have begun to argue, at his shrine, about whether paying an orc king counts as needing protection.
+
+**Hooks.** An 8th-level magic-user in red has appeared beside an eastern caravan master in a Callowmere counting-house, and the merchant on the other side of the table wants to know who sent him.
+
 ### The Gods of Trouble
 
 **The Gods of Trouble** · *Lesser gods* · Chaotic
@@ -5294,7 +5298,9 @@ These three beings have no fixed form. They feed on all the trouble caused in th
 
 **Clerics.** Must be Chaotic. The high priest of the cult has the gods' gazing power (save vs. spells allowed).
 
-**In the Charted World.** Entities that feed on discord; near the Gods of Trouble, magic fails and every effort goes wrong.
+**In the Charted World.** Entities that feed on discord; near the Gods of Trouble, magic fails and every effort goes wrong. Callowmere's council has been split seven and seven over the Shattered Reach all year, and its sessions have been plagued by small disasters: lost papers, collapsing benches, a fire in the record room. The cult of the Gods of Trouble has never been so well fed, and its high priest has been seen in the public gallery.
+
+**Hooks.** A councillor asks the party to keep the Gods of Trouble's high priest out of the chamber on the day of the vote, without anyone noticing, which is itself the kind of thing that goes wrong.
 
 ### Hate
 
@@ -5312,7 +5318,9 @@ Hate appears as a thick gray fog with a few red orbs like eyes in it. Its only p
 
 **Clerics.** Must be Chaotic.
 
-**In the Charted World.** A night fog with burning eyes, raised by Callowmere's darkest cults.
+**In the Charted World.** A night fog with burning eyes, raised by Callowmere's darkest cults. Raising it takes a hundred worshippers, and no cult in Callowmere has had a hundred in a generation. This year the fog with red eyes has been seen twice over the lake-port waterfront.
+
+**Hooks.** A watchman who saw the fog rise says it came up out of a crowd at a council-house rally, and he can name some of the faces.
 
 ### The Earth God
 
@@ -5330,6 +5338,10 @@ The Earth God is a living, aware piece of molten earth that can take any shape. 
 
 **Clerics.** Must be Chaotic. Favored weapon: blowgun.
 
+**In the Charted World.** Its temples stand in desolate places and are rich in gems, and Callowmere is a city of gem-merchants. One great house has been quietly buying stones from an Earth God temple in the southern hills for years. The house's stones are always warm.
+
+**Hooks.** A Callowmere jeweler's strongroom has melted from the inside, and only the stones from the southern hills are missing.
+
 ### The Rat God
 
 **The Rat God** · *Lesser god* · Chaotic
@@ -5346,7 +5358,13 @@ The Rat God is the form taken by all of humanity's fears of rats. It always walk
 
 **Clerics.** Must be Chaotic. Favored weapon: dagger.
 
-**In the Charted World.** Wererats across the Charted World, Veyre's above all, honor it.
+**Nature.** Every fear of rats, given a body: the thing in the walls, the thing in the grain, the thing that leaves the ship before it sinks.
+
+**In the Charted World.** Wererats across the Charted World honor it, and in Callowmere it is the god of everyone the city's wealth stands on: dock laborers, porters, and the people who sleep in the warehouses they guard. Callowmere's merchant houses watch the Rat God's temple the way sailors watch the sky. When the rats leave a house's warehouses, the house is about to fall. The Rat God's priests know first, and they sell the knowledge by the full moon.
+
+**Relationships.** None it admits to. The Thieves' Guild pays it rent for the sewers. Votishal's clerics have marked its temple as the evil temple they mean to rob.
+
+**Hooks.** The rats have left the warehouses of the Chancellor's own house, and a priest of the Rat God offers the news to the party before he offers it to anyone else, for a price. A dock laborer who has been missing a week has come back walking upright in a strange way, and his family wants to know what he became.
 
 ### Tyaa
 
@@ -5363,6 +5381,10 @@ Tyaa can manifest herself in her high priestess, though she rarely does. Her cul
 **Powers.** Tyaa can summon 20 of any kind of bird of prey, but prefers the Birds of Tyaa, of which she can summon 100 per day. If forced to fight, she uses poisoned weapons, preferably her +2 longsword.
 
 **Clerics.** Must be Chaotic, and high priestesses must be women. Favored weapon: longsword. Her priestesses and Falconers can speak with all birds.
+
+**In the Charted World.** Driven from the city, her cult holds the high passes the caravans use, and the Falconers take a toll in birds' eyes. The caravan masters pay it and do not say so to the council.
+
+**Hooks.** A caravan has come down out of the pass with every bird on its wagons dead, and its master says the Falconers refused his toll.
 
 ### The Old Gods of the City
 
@@ -5406,6 +5428,12 @@ Aarth was once a powerful wizard, so famous that he became a demigod after his d
 
 **Clerics.** Must be Lawful. Favored weapon: staff.
 
+**In the Charted World.** Aarth's clerics learn all they can about the people of the city, and in Callowmere that means the council. His temple holds the secrets of half the councillors. Both halves of the seven-and-seven split flatter it, and Chancellor Marrow, who holds the fifteenth vote, has been seen going into it by a side door. Aarth's high priest has never told a secret. He has never needed to.
+
+**Relationships.** The richest temple on the Street of the Gods, and the most feared. Votishal's clerics would dearly like to rob it, and cannot prove it is evil.
+
+**Hooks.** A councillor hires the party to find out what Aarth's priests know about him, before the vote, and a priest of Aarth approaches them the next morning with a better offer. A clerk who copies documents for Aarth's temple has disappeared with a ledger, and three merchant houses want it found, all for different reasons.
+
 ### Issek of the Jug
 
 **Issek of the Jug** · *Demigod* · Lawful
@@ -5422,6 +5450,10 @@ Issek appears as a tall man with twisted wrists and ankles. His sect is one of t
 
 **Clerics.** Must be Lawful. Favored weapon: staff.
 
+**In the Charted World.** The poorest-looking sect on the Street of the Gods, and quietly one of the richest. Merchants who have something to atone for leave Issek's temple their fortunes in their wills. The priests still beg at the council-house door, which means they hear everything said on its steps.
+
+**Hooks.** A dying merchant has left everything to Issek's temple, and his heirs hire the party to prove the will a forgery. A priest of Issek has been beaten nearly to death on the council-house steps, and he will not say what he overheard there.
+
 ### Votishal
 
 **Votishal** · *Demigod* · Lawful
@@ -5435,6 +5467,12 @@ AC −2 \[21\], HD 19 (344 hp), Att 3 attacks every 2 rounds × weapon, THAC0 6 
 Votishal appears as an ordinary man in all his idols. He was a 14th-level master thief who reformed to serve Law and good, and turned his thieving skills to robbing evil groups for the benefit of the good causes he supported. He was later worshipped for it. If he manifests in the mortal world, he tries to kill every evil being he meets.
 
 **Clerics.** Must be Lawful. Votishal's clerics advance alternately as clerics and thieves. They are very zealous in robbing evil people, especially evil shrines. They stand in direct opposition to the Thieves' Guild and constantly try to bring its members over to their sect, by kidnapping them and brainwashing them in the temple crypts. Their high clerics are always 14th-level clerics and 12th-level thieves. No cleric of the sect can rise above 10th level without carrying off a large amount of riches from an evil temple.
+
+**In the Charted World.** Callowmere's tolerance of every creed makes it the easiest city in the Charted World for dark cults to hide, and Votishal's clerics are the only ones hunting them, for the loot. They have found more of the Unmade's cults than every other temple on the Street of the Gods together, and robbed most of them. The Thieves' Guild hates them. The cults they rob hate them more, and have begun to hunt them in return.
+
+**Relationships.** The Thieves' Guild's enemy. Death's priests are its uneasy allies, and Aarth's temple is its next target, if it can prove what it suspects.
+
+**Hooks.** A cleric of Votishal needs a crew to rob a cult's hidden shrine under a respectable merchant house, and she will not say which god the shrine serves until they are inside. A young thief of the Guild has been kidnapped by Votishal's clerics for reforming, and his master wants him back before he talks.
 
 ### The Spider God
 
@@ -5451,6 +5489,10 @@ The Spider God appears as a giant black spider, 18' at the shoulder, and delight
 **Powers.** The Spider God can summon 30 phase spiders per day and make all arachnids obey it. It can grant the powers of a spider to its most powerful high priest.
 
 **Clerics.** Must be Chaotic. Favored weapon: dagger. For every ten sacrifices, the god rewards a cleric with a pet large spider.
+
+**In the Charted World.** Its temple stands in the salt marsh at the edge of the Mirefen, among the salt spiders' webs. It is not Lolth, though Lolth's outcasts have come to look at it. The Spider God's clerics take their sacrifices from the river barges that pass the marsh.
+
+**Hooks.** A river barge has come up out of the south with its crew cocooned in white silk and still breathing.
 
 ### The Eyeless Witch of the Marsh
 
