@@ -1497,6 +1497,24 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    Lords, Light Below, Wind Walker, Spider Queen). Plates moved so no spread leaves a blank
    page: 156 pp. Not done (user's choice): a find-by-subject index. **Next: the Gods book
    review**, then the GAZ01 DM's Book.
+   **GAZ00 Gods book review done 2026-12-05** (278 pp.). Fixed: Lolth a goddess (clerics are
+   shadow elf outcasts; the setting has no drow), the Trial of the Fire Mountain in Brightmoon
+   apart from Lono's winter Makahiki, Set's temple open but the pharaoh's devotion secret, Death
+   and the Collector one being, missing cleric alignments and favored weapons, Epimetheus a
+   god. A rules note for every stat block in *Using Deities* (hp, "fights as", 3 attacks every
+   2 rounds, weapons with no damage, tier defaults), with ~30 repeated "+N weapons" lines cut.
+   **Every god now has a Charted World stake and hooks** (77 hooks paragraphs became 198), with
+   fuller rewrites for the flagged ones; new canon logged in `planning/setting-decisions.md`
+   (the titans' bronze wall and the Children of the Golden Age, the Mistveil's New Fire in
+   1000 AC, Darnizhaan the nameless empire's last god, Pyaray's Chaos fleet). The PG's god
+   table now says it lists the gods clerics most often serve. Quick Reference: Caelanthe and
+   Kesaria headings, Death (the Collector) as one row. Curly quotes and primes at build time
+   (`smarty` plus `plain()`/`smarten()` in `build.py`); runts closed where that removed a blank
+   page; creature name lines kept in their stat blocks; appendix title shortened. Four new
+   plates, 256 (the first prayer), 257 (Set's night rites), 258 (the song of the end), 259 (the
+   Street of the Gods), fill the last four blank pages (before Part I and after Parts IV, VI and
+   XII); the book has no blank pages now. Next free
+   Gods art number 260. **Next: the GAZ01 DM's Book.**
    Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.

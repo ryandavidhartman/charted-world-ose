@@ -169,6 +169,8 @@ The Nehwon and Melnibonéan pantheons are based on Fritz Leiber's and Michael Mo
 
 No land honors the Unmade. They are served only by hidden cults, which can be found anywhere; see The Unmade (the Cthulhu Mythos).
 
+<!-- plate: 256_plate_first_prayer.jpg -->
+
 ## The Akua of the Isles (Corallis)
 
 Corallis's gods are the akua of Hawaiian belief: four great gods (Kāne, Kanaloa, Kū, and Lono), the fire goddess Pele and her kin, and a host of heroes and spirits. Most are Neutral. This is not a pantheon at war between good and evil. It is a living web of powers that must be kept in balance through offerings, chants, and sacred law.
@@ -1476,6 +1478,8 @@ AC 3 \[16\], HD 12 (50 hp), Att 2 × wing (3d6) and 1 × beak (4d6), plus heat, 
 The phoenix watched the making of the world, and it stands for an everlasting life beyond even the gods' reach. Amareti priests say it has risen from its ashes in the desert many times since their gods were forgotten, and that one day it will rise as a sign that they are remembered.
 
 **Powers.** The phoenix burns constantly: anything within 30' of it takes 25 fire damage per round, even if resistant to fire. It regenerates 5 hp per round, no spell can affect it, and any weapon less than +4 melts when it strikes, doing no damage. If killed, it explodes in flames that deal 10d10 to everything within 150' (save vs. breath for half), and 3d6 rounds later it is reborn from its ashes. It cannot be killed permanently.
+
+<!-- plate: 257_plate_night_rites.jpg -->
 
 ## Nonhumans' Deities
 
@@ -2800,6 +2804,8 @@ AC 0 \[19\], HD 5\*\* (5d8 hp), Att 1 × weapon (1d8), THAC0 15 \[+4\], MV 90' (
 Fossergrim are enchanted beings that live in waterfalls and look like normal men in chainmail. They fight like ordinary warriors until attacked, or until someone tries to force them away from their falls, and they cannot go more than a mile from the falls they call home. They sometimes court maidens who bathe in such places; their children are always male and always find a waterfall of their own when grown. They are common in the fjords of Vesthavn and Sundvik.
 
 **Powers.** In splashing water, a fossergrim regenerates 5 hp per round. Spells cannot affect a fossergrim while it stands in water.
+
+<!-- plate: 258_plate_song_of_the_end.jpg -->
 
 ## The Greek Gods (Aurelion, Saltmere, the Valdrenese nobility)
 
@@ -5593,6 +5599,8 @@ This enormous furred snake, 100' long, often lies in wait near snow-covered moun
 AC 8 \[11\], HD 3+3, Att 1 × bite (1d4 + poison), THAC0 16 \[+3\], MV 120' (40'), SV D12 W13 P14 B15 S16, ML 8, AL Neutral, XP by the OSE table, NA 1d8
 
 The water cobra is invisible in water, because it can change color to match whatever is beneath it. It lives only in freshwater rivers and creeks. Its bite is poisonous.
+
+<!-- plate: 259_plate_street_of_the_gods.jpg -->
 
 ## The Lords of Death
 
