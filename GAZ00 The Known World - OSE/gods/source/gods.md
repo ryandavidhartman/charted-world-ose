@@ -2803,7 +2803,7 @@ Fossergrim are enchanted beings that live in waterfalls and look like normal men
 
 ## The Greek Gods (Aurelion, Saltmere, the Valdrenese nobility)
 
-The gods of Olympus are the state faith of the Empire of Aurelion, the **Temple of the Twelve**: the twelve great gods of Olympus under Zeus, each with its own priesthood and festival days, and every city with its marble temples. Hades is not one of the Twelve, and his **Mysteries** keep their own churches. The great temples stand beside the canal in the imperial capital, and the emperor rules with their blessing. The Saltmere Compact, long Aurelion's trading partner, shares the faith and favors Poseidon and Hermes above the rest. In Valdren, the Greek gods are the official faith of the realm, kept by the Aurelian nobility who came with Duke Aurek, while the native people keep the Celtic gods and the old ways.
+The gods of Olympus are the state faith of the Empire of Aurelion, the **Temple of the Twelve**, the great gods of Olympus under Zeus. Hades is not one of the Twelve, and his **Mysteries** keep their own churches. The great temples stand beside the canal in the imperial capital, and the emperor rules with their blessing. The Saltmere Compact, long Aurelion's trading partner, shares the faith and favors Poseidon and Hermes above the rest. In Valdren, the Greek gods are the official faith of the realm, kept by the Aurelian nobility who came with Duke Aurek, while the native people keep the Celtic gods and the old ways.
 
 Aurelian myth makes many of the Greek gods children of the **titans**, elder beings who, the myth says, ruled before mortals existed and needed no worship: the Unmade, as the Aurelians remember them. Not every being the myth calls a titan was one of them (see The titans, later in this chapter). The gods gained their power from mortal worship and used it to overthrow the titans. Because they depend on mortals, the Greek gods share mortal faults: they are jealous, envious, petty, and quick to fly into a rage.
 
@@ -2817,7 +2817,7 @@ The titans, heroes such as Heracles and Odysseus, and creatures such as Cerberus
 
 **Riding.** Only clerics of Poseidon may ride horses. Clerics of the other gods must walk or ride in wagons or chariots.
 
-**Other faiths.** A cleric of the Greek gods may have no dealings with priests of other faiths (druids and shamans included), except in battle: they may not share rites, spells or counsel with them, though traveling and fighting together are allowed. A cleric who does loses all spells of 3rd level and higher for a lunar month. In Valdren this is a constant source of friction, and the strictest Aurelian priests will not so much as share a meal with the druids of the old ways.
+**Other faiths.** A cleric of the Greek gods may have no dealings with priests of other faiths (druids and shamans included), except in battle: they may not share rites, spells or counsel with them, though traveling and fighting together are allowed. A cleric who does loses all spells of 3rd level and higher for a lunar month. In Valdren this is a constant source of friction.
 
 ### The Aegis
 
@@ -3003,17 +3003,17 @@ AC −2 \[21\], HD 30 (333 hp), Att 2 × spear (5d10 +9) or sword (3d10 +9), THA
 
 **Casts as:** illusionist 10; fights as ranger 20; assassin 12. **Spheres:** war, slaughter, battle-lust. **Symbol:** a spear. **Worshippers:** warriors who love killing. **Spell immunity:** 59%.
 
-Ares looks like an ordinary man in chainmail. He loves killing and fighting for their own sake, and is the sworn rival of Athena. He often flies into battle and changes shape at will. In Aurelion his followers fill the gladiatorial arenas.
+Ares looks like an ordinary man in chainmail. He loves killing and fighting for their own sake, and is the sworn rival of Athena. He often flies into battle and changes shape at will.
 
 **Powers.** Ares is immune to poison and petrification. His +3 spear causes *fear* in everyone within 30', and no mortal can lift it; while he holds it, he moves like a blink dog. His +5 sword can raise an *anti-magic shell* around him at will. He can use the spear or the sword, never both at once.
 
 **Clerics.** Must be Chaotic. Favored weapon: spear. They oppose clerics of Athena at every opportunity.
 
-**In the Charted World.** The god of slaughter and battle-rage, honored by mercenaries and gladiators, and the god of the emperor's own youth: Galerius won his crown in the arena. Ares is not one of the gods an emperor ought to thank, and Galerius has never denied him. Athena's priests resent it. The Thunder Guard has taken Ares for its own. Ares cares for slaughter, not for whose, but his clerics have begun to say that he favors the Guard.
+**In the Charted World.** The god of slaughter and battle-rage, honored by mercenaries and gladiators, and of the emperor's own youth, since Galerius won his crown in the arena and has never denied him. Athena's priests resent it. The Thunder Guard has taken Ares for its own, and his clerics have begun to say he favors it.
 
-**Relationships.** Athena's sworn rival. Aphrodite's lover, and Hephaestus's enemy for that.
+**Relationships.** Aphrodite's lover, and so Hephaestus's enemy.
 
-**Hooks.** A gladiator who has won fifty fights says Ares speaks to him before each one, and the Thunder Guard wants him as a standard-bearer; he wants the party to help him refuse. A priest of Ares has blessed the swords of a Thunder Guard band that means to march on a freedmen's village; Athena's priests will pay to have the blessing undone.
+**Hooks.** A gladiator with fifty wins, who says Ares speaks to him before each fight, wants help refusing the Thunder Guard's offer of a standard. A priest of Ares has blessed a Thunder Guard band's swords; Athena's priests will pay to have the blessing undone.
 
 ### Aphrodite
 
@@ -3731,9 +3731,9 @@ Nuada lost his arm in battle, and Diancecht, the physician of the gods, made him
 
 **In the Charted World.** The Tuath war leaders still swear by the silver arm, and so do the Tuath soldiers who serve in the duke's keeps, which is the trouble. Athena's priests keep the chapels at the keeps and want those soldiers to swear by her instead. The soldiers have refused. To the Tuath, an oath to Nuada is an oath that holds, and to the Aurelian officers, it is an oath to someone other than the duke.
 
-**Relationships.** Diancecht made his arm, and Nuada owes him. The Morrigan rides at his battles. He respects Lugh, whose skill once won him back his kingship.
+**Relationships.** Diancecht made his arm. The Morrigan rides at his battles.
 
-**Hooks.** Rathmore's Tuath garrison has been ordered to swear a new oath before Athena's altar, and the captain asks the party to carry his refusal to the duke before the order can be enforced. A smith has forged a silver arm for a Tuath war leader who lost his own, and the war leader says Nuada guides it.
+**Hooks.** Rathmore's Tuath garrison has been ordered to swear before Athena's altar, and its captain asks the party to carry his refusal to the duke. A smith has forged a silver arm for a Tuath war leader who lost his own, and the war leader says Nuada guides it.
 
 ### Oghma
 
@@ -4037,13 +4037,13 @@ AC 0 \[19\], HD 30 (400 hp), Att 2 × claw (3d6) and 1 × beak (3d10), THAC0 2 \
 
 **Casts as:** cleric 12, druid 12, magic-user 16, illusionist 16; fights as ranger 10; thief 14. **Spheres:** creation, transformation, trickery, fire. **Symbol:** a large raven. **Worshippers:** people of every alignment. **Spell immunity:** 75%.
 
-Raven is the great trickster who made and changed the world. He is known as mankind's great provider and gave people fire, but he loves to play tricks, usually to fill his endless appetite. He can take almost any form: a fox, a jay, even the moon. He fights only as a last resort, and then only as a giant raven. The fishing villages of the Tavoruk coast honor him above all others.
+Raven is the great trickster who made and changed the world. He is known as mankind's great provider and gave people fire, but he loves to play tricks, usually to fill his endless appetite. He can take almost any form: a fox, a jay, even the moon. He fights only as a last resort, and then only as a giant raven.
 
 **Powers.** Raven can change his own shape at will and cast *polymorph others* (save at −3). He is most likely to help his worshippers when they need the necessities of life, and the best way to win his favor is with offerings of food.
 
 **Clerics.** Any alignment. Favored weapon: club.
 
-**Nature.** The hungry trickster who made the world as it is, mostly by accident and always for his own ends. He gives freely and steals freely, and he is never sorry.
+**Nature.** The hungry trickster who made the world as it is, mostly by accident. He gives freely and steals freely, and he is never sorry.
 
 **Realm.** None. He goes where the food is.
 
@@ -4051,7 +4051,7 @@ Raven is the great trickster who made and changed the world. He is known as mank
 
 **Relationships.** He gave the clans fire, which the older gods had meant to keep. Heng and Hotoru tolerate him; Tavoruk, who has wrestled him twice, likes him.
 
-**Hooks.** A clan's winter-count has a picture no one painted: a raven carrying off the moon. A village's food stores have vanished overnight, and a great black bird sits on the roof of the council house, looking pleased.
+**Hooks.** A clan's winter-count has a picture no one painted: a raven carrying off the moon. A village's food stores vanished overnight, and a great black bird on the council-house roof looks pleased.
 
 ### Snake-Man
 
@@ -4665,7 +4665,7 @@ The information in this subsection comes from *Deities & Demigods*.
 
 **Other lords of Chaos.** Besides Arioch and Xiombarg, the stories mention other lords of Chaos that *Deities & Demigods* does not describe: Haborym, Balan, Maluk, Stortor the Old, Baloan, Marthim, Aesma, Alastor, Soebas, Verdelet, Mizilfkm, Balo the Jester, and Checkalakh of the Flame Body. A referee who wants them must decide their powers; suggested versions appear below, under The lesser lords of Chaos.
 
-**The Master Types.** The Master Types live in half-worlds of their own. In these places, every kind of animal has a ruler who is the most perfect specimen of its kind. All are dangerous if dealt with from weakness. Every species seems aware of the need for some sort of deity, so all dogs, for example, worship their own image in Roofdrak, Master of All Dogs.
+**The Master Types.** The Master Types live in half-worlds of their own. In these places, every kind of animal has a ruler who is the most perfect specimen of its kind.
 
 **In Veyrecourt (house rule).** In Veyrecourt, these powers are served less by priests than by bargains. A prince or princess may form a pact with one lord of Law or Chaos, an elemental ruler, or a Master Type, summoning it by rite and paying its price in sacrifice or service. Rival princes with rival patrons give the uneasy truce between them a dangerous edge.
 
@@ -4711,19 +4711,17 @@ In the mortal world, Xiombarg appears as a slim young woman who wields a great d
 
 **Powers.** Her +4 axe glows with a light-blue radiance, and anyone it hits must save vs. paralysis or be paralyzed.
 
-**Clerics.** Must be Chaotic. Favored weapon: battle axe. Like Arioch, she is served in Veyrecourt by pacts, not priests. Her few clerics elsewhere take a new name every year and never speak the old one again.
+**Clerics.** Must be Chaotic. Favored weapon: battle axe. Her few clerics elsewhere take a new name every year and never speak the old one again.
 
 **Nature.** A lady of Chaos who loves slaughter and the souls it frees, and who changes her shape as easily as her mind.
 
 **Realm.** A plane of Chaos where the ground is never the same color twice.
 
-**In the Charted World.** Veyrecourt princes who want war rather than cunning pledge themselves to her; the princes who bargain with Arioch call them crude, and fear them.
+**In the Charted World.** Veyrean princes who want war, not cunning, pledge themselves to her; Arioch's princes call them crude, and fear them.
 
-**Worship and cults.** Pacts in Veyrecourt; small, bloody cults elsewhere, among mercenaries and raiders.
+**Relationships.** Arioch's rival. Every lord of Law is her enemy.
 
-**Relationships.** Arioch's rival, whom she would gladly see unseated. Every lord of Law is her enemy.
-
-**Hooks.** A mercenary captain with a glowing blue axe has never lost a battle, and her soldiers have started to look alike. A Veyrecourt princess has made a pact with Xiombarg to break a rival's pact with Arioch.
+**Hooks.** A mercenary captain with a glowing blue axe has never lost a battle, and her soldiers have started to look alike. A Veyrean princess has pledged herself to Xiombarg to break a rival's pact with Arioch.
 
 ### Donblas
 
@@ -6309,7 +6307,7 @@ Surtur and Thrym, listed with the Norse gods, are the fire and frost giants' fac
 
 The Babylonian, Sumerian, Chinese, Japanese, Finnish, and Arthurian sections of *Deities & Demigods* are not converted, and the Indian section only in part (the Judge of the Dead and Kesaria's other gods). They could serve lands beyond this map.
 
-## Appendix: Converting AD&D Stats to OSE
+## Appendix: Converting AD&D to OSE
 
 The AD&D stats in *Deities & Demigods* convert to OSE line by line with the rules below. When a converted number feels wrong, the tier table in Using Deities in OSE wins.
 

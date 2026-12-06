@@ -26,7 +26,7 @@ Italic text that exactly matches a chapter or entry title becomes a page referen
 The index is generated: every statted being, glossed by its title and pantheon.
 --draft also prints where each Part leaves a blank page (a place for a plate).
 """
-import glob, os, re, sys, unicodedata, markdown
+import glob, html as htmlmod, os, re, sys, unicodedata, markdown
 from markdown.extensions.toc import TocExtension
 from weasyprint import HTML
 
@@ -75,12 +75,21 @@ def slug(value, separator='-'):
     return re.sub(r'\s+', separator, v)
 
 def ascii_slug(value):
-    v = unicodedata.normalize('NFKD', value).encode('ascii', 'ignore').decode()
+    v = plain(value)
+    v = unicodedata.normalize('NFKD', v).encode('ascii', 'ignore').decode()
     v = re.sub(r'^the\s+', '', v.lower())
     return re.sub(r'[^a-z0-9]+', '_', v).strip('_')
 
 def text(html):
-    return re.sub(r'<[^>]+>', '', html).strip()
+    return htmlmod.unescape(re.sub(r'<[^>]+>', '', html)).strip()
+
+def plain(value):
+    """entities unescaped and curly quotes straightened, for matching text"""
+    return htmlmod.unescape(value).translate({0x2018: "'", 0x2019: "'", 0x201c: '"', 0x201d: '"'})
+
+def smarten(value):
+    """apostrophes curled in text written into build.py itself"""
+    return value.replace("'", '’')
 
 def find_img(name, kind):
     """img/NNN_<kind>_<slug>.jpg for a title, or None."""
@@ -90,10 +99,13 @@ def find_img(name, kind):
 # ---- markdown, stat blocks, wide tables (as before) ----
 md = open('gods.md', encoding='utf-8').read()
 md = re.sub(r'\A# Gods of the Charted World\n\n[^\n]*\n', '', md)
-body = markdown.markdown(md, extensions=['tables', 'sane_lists', TocExtension(slugify=slug)])
+md = re.sub(r"(\d)'", '\\1\u2032', md)   # feet: 120' (40') -> primes, before smarty curls them
+md = re.sub(r'(\d)"', '\\1\u2033', md)   # inches: 12"
+body = markdown.markdown(md, extensions=['tables', 'sane_lists', 'smarty',
+                                         TocExtension(slugify=lambda v, sep='-': slug(plain(v), sep))])
 
 def classify(p):
-    txt = re.sub(r'<[^>]+>', '', p)
+    txt = plain(re.sub(r'<[^>]+>', '', p))
     if re.match(r'<p><strong>[^<]+</strong>.*· <em>', p) or re.match(r'<p><strong>[^<]+</strong>[^<]*· <em>', p):
         return 'sb-name'
     if re.match(r'^(AC |[A-Z][\w\'’ ]{0,30}: AC |Spider form: AC|Humanoid form: AC)', txt):
@@ -112,7 +124,15 @@ for part in parts:
         out.append(part); continue
     if c:
         if not inblock:
+            # a creature's name line (no tier) just before its stats belongs in the block, so they never part
+            k = len(out) - 1
+            while k >= 0 and not out[k].strip(): k -= 1
+            name = None
+            if c == 'sb-stats' and k >= 0 and re.fullmatch(r'<p><strong>[^<]+</strong>(\s*\([^)]*\))?</p>', out[k]):
+                name = out.pop(k).replace('<p>', '<p class="sb-name">', 1)
+                del out[k:]
             out.append('<div class="statblock">'); inblock = True
+            if name: out.append(name)
         out.append(part.replace('<p>', f'<p class="{c}">', 1))
     else:
         if inblock:
@@ -187,13 +207,14 @@ chapter_ends = []    # (end id, part number, title, chapter id)
 for k, chunk in enumerate(chapters):
     h2, rest = re.match(r'\s*(<h2[^>]*>.*?</h2>)(.*)', chunk, flags=re.S).groups()
     title, cid = text(h2), re.search(r'id="([^"]+)"', h2).group(1)
-    titles[title.lower()] = cid
-    short = re.sub(r'\s*\([^)]*\)\s*$', '', title)
+    titles[plain(title).lower()] = cid
+    short = re.sub(r'\s*\([^)]*\)\s*$', '', plain(title))
     titles.setdefault(short.lower(), cid)
-    starts = next((p for key, p in part_of.items() if title.startswith(key)), None)
+    starts = next((p for key, p in part_of.items() if plain(title).startswith(key)), None)
     if starts:
         zone, current = 'part', starts
         _, num, ptitle, sub, art = starts
+        ptitle = smarten(ptitle)
         img = f'img/{art}.jpg' if os.path.exists(f'img/{art}.jpg') else find_img(art.split('_', 1)[1], 'divider')
         bg = f' style="background-image: url({img})"' if img else ''
         band = '' if bg else (f'<div class="dv-band"><div class="dv-num">Part {num}</div>'
@@ -234,7 +255,7 @@ for k, chunk in enumerate(chapters):
             sections.append(f'<section class="plate placeholder" id="plate-{cid}"><div>plate: {plate.group(1)}</div></section>')
 
 for name, sid, tier, title, num in beings:
-    titles.setdefault(name.lower(), sid)
+    titles.setdefault(plain(name).lower(), sid)
     if num:
         cls = ' class="dv-greater"' if tier == 'Greater god' else ''
         part_lists[num].append(f'<li{cls}><a href="#{sid}">{name}</a></li>')
@@ -247,7 +268,7 @@ sections = [re.sub(r'@@LIST-(\w+)@@', fill_list, s) for s in sections]
 def xrefs(html):
     blocks = [m.span() for m in re.finditer(r'<div class="statblock">.*?</div>', html, flags=re.S)]
     def link(m):
-        target = titles.get(text(m.group(1)).lower())
+        target = titles.get(plain(text(m.group(1))).lower())
         if not target or any(a <= m.start() < b for a, b in blocks):
             return m.group(0)
         # not inside its own entry: find the nearest heading before it
@@ -262,7 +283,7 @@ def xrefs(html):
 sections = [xrefs(s) if 'class="chapter' in s else s for s in sections]
 
 # ---- the index: every statted being ----
-PART_NAME = {p[1]: p[2] for p in PARTS}
+PART_NAME = {p[1]: smarten(p[2]) for p in PARTS}
 ENTRIES = []
 for name, sid, tier, title, num in beings:
     gloss = f'{title[0].upper() + title[1:]}; ' if title else ''
@@ -278,8 +299,8 @@ for term, names, gloss, home in [
         ('The Seven-Eyed Gossip', ['Seven-Eyed Gossip'], 'A wizard power near Veyre; The Lords of Law and Chaos.', 'the-seven-eyed-gossip'),
         ('The Eyeless Witch of the Marsh', ['Eyeless Witch'], "A wizard power of the Mirefen; The Gods of Callowmere.", 'the-eyeless-witch-of-the-marsh'),
         ('Inpu', [], 'See Anubis.', None)]:
-    ENTRIES.append({'term': term, 'names': names, 'gloss': gloss, 'home': home})
-PATTERNS = [(k, re.compile(r'(?<![\w-])' + re.escape(n).replace(r'\ ', r'\s+') + r'(?![\w-])'))
+    ENTRIES.append({'term': term, 'names': names, 'gloss': smarten(gloss), 'home': home})
+PATTERNS = [(k, re.compile(r'(?<![\w-])' + re.escape(plain(n)).replace(r'\ ', r'\s+') + r'(?![\w-])'))
             for k, e in enumerate(ENTRIES) for n in e['names']]
 BLOCK = re.compile(r'<(p|li|td|th|h[1-4])\b([^>]*)>')
 mentions = {}
@@ -299,7 +320,8 @@ def anchor_terms(html, sidx):
                     parts[j] = f'<{m.group(1)} id="{cur}"{m.group(2)}>'
             continue
         if cur and part.strip():
-            hits = {k for k, pat in PATTERNS if pat.search(part)}
+            flat = plain(part)
+            hits = {k for k, pat in PATTERNS if pat.search(flat)}
             if hits:
                 mentions.setdefault(cur, set()).update(hits)
     return ''.join(parts)
