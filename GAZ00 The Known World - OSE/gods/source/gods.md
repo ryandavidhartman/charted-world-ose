@@ -2665,6 +2665,10 @@ AC −2 \[21\], Fighter 14 (100 hp each), Att 2 × weapon, THAC0 10 \[+9\], MV 1
 
 The Valkyries ride pegasi, said to be Sleipnir's offspring, with maximum hit points. They carry the souls of the bravest warriors from the battlefield to Valhalla, and they serve in Odin's hall and wait on Frigga. When they ride out, the light from their armor causes the northern lights. They travel unseen, and only warriors in mortal danger can see them. In the northern kingdoms, sighting a Valkyrie before battle is a sign of a glorious death.
 
+**In the Charted World.** The Valkyries choose the slain from the North's battles, and the skalds say they have been choosing more carefully since the Hearthcrown warmed, as if Odin were filling his hall for a battle he can see coming.
+
+**Hooks.** A Valkyrie has come down to a Sundvik feud-fight and chosen a man who did not die, and she is waiting beside him.
+
 ### Fjalar
 
 **Fjalar** (War Leader of the Durin Dwarves) · *Hero* · Neutral
@@ -3326,6 +3330,10 @@ AC −3 \[22\], HD 24 (345 hp), Att 2 × fist (9d10), THAC0 4 \[+15\], MV 240' (
 Epimetheus is Prometheus's bumbling brother. He means well but is careless with his creations: anything he makes has a 45% chance of turning on him. He is fond of humanity. Like his brother he is a god, not one of the Unmade, and the honors paid at Prometheus's shrines are what keep him alive (new to this book).
 
 **Powers.** If Epimetheus is watching when someone does something especially difficult (5% chance), he may reward them with a ball of clay. When it is thrown to the ground and the creature desired is named, it becomes any creature of 4 HD or fewer, which obeys its owner until death. There is a 60% chance it tries to kill its maker instead.
+
+**In the Charted World.** A god, not one of the Unmade, and the patron nobody chooses: every clumsy inventor in Aurelion has prayed to him at least once by accident. His balls of clay turn up in the workshops of the desperate.
+
+**Hooks.** An Aurelian toymaker's clockwork dog, made from one of Epimetheus's clay gifts, has grown to the size of a horse and is fond of its maker, for now.
 
 ### Oceanus
 
@@ -5512,6 +5520,10 @@ She advises adventurers, and charges for it: usually the theft of some object, s
 
 **In Callowmere.** *Deities & Demigods* places her hut in a great salt marsh. Here it wanders the Mirefen on Callowmere's southern border, and her greed fits a merchant republic well.
 
+**In the Charted World.** Her hut walks the Mirefen, and Callowmere's drainers keep finding it where their surveys say there should be dry land. She has advised half the merchant houses at one time or another, and every one of them still owes her a theft.
+
+**Hooks.** The Eyeless Witch has called in a merchant house's old debt: the theft of one page from Aarth's temple ledgers. The house hires the party to do it.
+
 ### Creatures
 
 The Cold Woman is unique and has no XP value. The others use the OSE XP table for their HD and special abilities.
@@ -5887,7 +5899,9 @@ Yog-Sothoth lies outside time and space and touches every point of both. Seen fr
 
 **Clerics.** Yog-Sothoth has no priests, only magic-users, who must be Chaotic. Such a magic-user may cast *dimension door* once per day without memorizing it.
 
-**In the Charted World.** It lies outside time and space. Aelrhyn's working opened its gate in 3000 BC to wall Ys-Morath off from time, and that is what woke the Unmade. The gods shut the gate again, but every sorcerer who opens a way between worlds borrows from it, and Veyrecourt's most reckless princes seek it out on purpose.
+**In the Charted World.** Aelrhyn's working opened its gate in 3000 BC to wall Ys-Morath off from time, and that is what woke the Unmade. The gods shut the gate again. Every *gate*, *teleport* and *dimension door* since has rubbed at the place where they shut it. Veyrecourt's council forbids its princes to open ways between worlds for that reason, and at least three princes break the law. Each believes the other two are the danger.
+
+**Hooks.** A Veyrean prince's summoning circle has begun to open by itself, a little wider each night, and he wants it closed before the council hears of it. A wizard who has used *teleport* every day for forty years has started arriving a few seconds before he leaves.
 
 ### Azathoth
 
@@ -5905,7 +5919,9 @@ Azathoth is a blind, mindless, shapeless mass the size of a star, floating at th
 
 **Clerics.** Azathoth's priests are all mad. No one knows how it grants their spells, or whether it is aware of them at all.
 
-**In the Charted World.** Azathoth, the mindless center of all things, never stirred when the others woke; it does not know the world exists.
+**In the Charted World.** It never stirred when the others woke, and the gods mean to keep it that way. Its only worshippers are the mad, and most of those were sane until they heard the flutes. Every few generations a madhouse somewhere in the Charted World fills with patients who hum the same thin tune. The gods' priests know what it means, and they burn the madhouse.
+
+**Hooks.** A Callowmere madhouse's patients have begun humming the same tune, and Death's priests have bought the building next door and are waiting. A street piper in Aurelion plays a tune no one can remember afterward, and everyone who has heard it has stopped sleeping.
 
 ### Nyarlathotep
 
