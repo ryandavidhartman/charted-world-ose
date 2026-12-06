@@ -4763,6 +4763,12 @@ Veyrean lore calls Darnizhaan the greatest of the "Dead Gods", beings with godli
 
 **Powers.** No manufactured item of any kind can harm Darnizhaan. There is a 5% chance he attacks anyone digging deeper than 100' into the earth, unless they are associated with Law or Chaos. The deep mines of Deepcairn make that a real danger.
 
+**In the Charted World.** Veyrean lore is wrong about his age. Darnizhaan is the last god of the great empire whose name is lost (see the *Introduction*), and every other god of that empire died when its last worshipper forgot. He survives because one mortal still remembers him: a minor Veyrean prince, old now, who found his name on a tablet in a ruin forty years ago and has prayed to him alone every night since. When the prince dies, the god dies. Darnizhaan knows it. He fears the new gods because any of them could finish him by finishing one old man.
+
+**Relationships.** None. Every god that knew him is gone. The lords of Chaos call him a dead god walking, and they are right.
+
+**Hooks.** The old prince is dying, and he offers the party his fortune to learn a prayer and say it every night for the rest of their lives; he does not mention what answers it. A rival prince has learned the old man's secret, and means to buy the god by keeping the only worshipper alive, in a cell.
+
 ### Grome
 
 **Grome** (Lord of the Earth, King of the Land Below the Roots) · *Lesser god* · Neutral
@@ -4780,6 +4786,10 @@ Grome, king of the earth elementals, looks like a huge, gnarled, earth-colored o
 **Clerics.** None. Grome is honored by Caelanthe's wizards, who lead his rites; he grants no spells.
 
 **In the Charted World.** Honored by Caelanthine wizards.
+
+**In the Charted World.** Caelanthe's wizards lead Grome's rites at every foundation-stone, and every Caelanthine fortress was begun with one. Caela, the fortress city the empress raised in 985 on the ruins of Cape Caela and gave to Lucenne, was begun the same way, and its wizards say Grome never accepted the stone. The city's walls have settled a hand's breadth every year since.
+
+**Hooks.** A wall in Caela has opened overnight into a passage that goes straight down, and the King of Frostholm's wizards want it explored before the empress hears of it.
 
 ### Kakatal
 
@@ -4863,6 +4873,10 @@ Straasha appears as a huge man with green skin and a turquoise beard and hair. H
 
 **In the Charted World.** Honored by Caelanthine wizards and sailors.
 
+**In the Charted World.** Every Caelanthine ship sails with a wizard who honors Straasha, and the King of Frostholm's new fleet has more of them than the empress's. Lucenne's sailors have begun to say Straasha favors the young king. The empress's sailors say the sea does not take sides, and pray harder.
+
+**Hooks.** A Caelanthine warship becalmed off Frostholm has been carried home against the wind by a wave with a green face, and its captain will not say what he promised for it.
+
 ### Pyaray
 
 **Pyaray** (the Whisperer of Impossible Secrets) · *Lesser god* · Chaotic
@@ -4877,9 +4891,19 @@ Pyaray, Lord of the Ocean Abysses, appears as a huge blood-red octopus with a pu
 
 **Powers.** Pyaray cannot lose its last 10 hp until its gem, as hard as a high-quality diamond, is crushed.
 
+**In the Charted World.** The Chaos fleet sails the Sea of Ashmaw, above the drowned city where the drowned one dreams. Pyaray is a lord of Chaos, not one of the Unmade, but it is the one lord that listens at the drowned one's door. It sells what it hears. Veyrean princes who hold a pact with Pyaray learn impossible secrets, and the price is usually a ship. The Brinehold underwriters have raised the premium on the southern run. They do not know why ships are being lost there; Pyaray does.
+
+**Relationships.** No ally among the lords. Arioch distrusts it, and the drowned one's cult pays it.
+
+**Hooks.** A Saltmere ship lost on the southern run five years ago has been sighted again, crewed by its own drowned sailors, and one of them waved to his widow from the rail. A Veyrean prince has paid for a secret with a Saltmere merchantman she does not own, and the merchantman sails next week.
+
 ### The lesser lords of Chaos
 
 These thirteen lords are named in the stories but given no powers in *Deities & Demigods*. The versions here are new to this book: the names come from the book's list, but everything else is invented for Veyrecourt. Each is built as a patron for a Veyrean prince, with the boon a pact grants and the price it demands. Use them with the suggested pact rule above.
+
+**In the Charted World.** Every wizard-prince of Veyrecourt is suspected of holding a pact, and most do. The princes' quarrels in council are, more often than anyone admits, their patrons' quarrels. A prince who holds Balan's pact works to bring down a rival every year, and the rival can usually guess who. The hidden cabal that speaks for the Founders includes at least one prince who holds Verdelet's. None of the other princes knows which guest Verdelet has sent to that prince's house.
+
+**Hooks.** A prince has died of a plague no other village caught, and his heirs suspect a rival with Soebas's pact. A Veyrean prince who cannot see his own reflection asks the party to describe his face to him, truthfully.
 
 All thirteen are lesser gods with these shared traits: THAC0 4 \[+15\], saves D3 W3 P3 B3 S3, ML 12, AL Chaotic, XP —, spell immunity 50%, harmed only by +2 or better weapons, and regenerating 2 hp per round. Like Arioch, each can bring only its fighting or its magic into the mortal world at one time.
 
@@ -4913,7 +4937,9 @@ All thirteen are lesser gods with these shared traits: THAC0 4 \[+15\], saves D3
 
 These demigods rule the half-worlds of their beasts. All are worshipped by their own kind, and few by humans.
 
-**In the Charted World.** Minor powers honored by Caelanthine beast-tamers and familiar-keepers.
+**In the Charted World.** Minor powers honored by Caelanthine beast-tamers and familiar-keepers, and summoned, carelessly, by Veyrean apprentices who think a beast's god must be a beast. Most of the Masters are dangerous to call from weakness, and an apprentice is nothing else.
+
+**Hooks.** A Veyrean apprentice summoned Haaashastaak for a dare and had no means to send him back; the apprentice is gone, and the tyrannosaurus is standing in a prince's courtyard. Every cat in a Caelanthine city has turned to watch one house, and its owner, a beast-tamer, has asked Meerclar for something. Nuru-ah has been summoned to a Veyrean battlefield by a prince who means to cure his own army, and no one on either side can bring themselves to fight near it.
 
 ### Fileet
 
