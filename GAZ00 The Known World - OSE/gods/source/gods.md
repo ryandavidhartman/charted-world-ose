@@ -1887,7 +1887,7 @@ Hruggek is the battle god of the bugbears and the strongest of their six gods, t
 
 **Powers.** Hruggek wields a ten-foot +3 morningstar.
 
-**Clerics.** Bugbear shamans offer Hruggek the blood of their enemies, and a shaman's rank depends on how many foes they have killed. They rise no higher than 5th level.
+**Clerics.** Must be Chaotic. Favored weapon: mace (his morningstar). Bugbear shamans offer Hruggek the blood of their enemies, and a shaman's rank depends on how many foes they have killed. They rise no higher than 5th level.
 
 **In the Charted World.** The god of the bugbears in Durgash's Legion, who make up its night patrols, and of the bugbears who have refused to join it. His shamans rank themselves by kills, and Durgash's law forbids killing a tribesman, so ambitious bugbear shamans are looking for foes outside the Legion.
 
@@ -1905,7 +1905,7 @@ AC 0 \[19\], HD 24 (259 hp), Att 2 × club (4d10 +14), THAC0 4 \[+15\], MV 210' 
 
 Grolantor is a huge hill giant who swings a club called **Dwarfcrusher** and wears belts woven from dwarves' beards. His creed is the persecution of everything smaller than a hill giant. His shamans refuse to admit that other giants are larger than they are. Ettins worship a two-headed version of him, which does not make them any friendlier to hill giants. Deepcairn's dwarves count his followers among their worst enemies.
 
-**Clerics.** Hill giant shamans rise no higher than 7th level; ettin shamans no higher than 3rd.
+**Clerics.** Must be Chaotic. Favored weapon: club. Hill giant shamans rise no higher than 7th level; ettin shamans no higher than 3rd.
 
 **In the Charted World.** The hill giants of the Fennick Hills and the mountains west of Deepcairn honor him, and every dwarf in Deepcairn knows his name. Grolantor's shamans have been seen talking with Durgash's officers, who want giants for the Legion.
 
@@ -1925,7 +1925,7 @@ Vaprak is a hideous mottled brown and green humanoid who prefers to tear his pre
 
 **Powers.** Vaprak regenerates 7 hp per round. When an ogre or troll prays to him before battle, there is a 2% chance he sends them into a berserk rage: +2 to hit and damage, −2 to AC.
 
-**Clerics.** Ogre and troll shamans rise no higher than 3rd level.
+**Clerics.** Must be Chaotic. Favored weapon: none; his shamans fight with their hands, as he does. Ogre and troll shamans rise no higher than 3rd level.
 
 **In the Charted World.** He walks the world when times are troubled. His ogre shamans say the times are troubled now, and they have seen him in the Reach's canyons, eating.
 
@@ -1945,7 +1945,7 @@ Laogzed looks like a cross between a toad and a lizard, covered in loose patches
 
 **Powers.** Laogzed can exhale a *stinking cloud* at will. His skin oozes acid poison: any creature touching him takes 3d6 damage and must save vs. poison at −4. Weapons that touch him must save vs. acid or be destroyed.
 
-**Clerics.** Troglodyte shamans rise no higher than 3rd level.
+**Clerics.** Must be Chaotic. Favored weapon: club. Troglodyte shamans rise no higher than 3rd level.
 
 **In the Charted World.** The troglodytes of the caverns beneath the Reach hold their Shedding of Skins near the shadow elves' tunnels. This year the shed skins were not taken by the god, and the troglodytes are afraid of what that means.
 
@@ -1967,7 +1967,7 @@ Grokhar was a mortal orc king, and he is the only humanoid god known to have bee
 
 **Powers.** Grokhar's war cry gives every orc within 120' +2 to hit and morale 12 for 1 turn. He cannot be surprised, and he rides and shoots as if born in the saddle. Once in a generation, when his people must move or die, he sends a floating gri-gri to lead them, and it always points toward plunder. As a demigod, he can be harmed only by +1 or better weapons and regenerates 1 hp per round.
 
-**Clerics.** Must be Chaotic. Painted Orc shamans wear red war paint and carry gri-gri; they rise no higher than 5th level. Gruumsh's shamans call Grokhar an upstart and a usurper, and the two cults feud bitterly in King Durgash's Legion.
+**Clerics.** Must be Chaotic. Favored weapon: short bow. Painted Orc shamans wear red war paint and carry gri-gri; they rise no higher than 5th level. Gruumsh's shamans call Grokhar an upstart and a usurper, and the two cults feud bitterly in King Durgash's Legion.
 
 **Realm.** None of his own. His spirit rides with the Painted Orcs, and they say he sleeps under the hill where they buried him.
 
@@ -1995,7 +1995,7 @@ Skerrit is the guiding hand of nature that keeps everything in balance, providin
 
 **Powers.** In a forest, everyone attacking Skerrit takes −4 to hit as branches move to block their blows. His spear is +3.
 
-**Clerics.** Centaur shamans rise no higher than 3rd level. Satyrs revere Skerrit but have no clergy.
+**Clerics.** Must be Neutral. Favored weapon: spear. Centaur shamans rise no higher than 3rd level. Satyrs revere Skerrit but have no clergy.
 
 **In the Charted World.** The centaurs of Sylvaine's open glades dance for him each full moon, and they are watching the sapling growing on the beast-men's scar more closely than the elves are. Skerrit's balance means the scar should heal, and the centaurs are not sure this is healing.
 
@@ -2015,7 +2015,7 @@ Skoraeus is the Living Rock, a huge granite figure who lies at the heart of the 
 
 **Powers.** Skoraeus can cast *earthquake* once per round, as a 30th-level caster. He regenerates 5 hp per round while touching raw stone, and he can summon 2d10 stone giants instantly.
 
-**Clerics.** Stone giant shamans rise no higher than 7th level.
+**Clerics.** Must be Neutral. Favored weapon: club. Stone giant shamans rise no higher than 7th level.
 
 **In the Charted World.** Skoraeus hears every vibration that passes through rock, which means he has heard every tremor Deepcairn's watch-priests have counted, and he knows what they mean. His stone giant shamans have stopped coming to the surface. The dwarves of Deepcairn have begun to ask whether they could ask him.
 
@@ -2035,7 +2035,7 @@ Semuanya is the reptilian ideal: neither good nor evil, lawful nor chaotic, conc
 
 **Powers.** He commands all lizards and can summon 3d6 minotaur lizards at will.
 
-**Clerics.** Lizard man shamans copy Semuanya's silence and usually advise avoiding humans, humanoids, and demihumans. They rise no higher than 7th level.
+**Clerics.** Must be Neutral. Favored weapon: spear. Lizard man shamans copy Semuanya's silence and usually advise avoiding humans, humanoids, and demihumans. They rise no higher than 7th level.
 
 **In the Charted World.** The god of the lizard men of the Mirefen, on Callowmere's southern border. Callowmere's drainers want the marsh for farmland, and Semuanya's shamans, who usually advise staying hidden, are beginning to advise something else.
 
@@ -2055,7 +2055,7 @@ Eadro is a being of living water who can take any shape, but usually appears as 
 
 **Powers.** Eadro can summon 2d4 water elementals of 16 HD at will.
 
-**Clerics.** Locathah shamans rise no higher than 3rd level; merman clerics, no higher than 5th. The two peoples share a god but often compete for the same waters.
+**Clerics.** Must be Neutral. Favored weapon: spear (a trident). Locathah shamans rise no higher than 3rd level; merman clerics, no higher than 5th. The two peoples share a god but often compete for the same waters.
 
 **In the Charted World.** The mermen and locathah of the Sea of Ashmaw honor him, and they have kept watch over the sunken city beneath it since before anyone remembers. They have begun to leave the waters near the Isle of Ashmaw, and they will not say why.
 
@@ -2075,7 +2075,7 @@ The Sea Mother appears as a huge woman with a lobster's head and clawed forearms
 
 **Powers.** A creature hit by both of her claws in one round is drawn to her face and must meet her gaze: save vs. spells at −4 or go insane. Once per day she can summon 3d10 giant lobsters (use giant crab stats) and 1d10 water elementals of 16 HD.
 
-**Clerics.** For every 1,000 gp of gems sacrificed, there is a 1% chance she grants a worshipper's request; pearls count double. Kuo-toa clerics rise no higher than 12th level.
+**Clerics.** Must be Chaotic. Favored weapon: spear. For every 1,000 gp of gems sacrificed, there is a 1% chance she grants a worshipper's request; pearls count double. Kuo-toa clerics rise no higher than 12th level.
 
 **In the Charted World.** The kuo-toa of the coastal caves of the Sea of Ashmaw pray to her. They have begun to trade pearls with the drowned one's cult in exchange for human captives.
 
@@ -2095,7 +2095,7 @@ Sekolah always appears as a giant white shark. Sahuagin say he swims in the deep
 
 **Powers.** On an unmodified attack roll of 16 or better, Sekolah swallows a man-sized or smaller creature whole.
 
-**Clerics.** Sahuagin clerics rise no higher than 5th level.
+**Clerics.** Must be Chaotic. Favored weapon: spear (a trident). Sahuagin clerics rise no higher than 5th level.
 
 **In the Charted World.** The sahuagin of the outer reefs beyond Corallis serve him, and they test every new dragon ship of Starwatch Isle by attacking it. Sekolah respects only the largest and fiercest prey. Lately the dragon ships have been sinking sahuagin.
 
@@ -2623,7 +2623,7 @@ Surtur is an immense fire giant with crackling flames for hair, who waits in Jot
 
 **Powers.** Surtur is immune to fire attacks of every kind, and he can be harmed only by +3 or better weapons.
 
-**Clerics.** Fire giant shamans rise no higher than 7th level. Their talisman is a severed head, usually human, cured and dipped in molten steel.
+**Clerics.** Must be Chaotic. Favored weapon: sword. Fire giant shamans rise no higher than 7th level. Their talisman is a severed head, usually human, cured and dipped in molten steel.
 
 **In the Charted World.** Worshipped by the fire giants. Surtur is the face the fire giants and the Northmen give to **Cthuga**, the Living Flame, one of the Unmade (see *Cthuga*), and these stats are the aspect it sends among the giants. This aspect breaks the usual rule (half the god's strength): the fire giants' worship feeds the face itself, and makes it nearly as strong as the Flame. His long wait in Muspelheim, the fire-realm where Cthuga is sealed, is its Binding; the last battle he waits for is the day the Binding fails. The skalds do not know this. (This identification is new to this book.)
 
@@ -2643,7 +2643,7 @@ Thrym is the leader and god of the frost giants. Like Surtur, he waits for the d
 
 **Powers.** Thrym is immune to cold, and he can be harmed only by +3 or better weapons. He has ten brothers, who are like normal frost giants except that each has 100 hp and attacks as a 16 HD monster (THAC0 8 \[+11\]).
 
-**Clerics.** Frost giant shamans rise no higher than 7th level. They often freeze living sacrifices in new ice to placate Thrym.
+**Clerics.** Must be Chaotic. Favored weapon: battle axe. Frost giant shamans rise no higher than 7th level. They often freeze living sacrifices in new ice to placate Thrym.
 
 **In the Charted World.** Worshipped by the frost giants who raid Sundvik. Thrym is the face the frost giants give to **Ithaqua**, the Wind Walker, the Unmade that never slept (see *Ithaqua*): a giant king in white furs is a shape they can bear to look on, and these stats are that aspect. It breaks the usual rules for aspects twice, since Ithaqua is only a demigod and the aspect is stronger than Ithaqua's own form: the frost giants' worship feeds the face, not the Wind Walker behind it. The Fimbulwinter the skalds dread before the last battle is its winter. (This identification is new to this book.)
 
@@ -3029,7 +3029,7 @@ Aphrodite rouses strong passion in mortals and gods alike, and she is beautiful 
 
 **Powers.** Anyone who sees Aphrodite and fails a save vs. spells is charmed and can never attack her. A wave of her hand causes 1d10 damage in pain to anyone who would harm her, with no save.
 
-**Clerics.** Any alignment. They sacrifice doves to her every 10 days and destroy works of art and jewelry on her altar every new moon. Her female clerics must have Charisma 15 or higher, her male clerics Constitution 16 or higher.
+**Clerics.** Any alignment. Favored weapon: none; her clerics use spells only. They sacrifice doves to her every 10 days and destroy works of art and jewelry on her altar every new moon. Her female clerics must have Charisma 15 or higher, her male clerics Constitution 16 or higher.
 
 **In the Charted World.** Popular with the young and the fashionable of the capital, where her temple's festival is the season's great marriage-market, to Hera's open fury. Her priestesses carry more court secrets than Hera's. Theirs are told in bed.
 
@@ -5304,7 +5304,7 @@ These three beings have no fixed form. They feed on all the trouble caused in th
 
 **Powers.** No magic works within 30' of the Gods of Trouble. When they gaze at a being, it fails at whatever it is trying to do (no save). When attacked in any way, they are instantly sent back to the Astral Plane before anything can hurt them.
 
-**Clerics.** Must be Chaotic. The high priest of the cult has the gods' gazing power (save vs. spells allowed).
+**Clerics.** Must be Chaotic. Favored weapon: none. The high priest of the cult has the gods' gazing power (save vs. spells allowed).
 
 **In the Charted World.** Entities that feed on discord; near the Gods of Trouble, magic fails and every effort goes wrong. Callowmere's council has been split seven and seven over the Shattered Reach all year, and its sessions have been plagued by small disasters: lost papers, collapsing benches, a fire in the record room. The cult of the Gods of Trouble has never been so well fed, and its high priest has been seen in the public gallery.
 
@@ -5324,7 +5324,7 @@ Hate appears as a thick gray fog with a few red orbs like eyes in it. Its only p
 
 **Powers.** Hate can control up to 6 beings, as *mass charm*, or wield up to 6 weapons in its tentacles as six 6th-level fighters. Its form is tied to the place where it was raised by a long, tough, silver-red cord that spins out behind it as it hunts. The only way to harm Hate is to cut this cord, which cannot be seen from in front of the cloud and has AC −8 \[27\]. Any hit with a sharp weapon, or a spell such as *magic missile*, cuts it, dispelling Hate until it can be raised again the next night.
 
-**Clerics.** Must be Chaotic.
+**Clerics.** Must be Chaotic. Favored weapon: none; Hate's priests do harm through the fog.
 
 **In the Charted World.** A night fog with burning eyes, raised by Callowmere's darkest cults. Raising it takes a hundred worshippers, and no cult in Callowmere has had a hundred in a generation. This year the fog with red eyes has been seen twice over the lake-port waterfront.
 
@@ -5474,7 +5474,7 @@ AC −2 \[21\], HD 19 (344 hp), Att 3 attacks every 2 rounds × weapon, THAC0 6 
 
 Votishal appears as an ordinary man in all his idols. He was a 14th-level master thief who reformed to serve Law and good, and turned his thieving skills to robbing evil groups for the benefit of the good causes he supported. He was later worshipped for it. If he manifests in the mortal world, he tries to kill every evil being he meets.
 
-**Clerics.** Must be Lawful. Votishal's clerics advance alternately as clerics and thieves. They are very zealous in robbing evil people, especially evil shrines. They stand in direct opposition to the Thieves' Guild and constantly try to bring its members over to their sect, by kidnapping them and brainwashing them in the temple crypts. Their high clerics are always 14th-level clerics and 12th-level thieves. No cleric of the sect can rise above 10th level without carrying off a large amount of riches from an evil temple.
+**Clerics.** Must be Lawful. Favored weapon: sword. Votishal's clerics advance alternately as clerics and thieves. They are very zealous in robbing evil people, especially evil shrines. They stand in direct opposition to the Thieves' Guild and constantly try to bring its members over to their sect, by kidnapping them and brainwashing them in the temple crypts. Their high clerics are always 14th-level clerics and 12th-level thieves. No cleric of the sect can rise above 10th level without carrying off a large amount of riches from an evil temple.
 
 **In the Charted World.** Callowmere's tolerance of every creed makes it the easiest city in the Charted World for dark cults to hide, and Votishal's clerics are the only ones hunting them, for the loot. They have found more of the Unmade's cults than every other temple on the Street of the Gods together, and robbed most of them. The Thieves' Guild hates them. The cults they rob hate them more, and have begun to hunt them in return.
 
@@ -6009,7 +6009,7 @@ These are lesser copies of Cthuga, burning masses 30' across. Their heat deals 1
 
 ## Quick Reference
 
-Every god, demigod, and titan in this book, by region. Tiers are G (greater god), L (lesser god), D (demigod), and T (titan). Heroes, wizards, and creatures are not listed.
+Every god, demigod, and titan in this book, by region. Tiers are G (greater god), L (lesser god), D (demigod), and T (titan); L (T) is a lesser god the Aurelians call a titan, and — marks a god described without statistics. Heroes, wizards, and creatures are not listed.
 
 ### Sylvaine, Deepcairn, the Five Hollows, and the Shattered Reach
 
@@ -6032,7 +6032,7 @@ Every god, demigod, and titan in this book, by region. Tiers are G (greater god)
 | Vaprak | D | Chaotic | Ogres, trolls, hunger | Shattered Reach |
 | Laogzed | D | Chaotic | Troglodytes, filth | Shattered Reach |
 | Grokhar | D | Chaotic | Painted Orcs, war, the long march | Shattered Reach |
-| Skerrit | L | Neutral | Nature's balance, centaurs | Forests |
+| Skerrit | L | Neutral | Nature's balance, forests, the hunt | Forests |
 | Skoraeus Stonebones | L | Neutral | Stone giants, living rock | Mountains |
 | Semuanya | L | Neutral | Lizard men, survival | Mirefen |
 | Eadro | L | Neutral | Locathah, mermen | Seas |
@@ -6060,7 +6060,7 @@ Every god, demigod, and titan in this book, by region. Tiers are G (greater god)
 
 | God | Tier | Alignment | Spheres |
 | --- | --- | --- | --- |
-| Death (the Collector) | G | Neutral | Death, the dying |
+| Death (the Collector) | G | Neutral | Death, the dying, the appointed hour |
 | Kos | G | Neutral | Doom, battle, courage |
 | The Red God | L | Neutral | War, the East |
 | The Gods of Trouble | L | Chaotic | Trouble, failure |
@@ -6088,7 +6088,7 @@ Every god, demigod, and titan in this book, by region. Tiers are G (greater god)
 | Ay Ata | L | Neutral | Moon, months |
 | Geser | D | Lawful | Heroism, demon-slaying |
 
-### Veyrecourt
+### Veyrecourt and Caelanthe
 
 | God | Tier | Alignment | Spheres |
 | --- | --- | --- | --- |
@@ -6286,24 +6286,28 @@ The Unmade are not gods and no land honors them, but they use the god tiers.
 
 Surtur and Thrym, listed with the Norse gods, are the fire and frost giants' faces of Cthuga and Ithaqua.
 
+### Kesaria
+
+| God | Tier | Alignment | Spheres |
+| --- | --- | --- | --- |
+| The Judge of the Dead | D | Lawful | The dead, judgment |
+| The Storm King | — | Neutral | The atmosphere, storms, rain |
+| The Sun-Charioteer | — | Lawful | The sun |
+| The Lotus Lady | — | Neutral | Fortune |
+| The Artificer | — | Neutral | Artifice, craft |
+| The Night Mother | — | Chaotic | Night, thieves, robbers |
+
 ### Beyond the lands
 
 | Power | Tier | Alignment | Spheres |
 | --- | --- | --- | --- |
-| The Judge of the Dead | D | Lawful | The dead of Kesaria, judgment |
 | Tiamat | Dragon | Chaotic | Evil dragons, hoards |
 | Bahamut | Dragon | Lawful | Good dragons, justice |
 | The Founders | Undead wizards | Neutral | Veyre, wizardly rule |
 
-### Powers without statistics of their own
-
-This power is described in full but takes its statistics from another entry.
-
-- **The Collector** · Neutral · the appointed hour of death. Statistics: as Death (Callowmere).
-
 ### Not converted
 
-The Babylonian, Sumerian, Indian, Chinese, Japanese, Finnish, and Arthurian sections of *Deities & Demigods* are not converted. They could serve lands beyond this map.
+The Babylonian, Sumerian, Chinese, Japanese, Finnish, and Arthurian sections of *Deities & Demigods* are not converted, and the Indian section only in part (the Judge of the Dead and Kesaria's other gods). They could serve lands beyond this map.
 
 ## Appendix: Converting AD&D Stats to OSE
 
