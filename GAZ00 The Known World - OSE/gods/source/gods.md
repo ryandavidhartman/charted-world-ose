@@ -67,7 +67,7 @@ In TSR's official Known World, divine power belongs to the Immortals, mortals wh
 
 ## Using Deities in OSE
 
-Every divine being in this book except the two Dragon Powers belongs to one of four tiers, and the tier sets its baseline numbers. Individual gods vary within the ranges below, except Armor Class: each god keeps the AC its myth gives it, so the AC column shows only what is typical.
+Nearly every divine being in this book belongs to one of four tiers, and the tier sets its baseline numbers. The few that do not (the titans, the two wizards the Seven-Eyed Gossip and the Eyeless Witch, and the two Dragon Powers) give every number in their own blocks. Individual gods vary within the ranges below, except Armor Class: each god keeps the AC its myth gives it, so the AC column shows only what is typical.
 
 | Tier | AC | HD | THAC0 | Saves (D/W/P/B/S) | Spell immunity | Harmed only by | Regeneration |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -124,7 +124,15 @@ AC −4 \[23\], HD 28 (224 hp), Att 1 × weapon (damage), THAC0 2 \[+17\], MV 12
 
 **Spheres:** what the god governs. **Symbol:** the holy symbol. **Worshippers:** who prays to them.
 
-A description, special powers, and **Clerics** notes (requirements, favored weapon, taboos, and granted powers) follow each block. Spell references assume the *OSE Player's Book*. A god's own powers sometimes name a spell from older editions that OSE lacks (*power word stun*, *meteor swarm* and the like); the referee adjudicates these by their names.
+A description, special powers, and **Clerics** notes (requirements, favored weapon, taboos, and granted powers) follow each block. Spell references assume the *OSE Player's Book*. A god's own powers sometimes name a spell from older editions that OSE lacks (*power word stun*, *meteor swarm* and the like); the referee adjudicates these by their names, and treats magic items from older editions (a *staff of withering*, a *luckstone*, a *vorpal sword*, a *rod of rulership*) the same way, as the nearest OSE item.
+
+**Rules for every stat block.**
+
+- **Hit points are the god's own.** A god's hp come from its myth, and its HD only sets its tier and saves; the two need not agree (Ra has 300 hp at HD 24). Use the hp.
+- **"Fights as"** names a class whose abilities the god has (a ranger's tracking, a thief's backstab). Its attack roll is always the THAC0 in its block.
+- **"3 attacks every 2 rounds"** means two attacks in odd rounds and one in even rounds.
+- **A weapon with no damage given** deals its OSE damage, plus the god's Strength bonus and any magic bonus.
+- **Spell immunity, regeneration and the weapons that can harm a god** are the tier's, unless the god's block or powers say otherwise. An entry mentions them only when they differ.
 
 ### Favored weapons
 
@@ -1123,7 +1131,7 @@ AC −2 \[21\], HD 24 (300 hp), Att 3 attacks every 2 rounds × bite (3d10), THA
 
 Anubis is the guardian of the dead, who collects their souls and leads them to Osiris's hall, and the keeper of tombs. He appears as a man with the head of a black jackal. Unlike the other gods of Amaret, he never lost his worshippers: the Sabuti of the Sealed Glen in Valdren, a jackal-headed people, have honored him for thousands of years as **Inpu**, and so he alone stands at his full strength. The Sabuti believe they are his children.
 
-**Powers.** Anubis can animate any statue of himself, cast two *charm monster* spells at once, change shape at will, and blink short distances like a blink dog. He hates thieves: if a tomb with his image in it is being robbed, there is a 5% chance he comes to kill the robbers, or 10% if the tomb was consecrated to him by a cleric of 10th level or higher with an offering of 50,000 gp in gems. When a cleric raises someone who worshipped the gods of Amaret from the dead, there is a 20% chance Anubis is angered, and the cleric must undertake a quest to increase his cult's power (no save). He likes best to bite his enemies, for 3d10. He can be harmed only by +2 or better weapons.
+**Powers.** Anubis can animate any statue of himself, cast two *charm monster* spells at once, change shape at will, and blink short distances like a blink dog. He hates thieves: if a tomb with his image in it is being robbed, there is a 5% chance he comes to kill the robbers, or 10% if the tomb was consecrated to him by a cleric of 10th level or higher with an offering of 50,000 gp in gems. When a cleric raises someone who worshipped the gods of Amaret from the dead, there is a 20% chance Anubis is angered, and the cleric must undertake a quest to increase his cult's power (no save). He likes best to bite his enemies, for 3d10.
 
 **Clerics.** Must be Lawful. Favored weapon: staff. Sabuti priests of Inpu count as his clerics.
 
@@ -1301,7 +1309,7 @@ AC 3 \[16\], HD 19 (215 hp), Att 1 × bite (6d10, never misses), THAC0 6 \[+13\]
 
 Apshai is a giant praying mantis, the god of insects. Farmers pray to him not out of love but to keep his plagues away.
 
-**Powers.** Apshai changes shape at will and controls every ordinary insect. He can send a plague of insects against a person, a town, or a whole country. His bite deals 6d10 and never misses. He can be harmed only by +1 or better weapons.
+**Powers.** Apshai changes shape at will and controls every ordinary insect. He can send a plague of insects against a person, a town, or a whole country. His bite deals 6d10 and never misses.
 
 **Clerics.** Any alignment. Favored weapon: sickle.
 
@@ -1407,7 +1415,7 @@ AC −3 \[22\], HD 24 (300 hp), Att 2 × battle axe (3d10 +12), THAC0 4 \[+15\],
 
 Clanggedin is a broad, silver-bearded dwarf in battered plate, always armed, always watching the passes. He is Moradin's war-leader, and dwarves say he stood in the front rank at Stonegate Pass, unseen, beside the dwarves who held it. Every Deepcairn fortress keeps a shrine to him by its gate, where soldiers leave a notched blade after their first battle.
 
-**Powers.** Clanggedin's two axes return to his hands after each throw and strike giants and orcs for double damage. Any dwarf fighting within sight of him is immune to fear. He can be harmed only by +2 or better weapons.
+**Powers.** Clanggedin's two axes return to his hands after each throw and strike giants and orcs for double damage. Any dwarf fighting within sight of him is immune to fear.
 
 **Clerics.** Must be Lawful. Favored weapon: battle axe. Dwarven clerics of Clanggedin rise no higher than 6th level and must have fought in a battle in defense of a dwarf-hold.
 
@@ -1435,7 +1443,7 @@ AC −4 \[23\], HD 24 (320 hp), Att 1 × mattock (4d10 +14), THAC0 4 \[+15\], MV
 
 Dumathoin is silent and patient: a huge dwarf with a beard of stone and eyes like uncut gems. He hides the earth's riches and grants them only to those who mine with care. He also guards the dwarven dead in their stone tombs until Moradin calls them to his forge. Miners in Deepcairn tap three times on a new seam and wait, in case he answers.
 
-**Powers.** Dumathoin moves through solid rock as easily as through air and knows the location of every vein and gem within a mile. Once per day he may *stone to flesh* or *flesh to stone* by touch. He can be harmed only by +2 or better weapons.
+**Powers.** Dumathoin moves through solid rock as easily as through air and knows the location of every vein and gem within a mile. Once per day he may *stone to flesh* or *flesh to stone* by touch.
 
 **Clerics.** Must be Neutral. Favored weapon: mattock or pick. Dwarven clerics of Dumathoin rise no higher than 6th level and may never sell a gem they mined themselves.
 
@@ -1463,7 +1471,7 @@ AC −1 \[20\], HD 19 (200 hp), Att 1 × jeweled dagger (2d10 +8), THAC0 6 \[+13
 
 Abbathor is a dwarf in gold-chased armor, his fingers heavy with rings, who loves treasure for its own sake and hates to see it in anyone else's hands. He was once honored beside the other dwarven gods, but he was cast out for his greed, and he has schemed against them ever since. He is never worshipped openly in Deepcairn.
 
-**Powers.** Abbathor knows the exact value of any treasure he can see. Once per day he may make a hoard appear worthless, or a worthless thing appear precious, to every mortal who looks on it. He can be harmed only by +1 or better weapons.
+**Powers.** Abbathor knows the exact value of any treasure he can see. Once per day he may make a hoard appear worthless, or a worthless thing appear precious, to every mortal who looks on it.
 
 **Clerics.** Must be Chaotic. Favored weapon: dagger. Dwarven clerics of Abbathor rise no higher than 5th level and must keep their faith secret. In Deepcairn, Abbathor's cult is a good source of villains.
 
@@ -1491,7 +1499,7 @@ AC −4 \[23\], HD 30 (350 hp), Att 2 × longbow (2d10) or 2 × sword (3d10 +9),
 
 Corellon is the ideal of the elves: a master of every art and craft, of music and magic, and of war. The god is male, female, both, or neither as it pleases. Elven legend says the elves sprang from drops of Corellon's blood shed in battle against Lolth, then a queen of demons, whom the god drove from the sunlit world. In Sylvaine, Corellon is the patron of the elven king.
 
-**Powers.** Corellon's arrows never miss. The god's +5 sword, forged from a fallen star, always knows which opponent is most dangerous; any other creature that picks it up takes 10d10 damage. Corellon can be harmed only by +3 or better weapons.
+**Powers.** Corellon's arrows never miss. The god's +5 sword, forged from a fallen star, always knows which opponent is most dangerous; any other creature that picks it up takes 10d10 damage.
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: sword. Corellon's elven clerics rise no higher than 7th level and wear a blue crescent-moon talisman. The elves build no temples to Corellon. They worship in natural amphitheaters and forest glades.
 
@@ -1525,7 +1533,7 @@ AC −2 \[21\], HD 24 (317 hp), Att 2 × longbow (slaying arrows), THAC0 4 \[+15
 
 Rillifane's clerics describe him as a vast, ghostly oak whose roots touch the roots of every plant in the world. On the mortal plane he appears as a green-skinned elf in bark armor carrying a bow. He wants every creature to live out its place in nature without abuse, and his followers are deadly enemies of those who hunt for sport or harm trees for no reason. Elderwold, Sylvaine's great forest, is his greatest work in the Charted World, and its elves are his chosen people.
 
-**Powers.** Any creature hit by one of Rillifane's arrows dies, with no saving throw. He can be harmed only by +2 or better weapons.
+**Powers.** Any creature hit by one of Rillifane's arrows dies, with no saving throw.
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: bow. Clerics of Rillifane rise no higher than 7th level. Many neutral wood elves honor Skerrit the Forester alongside him, and the two faiths work together without friction.
 
@@ -1587,7 +1595,7 @@ AC −3 \[22\], HD 24 (290 hp), Att 2 × staff of light (3d10 +6) or 2 × longbo
 
 Aelvorn is the god of the shadow elves, and they made him. When Lolth drowned Umbreth in lava (1290 BC), the elves who survived fled into the deepest tunnels beneath the Shattered Reach, with no god willing to hear them. For nearly two hundred years they prayed into the dark, and in 1104 BC, in the great cavern they named Starhollow, their prayers were answered by a god of their own. He appears as a tall, pale elf with white hair and eyes like lamps, or as a cold light moving through the stone. He is patient, watchful, and jealous: a god of the light that survives underground, of endurance, and of the long memory of wrongs. He has never forgiven the surface elves for living in the sun while his people suffered, and he promises the shadow elves that one day they will walk under the sky again. Aelvorn is new to this book.
 
-**Powers.** Aelvorn sees perfectly in total darkness and hears every word spoken in the shadow elves' caverns. Once per round he can shine a beam of white light from his staff: undead and creatures of the deep take 3d10 damage, and any other creature it strikes must save vs. spells or be blinded for 1d6 turns. Once per day he can fill a cavern with gentle light that heals every shadow elf within it of 2d8 hp. Spiders will not approach him, and Lolth's servants within 60' of him must save vs. spells or flee. He regenerates 3 hp per round while touching living crystal, and he can be harmed only by +2 or better weapons.
+**Powers.** Aelvorn sees perfectly in total darkness and hears every word spoken in the shadow elves' caverns. Once per round he can shine a beam of white light from his staff: undead and creatures of the deep take 3d10 damage, and any other creature it strikes must save vs. spells or be blinded for 1d6 turns. Once per day he can fill a cavern with gentle light that heals every shadow elf within it of 2d8 hp. Spiders will not approach him, and Lolth's servants within 60' of him must save vs. spells or flee. He regenerates 3 hp per round while touching living crystal.
 
 **Clerics.** Must be Neutral. Favored weapon: staff. Shadow elf shamans of Aelvorn (see the DM's Book, *Shadow-elf shamans*) rise no higher than 9th level, higher than the surface elves' clergy, because their god lives so close to his people. The shamans have chosen the shadow elves' kings ever since Ivrandor (1040 BC), and every king is crowned at Aelvorn's temple. Their teaching is that Aelvorn is older than the sun; only the eldest shamans know that he was born of their ancestors' prayers, and they guard that secret closely.
 
@@ -1611,7 +1619,7 @@ AC −2 \[21\], HD 30 (350 hp), Att 3 attacks every 2 rounds × Arumdina (3d10 +
 
 Garl appears as a handsome, golden-skinned gnome whose eyes are always-changing gems. Gnomes tell endless stories of his pranks, most famously how he brought down the Kobold King's cavern on its owner's head. When his people are threatened, though, Garl becomes a grim and clever war leader. He leads a small pantheon of five or six gnomish gods.
 
-**Powers.** Garl's axe, **Arumdina**, is an intelligent +5 mithril battle axe that cuts stone as easily as flesh. Once per day it can heal Garl completely. He can be harmed only by +3 or better weapons.
+**Powers.** Garl's axe, **Arumdina**, is an intelligent +5 mithril battle axe that cuts stone as easily as flesh. Once per day it can heal Garl completely.
 
 **Clerics.** Must be Lawful. Favored weapon: battle axe. Gnome clerics of Garl rise no higher than 7th level. They require offerings of gold, or other precious metals where gold is scarce.
 
@@ -1641,7 +1649,7 @@ AC 2 \[17\], HD 30 (350 hp), Att 3 attacks every 2 rounds × weapon, THAC0 2 \[+
 
 Yondalla has two aspects. As the **Provider**, she makes barren things fertile, and she can make plants and animals grow as fast as she pleases. As the **Protector**, she wards off evil and gives halflings the strength to defend their homes, using her illusions to shield her people. Halflings keep one day a week as **safeday**, a day of rest and play in her honor. In the Five Hollows, the sheriffs' four great feasts each year are also holy days of Yondalla.
 
-**Powers.** Once per round, with a wave of her hand, Yondalla can wither a creature as if struck by three charges from a staff of withering: 1d4+1 damage, 10 years of aging, and one limb shriveled and useless. There is no saving throw. She can be harmed only by +3 or better weapons.
+**Powers.** Once per round, with a wave of her hand, Yondalla can wither a creature as if struck by three charges from a staff of withering: 1d4+1 damage, 10 years of aging, and one limb shriveled and useless. There is no saving throw.
 
 **Clerics.** Must be Lawful. Favored weapon: short sword. Halfling clerics of Yondalla rise no higher than 5th level.
 
@@ -1679,7 +1687,7 @@ AC −1 \[20\], HD 30 (350 hp), Att 1 × spear (3d10 +10 + paralysis), THAC0 2 \
 
 Gruumsh is the chief of the orc gods, a huge one-eyed orc in black plate who carries a flaming torch in one hand and a great iron spear in the other. Ordinary orcs never speak his name and call him He-Who-Watches instead, believing his single eye judges every one of them. In the afterlife, his spirit army of orcs wars forever against Maglubiyet's goblins, and the orcs always win, though the goblin spirits always re-form.
 
-**Powers.** Gruumsh's spear is a +5 weapon; anyone it hits must save vs. paralysis at −4 or be paralyzed. He can be harmed only by +3 or better weapons.
+**Powers.** Gruumsh's spear is a +5 weapon; anyone it hits must save vs. paralysis at −4 or be paralyzed.
 
 **Clerics.** Must be Chaotic. Favored weapon: spear. An orc who would become Gruumsh's shaman must put out their own left eye. The god demands blood, preferably from humans or demihumans, and best of all from elves. Orc shamans rise no higher than 5th level.
 
@@ -1707,8 +1715,6 @@ AC −2 \[21\], HD 30 (350 hp), Att 2 × axe (2d10), THAC0 2 \[+17\], MV 120' (4
 
 Maglubiyet is a huge black goblin with red flames for eyes, sharp fangs, and clawed hands. He is a war god and a great general, and he rules the other goblin gods with an iron hand. He commands the goblin spirit armies in their endless war against Gruumsh's orcs, and his shamans insist he wins every battle. Some referees may prefer to keep him Lawful, as a tyrant of order.
 
-**Powers.** Maglubiyet can be harmed only by +3 or better weapons.
-
 **Clerics.** Must be Chaotic. Favored weapon: battle axe. Maglubiyet demands the sacrifice of creatures with souls, offered on nights of the new moon. Goblin and hobgoblin shamans rise no higher than 7th level.
 
 **Nature.** Order through terror: the goblin war-god who rules his kind with an iron hand and expects every goblin to rule those beneath it the same way.
@@ -1733,7 +1739,7 @@ AC 0 \[19\], HD 24 (219 hp), Att 1 × spear (2d12 +10) and 1 × tail sting (1d6 
 
 Kurtulmak is a giant kobold with steel scales and a poisonous tail. He taught the first kobolds to mine, to lay ambushes, and to loot, and he hates all life except his own people. Above all he hates gnomes, since Garl Glittergold buried him under his own cavern, and he can smell a gnome a mile away.
 
-**Powers.** Kurtulmak's spear is +4. His tail sting forces a save vs. poison or death. He gives off an aura of fear: enemies within 10' must save vs. spells or flee (gnomes save at −4). The scent of a gnome drives him into a killing frenzy. He can be harmed only by +2 or better weapons.
+**Powers.** Kurtulmak's spear is +4. His tail sting forces a save vs. poison or death. He gives off an aura of fear: enemies within 10' must save vs. spells or flee (gnomes save at −4). The scent of a gnome drives him into a killing frenzy.
 
 **Clerics.** Must be Chaotic. Favored weapon: spear. Kobold shamans wear orange robes with a white skull on the chest. They rise no higher than 5th level.
 
@@ -1757,7 +1763,7 @@ AC 0 \[19\], HD 24 (221 hp), Att 1 × morningstar (3d10 +11) or 2 × claw (2d8/2
 
 Hruggek is the battle god of the bugbears and the strongest of their six gods, though he does not rule the others. He appears as a huge bugbear with great fangs and clawed hands and feet, and he dwells in a cave decorated with the heads of his defeated foes.
 
-**Powers.** Hruggek wields a ten-foot +3 morningstar. He can be harmed only by +2 or better weapons.
+**Powers.** Hruggek wields a ten-foot +3 morningstar.
 
 **Clerics.** Bugbear shamans offer Hruggek the blood of their enemies, and a shaman's rank depends on how many foes they have killed. They rise no higher than 5th level.
 
@@ -1773,8 +1779,6 @@ AC 0 \[19\], HD 24 (259 hp), Att 2 × club (4d10 +14), THAC0 4 \[+15\], MV 210' 
 
 Grolantor is a huge hill giant who swings a club called **Dwarfcrusher** and wears belts woven from dwarves' beards. His creed is the persecution of everything smaller than a hill giant. His shamans refuse to admit that other giants are larger than they are. Ettins worship a two-headed version of him, which does not make them any friendlier to hill giants. Deepcairn's dwarves count his followers among their worst enemies.
 
-**Powers.** Grolantor can be harmed only by +2 or better weapons.
-
 **Clerics.** Hill giant shamans rise no higher than 7th level; ettin shamans no higher than 3rd.
 
 ### Vaprak
@@ -1789,7 +1793,7 @@ AC 0 \[19\], HD 19 (198 hp), Att 2 × claw (2d10/2d10) and 1 × bite (1d12), THA
 
 Vaprak is a hideous mottled brown and green humanoid who prefers to tear his prey apart with his claws rather than use weapons. He is always hungry. When times are troubled, he walks the mortal world robbing, killing, and eating whatever he finds.
 
-**Powers.** Vaprak regenerates 7 hp per round. He can be harmed only by +1 or better weapons. When an ogre or troll prays to him before battle, there is a 2% chance he sends them into a berserk rage: +2 to hit and damage, −2 to AC.
+**Powers.** Vaprak regenerates 7 hp per round. When an ogre or troll prays to him before battle, there is a 2% chance he sends them into a berserk rage: +2 to hit and damage, −2 to AC.
 
 **Clerics.** Ogre and troll shamans rise no higher than 3rd level.
 
@@ -1867,7 +1871,7 @@ AC 0 \[19\], HD 24 (380 hp), Att 2 × fist (6d10), THAC0 4 \[+15\], MV 150' (50'
 
 Skoraeus is the Living Rock, a huge granite figure who lies at the heart of the world. He hears everything that happens in places touching rock through the vibrations carried to him. He never goes above ground. His stone giant shamans are aloof and indifferent, suspicious of both Law and Chaos, and they turn away the advances of either.
 
-**Powers.** Skoraeus can cast *earthquake* once per round, as a 30th-level caster. He regenerates 5 hp per round while touching raw stone, and he can summon 2d10 stone giants instantly. He can be harmed only by +2 or better weapons.
+**Powers.** Skoraeus can cast *earthquake* once per round, as a 30th-level caster. He regenerates 5 hp per round while touching raw stone, and he can summon 2d10 stone giants instantly.
 
 **Clerics.** Stone giant shamans rise no higher than 7th level.
 
@@ -1883,7 +1887,7 @@ AC −4 \[23\], HD 24 (211 hp), Att 1 × shell-edged club (2d10 +11), THAC0 4 \[
 
 Semuanya is the reptilian ideal: neither good nor evil, lawful nor chaotic, concerned only with survival. Live long, reproduce, and keep yourself and your kind safe; nothing else matters. He looks like an ordinary lizard man, but stronger and quicker in body and mind. He is the god of the lizard men of the Mirefen, on Callowmere's southern border.
 
-**Powers.** Semuanya regenerates 5 hp per round and can be harmed only by +2 or better weapons. He commands all lizards and can summon 3d6 minotaur lizards at will.
+**Powers.** He commands all lizards and can summon 3d6 minotaur lizards at will.
 
 **Clerics.** Lizard man shamans copy Semuanya's silence and usually advise avoiding humans, humanoids, and demihumans. They rise no higher than 7th level.
 
@@ -1899,7 +1903,7 @@ AC 0 \[19\], or −6 \[25\] in amorphous form, HD 24 (227 hp), Att 1 × weapon, 
 
 Eadro is a being of living water who can take any shape, but usually appears as a locathah or a merman. In battle he often becomes a shapeless mass that lashes out with eight whips of water. His worshippers believe he bathes their gills in the Water of Life before they are born, and watches over their spirits after death.
 
-**Powers.** Eadro can summon 2d4 water elementals of 16 HD at will. He can be harmed only by +2 or better weapons.
+**Powers.** Eadro can summon 2d4 water elementals of 16 HD at will.
 
 **Clerics.** Locathah shamans rise no higher than 3rd level; merman clerics, no higher than 5th. The two peoples share a god but often compete for the same waters.
 
@@ -1915,7 +1919,7 @@ AC −1 \[20\], HD 24 (310 hp), Att 2 × claw (4d6/4d6), THAC0 4 \[+15\], MV 120
 
 The Sea Mother appears as a huge woman with a lobster's head and clawed forearms. She hates humans, demihumans, and humanoids for driving the kuo-toa into the underworld. She demands sacrifices of lobsters, gems, and above all pearls, and on the greatest occasions her clerics drown captured humans in her honor.
 
-**Powers.** A creature hit by both of her claws in one round is drawn to her face and must meet her gaze: save vs. spells at −4 or go insane. Once per day she can summon 3d10 giant lobsters (use giant crab stats) and 1d10 water elementals of 16 HD. She can be harmed only by +2 or better weapons.
+**Powers.** A creature hit by both of her claws in one round is drawn to her face and must meet her gaze: save vs. spells at −4 or go insane. Once per day she can summon 3d10 giant lobsters (use giant crab stats) and 1d10 water elementals of 16 HD.
 
 **Clerics.** For every 1,000 gp of gems sacrificed, there is a 1% chance she grants a worshipper's request; pearls count double. Kuo-toa clerics rise no higher than 12th level.
 
@@ -1931,7 +1935,7 @@ AC 0 \[19\], HD 24 (329 hp), Att 2 × bite (6d10), THAC0 4 \[+15\], MV swim 360'
 
 Sekolah always appears as a giant white shark. Sahuagin say he swims in the deepest seas of the underworld, hunting only the largest and fiercest prey. When the tides are right, the sahuagin feed their weak, crippled, and old to the holy sharks that accompany their clerics.
 
-**Powers.** On an unmodified attack roll of 16 or better, Sekolah swallows a man-sized or smaller creature whole. He can be harmed only by +2 or better weapons.
+**Powers.** On an unmodified attack roll of 16 or better, Sekolah swallows a man-sized or smaller creature whole.
 
 **Clerics.** Sahuagin clerics rise no higher than 5th level.
 
@@ -2141,7 +2145,7 @@ AC −4 \[23\], HD 30 (389 hp), Att 3 attacks every 2 rounds × sword (1d10 +12)
 
 Forseti, Balder's son, lives in a hall of gold and silver and has never told a lie. The gods call on him whenever Odin cannot judge fairly. In Skaldmark, where no ruler stands above the household, disputes between freeholds are settled at assemblies held in Forseti's name.
 
-**Powers.** Forseti detects lies at will. His sword always hits anyone who has lied in the last 7 days, and anyone Chaotic. Evil beings take −1 to hit him, and he gains +2 to hit and damage against them. He can be harmed only by +3 or better weapons.
+**Powers.** Forseti detects lies at will. His sword always hits anyone who has lied in the last 7 days, and anyone Chaotic. Evil beings take −1 to hit him, and he gains +2 to hit and damage against them.
 
 **Clerics.** Must be Lawful. Favored weapon: sword.
 
@@ -2159,7 +2163,7 @@ AC −5 \[24\], HD 30 (388 hp), Att 3 attacks every 2 rounds × two-handed sword
 
 Frey is a Vanir, son of Njord and Skadi, and lord of storms and calms. He rules Álfheim, the land of the elves, and Norse traders like to say that Álfheim is Sylvaine. The elves of Elderwold find this amusing.
 
-**Powers.** Frey's +4 two-handed sword deals 2d10 to most foes, 5d10 to giants, and 10d10 to fire giants. His ship, **Skidbladnir**, carries all the gods and their mounts, sails at 600' per round wherever he commands, and folds into a 1-inch cube when not in use. He can be harmed only by +3 or better weapons.
+**Powers.** Frey's +4 two-handed sword deals 2d10 to most foes, 5d10 to giants, and 10d10 to fire giants. His ship, **Skidbladnir**, carries all the gods and their mounts, sails at 600' per round wherever he commands, and folds into a 1-inch cube when not in use.
 
 **Clerics.** Must be Lawful. Favored weapon: sword. In Austrheim, Frey's priests bless the fields before each sowing.
 
@@ -2177,7 +2181,7 @@ AC −3 \[22\], HD 30 (339 hp), Att 1 × sword, THAC0 2 \[+17\], MV 180' (60') /
 
 Freya, Frey's twin, is a Vanir and the leader of the Valkyries, who sometimes rides with them to choose the slain from the greatest battles. She often travels as a falcon, using a cloak of falcon feathers, or in a chariot drawn by two great cats (AC 5 \[14\], HD 5, 30 hp, Att 2 × claw (1d8) and 1 × bite (1d12), MV 180' (60')).
 
-**Powers.** Freya casts all fire spells as a 30th-level caster, and fire cannot harm her. She can remove any curse with a touch and change into any bird at will. She fights with a +3 *frost brand*. Her necklace, **Brisingamen**, is worth a million gold pieces and glows whenever a lie is told near her. She can be harmed only by +3 or better weapons.
+**Powers.** Freya casts all fire spells as a 30th-level caster, and fire cannot harm her. She can remove any curse with a touch and change into any bird at will. She fights with a +3 *frost brand*. Her necklace, **Brisingamen**, is worth a million gold pieces and glows whenever a lie is told near her.
 
 **Clerics.** Must be Lawful. Favored weapon: sword.
 
@@ -2213,7 +2217,7 @@ AC −3 \[22\], HD 24 (329 hp), Att 3 attacks every 2 rounds × weapon, THAC0 4 
 
 Idun guards the Apples of Youth, which the gods eat to stay immortal. She keeps them in a small wicker chest that is always full and holds any number of apples.
 
-**Powers.** Each bite of one of her apples removes 10 years of age and restores up to 50 hp. She can be harmed only by +2 or better weapons.
+**Powers.** Each bite of one of her apples removes 10 years of age and restores up to 50 hp.
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: staff. Clerics of Idun are the only Norse clerics who heal freely. In the North they are welcome in every hall, and they always travel with a jarl's war band.
 
@@ -2231,7 +2235,7 @@ AC −4 \[23\], HD 24 (349 hp), Att 2 × sword (3d10 +11), THAC0 4 \[+15\], MV 1
 
 Sif is Thor's wife. She dresses in white and silver, and her golden hair was a gift from the dwarves. She fights with a +3 sword.
 
-**Powers.** Sif is immune to magical control, and she can be harmed only by +2 or better weapons. A 1st-level fighter devoted to her who prays to her before a battle has a 1% chance of receiving a *bless*.
+**Powers.** Sif is immune to magical control. A 1st-level fighter devoted to her who prays to her before a battle has a 1% chance of receiving a *bless*.
 
 **Clerics.** Any alignment. Favored weapon: sword.
 
@@ -2267,7 +2271,7 @@ AC −4 \[23\], HD 24 (379 hp), Att 2 × vorpal sword (25 damage), or 4 × (50 d
 
 Modi, another son of Thor, is always at the front of any battle. His *vorpal* blade deals a flat 25 damage per hit, and can behead as normal.
 
-**Powers.** Modi's allies within 270' deal +4 damage per hit. He is immune to magical control and illusions, and he always knows the best moment to retreat and regroup. Once he loses half his hp, he goes berserk, doubling his attacks and damage. He can be harmed only by +2 or better weapons.
+**Powers.** Modi's allies within 270' deal +4 damage per hit. He is immune to magical control and illusions, and he always knows the best moment to retreat and regroup. Once he loses half his hp, he goes berserk, doubling his attacks and damage.
 
 **Clerics.** Any alignment. Favored weapon: sword. The berserkers of Vesthavn and Austrheim count Modi as their own god.
 
@@ -2285,7 +2289,7 @@ AC −3 \[22\], HD 24 (380 hp), Att 2 × iron shoe (8d10), THAC0 4 \[+15\], MV 2
 
 Vidar, a son of Odin, is a silent pillar of strength when the gods need him. He speaks only when he must, and in as few words as possible. He hates evil, and when the gods do not need him he fights it his own way.
 
-**Powers.** Vidar's iron shoe pins anything he steps on until he chooses to let it go; anything pinned cannot fight or cast spells. At will, he can make a 240' radius around himself completely silent; nothing can dispel it. He can be harmed only by +2 or better weapons.
+**Powers.** Vidar's iron shoe pins anything he steps on until he chooses to let it go; anything pinned cannot fight or cast spells. At will, he can make a 240' radius around himself completely silent; nothing can dispel it.
 
 **Clerics.** Any alignment. Favored weapon: club. They take vows of silence.
 
@@ -2353,7 +2357,7 @@ AC −4 \[23\], HD 30 (300 hp), Att 3 attacks every 2 rounds × weapon, THAC0 2 
 
 Loki lives among the gods in Asgard but is the most likely of them to betray them to the giants. He is Odin's blood-brother, and his cleverness has saved the gods from destruction more than once, so they tolerate him. He always wears red and black, even in disguise. His children are the Fenris Wolf, the Midgard Serpent, and Hel.
 
-**Powers.** Loki can change shape at will, but prefers to use *suggestion*: anyone who looks at him for 3 rounds or more loses their saving throw against it, and spell immunity does not help. He is immune to fire and to magical control; illusions affect him only if cast by a being above 20th level. His boots combine *water walking*, *flying*, and *speed*. He can be harmed only by +3 or better weapons.
+**Powers.** Loki can change shape at will, but prefers to use *suggestion*: anyone who looks at him for 3 rounds or more loses their saving throw against it, and spell immunity does not help. He is immune to fire and to magical control; illusions affect him only if cast by a being above 20th level. His boots combine *water walking*, *flying*, and *speed*.
 
 **Clerics.** Must be Chaotic. Favored weapon: dagger. Loki's cults hide in the northern kingdoms, and a priest of Loki makes a good hidden villain at a jarl's court.
 
@@ -4313,7 +4317,7 @@ AC −2 \[21\], HD 30 (376 hp), Att 2 × battle axe (7d6 +14 + paralysis), THAC0
 
 In the mortal world, Xiombarg appears as a slim young woman who wields a great double-edged battle axe. Like Arioch, she craves blood and souls, and she may respond favorably to proper sacrifices.
 
-**Powers.** Xiombarg changes shape at will and can be harmed only by +3 or better weapons. Her +4 axe glows with a light-blue radiance, and anyone it hits must save vs. paralysis or be paralyzed.
+**Powers.** Her +4 axe glows with a light-blue radiance, and anyone it hits must save vs. paralysis or be paralyzed.
 
 **Clerics.** Must be Chaotic. Favored weapon: battle axe. Like Arioch, she is served in Veyrecourt by pacts, not priests. Her few clerics elsewhere take a new name every year and never speak the old one again.
 
@@ -4586,7 +4590,6 @@ AC −2 \[21\], HD 19 (150 hp), Att 1 × lead mace (9d10), THAC0 6 \[+13\], MV 1
 **S** 23 **I** 20 **W** 20 **D** 21 **C** 22 **Ch** 19
 
 Roofdrak looks like a giant wolfhound, 13' tall, who stands upright and has paws that can grip. He can sense anything within the senses of any dog, and in battle can summon 1d100 dire wolves to fight beside him. He fights as a 15th-level ranger and a 10th-level bard. Spell immunity 10%.
-
 
 ### Magic items
 
@@ -5406,7 +5409,7 @@ AC 4 \[15\], HD 24 (400 hp), Att 1 × tentacle (see below), THAC0 4 \[+15\], MV 
 
 Shub-Niggurath is a pool of gray, seething matter a hundred feet across, deep in caverns beneath the Shattered Reach. It never stops bubbling, and from its surface rise mouths, limbs, eyes, and whole living things. Each round, 1d100 small monsters crawl, flop, or flap out of it into the caverns above, and the pool grows mouths to eat those that fall back in. It is the prison the Introduction speaks of: the Shattered Reach is the scar of its binding, and some sages say the endless hordes of orcs and goblins that pour out of it are its distant children.
 
-**Powers.** Shub-Niggurath can be harmed only by +2 or better weapons. It is intelligent and senses thought, and it knows when enemies come within 1,000'. It then begins to make a defender each round, rolled on 1d6: 1 byakhee, 2 Deep One, 3 Great Race, 4 mi-go, 5 Primordial One, 6 shoggoth. Once per turn it lashes out with a huge tentacle at an enemy within 30'; a creature hit is dragged into the pool and becomes part of it unless it rolls d100 equal to or under its Strength score. It can strike this way and make monsters in the same round. Its body cannot leave the caverns, but its mind travels the world, working evil and aiding its worshippers.
+**Powers.** It is intelligent and senses thought, and it knows when enemies come within 1,000'. It then begins to make a defender each round, rolled on 1d6: 1 byakhee, 2 Deep One, 3 Great Race, 4 mi-go, 5 Primordial One, 6 shoggoth. Once per turn it lashes out with a huge tentacle at an enemy within 30'; a creature hit is dragged into the pool and becomes part of it unless it rolls d100 equal to or under its Strength score. It can strike this way and make monsters in the same round. Its body cannot leave the caverns, but its mind travels the world, working evil and aiding its worshippers.
 
 **Clerics.** Shub-Niggurath's priests must be Chaotic. They may cast *charm monster* once per day on a creature born of the pool.
 
@@ -5522,7 +5525,7 @@ The Primordial Ones made shoggoths as servants, and the shoggoths rose and destr
 
 AC −2 \[21\], HD 16, Att 1 × heat ray (2d10), THAC0 8 \[+11\], MV 240' (80'), SV D4 W5 P6 B5 S8, ML 10, AL Chaotic, XP 4,200, NA 1d4
 
-These are lesser copies of Cthuga, burning masses 30' across. Their heat deals 10 damage each round to every creature within 20 yards, and each round they can fire a ray of heat. They can be harmed only by +2 or better weapons. One of their duties is to appear when Cthuga is called but too busy or unwilling to come. Spell immunity 10%.
+These are lesser copies of Cthuga, burning masses 30' across. Their heat deals 10 damage each round to every creature within 20 yards, and each round they can fire a ray of heat. One of their duties is to appear when Cthuga is called but too busy or unwilling to come. Spell immunity 10%.
 
 ### Relics and forbidden books
 
