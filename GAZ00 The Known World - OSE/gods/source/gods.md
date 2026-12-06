@@ -4305,15 +4305,15 @@ The Thunder Bird is a great bird 12' tall that warns of great disaster. It often
 
 **Powers.** Each round, the Thunder Bird can cast one *lightning bolt* (30 damage, save vs. spells for half) at any target 150' to 900' away. It is never surprised; when it is ready to attack, its wings beat together with the sound of thunder. Spell immunity 32%.
 
+**In the Charted World.** It has been seen this year over the edge of the southern jungle, circling, and it has not come down. The clans say it waits for an evil great enough to fight.
+
+**Hooks.** A Thunder Bird feather, as long as a spear, has fallen in a village square, and the village's shaman says it points to the evil the bird has come to fight.
+
 ## The Gods of the Mistveil Isles
 
 What little the mainland knows of the Mistveil Isles, a thousand miles out to sea, is buried in myth and superstition. Sailors' tales speak of jungle islands crowned with stepped pyramids, ruled by priest-kings who serve gods that came from the stars. Those gods are drawn from the Central American pantheon of *Deities & Demigods*, which is based on the religions of the Aztec and Maya. Those peoples' descendants are very much alive today, and referees should treat the Mistveil temple-cities as a fictional culture of their own.
 
 These gods are neither better nor worse than those of other pantheons, but they are stranger: they are not moved by anything like human thoughts and feelings, and act only on their own inscrutable motives.
-
-**In the Charted World.** It has been seen this year over the edge of the southern jungle, circling, and it has not come down. The clans say it waits for an evil great enough to fight.
-
-**Hooks.** A Thunder Bird feather, as long as a spear, has fallen in a village square, and the village's shaman says it points to the evil the bird has come to fight.
 
 ### A world apart
 
@@ -4326,6 +4326,8 @@ Like every pantheon, these gods were born of their peoples' prayers in the War o
 **Pyramids and rites.** Every temple is a stepped pyramid with entrances at the base on all four sides and an altar at its top. Rites are held every 20 days, and the people are forced to attend. Sacrifices take many forms: food in spring and autumn, and captives before and after battles and during the rainy season.
 
 **Divine punishment.** These gods punish their clerics swiftly. Small mistakes, such as breaking a temple law or losing a duel, cost the cleric wealth or experience points. Major failures, such as losing a battle, failing a quest, or changing alignment, strip the cleric of all possessions and levels, and they must start again at 1st level.
+
+**The New Fire.** Every fifty-two years, the priests teach, the world may end. On the last night of the cycle every fire on the isles is put out, and the priests of the Old God drill a new fire on the chest of a captive at the top of his greatest pyramid. If it catches, runners carry it to every hearth and the world goes on; if it does not, the sun will not rise. The cycle ends in 1000 AC. Whichever sect's priest lights the New Fire commands the isles for the next fifty-two years, and every sect means it to be theirs.
 
 **The four directions.** At 1st level, every cleric chooses a compass direction to pray toward, meditate toward, and begin their quests toward. Afterward, any attack or spell they aim in that direction gains +1 to hit, or −1 to the target's saving throw. When a cleric's facing is not chosen by circumstance, the referee rolls 1d4 to determine it. Clerics of the east wear red, of the south yellow, of the west black, and of the north white.
 
@@ -4409,6 +4411,10 @@ Tlaloc has great tusks and goggling eyes, and dresses all in black except for a 
 
 **Clerics.** Must be Chaotic. Favored weapon: club.
 
+**In the Charted World.** His sect takes the most captives on the isles, for the rainy season, and so has the most to offer whichever sect it backs on the night of the New Fire. Tlaloc's priests have offered their captives to the Old God's priests, for a price. They have not said the price aloud.
+
+**Hooks.** The rains have failed on one island for a whole season, and Tlaloc's priests blame a foreign ship that anchored there, and want its crew.
+
 ### Mictlantecuhtli
 
 **Mictlantecuhtli** (Lord of Death) · *Greater god* · Chaotic
@@ -4457,6 +4463,14 @@ Huhueteotl looks like a demon with a humanoid body and a reptile's face, wreathe
 
 **Clerics.** Must be Chaotic. Favored weapon: club.
 
+**Nature.** The oldest fire, the hearth and the volcano both: the god who keeps the world lit and could let it go out.
+
+**In the Charted World.** The lord of the New Fire, and so, in 1000 AC, the most important god on the isles. His priests have drilled the New Fire for as long as the count of days has been kept. This cycle the other sects mean to take the rite from them. His priests have answered by gathering the finest captives they can find, from other islands and from the sea, for the night when every fire goes out.
+
+**Relationships.** Older than the other gods of the isles, and respected by all of them. Tlaloc's priests have offered his an alliance against the rest, and his are deciding what it costs.
+
+**Hooks.** A Saltmere ship's crew was taken whole from a beach in the Mistveil, and one sailor escaped with word that the priests are choosing which of them will be the New Fire's captive. A priest of the Old God has fled the isles in a canoe with the fire-drill, and he means to light the New Fire somewhere no rival sect can reach.
+
 ### Camaxtli
 
 **Camaxtli** (Lord of Fate) · *Greater god* · Neutral
@@ -4472,6 +4486,10 @@ Camaxtli looks like a man. He can see the past and future of any being and uses 
 **Powers.** Camaxtli can look into a being's past, find the force that did it the most physical harm, and recreate that force to deal exactly the same damage again. In any light, he regenerates 5 hp per round. If 500,000 gp or more in precious metals is sacrificed to him, there is a 25% chance he favors the giver and does what he can to help for a short time. The offering is always cast into the beyond by the most powerful means available, such as *teleport* or *wish*.
 
 **Clerics.** Any alignment. Favored weapon: club.
+
+**In the Charted World.** Camaxtli sees the past and future of any being, so his priests are the only people on the isles who know whether the New Fire will catch. They are not saying. They are selling small pieces of the answer to every sect in turn, and Camaxtli, who cannot kill, is letting them.
+
+**Hooks.** A priest of Camaxtli has come aboard a foreign ship asking to be taken to the mainland, because he has seen what happens on the night of the New Fire and he does not want to be there.
 
 ### Itzamna
 
@@ -4489,6 +4507,14 @@ Itzamna usually appears as a toothless old man with sunken cheeks, leaning on a 
 
 **Clerics.** Must be Lawful. Favored weapon: staff. They cast only spells of blessing and healing, and spells of written symbols, and avoid combat unless they have no other choice. They wear few garments, or just a coarse robe, and carry a staff and a medicine pouch, often with a red hand necklace. They are usually excellent scribes. Their ceremonies are held throughout the year, especially at planting, with sweet balsam burned and small animals offered.
 
+**Nature.** Mercy with a long memory: the old healer who pleads for people before the other gods, and who knows exactly how much each plea costs.
+
+**In the Charted World.** Itzamna's clerics are the isles' scribes and healers, and the only Mistveil clergy who have ever been kind to outsiders. The few Saltmere sailors who came home from the isles owe their lives to his healers. His clerics also keep the count of days, and lately they have found that someone has altered it. The New Fire is set for the wrong night, and only Itzamna's scribes know. If they say so, they will be telling the isles that one of the other sects is lying, and Itzamna's father is Tezcatlipoca.
+
+**Relationships.** Tezcatlipoca's son, who softens his father's dealings with people and calls on him only in despair. The other sects need his healers and distrust his scribes.
+
+**Hooks.** A scribe of Itzamna smuggles a page of the count of days aboard a foreign ship and begs the party to take it to someone, anyone, on the mainland who can read it. A Saltmere sailor healed by Itzamna's clerics twenty years ago has received a red hand, wrapped in bark-paper, and he says it means his debt is called.
+
 ### Huitzilopochtli
 
 **Huitzilopochtli** (Lord of War) · *Lesser god* · Neutral
@@ -4504,6 +4530,10 @@ Huitzilopochtli is usually shown fully armed in blue jade armor, with a bright r
 **Powers.** Any attack made against Huitzilopochtli from behind turns back on the attacker and never misses. Sacrifices are made to him only in battle, and only by fighting clerics. When he chooses to appear in a battle (5% chance), he takes the body of a dead warrior who won great victories in that battle or in the past. Whatever the outcome, that warrior is raised afterward and lives a long and lucky life, with +3 on all saves.
 
 **Clerics.** Any alignment. Favored weapon: battle axe. His clerics fight in the front ranks.
+
+**In the Charted World.** The New Fire needs captives, and Huitzilopochtli's clerics fight in the front ranks to take them. His war canoes have begun to raid beyond the isles, along the sea lanes the Saltmere and Corallis ships use.
+
+**Hooks.** A Corallis fishing fleet has lost three boats to canoes painted blue, and the survivors say the raiders took prisoners and not fish.
 
 ### Xochipilli
 
@@ -4521,6 +4551,10 @@ Xochipilli almost always appears as a young man, often wandering among the peopl
 
 **Clerics.** Any alignment. Favored weapon: hand axe.
 
+**In the Charted World.** A Saltmere bosun once found an empty temple in the isles with fresh flowers on the altar and no one anywhere. It was Xochipilli's. His people play a game of chance with strangers: they hide, and whoever finds them wins the god's luck, or loses it.
+
+**Hooks.** The party finds fresh flowers on an altar in an empty temple, and a pair of dice beside them. A Mistveil gambler has turned up in a Saltmere dice-house, winning, and the house wants to know how.
+
 ### Chalchiuhtlicue
 
 **Chalchiuhtlicue** (Lady of the Jade Skirt, Goddess of Running Water) · *Lesser god* · Neutral
@@ -4536,6 +4570,10 @@ Chalchiuhtlicue is Tlaloc's wife, a goddess of water, life, and chaste love. In 
 **Powers.** To save the lives of devout worshippers, she can turn 3d100 beings into any single form she wishes, usually fish. Her proper sacrifice is jade thrown into one of several bottomless mountain pools by the light of the full moon, with no other being within a mile; the finer the jade, the better the answer. A cleric performing this rite for someone in need has a 25% chance of success; an ordinary worshipper has 1%. It may be tried four times a year.
 
 **Clerics.** Any alignment. Favored weapon: dagger.
+
+**In the Charted World.** The one Mistveil goddess who helps anyone of any alignment who keeps her forms, and so the one a shipwrecked sailor on the isles might pray to and be heard. The forms are exacting, and Itzamna's scribes are the only ones who will teach them to a stranger.
+
+**Hooks.** A spring has risen in a Saltmere village square overnight, its water green as jade, and a sailor who was once wrecked on the isles weeps when he sees it.
 
 ### Camazotz
 
@@ -4553,6 +4591,14 @@ Camazotz appears as a huge bat, always surrounded by a thousand ordinary bats. H
 
 **Clerics.** Must be Chaotic. Favored weapon: club.
 
+**Nature.** The dark of the caves and the hunger that comes out of them at dusk. He is not a god of evil so much as of the night's appetite.
+
+**In the Charted World.** The Mistveil's islands are riddled with caves, and at dusk the bats come out of them until the sky goes dark. Camazotz's priests rule the night. A crew that puts in after dusk does not come back, and that is the oldest rule a Saltmere sailor knows about the isles. On the night of the New Fire, when every fire on the isles is out, the night will be Camazotz's from end to end. His priests have been saying so, and the other sects have begun to wonder what they mean by it.
+
+**Relationships.** No sect's ally. Tlaloc's priests feed him insects in the rainy season, and Itzamna's ask him for mercy and sometimes get it.
+
+**Hooks.** A ship came back from the Mistveil with every hand alive and every lantern lit, and its captain refuses to let the lanterns go out, even at noon. A cave on a Corallis islet has filled with bats in a single night, and a priest in a bat-skin cloak is waiting in it for someone.
+
 ### Tlazolteotl
 
 **Tlazolteotl** (Lady of Vice) · *Lesser god* · Chaotic
@@ -4569,6 +4615,10 @@ When Tlazolteotl is at ease, she appears as a beautiful woman who inspires desir
 
 **Clerics.** Must be Chaotic. Favored weapon: dagger.
 
+**In the Charted World.** She tempts the righteous, but she also takes sins away: on the isles her priests hear confessions and eat the sins, and before the New Fire everyone confesses. So her priests know every secret on the isles, and this year, for the first time, they are selling them.
+
+**Hooks.** A Mistveil priestess of Tlazolteotl, shipwrecked on the mainland, offers to take away one of the party's sins, and what she does with it is her own business.
+
 ### Hunapu and Xbalanque
 
 **Hunapu and Xbalanque** (the Hero Twins) · *Heroes* · Lawful
@@ -4580,6 +4630,10 @@ AC 2 \[17\], Fighter 10 (150 hp each), Att 3 attacks every 2 rounds × axe (1d10
 **Casts as:** druid 10, magic-user 8; fights as ranger 10.
 
 These twin brothers are famed for their thirst for revenge. Their father was killed by the lords of the underworld, so they went down into the underworld themselves and defeated those lords in games and in battle. Twin heroes like these could be the Mistveil's best hope against its darker gods, or the guides who lead adventurers through the islands.
+
+**In the Charted World.** Twin brothers born on the isles are taken by the temples and raised apart, in case they are the Hero Twins come again. This year, with the New Fire coming, a pair has been found who were never separated: they grew up together on a ballcourt, and they have beaten every priest who has challenged them.
+
+**Hooks.** The twins of the ballcourt have stolen a canoe and come to the mainland, looking for allies before the New Fire. Every sect on the isles is looking for them.
 
 **Powers.** The twins are experts with the blowgun and can hit with poisoned darts up to 600' away (short range 150', medium 300'). In melee they fight with axes, but try hard not to be drawn into close combat. They resist cold and fire, subtracting 1 from every die of cold or fire damage they take.
 
