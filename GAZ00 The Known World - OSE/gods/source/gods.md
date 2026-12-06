@@ -2199,7 +2199,11 @@ Frigga controls all forms of weather and can see any place that a breeze blows t
 
 **Clerics.** Must be Lawful. Favored weapon: staff. In Skaldmark, every farmstead keeps a shrine to her by the hearth.
 
-**In the Charted World.** Odin's wife, honored by wives and mothers.
+**Nature.** She knows every fate, and says nothing. The sagas say that, and so do the wives who pray to her.
+
+**In the Charted World.** The goddess of the hearth and the match, and so of the North's politics. King Sigurd of Vesthavn keeps his neighbors quiet with marriages, and every one of them is made at Frigga's shrine. Her priestesses are the best-informed women in three kingdoms, since they know who is marrying whom and why. The skalds say Frigga knows how the song of the end really ends, and has never told.
+
+**Hooks.** A Vesthavn bride whose wedding would end a Sundvik feud has vanished from Frigga's shrine on the eve of the rite, and her priestesses know where she went. A breeze through a farmstead's shutters carries a woman's voice warning of a storm, and the next morning is the calmest of the year.
 
 ### Thor
 
@@ -2279,7 +2283,9 @@ Balder is the fairest of the gods and lives in his hall of Breidablik. Everythin
 
 **Clerics.** Must be Lawful. Favored weapon: sword.
 
-**In the Charted World.** The best-loved of the gods, whose death in the sagas foretells the end.
+**In the Charted World.** The best-loved of the gods, whose death in the song of the end is its first sign. Every skald in the North watches for it. Since the Hearthcrown began to warm in 961, Balder's few clerics have argued, in public and bitterly, over whether Balder is already dead. Lately the side that says yes has been winning.
+
+**Hooks.** A young Sundvik jarl has fought nine duels without a scratch, and his men call him Balder-born; someone has paid a blind man to throw a dart of mistletoe at his next feast. A cleric of Balder asks the party to find a sprig of mistletoe that grew in Vesthavn's royal grove, before someone else does.
 
 ### Heimdall
 
@@ -2297,7 +2303,9 @@ Heimdall guards the bridge to Asgard. His senses are so sharp that he can hear g
 
 **Clerics.** Must be Lawful. Favored weapon: sword. They are favored as watchmen in jarls' halls.
 
-**In the Charted World.** The watchman of the gods, honored by sentries and coast-wardens.
+**In the Charted World.** The watchman of the gods, honored by sentries and coast-wardens. In 961 a red dragon came down the coast north of Vesthavn, and Heimdall's coast-wardens did not see it until it was asking a fishing village its question. They have not forgiven themselves, and their watch has never been tighter.
+
+**Hooks.** A coast-warden of Heimdall swears he heard a ship's keel grind on the shingle below his tower in the night, and in the morning there was no ship and no mark.
 
 ### Forseti
 
@@ -2315,7 +2323,9 @@ Forseti, Balder's son, lives in a hall of gold and silver and has never told a l
 
 **Clerics.** Must be Lawful. Favored weapon: sword.
 
-**In the Charted World.** Called on to settle feuds without bloodshed.
+**In the Charted World.** Tyr hears an oath and sees that it is kept; Forseti finds the settlement both sides can live with. In the Skaldmark, where no one rules, every assembly sits in Forseti's name. For fifty years his priests have offered to judge which jarl should lead the Sundvik league, and for fifty years no jarl has accepted, because Forseti has never told a lie and his judgment could not be argued with.
+
+**Hooks.** One Sundvik jarl has finally accepted Forseti's judgment, and his rivals are trying to make sure the priest never reaches the assembly. Two Skaldmark freeholders, whose feud began over a boundary stone, ask the party to carry the stone to Forseti's priests for judgment, and each pays the party privately to lose it.
 
 ### Frey
 
@@ -2333,7 +2343,9 @@ Frey is a Vanir, son of Njord and Skadi, and lord of storms and calms. He rules 
 
 **Clerics.** Must be Lawful. Favored weapon: sword. In Austrheim, Frey's priests bless the fields before each sowing.
 
-**In the Charted World.** Farmers pray to him for good harvests.
+**In the Charted World.** Farmers pray to him for good harvests. Austrheim's raiders eat what its farmers grow, and its farmers have begun to say that a land that lives by raiding has turned its back on Frey. Frey's priests have stopped arguing with them.
+
+**Hooks.** Austrheim's sowing blessing has failed for the first time in a generation, and Frey's priest says the god will bless no field this year until a raider gives back what he took.
 
 ### Freya
 
@@ -2351,7 +2363,9 @@ Freya, Frey's twin, is a Vanir and the leader of the Valkyries, who sometimes ri
 
 **Clerics.** Must be Lawful. Favored weapon: sword.
 
-**In the Charted World.** Leader of the Valkyries in some tellings; seeresses serve her.
+**In the Charted World.** Leader of the Valkyries in some tellings, and the goddess of the seeresses who travel from hall to hall, telling fortunes for a meal and a bed. This year every seeress in the North has given the same prophecy at every hall, in the same words, and none of them remembers saying it.
+
+**Hooks.** A seeress of Freya has given the prophecy in the party's hearing, and the jarl whose hall it was wants to know what it means before his rivals do.
 
 ### Bragi
 
@@ -2369,7 +2383,9 @@ Bragi is the gods' poet, husband of Idun. Every jarl's hall in the north keeps a
 
 **Clerics.** Must be Lawful. Favored weapon: sword. Each skald of Bragi has a 5% chance, at their first performance before more than 50 listeners, to receive a vision revealing the nearest lost treasure.
 
-**In the Charted World.** Patron of skalds.
+**In the Charted World.** Patron of the skalds who sing the song of the end, and so, without knowing it, of the North's only memory of the Binding (see the chapter opening, and *The Binding* in the DM's Book). Bragi's skalds change no word of the song, by the god's law. That is why it has survived.
+
+**Hooks.** A young skald of Bragi has begun singing a verse of the song of the end that no one taught him. The old skalds want him silenced, and he will not stop.
 
 ### Idun
 
@@ -2387,7 +2403,9 @@ Idun guards the Apples of Youth, which the gods eat to stay immortal. She keeps 
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: staff. Clerics of Idun are the only Norse clerics who heal freely. In the North they are welcome in every hall, and they always travel with a jarl's war band.
 
-**In the Charted World.** Keeper of the apples that keep the gods young.
+**In the Charted World.** Keeper of the apples that keep the gods young, and patron of the only Norse clerics who heal. Austrheim's war bands carry Idun's clerics with them into Aurelion's wars, and they are much of the reason Austrheim's raiders come home. Aurelion's enemies have noticed, and they have begun to kill the healers first.
+
+**Hooks.** A cleric of Idun has been captured by an Aurelian enemy and is being held for ransom, and Austrheim's king will not pay it, because paying would show what she is worth.
 
 ### Sif
 
@@ -2405,7 +2423,9 @@ Sif is Thor's wife. She dresses in white and silver, and her golden hair was a g
 
 **Clerics.** Any alignment. Favored weapon: sword.
 
-**In the Charted World.** Shieldmaidens honor her.
+**In the Charted World.** Shieldmaidens honor her, and in the Skaldmark, where every hand defends its own wall, many freeholders' daughters are trained in her name. Vesthavn has outlawed shieldmaidens in its royal guard, and Sif's clerics have not let it forget.
+
+**Hooks.** A Vesthavn shieldmaiden dismissed from the royal guard asks the party to help her prove herself to Sif, in a trial her clerics will not describe.
 
 ### Magni
 
@@ -2423,7 +2443,9 @@ Magni, a son of Thor, is strong beyond any normal measure. He can bend anything 
 
 **Clerics.** Any alignment. Favored weapon: hammer.
 
-**In the Charted World.** Thor's son, honored at contests of strength.
+**In the Charted World.** Thor's son, honored at contests of strength. Every Thing in the North ends in Magni's games, and a jarl who wins one is listened to at the next.
+
+**Hooks.** A champion of Magni's games has been beaten for the first time in seven years, by a stranger who would not give his name and left no footprints in the mud.
 
 ### Modi
 
@@ -2441,7 +2463,9 @@ Modi, another son of Thor, is always at the front of any battle. His *vorpal* bl
 
 **Clerics.** Any alignment. Favored weapon: sword. The berserkers of Vesthavn and Austrheim count Modi as their own god.
 
-**In the Charted World.** Patron of berserkers.
+**In the Charted World.** Patron of berserkers, whom Vesthavn, orderly and modern, would rather do without. King Sigurd has outlawed berserking in his harbor towns. Modi's berserkers have gone to Austrheim, where they are welcome, and there are more of them every year.
+
+**Hooks.** A berserker of Modi has gone into a rage in the middle of Vesthavn's harbor market and will not come out of it, and Modi's clerics say only a fight can end it.
 
 ### Vidar
 
@@ -2459,7 +2483,9 @@ Vidar, a son of Odin, is a silent pillar of strength when the gods need him. He 
 
 **Clerics.** Any alignment. Favored weapon: club. They take vows of silence.
 
-**In the Charted World.** The god who will avenge Odin at the end of the world.
+**In the Charted World.** The god who will avenge Odin at the end of the world. His silent clerics have no temples: they keep vows, and they wait. Lately more young men and women than ever have taken those vows, in all four Northern realms, and no one can make them say why.
+
+**Hooks.** A silent cleric of Vidar has been following the party for three days, and when they confront him, he writes one word in the dirt.
 
 ### Uller
 
@@ -2477,7 +2503,9 @@ Uller was once a great god, but his power waned as Odin rose. He is the greatest
 
 **Clerics.** Any alignment. Favored weapon: bow.
 
-**In the Charted World.** Honored by hunters and skiers in the uplands.
+**In the Charted World.** Honored by hunters and skiers in the uplands and above all in the Skaldmark, where winter decides who lives. Six years ago a party of Skaldmark settlers moved onto Torghul grazing and none came back. Uller's hunters have looked for them every winter since.
+
+**Hooks.** An Uller hunter has found the lost settlers' trail at last, in the snow of a steppe winter, and wants companions willing to follow it to its end.
 
 ### Aegir
 
@@ -2495,7 +2523,13 @@ Aegir is neither Aesir nor Vanir. He is related to the giants, and the gods keep
 
 **Clerics.** Any alignment. Favored weapon: club. A crew that sacrifices to Aegir before sailing will not be wrecked by a storm he raises.
 
-**In the Charted World.** Patron of sailors and raiders, Austrheim above all.
+**Nature.** The sea in all its moods, and a host who keeps the best table under the waves. He is giant-kin, and the gods are wary of him for it. Sailors are not wary; they need him.
+
+**In the Charted World.** Patron of sailors and raiders, Austrheim above all, and the Northern god the other gods trust least. Dealing with giants is the surest way to offend them, and every Northern sailor sacrifices to a giant's kinsman before he sails. Aegir's wife Ran nets the drowned. Sailors carry a little gold, so that they arrive at Aegir's table as guests and not as catch. The frost giants of the North sacrifice to Aegir too, and his clerics have begun to say that the frost giants are only his cousins.
+
+**Relationships.** Kin to the giants, and so watched by Odin and distrusted by Thor. Thrym's frost giants honor him.
+
+**Hooks.** A drowned Austrheim raider has walked up the beach with gold in his mouth, sent back by Ran with a message for his jarl. A cleric of Aegir has been seen sharing a fire with frost giants on the ice north of Sundvik, and Thor's clerics want him brought to the Thing.
 
 ### The Norns
 
@@ -2510,6 +2544,10 @@ AC 0 \[19\], HD 24 (299 hp each), Att 1 × dagger (1d10 + special), THAC0 4 \[+1
 The three Norns are the past, present, and future. They tend Yggdrasil, the World Tree, and the gods often ask their advice. They visit the mortal world as swans, giving fate in the form of prophecy. At a birth, they know the child's fate, and they will tell it if offered rich gifts of gold and silver (1% chance). They are not ordinary goddesses, have no worshippers, and weave fate impartially. They are willing to tell of the past, present, and future to anyone who asks about small things.
 
 **Powers.** Each hit of a Norn's dagger lowers every ability score of the victim by 1, with no save. The Norns are immune to all non-magical attacks.
+
+**In the Charted World.** Every Northern seeress claims to speak for the Norns, and none of them can prove it. Three swans have been seen on the fjord below Vesthavn's royal hall every morning since the Hearthcrown began to warm.
+
+**Hooks.** A child has been born in a Sundvik hall with a mark like a swan's wing, and three old women have come to the door, asking for gold and silver before they will say her fate.
 
 ### Loki
 
@@ -2589,6 +2627,8 @@ Surtur is an immense fire giant with crackling flames for hair, who waits in Jot
 
 **In the Charted World.** Worshipped by the fire giants. Surtur is the face the fire giants and the Northmen give to **Cthuga**, the Living Flame, one of the Unmade (see *Cthuga*), and these stats are the aspect it sends among the giants. This aspect breaks the usual rule (half the god's strength): the fire giants' worship feeds the face itself, and makes it nearly as strong as the Flame. His long wait in Muspelheim, the fire-realm where Cthuga is sealed, is its Binding; the last battle he waits for is the day the Binding fails. The skalds do not know this. (This identification is new to this book.)
 
+**Hooks.** A fire giant's talisman, a head dipped in molten steel, has been found on a Vesthavn beach, and the head is a Vesthavn coast-warden's. The Hearthcrown grows warmer whenever the fire giants of the far north hold a rite, and Vesthavn's treasurer has begun to keep a calendar.
+
 ### Thrym
 
 **Thrym** (Lord of the Frost Giants) · *Lesser god* · Chaotic
@@ -2606,6 +2646,8 @@ Thrym is the leader and god of the frost giants. Like Surtur, he waits for the d
 **Clerics.** Frost giant shamans rise no higher than 7th level. They often freeze living sacrifices in new ice to placate Thrym.
 
 **In the Charted World.** Worshipped by the frost giants who raid Sundvik. Thrym is the face the frost giants give to **Ithaqua**, the Wind Walker, the Unmade that never slept (see *Ithaqua*): a giant king in white furs is a shape they can bear to look on, and these stats are that aspect. It breaks the usual rules for aspects twice, since Ithaqua is only a demigod and the aspect is stronger than Ithaqua's own form: the frost giants' worship feeds the face, not the Wind Walker behind it. The Fimbulwinter the skalds dread before the last battle is its winter. (This identification is new to this book.)
+
+**Hooks.** A Skaldmark freehold on the edge of the ice has found a frost giant frozen alive in its well, and the frozen giant's eyes follow anyone who looks down. The frost giants raiding Sundvik have begun to take prisoners instead of plunder, and they march them north.
 
 ### Heroes and servants of the gods
 
