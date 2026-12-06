@@ -4061,6 +4061,10 @@ Snake-Man looks like a man with rainbow-colored skin, always wearing 75,000 gp o
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: staff.
 
+**In the Charted World.** Turquoise is his, the clans say, and his shamans keep the mines and decide what goes down the cliffs to trade. Callowmere's traders at the foot of the cliffs have been paying more for it every year. Snake-Man's shamans have grown rich, and the younger shamans of the other gods have begun to ask what a god who wears 75,000 gp of jewelry needs with Callowmere silver.
+
+**Hooks.** A Callowmere jeweler has a turquoise necklace from the plateau that sheds a thin, perfect skin every month, and a clan shaman has come down the cliffs to buy it back at any price. An old shaman of Snake-Man has grown young in a single night, and he does not remember his own name.
+
 ### Shakak
 
 **Shakak** (the Winter Spirit) · *Greater god* · Chaotic
@@ -4076,6 +4080,10 @@ Shakak is a white-skinned spirit who can bring any kind of cold weather at will.
 **Powers.** Shakak's body radiates cold that deals 20 damage per round to everyone within 90' (no save). When the temperature is below freezing, he regenerates 10 hp per round.
 
 **Clerics.** None.
+
+**In the Charted World.** Last winter was the hardest the plateau has known in a lifetime, and the clans burned more for Shakak than ever. Some poorer villages sold to the traders at the foot of the cliffs what they should have burned. The others call that stealing from Shakak, and they say this winter will be worse because of it.
+
+**Hooks.** A village that sold its winter offering has woken in the middle of summer to frost on every roof, and its shaman wants the goods bought back from Callowmere before the first snow.
 
 ### Coyote
 
@@ -4093,7 +4101,9 @@ Coyote taught people their arts and crafts and the use of light and fire, but he
 
 **Clerics.** Any non-Lawful alignment. Favored weapon: knife. His followers usually ask him for help with thieving, or for illusionist tricks of fire, light, or darkness.
 
-**In the Charted World.** A second trickster, wilder and less kind.
+**In the Charted World.** A second trickster, wilder and less kind than Raven, and the god of every clan-born trader who goes down the cliffs to deal with outsiders, and of every one who steals from them. Callowmere's caravan masters call any clan trader a coyote. The clans do not argue, and the traders who pray to Coyote take it as a compliment.
+
+**Hooks.** A clan trader has sold the same horse to three Callowmere buyers, and the horse keeps coming home. A giant porcupine has walked into a Callowmere trading post at the foot of the cliffs and will not leave until someone pays a debt no one remembers owing.
 
 ### Hastseltsi
 
@@ -4111,7 +4121,9 @@ Hastseltsi appears as a man, all his gear red. When he joins a tribal race, it i
 
 **Clerics.** Any alignment. Favored weapon: hand axe.
 
-**In the Charted World.** Favored by the Stallion Clan.
+**In the Charted World.** Favored by the Stallion Clan, whose great race at the meeting of the clans decides which clan speaks first. The other clans have never quite forgiven the Stallion Clan for 1259 BC, when its priests followed a hero into alliance with Tezcatlipoca (see *Qagwaaz*). Each year, when the Stallion Clan wins the race, someone remembers aloud.
+
+**Hooks.** A rider in red has entered the great race, and no clan will claim him. If he wins, the clan whose colors he wears speaks first. A Stallion Clan racer who has never lost asks the party to find out who has been laming his horses.
 
 ### Hastsezini
 
@@ -4128,6 +4140,10 @@ Hastsezini is jet black and extremely ugly, and always wreathed in flame. He lov
 **Powers.** Hastsezini's flames deal 2d10 damage to everyone within 30'. He knows anything that happens within 150' of any fire. He cannot be attacked from behind. His bow shoots shafts of fire (1d10) as far as he can see; his hand axe deals 2d10, and he often throws it at the strongest enemy he faces; his lance of fire deals 3d10, and he never throws it. His +5 shield can be used by no one else.
 
 **Clerics.** Must be Chaotic. Favored weapon: hand axe.
+
+**In the Charted World.** In the dry season the settlers on the plains below the plateau burn their old fields. To the clans it looks like fire offered to Hastsezini by people who do not know his name, and his priests say he has acquired a taste for it.
+
+**Hooks.** A grass fire on the plain below the cliffs has burned in a perfect circle around a settler's farm for three days without crossing it, and the settler wants it to stop.
 
 ### Heng
 
@@ -4195,6 +4211,10 @@ Tobadzistsini usually appears as a massively built man, but he changes shape at 
 
 **Clerics.** Neutral or Chaotic. Favored weapon: spear. They are often found in the war bands when the clans unite under an elected war leader.
 
+**In the Charted World.** The war spirit's priests want the clans to elect a war leader, and they have a war in mind: against the Jaguar Clan, which wears Tezcatlipoca's jaguar, and the Xocani priests in the jungle cities behind it. Tavoruk's priests, who preside over every election, say the time has not come. Tobadzistsini's priests say Tavoruk's priests have grown old.
+
+**Hooks.** A war priest of Tobadzistsini asks the party to bring back proof that the Jaguar Clan raided a village, proof the elders cannot ignore, and does not much mind whether the proof is true.
+
 ### Heroes of the clans
 
 ### Tavoruk
@@ -4239,6 +4259,10 @@ AC 6 \[13\], Fighter 12 (150 hp), Att 3 attacks every 2 rounds × club, THAC0 12
 
 Qagwaaz roams the plains chasing and capturing horses and buffalo for sport, and enters villages to test his strength against their best warriors. He fights with a huge wooden club and is always first into battle. He seems to exist to set an example for the best warriors of any tribe. On the Tavoruk plateau, young herders try to match his deeds.
 
+**In the Charted World.** The clans' model of a warrior, and the hero whose face Tezcatlipoca wore in 1259 BC to lead the Stallion Clan's priests into alliance with him. Only Itzaran knows that. The clans blame the priests, and the real Qagwaaz has never been told.
+
+**Hooks.** An old winter-count shows Qagwaaz with a smoking mirror where his foot should be, and a clan elder who has seen it wants to know what it means. Qagwaaz himself has come to a village to test its best warrior, and the warrior he chose has a smoking mirror tattooed on her foot.
+
 ### Stoneribs
 
 **Stoneribs** · *Hero* · Lawful
@@ -4255,6 +4279,8 @@ Stoneribs is famed for his great strength, and wanders from tribe to tribe to fi
 
 **In the Charted World.** The clans' prayers raised Stoneribs up after his death, as they raised Tavoruk, but too few honor him for more than a hero's strength. The fishing villages say that if they pray harder he will grow; the druids say that is how gods are made.
 
+**Hooks.** A fishing village has prayed so hard to Stoneribs that he has come, a little bigger than last time, and he is looking for a warrior to wrestle; the village has none left.
+
 ### Yanauluha
 
 **Yanauluha** (the First Priest) · *Hero* · Neutral
@@ -4266,6 +4292,10 @@ AC 3 \[16\], Cleric 14 (200 hp), Att 3 attacks every 2 rounds × weapon, THAC0 1
 **Casts as:** cleric 20 (capped at 14), druid 13, magic-user 9, illusionist 9; fights as ranger 10. **Spell immunity:** 30%.
 
 Yanauluha was the first of all clan priests, and he can summon any god of this pantheon to his people. He is now a friendly spirit, called on by priests who need an especially large favor from the gods. He is not worshipped as a god, but priests sacrifice magic items to him, with a 10% chance each time that he appears and helps in person. He appears as an old man in rich clothing who speaks very slowly.
+
+**In the Charted World.** The clans' priests call on Yanauluha only for the greatest favors, and this year three clans' priests have called on him at once. He has appeared to none of them. The priests are afraid he has been called somewhere else first.
+
+**Hooks.** An old man in rich clothing, speaking very slowly, has walked into a Callowmere trading post at the foot of the cliffs and asked for the party by name.
 
 ### The Thunder Bird
 
@@ -4280,6 +4310,10 @@ The Thunder Bird is a great bird 12' tall that warns of great disaster. It often
 What little the mainland knows of the Mistveil Isles, a thousand miles out to sea, is buried in myth and superstition. Sailors' tales speak of jungle islands crowned with stepped pyramids, ruled by priest-kings who serve gods that came from the stars. Those gods are drawn from the Central American pantheon of *Deities & Demigods*, which is based on the religions of the Aztec and Maya. Those peoples' descendants are very much alive today, and referees should treat the Mistveil temple-cities as a fictional culture of their own.
 
 These gods are neither better nor worse than those of other pantheons, but they are stranger: they are not moved by anything like human thoughts and feelings, and act only on their own inscrutable motives.
+
+**In the Charted World.** It has been seen this year over the edge of the southern jungle, circling, and it has not come down. The clans say it waits for an evil great enough to fight.
+
+**Hooks.** A Thunder Bird feather, as long as a spear, has fallen in a village square, and the village's shaman says it points to the evil the bird has come to fight.
 
 ### A world apart
 
