@@ -619,6 +619,10 @@ Umay watches over every birth and every child in the yurt. She is gentle with th
 
 **Clerics.** Must be Lawful, and are almost always udgan (women). Favored weapon: bow. They gain +4 to hit against albasty.
 
+**In the Charted World.** The goddess Torghul women pray to while their men ride to Orghai's wars, and the one who keeps count of what the wars cost. When the Merget put every Mangut man to the sword in 985, the Mangut widows and children were taken into Merget yurts, and their udgan pray to Umay still. Hers are the only shamans who will say aloud, in the Khan's own camp, that the Khan has made enough widows.
+
+**Hooks.** An albasty has been seen inside the Sky Court on the night a child of the Khan's household is due, and the Kheshig will not let foreigners past the gate without an udgan's word. A Mangut udgan asks the party to carry an iron cradle-blade to a girl in the Khan's household, and will not say why the girl needs it.
+
 ### Kizagan
 
 **Kizagan** (the Red Rider, Lord of Battle) · *Lesser god* · Neutral
@@ -635,6 +639,10 @@ Kizagan is the war god of the steppe, a rider in red who never dismounts. He car
 
 **Clerics.** Any alignment. Favored weapon: bow or lance. Shamans of Kizagan fight as fighters of their level and cast spells as shamans of half their level.
 
+**In the Charted World.** The Red Rider has never been busier. Orghai is turning the clans' old feuds outward, and every probe across a neighbor's border is a raid in Kizagan's name, with his shamans riding beside the Khan's scouts. Because the god cares nothing for the cause, his shamans will bless anyone's raid, and the Khan's enemies have begun to hire them.
+
+**Hooks.** A shaman of Kizagan who blessed a raid on Veyrecourt's border turns out to have blessed the defenders too, the night before, and both sides want him. A young raider swears Kizagan has told him to bring Tolugai Khan's helmet home from the Skaldmarkers' council hall.
+
 ### Kün Ana and Ay Ata
 
 **Kün Ana** (Sun Mother) and **Ay Ata** (Moon Father) · *Lesser gods* · Lawful and Neutral
@@ -649,7 +657,9 @@ The sun and moon are wife and husband who chase each other across the sky and me
 
 **Clerics.** Kün Ana's must be Lawful; Ay Ata takes clerics of any alignment.
 
-**In the Charted World.** The sun and the moon.
+**In the Charted World.** Every yurt's door faces Kün Ana, and every herd is counted under Ay Ata, who sees what is taken in the night. The two meet only at eclipses, and on the steppe an eclipse is politics: the shamans read it as Tengri's judgment on whoever rules. The astronomers of Starwatch Isle can say when the next one will come. Orghai's shamans have not asked them. His rivals have.
+
+**Hooks.** A rival chief has paid a foreign astronomer for the date of the next eclipse, and means to call a kurultai on that day. All season, horses have been stolen on moonless nights and only from one clan, and the herders say Ay Ata has turned his face from a clan that broke faith with him.
 
 ### Geser
 
@@ -667,7 +677,9 @@ Geser is a son of the western tenggeri, sent down to earth as a mortal child to 
 
 **Clerics.** Geser has no shamans. A leader who completes a heroic deed in his name before the kurultai gains +1 on the roll to gain the Mandate.
 
-**In the Charted World.** Son of Heaven, sent down to rid the world of demons; khans seeking the Mandate pray to him.
+**In the Charted World.** Son of Heaven, sent down to rid the world of demons, and the measure every khan is held to. The singers of his epic add a verse for each khan who earns one. Orghai has none yet, and he has noticed. Khans seeking the Mandate pray to Geser, and their rivals pray to him too.
+
+**Hooks.** A singer of the epic will make a verse for whoever kills the demon that has been taking herders at the edge of the Glass Steppe, and two chiefs and one of the Khan's own sons have ridden out to do it. An old singer says he knows a verse no one else sings, in which Geser fails, and someone has tried to kill him for it.
 
 ### Spirits of the steppe
 
