@@ -1101,7 +1101,13 @@ Isis is the great enchantress, the wife of Osiris and the mother of Horus. When 
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: staff. Amareti court wizards often take a priestess of Isis as an adviser.
 
-**In the Charted World.** The great enchantress, wife of Osiris and mother of Horus.
+**Nature.** The one who searches. She found every scattered piece of her husband and put him back together, and she has never stopped gathering what was lost.
+
+**In the Charted World.** The most active of Amaret's starved gods, and the only one looking outward. Isis is gathering the scattered pieces of Nekhara's memory as she once gathered Osiris: a name on a potsherd in Valdren, a hymn half-remembered in a Saltmere lullaby. Her priestesses sit beside the court wizards of Edrenne, and for years they advised the throne. Since Queen Tiyanet began speaking for the pharaoh, they have not been asked. They know what the queen is, and they cannot prove it.
+
+**Relationships.** Osiris's wife and Horus's mother. Set's enemy, and so the queen's. Thoth keeps what she finds.
+
+**Hooks.** A Veyrean wizard keeps dreaming of a woman in a close-fitting gown who teaches him a spell he cannot find in any book. A priestess of Isis asks the party to carry a sealed letter to Caelanthe's governor, past the queen's servants, and she will not say what it accuses the queen of.
 
 ### Horus
 
@@ -1121,7 +1127,11 @@ When a Lawful mortal seeks righteous revenge, there is a 5% chance Horus helps b
 
 **Clerics.** Must be Lawful. Favored weapon: spear. They wear hawk feathers and may never let a wrong to their temple go unavenged.
 
-**In the Charted World.** Patron of rightful kings and of vengeance for wrongs.
+**In the Charted World.** The pharaohs of Amaret claim Horus as their ancestor, and Horus's clerics are sworn to avenge every wrong done to his temple. Since 999 AC the pharaoh has been worshipping the god who murdered Horus's father. Horus's clerics have not yet decided whether that is a wrong done to their temple. When they decide it is, they will act, whatever it costs them. The pharaoh has begun moving them to garrisons far from the capital, one at a time.
+
+**Relationships.** Son of Osiris and Isis, and Set's eternal enemy. Shu fights beside him.
+
+**Hooks.** A cleric of Horus, posted to a fort at the edge of the desert, asks the party to carry his oath of vengeance to the temple in Edrenne, where the oath alone will start a war. A hawk-feathered stranger asks the party which of them would kill a king to put right a wrong done to a god.
 
 ### Thoth
 
@@ -1235,6 +1245,10 @@ Set is the murderer of his brother Osiris and the enemy of Osiris and Horus for 
 
 **In the Charted World.** Pharaoh Nebkharu XXIII reopened Set's old temple in 999 AC, openly, for "night rites"; what no one outside it knows is that the pharaoh has given himself to Set, and that the cult inside calls its god the Black Weaver. Queen Tiyanet is Set's daughter. Whether the power behind the cult is truly Set, Nyarlathotep wearing his face, or both, is unknown (see *Nyarlathotep*).
 
+**Relationships.** Osiris's murderer and Horus's enemy, and once Nephthys's husband. He is the only god of Amaret with more worshippers this year than last, and the starved others know it.
+
+**Hooks.** A family of Edrenne whose son went to the night rites in Set's temple wants him back; he does not want to come. A Minion of Set in black scale armor has come ashore in Valdren, asking for the Sabuti.
+
 ### Bast
 
 **Bast** (the Cat Goddess) · *Demigod* · Neutral
@@ -1251,7 +1265,9 @@ Bast is the cat goddess, the protector of all cats. She appears as a lithe woman
 
 **Clerics.** Any non-Lawful alignment. Favored weapon: dagger. Bast's clerics gain +1 to hit snakes of every kind and +1 per die of damage against them, and snakes save at −2 against their spells, though they may never summon snakes.
 
-**In the Charted World.** Amareti households keep cats in her honor.
+**In the Charted World.** Every Amareti household keeps cats in her honor, and since Queen Tiyanet came to the palace, no cat in Edrenne will go near it. The palace has been overrun with mice and stranger things, and Bast's clerics, who sense evil within 300', have been refused entry three times.
+
+**Hooks.** The queen has ordered the palace's cats destroyed, which is a crime in Amaret, and Bast's clerics ask the party to smuggle them out alive. A cat follows one of the party everywhere, and it will not let them sleep in one particular inn.
 
 ### Nephthys
 
@@ -1269,6 +1285,10 @@ Nephthys is Isis's twin sister. She was once married to Set but left him when he
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: mace. Her clerics must protect her worshippers and root out evil, and in return they expect generous gifts of gold to fund their crusades.
 
+**In the Charted World.** She left Set when he turned to evil, and her clerics have spent centuries hunting what he left behind. They are good at it, and they are paid well for it. Now that the evil they hunt sits in the palace at Edrenne, no one is paying, and Nephthys's clerics are deciding whether a crusade without gold is a crusade at all.
+
+**Hooks.** A cleric of Nephthys offers the party everything her temple owns to learn whose daughter Queen Tiyanet really is. At the edge of the fields, where the desert begins, the dead of a village have been seen walking out into the sand together.
+
 ### Seker
 
 **Seker** (Lord of Light) · *Demigod* · Neutral
@@ -1284,6 +1304,10 @@ Seker is Shu's cousin and a god of the land beneath the world, who protects the 
 **Powers.** Seker fights with a halberd (3d10 +14) or a +3 *mace of disintegration* (anything it hits must save vs. spells or be disintegrated; on a save it still deals 2d12 +14). He casts shafts of light from his hands that destroy any undead they touch, range 1,500'. He changes shape at will. As a demigod, he can be harmed only by +1 or better weapons.
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: mace. They turn undead as clerics two levels higher.
+
+**In the Charted World.** His clerics keep Edrenne's necropolis, and they have noticed that the dead there are restless in a way they have not seen in their lives: some tombs have been opened, never from outside.
+
+**Hooks.** A cleric of Seker hires the party to stand watch in the necropolis for a night, and will not say what he expects to see.
 
 ### Shu
 
@@ -1301,6 +1325,10 @@ Shu is the god of the air that holds the sky above the earth, and Tefnut's twin 
 
 **Clerics.** Must be Lawful. Favored weapon: staff.
 
+**In the Charted World.** A small cult, mostly sailors and the pharaoh's weather-priests, who read the winds for every crossing to Caelanthe. Shu's clerics say the sky over Edrenne has been heavy since 999 AC, as if something were pressing down on it.
+
+**Hooks.** A ship carrying Amaret's tribute to Caelanthe has been becalmed for twelve days in sight of the harbor, and Shu's clerics say the god is refusing it passage.
+
 ### Tefnut
 
 **Tefnut** (Lady of Storms and Flowing Water) · *Demigod* · Lawful
@@ -1316,6 +1344,10 @@ Tefnut is the goddess of storms and flowing water, and Shu's twin sister. She ap
 **Powers.** Tefnut can call up windstorms, change shape at will, speak with the dead, and summon water monsters from anywhere within a mile. In battle she throws two lightning bolts each round, each dealing 24 damage at a range of 3,000'. If her lightning does not drive her enemies off, she teleports away. As a demigod, she can be harmed only by +1 or better weapons.
 
 **Clerics.** Must be Lawful. Favored weapon: club. In Amaret they bless every new well and canal.
+
+**In the Charted World.** Caelanthine engineers have begun building Amaret's new canals with magic, without a priest's blessing, and the canals have begun to silt. Tefnut's clerics say nothing, and wait for the engineers to ask them.
+
+**Hooks.** A Caelanthine engineer, who does not believe in gods, asks the party to find out why his canal runs backward on the nights of the new moon.
 
 ### Geb
 
@@ -1333,6 +1365,10 @@ Geb is the god of the earth itself. He appears as a heavily muscled man and is t
 
 **Clerics.** Must be Neutral. Favored weapon: club. Every Amareti tomb is dedicated to Geb before the burial, so that the earth will hold the dead gently.
 
+**In the Charted World.** Every Amareti tomb is dedicated to Geb, and his clerics say the earth knows when a tomb is robbed. Lately the earth has been refusing graves: in three villages, coffins laid in fresh ground have been found above it in the morning.
+
+**Hooks.** A village asks the party to find out why its dead will not stay buried, and the village's cleric of Geb already knows. The answer is a tomb-robber in the village, and he is the cleric's son.
+
 ### Anhur
 
 **Anhur** (Lord of War) · *Demigod* · Neutral
@@ -1348,6 +1384,10 @@ Anhur is the god of war, unusually tall, who always appears as a man. He changes
 **Powers.** Anhur fights in +4 scale mail with a +5 lance tipped with a piece of the sun, which strikes for 6d10 +14 and destroys every undead creature within 150', however they are protected. In combat he negates his enemy's strongest ability each round (no save). As a demigod, he can be harmed only by +1 or better weapons.
 
 **Clerics.** Any alignment. Favored weapon: spear. Anhur's worshippers dedicate powerful enemies to him before battle. If a worshipper kills a foe at least twice as powerful as themselves after promising its life to Anhur, there is a 1% chance Anhur grants them enough experience to rise one level.
+
+**In the Charted World.** Amaret's soldiers serve in Caelanthe's armies, and Anhur goes with them. In the skirmishes with Aurelion in Frostholm, Amareti spearmen dedicate Aurelian officers to Anhur before the fighting. The Aurelians have heard of the custom, and they take no Amareti prisoners.
+
+**Hooks.** An Amareti veteran dedicated a foe to Anhur and failed to kill him, and the god wants the debt paid; the foe is now a guest at the party's inn.
 
 ### Bes
 
@@ -1365,7 +1405,9 @@ Bes is the god of luck, who appears as a stout mountain dwarf. He loves a good g
 
 **Clerics.** Any alignment. Favored weapon: sword. Most of Bes's priests are wandering fortune-tellers rather than temple clergy.
 
-**In the Charted World.** A household protector, popular with the common folk.
+**In the Charted World.** The household protector of Amaret's common folk, and the only one of its gods whose priests travel. His wandering fortune-tellers have carried little images of Bes to the markets of Callowmere, Corallis and Saltmere. People who buy them do not know whose god he is. Every one of those people is a worshipper Amaret's starved gods badly need, and the other temples have begun to court Bes's priests.
+
+**Hooks.** A fortune-teller of Bes tells one of the party their luck will change at the next crossroads, and then follows to see it happen. A gambling-house in Callowmere has a little stone dwarf over the door, and no one who touches it has lost there in a year.
 
 ### Apshai
 
@@ -1383,6 +1425,10 @@ Apshai is a giant praying mantis, the god of insects. Farmers pray to him not ou
 
 **Clerics.** Any alignment. Favored weapon: sickle.
 
+**In the Charted World.** Apshai is the god Amaret's farmers pay so that he will stay away. This year the locusts came anyway, and his clerics blame offerings made to Set instead.
+
+**Hooks.** A swarm of insects moves through a town in a single straight line, and stops at one house, where Apshai's clerics say something has been hidden in the walls.
+
 ### The True Ankh
 
 The true ankhs are seven blue crosses of power, each about a foot long with a loop at the top, carried by the gods of Amaret at one time or another. A true ankh can raise any dead creature fully, as long as all of its body is present. Any mortal who touches one is burned to death by divine fire (save vs. death to survive with 6d6 damage). Seven exist at any one time; at least one is said to lie lost in the deep desert of Qasirah.
@@ -1397,7 +1443,9 @@ Apep is a serpent 300' long, the enemy of all the gods and above all of Ra, whom
 
 **Powers.** His bite forces a save vs. poison at −4 or death. Every other round he can breathe a cone of fire 30' wide and 100' long for 6d10 damage. His scales are so hard that only +3 or better weapons can harm him, and non-magical weapons shatter when they strike. Spell immunity 40%.
 
-**In the Charted World.** Ra's nightly enemy.
+**In the Charted World.** Ra's nightly enemy, and every year a little stronger, as Ra's worshippers dwindle. Ra's priests chant all night on the longest night of the year to help the sun-barge through. In 1000 AC there are fewer of them than ever before.
+
+**Hooks.** Flame snakes have been found coiled on the treasure of a Nekharan tomb in the Valdrenese hills, and Amaret's priests say they come only where Apep is near.
 
 ### Minions of Set
 
