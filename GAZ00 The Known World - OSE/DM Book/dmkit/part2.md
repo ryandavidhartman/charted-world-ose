@@ -971,7 +971,7 @@ You will see where this goes. A people who think they were born to rule, and cal
 
 ### Brael
 
-In 450 AC the Morathine built **Brael**, the first city of their own in thirty-four centuries, and they built it to be looked at. In 585 AC Torghul horsemen came over the passes to see what the fire-keepers had, and learned what fire-sorcery does to horses. The Morathine were masters of Veyrecourt, as they had always meant to be. It lasted three hundred years, which is a long time for anyone to be master of anything.
+In 450 AC the Morathine built **Brael**, the first city of their own in thirty-four centuries, and they built it to be looked at. A century and more later, in 585, Torghul horsemen came over the passes to see what the fire-keepers had, and learned what fire-sorcery does to horses. The Morathine were masters of Veyrecourt, as they had always meant to be. It lasted three hundred years, which is a long time for anyone to be master of anything.
 
 <div class="letter" markdown="1">
 Edrenne, Brightmoon 998
@@ -1045,7 +1045,7 @@ A magistrate of Caelanthe, in Caela, 993 AC. Over tea, unasked; she seemed sorry
 
 The elves declared themselves free at once. The Morathine rose, and the Aurelian settlers, who had fought them three years before, rose beside them; there is nothing like a foreign wizard to make the Pale Ones look like family. The war that followed lasted forty years, and Veyreans still call it the Long Occupation, as if there had only ever been one.
 
-In 802, in the middle of it, gold was found in the mountains, and dwarves came over the passes to dig for it in armed bands that answered to no one. That same year a plague struck. More than half of Veyrecourt fell sick, and the dwarves did not. The settlers drew the obvious conclusion, and hunted the dwarves down, for years, until most of them had fled. The dwarves call those years the **Years of Shame**, and have not forgiven Veyrecourt since.
+Halfway through it, gold was found in the mountains, and dwarves came over the passes to dig for it in armed bands that answered to no one. The same year, 802, a plague struck. More than half of Veyrecourt fell sick, and the dwarves did not. The settlers drew the obvious conclusion, and hunted the dwarves down, for years, until most of them had fled. The dwarves call those years the **Years of Shame**, and have not forgiven Veyrecourt since.
 
 <div class="truth" markdown="1">
 **The plague was sent.** It came out of the Shattered Reach, as the sages now agree, but it was no sickness of the Reach: **Ulzhai-Khan**, Hastur's lich, loosed it in Hastur's name, and the gold rush only carried it. The dwarves resisted it because they are dwarves. In 1000 AC everyone knows where it came from and no one knows who sent it, and Ulzhai-Khan's agents are looking for another.
@@ -1274,7 +1274,7 @@ Aurelion means to celebrate all year, and it can afford to. Every Saltmere ship 
 
 ### The world, more or less at peace
 
-Galerius in Aurelion and **Seraphine** the Wise in Caelanthe have not fought a real war for forty years. They squabble over the islands between them and the cold lands in the north, and everyone in every port tells me that a war is due. On the steppe, **Orghai Khan** has made the clans one people and is looking over his borders to see what is there. In the Shattered Reach, King Durgash has given the orcs a law and an army. In Qasirah the lamps of a new faith are being lit at dusk outside the old temples. In the Tuath's old land, an Aurelian duke is building roads.
+Two of my best customers drink at the same table on Brinehold quay every week: **Captain Idrien** of Caelanthe, who carries grain to Aurelion, and **Decimus Albanus**, an Aurelian factor who ships its wine back. Each asks me, every week, when the war will start, and each means to be at sea with an empty hold when it does. Their masters, Galerius and **Seraphine** the Wise, have not fought a real war for forty years. They squabble over the islands between them and the cold lands in the north, and everyone in every port tells me that a war is due. Meanwhile the rest of the world is busy. On the steppe, **Orghai Khan** has made the clans one people and is looking over his borders to see what is there. In the Shattered Reach, King Durgash has given the orcs a law and an army. In Qasirah the lamps of a new faith are being lit at dusk outside the old temples. In the Tuath's old land, an Aurelian duke is building roads.
 
 I do not believe in the war. I have watched trade do what no god and no emperor could: it has made the Charted World too useful to itself to burn. Aurelion's grain comes in Caelanthine hulls, and Caelanthe's lords drink Aurelian wine, and neither of them will cut off the other's supper. A war is due, they tell me. So is my pension.
 

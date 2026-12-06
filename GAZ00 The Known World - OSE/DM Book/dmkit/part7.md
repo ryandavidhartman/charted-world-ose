@@ -49,7 +49,7 @@ The house rules that hold across the whole Charted World. Each regional book add
 
 - **System.** Old-School Essentials. Gazetteer statistics from BECMI convert almost directly.
 - **Level cap.** OSE caps human classes at level 14. Gazetteer characters of higher level are capped at 14; their reputations stay as grand as ever. The greatest heroes of the world are mortal, and their legends are made in life.
-- **Add-on rules** from the gazetteers (special classes, magic schools, clan relics and the like) are handled one gazetteer at a time, as each region is reworked: converted to OSE, kept as an optional rule, or dropped.
+- **Regional rules** (special classes, magic schools, clan relics and the like) are in each land's own DM's Book. Until a land has one, run it with OSE as written.
 - **Mortal heroes.** A very few, honored widely and long enough after death, are raised up by their people's prayers, as Cú Chulainn and Tavoruk were; that is the work of generations, not of a campaign.
 - **Gods and the Unmade.** Statistics for every god, hero and Unmade power, and the house rules *Where the gods are strong* and *Madness*, are in *Gods of the Charted World*.
 
@@ -68,7 +68,7 @@ The Charted World uses OSE's own tools instead of the general skills system:
 - **The Shaman**, a variant of the OSE druid, serves the Torghul steppe and the Tavoruk clans: see the Player's Guide, *Appendix: The Shaman*, for the class and its two playable versions. Shadow elves and humanoids have shamans of their own, described as NPC classes in [Appendix D](#appendix-d-npc-shaman-classes): [Shadow-elf shamans](#shadow-elf-shamans) and [Humanoid shamans](#humanoid-shamans).
 - **Druids** of the Tuath use the OSE druid class and keep the Old Faith's groves and *The Song of the Hound*.
 - **Kahuna** of Corallis use the cleric class, as *Gods of the Charted World* describes under *The Akua of the Isles*, *Mana and kapu*.
-- **Other regional classes** from the gazetteers, such as Saltmere's merchant-princes, are decided as each region is reworked.
+- **Other regional classes**, such as Saltmere's merchant-princes, come with their land's own book. Until then a merchant-prince is a fighter, thief or magic-user with a ship and a guild behind them.
 
 ### Clerics and faith
 
@@ -77,7 +77,13 @@ The Charted World uses OSE's own tools instead of the general skills system:
 - **Cults of the Unmade** use the cleric class and draw spells from the cracks in the Binding, not from a god.
 - **Veyrecourt outlaws clerics**, and with them druids and shamans; discovered divine casters are executed. Its wizard-princes bargain with the Lords of Law and Chaos instead. Some clerics still slip in, smuggled by the Hidden Hand: see the Torghul Khanate in [the secrets register](#torghul-khanate).
 - **Folk magic,** such as the Tuath's charms, works unreliably at the referee's discretion, through the favor of the spirits and gods.
-- **Alignment.** A cleric must have an alignment their god accepts, as each god's **Clerics** line in *Gods of the Charted World* gives it. In short, a Lawful or Chaotic god takes only clerics of its own alignment, though Demeter, Tavoruk and Quetzalcoatl also take Neutral clerics, and Hel and Tobadzistsini take Neutral ones too. A Neutral god takes clerics of any alignment, except that Zeus, Apollo, Idun, Isis, Nephthys, Seker, Aglibol, Etügen, Hotoru, the Snake-Man, Corellon, Rillifane, Deep Sashelas, Misha and Kos take no Chaotic clerics; Bast and Coyote take no Lawful ones; and Ra, Geb, Dumathoin and Aelvorn take only Neutral clerics.
+- **Alignment.** A cleric must have an alignment their god accepts, as each god's **Clerics** line in *Gods of the Charted World* gives it, and as the Player's Guide's *Choosing a god* table shows by land. In short:
+
+| God | Clerics | Exceptions |
+| --- | --- | --- |
+| Lawful | Lawful only | Demeter, Tavoruk and Quetzalcoatl also take Neutral clerics |
+| Chaotic | Chaotic only | Hel and Tobadzistsini also take Neutral clerics |
+| Neutral | Any alignment | No Chaotic clerics: Zeus, Apollo, Idun, Isis, Nephthys, Seker, Aglibol, Etügen, Hotoru, the Snake-Man, Corellon, Rillifane, Deep Sashelas, Misha, Kos. No Lawful clerics: Bast, Coyote. Neutral clerics only: Ra, Geb, Dumathoin, Aelvorn |
 
 ### Names and languages
 
