@@ -3635,7 +3635,13 @@ Silvanus looks like a man with very long legs. He is the protector of the druids
 
 **Clerics.** Druids only. Favored weapon: club.
 
-**In the Charted World.** The druids' first god.
+**Nature.** The forest's own will, patient as root and sudden as a falling tree. He cares nothing for villages or oaths, only for the wood and those who keep it.
+
+**In the Charted World.** The druids' first god. Dagda has more druids, but every druid of the Old Faith honors Silvanus whatever their patron, because the groves are his. Valdren's forests are where the March is being made over, a wood at a time. Every Aurelian settler's axe is a wound to Silvanus, and his druids are the first to stand in the way. Some of the younger ones have stopped standing and begun to strike. Their elders cannot decide whether to stop them.
+
+**Relationships.** Dagda's ally, uneasily: Dagda guards the fields the forest was cleared for. The Master of the Hunt rides for him.
+
+**Hooks.** A settler's new farm stands on the stumps of a sacred grove, and every tree around it has begun to lean toward the house. A young druid of Silvanus has been taken by the duke's men for burning a sawmill, and her elders ask the party to free her, or to make sure she never says who sent her.
 
 ### Arawn
 
@@ -3715,6 +3721,12 @@ Nuada lost his arm in battle, and Diancecht, the physician of the gods, made him
 
 **Clerics.** Druids only. Favored weapon: sword.
 
+**In the Charted World.** The Tuath war leaders still swear by the silver arm, and so do the Tuath soldiers who serve in the duke's keeps, which is the trouble. Athena's priests keep the chapels at the keeps and want those soldiers to swear by her instead. The soldiers have refused. To the Tuath, an oath to Nuada is an oath that holds, and to the Aurelian officers, it is an oath to someone other than the duke.
+
+**Relationships.** Diancecht made his arm, and Nuada owes him. The Morrigan rides at his battles. He respects Lugh, whose skill once won him back his kingship.
+
+**Hooks.** Rathmore's Tuath garrison has been ordered to swear a new oath before Athena's altar, and the captain asks the party to carry his refusal to the duke before the order can be enforced. A smith has forged a silver arm for a Tuath war leader who lost his own, and the war leader says Nuada guides it.
+
 ### Oghma
 
 **Oghma** (the Binder, Patron of Bards) · *Greater god* · Neutral
@@ -3730,6 +3742,10 @@ Oghma looks like an aged, white-haired man. He is the best wrestler among the go
 **Powers.** Oghma can answer any question after a short study; the harder the question, the longer it takes. He knows the secret name of every non-divine creature and can use it to control or kill it (save vs. death). In battle, he wears +4 chainmail and demands that every enemy wrestle him: if they win, he leaves; if he wins, they must leave. Against any opponent, his Strength equals theirs plus his own. He can bind demons and devils into a prison of his own making until he chooses to release them.
 
 **Clerics.** Druids and bards. Favored weapon: none.
+
+**In the Charted World.** The Tuath's harpers keep an empty seat at every first performance, in case Oghma comes to listen. Aurelian poets in the duke's court have begun to set the Song of the Hound to Aurelian verse. The harpers call it theft, and they are watching to see whether Oghma comes to hear it.
+
+**Hooks.** An Aurelian poet has been given a purse of gold, strangely, by the lord whose hall he played in, and the Tuath harpers want to know which song he played.
 
 ### Brigit
 
@@ -3779,7 +3795,9 @@ Diancecht appears as a young man. He comes whenever any Celtic god calls on him.
 
 **Clerics.** Druids and Lawful clerics. Favored weapon: spear. A Celtic cleric or druid of 12th level or higher has a 10% chance of summoning him by swearing to a year-long pilgrimage to heal all who suffer, even beings of opposite alignment. One who fails to keep the vow suffers his revenge.
 
-**In the Charted World.** Physician of the gods. He made Nuada's silver arm, and the war leaders who swear by it honor him too.
+**In the Charted World.** Physician of the gods. He made Nuada's silver arm, and the war leaders who swear by it honor him too. "Diancecht can mend anything but a head," the Tuath say, and his clerics are the only Old Faith clergy the Aurelian keeps will let inside their walls, because they heal Aurelian and Tuath alike.
+
+**Hooks.** A cleric of Diancecht on a year-long pilgrimage of healing has come to the Iron Crow's own keep, where no druid is welcome, and she means to heal the baron's men too. A head has been mended, which is impossible, and the man it belongs to is walking around.
 
 ### Dunatis
 
@@ -3796,6 +3814,10 @@ Dunatis always appears as an ordinary man. The hill folk of northern Valdren mak
 **Powers.** Dunatis can raise a mountain from a flat plain, or flatten a mountain into a prairie, instantly; this has often been used to destroy forts. He wears +4 armor and a +4 shield, and fights with boulders he makes out of thin air, hurling them up to 3,000' with great accuracy. He is immune to paralysis, petrification, and charm.
 
 **Clerics.** Druids only. Favored weapon: sling.
+
+**In the Charted World.** The shepherds of the Cragmoor Hills still leave offerings for Dunatis on the high places. An Aurelian survey party has been mapping those places for a signal-tower line, and the offerings have begun to disappear.
+
+**Hooks.** A shepherd says the mountain has spoken to him, and it said a name; it belongs to the officer in charge of the signal towers.
 
 ### Goibhnie
 
@@ -3845,7 +3867,13 @@ The Morrigan has a well-formed body and a hideous face. She has four servants, t
 
 **Clerics.** Druids only. Favored weapon: spear.
 
-**In the Charted World.** The raven who landed on the Hound's shoulder.
+**Nature.** The battle's outcome, known in advance. She does not cause the slaughter, she sees it coming, and the Tuath have never decided whether that is worse.
+
+**In the Charted World.** The raven who landed on the Hound's shoulder as he died at the Ford of the Bolga, and who knows how every battle ends and is never thanked for saying so. Tuath warriors pray to her before a fight, chiefly that she will not see them run. Since the Cult of the Hound began to call the Hound reborn in Duke Aurek, the ravens have been gathering on the keeps' battlements. The Morrigan's druids will not say what she has seen.
+
+**Relationships.** Nuada's companion in battle. Scáthach has her respect. Cú Chulainn was hers, in his way.
+
+**Hooks.** A raven has been sitting on the shoulder of the duke's statue in his capital for three days, and nothing will move it. A druid of the Morrigan has told a young Aurelian knight how he will die, and the knight wants the party's help to make it untrue.
 
 ### Celtic heroes and demigods
 
@@ -3907,6 +3935,8 @@ Scáthach is the warrior-queen of Dún Scáith, an island fortress off the Valdr
 
 **Hooks.** A Tuath girl asks the party to escort her to the shore facing Dún Scáith, to ask for training. A warrior returns from the island after a year with a new feat, and an Iron Crow officer wants it taught to his men.
 
+**In the Charted World.** Her island still stands off the Valdrenese coast, and its bridge still throws off the unworthy. The Iron Crow has begun sending its own young officers to try the crossing, and Scáthach has let one across.
+
 ### Math
 
 **Math** (Greatest of Wizards) · *Hero* · Neutral
@@ -3920,6 +3950,10 @@ AC 6 \[13\], Magic-user 14 (100 hp), Att 1 × rod (special), THAC0 14 \[+5\], MV
 Math is the greatest wizard of Celtic legend. He has done so much for the gods that they gave him a **Torc of the Gods**.
 
 **Powers.** Math can hear anything said in a breeze, anywhere in the world. His rod turns any creature it touches permanently into a pool of water (save vs. spells). He also likes to use *polymorph others* to turn opponents into animals.
+
+**In the Charted World.** The Tuath say Math never died: he sits in a hall beyond the sea, wearing the gods' torc, and teaches one apprentice a century. Veyrecourt's wizard-princes would give a principality to find him.
+
+**Hooks.** A Veyrean wizard asks the party to deliver a letter to Math, and gives them a map to a hall beyond the sea that no Tuath will admit exists.
 
 ### Celtic magic items
 
@@ -3948,6 +3982,8 @@ AC 0 \[19\], Fighter 14 (100 hp), Att 2 × spear (+3), THAC0 10 \[+9\], MV 180' 
 **S** 18 **I** 18 **W** 18 **D** 18 **C** 18 **Ch** 15
 
 The Master has jet-black skin and glowing green eyes, wears black leather, and is crowned with stag's antlers. He never speaks. He runs a few feet behind his hounds, sounds his horn every mile of the chase, and fights with a +3 spear. Spell immunity 25%. The Tuath say the Master was once a mortal huntsman who kept the forests and stood beside Cú Chulainn at the Ford of the Bolga, and that the gods gave him the Hunt so that he could guard the People's woods forever.
+
+**Hooks.** The Hunt has been heard on the edge of a wood the duke's foresters are clearing, every night for a week, and the foresters have stopped going in. An Aurelian hunting party has crossed the Master's path, and one of its riders came back with green-glowing eyes.
 
 ### The Pack of the Wild Hunt
 
