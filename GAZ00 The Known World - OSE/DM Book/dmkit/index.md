@@ -10,7 +10,7 @@
 
 Aelrhyn the White | Aelrhyn | The 412th and last Emperor of Ys-Morath, whose Working sealed his empire under the ice; he sits there still, crowned. | The Working of the Unending Crown
 Aelrhyn's blade | Aelrhyn's blade; Aelrhyn's Blade | The emperor's own sword, bound with a fragment of Cthuga's fire and flung across the world in 3000 BC. It still burns. | Aelrhyn's Blade
-Aelvorn | Aelvorn | The Light Below: the shadow elves' own god, born of their prayers in the dark (1104 BC). His shamans choose their kings. | A God Made in the Dark
+Aelvorn | Aelvorn; Light Below | The Light Below: the shadow elves' own god, born of their prayers in the dark (1104 BC). His shamans choose their kings. | A God Made in the Dark
 Tiyanet | Tiyanet | Young queen of Amaret: in truth Set's centuries-old daughter, part vampire and part giant spider. | The Black Weaver's Master
 Akua | akua | The gods of Corallis's islands, served by the kahuna.
 Al-Qasir | Al-Qasir | Capital of the Emirates of Qasirah: once a mud-walled village with one good well.
@@ -98,7 +98,7 @@ Gilded Chain | Gilded Chain | A criminal ring in Valdren with a hidden master.
 Irzhaldan | Irzhaldan | Caelanthine wizard who crushed the Morathine (788 AC) and held Veyrecourt until Lord Veyre ambushed him (828 AC).
 Isle of Ashmaw | Isle of Ashmaw | Island whose volcano keeps Cthuga's door, the Palace of Fire.
 Isle of Daybreak | Isle of Daybreak | Island contested by Aurelion and Caelanthe, and home of Amaret.
-Ithaqua | Ithaqua | The Wind Walker: the one Unmade that never slept. It keeps the frozen north and the Ysari who sleep there. | What the Ice Kept
+Ithaqua | Ithaqua; Wind Walker | The Wind Walker: the one Unmade that never slept. It keeps the frozen north and the Ysari who sleep there. | What the Ice Kept
 Itzaran | Itzaran | Elf of Veyrecourt who sold himself to Tezcatlipoca and became his undying high priest (1500 BC).
 Kahuna | kahuna | The priests of Corallis's akua.
 Kakatal | Kakatal; Fire Lord | The Fire Lord, with whom the Morathine make their pacts; he guards the realm where Cthuga is sealed.
@@ -111,7 +111,7 @@ Nasab | Nasab | The Qasiri faction that traces Al-Sahir's succession by blood; r
 Glass Steppe | Glass Steppe | The steppe's western edge, burned to glass and black grit; nothing grows there. The Torghul say it burned the day the Black Goat's prison broke open (1700 BC).
 Lethandrel | Lethandrel | King of Sylvaine from 100 AC, who turned the shadow elves away.
 Livia the Justiciar | Livia | Andrion's widow, who made every free subject an Aurelian citizen (20 AC); secretly a wizard.
-Lolth | Lolth | The Spider Queen, who drowned Umbreth in lava (1290 BC).
+Lolth | Lolth; Spider Queen | The Spider Queen, who drowned Umbreth in lava (1290 BC).
 Lords of Death | Lords of Death | The council of gods that rules the Land of the Dead together, one for each great people. | The Council of the Dead
 Lords of Law and Chaos | Lords of Law; lords of Chaos; Lords of Law and Chaos | The powers with whom Veyrecourt's wizard-princes make pacts; Caelanthe honors the Lords of Law.
 Sealed Glen | Sealed Glen | Hidden valley of the Corrach Mountains, where the Tuath's descendants still war with the Sabuti. | The Sealed Glen
@@ -219,7 +219,7 @@ Yog-Sothoth | Yog-Sothoth | The gate and the Key: the Unmade the Working opened 
 Yondalla | Yondalla | Goddess of the halflings of the Five Hollows.
 Ys | Ys | Ys-Morath's capital, frozen under the northern ice, where Aelrhyn still sits enthroned. | What the Ice Kept
 Ys-Morath | Ys-Morath | The empire of the Ysari sorcerers, sealed under the northern ice in 3000 BC. | The Pale Lords
-Ysari | Ysari | The Pale Lords, sorcerers of Ys-Morath and the elves' estranged kin. | The Pale Lords
+Ysari | Ysari; Pale Lords | The Pale Lords, sorcerers of Ys-Morath and the elves' estranged kin. | The Pale Lords
 Konrad von Raske | Konrad von Raske; von Raske | Baron of the Iron Crow Barony in Valdren, who lost three armies in the Five Hollows (989 AC).
 Nasir al-Hakim | Nasir al-Hakim | Sultan of the Emirates of Qasirah, of the Ulema faction.
 Rowan Kestrel | Rowan Kestrel | Baron of Kestrel in Valdren, whose town stands over Dún Laoch.
@@ -272,3 +272,28 @@ Goibhnie | Goibhnie | Celtic smith-god, who forged Cú Chulainn's arms.
 Seven-Eyed Gossip | Seven-Eyed Gossip | A many-eyed wizard power in the caves near Veyre, who sends heroes on quests for his own ends; the princes are his best customers.
 Old Gods of the City | Old Gods of the City | Callowmere's mummified guardians, who rise only when the city faces grave danger; honored out of fear.
 Judge of the Dead | Judge of the Dead; judge of the dead | Kesaria's lord of the dead, who sits on the council and keeps a ledger of every soul's deeds; he can be argued with.
+# ---- added 2026-12-05 (second review) ----
+Stallion Clan | Stallion Clan | The Tavoruk clan whose elder told Hesper the tale of the jaguar at a horse-fair (992 AC). | The King Who Became a God
+Starhollow | Starhollow | The great cavern under the Shattered Reach, its roof set with shining crystals, where the shadow elves settled and Aelvorn was born. | A God Made in the Dark
+Years of Shame | Years of Shame | The dwarves' name for 802–829 AC, when Veyrecourt's settlers blamed them for the plague and hunted them out. | The War on Heresy
+Closed Harbor Edict | Closed Harbor Edict | Saltmere's ban on immigrants and most visitors (890–991 AC), repealed by Oren Ventrel.
+Anvil Isle | Anvil Isle | The Saltmere island where the dwarves driven out of Veyrecourt settled. | The War on Heresy
+Veiled Master | Veiled Master | Nyarlathotep's high priest, who will make war on Callowmere from Kharesh around 1200 AC. | The Year of the Thousand
+Legion | Legion | King Durgash's drilled army of the Shattered Reach. | The Broken Middle
+Senate | Senate | Aurelion's loud assembly; the dwarves of Deepcairn have had a Senate of their own since 98 BC.
+Words of Tavoruk | Words of Tavoruk | The laws Tavoruk set down for the clans before he went away. | The King Who Became a God
+Order of the Silver Wyvern | Order of the Silver Wyvern | Aurelian knights whom Galerius called Caelanthe's friends inside the walls, and put to death. | The Gladiator Emperor
+Severinus IV and V | Severinus IV; Severinus V | Emperors of Aurelion: the fourth took Dún Mara (900 AC); the fifth died when Caelanthe stormed the city (960 AC).
+Braestan | Braestan | Where Irzhaldan shattered the Morathine (788 AC). | The War on Heresy
+Mirabel Ventrel | Mirabel Ventrel | Saltmere's first ruling guild master (850 AC), an elf; author of the Closed Harbor Edict, assassinated in 965.
+Alhazred | Alhazred | The desert sorcerer who wrote the Necronomicon. | A Book I Would Not Buy
+Mozgra | Mozgra | The orc war-queen whose Great Horde died at Stonegate Pass (492 BC).
+Gundo the Clanless | Gundo the Clanless; Gundo | The first Sheriff of Hollowdown (609 BC), who divided the land into five Hollows.
+Morrigan | Morrigan | The Tuath's raven goddess of war, who landed on the dying Hound's shoulder. | The Song of the Hound
+Shadowfire, Battle of | Battle of Shadowfire | Where the Hollowfolk trapped and destroyed an orc horde (700 AC).
+Orlian IV | Orlian IV | Caelanthe's emperor who began the war of 959–962, and stepped down for his daughter Seraphine.
+Basilius II | Basilius II | The Aurelian emperor who broke the Hollenfelders' siege (313 AC).
+Mad Garrow | Mad Garrow | The prisoner who drove the Aurelians from Corallis and made it a kingdom (600 AC).
+Haddon Saltblood | Haddon Saltblood | The first outsider to win Corallis's Fire Crown (957 AC); she won it twelve times in the next fourteen years.
+Bram Quickfinger | Bram Quickfinger | Leader of the halfling slave revolt that broke Cthulhu's cult on the Saltmere isles (450 AC).
+Kheshig | Kheshig | Orghai Khan's guard, formed in 996 AC.

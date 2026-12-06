@@ -1482,6 +1482,21 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    explained, repeated phrases varied; layout (strangers table kept whole, index tightened):
    38 pp. **The GAZ00 Player's Guide review is finished; next the DM's Book** (include the
    Black Eagle/Fort Doom/Fools' Ford names in `dm.md`), then the Gods book.
+   **GAZ00 DM's Book review done 2026-12-05** (reader 8.5 fun / 7 use, editor 8, canon 8). The
+   Black Eagle names live only in the archived `dm.md`, which no longer builds. Fixed: Hesper's
+   plateau visit, the preface redated to Harvestmoon, Set's 999 reopening in Appendices A and B,
+   Mirabel Ventrel an elf, TSR leftovers renamed (the Hearthcrown, Fort Harrowell, Haddon
+   Saltblood, the Battle of Cinder Tor), canon calls logged in `planning/setting-decisions.md`
+   (Gilded Chain/Hastur, Lolth a goddess, Maldredism spreading, Valdren per GAZ01, the
+   Hollows' raiders paid by the Iron Crow). Part III's weak nations rebuilt around a person or
+   conflict; Part II's peace anchored on two traders; Part VII's rules made table rules. New
+   referee tools in Part VI: an answer key to the PG's d20 rumors, *The Year of the Thousand,
+   Month by Month* (with the festivals), *Who's Who, and Where the Seeds Are*. A tics pass,
+   curly quotes (markdown `smarty`, with `plain()` keeping ids, cross-references and the index
+   matching), the At a Glance table on one page, ~25 index entries and search names (Pale
+   Lords, Light Below, Wind Walker, Spider Queen). Plates moved so no spread leaves a blank
+   page: 156 pp. Not done (user's choice): a find-by-subject index. **Next: the Gods book
+   review**, then the GAZ01 DM's Book.
    Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.

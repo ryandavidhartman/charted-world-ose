@@ -4,6 +4,8 @@
 
 The nations of the Charted World in 1000 AC, for quick reference. The spreads that follow give each of them half a page in Hesper's hand; the regional books give each a book of its own. The full map faces the title page of this Part: see [the map](#part-iii).
 
+<div class="glance" markdown="1">
+
 | Nation | Government in 1000 AC | Faith | In brief | See |
 | --- | --- | --- | --- | --- |
 | **March of Valdren** | Duke Aurek Valdren III | The Old Faith of the Tuath (the Celtic gods); the Aurelians' Greek gods and the Mysteries of Hades | A Celtic land being remade by the empire, its two peoples uneasy; vampire-haunted woods and the Iron Crow Barony. | [entry](#the-march-of-valdren)<br>[secrets](#march-of-valdren) |
@@ -25,8 +27,10 @@ The nations of the Charted World in 1000 AC, for quick reference. The spreads th
 | **Empire of Caelanthe** | Empress Seraphine the Wise, with the Grand Council | The Lords of Law and the elemental lords | A native sorcerous empire of Law, Ys-Morath's opposite and Aurelion's rival. | [entry](#caelanthe)<br>[secrets](#empire-of-caelanthe) |
 | **Amaret** | Pharaoh Nebkharu XXIII, under Caelanthine rule | Nekhara's Egyptian gods, kept alive by Amaret's memory | The one Nekharan colony spared, now a Caelanthine subject kingdom on the Isle of Daybreak; keeper of a faith the world forgot. | [entry](#amaret)<br>[secrets](#secrets-amaret) |
 | **Kesaria** | — | Gods of the southwest | A minor neighbor beyond Callowmere. | [entry](#kesaria) |
-| **Kharesh** | Theocracy | — | Home, in time (c. 1200 AC), of the Veiled Master, Nyarlathotep's high priest. | [entry](#kharesh) |
+| **Kharesh** | Theocracy | — | Ruled by its priests. In time (c. 1200 AC), home of the Veiled Master, Nyarlathotep's high priest. | [entry](#kharesh) |
 | **The Mistveil Isles** | — | The southern gods | Islands a thousand miles out to sea, known to the mainland mostly through myth. | [entry](#the-mistveil-isles)<br>[secrets](#beyond-the-map) |
+
+</div>
 
 **Beyond the map.** The ruins of Ys-Morath lie under the northern ice. The southern jungles hold what remains of the Xocani empire. Far beneath the Sea of Ashmaw, Cthulhu dreams.
 

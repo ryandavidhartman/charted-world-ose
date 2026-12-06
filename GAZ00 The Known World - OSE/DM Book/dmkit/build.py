@@ -41,8 +41,19 @@ def slug(value, separator='-'):
     v = re.sub(r'[^\w\s-]', '', value.lower()).strip()
     return re.sub(r'\s+', separator, v)
 
+import html as _html
+def plain(t):
+    """Entities decoded and curly quotes made straight, for comparing text with the sources."""
+    t = _html.unescape(t)
+    return t.replace('\u2019', "'").replace('\u2018', "'").replace('\u201c', '"').replace('\u201d', '"')
+
+def smarten(t):
+    """Typographic quotes for text that skips the markdown pass (contents, index)."""
+    t = re.sub(r'"(?=\w)', '\u201c', t).replace('"', '\u201d')
+    return re.sub(r"(?<=\w)'|'(?=\w)", '\u2019', t)
+
 def text(html):
-    return re.sub(r'<[^>]+>', '', html).strip()
+    return plain(re.sub(r'<[^>]+>', '', html)).strip()
 
 def first_h2(path):
     return re.search(r'^## (.+)$', open(path, encoding='utf-8').read(), flags=re.M).group(1).strip()
@@ -50,7 +61,7 @@ def first_h2(path):
 # one markdown pass over the whole book, so every id is unique
 files = [FRONT] + [p[0] for p in PARTS] + [BACK]
 md = '\n\n'.join(open(f, encoding='utf-8').read() for f in files)
-body = markdown.markdown(md, extensions=['tables', 'sane_lists', 'attr_list', 'md_in_html', TocExtension(slugify=slug)])
+body = markdown.markdown(md, extensions=['tables', 'sane_lists', 'attr_list', 'md_in_html', 'smarty', TocExtension(slugify=lambda v, sep='-': slug(plain(v), sep))])
 part_at = {first_h2(p[0]): p for p in PARTS}       # a Part's divider goes before its first spread
 back_at = first_h2(BACK)
 
@@ -114,9 +125,9 @@ for chunk in re.split(r'(?=<h2[^>]*>)', body)[1:]:
     elif title == back_at:
         part_toc = []
         toc.append(('<li class="toc-part"><span>Appendices</span>', part_toc))
-    entry = f'<li><a href="#{sid}">{title}</a></li>'
+    entry = f'<li><a href="#{sid}">{smarten(title)}</a></li>'
     if part_toc is None:
-        toc.append((f'<li class="toc-front"><a href="#{sid}">{title}</a>', None))
+        toc.append((f'<li class="toc-front"><a href="#{sid}">{smarten(title)}</a>', None))
     else:
         part_toc.append(entry)
     sections.append(spread(h2, rest, facing=bool(sections)))
@@ -190,7 +201,8 @@ def anchor_terms(html, sidx):
                     parts[j] = f'<{m.group(1)} id="{current}"{m.group(2)}>'
             continue
         if current and part.strip():
-            hits = {k for k, pat in PATTERNS if pat.search(part)}
+            flat = plain(part)
+            hits = {k for k, pat in PATTERNS if pat.search(flat)}
             if hits:
                 mentions.setdefault(current, set()).update(hits)
     return ''.join(parts)
@@ -226,7 +238,7 @@ def index_html(found, spans):
         for _, e, pg in sorted(groups[letter], key=lambda x: x[0]):
             gloss = re.sub(r'\*([^*]+)\*', r'<em>\1</em>', e['gloss'])
             pages = f' <span class="ix-pages">{pg}</span>' if pg else ''
-            body += f'<p class="ix-entry"><span class="ix-term">{e["term"]}.</span> {gloss}{pages}</p>'
+            body += f'<p class="ix-entry"><span class="ix-term">{smarten(e["term"])}.</span> {smarten(gloss)}{pages}</p>'
     return body
 
 toc.append(('<li class="toc-part"><a href="#index">Index</a>', None))

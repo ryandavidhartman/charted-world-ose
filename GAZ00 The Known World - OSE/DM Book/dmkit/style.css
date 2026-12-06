@@ -186,3 +186,8 @@ p.ix-entry { font-size: 7.6pt; line-height: 1.22; text-align: left; margin: 0 0 
 p.ix-entry .ix-term { font-weight: bold; color: var(--ink); }
 p.ix-entry .ix-pages { white-space: normal; color: #4a3d30; }
 td:nth-child(5) a.xref { white-space: nowrap; }   /* the at-a-glance table's See column */
+
+/* The Charted World at a Glance: one page, nation names never hyphenated */
+.glance table { font-size: 8pt; line-height: 1.12; }
+.glance td { padding: 1.6pt 4pt; }
+.glance td:first-child { hyphens: none; width: 15%; }
