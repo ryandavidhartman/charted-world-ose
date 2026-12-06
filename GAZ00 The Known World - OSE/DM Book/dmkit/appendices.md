@@ -521,7 +521,9 @@ Seasons begin on the first of Thawmoon (spring), Brightmoon (summer), Harvestmoo
 
 **The days of the week** are Moonsday, Earthsday, Windsday, Watersday, Nightsday, Starsday and Sunsday. Since every month has exactly four weeks, each date falls on the same weekday every month: the 1st, 8th, 15th and 22nd are always Moonsday.
 
-**Other reckonings.** Some peoples keep their own count alongside the Aurelian: Deepcairn counts its years since the Battle of Stonegate Pass (AC + 492, so 1492 in 1000 AC), Saltmere counts its nationhood from 850 AC (AC − 850, so 150 in 1000 AC), and Caelanthe counts its years from the founding of its empire about 1000 BC, so 1000 AC is the Caelanthine year 2000. Each regional gazetteer gives its own holidays.
+**Other reckonings.** Some peoples keep their own count alongside the Aurelian: Deepcairn counts its years since the Battle of Stonegate Pass (AC + 492, so 1492 in 1000 AC), Saltmere counts its nationhood from 850 AC (AC − 850, so 150 in 1000 AC), and Caelanthe counts its years from the founding of its empire about 1000 BC, so 1000 AC is the Caelanthine year 2000.
+
+**Festivals.** The holidays a traveler hears of most are listed, month by month, in *The Year of the Thousand, Month by Month* (Part VI). Each regional book adds its own land's.
 
 ## Appendix D: NPC Shaman Classes
 

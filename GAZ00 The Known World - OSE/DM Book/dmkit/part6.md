@@ -2,9 +2,8 @@
 
 <!-- opener: dm94_opener_strongbox.jpg 25% -->
 <!-- spot: the-far-future dm95_spot_padlocked_ledger.jpg -->
-<!-- plate: dm111_plate_eavesdropper.jpg -->
 
-The world's hidden truths, for the referee, region by region in the order of *The Charted World at a Glance*. Each entry gives the secret, then **who knows** it, how it **might come out** in play, and where this book **tells** it. Where a secret has no spread of its own, its region's DM's Book tells it in full.
+The world's hidden truths, for the referee, region by region in the order of *The Charted World at a Glance*. Each entry gives the secret, then **who knows** it, how it **might come out** in play, and where this book **tells** it. Where a secret has no spread of its own, its region's DM's Book tells it in full. The Skaldmark Freeholds, Kesaria and Kharesh have no world-level secrets yet.
 
 Nothing here is meant to come out all at once. A secret is worth most while the players are still guessing.
 
@@ -105,6 +104,13 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **The Gilded Chain has a hidden master.** Valdren's slaving ring is ordinary greed and cruelty, its inner circle included. Only its master, whom no one in the Chain has seen, belongs to one of Hastur's circles.
 
 **Who knows:** the master alone. **Might come out:** a shackled-hands amulet left at a raid bears a sign no one in Valdren can read. **Told in:** the Valdren DM's Book; *Gods of the Charted World*, under Hastur.
+{: .meta }
+
+### The Five Hollows
+
+**The Iron Crow pays the raiders.** Baron von Raske, who lost three armies in the Hollows in 989, now pays goblin and orc bands out of the Shattered Reach to raid its borders for him.
+
+**Who knows:** the baron's paymasters; the sheriffs suspect. **Might come out:** a dead raider with new Valdren silver in his purse. **Told in:** *The Southern Coast*.
 {: .meta }
 
 ### Kingdom of Corallis
@@ -331,12 +337,9 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Told in:** *The Year of the Thousand*.
 {: .meta }
 
-The Five Hollows, the Skaldmark Freeholds, Kesaria and Kharesh have no world-level secrets; their regional books add their own.
-
 ## Rumors
 
 <!-- opener: dm96_opener_tavern.jpg -->
-<!-- plate: dm112_plate_quayside.jpg -->
 
 <!-- wide -->
 
@@ -444,3 +447,107 @@ When the characters ask around in a tavern, a temple or a harbor, roll d100 for 
 | 98 | The queen of Amaret keeps a scribe locked in her archive. | P | *The Letter That Never Came* |
 | 99 | A Saltmere merchant-prince sailed for Edrenne and has not come back. | P | *The Letter That Never Came* |
 | 00 | A factor in Brinehold holds a ledger of every secret in the world. | T | *The Letter That Never Came* |
+
+### What the players have heard
+
+The Player's Guide gives every character one rumor, from its d20 table *What you've heard*, and tells the player that only the DM knows which are true. These are the answers. **?** means canon leaves it open: decide, and make the answer an adventure.
+
+| d20 | What they heard | | The truth |
+| --- | --- | --- | --- |
+| 1 | War within the year | ? | Everyone says a war is due; Lucenne of Frostholm wants one (*The Empires of the East*). Whether he gets it is the referee's. |
+| 2 | Pale Lords' towers under the northern ice | P | The cities are there, and lamps still burn in them, but no one sees them from the shore. Whalers see them in thin-ice summers (*What the Ice Kept*). |
+| 3 | A dragon under Deepcairn, paid in tribute | F | No dragon. What lies under the mountain is a seal, and the dwarves keep a lamp burning beside it for a guest no one wants (*The Watch No One Remembers*). |
+| 4 | Veyrecourt's princes trade in souls | P | Some bargain with the Lords of Chaos, and a pact always costs something (*The Fire-keepers Come South*; *The Broken Middle*). |
+| 5 | The Hound will return at the darkest hour | P | Cú Chulainn is a demigod now, and answers the Tuath's prayers; he does not walk. A stranger with his brooch has been seen holding a ford (*Raised by Prayer*). |
+| 6 | The Iron Crow's baron keeps a vampire at table | ? | The March of Valdren's DM's Book will answer it; until then, the referee's. |
+| 7 | The Great Khan will ride west, Veyrecourt first | P | Orghai is probing every border, and the Torghul have not forgotten 585; but he means to choose his war, not ride into one (*The Broken Middle*). |
+| 8 | Elves never sleep | F | They sleep. They simply wake before you. |
+| 9 | Halflings are tougher than they look | T | Three Risings, and the Iron Crow's three expeditions in 989 (*The Southern Coast*). |
+| 10 | A city of gold in the jungle, ruled by a heart-eating god | P | The Xocani live, and their god takes hearts; the gold is a sailor's addition (*The Jungle Empire*). |
+| 11 | Amaret's priests speak with anyone who ever died | P | Its clerics can speak with the dead, as any can; its queen remembers the dead herself (*The Black Weaver's Master*). |
+| 12 | Every hundred years, a fire falls from the sky | F | A sailors' tale. The ground opening in 1700 BC, seen from far off, may lie behind it (*The Day the Ground Opened*). |
+| 13 | The chained things whisper to those who listen | T | The Unmade send dreams, and their cults begin with someone who listened (*The Things That Were Never Made*). |
+| 14 | Rashid the Lampbearer walks the desert still | ? | Exiled to the deep desert c. 970 and never seen again; pilgrims say otherwise (*Gods of the Charted World*, the Path of the Lamp). |
+| 15 | Saltmere opened its ports to sell something | P | The Edict was ruining the guilds. But one Brinehold counting-house does sell something new: stories (*The Letter That Never Came*). |
+| 16 | The Tavoruk Plateau is hollow | F | It is a tableland raised by a god; Hesper has been up it (*The King Who Became a God*). |
+| 17 | A bottomless sea in the far west | ? | No Saltmere chart goes that far. Its margin says "ask a priest" (*Beyond the Map's Edge*). |
+| 18 | The emperor still fights in the arena, masked | P | He was a gladiator (*The Gladiator Emperor*). He has not fought there since he took the throne, or so the palace says. |
+| 19 | A lost Caelanthine tower in the Shattered Reach | ? | Caelanthe sent wizards west in 788 (*The War on Heresy*); one of them may have built where no one followed. The referee's, and a good dungeon. |
+| 20 | A sage can prove a single maker came before the gods | P | The Maker is real, and silent; no sage can prove it (*The Silence of the Maker*). |
+
+## The Year of the Thousand, Month by Month
+
+<!-- plate: dm112_plate_quayside.jpg -->
+
+<!-- wide -->
+
+Everything the book dates to 1000 AC, in order, with the year's festivals. *Behind it* is for the referee. Undated this year, and for the referee to place: Callowmere's council votes on the Shattered Reach (*The Heartlands*); Lucenne's hall grows louder (*The Empires of the East*); the Thunder Guard grows louder in Aurelion; the Brinehold underwriters raise the premium on the southern run (*How Long the Binding Holds*); and Galerius's legions push on into the Southern Wilds.
+
+| Month | Festivals | What happens | Behind it |
+| --- | --- | --- | --- |
+| Dawnmoon | **New Year**, almost everywhere; Aurelion opens its **Millennium**, a year of games | Khaemthot writes from Edrenne: he has found a shelf in the lower archive, and "the queen says I am very close" | The queen reads every letter now (*The Year of the Thousand*) |
+| Floodmoon | **Imbolc** (Valdren's Tuath) | | |
+| Thawmoon | **Sailing Day** (Saltmere, Callowmere's ports) | A fisherman on Brinehold quay has felt the drowned one turn three times this year. Khaemthot writes that the night temple sings Set's hymns, taught by the queen | The drowned one's dreams are rising (*The Drowned Dreamer*); the queen learned the hymns when they were new (*The Black Weaver's Master*) |
+| Bloommoon | | Khaemthot's last letter: he has found the name, and will send it "another way" | The name is Ptah's (*The God with No Name*) |
+| Seedmoon | **Beltane** (Valdren's Tuath) | No letter from Edrenne | |
+| Brightmoon | **The Trial of the Fire Mountain** (Corallis) | An outsider who swore to the kingdom climbs for the Fire Crown | Someone has paid a kahuna to see her die (*The Southern Coast*) |
+| Haymoon | **The Gathering** (the Torghul) | Hesper's captain calls at Thoth's temple; a novice says the master "would write" | |
+| Embermoon | **Lughnasadh** and **Ford Day** (Valdren) | The queen of Amaret writes to Hesper: "I look forward to meeting you" | (*The Letter That Never Came*) |
+| Harvestmoon | **Harvest feasts** everywhere | Hesper finishes this ledger in Brinehold | |
+| Windmoon | | Hesper sails for Edrenne on the first fair wind, and leaves the ledger with her factor | What she finds is the referee's: three endings (*The Letter That Never Came*) |
+| Mistmoon | **Samhain** (Valdren, and beyond) | | |
+| Frostmoon | **Yule** (the Fjordlands and the Skaldmark) | | |
+
+## Who's Who, and Where the Seeds Are
+
+<!-- wide -->
+
+The people a referee is most likely to need in 1000 AC, and where this book tells of them. Rulers first, by land; then the people of Hesper's ledger.
+
+| Who | Where, in 1000 AC | What they want | See |
+| --- | --- | --- | --- |
+| **Duke Aurek Valdren** and **Duchess Theodora** | Glasshaven, Valdren | A crown of their own, and the autonomy the emperor promised | *The Southern Coast* |
+| **Konrad von Raske** | Gallowkeep, the Iron Crow Barony | The Hollows paid back for 989 | *The Southern Coast* |
+| **Oren Ventrel** | The Saltmere Compact | Saltmere ships in every harbor, and the privateers' flags put away | *The Southern Coast*; *The Heartlands* |
+| **Benedict Marrow** | Callowmere | The roads open and the wars elsewhere; this year, to survive the vote | *The Heartlands* |
+| **King Iriel** | Sylvaine | His kin back from Veyrecourt | *The Heartlands* |
+| **Sultan Nasir al-Hakim** | Al-Qasir | The emirates as Al-Sahir left them, and the Lamp out of his markets | *The Heartlands* |
+| **King Durgash** | The Shattered Reach | Unknown; the caravan masters think Callowmere | *The Broken Middle* |
+| **King Ilthenor** | Under the Shattered Reach | The sun back, on someone's land | *The Broken Middle* |
+| **Orghai Khan** | The Sky Court, on the steppe | His neighbors' walls measured; Veyrecourt's wizards broken | *The Broken Middle* |
+| **King Thorvast XV** | Deepcairn | Veyrecourt sorry, and an honest count of the tremors | *The North* |
+| **Sigurd Ragnvaldsson**; **Ulfar Ironbrow** | Vesthavn; Austrheim | Full harbors and quiet neighbors; silver from Aurelion and raids to spend it on | *The North* |
+| **Emperor Galerius I** and **Empress Severina** | Aurelion | The Southern Wilds conquered before he dies | *The Empires of the East*; *The Gladiator Emperor* |
+| **Empress Seraphine the Wise** | Caelanthe | The peace kept, and her son kept in it | *The Empires of the East* |
+| **King Lucenne** | Caela, Frostholm | A crown that answers to no one, and perhaps a war | *The Empires of the East* |
+| **Pharaoh Nebkharu XXIII** and **Queen Tiyanet** | Edrenne, Amaret | The old temples full; the queen wants what she has always wanted | *The Empires of the East*; *The Black Weaver's Master* |
+| **Ulzhai-Khan** | The canyons of the Shattered Reach | His grudge paid | *The Day the Ground Opened* |
+| **The Ulema's new teacher** | Qasirah's college | Judges who show no mercy | *The Heartlands* |
+| **Hesper Cadwell** | At sea for Edrenne, from Windmoon | Her friend, and the name of her god | *The Letter That Never Came* |
+| **Khaemthot** | The temple of Thoth, Edrenne, or not | To send the name another way | *The Letter That Never Came* |
+| **Captain Idrien**; **Decimus Albanus** | Brinehold quay | To be at sea, empty, when the war starts | *The Year of the Thousand* |
+| **Osric Pell's clerk** | Callowmere | Star-charts; he says he is only curious | *A Book I Would Not Buy* |
+| **Nalani** | The southern isles | The drowned boy found, and asked what was promised | *The Drowned Dreamer* |
+| **Tam Fenwick** | A southern port | To know what he was spared | *The Jungle Empire* |
+| **Tariq's son** | Qasirah | A buyer for his father's maps | *The Sleepers in the Sand* |
+| **Ronan** | The Valdren hills | Travelers to guide north, past the sealed glen | *The Sealed Glen* |
+
+**Where the seeds are.** Every spread ends with seeds, and each nation's Part III entry has seeds of its own. These spreads also have seeds set in each land (a number is how many).
+
+| Land | Spreads with seeds there |
+| --- | --- |
+| Valdren | *The Song of the Hound* 3, *The Sealed Glen* 3, *The Watch No One Remembers*, *When a Prayer Reaches the Wrong Ear*, *Small Gods of Springs and Doorways*, *Fragments of Eternity*, *The Drowned Dreamer* |
+| Corallis and the southern isles | *The Watch No One Remembers*, *The Dragons' Grudge*, *Small Gods of Springs and Doorways*, *What the Ice Kept*, *The Drowned Dreamer* |
+| Saltmere | *The God with No Name* 3, *The Things That Were Never Made*, *The Forgetting*, *The Year of the Thousand*, *What the Ice Kept*, *Aelrhyn's Blade*, *The Drowned Dreamer*, *How Long the Binding Holds*, *The Letter That Never Came* |
+| Callowmere | *A Book I Would Not Buy* 2, *The Silence of the Maker*, *How a God Is Made, and How One Dies*, *The Letter That Never Came* |
+| Sylvaine and the elves | *The Kin Who Never Speak of It*, *The Working of the Unending Crown*, *Fragments of Eternity* |
+| The Tavoruk clans and the southern jungle | *The King Who Became a God* 3, *The Jungle Empire* 3 |
+| Qasirah | *The Dream of the Green Sands* 3, *The Sleepers in the Sand* 3, *The Forgetting* 2, *The Silence of the Maker* |
+| The Shattered Reach and the shadow elves | *A God Made in the Dark* 3, *The Children of the Slave-Pens* 2, *Raised by Prayer*, *The Day the Ground Opened*, *The Missing Seal* |
+| Veyrecourt | *The War on Heresy* 3, *The Missing Seal* 2, *The Day the Ground Opened*, *The Working of the Unending Crown*, *The Fire-keepers Come South*, *Aelrhyn's Blade*, *Fragments of Eternity* |
+| The Torghul | *The Day the Ground Opened*, *The Fire-keepers Come South*, *The Missing Seal* |
+| Deepcairn | *The Watch No One Remembers*, *The Binding*, *How Long the Binding Holds* |
+| The north and the ice | *The Working of the Unending Crown*, *The Kin Who Never Speak of It*, *The Children of the Slave-Pens*, *The Dragons' Grudge*, *The Fire-keepers Come South*, *What the Ice Kept* |
+| Aurelion | *The Gladiator Emperor* 3, *The First Crown* 2, *The Year of the Thousand* 2, *The Council of the Dead* |
+| Caelanthe and Amaret | *The Black Weaver's Master* 3, *The First Crown*, *How a God Is Made, and How One Dies* |
+| Anywhere | Most of Parts I and V: *The Binding*, *Raised by Prayer*, *When a Prayer Reaches the Wrong Ear*, *The Council of the Dead* and *The Things That Were Never Made* each have seeds that fit any land |

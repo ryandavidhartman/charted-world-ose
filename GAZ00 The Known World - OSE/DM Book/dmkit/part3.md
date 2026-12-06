@@ -62,6 +62,10 @@ In 989 the Iron Crow's baron sent an army into the Hollows after Tuath refugees.
 
 The Hollows are restless this year. The sheriffs will not say why, which in my experience means they do not know yet.
 
+<div class="truth" markdown="1">
+**The Iron Crow has found another way.** The baron has not forgiven 989, and he no longer sends his own men. His agents pay goblin and orc bands out of the Shattered Reach to raid the Hollows' borders, and his scouts count the graves at Muddlesford to learn what the last war cost. The sheriffs suspect the raiders are paid; they do not yet know by whom.
+</div>
+
 ### Corallis
 
 I will try to be fair to Corallis, and you may judge how well I manage.
@@ -377,7 +381,7 @@ I cannot tell you who rules Kesaria. I asked three caravan masters, and got thre
 
 ### Kharesh
 
-Further west, beyond a desert I have not crossed, is Kharesh, and its priests rule it. That is nearly all I know. Its traders come east now and then, quiet men with good silver, who pay without haggling, which in my experience is never a good sign. I never learned whom they pray to. I asked one, and he smiled and said I would know in time.
+Farther west, beyond a desert I have not crossed, is Kharesh, and its priests rule it. That is nearly all I know. Its traders come east now and then, quiet men with good silver, who pay without haggling, which in my experience is never a good sign. I never learned whom they pray to. I asked one, and he smiled and said I would know in time.
 
 The desert between Kharesh and the rest of us is full of nomad tribes, who raid the caravans and pray to a god of their own. The traders of Kharesh pass through them unharmed. I have wondered about that.
 

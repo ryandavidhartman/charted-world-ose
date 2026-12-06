@@ -367,6 +367,7 @@ The Maldredists are GAZ9's Minrothists, and Maldred is its prophet Minroth. Ptah
 
 <!-- opener: dm92_opener_lower_archive.jpg 8% -->
 <!-- spot: the-queen-writes dm93_spot_sea_chest.jpg -->
+<!-- plate: dm111_plate_eavesdropper.jpg -->
 <!-- blank-page -->
 
 <div class="epigraph" markdown="1">

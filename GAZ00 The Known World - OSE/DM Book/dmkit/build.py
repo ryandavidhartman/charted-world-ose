@@ -30,7 +30,7 @@ PARTS = [  # file, number, title, subtitle, divider art
     ('part3.md', 'III', 'The Lands', 'Every nation of the Charted World in 1000 AC', 'map'),   # the map is Part III's painting
     ('part4.md', 'IV', 'Relics and Lost Places', 'What the ages left behind, and where it lies', 'dm106_divider_relics'),
     ('part5.md', 'V', 'Mysteries', 'Questions without answers, and answers for the referee', 'dm107_divider_mysteries'),
-    ('part6.md', 'VI', 'For the Referee', 'The secrets register and the rumor table', 'dm108_divider_referee'),
+    ('part6.md', 'VI', 'For the Referee', 'The secrets register, the rumors, the year month by month, and who is who', 'dm108_divider_referee'),
     ('part7.md', 'VII', 'Rules', 'The gods by region and the house rules of the Charted World', 'dm109_divider_rules'),
 ]
 BACK = 'appendices.md'
