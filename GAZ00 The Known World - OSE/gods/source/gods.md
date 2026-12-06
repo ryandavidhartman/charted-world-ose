@@ -207,6 +207,8 @@ The kahuna teach that Kāne made the first people from red earth and gave them t
 
 **Realm.** The bright sky above the islands, and every spring of fresh water on them.
 
+**In the Charted World.** The first god of the Wailani, and the one the settlers have offended most: their wells, walls and canals take no account of his springs and stones, and his kahuna keep a list.
+
 **Worship and cults.** Standing stones mark his shrines in every village, and his kahuna bless springs, births and new houses. No blood is ever shed at his altars.
 
 **Relationships.** The first of the four great gods, with Kanaloa, Kū and Lono. Kanaloa is his companion; Pele respects him; Milu keeps out of his way.
@@ -257,6 +259,14 @@ Kū is the god of everything that stands up and strives: warriors, chiefs, tall 
 
 **Clerics.** Any alignment. Each kahuna serves one aspect of Kū: war kahuna may use any weapon; fishing and forest kahuna use the club. All must keep the strictest kapu of any priesthood, and lose 2 Mana instead of 1 when they break one.
 
+**Nature.** Striving itself: the warrior's charge, the chief's ambition, the tree that grows tallest and so is cut first. He is the hardest of the akua to love and the easiest to need.
+
+**In the Charted World.** The war temples of Kūkaʻilimoku belong to Corallis's great families, and so, in practice, does the god. Each family keeps its own feathered war image, and a family whose image falls in battle loses its seat on the Tribunal, by custom if not by law. The adventurer-monarchs court Kū's war kahuna and never command them. Since the dragon ships were launched, the war kahuna have demanded that Kū's image ride on them. The wizards of Starwatch Isle refuse, and the families mean to settle it.
+
+**Relationships.** Hina's counterpart, as rising is to falling. Lono's season of peace binds him, and his war kahuna count the days to its end.
+
+**Hooks.** A great family's feathered war image has been stolen from its temple the night before the Tribunal sits; whoever brings it back, or keeps it, decides the vote. A war kahuna asks the party to carry Kū's image aboard a dragon ship at its launching, against the wizards' orders.
+
 ### Lono
 
 **Lono** (Lord of Rain and Harvest) · *Greater god* · Lawful
@@ -276,6 +286,8 @@ Lono brings the winter rains that make the taro grow. Each year his image is car
 **Nature.** The god of rain, harvest and peace, who brings the season when spears are put away. He is generous and slow to anger, and he expects the same of those who honor him.
 
 **Realm.** The clouds that bring the winter rains.
+
+**In the Charted World.** Lono's peace is the one law every family in Corallis obeys. A feud that cannot be settled waits for the Makahiki, and many are settled by it, over food, before anyone remembers to be angry.
 
 **Worship and cults.** The Makahiki is his: his image on its tall pole travels around each island, gathering offerings, and war is forbidden until it passes. Pele's Trial of the Fire Mountain comes at the other end of the year, in Brightmoon, when the mountain is hottest.
 
@@ -331,6 +343,10 @@ Hina grew weary of beating kapa cloth for an ungrateful household and climbed a 
 
 **Clerics.** Must be Lawful, and are usually women. Favored weapon: club. They gain +2 on saves against charm and illusion at night.
 
+**In the Charted World.** The moon-mother of Corallis's women, prayed to most by the wives of fishermen who did not come home. Her kahuna keep the tide-calendars every fleet in the isles sails by, and a family that falls out with Hina's temple finds its boats putting out on the wrong tide.
+
+**Hooks.** On a night of full moon, a kahuna of Hina sees with true sight that a great chief's wife is someone else wearing her face. A kapa-beater's daughter swears she climbed the rainbow in a dream and was told the date of a drowning. It is tomorrow.
+
 ### Nāmaka
 
 **Nāmaka** (Eyes of the Sea) · *Lesser god* · Neutral
@@ -347,7 +363,9 @@ Nāmaka is Pele's elder sister and her bitterest enemy. She chased Pele from isl
 
 **Clerics.** Any alignment. Favored weapon: spear. They may never aid a servant of Pele.
 
-**In the Charted World.** Pele's rival.
+**In the Charted World.** Pele's sister and oldest enemy, and the patron of everyone the Fire Mountain has wronged. Her worshippers are wreckers and the vengeful. On the coasts below the volcano her cult lights false fires to draw ships onto the reefs, the opposite of Kanaloa's headland fires, and gives their cargo to the sea. When the Trial is held, Nāmaka's kahuna wait on the shore for the champions who come down the mountain alone.
+
+**Hooks.** A false fire has drawn a Saltmere ship onto the reef, and the survivors swear the light was on Kanaloa's own headland. A loser of last year's Trial, burned and disgraced, has gone to Nāmaka's priests, and wants the party's help to win this year's by drowning the mountain.
 
 ### Māui
 
@@ -365,6 +383,10 @@ Māui is the greatest hero of the islands. He fished the islands up from the sea
 
 **Clerics.** Māui has no kahuna. Instead, any adventurer of Mana 3 or higher may pray to him once per adventure for luck: one roll of their choice is automatically a natural 20.
 
+**In the Charted World.** Every adventurer-monarch has made an offering at his shrine, and every one has been tricked by him at least once, which the islanders count as the sign of a good reign. His hook has not been seen since the islands were fished up. The astronomers of Starwatch Isle say its shape is in the southern stars, and that it is moving.
+
+**Hooks.** A traveler sells the party a fishhook carved from a jawbone, and swears it is Māui's; it pulls a little, always toward the sea. The new Fire-King's offering at Māui's shrine has been refused: the shrine's bird has flown.
+
 ### Hiʻiaka
 
 **Hiʻiaka** (Hiʻiaka-in-the-Bosom-of-Pele) · *Demigod* · Lawful
@@ -380,6 +402,10 @@ Hiʻiaka is Pele's youngest and favorite sister, who was carried across the sea 
 **Powers.** Hiʻiaka can cast *raise dead* once per day. She gains +4 to hit against moʻo and other reptiles.
 
 **Clerics.** Must be Lawful. Favored weapon: club. Kahuna of Hiʻiaka gain +1 hp per die on all healing spells.
+
+**In the Charted World.** The healer of the isles and Pele's favorite, which makes her kahuna the only go-betweens the fire goddess trusts. When the Trial's champions come down burned, Hiʻiaka's kahuna tend them, and they know which burns were the mountain's and which were not.
+
+**Hooks.** A moʻo has taken a village's fishpond, and the village's daughter with it; Hiʻiaka's kahuna will go in after her, and want escorts. A kahuna of Hiʻiaka who tended last year's champions is being followed, because she knows that one of them was poisoned.
 
 ### Kamapuaʻa
 
@@ -397,6 +423,10 @@ Kamapuaʻa is a shapeshifter, half man and half hog, and a troublemaker who raid
 
 **Clerics.** Any alignment, but rarely Lawful. Favored weapon: club. They may speak with pigs at will.
 
+**In the Charted World.** The god of Corallis's pirates, smugglers, and everyone who has courted something too great for them. The privateers who sail under Corallis's flag keep a pig's tusk at the mast for him. His feud with Pele is the islands' favorite story, and his worshippers start fights at the Trial for the joy of it.
+
+**Hooks.** A privateer crew came ashore in a rainstorm that put out every fire in a harbor town, and in the morning the town's granary was empty. A boar the size of an ox is rooting up a great family's taro; the family wants it hunted, and its own kahuna wants it left alone.
+
 ### Milu
 
 **Milu** (Lord of the Underworld) · *Demigod* · Chaotic
@@ -412,6 +442,10 @@ Milu was once a chief who scorned the gods and was cast down to rule the underwo
 **Powers.** Milu commands all undead on the islands. He can capture a soul leaving a dead body within 1 mile, which prevents it from being raised until the soul is freed.
 
 **Clerics.** Must be Chaotic. Favored weapon: club. Milu's few kahuna turn undead as clerics do, but where a cleric's roll would destroy (D), the undead instead obey the kahuna for 1 turn per level.
+
+**In the Charted World.** The junior member of the council of the Lords of Death (see *The Lords of Death*), and its embarrassment, since he plays with the souls it sends him. The unremembered go to him. That is why every Wailani family keeps its genealogy chants, and why the convicts' heirs of Corallis, whose ancestors' names were taken from them in the Aurelian prisons, fear him above every god. The nightmarchers walk his roads.
+
+**Hooks.** A convict's descendant hires the party to find his great-grandfather's true name in the old Aurelian prison records, before he dies and goes to Milu. A soul has escaped up the cliffs at the west end of an island, and the nightmarchers are walking every night until it is brought back.
 
 ### Spirits of the isles
 
