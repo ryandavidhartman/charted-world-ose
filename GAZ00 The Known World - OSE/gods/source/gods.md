@@ -1719,6 +1719,8 @@ Aelvorn is the god of the shadow elves, and they made him. When Lolth drowned Um
 
 **Realm.** Starhollow, the great cavern where he was born, whose crystal ceiling his light makes shine like the night sky the shadow elves left behind.
 
+**In the Charted World.** A young god, born in 1104 BC of his people's own prayers, which only his shamans know. Every shadow elf king since Ivrandor has been crowned by the shamans, and King Ilthenor knows the shamans could uncrown him. His people have never forgotten the sun, and the shamans teach that they will walk under it again. The surface elves of Sylvaine, who left them in the dark, have never asked where.
+
 **Worship and cults.** Every shadow elf city keeps a temple of living crystal, and every king is crowned in the temple at Starhollow. The shamans read his will in the light the crystals give, and teach that the shadow elves will one day walk under the true sun again.
 
 **Relationships.** Lolth's enemy, and the shadow elves' answer to her. He has no dealings with Corellon or the surface elves' gods, who left his people in the dark, and he has never forgiven them.
@@ -1863,6 +1865,8 @@ Kurtulmak is a giant kobold with steel scales and a poisonous tail. He taught th
 
 **Realm.** Deep warrens beneath the earth, full of traps.
 
+**In the Charted World.** The kobolds of the Fennick Hills worship him, and the Fennick Hills are where the gnomes of Brasshollow dig. Every gnome in Brasshollow knows the kobolds are there, and every kobold shaman knows to the yard where Brasshollow's deepest gallery ends.
+
 **Worship and cults.** Every kobold warren, with orange-robed shamans and offerings of stolen goods. Kobolds also creep into Tiamat's cults, and some say Kurtulmak serves her.
 
 **Relationships.** Garl Glittergold's enemy, who buried him in his own cavern, and every gnome's. He fawns on Tiamat.
@@ -1885,6 +1889,10 @@ Hruggek is the battle god of the bugbears and the strongest of their six gods, t
 
 **Clerics.** Bugbear shamans offer Hruggek the blood of their enemies, and a shaman's rank depends on how many foes they have killed. They rise no higher than 5th level.
 
+**In the Charted World.** The god of the bugbears in Durgash's Legion, who make up its night patrols, and of the bugbears who have refused to join it. His shamans rank themselves by kills, and Durgash's law forbids killing a tribesman, so ambitious bugbear shamans are looking for foes outside the Legion.
+
+**Hooks.** A bugbear shaman of high rank offers to guide the party safely through the Reach, and they discover too late that he means to count them.
+
 ### Grolantor
 
 **Grolantor** (the Dwarf-Crusher) · *Lesser god* · Chaotic
@@ -1898,6 +1906,10 @@ AC 0 \[19\], HD 24 (259 hp), Att 2 × club (4d10 +14), THAC0 4 \[+15\], MV 210' 
 Grolantor is a huge hill giant who swings a club called **Dwarfcrusher** and wears belts woven from dwarves' beards. His creed is the persecution of everything smaller than a hill giant. His shamans refuse to admit that other giants are larger than they are. Ettins worship a two-headed version of him, which does not make them any friendlier to hill giants. Deepcairn's dwarves count his followers among their worst enemies.
 
 **Clerics.** Hill giant shamans rise no higher than 7th level; ettin shamans no higher than 3rd.
+
+**In the Charted World.** The hill giants of the Fennick Hills and the mountains west of Deepcairn honor him, and every dwarf in Deepcairn knows his name. Grolantor's shamans have been seen talking with Durgash's officers, who want giants for the Legion.
+
+**Hooks.** A hill giant wearing a belt of dwarves' beards has come down to a Valdrenese village, and he wants the village's dwarf smith.
 
 ### Vaprak
 
@@ -1915,6 +1927,10 @@ Vaprak is a hideous mottled brown and green humanoid who prefers to tear his pre
 
 **Clerics.** Ogre and troll shamans rise no higher than 3rd level.
 
+**In the Charted World.** He walks the world when times are troubled. His ogre shamans say the times are troubled now, and they have seen him in the Reach's canyons, eating.
+
+**Hooks.** An ogre clan has come down out of the Reach in a body, fleeing something, and it begs the first village it reaches for shelter.
+
 ### Laogzed
 
 **Laogzed** (the Devourer) · *Demigod* · Chaotic
@@ -1930,6 +1946,10 @@ Laogzed looks like a cross between a toad and a lizard, covered in loose patches
 **Powers.** Laogzed can exhale a *stinking cloud* at will. His skin oozes acid poison: any creature touching him takes 3d6 damage and must save vs. poison at −4. Weapons that touch him must save vs. acid or be destroyed.
 
 **Clerics.** Troglodyte shamans rise no higher than 3rd level.
+
+**In the Charted World.** The troglodytes of the caverns beneath the Reach hold their Shedding of Skins near the shadow elves' tunnels. This year the shed skins were not taken by the god, and the troglodytes are afraid of what that means.
+
+**Hooks.** A troglodyte, alone and shedding, has come up into a Deepcairn mine and begs for help in a language of clicks.
 
 **Gnolls.** Gnolls have no god of their own in *Deities & Demigods*. They serve **Yeenoghu**, a demon prince from the *Monster Manual*, out of fear. His symbol is a triple flail, and every gnoll shaman carries one. Gnoll shamans rise no higher than 5th level.
 
@@ -1977,6 +1997,10 @@ Skerrit is the guiding hand of nature that keeps everything in balance, providin
 
 **Clerics.** Centaur shamans rise no higher than 3rd level. Satyrs revere Skerrit but have no clergy.
 
+**In the Charted World.** The centaurs of Sylvaine's open glades dance for him each full moon, and they are watching the sapling growing on the beast-men's scar more closely than the elves are. Skerrit's balance means the scar should heal, and the centaurs are not sure this is healing.
+
+**Hooks.** A centaur shaman asks the party to take a cutting from the sapling on the scar and bring it to the full-moon dance, where Skerrit will judge it.
+
 ### Skoraeus Stonebones
 
 **Skoraeus Stonebones** (King of the Rock) · *Lesser god* · Neutral
@@ -1992,6 +2016,10 @@ Skoraeus is the Living Rock, a huge granite figure who lies at the heart of the 
 **Powers.** Skoraeus can cast *earthquake* once per round, as a 30th-level caster. He regenerates 5 hp per round while touching raw stone, and he can summon 2d10 stone giants instantly.
 
 **Clerics.** Stone giant shamans rise no higher than 7th level.
+
+**In the Charted World.** Skoraeus hears every vibration that passes through rock, which means he has heard every tremor Deepcairn's watch-priests have counted, and he knows what they mean. His stone giant shamans have stopped coming to the surface. The dwarves of Deepcairn have begun to ask whether they could ask him.
+
+**Hooks.** Deepcairn's king offers the party a fortune to carry a question down to a stone giant shaman in the deep. The shaman has a question of its own, and it wants the answer first.
 
 ### Semuanya
 
@@ -2009,6 +2037,10 @@ Semuanya is the reptilian ideal: neither good nor evil, lawful nor chaotic, conc
 
 **Clerics.** Lizard man shamans copy Semuanya's silence and usually advise avoiding humans, humanoids, and demihumans. They rise no higher than 7th level.
 
+**In the Charted World.** The god of the lizard men of the Mirefen, on Callowmere's southern border. Callowmere's drainers want the marsh for farmland, and Semuanya's shamans, who usually advise staying hidden, are beginning to advise something else.
+
+**Hooks.** A Callowmere surveyor has gone into the Mirefen and come out with a lizard man's peace offer, written in his own blood.
+
 ### Eadro
 
 **Eadro** (the Shaper of the Waters) · *Lesser god* · Neutral
@@ -2024,6 +2056,10 @@ Eadro is a being of living water who can take any shape, but usually appears as 
 **Powers.** Eadro can summon 2d4 water elementals of 16 HD at will.
 
 **Clerics.** Locathah shamans rise no higher than 3rd level; merman clerics, no higher than 5th. The two peoples share a god but often compete for the same waters.
+
+**In the Charted World.** The mermen and locathah of the Sea of Ashmaw honor him, and they have kept watch over the sunken city beneath it since before anyone remembers. They have begun to leave the waters near the Isle of Ashmaw, and they will not say why.
+
+**Hooks.** A merman comes up beside a Saltmere ship with a warning in a language only the ship's oldest sailor speaks, and the sailor will not translate it.
 
 ### Blibdoolpoolp
 
@@ -2041,6 +2077,10 @@ The Sea Mother appears as a huge woman with a lobster's head and clawed forearms
 
 **Clerics.** For every 1,000 gp of gems sacrificed, there is a 1% chance she grants a worshipper's request; pearls count double. Kuo-toa clerics rise no higher than 12th level.
 
+**In the Charted World.** The kuo-toa of the coastal caves of the Sea of Ashmaw pray to her. They have begun to trade pearls with the drowned one's cult in exchange for human captives.
+
+**Hooks.** A pearl-diver has vanished from a Saltmere village, and the shrine in the cave where she was last seen is new, and wet.
+
 ### Sekolah
 
 **Sekolah** (the Great Shark) · *Lesser god* · Chaotic
@@ -2057,6 +2097,10 @@ Sekolah always appears as a giant white shark. Sahuagin say he swims in the deep
 
 **Clerics.** Sahuagin clerics rise no higher than 5th level.
 
+**In the Charted World.** The sahuagin of the outer reefs beyond Corallis serve him, and they test every new dragon ship of Starwatch Isle by attacking it. Sekolah respects only the largest and fiercest prey. Lately the dragon ships have been sinking sahuagin.
+
+**Hooks.** A Corallis fishing village wants the party to guard the reef during the sahuagin's holy tide, when the weak and old are fed to the sharks, and some of this year's weak are human captives.
+
 ### Lolth
 
 **Lolth** (the Spider Queen) · *Lesser god* · Chaotic
@@ -2069,13 +2113,17 @@ Humanoid form: AC −2 \[21\], Att 1 × weapon, MV 150' (50'); otherwise as abov
 
 **Casts as:** cleric 16 and magic-user 14, in humanoid form only. **Spheres:** the drow, spiders, darkness, intrigue. **Symbol:** a spider. **Worshippers:** the dark elves. **Spell immunity:** 70%.
 
-Lolth was once a demon princess, until the prayers of elves lost in the dark made her a goddess. She appears as a giant black widow spider in the mortal world, or as a beautiful dark elf. Little is known of her aims. In the Charted World she is the Spider Queen of the deep, the god the elves found waiting when they fled Veyrecourt's cataclysm into the darkness. They built the city of Umbreth around her temple beneath the Shattered Reach (1420 BC), and she betrayed them, as she always does, drowning Umbreth in lava (1290 BC). The survivors became the shadow elves and turned from her, but some of their outcasts still hear her whispering in the dark. This history is new to this book.
+Lolth was once a demon princess, until the prayers of elves lost in the dark made her a goddess. She appears as a giant black widow spider in the mortal world, or as a beautiful dark elf. In the Charted World she was a demon princess with one forgotten temple beneath the Shattered Reach, until the elves who fled Veyrecourt's cataclysm into the darkness found it. They had no other god to pray to, and their prayers made her one. They built the city of Umbreth around her temple beneath the Shattered Reach (1420 BC), and she betrayed them, as she always does, drowning Umbreth in lava (1290 BC). The survivors became the shadow elves and turned from her, but some of their outcasts still hear her whispering in the dark. This history is new to this book.
 
 **Powers.** In spider form, Lolth spins webs 30' long that work like *web* and deal 1d4 damage per round from their poison. Her bite forces a save vs. poison at −4 or death. At will, one per round, she can use *comprehend languages*, *confusion* (on a creature she looks at), *darkness* (10' radius), *dispel magic*, *teleport* (without error), *tongues*, and *true seeing*; twice per day she can use *phase door* (treat as *dimension door*), *read magic*, and change shape. Once per day she can open a gate to bring a demon (66% chance of success), and she can summon spiders: roll 1d10 for 1d8+8 large spiders (1–2), 1d6+6 huge spiders (3–5), 2d4 giant spiders (6–9), or 1d4 phase spiders (10). She can converse with all spiders, and they obey her. She can heal herself fully three times per day.
 
 Only silver or +1 or better weapons can harm her. Cold, lightning, and gas attacks do half damage. Holy water deals 6 damage from a splash or 3d6+3 from a direct hit.
 
-**Clerics.** Female drow clerics with Wisdom 18 can rise as high as 14th level. The drow sacrifice both blood and treasure to her.
+**Clerics.** Must be Chaotic. Favored weapon: dagger. Her clerics are shadow elf outcasts, almost all of them women, and with Wisdom 18 they can rise as high as 14th level. They sacrifice both blood and treasure to her.
+
+**In the Charted World.** Lolth is a goddess because the elves made her one, and they stopped. For more than two thousand years she has lived on the prayers of a few outcasts. She wants back the people who made her, and she whispers to every shadow elf who has quarreled with the shamans of Aelvorn. Her outcasts are behind the things that go missing from the edges of Sylvaine, and they leave the things to be blamed on the shamans' king. She has never forgiven Aelvorn for being the god they chose instead.
+
+**Hooks.** A shadow elf exile hires the party to escort her to the surface. On the way she sings in her sleep, in a language no living elf speaks. A spider the size of a dog has spun a web across the door of a Sylvaine treehouse, and the elves inside will not cut it, because the web spells out a name.
 
 **Demon princes.** The book lists several *Monster Manual* and *Fiend Folio* beings as lesser gods with rare worshippers, including Demogorgon (worshipped by ixitxachitl), Juiblex, Orcus, and Yeenoghu. The fire giants follow Surtur and the frost giants Thrym, both found in the Norse pantheon.
 
