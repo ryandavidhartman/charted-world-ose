@@ -16,7 +16,7 @@ Design decisions, 2026-10-16/17. All are now applied in the Gods book, the Campa
 - **Other peoples' names for the Unmade** (decided 2026-11-21): the Greek titans of the pit (Kronos, Coeus, Crius, Oceanus) and Atlas, whose Binding is the sky he holds, are Unmade; Prometheus and Epimetheus are gods born in the War of the Gods, called titans only for their age. Surtur is the fire giants' face of **Cthuga** and Thrym the frost giants' face of **Ithaqua**; Ragnarok is the Binding failing. Giants themselves are a mortal race descended from the Ysari's beastmen, not Unmade.
 
 ## Demon lords replaced by the Mythos Unmade
-"No demon lords" means **only the demon lords of the OSE Demonic Grimoire** (the old DM's Book's fiends) and the Nine Hells. **Demons from Deities & Demigods are fine** and stay as written (Lolth the Demon Queen of Spiders, Yeenoghu for the gnolls, Demogorgon, Orcus, Juiblex, Quaolnargn, demons in myths and spells). Mapping of the Grimoire lords:
+"No demon lords" means **only the demon lords of the OSE Demonic Grimoire** (the old DM's Book's fiends) and the Nine Hells. **Demons from Deities & Demigods are fine** and stay as written (Yeenoghu for the gnolls, Demogorgon, Orcus, Juiblex, Quaolnargn, demons in myths and spells). **Lolth** was one of them, but since 2026-12-05 she is a goddess, once a demon princess, raised by the prayers of the elves lost in the dark. Mapping of the Grimoire lords:
 - Infernus → **Cthuga** (the Morathine's fire-arts). Avaraz → **Ithaqua** (holds the Ysari sleepers).
 - Ghursag and Ooyxblix → **Shub-Niggurath**, chained beneath the Shattered Reach (seal cracked 1700 BC).
 - The working's breach → **Yog-Sothoth**.

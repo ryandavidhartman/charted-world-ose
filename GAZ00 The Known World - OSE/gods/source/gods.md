@@ -39,7 +39,7 @@ The gods' dependence on worship is a game rule as well as lore; see **Where the 
 
 ### Faith in the Charted World
 
-Every people honors its own gods, and every cleric serves one faith. A priest of Odin and a priest of Zeus may both bless a warrior before battle, but they will never share an altar, and an Aurelian cleric who so much as dines with a druid of the old ways risks the anger of Olympus. Travelers meet strange gods wherever they go: the sky spirits of the steppe, the fire goddess of Corallis's volcano, the lords of Chaos with whom Veyrecourt's princes bargain in secret. In the great cities, and in Callowmere above all, the temples of a dozen lands stand side by side.
+Every people honors its own gods, and every cleric serves one faith. A priest of Odin and a priest of Zeus may both bless a warrior before battle, but they will never share an altar, and an Aurelian cleric who shares a rite, a spell or counsel with a druid of the old ways risks the anger of Olympus. Travelers meet strange gods wherever they go: the sky spirits of the steppe, the fire goddess of Corallis's volcano, the lords of Chaos with whom Veyrecourt's princes bargain in secret. In the great cities, and in Callowmere above all, the temples of a dozen lands stand side by side.
 
 The gods in this book are not monsters to be slain. Their stats exist so the referee knows the scale of their power when a god takes a hand in events, and so the rare campaign that reaches such heights has rules to stand on. None of them is worth experience points.
 
@@ -165,7 +165,7 @@ No land honors the Unmade. They are served only by hidden cults, which can be fo
 
 Corallis's gods are the akua of Hawaiian belief: four great gods (Kāne, Kanaloa, Kū, and Lono), the fire goddess Pele and her kin, and a host of heroes and spirits. Most are Neutral. This is not a pantheon at war between good and evil. It is a living web of powers that must be kept in balance through offerings, chants, and sacred law.
 
-Corallis's priests are called **kahuna**, meaning masters of a sacred craft. In OSE they use the cleric class. A kahuna serves one god, but every Corallian honors all four great gods and their own family's guardian spirit.
+Corallis's priests are called **kahuna**, meaning masters of a sacred craft. In OSE they use the cleric class. A kahuna serves one god, but every Wailani honors all four great gods and their own family's guardian spirit.
 
 ### Mana and kapu
 
@@ -259,7 +259,7 @@ AC −4 \[23\], HD 25 (200 hp), Att 1 × staff (2d10), THAC0 2 \[+17\], MV 150' 
 
 **Casts as:** cleric and druid (top rows). **Spheres:** rain, agriculture, fertility, peace, music. **Symbol:** a tall staff with a crosspiece hung with white kapa. **Worshippers:** farmers, musicians, peacemakers, the common people. **Spell immunity:** 75%.
 
-Lono brings the winter rains that make the taro grow. Each year his image is carried around the islands during the **Makahiki**, a season of harvest, games, and feasting when war is forbidden. In Corallis the Makahiki is also the season of the Trial of the Fire Mountain, when champions compete for the Fire Crown.
+Lono brings the winter rains that make the taro grow. Each year his image is carried around the islands during the **Makahiki**, the winter season of harvest, games, and feasting when war is forbidden.
 
 **Powers.** Lono can control weather at will. Once per year he can declare a Makahiki peace over an island: anyone who starts a fight there before the season ends must save vs. spells or be struck helpless with fever for 1 week.
 
@@ -269,11 +269,11 @@ Lono brings the winter rains that make the taro grow. Each year his image is car
 
 **Realm.** The clouds that bring the winter rains.
 
-**Worship and cults.** The Makahiki is his: his image on its tall pole travels around each island, gathering offerings, and war is forbidden until it passes. In Corallis the same season brings the Trial of the Fire Mountain.
+**Worship and cults.** The Makahiki is his: his image on its tall pole travels around each island, gathering offerings, and war is forbidden until it passes. Pele's Trial of the Fire Mountain comes at the other end of the year, in Brightmoon, when the mountain is hottest.
 
-**Relationships.** Kāne's ally and one of the four great gods. He and Pele have an old, uneasy understanding: her trial falls in his season of peace.
+**Relationships.** Kāne's ally and one of the four great gods. He and Pele have an old, uneasy understanding: his season is the year's peace, hers its ordeal, and neither enters the other's.
 
-**Hooks.** A champion for the Trial of the Fire Mountain has been poisoned during the Makahiki peace, and Lono's fever has struck the wrong man. Lono's image has stopped on its round of the island, and its bearers say it will not move until a wrong is righted.
+**Hooks.** A champion for the Trial of the Fire Mountain was poisoned during the Makahiki peace, and the poison is only now, at midsummer, doing its work; Lono's fever struck the wrong man. Lono's image has stopped on its round of the island, and its bearers say it will not move until a wrong is righted.
 
 ### Pele
 
@@ -585,7 +585,7 @@ AC −4 \[23\], HD 22 (176 hp), Att 2 × lance or bow (3d8), THAC0 4 \[+15\], MV
 
 **S** 23 **I** 17 **W** 18 **D** 23 **C** 23 **Ch** 20
 
-**Casts as:** fighter; no spells. **Spheres:** war, horsemanship, courage. **Symbol:** a red horse-hair standard. **Worshippers:** warriors, raiders, horse-breakers. **Spell immunity:** 50%.
+**Casts as:** none; fights as fighter 14. **Spheres:** war, horsemanship, courage. **Symbol:** a red horse-hair standard. **Worshippers:** warriors, raiders, horse-breakers. **Spell immunity:** 50%.
 
 Kizagan is the war god of the steppe, a rider in red who never dismounts. He cares nothing for the cause of a war, only for the courage shown in it. He is honored before every raid and every battle, and the brave dead ride with him.
 
@@ -604,6 +604,8 @@ Ay Ata: AC −2 \[21\], HD 20 (160 hp), Att 1 × silver spear (3d8), THAC0 4 \[+
 **Casts as:** cleric (top row). **Spheres:** sun, warmth, and day (Kün Ana); moon, night, and the passage of months (Ay Ata). **Symbols:** a golden disc and a silver crescent. **Worshippers:** travelers, night watchers, anyone who counts the seasons. **Spell immunity:** 50% each.
 
 The sun and moon are wife and husband who chase each other across the sky and meet only at eclipses. The Torghul greet Kün Ana each morning facing the doorway of the yurt, which always opens to the south. Undead cannot stand in Kün Ana's direct light, and Ay Ata reveals the hiding places of thieves.
+
+**Clerics.** Kün Ana's must be Lawful; Ay Ata takes clerics of any alignment.
 
 **In the Charted World.** The sun and the moon.
 
@@ -965,7 +967,7 @@ Ra is the king of the gods and the sun itself. By day he sails across the sky in
 
 **Associations.** The falcon, obelisks, gold and the scarab.
 
-**In the Charted World.** The chief of Nekhara's gods. When Nekhara was taught to forget, Ra starved with the rest of its gods, and only Amaret's prayers keep him alive. In 1000 AC Ra is honored openly only in Amaret, whose pharaohs rule as the Son of Ra. That makes Pharaoh Nebkharu XXIII's hidden service to Set a betrayal of the god whose name he rules by.
+**In the Charted World.** The chief of Nekhara's gods. When Nekhara was taught to forget, Ra starved with the rest of its gods, and only Amaret's prayers keep him alive. In 1000 AC Ra is honored openly only in Amaret, whose pharaohs rule as the Son of Ra. That makes Pharaoh Nebkharu XXIII's devotion to Set a betrayal of the god whose name he rules by.
 
 **Worship and cults.** The great sun-temples of Amaret, whose high priest is the pharaoh himself. Daily rites greet the sunrise and mourn the sunset.
 
@@ -1153,7 +1155,7 @@ Set is the murderer of his brother Osiris and the enemy of Osiris and Horus for 
 
 **Clerics.** Must be Chaotic. Favored weapon: spear. They worship in secret, at night, and many are assassins as well as priests.
 
-**In the Charted World.** The secret patron of Pharaoh Nebkharu XXIII, whose hidden cult calls him the Black Weaver; Queen Tiyanet is Set's daughter. Whether the power behind the cult is truly Set, Nyarlathotep wearing his face, or both, is unknown (see *Nyarlathotep*).
+**In the Charted World.** Pharaoh Nebkharu XXIII reopened Set's old temple in 999 AC, openly, for "night rites"; what no one outside it knows is that the pharaoh has given himself to Set, and that the cult inside calls its god the Black Weaver. Queen Tiyanet is Set's daughter. Whether the power behind the cult is truly Set, Nyarlathotep wearing his face, or both, is unknown (see *Nyarlathotep*).
 
 ### Bast
 
@@ -1487,7 +1489,7 @@ AC −4 \[23\], HD 30 (350 hp), Att 2 × longbow (2d10) or 2 × sword (3d10 +9),
 
 **Casts as:** cleric 13, druid 13, magic-user 20, illusionist 20; fights as ranger 20; bard 15. **Spheres:** elves, magic, art, music, poetry, war. **Symbol:** a crescent moon. **Worshippers:** elves. **Spell immunity:** 90%.
 
-Corellon is the ideal of the elves: a master of every art and craft, of music and magic, and of war. The god is male, female, both, or neither as it pleases. Elven legend says the elves sprang from drops of Corellon's blood shed in battle against the demon queen Lolth, whom the god drove from the sunlit world. In Sylvaine, Corellon is the patron of the elven king.
+Corellon is the ideal of the elves: a master of every art and craft, of music and magic, and of war. The god is male, female, both, or neither as it pleases. Elven legend says the elves sprang from drops of Corellon's blood shed in battle against Lolth, then a queen of demons, whom the god drove from the sunlit world. In Sylvaine, Corellon is the patron of the elven king.
 
 **Powers.** Corellon's arrows never miss. The god's +5 sword, forged from a fallen star, always knows which opponent is most dangerous; any other creature that picks it up takes 10d10 damage. Corellon can be harmed only by +3 or better weapons.
 
@@ -1935,7 +1937,7 @@ Sekolah always appears as a giant white shark. Sahuagin say he swims in the deep
 
 ### Lolth
 
-**Lolth** (the Demon Queen of Spiders) · *Lesser god* · Chaotic
+**Lolth** (the Spider Queen) · *Lesser god* · Chaotic
 
 Spider form: AC −10 \[29\], HD 20 (66 hp), Att 1 × bite (4d4 + poison) and webs, THAC0 4 \[+15\], MV 10' (3') / on webs 90' (30'), SV D3 W3 P3 B3 S3, ML 12, AL Chaotic, XP —
 
@@ -1945,7 +1947,7 @@ Humanoid form: AC −2 \[21\], Att 1 × weapon, MV 150' (50'); otherwise as abov
 
 **Casts as:** cleric 16 and magic-user 14, in humanoid form only. **Spheres:** the drow, spiders, darkness, intrigue. **Symbol:** a spider. **Worshippers:** the dark elves. **Spell immunity:** 70%.
 
-Lolth is a powerful demon lord who appears as a giant black widow spider in the mortal world, or as a beautiful dark elf. Little is known of her aims. In the Charted World she is the Spider Queen of the deep, the god the elves found waiting when they fled Veyrecourt's cataclysm into the darkness. They built the city of Umbreth around her temple beneath the Shattered Reach (1420 BC), and she betrayed them, as she always does, drowning Umbreth in lava (1290 BC). The survivors became the shadow elves and turned from her, but some of their outcasts still hear her whispering in the dark. This history is new to this book.
+Lolth was once a demon princess, until the prayers of elves lost in the dark made her a goddess. She appears as a giant black widow spider in the mortal world, or as a beautiful dark elf. Little is known of her aims. In the Charted World she is the Spider Queen of the deep, the god the elves found waiting when they fled Veyrecourt's cataclysm into the darkness. They built the city of Umbreth around her temple beneath the Shattered Reach (1420 BC), and she betrayed them, as she always does, drowning Umbreth in lava (1290 BC). The survivors became the shadow elves and turned from her, but some of their outcasts still hear her whispering in the dark. This history is new to this book.
 
 **Powers.** In spider form, Lolth spins webs 30' long that work like *web* and deal 1d4 damage per round from their poison. Her bite forces a save vs. poison at −4 or death. At will, one per round, she can use *comprehend languages*, *confusion* (on a creature she looks at), *darkness* (10' radius), *dispel magic*, *teleport* (without error), *tongues*, and *true seeing*; twice per day she can use *phase door* (treat as *dimension door*), *read magic*, and change shape. Once per day she can open a gate to bring a demon (66% chance of success), and she can summon spiders: roll 1d10 for 1d8+8 large spiders (1–2), 1d6+6 huge spiders (3–5), 2d4 giant spiders (6–9), or 1d4 phase spiders (10). She can converse with all spiders, and they obey her. She can heal herself fully three times per day.
 
@@ -1953,7 +1955,7 @@ Only silver or +1 or better weapons can harm her. Cold, lightning, and gas attac
 
 **Clerics.** Female drow clerics with Wisdom 18 can rise as high as 14th level. The drow sacrifice both blood and treasure to her.
 
-**Other demon princes.** The book lists several *Monster Manual* and *Fiend Folio* beings as lesser gods with rare worshippers, including Demogorgon (worshipped by ixitxachitl), Juiblex, Orcus, and Yeenoghu. The fire giants follow Surtur and the frost giants Thrym, both found in the Norse pantheon.
+**Demon princes.** The book lists several *Monster Manual* and *Fiend Folio* beings as lesser gods with rare worshippers, including Demogorgon (worshipped by ixitxachitl), Juiblex, Orcus, and Yeenoghu. The fire giants follow Surtur and the frost giants Thrym, both found in the Norse pantheon.
 
 <!-- plate: 253_plate_nonhuman_faiths.jpg -->
 
@@ -2003,7 +2005,7 @@ His +3 bow fires ten +3 arrows per round. He wears +5 mail and a +5 helm. His **
 
 **Associations.** He is also shown as a spear or two ravens. Wolves, runes and the gallows.
 
-**In the Charted World.** The chief god of all three Northern kingdoms. The skalds sing of Ragnarok as a war still to come, and they are not wrong: it is a memory of Ys-Morath's fall and a warning of the day the Binding fails. Odin's whole purpose is to be ready for it. Those who fall in battle may be chosen for Valhalla; the rest go to Hel, and the two have never agreed where the line falls. Rune-carvers say Odin won the runes for mortals, and every rune-stone in the Fjordlands is cut in his name.
+**In the Charted World.** The chief god of the Fjordlands and the Skaldmark. The skalds sing of Ragnarok as a war still to come, and they are not wrong: it is a memory of Ys-Morath's fall and a warning of the day the Binding fails. Odin's whole purpose is to be ready for it. Those who fall in battle may be chosen for Valhalla; the rest go to Hel, and the two have never agreed where the line falls. Rune-carvers say Odin won the runes for mortals, and every rune-stone in the Fjordlands is cut in his name.
 
 **Worship and cults.** Kings, jarls, skalds and rune-masters honor him most. There are few full-time priests: jarls make the great sacrifices themselves at the midwinter and midsummer feasts.
 
@@ -2045,7 +2047,7 @@ Thor is a huge red-bearded warrior in black and yellow, who rides the sky in a c
 
 **Mjolnir**, his +5 hammer, deals 10d10 damage. He can throw it up to 600' and it never misses, then returns to his hand; a throw is his only attack that round. Its thunderclap affects everyone within 30' of where it strikes as *power word stun* (save vs. spells negates). Each day it can hurl up to 100 dice of lightning bolts, divided however he likes. Only a being of Strength 25 can lift it, and only one stronger still can wield it.
 
-**Clerics.** Any alignment. Clerics of Thor fight with hammers only.
+**Clerics.** Any alignment. Favored weapon: war hammer; clerics of Thor fight with hammers only.
 
 **Nature.** The strongest of the gods and the friend of ordinary people. He is blunt, generous and quick to anger, loves a feast and a fight, and stands between farmers and the giants who would destroy them.
 
@@ -2213,7 +2215,7 @@ Idun guards the Apples of Youth, which the gods eat to stay immortal. She keeps 
 
 **Powers.** Each bite of one of her apples removes 10 years of age and restores up to 50 hp. She can be harmed only by +2 or better weapons.
 
-**Clerics.** Any non-Chaotic alignment. Favored weapon: staff. Clerics of Idun are the only Norse clerics who heal freely. In the northern kingdoms they are welcome in every hall, and they always travel with a jarl's war band.
+**Clerics.** Any non-Chaotic alignment. Favored weapon: staff. Clerics of Idun are the only Norse clerics who heal freely. In the North they are welcome in every hall, and they always travel with a jarl's war band.
 
 **In the Charted World.** Keeper of the apples that keep the gods young.
 
@@ -2381,7 +2383,7 @@ Hel rules the dead who did not die in battle from her dismal palace in Niflheim.
 
 **Powers.** With a wave of her hand, Hel can afflict any being she looks at with plague, costing it 5 hp per round until it dies or is cured. Her +3 sword causes disease. Within 270' of her is an aura of withering that drains 20 hp from anyone who fails a save vs. spells. No physical weapon can harm her.
 
-**Clerics.** Neutral or Chaotic; Hel's clerics are feared but needed, since they speak for the dead.
+**Clerics.** Neutral or Chaotic. Favored weapon: sword. Hel's clerics are feared but needed, since they speak for the dead.
 
 **Nature.** The stern queen of those who die of sickness, age and misfortune, the dead who do not fall in battle. She is grim and unforgiving, but not a fiend: she keeps what is hers and gives back nothing. She knows that one day, at Ragnarok, the dead will march.
 
@@ -3057,7 +3059,7 @@ AC −3 \[22\], HD 24 (390 hp), Att 2 × fist (10d6), THAC0 4 \[+15\], MV 240' (
 
 ### Epimetheus
 
-**Epimetheus** (Afterthought) · *Titan* · Neutral
+**Epimetheus** (Afterthought) · *Lesser god (titan)* · Neutral
 
 AC −3 \[22\], HD 24 (345 hp), Att 2 × fist (9d10), THAC0 4 \[+15\], MV 240' (80'), SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
 
@@ -3511,7 +3513,7 @@ Diancecht appears as a young man. He comes whenever any Celtic god calls on him.
 
 **Powers.** Diancecht can heal any wound and restore any dead being to life, however long dead, unless its head has been taken. He is immune to any blow that deals less than a quarter of his hp. He fights with a +3 spear.
 
-**Clerics.** Druids and Lawful clerics. A Celtic cleric or druid of 12th level or higher has a 10% chance of summoning him by swearing to a year-long pilgrimage to heal all who suffer, even beings of opposite alignment. One who fails to keep the vow suffers his revenge.
+**Clerics.** Druids and Lawful clerics. Favored weapon: spear. A Celtic cleric or druid of 12th level or higher has a 10% chance of summoning him by swearing to a year-long pilgrimage to heal all who suffer, even beings of opposite alignment. One who fails to keep the vow suffers his revenge.
 
 **In the Charted World.** Physician of the gods. He made Nuada's silver arm, and the war leaders who swear by it honor him too.
 
@@ -4807,7 +4809,7 @@ AC −5 \[24\], HD 30 (350 hp), Att up to 10 per round (see below), THAC0 2 \[+1
 
 **Casts as:** cleric 30, magic-user 30, illusionist 30; fights as fighter 30; assassin 15; bard 23. **Spheres:** death, the dying. **Symbol:** a death's head. **Worshippers:** people of every alignment. **Spell immunity:** 90%.
 
-Callowmere's priests call Death a minor death: he is responsible for all the dying in this world, and the Lords of Necessity, beings about whom very little is known, give him quotas to meet. (The Lords of Necessity are the Lords of Death, and the Shadowland is Callowmere's name for the Land of the Dead.) He appears as a man with cadaverous skin and can know a being's entire past history at a glance. Callowmere's tales give him a huge fort in the heart of the Shadowland, a land of endless twilight where the dead rest beneath the earth until Death calls on them; in truth he has no realm of his own. Everything in this world is mortal, and even Death knows that he will die one day.
+Callowmere's priests call Death a minor god: he is responsible for all the dying in this world, and the Lords of Necessity, beings about whom very little is known, give him quotas to meet. (The Lords of Necessity are the Lords of Death, and the Shadowland is Callowmere's name for the Land of the Dead.) He appears as a man with cadaverous skin and can know a being's entire past history at a glance. Callowmere's tales give him a huge fort in the heart of the Shadowland, a land of endless twilight where the dead rest beneath the earth until Death calls on them; in truth he has no realm of his own. Everything in this world is mortal, and even Death knows that he will die one day.
 
 **Powers.** Death's sword slays anything it touches, with no save. He may strike up to 10 times a round, each stroke at a different creature, but he strikes only those whose hour has come or who try to cheat him; a god or demigod struck takes 5d10 damage instead.
 
@@ -5131,7 +5133,7 @@ The water cobra is invisible in water, because it can change color to match what
 
 The Land of the Dead is ruled jointly by a council of gods, one for each great human people: **Hades** (Aurelion; the Greek gods), **Osiris** (Nekhara and Amaret; the gods of Amaret), **Hel** (Fjordlands; the Norse gods), **Arawn** (the Tuath; the Celtic gods), **Erlik Khan** (Torghul; the Eternal Sky), **Mictlantecuhtli** (the south; the gods of the Mistveil Isles), **the Judge of the Dead** (Kesaria) and **Manat** (Qasirah; the Oasis Cities). Milu sits for Corallis's island dead, though the others treat him as a junior member. Their agent, **the Collector**, carries out the dying they decree. The dead go to the gods of the faith they followed in life; where a faith has no god of the dead, its chief power receives them. Elves pass to Corellon, dwarves to Moradin's forge, halflings to Yondalla; the Unmade claim the souls of those who served them.
 
-Each Lord of Death is described with its own pantheon, as listed above. The Judge of the Dead and the Collector belong to no pantheon in this book and are described here.
+Each Lord of Death is described with its own pantheon, as listed above. The Judge of the Dead belongs to no pantheon in this book, and the Collector, which Callowmere worships as Death, is the council's servant rather than its member; both are described here.
 
 **Undeath has no patron.** Intelligent undead are souls refusing the Land of the Dead, and every vampire's victims are trapped as its minions. Every undead is a soul cheating the council, which is why the council's servants, such as the Mysteries of Hades, hunt them. When the council's agent fails, the results can be spectacular: the calamity that broke Varkoszy Keep in Valdren was the Collector's struggle with a dying lord who refused to go, and who is bound to the ruin still. Unlike lycanthropy, which is Shub-Niggurath's curse, vampirism answers to no one, and its secret origin is a failed Ysari working.
 
@@ -5189,9 +5191,9 @@ AC −1 \[20\], HD 19 (229 hp), Att 2 × mace (2d6 +9) or 1 × noose (see below)
 
 **Symbol and associations.** An hourglass. Gray cloaks, closed doors, a ledger, the last candle in a house.
 
-**In the Charted World.** The Collector's work is rarely noticed, because it rarely fails. When it does, the results are spectacular. The calamity that broke Varkoszy Keep in Valdren was its struggle with a dying lord who refused to go; it could only bind him to his ruin. The Ysari sleeping in Ithaqua's frozen library are beyond its reach, an affront the council has never forgiven. Veyrecourt's mummified Founders have kept it waiting for generations.
+**In the Charted World.** The Collector's work is rarely noticed, because it rarely fails. When it does, the results are spectacular. It failed once at Varkoszy Keep (see above), and could only bind the dying lord to his ruin. The Ysari sleeping in Ithaqua's frozen library are beyond its reach, an affront the council has never forgiven. Veyrecourt's mummified Founders have kept it waiting for generations.
 
-**Worship and cults.** None. Some old soldiers and midwives leave a chair empty by the door, in case it comes.
+**Worship and cults.** None as the Collector, outside Callowmere, where it has a temple and clerics as Death. Elsewhere, some old soldiers and midwives leave a chair empty by the door, in case it comes.
 
 **Relationships.** Serves the Lords of Death as a body, not any one of them. Every undead creature is a failure on its ledger.
 
@@ -5364,7 +5366,7 @@ Ithaqua is a huge shape of fog and blowing snow in the form of a man, with two b
 
 **Clerics.** Ithaqua's shamans must be Chaotic. They are immune to natural cold and may cast *control weather* once per season. Northmen of Vesthavn and Skaldmark who hunt too far north tell stories of their altars, and the wiser ones turn back. The frost giants worship Ithaqua as **Thrym** (see *Thrym*).
 
-**In the Charted World.** The one Unmade that never slept, and Ys-Morath's lesser patron. When Aelrhyn's working failed in 3000 BC, Ithaqua kept its bargain of eternity by freezing the empire under the northern ice, and the edge of its winter gripped the world in an ice age. It collected the southern elves who owed it in the same way, freezing their homeland. It still holds the sleeping Ysari in its frozen library: Cthuga claims their souls, but Ys-Morath never technically ended, so they are Ithaqua's. The Northmen's Fimbulwinter is a memory of its winter.
+**In the Charted World.** One of the two Unmade that never slept, and Ys-Morath's lesser patron. When Aelrhyn's working failed in 3000 BC, Ithaqua kept its bargain of eternity by freezing the empire under the northern ice, and the edge of its winter gripped the world in an ice age. It collected the southern elves who owed it in the same way, freezing their homeland. It still holds the sleeping Ysari in its frozen library: Cthuga claims their souls, but Ys-Morath never technically ended, so they are Ithaqua's. The Northmen's Fimbulwinter is a memory of its winter.
 
 **Cults.** Hunters and tribes of the far north, who buy its favor with sacrifices it carries off into the sky; and small, secret circles in old, wealthy houses that dread change and would freeze a beloved one rather than lose them.
 
@@ -5468,7 +5470,7 @@ Sages tell of a great empire whose name is lost, whose gods died when its people
 
 **Clerics.** Nyarlathotep's priests must be Chaotic. They are found in every land, usually in positions of trust. They may cast *charm person* once per day.
 
-**In the Charted World.** The one of the Unmade who walks free, and the only one who truly understands mortals. It came to Nekhara wearing a pharaoh's face in 700 BC and in 500 BC taught Nekhara to forget, so that its gods starved; whether the power behind Amaret's Black Weaver cult is truly Set or Nyarlathotep wearing his face is unknown. For centuries it wore the faces of Hollenfelder hate-preachers, feeding the creed of racial purity and enslavement that broke out in the Hollenfelder revolt of 313 AC and lives on in the Thunder Guard. In Qasirah, a teacher with a kind face is turning the Ulema's judges toward merciless zeal. In 1200 AC the Veiled Master will be its high priest.
+**In the Charted World.** One of the two Unmade who walk free (Ithaqua is the other, in its frozen north), and the only one who truly understands mortals. It came to Nekhara wearing a pharaoh's face in 700 BC and in 500 BC taught Nekhara to forget, so that its gods starved; whether the power behind Amaret's Black Weaver cult is truly Set or Nyarlathotep wearing his face is unknown. For centuries it wore the faces of Hollenfelder hate-preachers, feeding the creed of racial purity and enslavement that broke out in the Hollenfelder revolt of 313 AC and lives on in the Thunder Guard. In Qasirah, a teacher with a kind face is turning the Ulema's judges toward merciless zeal. In 1200 AC the Veiled Master will be its high priest.
 
 **Cults.** Everyone who will listen. Its priests are found in every land, usually in positions of trust.
 
@@ -5777,7 +5779,7 @@ The gods of Amaret are listed at their starved tiers; their tiers in *Deities & 
 | Atlas | T | Chaotic | Strength |
 | Coeus | T | Chaotic | Fear |
 | Crius | T | Chaotic | Gravity |
-| Epimetheus | T | Neutral | Afterthought |
+| Epimetheus | L (T) | Neutral | Afterthought |
 | Oceanus | T | Chaotic | Seas and waters |
 
 ### Qasirah
