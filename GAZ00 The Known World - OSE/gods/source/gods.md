@@ -751,7 +751,13 @@ Baalshamin is the god of the sky's weather rather than its order. He brings the 
 
 **Clerics.** Any alignment. Favored weapon: spear. Priests of Baalshamin may cast *create water* twice per day instead of once.
 
-**In the Charted World.** The nomads' sky-god, natural sympathizer of the Path.
+**Nature.** The weather of the sky rather than its order: the rain that comes when it will and the storm that comes when it must. He keeps no accounts and takes no tolls.
+
+**In the Charted World.** The nomads' god, and the one old god the Path of the Lamp cannot quarrel with, since he already gives his water away. His priests keep open-roofed shrines at the desert wells, where no toll is taken and the lampkeepers are welcome. The city temples call that treason to the old faith. His priests answer that Baalshamin was old before the cities were built. When the rain fails, the city priests say Baalshamin is punishing the Path, and the lampkeepers say he is punishing the toll; both sides watch the sky.
+
+**Relationships.** Bel's rival in the sky, though never openly. Allat's ally. Yarhibol's priests have never forgiven his rain for falling on wells they do not own.
+
+**Hooks.** Rain fell on Al-Qasir's market on the morning a lampkeeper was to be flogged there, and the flogging was put off; now both temples and the Path claim the rain, and the sultan wants to know whose it was. A nomad tribe's well has been bought by Yarhibol's priests and walled in, and the tribe's priest of Baalshamin has called down a sandstorm on the wall. The party is inside it.
 
 ### Dushara
 
@@ -768,6 +774,14 @@ Dushara is a god of the mountains who is worshipped as a black stone, never as a
 **Powers.** Dushara can cause any rock to move, open, or seal at will. He can grant one living descendant of a royal house a vision of their ancestors once per year.
 
 **Clerics.** Must be Lawful. Favored weapon: mace. Priests of Dushara may cast *stone to flesh* or its reverse once per week from 9th level. They guard the royal tombs and the line of succession.
+
+**Nature.** The mountain that does not move, and the line that does not break. He asks for loyalty, gives it back, and remembers both.
+
+**In the Charted World.** The god of the sultan and the emirs, and so the god of Qasirah's politics. Every ruling house keeps its dead in his cliffs, and his priests keep the genealogies that say who may rule after whom. That makes them the most careful men in the Emirates. Sultan Nasir al-Hakim honors Dushara as Al-Sahir did. The heir rumored to attend the lampkeepers' sermons has not been to the cliff tombs since spring. Dushara's priests have noticed, and are deciding what to do about it.
+
+**Relationships.** Bel's chosen king among the gods, as the sultan is among men. He has no quarrel with the Path except the one his priests are building.
+
+**Hooks.** A tomb in Dushara's cliffs has been opened from the inside. Dushara's high priest asks the party to bring the wandering heir to the tombs for the year's vision of his ancestors, quietly, before his absence becomes a scandal; the heir does not want to go, and he has good reason.
 
 ### Allat
 
@@ -843,7 +857,9 @@ Aglibol is Yarhibol's twin and counterpart, the moon who sets the months and gui
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: sword. Priests of Aglibol can see in moonlight as if it were full day.
 
-**In the Charted World.** Honored with the full-moon fast.
+**In the Charted World.** The night caravans' god, honored with the full-moon fast. His priests keep the calendar every court and market in the Emirates runs by, and they are poor beside his twin's: the moon has no spring to toll. Aglibol's priests have always resented that. Lately some have begun to wonder aloud whether a god should be paid for water at all.
+
+**Hooks.** Aglibol's calendar-keepers have quietly moved a feast day by a night, and with it the date a great contract falls due; someone paid for the night. A caravan that crossed the desert by moonlight arrived a man short, and the guide swears they followed the moon the whole way and the missing man followed something else.
 
 ### Al-ʻUzza
 
@@ -860,6 +876,10 @@ Al-ʻUzza is the bright star of dawn, a fierce goddess of strength and longing. 
 **Powers.** Al-ʻUzza can charm any mortal at will (no save for those of 4 HD or fewer). A raiding party blessed by her at dawn gains surprise on a roll of 1–4 that day.
 
 **Clerics.** Any alignment. Favored weapon: bow. Priests of al-ʻUzza may cast *charm person* once per day in addition to their normal spells.
+
+**In the Charted World.** The raiders' goddess, worshipped in acacia groves the cities pretend do not exist. The Ulema's judges have grown stricter, and they now hang raiders who bear her mark. Her groves have filled with angry young men, and her priestesses are recruiting among them.
+
+**Hooks.** A priestess of al-ʻUzza offers the party a raid's whole take if they will cut down a judge's gallows the night before a hanging. A merchant's daughter has run off to the acacia groves, and when the party finds her, she will not come back.
 
 ### Manat
 
@@ -908,6 +928,10 @@ Arsu and Azizu are twin riders who guard the caravan roads, one at dusk and one 
 **Powers.** The twins can appear anywhere on a caravan road within 1 turn of being called by a caravan in danger, though they come only to those who have made offerings. Their mounts never thirst or tire.
 
 **Clerics.** The twins have no priests. A caravan master who makes an offering at their shrine before departure gains +1 on all morale checks for the caravan's guards during the journey.
+
+**In the Charted World.** The merchant houses' gods, and the only ones in the Emirates with no stake in the quarrel over water. Their shrines in the caravanserais take a coin from Path and temple alike. The merchant houses are watching the quarrel closely, since the twins favor whoever keeps the roads open.
+
+**Hooks.** A caravan was attacked on a road the twins guard, and they did not come; the caravan master swears he made his offering, and the shrine-keeper swears he did not. A rider on a tireless camel has been warning caravans off one road at dusk, and everyone who ignored him has vanished.
 
 ### Spirits of the sands
 
