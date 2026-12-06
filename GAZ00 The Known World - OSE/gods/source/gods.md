@@ -1191,7 +1191,7 @@ When a mortal creates a very useful device, there is a 5% chance Ptah rewards th
 
 **Associations.** His staff, the builder's square, stone and the tools of every craft.
 
-**In the Charted World.** Ptah sent his agent Maldred to the Sea of Ashmaw in 1100 BC. The forgetting of 500 BC erased Ptah's name with Nekhara's, and Saltmere's Maldredists now receive his spells without knowing which god grants them; their prayers are much of what keeps him alive. Amaret still honors him by name.
+**In the Charted World.** Ptah sent his agent Maldred to the Sea of Ashmaw in 1100 BC. The forgetting of 500 BC erased Ptah's name with Nekhara's, and Saltmere's Maldredists now receive his spells without knowing which god grants them; their prayers are much of what keeps him alive. Maldredism is spreading on Saltmere's poor islands, to the guilds' alarm, and every new Maldredist is one more prayer for a god who needs them. Amaret still honors him by name.
 
 **Worship and cults.** In Amaret, builders, sculptors and craftsmen. In Saltmere, the Maldredists, unknowing.
 
@@ -2799,9 +2799,9 @@ Fossergrim are enchanted beings that live in waterfalls and look like normal men
 
 ## The Greek Gods (Aurelion, Saltmere, the Valdrenese nobility)
 
-The gods of Olympus are the state faith of the Empire of Aurelion. Their great temples stand beside the canal in the imperial capital, and the emperor rules with their blessing. The Saltmere Compact, long Aurelion's trading partner, shares the faith and favors Poseidon and Hermes above the rest. In Valdren, the Greek gods are the official faith of the realm, kept by the Aurelian nobility who came with Duke Aurek, while the native people keep the Celtic gods and the old ways.
+The gods of Olympus are the state faith of the Empire of Aurelion, the **Temple of the Twelve**: the twelve great gods of Olympus under Zeus, each with its own priesthood and festival days, and every city with its marble temples. Hades is not one of the Twelve, and his **Mysteries** keep their own churches. The great temples stand beside the canal in the imperial capital, and the emperor rules with their blessing. The Saltmere Compact, long Aurelion's trading partner, shares the faith and favors Poseidon and Hermes above the rest. In Valdren, the Greek gods are the official faith of the realm, kept by the Aurelian nobility who came with Duke Aurek, while the native people keep the Celtic gods and the old ways.
 
-Aurelian myth makes many of the Greek gods children of the **titans**, elder beings who ruled before mortals existed and needed no worship: the Unmade, as the Aurelians remember them. Not every being the myth calls a titan was one of them (see The titans, later in this chapter). The gods gained their power from mortal worship and used it to overthrow the titans. Because they depend on mortals, the Greek gods share mortal faults: they are jealous, envious, petty, and quick to fly into a rage.
+Aurelian myth makes many of the Greek gods children of the **titans**, elder beings who, the myth says, ruled before mortals existed and needed no worship: the Unmade, as the Aurelians remember them. Not every being the myth calls a titan was one of them (see The titans, later in this chapter). The gods gained their power from mortal worship and used it to overthrow the titans. Because they depend on mortals, the Greek gods share mortal faults: they are jealous, envious, petty, and quick to fly into a rage.
 
 The titans, heroes such as Heracles and Odysseus, and creatures such as Cerberus and the Furies belong to Aurelian myth and adventure, not to the temples. Hades sits among *The Lords of Death*.
 
@@ -2843,7 +2843,7 @@ Zeus is the son of the titans Kronos and Rhea. He led the gods in their overthro
 
 **Associations.** The eagle, bulls, the scepter and the color purple.
 
-**In the Charted World.** The Thessarans honored Zeus as king of the gods, and the Aurelians took him up with the rest of Thessara's gods. Every emperor since Andrion I, crowned in 0 AC, has claimed his favor, and the imperial eagle is his bird. Aurelians hold that the empire's rule over its provinces is his gift.
+**In the Charted World.** The Thessarans honored Zeus as king of the gods, and the Aurelians carried him out of Thessara with the rest of its gods. Every emperor since Andrion I, crowned in 0 AC, has claimed his favor, and the imperial eagle is his bird. Aurelians hold that the empire's rule over its provinces is his gift.
 
 **Worship and cults.** The state cult of the empire. Its high priesthoods are held by senators and nobles, often handed down in families or bought outright. Ordinary Aurelians pray to him for justice and fair weather, and a host who turns away a guest risks his anger.
 
@@ -2867,7 +2867,13 @@ Hera is Zeus's wife and the patron of all married women. She is always attacking
 
 **Clerics.** Any alignment. Favored weapon: club.
 
-**In the Charted World.** Queen of the gods, patron of wives and of noble marriages arranged for advantage.
+**Nature.** Queen of the gods and keeper of the marriage bond, which she holds sacred because her own husband never has. She forgets nothing and forgives less.
+
+**In the Charted World.** Patron of wives and of noble marriages arranged for advantage, which in Aurelion means every noble marriage. Her temple in the capital is where the empire's great families make their alliances, and its priestesses hold the contracts. Emperor Galerius is sixty-two and in a hurry, his heirs are not settled, and every faction at court is courting Hera's temple. The priestesses have not yet decided whose marriage to bless. They are enjoying the wait.
+
+**Relationships.** Zeus's wife and rival. She hates Heracles, her husband's son by another woman, and her priestesses still bar his athletes from her festivals.
+
+**Hooks.** A senator's daughter, betrothed for advantage, asks the party to steal her marriage contract from Hera's temple before the wedding; her mother hires them to guard it. A priestess of Hera has kept a grudge against one of the party's families for thirty years, and she has finally found a way to settle it.
 
 ### Poseidon
 
@@ -2977,7 +2983,11 @@ Apollo is an incredibly handsome young man who drives the sun across the sky eac
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: bow. They wear laurel leaves on their vestments, and use laurel wood, the laurel wreath, and the sun chariot as symbols.
 
-**In the Charted World.** His oracles are consulted before great ventures.
+**In the Charted World.** His oracles are consulted before every great venture, and above all before a war. Galerius wants the Southern Wilds conquered before he dies, and he has asked Apollo's oracle three times whether he will succeed. The oracle has given the same answer three times, and no two priests read it the same way. The Senate is paying to hear the answer read in its own favor.
+
+**Relationships.** Artemis's twin, and Pan's rival, whose shrines his have replaced. Dionysus is his opposite: the clear light against the wine-dark.
+
+**Hooks.** A priest of Apollo who read the oracle's answer to the emperor has fled the capital, and both the emperor and the Senate want him found first. An oracle-girl of Apollo, aged ten, has begun prophesying in the market, unasked and accurately, and the temple wants her silenced or recruited.
 
 ### Ares
 
@@ -2995,7 +3005,11 @@ Ares looks like an ordinary man in chainmail. He loves killing and fighting for 
 
 **Clerics.** Must be Chaotic. Favored weapon: spear. They oppose clerics of Athena at every opportunity.
 
-**In the Charted World.** The god of slaughter and battle-rage, honored by mercenaries and gladiators.
+**In the Charted World.** The god of slaughter and battle-rage, honored by mercenaries and gladiators, and the god of the emperor's own youth: Galerius won his crown in the arena. Ares is not one of the gods an emperor ought to thank, and Galerius has never denied him. Athena's priests resent it. The Thunder Guard has taken Ares for its own. Ares cares for slaughter, not for whose, but his clerics have begun to say that he favors the Guard.
+
+**Relationships.** Athena's sworn rival. Aphrodite's lover, and Hephaestus's enemy for that.
+
+**Hooks.** A gladiator who has won fifty fights says Ares speaks to him before each one, and the Thunder Guard wants him as a standard-bearer; he wants the party to help him refuse. A priest of Ares has blessed the swords of a Thunder Guard band that means to march on a freedmen's village; Athena's priests will pay to have the blessing undone.
 
 ### Aphrodite
 
@@ -3013,7 +3027,9 @@ Aphrodite rouses strong passion in mortals and gods alike, and she is beautiful 
 
 **Clerics.** Any alignment. They sacrifice doves to her every 10 days and destroy works of art and jewelry on her altar every new moon. Her female clerics must have Charisma 15 or higher, her male clerics Constitution 16 or higher.
 
-**In the Charted World.** Popular with the young and the fashionable of the capital.
+**In the Charted World.** Popular with the young and the fashionable of the capital, where her temple's festival is the season's great marriage-market, to Hera's open fury. Her priestesses carry more court secrets than Hera's. Theirs are told in bed.
+
+**Hooks.** A poet has compared a senator's wife favorably to Aphrodite, in public, in verse, and the temple's doves have begun to die. A priestess of Aphrodite asks the party to return a love letter to a general before his wife finds it, and before the Thunder Guard does.
 
 ### Hermes
 
@@ -3059,7 +3075,11 @@ Dionysus has two natures, just as wine brings both happiness and madness: joy an
 
 **Clerics.** Any alignment. Favored weapon: staff.
 
-**In the Charted World.** His festivals are the empire's most riotous.
+**In the Charted World.** His festivals are the empire's most riotous, and in Aurelion they are politics. When a law is unpopular, Dionysus's festival is when the mob says so, and his priests decide, by how much wine they pour, how loudly. Galerius knows it, and so does the Senate. Both court the god's priests every spring, and the priests take both sides' gold.
+
+**Relationships.** Apollo's opposite, and Pan's friend. The Thunder Guard hates his mixed crowds, where slave, citizen and foreigner drink from the same jar.
+
+**Hooks.** A Thunder Guard band means to break up a festival of Dionysus where freedmen and citizens are dancing together, and Dionysus's priests mean to let them try. A priest of Dionysus has been paid by two senators to start the same riot on the same night, for opposite reasons.
 
 ### Artemis
 
@@ -3077,7 +3097,9 @@ Artemis is Apollo's twin, daughter of Zeus and Leto. She appears as a slim young
 
 **Clerics.** Her clergy are all druids, who must be pure in body and spirit. Favored weapon: bow.
 
-**In the Charted World.** Patron of hunters, foresters and the wild borderlands.
+**In the Charted World.** Patron of hunters, foresters and the wild borderlands, and of the empire's frontier in the Southern Wilds, where her druids are the only Aurelian clergy who have the native peoples' respect. Galerius's conquest needs their guides. The druids are not sure they want it to succeed.
+
+**Hooks.** A druid of Artemis guiding a legion into the Southern Wilds has led it in a circle for nine days, and the legate wants to know why.
 
 ### Demeter
 
@@ -3095,7 +3117,9 @@ Demeter appears as a beautiful woman and changes shape at will. If she neglects 
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: spear.
 
-**In the Charted World.** The farmers' goddess, honored at sowing and harvest.
+**In the Charted World.** The farmers' goddess, honored at sowing and harvest, and the grain estates' first god. Aurelion's grain is worked by slaves, and the Thunder Guard wants more. Demeter's priests have begun asking, quietly, who will eat if the free farmers are driven off the land.
+
+**Hooks.** A grain estate's harvest has failed while every field around it thrives, and the estate's slaves say Demeter came to the field at night and wept.
 
 ### Hephaestus
 
@@ -3113,7 +3137,9 @@ Hephaestus looks like a tall hill giant with a hunched back and a club foot. He 
 
 **Clerics.** Any alignment. Favored weapon: hammer. Clerics above 10th level may commune with him in the caves of his volcano.
 
-**In the Charted World.** Patron of smiths, armorers and the imperial arsenals.
+**In the Charted World.** Patron of smiths, armorers and the imperial arsenals, which have been working night and day since Galerius began planning his southern war. Hephaestus's dwarven students in Deepcairn have been asked for adamantine, and they have not answered.
+
+**Hooks.** An imperial arsenal's forge-fire has gone out, and no fire will light in it; Hephaestus's priests say the god is refusing to arm the war.
 
 ### Hecate
 
@@ -3131,7 +3157,13 @@ Hecate appears as a beautiful woman, though her images often show her with three
 
 **Clerics.** Must be Chaotic. Favored weapon: dagger. Her clerics sacrifice to her on the night of the full moon. Hell hounds never attack them, and her clerics can command hell hounds with the same chance they have to turn special undead.
 
-**In the Charted World.** Wizards and hedge-witches leave offerings at three-way crossroads.
+**Nature.** The crossroads and the dark of the moon: magic, ghosts, and the choice that cannot be unmade. She is the oldest of the Greek gods in spirit, and the least interested in the Olympians' quarrels.
+
+**In the Charted World.** Wizards and hedge-witches leave offerings at three-way crossroads. In Veyrecourt, where the wizard-princes have outlawed clerics, Hecate is the one god some of them secretly pray to. They tell themselves it is not worship, since she is the goddess of magic. Her clerics in Veyrecourt are hidden in plain sight, as magic-users.
+
+**Relationships.** No friend of Olympus, though no enemy either. Hades honors her, and the Furies are said to answer her.
+
+**Hooks.** A Veyrean prince's court wizard has been seen at a three-way crossroads at midnight, with a black dog and a dagger. The prince wants to know what he was doing, and the wizard wants to know who told. A hedge-witch's offerings at a crossroads have been eaten by something with three heads.
 
 ### Nike
 
@@ -3149,7 +3181,9 @@ Nike appears as a very tall woman with wings. She is a stubborn and stern goddes
 
 **Clerics.** Must be Lawful. Favored weapon: sword. A cleric of Nike who breaks their alignment or the rules of their sect even once is destroyed by a bolt of lightning.
 
-**In the Charted World.** Honored by the legions and at every triumph.
+**In the Charted World.** Honored by the legions and at every triumph. Her image is carried on every legion's standard, and a legion that loses its standard loses Nike's favor until it takes it back. The legions in Frostholm have not lost one in forty years of peace, and some of the legates are hoping for the chance to win more.
+
+**Hooks.** A legion's standard, Nike's image on it, has been stolen from its winter quarters in Frostholm, and the legate believes Caelanthe took it; Caelanthe swears it did not.
 
 ### Pan
 
@@ -3167,7 +3201,9 @@ Pan has the body of a man with small goat horns, and the legs and hooves of a go
 
 **Clerics.** Any alignment. Favored weapon: club.
 
-**In the Charted World.** Honored by shepherds in the hills.
+**In the Charted World.** Honored by shepherds in the hills, and in Valdren by Aurelian settlers who have learned that the Tuath's wild places are not empty. His clerics are the only Aurelian priests the Tuathian druids will drink with. The strict temples call that a breach of the rule on other faiths.
+
+**Hooks.** A Valdrenese shepherd has heard pipes in the hills every night for a week, and his flock has begun to follow them.
 
 ### Tyche
 
@@ -3213,11 +3249,19 @@ Aurelian myth calls Prometheus the brother of Atlas and Epimetheus, and says he 
 
 **Clerics.** Must be Lawful. Favored weapon: club. They wear an iron ring set with a chip of stone, like the ring Zeus made Prometheus wear from his chains. They must be self-reliant without being selfish, and Prometheus takes a dim view of clerics who call on him unless they have no other chance to survive. They kill griffons when they can, try to stop humans attacking Epimetheus, and will side with him if he is attacked.
 
+**In the Charted World.** Prometheus is a god born in the War of the Gods, older than Olympus, and the patron of everyone the Twelve have left out: inventors, physicians, and the freedmen who learned a trade. The Thunder Guard hates his creed, that what was given to all belongs to all, and his clerics wear their iron rings openly, in the Guard's own streets.
+
+**Hooks.** A freedman physician who wears Prometheus's iron ring has been accused by the Thunder Guard of stealing his learning from his old master. A cleric of Prometheus asks the party to rescue Epimetheus's latest creation from the people it turned on.
+
 ### The titans
 
 The titans were overthrown by the Olympians and most are now imprisoned in the depths. They use the lesser god tier. They have no clerics, except Prometheus above.
 
 **In the Charted World.** The titans of the pit, Kronos, Coeus, Crius and Oceanus, are Unmade: the powers the Olympians fought in the War of the Gods, seen through Aurelian eyes, and bound behind the bronze wall. Atlas is Unmade too, and his Binding is the sky he holds up; he is free only while someone else takes its weight for a time. Prometheus and Epimetheus are not Unmade at all. They are gods, born of the first prayers of the War of the Gods, and the Aurelians call them titans only because they are older than Olympus. (These identifications are new to this book.)
+
+Aurelian myth puts the bronze wall in the mountains of the southern continent, the peaks the three tribes were named for before they crossed the Sea of Ashmaw. On this the myth is right. No Aurelian has seen the wall since 500 BC. But Aurelian myth also says Kronos's reign was a golden age, when no one worked and no one died, and a few great families of the capital have never stopped wanting it back. They call themselves the **Children of the Golden Age**. They keep the festival of Kronos with masks, mirrors and slaves served by their masters, and lately they have been paying for expeditions south.
+
+**Hooks.** An expedition paid for by the Children of the Golden Age came back from the southern mountains with one survivor, who has not aged a day since and cannot be harmed. A senator's son, one of the Children, has begun speaking in his sleep in a language no living Aurelian knows.
 
 ### Kronos
 
@@ -3308,6 +3352,10 @@ AC −2 \[21\], HD 19 (187 hp), Att 2 × club (5d10 +14) or bow, THAC0 6 \[+13\]
 Heracles looks like an ordinary, very muscular man with a large beard. He is quite naive and will have nothing to do with magic-users or clerics, whom he does not trust. The slightest insult can make him lose his temper, and if he is tricked by lies or ingratitude he will always take revenge, even if it takes years. Aurelion's arena fighters pray to him before the games.
 
 **Powers.** Heracles begins every battle with his bow, which only he can use well. It reaches a mile and never misses within half a mile; against giants and enchanted monsters he uses poisoned arrows. He wears the skin of the Nemean lion, which nothing can pierce: thrusting weapons deal only 1 damage plus bonuses, slashing weapons half damage, and only crushing weapons full damage. Once he has lost half his hp, he flies into a berserk rage, attacking everyone within reach, friend or foe, with +25 damage.
+
+**In the Charted World.** The patron of Aurelion's arena fighters, athletes and laborers, and the hero Galerius modeled himself on when he was a gladiator. Hera's priestesses bar his worshippers from her festivals. His shrines stand at every arena gate.
+
+**Hooks.** A laborer of enormous strength has been doing twelve impossible tasks for the people of one harbor quarter, for free, and the guilds he is putting out of work want him stopped.
 
 ### Heroes of the Greek world
 
@@ -3406,6 +3454,10 @@ AC 10 \[9\], Cleric 14 (51 hp), Att 1 × dagger (1d4), THAC0 12 \[+7\], MV 120' 
 Circe caught Odysseus and his crew, turned the crew into pigs, and fell in love with Odysseus. She always wears revealing black gowns when she meets mortals. She is almost immortal and never seems to age, and she has great powers of prophecy and can give useful advice if she chooses. She makes a fine villain or patron on any remote island.
 
 **Powers.** All of Circe's magical attacks turn humans into animals. She owns every kind of magical item that polymorphs others: wands, potions, scrolls, and the like.
+
+**In the Charted World.** She lives, in Aurelian sailors' tales, on an island no chart shows, somewhere in the Sea of Ashmaw, and some of the tales are true. Ships that find her island come home a man or two short, with a few more pigs than they sailed with.
+
+**Hooks.** A Saltmere captain wants the party to find Circe's island and bring back his first mate, who is still aboard as a pig.
 
 ### Creatures of the Greek world
 
