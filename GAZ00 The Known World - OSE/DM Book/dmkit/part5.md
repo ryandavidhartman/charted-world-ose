@@ -61,7 +61,7 @@ I am less sure than I sound. I have learned, writing this ledger, that the guess
 <div class="answers" markdown="1">
 Canon leaves the stolen Sign's fate open. Choose one; the evidence above fits both.
 
-1. **In a Veyrecourt vault.** The elves got the Sign home before the ground opened. When they vanished it lay in the ruins of their valley until a human wizard's family dug it up, centuries later, and kept it as an elven curiosity. The warm stone was the true Sign, and in 997 a wizard-prince bought it knowing what it was. What he means to do with a seal that once held the Black Goat is the referee's to decide.
+1. **In a Veyrecourt vault.** The elves got the Sign home before the ground opened. When they vanished it lay in the ruins of their valley until a human wizard's family dug it up, centuries later, and kept it as an elven curiosity. The warm stone was the true Sign, and in 997 a wizard-prince bought it knowing what it was. What he means to do with a seal that once held the Black Goat is yours to choose.
 2. **In the lich's tower.** Ulzhai-Khan found the Sign in the canyons where the elves fell, and has kept it ever since in his tower above the Black Goat's prison: as a hold over the thing below, and a gift his master Hastur might prize. The warm stone was a fake, and the prince who sold it and the servant who bought it were both his.
 
 Whether a recovered Sign could be set back over the prison, and who could do it, is for the referee. No living priest knows how the Signs were made.
@@ -101,7 +101,7 @@ Ankhesi, a priestess of Bast, in exile on Brinehold quay, 1000 AC.
 {: .attr }
 </div>
 
-This is the one mystery in my ledger I did not go looking for. It came to me by post, a letter at a time.
+I did not go looking for this mystery. It came to me. It came to me by post, a letter at a time.
 
 ### A forbidden god
 

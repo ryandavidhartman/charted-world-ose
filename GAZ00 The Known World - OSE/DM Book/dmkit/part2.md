@@ -91,7 +91,7 @@ A skald of Vesthavn, at a wedding feast, 984 AC. Free, though I bought the ale.
 {: .attr }
 </div>
 
-Every people I have traded with remembers the end of the world as fire followed by ice. The Northmen put it in the future, where it frightens them less. The elves do not speak of it at all, which, I have learned, is how elves speak of the things that matter. It took me twenty years and a great deal of money to understand that they were all remembering the same night, and that it happened three thousand years before the first Emperor of Aurelion was crowned.
+Every people I have traded with remembers the end of the world as fire followed by ice. The Northmen put it in the future, where it frightens them less. The elves do not speak of it at all, which, I have learned, is how elves speak of the things that matter. It took me twenty years and more money than I like to say to understand that they were all remembering the same night, and that it happened three thousand years before the first Emperor of Aurelion was crowned.
 
 The Pale Lords did it. Every story agrees on that. They ruled the north before there were gods (I know how that sounds; my friend in Edrenne has something to say about it below), and their last emperor tried to make his empire live forever. Most emperors try something of the sort. This one nearly managed it.
 
@@ -352,7 +352,7 @@ The commonest curse among the orcs of the Shattered Reach. I have had it said to
 {: .attr }
 </div>
 
-In 990 AC I rode east with a Callowmere caravan to buy horses on the steppe, and for nine days our road ran along the rim of the Shattered Reach. I have sailed past a great many cliffs. I had never looked down into a country that had been cut to pieces.
+In 990 AC I rode east with a Callowmere caravan to buy horses on the steppe, and for nine days our road ran along the rim of the Shattered Reach. I have sailed past cliffs all my life. I had never looked down into a country that had been cut to pieces.
 
 There is no other way to say it. The Reach is a maze of canyons, hundreds of feet deep, branching and doubling back, red and black and bone-yellow, with no river at the bottom of most of them to explain how they got there. Water carves slowly, and leaves its signature. These were not carved. They look as if something came up from underneath and the land fell away from it. Our guide would not camp within sight of the edge, and after the second night neither would I.
 
@@ -380,7 +380,7 @@ The orcs' account is short: the earth split, something came up out of it, and th
 Nobody I have met knows what caused it. The sages offer a falling star, an earthquake, the anger of the orcs' gods or of the Torghul's. There is one more story, and I give it for what I paid for it, which was very little. In the same year, the elves who had lived in the frozen valleys of what is now Veyrecourt vanished, all of them, at once. A Veyrecourt wizard told me the elves had been digging in the hills for treasure, and found some.
 
 <div class="truth" markdown="1">
-**The elves broke a seal.** Elves of Veyrecourt dug up the Elder Sign over the Black Goat of the Woods' prison and carried it off as treasure. The seal failed, the Black Goat's spawn poured up out of the deep, and its flood dissolved the land into the canyons, burying the Horde. The spawn sank back, but the Reach has bred monsters ever since. Where the stolen Sign is now, no one knows.
+**The elves broke a seal.** Elves of Veyrecourt dug up the Elder Sign over the Black Goat of the Woods' prison and carried it off as treasure. The seal failed, the Black Goat's spawn poured up out of the deep, and its flood dissolved the land into the canyons, burying the Horde. The spawn sank back, but the Reach has bred monsters for twenty-seven centuries. Where the stolen Sign is now, no one knows.
 </div>
 
 I wrote in *The Binding* that I once held an Elder Sign in a velvet box, and that the dwarf's guard told me, as I left, that no one owns one: you keep it, until something comes for it. I did not know, when I wrote that, what happens when you stop keeping one. I have stood at the edge of the Reach. I know now.
@@ -397,7 +397,7 @@ An orc of the Reach, a guard on our caravan, 990 AC. Free; he said it to frighte
 </div>
 
 <div class="truth" markdown="1">
-**Ulzhai-Khan is not dead.** In his fortress he gave himself to the King, the Unmade cast out beyond the stars (**Hastur**), and rose as its lich. He has lived in the Reach ever since, above the Black Goat's prison, nursing his grudges. No one knows but him.
+**Ulzhai-Khan is not dead.** In his fortress he gave himself to the King, the Unmade cast out beyond the stars (**Hastur**), and rose as its lich. He has never left the Reach, above the Black Goat's prison, nursing his grudges. No one knows but him.
 </div>
 
 <div class="curtain" markdown="1">
@@ -960,7 +960,7 @@ The fire-adept, Veyrecourt, 981 AC. Thrown in with a catechism I had paid for, w
 I asked the adept, since I was paying, whose fire it is that they keep. He said it was theirs. The Lords' fire, he said, had a price, and the price fell due when the Lords fell, and was paid; what his people carried out of the north was their own. Today the Morathine make their pacts with the Fire Lord, as Veyrecourt's sorcerers make pacts with all the lords of Law and Chaos, and I have heard worse arrangements. A debt that dies with the debtor is the best kind.
 
 <div class="truth" markdown="1">
-**The fire is still Cthuga's.** The Morathine's fire-arts are the gift of the Living Flame, the Unmade that paid for the Pale Lords' sorcery, whether its keepers know it or not. Their pacts are made with **Kakatal**, the Fire Lord, who stands guard over the realm where Cthuga is sealed; when a Morathine calls on fire, no one can be sure which of the two answers. Whether any house still bargains with Cthuga knowingly is the referee's to decide.
+**The fire is still Cthuga's.** The Morathine's fire-arts are the gift of the Living Flame, the Unmade that paid for the Pale Lords' sorcery, whether its keepers know it or not. Their pacts are made with **Kakatal**, the Fire Lord, who stands guard over the realm where Cthuga is sealed; when a Morathine calls on fire, no one can be sure which of the two answers. Decide for yourself whether any house still bargains with Cthuga knowingly.
 </div>
 
 ### The Pale Ones
@@ -977,7 +977,7 @@ In 450 AC the Morathine built **Brael**, the first city of their own in thirty-f
 Edrenne, Brightmoon 998
 {: .dateline }
 
-My friend of the sea: you ask whether any fire can be kept alight for thirty-four centuries. The lamp before Thoth in our temple has burned since before the Crowning, and it takes forty novices and a great deal of oil. A fire kept longer than that, my friend, is not being kept. It is keeping someone.
+My friend of the sea: can any fire be kept alight for thirty-four centuries? The lamp before Thoth in our temple has burned since before the Crowning, and it takes forty novices and a great deal of oil. A fire kept longer than that, my friend, is not being kept. It is keeping someone.
 
 The queen, who reads your letters now as a matter of course, asks me to tell you that you spell *Morathine* three different ways.
 </div>
@@ -1061,7 +1061,7 @@ Every people but one. The year Lord Veyre took Irzhaldan, the last dwarves were 
 Edrenne, Bloommoon 994
 {: .dateline }
 
-My friend of the sea: you ask why Caelanthe tolerates our gods and went to war over a fire. Our gods are small, and they are grateful. The Caelanthines have read the same old books as I have, and they know whose fire it was that the Pale Lords kept. They are not tolerant, my friend. They are frightened, and they are frightened of the right thing.
+My friend of the sea: Caelanthe tolerates our gods and went to war over a fire, and you find that strange. Our gods are small, and they are grateful. The Caelanthines have read the same old books as I have, and they know whose fire it was that the Pale Lords kept. They are not tolerant, my friend. They are frightened, and they are frightened of the right thing.
 </div>
 
 <div class="curtain" markdown="1">
@@ -1141,7 +1141,7 @@ His blood relations, who call themselves the **Nasab**, hold that the throne sho
 Edrenne, Windmoon 996
 {: .dateline }
 
-My friend of the sea: you ask whether a people can pray a man into a god. My temple teaches that every god was a prayer before it was a god, and that a name spoken often enough is never wholly dead. The desert people's forefathers were Nekharans, who forgot their gods and starved them. Their children are not likely to make the same mistake twice. They say his name at every well, I am told, and it is a great many wells.
+My friend of the sea: can a people pray a man into a god? My temple teaches that every god was a prayer before it was a god, and that a name spoken often enough is never wholly dead. The desert people's forefathers were Nekharans, who forgot their gods and starved them. Their children are not likely to make the same mistake twice. They say his name at every well, I am told, and it is a great many wells.
 </div>
 
 <div class="truth" markdown="1">
@@ -1217,7 +1217,7 @@ In the burning palace Galerius found the old emperor's youngest daughter, **Seve
 
 He did not stop to enjoy it. He had the generals who would not obey a gladiator killed until the army was his. He had every knight he could find of the **Order of the Silver Wyvern**, whom he called Caelanthe's friends inside the walls, put to death. Within two years he had taken back the cities on the Isle of Daybreak. His own birthplace in the north took the chance to declare itself free of Aurelion, and it is free still; I do not think he has forgiven it.
 
-In 990 he turned south, to the wild lands across the sea from Aurelion, and has been conquering them tribe by tribe ever since. He is sixty-two this year and looks forty. I know how; I have sold the potions.
+In 990 he turned south, to the wild lands across the sea from Aurelion, and is conquering them still, tribe by tribe. He is sixty-two this year and looks forty. I know how; I have sold the potions.
 
 <div class="letter" markdown="1">
 Edrenne, Seedmoon 999
@@ -1270,7 +1270,7 @@ This is the last of the ages, and the only one I have lived in. So I will tell y
 
 ### A thousand years in Aurelion
 
-Aurelion means to celebrate all year, and it can afford to. Every Saltmere ship I still have a share in has carried wine there since Dawnmoon. Galerius will stand on the palace steps and the crowd will shout his name, as it has for forty years; the city is hung with laurel, and the arena has not had an empty seat since the new year. I have been to a great many festivals, and I know the sound of a city that is glad to be alive. This one is glad to be old.
+Aurelion means to celebrate all year, and it can afford to. Every Saltmere ship I still have a share in has carried wine there since Dawnmoon. Galerius will stand on the palace steps and the crowd will shout his name, as it has for forty years; the city is hung with laurel, and the arena has not had an empty seat since the new year. I have been to festivals in thirty ports, and I know the sound of a city that is glad to be alive. This one is glad to be old.
 
 ### The world, more or less at peace
 

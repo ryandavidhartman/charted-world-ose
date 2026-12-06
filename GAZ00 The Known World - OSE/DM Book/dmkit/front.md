@@ -82,13 +82,13 @@ Now our harbors are open, and my own people know almost nothing of the world the
 
 Every story in this book tells you where I had it and, where it matters, what it cost me. That is a trader's habit; you should always know the provenance of what you buy. I have learned since to keep my sources in better order than I once did, and I have one man to thank for that.
 
-His name is Khaemthot, and he is a scribe of Thoth in Edrenne, in Amaret, where they keep the memory of a whole empire the rest of the world forgot. I met him in 970 AC, when I was a young mate in an eastern port and tried to sell him a Nekharan scroll. It was a forgery. He knew it at a glance, told me so, and bought it anyway, for the instruction of his novices. We have written to each other ever since. His letters appear in this book wherever he has corrected me, which is often. I have left the corrections in.
+His name is Khaemthot, and he is a scribe of Thoth in Edrenne, in Amaret, where they keep the memory of a whole empire the rest of the world forgot. I met him in 970 AC, when I was a young mate in an eastern port and tried to sell him a Nekharan scroll. It was a forgery. He knew it at a glance, told me so, and bought it anyway, for the instruction of his novices. We have written to each other for thirty years. His letters appear in this book wherever he has corrected me, which is often. I have left the corrections in.
 
 ### My own reason
 
 I will say this once and not again.
 
-I am a Maldredist. It is a small faith, found only in my own isles. Long ago a prophet named Maldred came to our islands and taught our ancestors to worship his god, and our clerics have prayed to that god ever since. He has always answered them. But somewhere in the centuries since Maldred, the god's name was lost. We pray to him, and he hears us, and not one of us knows what to call him.
+I am a Maldredist. It is a small faith, found only in my own isles. Long ago a prophet named Maldred came to our islands and taught our ancestors to worship his god, and our clerics pray to that god still. He has always answered them. But somewhere in the centuries since Maldred, the god's name was lost. We pray to him, and he hears us, and not one of us knows what to call him.
 
 I do not think a god should go unnamed. Somewhere in the world, I have always believed, someone must still remember his name: a scholar, a temple, an old book. For thirty years I have bought every scrap of old lore I could find, hoping one of them would hold it.
 

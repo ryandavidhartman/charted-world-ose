@@ -72,7 +72,7 @@ I will try to be fair to Corallis, and you may judge how well I manage.
 
 It was an Aurelian prison, and the prisoners took it, and they have been taking things ever since; its privateers have robbed me twice, once at sea and once in its harbor dues. It chooses a **Fire-King and Fire-Queen** every year by a sacred ordeal on the slopes of its fire-goddess's volcano. Since 935 any outsider who swears to the kingdom may try, and some do, and a few come down.
 
-Its wizards on Starwatch Isle have built ships that look like the dragon ships of the old Pale Lords and breathe fire like them, and I will admit that I have never seen anything so beautiful afloat. Its kahuna keep fires burning on the headlands at night, against something out at sea. I asked one what. She told me nothing, and charged me nothing for it, which is the most honest dealing I have ever had in Corallis.
+Its wizards on Starwatch Isle have built ships that look like the dragon ships of the old Pale Lords and breathe fire like them, and I will admit that I have never seen anything so beautiful afloat. Its kahuna keep fires burning on the headlands at night, against something out at sea. I asked one what. She did not answer, and would not take the coin I offered for the answer, which is the most honest dealing I have ever had in Corallis.
 
 ### Saltmere
 
@@ -244,7 +244,7 @@ A Vesthavn harbor-master, welcoming my first ship, 981 AC. He said it to every c
 
 ### Deepcairn
 
-The dwarves of Deepcairn count their years from a battle: Stonegate Pass, where they broke a great horde fourteen hundred and ninety-two years ago, and have kept their mountains ever since. Their king is **Thorvast XV**, and every king before him is carved in the hall where he sits, and there is room on the wall for a great many more. He wants what every dwarven king has wanted: the mountains kept, the halls full, and Veyrecourt sorry. Lately he wants one thing more. His watch-priests keep a tally on their walls of every tremor felt in the deep, and in the last twelve years those walls have filled faster than in a grandfather's whole life, most of the marks from under the Shattered Reach (see *How Long the Binding Holds*). The king has asked them what it means. They have told him that they are still counting. I am told he now asks twice a week, and that the answer has not changed, and that no one in the hall believes it.
+The dwarves of Deepcairn count their years from a battle: Stonegate Pass, where they broke a great horde fourteen hundred and ninety-two years ago, and have not lost a mountain since. Their king is **Thorvast XV**, and every king before him is carved in the hall where he sits, and there is room on the wall for a great many more. He wants what every dwarven king has wanted: the mountains kept, the halls full, and Veyrecourt sorry. Lately he wants one thing more. His watch-priests keep a tally on their walls of every tremor felt in the deep, and in the last twelve years those walls have filled faster than in a grandfather's whole life, most of the marks from under the Shattered Reach (see *How Long the Binding Holds*). The king has asked them what it means. They have told him that they are still counting. I am told he now asks twice a week, and that the answer has not changed, and that no one in the hall believes it.
 
 I have done business with dwarves all my life, and they are the best bargainers I know: hard, fair, and exact to the last copper. A dwarf's word is worth more than most kings' seals. They make the finest steel in the world and charge for it accordingly, and they have not forgiven Veyrecourt for the Years of Shame, and will not sell it so much as a nail. One of their halls keeps a lamp burning at the roots of the mountain for a guest no one wants; I sold it oil for years, and never asked who the guest was (see *The Watch No One Remembers*).
 
@@ -261,7 +261,7 @@ In 961 a red dragon came down that coast and asked a fishing village north of Ve
 They all worship the same gods, Odin and Thor and the rest, and their skalds all sing the same end of the world: the long winter, the fire-giant, the wolf that swallows the sun, the gods dying in their last battle. They sing it as a prophecy, the way we sing of the weather. The skald who sang it to me had the decency to look worried.
 
 <div class="truth" markdown="1">
-**Ragnarok is a memory, and a warning.** It is the Northmen's garbled memory of Ys-Morath's fall and of the War of the Gods (see *The Binding*), and the last battle they sing of is the day the Binding fails. Their ancestors saw it happen, and the skalds have sung it forward ever since. No one in the north knows.
+**Ragnarok is a memory, and a warning.** It is the Northmen's garbled memory of Ys-Morath's fall and of the War of the Gods (see *The Binding*), and the last battle they sing of is the day the Binding fails. Their ancestors saw it happen, and the skalds have sung it forward, generation after generation. No one in the north knows.
 </div>
 
 ### The Skaldmark Freeholds

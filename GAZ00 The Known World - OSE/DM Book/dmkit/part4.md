@@ -30,7 +30,7 @@ The journal of an astronomer of Starwatch Isle's Observatory. The Corallians wil
 {: .attr }
 </div>
 
-The journal never says whose hull. It never says where the dreams come from, either; the astronomer seems to have thought that was the Observatory's business, and the Master's. There are eleven drawings in it. I am no shipwright, but I have stood on a great many decks, and I know a keel when I see one.
+The journal never says whose hull. It never says where the dreams come from, either; the astronomer seems to have thought that was the Observatory's business, and the Master's. There are eleven drawings in it. I am no shipwright, but I have stood on more decks than I can count, and I know a keel when I see one.
 
 ### Fire-ships
 
@@ -117,7 +117,7 @@ The hungry sword nods to Elric's Stormbringer, but it is not a copy: it does not
 
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
-**Who knows.** No one knows where the blade is. The oldest Morathine houses know what it does, and that it is real.
+**Who knows.** The oldest Morathine houses know what it does, and that it is real.
 
 **Who would kill to keep it.** Its bearer, whoever that is now. Any Morathine house, to bring it home. Caelanthe, to see it destroyed.
 
@@ -232,7 +232,7 @@ Osric Pell's clerk, Callowmere, 991 AC. I paid him a month's wages, which was wh
 On the morning of the tenth, the watch found what was left of him in the street outside his house. No one had heard a thing. The watch blamed dogs. His heirs searched the house from cellar to roof, and the book was not in it.
 
 <div class="truth" markdown="1">
-**The book was a true translation.** It was one of the few copies of the Necronomicon to survive the burnings, and it vanished the night Osric Pell died. Where it is now is the referee's to decide. Its contents and what reading it does are in *Gods of the Charted World*.
+**The book was a true translation.** It was one of the few copies of the Necronomicon to survive the burnings, and it vanished the night Osric Pell died. Where it is now, you decide. Its contents and what reading it does are in *Gods of the Charted World*.
 </div>
 
 <div class="curtain" markdown="1">
@@ -241,7 +241,7 @@ The Necronomicon and Alhazred come from H. P. Lovecraft, by way of the Cthulhu M
 
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
-**Who knows.** No one knows where the book went. Callowmere's sages know it was real, and say nothing.
+**Who knows.** Callowmere's sages know it was real, and say nothing.
 
 **Who would kill to keep it.** Whoever has it now; any cult of the Unmade, to get it; the temples of half the world, to burn it.
 
@@ -269,7 +269,7 @@ Ronan, a shepherd of the Valdren hills who guides travelers north, 998 AC. Two s
 {: .attr }
 </div>
 
-This is the one place in my ledger I have only looked at. I have stood on a ridge above it and seen its lamps, and I came down again. I am told that makes me luckier than most.
+Of every place in this ledger, it is the only one I have seen and not set foot in. I have stood on a ridge above it and seen its lamps, and I came down again. I am told that makes me luckier than most.
 
 ### The queen's errand
 
@@ -292,7 +292,7 @@ Ronan took me up in Seedmoon, when the passes open. He was a cheerful man in the
 
 The valley is not empty of humans. When the Sabuti fled, they took some of the Tuath with them, to work their fields, and the children of those Tuath worked them for nine hundred years. Then, about a century before Aurelion's first crown, they rose. They have been at war with their old masters ever since: eleven hundred years of raids, and neither side has won.
 
-We met them on the seventh day: a dozen men and women in hides and old bronze, lean as wolves, who came out of the rocks with spears and decided, after some talk, that we were worth more alive. They had never seen a sea coat. They had a great deal to sell, all of it taken from the dead.
+We met them on the seventh day: a dozen men and women in hides and old bronze, lean as wolves, who came out of the rocks with spears and decided, after some talk, that we were worth more alive. They had never seen a sea coat. They had plenty to sell, all of it taken from the dead.
 
 <div class="voice" markdown="1">
 They do not die well and they do not die often. When one does, we take everything he carries, because they will come for the body before dawn, and they always come.
@@ -438,7 +438,7 @@ A saying of the Sahruni of Qasirah. Free; they say it whenever a well runs dry.
 {: .attr }
 </div>
 
-What follows is a story, and I bought it as one. The man it happened to is dead, and no one I know has seen what he saw. I put it in this ledger because I have bought a great many stories, and this is the one I cannot stop turning over.
+What follows is a story, and I bought it as one. The man it happened to is dead, and no one I know has seen what he saw. I put it in this ledger because I have bought stories all my life, and this is the one I cannot stop turning over.
 
 ### The storm
 

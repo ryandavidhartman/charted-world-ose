@@ -338,7 +338,7 @@ The gods won. That much every temple agrees on. But they could not kill what the
 
 The drowned one was drowned: sunk in a city under the Sea of Ashmaw, south of my own islands, where it is said to dream. The Black Goat of the Woods was chained in caverns under the earth, in the country we now call the Shattered Reach; how that country came to be shattered is told in *The Day the Ground Opened*. The King could not be held within the world at all, and was cast out beyond the stars. The Living Flame was sealed away in a realm of fire, though the Corallians say it keeps a door in a volcano on the Isle of Ashmaw, and I have never sailed close enough to find out. The gate was shut.
 
-Not every lock caught. The wind that walks never slept in the first place, and could not be caught; it keeps the frozen north, and the northern whalers know better than to ask its leave. The Center of All Things never rose at all, which the sages say is the only reason any of us are here. And the Messenger, the one of many faces, slipped away in the confusion and has walked free ever since. I mention that one last, because it is the one that keeps me awake.
+Not every lock caught. The wind that walks never slept in the first place, and could not be caught; it keeps the frozen north, and the northern whalers know better than to ask its leave. The Center of All Things never rose at all, which the sages say is the only reason any of us are here. And the Messenger, the one of many faces, slipped away in the confusion and walks free to this day. I mention that one last, because it is the one that keeps me awake.
 
 <div class="voice" markdown="1">
 Every story I know ends with the monster in the pit. My grandmother asked me once who keeps the key. I said the gods. She asked me who keeps the gods.
@@ -429,7 +429,7 @@ And it follows, last of all, that a god can die. My friend in Edrenne explained 
 Edrenne, Frostmoon 978
 {: .dateline }
 
-My friend of the sea: you ask why we copy every name, even of gods no one prays to. Because a god is a name held in common. While a people says it, the god lives. When they stop, the god does not fall in battle; it fades, as a voice fades when the listeners leave the hall. Nekhara stopped saying the names of its gods, and in a generation they were starving. Only our prayers on this island keep them alive, and small.
+My friend of the sea: why do we copy every name, even of gods no one prays to? Because a god is a name held in common. While a people says it, the god lives. When they stop, the god does not fall in battle; it fades, as a voice fades when the listeners leave the hall. Nekhara stopped saying the names of its gods, and in a generation they were starving. Only our prayers on this island keep them alive, and small.
 
 That is why the scribes of Thoth copy everything. We are not keeping books. We are keeping gods.
 </div>
@@ -509,7 +509,7 @@ Cú Chulainn and Tavoruk were truly raised by prayer. The elves' Thalorien and S
 
 ### The next one
 
-There may be another on the way. In Qasirah, the man who forged the emirates walked into the deep desert a century ago, seeking a road around death, and his followers have been praying for him ever since. I tell his story in *The Dream of the Green Sands*. When I mentioned it to my friend in Edrenne, his answer was not what I expected.
+There may be another on the way. In Qasirah, the man who forged the emirates walked into the deep desert a century ago, seeking a road around death, and his followers have prayed for him every day of it. I tell his story in *The Dream of the Green Sands*. When I mentioned it to my friend in Edrenne, his answer was not what I expected.
 
 <div class="letter" markdown="1">
 Edrenne, Harvestmoon 987
@@ -550,7 +550,7 @@ A saying of the Tavoruk clans, from a horse-trader of the plateau, 992 AC. He me
 {: .attr }
 </div>
 
-A prayer, it seems to me, is a letter sent without a seal. You know to whom you addressed it. You cannot know who opens it. I have sent a great many letters in my life, and lost a few, and once had one answered by a man who was not the man I wrote to; it cost me a cargo of amber. So I listen with some sympathy to the stories, found in more lands than you would think, of prayers that were answered by the wrong god.
+A prayer, it seems to me, is a letter sent without a seal. You know to whom you addressed it. You cannot know who opens it. I have sent thousands of letters in my life, and lost a few, and once had one answered by a man who was not the man I wrote to; it cost me a cargo of amber. So I listen with some sympathy to the stories, found in more lands than you would think, of prayers that were answered by the wrong god.
 
 ### The hero who answered
 
@@ -716,7 +716,7 @@ A kobold priest of Tiamat, in a Callowmere gaol, 993 AC. The gaoler let me in fo
 
 The second is **Bahamut**, the king of the good dragons, platinum-scaled and patient, who is said to walk the world in disguise to see how it fares. The traveler's tale is always the same: a kindly old man, met on a lonely road, with seven golden canaries in a cage.
 
-I have a story of my own, and I tell it here for the first time. In 980 AC, out of Brinehold, I carried a passenger of that very description: old, courteous, paying in coin I could not identify, with a cage of seven yellow birds that never once sang. He asked me, over the whole voyage, a great many questions about Corallis and the shipyards of Starwatch Isle. I took him for an Aurelian spy and answered as little as I could. He thanked me as he left, and said that I was right to be careful, and that I would make a good scholar if I ever stopped being a merchant.
+I have a story of my own, and I tell it here for the first time. In 980 AC, out of Brinehold, I carried a passenger of that very description: old, courteous, paying in coin I could not identify, with a cage of seven yellow birds that never once sang. He asked me, over the whole voyage, question after question about Corallis and the shipyards of Starwatch Isle. I took him for an Aurelian spy and answered as little as I could. He thanked me as he left, and said that I was right to be careful, and that I would make a good scholar if I ever stopped being a merchant.
 
 I was offended for a week. I have thought about it every year since.
 
