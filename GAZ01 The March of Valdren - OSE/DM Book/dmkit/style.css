@@ -1,0 +1,217 @@
+@font-face { font-family: "Uncial"; src: url(fonts/UncialAntiqua-Regular.ttf); }
+@font-face { font-family: "EBG"; src: url(fonts/EBGaramond-Regular.ttf); font-weight: normal; font-style: normal; }
+@font-face { font-family: "EBG"; src: url(fonts/EBGaramond-Italic.ttf); font-weight: normal; font-style: italic; }
+@font-face { font-family: "EBG"; src: url(fonts/EBGaramond-Bold.ttf); font-weight: bold; font-style: normal; }
+@font-face { font-family: "EBG"; src: url(fonts/EBGaramond-BoldItalic.ttf); font-weight: bold; font-style: italic; }
+
+:root { --red: #8b1a1a; --ink: #1c1712; --paper: #fbf6ea; --band: #f1e8d4; --rule: #d9c9ad; }
+
+@page {
+  size: letter;
+  margin: 0.85in 0.7in 0.8in 0.7in;
+  background: var(--paper);
+  @top-left { content: "The March of Valdren"; font-family: "Uncial", "EBG"; color: var(--red); font-size: 10pt; vertical-align: bottom; padding-bottom: 6pt; }
+  @top-right { content: string(chap); font-family: "EBG"; font-style: italic; color: var(--ink); font-size: 9pt; vertical-align: bottom; padding-bottom: 6pt; }
+  @bottom-left { content: "DM\2019s Book"; font-family: "EBG"; font-style: italic; color: var(--ink); font-size: 9pt; vertical-align: top; padding-top: 8pt; }
+  @bottom-center { content: counter(page); font-family: "EBG"; color: var(--ink); font-size: 9pt; vertical-align: top; padding-top: 8pt; }
+}
+@page cover { margin: 0; background: #0b0a1a; @top-left { content: none } @top-right { content: none } @bottom-left { content: none } @bottom-center { content: none } }
+@page contents { @top-right { content: "Contents"; } }
+
+html { font-family: "EBG", serif; font-size: 10pt; color: var(--ink); line-height: 1.3; }
+body { margin: 0; }
+
+.cover { page: cover; width: 8.5in; height: 11in; background: url(cover.jpg) center / cover no-repeat; position: relative; }
+.cover .frame { position: absolute; top: 0.3in; left: 0.3in; right: 0.3in; bottom: 0.3in; border: 1.2pt solid #c9a24a; }
+.cover .series { font-family: "Uncial"; color: #b3201c; font-size: 52pt; text-align: center; margin-top: 0.18in;
+  text-shadow: 0 0 6pt rgba(0,0,0,0.9), 0 0 2pt rgba(0,0,0,0.9); line-height: 1.1; }
+.cover .subtitle { font-family: "Uncial", "EBG"; color: #f6ead0; font-size: 22pt; text-align: center; margin-top: 0.04in;
+  text-shadow: 0 0 6pt rgba(0,0,0,1), 0 0 3pt rgba(0,0,0,1); }
+.cover .bottom { position: absolute; bottom: 0.12in; left: 0; right: 0; text-align: center; }
+.cover .tagline { font-family: "Uncial"; color: #f6ead0; font-size: 15pt; text-shadow: 0 0 6pt rgba(0,0,0,1), 0 0 3pt rgba(0,0,0,1); }
+.cover .blurb { font-family: "EBG"; font-style: italic; color: #f6ead0; font-size: 10.5pt; margin-top: 2pt; text-shadow: 0 0 5pt rgba(0,0,0,1), 0 0 2pt rgba(0,0,0,1); }
+
+.contents { page: contents; break-before: page; }
+.toc-title { string-set: chap "Contents"; }
+ul.toc { list-style: none; padding: 0; margin: 14pt 0 0; font-size: 11.5pt; }
+ul.toc li { margin: 0 0 7pt; }
+ul.toc a { color: var(--ink); text-decoration: none; }
+ul.toc a::after { content: leader(". ") target-counter(attr(href), page); }
+
+section.chapter { margin-top: 16pt; }
+section.chapter.newpage { break-before: page; margin-top: 0; }
+section.contents + section.chapter { break-before: page; margin-top: 0; }
+h2 { font-family: "Uncial", "EBG"; font-weight: normal; color: var(--red); font-size: 22pt; line-height: 1.15;
+  margin: 0 0 10pt; padding-bottom: 5pt; border-bottom: 1.4pt solid var(--red); string-set: chap content(); }
+.cols { columns: 2; column-gap: 0.3in; text-align: justify; hyphens: auto; }
+h3 { font-family: "Uncial", "EBG"; font-weight: normal; color: var(--red); font-size: 13pt; line-height: 1.2;
+  margin: 12pt 0 5pt; padding-bottom: 2pt; border-bottom: 0.6pt solid var(--rule); break-after: avoid; }
+p { margin: 0 0 6pt; orphans: 2; widows: 2; }
+ul, ol { margin: 0 0 6pt; padding-left: 13pt; }
+li { margin-bottom: 3pt; }
+strong { font-weight: bold; }
+
+table { width: 100%; border-collapse: collapse; margin: 4pt 0 9pt; font-size: 8.6pt; line-height: 1.2; text-align: left; hyphens: auto; break-inside: auto; }
+table.wide { font-size: 8.6pt; margin: 6pt 0 10pt; }
+th { background: var(--red); color: #fbf1df; font-family: "Uncial", "EBG"; font-weight: normal; font-size: 8.4pt; padding: 3pt 4pt; text-align: left; }
+td { padding: 3pt 4pt; vertical-align: top; border-bottom: 0.4pt solid var(--rule); }
+tr:nth-child(even) td { background: var(--band); }
+thead { display: table-header-group; }
+tr { break-inside: avoid; }
+
+.statblock { background: var(--band); border-top: 1.2pt solid var(--red); border-bottom: 1.2pt solid var(--red);
+  padding: 4pt 6pt 1pt; margin: 2pt 0 7pt; text-align: left; hyphens: manual; break-inside: avoid; }
+.statblock p { margin: 0 0 3pt; font-size: 8.9pt; line-height: 1.22; }
+.statblock p.sb-name { font-size: 10.5pt; color: var(--red); }
+.statblock p.sb-name strong { color: var(--red); }
+.statblock p.sb-abil { letter-spacing: 0.2pt; }
+
+@page frontis { margin: 0; background: #0b0a1a; @top-left { content: none } @top-right { content: none } @bottom-left { content: none } @bottom-center { content: none } }
+.frontis { page: frontis; break-before: page; width: 8.5in; height: 11in; background: url(img/01_frontispiece.jpg) center / cover no-repeat; }
+figure { margin: 0; }
+figure.opener { margin: 0 0 12pt; border-top: 1.2pt solid var(--red); border-bottom: 1.2pt solid var(--red); padding: 2pt 0; }
+figure.opener img { width: 100%; display: block; }
+figure.spot { margin: 6pt 0 8pt; text-align: center; break-inside: avoid; }
+figure.spot img { width: 100%; max-height: 3.6in; object-fit: contain; display: block; margin: 0 auto; }
+
+/* --- DM's Book additions --- */
+h4 { font-family: "Uncial", "EBG"; font-weight: normal; color: var(--red); font-size: 11pt; line-height: 1.2;
+  margin: 10pt 0 2pt; break-after: avoid; }
+h4 + p em:only-child { font-size: 9.2pt; }
+h4 + p { margin-bottom: 4pt; }
+.cover .subtitle { font-size: 24pt; }
+@page mappage { margin: 0.5in 0.45in 0.6in; @top-left { content: none } @top-right { content: none } }
+section.mappage { page: mappage; break-before: page; break-after: page; }
+section.mappage figure { margin: 0; text-align: center; }
+section.mappage img { width: auto; max-width: 100%; max-height: 9.4in; display: block; margin: 0 auto; }
+section.mappage figcaption { font-style: italic; font-size: 8.5pt; margin-top: 5pt; text-align: center; }
+ul.toc ul { list-style: none; padding: 0 0 0 14pt; margin: 2pt 0 0; font-size: 9pt; columns: 2; column-gap: 18pt; }
+ul.toc li { margin: 0 0 4pt; }
+ul.toc ul li { margin: 0 0 1.5pt; }
+a.xref { color: inherit; text-decoration: none; }
+a.xref::after { content: " (p.\a0" target-counter(attr(href), page) ")"; font-style: normal; }
+a.xref.inparen::after { content: ", p.\a0" target-counter(attr(href), page); }
+
+/* --- The voices of the Ledger (NEXT_STEPS item 8; see ../narrator-profile.md) --- */
+@font-face { font-family: "Hiero"; src: url(fonts/NotoSansEgyptianHieroglyphs-Regular.ttf); }
+:root { --truth: #f2e3c6; --curtain: #8a8076; }
+/* an in-world epigraph across both columns, under the opener */
+.epigraph { column-span: all; margin: 0 0.6in 10pt; text-align: center; font-style: italic; font-size: 10.5pt; }
+.epigraph p { margin: 0 0 2pt; }
+.epigraph p.attr { text-align: center; }
+/* quoted voices: everyone the narrator collected */
+.voice, .letter { margin: 5pt 0 8pt 4pt; padding: 0 0 0 8pt; border-left: 1.2pt solid var(--red); font-style: italic; text-align: left; break-inside: avoid; }
+.voice p, .letter p { margin: 0 0 3pt; }
+p.attr { font-style: normal; font-size: 7.9pt; letter-spacing: 0.4pt; text-transform: uppercase; color: #5b4c3c; line-height: 1.25; margin-top: 3pt; }
+/* the scribe's letters: a quoted voice with an ibis and a dateline */
+.letter p.dateline { font-style: normal; font-size: 8.4pt; letter-spacing: 0.4pt; text-transform: uppercase; color: var(--red); margin-bottom: 2pt; }
+.letter p.dateline::before { content: "\1315E"; font-family: "Hiero"; font-size: 15pt; color: var(--red); vertical-align: -3pt; margin-right: 4pt; }
+/* the truth: always canon, for the referee */
+.truth { background: var(--truth); border: 1.2pt solid var(--red); padding: 5pt 7pt 2pt; margin: 6pt 0 9pt; text-align: left; break-inside: avoid; }
+.truth::before { content: "The truth"; display: block; font-family: "Uncial", "EBG"; color: var(--red); font-size: 11pt; margin-bottom: 2pt; }
+.truth p { margin: 0 0 4pt; font-size: 9.4pt; }
+.answers { background: var(--truth); border: 1.2pt solid var(--red); padding: 5pt 7pt 2pt; margin: 6pt 0 9pt; text-align: left; break-inside: avoid; }
+.answers::before { content: "The answers"; display: block; font-family: "Uncial", "EBG"; color: var(--red); font-size: 11pt; margin-bottom: 2pt; }
+.answers p { margin: 0 0 4pt; font-size: 9.4pt; }
+.answers ol { margin: 0 0 3pt; padding-left: 13pt; font-size: 9.4pt; }
+.answers li { margin-bottom: 3pt; }
+/* behind the curtain: designers' notes, never canon */
+.curtain { border-top: 0.6pt solid var(--curtain); border-bottom: 0.6pt solid var(--curtain); padding: 3pt 0 1pt; margin: 6pt 0 8pt; font-size: 8.4pt; color: #3d362f; text-align: left; break-inside: avoid; }
+.curtain::before { content: "Behind the curtain"; display: block; font-size: 7.9pt; letter-spacing: 0.6pt; text-transform: uppercase; color: var(--curtain); margin-bottom: 1pt; }
+.curtain p { margin: 0 0 3pt; }
+/* the ledger panel that closes each spread: plain reference, no narrator */
+.ledger { background: var(--band); border-top: 1.2pt solid var(--red); border-bottom: 1.2pt solid var(--red); padding: 4pt 6pt 1pt; margin: 6pt 0 8pt; font-size: 8.9pt; text-align: left; break-inside: avoid; }
+.ledger p { margin: 0 0 3pt; }
+.ledger ul { margin: 0 0 3pt; padding-left: 11pt; }
+.ledger li { margin-bottom: 1pt; }
+/* spreads: a shallower opener, a smaller spot, a raised initial to open the narrator's text */
+section.spread figure.opener img { height: 2.35in; object-fit: cover; }
+section.spread figure.spot img { max-height: 1.7in; }
+section.spread .cols > p:first-of-type::first-letter { font-family: "Uncial", "EBG"; color: var(--red); font-size: 19pt; line-height: 0.8; }
+/* the ledger strip and the curtain close a spread across both columns */
+section.spread .ledger { display: flex; gap: 0.3in; margin-top: 8pt; }
+section.spread .ledger .lcol { flex: 1; }
+section.spread .ledger ul { break-inside: avoid; }
+
+/* Part VI, the secrets register: the detail line under each secret */
+section.spread p.meta { text-align: left; font-size: 8.8pt; line-height: 1.3; color: #4a3d30; margin: -2pt 0 7pt; }
+section.spread p.meta strong { color: var(--red); font-weight: normal; font-variant: small-caps; letter-spacing: 0.3pt; }
+section.spread .cols > p.meta:first-of-type::first-letter { font-size: inherit; }
+section.spread a { color: var(--red); text-decoration: none; }
+/* Appendix A: the timeline in brief, as dated entries */
+.brief p { text-align: left; font-size: 9pt; line-height: 1.25; margin: 0 0 2.6pt; padding-left: 1em; text-indent: -1em; hyphens: auto; }
+.brief p .d { color: var(--red); font-weight: bold; font-variant: small-caps; margin-right: 2pt; }
+h3.tl { text-align: left; }
+/* The ledger's last page, after V.5: left blank for the name */
+@page blankleaf { @top-left { content: none } @top-right { content: none } @bottom-left { content: none } @bottom-center { content: none } }
+section.blankleaf { page: blankleaf; break-before: page; height: 9.3in; position: relative; }
+section.blankleaf .ruled { position: absolute; top: 62%; left: 22%; right: 22%; border-bottom: 0.6pt solid var(--ink); opacity: 0.55; }
+/* Part dividers: a full-page painting with the Part's title in a dark band */
+@page divider { margin: 0; background: #0b0a1a; @top-left { content: none } @top-right { content: none } @bottom-left { content: none } @bottom-center { content: none } }
+section.divider { page: divider; break-before: page; width: 8.5in; height: 11in; position: relative; background: #0b0a1a center / cover no-repeat; }
+section.divider .dv-band { position: absolute; left: 0; right: 0; bottom: 1.1in; padding: 16pt 0.8in 18pt; text-align: center;
+  background: rgba(11, 10, 26, 0.72); border-top: 1.2pt solid #c9a24a; border-bottom: 1.2pt solid #c9a24a; }
+section.divider .dv-num { font-family: "Uncial", "EBG"; color: #c9a24a; font-size: 15pt; letter-spacing: 1pt; }
+section.divider .dv-title { font-family: "Uncial", "EBG"; color: #f6ead0; font-size: 34pt; line-height: 1.1; margin-top: 4pt; }
+section.divider .dv-sub { font-family: "EBG"; font-style: italic; color: #f6ead0; font-size: 12pt; margin-top: 6pt; }
+/* Contents: front matter, then each Part with its spreads */
+ul.toc li.toc-part { margin-top: 8pt; }
+ul.toc li.toc-part > span, ul.toc li.toc-part > a { font-family: "Uncial", "EBG"; color: var(--red); }
+ul.toc li.toc-front { margin: 0 0 3pt; }
+/* Facing pages: spreads start on a left-hand page; any page the build adds to keep
+   the rhythm is left clean */
+@page :blank { @top-left { content: none } @top-right { content: none } @bottom-left { content: none } @bottom-center { content: none } }
+section.spread.facing, section.divider { break-before: left; }
+section.blankleaf { break-before: right; }
+@page dvtitle { @top-left { content: none } @top-right { content: none } @bottom-left { content: none } }
+section.dvtitle { page: dvtitle; break-before: right; text-align: center; padding-top: 2.2in; }
+section.dvtitle .dv-num { font-family: "Uncial", "EBG"; color: var(--red); font-size: 15pt; letter-spacing: 1pt; }
+section.dvtitle h1.dv-title { font-family: "Uncial", "EBG"; font-weight: normal; color: var(--red); font-size: 32pt; line-height: 1.1; margin: 6pt 0 0; string-set: chap content(); }
+section.dvtitle .dv-sub { font-style: italic; font-size: 12pt; margin: 8pt 0 0; padding-bottom: 14pt; border-bottom: 1pt solid var(--red); }
+ul.dv-list { list-style: none; padding: 0; margin: 20pt auto 0; width: 4.2in; text-align: left; font-size: 11pt; }
+ul.dv-list li { margin: 0 0 5pt; }
+ul.dv-list a { color: var(--ink); text-decoration: none; }
+ul.dv-list a::after { content: leader(". ") target-counter(attr(href), page); }
+section.mappage.divider-map { break-before: left; }
+/* Full-page ink plates, on the page an odd-length spread leaves */
+@page plate { @top-left { content: none } @top-right { content: none } @bottom-left { content: none } }
+section.plate { page: plate; break-before: page; height: 9.3in; display: flex; align-items: center; justify-content: center; }
+section.plate img { max-width: 100%; max-height: 8.9in; display: block; margin: auto; }
+/* The index: a glossed who's who in three columns */
+section.index { break-before: left; }
+section.index .ix-intro { font-style: italic; font-size: 9pt; margin: 0 0 8pt; }
+.ix-cols { columns: 3; column-gap: 14pt; column-rule: 0.4pt solid var(--rule); }
+h3.ix-letter { font-family: "Uncial", "EBG"; color: var(--red); font-size: 12pt; margin: 6pt 0 2pt; break-after: avoid; border-bottom: none; }
+p.ix-entry { font-size: 7.6pt; line-height: 1.22; text-align: left; margin: 0 0 3pt; padding-left: 0.8em; text-indent: -0.8em; hyphens: auto; break-inside: avoid; }
+p.ix-entry .ix-term { font-weight: bold; color: var(--ink); }
+p.ix-entry .ix-pages { white-space: normal; color: #4a3d30; }
+td:nth-child(5) a.xref { white-space: nowrap; }   /* the at-a-glance table's See column */
+
+/* The Charted World at a Glance: one page, nation names never hyphenated */
+.glance table { font-size: 8pt; line-height: 1.12; }
+.glance td { padding: 1.6pt 4pt; }
+.glance td:first-child { hyphens: none; width: 15%; }
+
+/* ---- The March of Valdren DM's Book ---- */
+:root { --truth: #f3e6cf; --curtain: #8a8070; }
+/* who is telling this chapter */
+.narrator { column-span: all; text-align: center; font-size: 9pt; letter-spacing: 0.5pt; text-transform: uppercase; color: #5b4c3c; margin: -4pt 0 8pt; }
+.narrator p { margin: 0; }
+.narrator strong { color: var(--red); font-weight: normal; }
+/* the faction sheet: what the referee needs first, across both columns */
+.sheet { margin: 0 0 6pt; }
+.sheet thead { display: none; }
+.sheet table { margin: 0; font-size: 8.8pt; border-top: 1.2pt solid var(--red); border-bottom: 1.2pt solid var(--red); }
+.sheet td:first-child { width: 17%; color: var(--red); font-variant: small-caps; white-space: nowrap; }
+.sheet td:first-child strong { font-weight: normal; letter-spacing: 0.3pt; }
+/* the four-step clock */
+.clock { background: var(--band); border-bottom: 1.2pt solid var(--red); padding: 5pt 7pt 2pt; margin: 0 0 10pt; font-size: 8.8pt; }
+.clock p { margin: 0 0 3pt; }
+.clock ol { list-style: none; counter-reset: step; padding: 0; margin: 0 0 2pt; display: flex; gap: 8pt; }
+.clock li { flex: 1; counter-increment: step; margin: 0; line-height: 1.22; }
+.clock li::before { content: "\25A2  " counter(step); display: block; font-family: "Uncial", "EBG"; color: var(--red); font-size: 11pt; margin-bottom: 1pt; }
+/* at the table: rules and rulings in the book's own voice */
+.atable { border: 1.2pt solid var(--red); padding: 5pt 7pt 2pt; margin: 6pt 0 9pt; text-align: left; break-inside: avoid; }
+.atable::before { content: "At the table"; display: block; font-family: "Uncial", "EBG"; color: var(--red); font-size: 11pt; margin-bottom: 2pt; }
+.atable p { margin: 0 0 4pt; font-size: 9.4pt; }
+.sheet td { hyphens: manual; }

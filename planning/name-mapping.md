@@ -634,6 +634,14 @@ Greco-Latin; envoys take their homeland's pattern.
 
 Lesser GAZ1 characters are renamed as the books need them.
 
+**The DM's Book narrators** (new, approved 2026-12-06): no originals; GAZ1 has no narrator.
+| Role | Name |
+|---|---|
+| The Duke's spymaster, who reports to the Duchess | Ilias Sarantos, **Keeper of the Duke's Letters** |
+| The druid-bard, last ollamh of Clann Mara | Gormlaith ní Mhara |
+| The circuit judge, a ford-child | Ruadhán Valerius |
+| The Grey Lantern knight | Dame Sorcha |
+
 ### Corallis (GAZ4)
 | Original | Proposed |
 |---|---|

@@ -1518,7 +1518,8 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
-5. **DM's Book**: narrator profile and a prototype spread first, then the
+5. **DM's Book** (begun 2026-12-06; narrator profile and the Iron Crow
+   prototype done): narrator profile and a prototype spread first, then the
    chapters, art, review and ship.
 
 **Player's Guide outline (~32 pp.)**: what a native knows, no secrets.
@@ -1541,22 +1542,52 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
 11. Common knowledge and rumors; glossary (2)
 12. Appendix: the condensed timeline (from GAZ00's DM's Book, App. A) (3)
 
-**DM's Book outline (~64 pp.)**: the campaign book for the region.
-1. The narrator's preface; how to use the book (2)
-2. The true history (4)
-3. The truth behind the faiths (points to *Gods of the Charted World*) (3)
-4. Powers and factions: the Duke's court, Clann Ruairc and the Shroud, Clann
-   Tighearnach, Clann Mara, the Low Court, the Iron Crow, the Temple, the Old
-   Faith, the Cult of the Hound, the Grey Lantern, the Gilded Chain, the
-   Sabuti (8)
-5. Notable characters, with OSE stats (12)
-6. Places in depth: Glasshaven keyed, each community, the wild places
-   (the Gloamwood, the Corrach Mountains and the Sealed Glen, Varkoszy Keep,
-   Dún Laoch beneath Kestrel, Dún Scáith) (14)
-7. The dark of the land: monsters, undead, Lord Ciarán of Dubhros (4)
-8. Adventures: hooks by level and three short scenarios (8)
-9. Secrets at a glance; index (3)
-10. Appendices: the condensed timeline; Valdren encounter tables (6)
+**DM's Book outline (~72 pp.)** (revised 2026-12-06): the campaign book for
+the region, told by four narrators with no frame around them (profile:
+`GAZ01 The March of Valdren - OSE/DM Book/narrator-profile.md`). **Ilias
+Sarantos**, Keeper of the Duke's Letters (the spymaster, who reports to the
+Duchess); **Gormlaith ní Mhara**, last ollamh of Clann Mara (the druid-bard);
+**Ruadhán Valerius**, a ford-child circuit judge; **Dame Sorcha** of the Grey
+Lantern (the Player's Guide's unnamed knight). Each is sure of what they
+know and wrong about something; truth boxes say what. Chapters are built
+for running: what the referee needs at the table comes first. Hesper
+appears only in epigraphs.
+1. How to use this book; the four narrators (the book) (2)
+2. The true history (Gormlaith) (4)
+3. The truth behind the faiths, pointing to *Gods of the Charted World*
+   (Gormlaith) (3)
+4. Powers and factions (Sarantos) (10): the Duke's court, Clann Ruairc and
+   the Shroud, Clann Tighearnach, Clann Mara, the Low Court, the Iron Crow,
+   the Temple, the Old Faith, the Cult of the Hound, the Grey Lantern, the
+   Gilded Chain, the Sabuti. Each a faction sheet (public face, private aim,
+   resources, internal split, doing now, escalation trigger, two ways in)
+   with a four-step clock, then his assessment. **Pattern: the Iron Crow
+   prototype** (`DM Book/dmkit/prototype.md`, approved 2026-12-06).
+5. The year without you: a calendar of 1000 AC if the party does nothing
+   (Sarantos) (2)
+6. People of the March, with OSE stats (Ruadhán) (10)
+7. The towns in depth: Glasshaven keyed, each community (Ruadhán) (7)
+8. The wild places: the Gloamwood, the Corrach Mountains and the Sealed
+   Glen, Dún Laoch beneath Kestrel, Dún Scáith; the real ford of the Song
+   (Gormlaith) (5)
+9. The dark of the land: monsters, the undead, Varkoszy Keep, Lord Ciarán of
+   Dubhros (Sorcha) (6)
+10. Starter adventure: *The Dead Man Who Comes Home* (Sorcha's case, then
+    the book) (6)
+11. More adventures: hooks by level; two short scenarios as special-service
+    jobs (Ruadhán) (6)
+12. Rumors: the truth behind each Player's Guide rumor, and where it can be
+    learned (the book) (2)
+13. Secrets at a glance (Sarantos) (2)
+14. Appendices: the keyed referee map with hex IDs; encounter tables by
+    terrain and road; the condensed timeline; index (the book) (7)
+
+Decided 2026-12-06 (in `planning/setting-decisions.md`): the Emperor's
+leash on the Iron Crow (friends in the Senate; the Duke can't move, the
+party can, and is rewarded untraceably); Lord Ciarán, a vampire, dines at
+Gallowkeep, and the baron is mortal; one grove still keeps the old rite in
+secret. Still open: which of the three villages has the real ford, and
+which grove keeps the rite.
 
 **Background (before 2026-11-29).**
 
