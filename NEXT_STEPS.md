@@ -1725,6 +1725,22 @@ Small rules gaps left out so far:
 - [ ] The bard's extra language at 4th, 6th, 8th… level.
 - [ ] The official sheet's **Title** field (a level title) is left blank.
 
+## 15. The Charted World website (begun 2026-12-06)
+
+The character generator grew into a players' website (`player-website/`,
+same address). Decided 2026-12-06: **players only** (no DM's Book or Gods
+book content; the site is public), **text generated from the books**
+(`scripts/extract_world.py`), built **one slice at a time**, with the books'
+art in web-sized copies.
+
+- [x] Slice 1: the shell (home page with the clickable world map, site
+  navigation, the generator as one section), the nations (a page each) and
+  the gods (a page per land), and the March of Valdren Player's Guide
+  chapter by chapter.
+- [ ] Next slices, one at a time: coins and tongues; names, sayings and
+  oaths; the calendar; the history; the background tables (perhaps as a
+  roller); the Shaman appendix; a search box.
+
 ## Reference
 
 **Which source to trust, when two disagree:**

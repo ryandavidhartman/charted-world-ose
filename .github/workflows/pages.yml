@@ -1,6 +1,6 @@
-# Build the character generator (player-website/) and publish it to GitHub Pages on every push to main.
+# Build the Charted World website (player-website/), with its character generator, and publish it to GitHub Pages on every push to main.
 # The official OSE sheet is not in the repository, so the published site offers the Charted World sheet.
-name: Deploy the character generator
+name: Deploy the Charted World website
 
 on:
   push:

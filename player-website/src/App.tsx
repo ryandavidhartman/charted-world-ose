@@ -31,7 +31,8 @@ function load(): Character {
   return blankCharacter();
 }
 
-export default function App() {
+/** The character generator: one section of the site. */
+export default function Generator() {
   const [c, setC] = useState<Character>(load);
   const [step, setStep] = useState(0);
   useEffect(() => {
@@ -47,30 +48,27 @@ export default function App() {
   };
   const { Body } = STEPS[step];
   return (
-    <div className="app">
-      <header>
-        <div className="series">The Charted World</div>
-        <div className="header-row">
-          <div className="subtitle">Character generator for Old-School Essentials, following the Player’s Guide</div>
-          <button className="new" onClick={newCharacter}>New character</button>
-        </div>
-      </header>
-      <nav>
+    <div className="generator">
+      <div className="header-row">
+        <div className="subtitle">Character generator for Old-School Essentials, following the Player’s Guide</div>
+        <button className="new" onClick={newCharacter}>New character</button>
+      </div>
+      <nav className="steps">
         {STEPS.map((s, i) => (
           <button key={s.short} className={i === step ? 'on' : ''} onClick={() => setStep(i)}>{s.short}</button>
         ))}
       </nav>
-      <main>
+      <div className="gen-body">
         <Body c={c} set={set} />
         <div className="pager">
           <button disabled={step === 0} onClick={() => setStep(step - 1)}>← {step > 0 ? STEPS[step - 1].title : ''}</button>
           {step < STEPS.length - 1 && <button className="primary" onClick={() => setStep(step + 1)}>{STEPS[step + 1].title} →</button>}
         </div>
-      </main>
-      <footer>
+      </div>
+      <div className="gen-footer">
         <button className="link" onClick={newCharacter}>Start a new character</button>
         <span>Your progress is kept in this browser.</span>
-      </footer>
+      </div>
     </div>
   );
 }

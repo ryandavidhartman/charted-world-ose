@@ -1,6 +1,36 @@
-# Charted World character generator
+# The Charted World website
 
-A React + TypeScript + Vite site that walks a player through making an
+The players' website for the Charted World: the nations, the gods each land
+honors, the regional Player's Guides to read chapter by chapter, and the
+character generator. Only player-facing books feed it, since the site is
+public: the DM's Book and *Gods of the Charted World* stay off it.
+
+- **Home** (`#/`): the Player's Guide's welcome, and the world map with a pin
+  on every nation.
+- **Nations** (`#/nations`, `#/nations/<id>`): the eighteen realms of "The
+  nations at a glance"; each page has its ruler, tongue and faith, its
+  homeland entries, how it treats strangers, its gods, and a link to its
+  regional guide where there is one.
+- **Gods** (`#/gods`, `#/gods/<land>`): how the world began, the choosing table,
+  and each land's gods as the Player's Guide gives them.
+- **Regional guides** (`#/guide/valdren/<chapter>/<section>`): every chapter of
+  each regional Player's Guide, with its art, maps and town plans.
+- **Make a character** (`#/characters`): the generator, below.
+
+Routes are hash routes, so GitHub Pages serves every page from `index.html`.
+The pages are `src/Site.tsx`; their text is **generated** by
+`scripts/extract_world.py` (part of `npm run extract`) into
+`src/data/world.generated.ts`, rendering the books' markdown with
+Python-Markdown and the books' own heading slugs, so the books' cross-links
+point at the site's pages (links to chapters the site doesn't have yet keep
+only their text). The same script writes web-sized copies of the books' art
+to `public/img/`. Which homeland entries, strangers row and gods sections
+belong to each nation, and each nation's map pin, are in its `NATIONS` list;
+a new regional guide needs a line in its `GUIDES`.
+
+## The character generator
+
+The generator walks a player through making an
 Old-School Essentials character for the Charted World, following the
 *Player's Guide* (GAZ00) step by step, and exports a two-page PDF character
 sheet in the books' house style.
