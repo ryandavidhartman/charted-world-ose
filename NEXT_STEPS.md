@@ -1521,6 +1521,14 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
 5. **DM's Book** (begun 2026-12-06; narrator profile and the Iron Crow
    prototype done): narrator profile and a prototype spread first, then the
    chapters, art, review and ship.
+   **Ch. 1 How to Use This Book drafted 2026-12-07** (`dmkit/ch1.md`, 2 pp.): what you need, the
+   March's three troubles in 1000 AC, *If you have one evening*, the four narrators each with
+   where they go wrong, the faction sheets and clocks (decided: a way in stops a clock; undoing
+   the last step sets it back one), the usual things. Four portrait prompts (P1-P4, black-and-
+   white spots) in `DM Book/The_March_of_Valdren_DMs_Book_Art_Prompts.txt`, for the space on
+   page 2; rendered and placed 2026-12-07 (small, floated beside each narrator's paragraph;
+   `dmkit/prepare_images.py` greys them, since Gormlaith's torc came out gold). Next: ch. 2
+   *The True History* (Gormlaith).
 
 **Player's Guide outline (~32 pp.)**: what a native knows, no secrets.
 1. Welcome to the March (1)

@@ -1,0 +1,35 @@
+The March of Valdren — DM's Book: art prompts
+House style as in the Player's Guide prompts file (matched to GAZ00, 2026-12-04):
+
+- OPENER LINE: A classic fantasy illustration in the style of 1980s fantasy role-playing book art: fine
+  pen-and-ink linework under rich, saturated painted color and warm golden light, wide landscape
+  composition (2:1), with the main figures kept in the middle band of the picture.
+  End every opener prompt with: No text, no lettering, no logos, no frame or border.
+
+- SPOT LINE: A black ink illustration on a plain white background in the style of 1980s fantasy
+  role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color,
+  no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background.
+  (Then the shape: Landscape (3:2), Square (1:1) or Portrait (4:5).)
+
+Raw renders go in DM Book/images/; dmkit/prepare_images.py makes the build copies in dmkit/img/
+(portraits: grey, 800 px, cream paper). The narrators' looks are in narrator-profile.md; keep them the same in every picture.
+
+P1. How to Use This Book: Ilias Sarantos (portrait beside his paragraph; reused at his first chapter)
+   File: DM Book/images/dm01_portrait_sarantos.png (raw) -> dmkit/img/dm01_portrait_sarantos.jpg; rendered and placed 2026-12-07
+
+   A black ink illustration on a plain white background in the style of 1980s fantasy role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color, no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background. Portrait (4:5). Head and shoulders of a small, neat, bald, clean-shaven man of about sixty, with calm gray eyes behind small round spectacles. He wears a plain, high-collared dark coat of very good cloth, with no jewelry and no badge of office. One hand is raised near his chin, holding a heavy ring of old iron keys; a smudge of ink stains the side of that hand. Behind him, faintly, the edge of a tall cabinet of pigeonholes stuffed with folded letters. Quiet, watchful, patient expression. No hat, no beard, no quill in his hand.
+
+P2. How to Use This Book: Gormlaith ní Mhara
+   File: DM Book/images/dm02_portrait_gormlaith.png (raw) -> dmkit/img/dm02_portrait_gormlaith.jpg; rendered and placed 2026-12-07
+
+   A black ink illustration on a plain white background in the style of 1980s fantasy role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color, no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background. Portrait (4:5). Head and shoulders of a small, straight-backed old Irish Celtic woman of about seventy-five, her white hair in one long braid over her shoulder. Her left eye is clouded and blind, her right eye sharp and fierce. She wears a plain white robe under a heavy dark cloak, with a twisted gold torc at her throat. The top of a closed leather harp case shows over her shoulder, strapped to her back. She is speaking, mid-sentence, chin up, proud and unafraid. Her hands are empty: she holds no harp and plays no instrument. No crown, no jewelry but the torc.
+
+P3. How to Use This Book: Ruadhán Valerius
+   File: DM Book/images/dm03_portrait_ruadhan.png (raw) -> dmkit/img/dm03_portrait_ruadhan.jpg; rendered and placed 2026-12-07
+
+   A black ink illustration on a plain white background in the style of 1980s fantasy role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color, no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background. Portrait (4:5). Head and shoulders of a tall young man of twenty-eight who looks older and tired: dark hair, a little long and windblown, clean-shaven, light eyes, a thoughtful, weighing look. He wears a travel-worn black riding coat, buttoned high; just the glint of a silver chain of office shows at his collar, under the coat, not over it. A leather saddlebag strap crosses his chest, and a sheaf of folded papers sticks out of his coat. Fair, serious expression. No wig, no hat, no sword shown.
+
+P4. How to Use This Book: Dame Sorcha
+   File: DM Book/images/dm04_portrait_sorcha.png (raw) -> dmkit/img/dm04_portrait_sorcha.jpg; rendered and placed 2026-12-07
+
+   A black ink illustration on a plain white background in the style of 1980s fantasy role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color, no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background. Portrait (4:5). Head and shoulders of a broad, weathered Irish woman knight of about forty, with short-cropped hair going gray at the temples and an old burn scar along her jaw. She wears plain mail under a hooded cloak thrown back, and a small iron key hangs on a cord at her throat. She holds up a hooded lantern of black iron at shoulder height, its shutter half open, and its light falls across her face from one side. Steady, grim, kind eyes. No helmet, no crown, no holy symbol but the key.

@@ -215,3 +215,5 @@ td:nth-child(5) a.xref { white-space: nowrap; }   /* the at-a-glance table's See
 .atable::before { content: "At the table"; display: block; font-family: "Uncial", "EBG"; color: var(--red); font-size: 11pt; margin-bottom: 2pt; }
 .atable p { margin: 0 0 4pt; font-size: 9.4pt; }
 .sheet td { hyphens: manual; }
+/* the narrators' portraits, small, beside their paragraphs in How to Use This Book */
+.portrait { float: right; width: 1.15in; margin: 2pt 0 3pt 7pt; }
