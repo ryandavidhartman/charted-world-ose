@@ -6,6 +6,7 @@ Uses the book's own style.css, fonts and img/; the voice boxes are
 Each ## heading starts a new spread. Art goes in comments right after the ##:
 <!-- opener: dm02_opener_ysmorath.jpg -->  under the title (add top/bottom/30% to move the crop)
 <!-- spot: a-journal-from-brinehold dm05_spot_sleeper.jpg -->  before that ### id (or 'end': after the spread's last text)
+<figure class="plate"><img src="img/..."></figure>  a map across the page, with any ### just before it
 <!-- wide -->  anywhere in a spread: no columns (for a rules-text page such as a wide table)
 <!-- blank-page -->  anywhere in a spread: after it, a page left blank but for one ruled line
   (the ledger's last page, after V.5)
@@ -53,7 +54,7 @@ for part in re.split(r'(?=<h2[^>]*>)', body)[1:]:
     else:
         # a faction block (an optional ### heading, then a sheet and/or clock) runs across the
         # page anywhere in a chapter; the text between blocks goes in two columns
-        block = r'((?:<h3[^>]*>(?:(?!</h3>).)*</h3>\s*)?(?:<div class="(?:sheet|clock|lesser)">.*?</div>\s*)+)'
+        block = r'((?:<h3[^>]*>(?:(?!</h3>).)*</h3>\s*)?(?:<div class="(?:sheet|clock|lesser)">.*?</div>\s*|<figure class="plate">.*?</figure>\s*)+)'
         parts = re.split(block, rest, flags=re.S)
         body_html = top + ''.join(
             (f'<div class="fullblock">{p}</div>' if i % 2 else (f'<div class="cols">{p}</div>' if p.strip() else ''))

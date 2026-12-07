@@ -1572,7 +1572,16 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    GAZ1's Sherlane, who is already Edric Varne, so the name is withdrawn; ch. 4's Cult sheet now
    names Patriarch Seanán (GAZ1's Sergyev) as its founder. The builder now sets a `lesser` table
    across the page, and a heading no longer swallows the sections before it. Opener 12 (a village
-   assize) and spot 13 (Lady Mairéad) rendered and placed 2026-12-07: 6 pp. with the art. Decided with the user: keep 5 pp. (spare pages to later chapters); Grey Lantern knights are paladins, its priests clerics; Phorion's nephews and Kestrel backing Orsinius kept. Next: ch. 7 *The towns in depth*.
+   assize) and spot 13 (Lady Mairéad) rendered and placed 2026-12-07: 6 pp. with the art. Decided with the user: keep 5 pp. (spare pages to later chapters); Grey Lantern knights are paladins, its priests clerics; Phorion's nephews and Kestrel backing Orsinius kept. 
+   **Ch. 7 The Towns in Depth drafted 2026-12-07** (`dmkit/ch7.md`, 4 pp. of a 7-page budget):
+   Ruadhán's referee's Glasshaven, a new plan (`images/glasshaven_dm_plan.png`, from
+   `tools/redraw/gaz01_glasshaven_dm.json`: the Player's Guide's numbers 1-9 kept, 10-21 added, keyed
+   in the text, two-digit rings widened in `redraw_city.py`), then each town: a line for the table,
+   his cases there, and truth boxes for Kestrel's ban (a binding under the castle, 979) and Tairsey's
+   Old Stones (a Sabuti temple, the watchers' meeting place). Kestrel: wizards dream there (an Unmade under the rivers; decided after five tries, no more bindings). The Tidefort chains the Water Gate; the
+   Mara Oak's watch is a stone-covered well under the oak. The builder now sets a map plate across the
+   page. Opener 14 (Brannock's palisade) and spot 15 (the Undercroft) rendered and placed 2026-12-07: 5 pp.
+   Next: ch. 8 *The wild places* (Gormlaith).
 
 **Player's Guide outline (~32 pp.)**: what a native knows, no secrets.
 1. Welcome to the March (1)

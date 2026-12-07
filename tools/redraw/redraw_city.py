@@ -288,7 +288,7 @@ if f_:
 # numbered places and their key
 fn = font('serif_bold', 6.2)
 for N in spec.get('numbered', []):
-    x, y = P(*N['at']); r = u(8.5)
+    x, y = P(*N['at']); r = u(8.5 if N['n'] < 10 else 10.5)   # two digits need a wider ring
     d.ellipse((x - r, y - r, x + r, y + r), fill=PAPER + (255,), outline=RED, width=round(u(1.4)))
     d.text((x, y + u(0.5)), str(N['n']), font=fn, fill=RED, anchor='mm')
 fk, fkh = font('serif', 6.6), font('serif_bold', 7.4)

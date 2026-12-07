@@ -238,3 +238,6 @@ p.want { font-size: 8.9pt; line-height: 1.25; border-left: 2pt solid var(--red);
 .lesser td:first-child { width: 28%; }
 .lesser td:last-child { width: 31%; }
 .statblock + .statblock { margin-top: 3pt; }
+/* a map plate across the page */
+figure.plate { margin: 4pt 0 8pt; break-inside: avoid; }
+figure.plate img { width: 100%; display: block; }
