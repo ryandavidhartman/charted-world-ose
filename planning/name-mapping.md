@@ -605,6 +605,8 @@ Greco-Latin; envoys take their homeland's pattern.
 | Patriarch Sherlane of Threshold | Patriarch Stelios of Tairsey (approved 2026-12-07) |
 | (new) the Mara Oak's chief druid, who leads the old rite | Eithne of the Mara Oak (approved 2026-12-07) |
 | (new) the Temple of the Twelve's high priest in Glasshaven | Hierarch Demetrios Lykaon (approved 2026-12-07) |
+| (new) the Cult of the Hound's loudest preacher, a hill smith | Tadhg Ó Faoláin (approved 2026-12-07) |
+| (new) the Grey Lantern's Knight-Commander, Orsinius's ally | Knight-Commander Nikephoros Galanis (approved 2026-12-07) |
 | Magdel (the patriarch's assistant) | Melina |
 | Flameflicker (Alya), the Thief-King | Sparrow (Aislinn) |
 | Dmitrios, Prince of Beggars | Donnchadh, Prince of Beggars |

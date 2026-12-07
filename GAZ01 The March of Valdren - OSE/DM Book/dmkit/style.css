@@ -220,3 +220,8 @@ td:nth-child(5) a.xref { white-space: nowrap; }   /* the at-a-glance table's See
 /* lines of song or verse quoted in the text (as in the Player's Guide) */
 .verse { margin: 3pt 0 8pt 12pt; font-style: italic; break-inside: avoid; }
 .verse p { margin: 0; }
+/* a faction's heading, sheet and clock, across the page between runs of two-column text */
+.fullblock { margin-top: 8pt; }
+.fullblock h3 { break-after: avoid; }
+.fullblock .sheet, .fullblock .clock { break-inside: avoid; }
+.fullblock h3 { margin-top: 4pt; }

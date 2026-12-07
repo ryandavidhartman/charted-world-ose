@@ -1545,6 +1545,17 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    Opener 7 (two faiths at one bier) and spot 8 (the ravens) rendered and placed 2026-12-07: 3 pp. Names
    approved 2026-12-07: Eithne of the Mara Oak, Hierarch Demetrios Lykaon, Patriarch Stelios of
    Tairsey; the Temple secret kept (logged). Next: ch. 4 *Powers and Factions* (Sarantos).
+   **Ch. 4 Powers and Factions drafted 2026-12-07** (`dmkit/ch4.md`, 9 pp. before art, budget 10):
+   a sheet of the quarrels and where the clocks touch, Sarantos's note to his successor, then twelve
+   factions, each a sheet, a four-step clock and his assessment (the Iron Crow prototype folded in,
+   its subheads now h4). The builder (`build_prototype.py`) now sets any `###` + sheet + clock
+   across the page mid-chapter (`.fullblock`). Clocks cross: Iron Crow 3 = Temple 4; Cult 4 = the
+   Iron Crow's provocation; Low Court 2 frees the Temple's letters; Mara 4 breaks Gormlaith; court 4
+   (Korvane marches) gives Aurelion its pretext. Sarantos is wrong about the Cult (he funds it), the
+   groves (the Mara Oak makes policy), the Chain's master (Hastur), the Shroud's age (970) and Brión.
+   Decided: Irina's match is Ailill Tighearnach; names Tadhg Ó Faoláin and Knight-Commander
+   Nikephoros Galanis. Opener 9 (the Long Quay) and spot 10 (Sparrow) rendered and placed 2026-12-07: 9 pp.
+   Next: ch. 5 *The Year Without You*.
 
 **Player's Guide outline (~32 pp.)**: what a native knows, no secrets.
 1. Welcome to the March (1)

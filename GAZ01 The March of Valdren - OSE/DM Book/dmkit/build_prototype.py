@@ -48,7 +48,16 @@ for part in re.split(r'(?=<h2[^>]*>)', body)[1:]:
     m2 = re.match(r'\s*((?:<div class="(?:narrator|epigraph|sheet|clock)">.*?</div>\s*)+)', rest, flags=re.S)
     if m2:
         top, rest = m2.group(1), rest[m2.end():]
-    body_html = top + (rest if wide else f'<div class="cols">{rest}</div>')
+    if wide:
+        body_html = top + rest
+    else:
+        # a faction block (an optional ### heading, then a sheet and/or clock) runs across the
+        # page anywhere in a chapter; the text between blocks goes in two columns
+        block = r'((?:<h3[^>]*>.*?</h3>\s*)?(?:<div class="(?:sheet|clock)">.*?</div>\s*)+)'
+        parts = re.split(block, rest, flags=re.S)
+        body_html = top + ''.join(
+            (f'<div class="fullblock">{p}</div>' if i % 2 else (f'<div class="cols">{p}</div>' if p.strip() else ''))
+            for i, p in enumerate(parts))
     sections.append(f'<section class="chapter newpage spread">{h2}{opener}{body_html}{strip}</section>')
     if blank:
         sections.append('<section class="newpage blankleaf"><div class="ruled"></div></section>')
