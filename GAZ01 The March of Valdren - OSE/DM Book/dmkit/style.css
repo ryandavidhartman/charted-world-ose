@@ -217,3 +217,6 @@ td:nth-child(5) a.xref { white-space: nowrap; }   /* the at-a-glance table's See
 .sheet td { hyphens: manual; }
 /* the narrators' portraits, small, beside their paragraphs in How to Use This Book */
 .portrait { float: right; width: 1.15in; margin: 2pt 0 3pt 7pt; }
+/* lines of song or verse quoted in the text (as in the Player's Guide) */
+.verse { margin: 3pt 0 8pt 12pt; font-style: italic; break-inside: avoid; }
+.verse p { margin: 0; }

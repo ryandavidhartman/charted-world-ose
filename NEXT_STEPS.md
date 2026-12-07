@@ -1529,6 +1529,14 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    page 2; rendered and placed 2026-12-07 (small, floated beside each narrator's paragraph;
    `dmkit/prepare_images.py` greys them, since Gormlaith's torc came out gold). Next: ch. 2
    *The True History* (Gormlaith).
+   **Ch. 2 The True History drafted 2026-12-07** (`dmkit/ch2.md`, 3 pp. before art, budget 4):
+   a sheet up top (what it settles, what's still loaded, where it goes next), then Gormlaith from
+   the Sabuti to 1000 AC, seven truth boxes. Decided (in `setting-decisions.md`): her war-song sent
+   Clann Mara out early; Ruairc's masked killers in 970 were the first Shroud (Anluan Ó Ruairc one
+   of them); the Mara Oak keeps the old rite; Tuath servants went into the Sealed Glen. GAZ1 check:
+   Mairéad is the dead chief's widow (Magda was "the young wife"). Art: her portrait reused; opener
+   5 (the war-song) and spot 6 (the watch) rendered and placed 2026-12-07: 3 pp. Still open:
+   which village has the real ford (ch. 8). Next: ch. 3 *The Truth Behind the Faiths*.
 
 **Player's Guide outline (~32 pp.)**: what a native knows, no secrets.
 1. Welcome to the March (1)

@@ -10,6 +10,7 @@ part[0-9]*.pdf
 appendices.pdf
 front.pdf
 draft.pdf
+ch[0-9]*.pdf
 
 # Original build-kit archives — redundant once extracted into source form.
 *.zip
