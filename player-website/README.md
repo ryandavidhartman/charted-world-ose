@@ -18,13 +18,21 @@ public: the DM's Book and *Gods of the Charted World* stay off it.
 - **Make a character** (`#/characters`): the generator, below.
 
 Routes are hash routes, so GitHub Pages serves every page from `index.html`.
+Around the pages: search across every nation, god and guide section (press
+`/` or Ctrl-K; `src/site/Search.tsx`, indexed in the browser), a full-screen
+map viewer with pan and pinch-zoom for the maps and town plans
+(`src/site/MapViewer.tsx`), scroll positions remembered for Back, and a
+phone menu. The books' black-ink spot art is set straight onto the page and
+inverted in dark mode. `index.html` carries the link-preview tags; their
+picture (`public/og.jpg`) and the home-screen icon are made by the extractor.
 The pages are `src/Site.tsx`; their text is **generated** by
 `scripts/extract_world.py` (part of `npm run extract`) into
 `src/data/world.generated.ts`, rendering the books' markdown with
 Python-Markdown and the books' own heading slugs, so the books' cross-links
 point at the site's pages (links to chapters the site doesn't have yet keep
-only their text). The same script writes web-sized copies of the books' art
-to `public/img/`. Which homeland entries, strangers row and gods sections
+only their text). The same script writes the books' art to `public/img/` as
+WebP in two sizes, with each picture's size, a tiny blurred placeholder and
+its alt text (`ALT`, written from the art prompts) in the page data. Which homeland entries, strangers row and gods sections
 belong to each nation, and each nation's map pin, are in its `NATIONS` list;
 a new regional guide needs a line in its `GUIDES`.
 

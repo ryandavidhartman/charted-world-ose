@@ -13,6 +13,8 @@ Only player-facing books are read: the site is public, and the DM's Book and
 Gods of the Charted World are for the referee alone.
 """
 import ast
+import base64
+import io
 import html as html_lib
 import json
 import re
@@ -20,7 +22,7 @@ from pathlib import Path
 
 import markdown
 from markdown.extensions.toc import TocExtension
-from PIL import Image
+from PIL import Image, ImageDraw
 
 HERE = Path(__file__).resolve().parent
 SITE = HERE.parent
@@ -139,29 +141,93 @@ def relink(html, anchors):
 
 
 # ---- art --------------------------------------------------------------------------------------
+# What each picture shows, for screen readers (short, from the art prompts).
+ALT = {"charted": {
+    "pg01_opener_welcome": "A party of adventurers on a hilltop road at sunrise, looking down over a harbor city, forests, a river and far mountains",
+    "pg02_opener_gods": "A crossroads market town at dusk, where a Greek temple, a Norse hall, a sacred grove, a desert shrine and a step-pyramid share one square",
+    "pg07_opener_nations": "A great free harbor crowded with the ships of many nations: a war galley, a longship, a dhow, a cog and an outrigger canoe",
+    "pg11_spot_gate_guard": "Town guards at a gate at dusk question a hooded elf traveler and squint at her ears",
+    "pg12_spot_tuath_druid": "An old Tuath druid lays the first sheaf of the harvest at a standing stone in an oak grove",
+    "pg13_spot_norse_offering": "A Northern sea captain pours mead over a longship's dragon prow at dawn while his crew stand silent",
+}, "valdren": {
+    "cover": "The cover of the March of Valdren Player's Guide",
+    "map_detail": "The March of Valdren in detail: its towns, keeps, roads, rivers, forests and hills",
+    "pg01_opener_welcome": "A Tuath shepherd and an Aurelian surveyor eye each other across a new stone road at the edge of an ancient forest",
+    "pg02_opener_ford": "Dusk at a river ford: a young Tuath warrior stands dead upright, tied to a standing stone, spear in hand, a raven landing on his shoulder",
+    "pg03_opener_landing": "The young Duke steps from an Aurelian galley onto a harbor quay as Tuath townsfolk watch",
+    "pg04_opener_caravan": "The gnomes' annual caravan of pony-drawn wagons rolls into a river town, crossbows across their knees",
+    "pg05_opener_funeral": "A druid and an Aurelian priest argue over a shrouded body beside an ancient oak and a standing stone",
+    "pg06_opener_milestone": "A weary carter passes a milestone hung with an iron horseshoe and offerings, at the edge of a dark oak forest",
+    "pg07_opener_glasshaven": "Glasshaven from above: a crowded port of masts, piers and warehouses on a sheltered bay",
+    "pg08_opener_opencourt": "Open court in a castle hall: the Duke leans forward on his plain chair to listen",
+    "pg09_opener_fordday": "Ford Day: villagers in straw gnoll masks splash across a ford, held back by the rest of the village",
+    "pg10_opener_unsung": "A family supper at night: a grandfather chants the family's line while a youth stands silent, left out of it",
+    "pg11_opener_quay": "A fishwife on a busy harbor quay whispers the latest rumor to eager listeners",
+    "pg12_spot_sabuti": "A Bronze Age temple of rough-cut stone in green hill country",
+    "pg13_spot_brasshollow": "A cluttered, lantern-lit gnome workshop under the hills",
+    "pg14_spot_good_neighbors": "A Tuath farm wife sets a bowl at the door of her thatched farmhouse at dusk",
+    "pg15_spot_varkoszy": "A black, broken keep on a low rise at the edge of a dark forest",
+    "pg16_spot_peace_tied": "A city guard at the gate of a busy port ties a traveler's sword into its scabbard",
+    "pg17_spot_chain_gang": "Convicts in leg-irons lay paving stones for a new road",
+    "pg18_spot_handfasting": "A druid binds a couple's hands at a standing stone in a sunlit grove",
+    "plan_glasshaven": "Plan of Glasshaven", "plan_kestrel": "Plan of Kestrel", "plan_tairsey": "Plan of Tairsey",
+}}
+SMALL = 640
+
+
 def web_image(src, dest, width, turn=False):
-    """A web-sized JPEG copy, remade only when the book's image is newer. `turn` rotates it a quarter turn clockwise
-    (the book prints its detail map sideways, to be read with the book turned)."""
+    """A web-sized WebP copy, remade only when the book's image is newer; returns its size. `turn` rotates it a quarter
+    turn clockwise (the book prints its detail map sideways, to be read with the book turned)."""
     dest.parent.mkdir(parents=True, exist_ok=True)
     if dest.exists() and dest.stat().st_mtime >= src.stat().st_mtime:
-        return
+        return Image.open(dest).size
     im = Image.open(src).convert("RGB")
     if turn:
         im = im.transpose(Image.Transpose.ROTATE_270)
     if im.width > width:
         im = im.resize((width, round(im.height * width / im.width)), Image.LANCZOS)
-    im.save(dest, "JPEG", quality=78, optimize=True, progressive=True)
+    im.save(dest, "WEBP", quality=78, method=6)
+    return im.size
 
 
-def art(kit, folder, name, width=1100, turn=False):
+def placeholder(path):
+    """A tiny blurred copy, inlined, shown while the picture loads."""
+    im = Image.open(path).convert("RGB")
+    im = im.resize((16, max(1, round(16 * im.height / im.width))), Image.LANCZOS)
+    buf = io.BytesIO()
+    im.save(buf, "WEBP", quality=40)
+    return "data:image/webp;base64," + base64.b64encode(buf.getvalue()).decode()
+
+
+def art(kit, folder, name, width=1100, turn=False, ink=False):
+    """A picture for the site: two sizes of WebP, its size, a placeholder and its alt text."""
     src = kit / "img" / f"{name}.jpg"
+    if name == "cover":
+        src = kit / "cover.jpg"
     assert src.exists(), src
-    web_image(src, SITE / "public" / "img" / folder / f"{name}.jpg", width, turn)
-    return f"img/{folder}/{name}.jpg"
+    base = SITE / "public" / "img" / folder
+    w, h = web_image(src, base / f"{name}.webp", width, turn)
+    a = {"src": f"img/{folder}/{name}.webp", "w": w, "h": h, "alt": ALT.get(folder, {}).get(name, "")}
+    if w > SMALL:
+        web_image(src, base / f"{name}-{SMALL}.webp", SMALL, turn)
+        a["srcset"] = f"img/{folder}/{name}-{SMALL}.webp {SMALL}w, img/{folder}/{name}.webp {w}w"
+    if ink:
+        a["ink"] = True            # black ink on white: drawn straight onto the page, no placeholder
+    else:
+        a["ph"] = placeholder(base / (f"{name}-{SMALL}.webp" if w > SMALL else f"{name}.webp"))
+    return a
 
 
-def figure(path, cls):
-    return f'<figure class="{cls}"><img src="{path}" alt="" loading="lazy"></figure>'
+def img_tag(a, sizes):
+    ph = f' style="background-image:url({a["ph"]})"' if "ph" in a else ""
+    srcset = f' srcset="{a["srcset"]}" sizes="{sizes}"' if "srcset" in a else ""
+    return (f'<img src="{a["src"]}"{srcset} width="{a["w"]}" height="{a["h"]}" alt="{html_lib.escape(a["alt"])}"'
+            f' loading="lazy" decoding="async"{ph}>')
+
+
+def figure(a, cls, sizes="(max-width: 600px) 100vw, 340px"):
+    zoom = ' data-zoom="1"' if cls == "plan" else ""
+    return f'<figure class="{cls}{" ink" if a.get("ink") else ""}"{zoom}>{img_tag(a, sizes)}</figure>'
 
 
 def book_art(build_py):
@@ -271,7 +337,7 @@ gods = {
     "choosingNote": md_inline(each_intro.split("**Choosing a god.**")[1].strip()),
     "choosing": [{"land": plain(r[0]), "gods": md_inline(r[1]), "id": slug(h)} for r, h in zip(choosing, lands)],
     "lands": [{"id": slug(h), "title": md_inline(h), "name": plain(h), "html": core_md(section(gods_body, h)),
-               "art": art(CORE_KIT, "charted", SPOTS_H3[h], 800) if h in SPOTS_H3 else None,
+               "art": art(CORE_KIT, "charted", SPOTS_H3[h], 800, ink=True) if h in SPOTS_H3 else None,
                "nations": [n["id"] for n in nations if slug(h) in n["gods"]]} for h in lands],
     "dead": core_md("### The dead and darker powers\n" + section(gods_body, "The dead and darker powers")),
 }
@@ -280,9 +346,19 @@ core_art = {
     "welcome": art(CORE_KIT, "charted", OPENERS["Welcome to the Charted World"]),
     "nations": art(CORE_KIT, "charted", OPENERS["The nations at a glance"]),
     "gods": art(CORE_KIT, "charted", OPENERS[GODS_CH]),
-    "strangers": art(CORE_KIT, "charted", SPOTS_H3["How strangers are treated"], 800),
-    "map": art(CORE_KIT, "charted", "map", 2400),
+    "strangers": art(CORE_KIT, "charted", SPOTS_H3["How strangers are treated"], 800, ink=True),
+    "map": {**art(CORE_KIT, "charted", "map", 2400), "alt": "The Charted World, 1000 AC"},
 }
+
+# The picture a shared link shows (Open Graph wants a JPEG at 1200 by 630), and the home-screen icon.
+og = Image.open(CORE_KIT / "img" / f'{OPENERS["Welcome to the Charted World"]}.jpg').convert("RGB")
+og_h = round(og.width * 630 / 1200)
+og = og.crop((0, (og.height - og_h) // 2, og.width, (og.height - og_h) // 2 + og_h)).resize((1200, 630), Image.LANCZOS)
+og.save(SITE / "public" / "og.jpg", "JPEG", quality=82, optimize=True, progressive=True)
+icon = Image.new("RGB", (180, 180), "#8b1a1a")
+star = [(90, 28), (107, 73), (152, 90), (107, 107), (90, 152), (73, 107), (28, 90), (73, 73)]
+ImageDraw.Draw(icon).polygon(star, fill="#fbf6ea")
+icon.save(SITE / "public" / "apple-touch-icon.png")
 
 
 # ---- the regional Player's Guides -------------------------------------------------------------
@@ -302,12 +378,12 @@ def guide(gid, kit, nation):
         for h3, f in spots_h3.items():
             m = re.search(r"<h3[^>]*>" + re.escape(md_inline(h3)) + "</h3>", html)
             if m:
-                html = html[:m.start()] + figure(art(kit, gid, f, 800), "spot") + html[m.start():]
+                html = html[:m.start()] + figure(art(kit, gid, f, 800, ink=True), "spot") + html[m.start():]
         if h in spots_h2:
-            html = figure(art(kit, gid, spots_h2[h]), "spot") + html
+            html = figure(art(kit, gid, spots_h2[h], 800, ink=True), "spot") + html
         epi, html = epigraph_first(html)
         if h == BOOK.get("plans_after"):
-            plans = "".join(figure(art(kit, gid, p, 1600), "plan") for p in ("plan_glasshaven", "plan_kestrel", "plan_tairsey")
+            plans = "".join(figure(art(kit, gid, p, 1600), "plan", "(max-width: 800px) 100vw, 720px") for p in ("plan_glasshaven", "plan_kestrel", "plan_tairsey")
                             if (kit / "img" / f"{p}.jpg").exists())
             html += f'<div class="plans">{plans}</div><p class="caption">{BOOK["plans_caption"]}</p>'
         chapters.append({
@@ -318,17 +394,12 @@ def guide(gid, kit, nation):
     title = BOOK["cover_series"]
     return {
         "id": gid, "nation": nation, "title": title, "subtitle": BOOK["cover_subtitle"], "blurb": BOOK["cover_blurb"],
-        "cover": web_cover(kit, gid),
-        "map": art(kit, gid, "map", 2400), "mapCaption": BOOK["map_caption"],
+        "cover": art(kit, gid, "cover", 900),
+        "map": {**art(kit, gid, "map", 2400), "alt": BOOK["map_caption"]}, "mapCaption": BOOK["map_caption"],
         "detailMap": art(kit, gid, "map_detail", 2400, turn=True) if (kit / "img" / "map_detail.jpg").exists() else None,
         "detailMapCaption": BOOK.get("detail_map_caption", "").replace(" Turn the book to read it.", ""),
         "chapters": chapters,
     }
-
-
-def web_cover(kit, gid):
-    web_image(kit / "cover.jpg", SITE / "public" / "img" / gid / "cover.jpg", 900)
-    return f"img/{gid}/cover.jpg"
 
 
 guides = [guide(gid, kit, nation) for gid, kit, nation in GUIDES]
