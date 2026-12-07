@@ -1398,5 +1398,303 @@ export const WORLD = {
     }
    ]
   }
+ ],
+ "tongues": {
+  "epigraph": "<div class=\"epigraph\">\n<p>Every land swears its coin is honest. Weigh it anyway, and learn the word for &ldquo;too much&rdquo; before the word for &ldquo;thank you.&rdquo;</p>\n<p class=\"attr\">Hesper Cadwell</p>\n</div>",
+  "html": "\n<blockquote>\n<p><strong>For your character.</strong> What is your favorite oath? Which tongue do you wish you spoke?</p>\n</blockquote>\n<p><strong>Coins.</strong> Every nation mints its own coins, but across the Charted World they are struck to the same three weights, matching Old-School Essentials&rsquo; gold, silver and copper pieces: 1 gold piece (gp) = 10 silver pieces (sp) = 100 copper pieces (cp). Platinum and electrum coins exist but are rare. Foreign coins are accepted in every port, and money-changers will swap them for a small fee.</p>\n<p><strong>Tongues.</strong> <strong>Aurelian</strong> is the common tongue of trade and travel across the Charted World; nearly every merchant, sailor and official speaks it, and it is the &ldquo;Common&rdquo; of the rules. Each people also keeps its own tongue:</p>\n<ul>\n<li><strong>Human tongues:</strong> Aurelian; Caelanthine; the Tuath&rsquo;s Celtic tongue, which the Aurelians call Tuathian; the Northern tongue of the Fjordlands; Torghul; Qasiri; the Wailani tongue of Corallis; Amareti; the tongues of Veyrecourt&rsquo;s principalities, such as Averoignian and Morathine; the tongues of the Tavoruk clans; and the speech of distant lands.</li>\n<li><strong>Demihuman tongues:</strong> Elvish, Dwarvish, Gnomish and the halflings&rsquo; own tongue, each with regional dialects.</li>\n<li><strong>Humanoid tongues:</strong> the languages of the orcs, goblins, gnolls, ogres and other tribes of the Shattered Reach and the wild places.</li>\n<li><strong>Alignment languages:</strong> Lawful, Neutral and Chaotic, as in the rules.</li>\n</ul>",
+  "oathsIntro": "<p>You can tell where a traveler comes from by how they swear.</p>",
+  "namesIntro": "<blockquote>\n<p><strong>For your character.</strong> What does your name say about your family? Do you have a nickname, and who gave it to you?</p>\n</blockquote>\n<p>A name tells others where you were born and often who your family is. Use these patterns for characters and the people they meet.</p>",
+  "art": {
+   "src": "img/charted/pg04_spot_market.webp",
+   "w": 800,
+   "h": 533,
+   "alt": "",
+   "srcset": "img/charted/pg04_spot_market-640.webp 640w, img/charted/pg04_spot_market.webp 800w",
+   "ink": true
+  },
+  "namesArt": {
+   "src": "img/charted/pg14_spot_naming.webp",
+   "w": 800,
+   "h": 533,
+   "alt": "",
+   "srcset": "img/charted/pg14_spot_naming-640.webp 640w, img/charted/pg14_spot_naming.webp 800w",
+   "ink": true
+  }
+ },
+ "peoples": [
+  {
+   "id": "the-tuath",
+   "people": "The Tuath",
+   "nations": [
+    "valdren"
+   ],
+   "oaths": "&ldquo;Dagda&rsquo;s club!&rdquo; &ldquo;The Hound keep us.&rdquo; &ldquo;May Arawn count your cattle&rdquo; (may you lose everything).",
+   "sayings": "&ldquo;Spill for the house before you drink.&rdquo; &ldquo;The Aurelians own the land; the land doesn&rsquo;t know it.&rdquo;",
+   "how": "A given name, then &ldquo;mac&rdquo; (son of) or &ldquo;ní&rdquo; (daughter of) and a parent&rsquo;s name, and the clan for formal occasions",
+   "given": [
+    "Aodh",
+    "Bran",
+    "Cormac",
+    "Fergus",
+    "Brigid",
+    "Deirdre",
+    "Niamh",
+    "Siobhan"
+   ],
+   "family": "mac Fergusa, ní Bhriain; of Clann Mara"
+  },
+  {
+   "id": "aurelians",
+   "people": "Aurelians",
+   "nations": [
+    "aurelion",
+    "valdren"
+   ],
+   "oaths": "&ldquo;By the Thunderer!&rdquo; (Zeus). &ldquo;Athena&rsquo;s owl!&rdquo; &ldquo;Go to Hades.&rdquo;",
+   "sayings": "&ldquo;Every road leads to Aurelion.&rdquo; &ldquo;A citizen&rsquo;s word is a citizen&rsquo;s bond.&rdquo;",
+   "how": "Given name and family name, long and grand among the nobility",
+   "given": [
+    "Aurek",
+    "Theron",
+    "Livia",
+    "Cassian",
+    "Severina",
+    "Galerius"
+   ],
+   "family": "Valdren, Jorvane, Pelleran, Calvaris, Marcellan"
+  },
+  {
+   "id": "caelanthines",
+   "people": "Caelanthines",
+   "nations": [
+    "caelanthe"
+   ],
+   "oaths": "&ldquo;Donblas judge it.&rdquo; &ldquo;Winds take it!&rdquo; (Misha). &ldquo;Fire-born!&rdquo; (an insult: heretic).",
+   "sayings": "&ldquo;Law first, magic second, all else after.&rdquo;",
+   "how": "A single given name for most; the great add a title or place",
+   "given": [
+    "Seraphine",
+    "Corathen",
+    "Orlian",
+    "Caelas",
+    "Talmir",
+    "Lucenne"
+   ],
+   "family": "the Wise; of Caela; Emperor, Queen or Lord before the name"
+  },
+  {
+   "id": "veyreans",
+   "people": "Veyreans",
+   "nations": [
+    "veyrecourt"
+   ],
+   "oaths": "&ldquo;Founders&rsquo; bones!&rdquo; &ldquo;Spellless dog&rdquo; (the worst insult a wizard can give).",
+   "sayings": "&ldquo;No priest in Veyrecourt lives to see gray hair.&rdquo; &ldquo;Magic is the only nobility.&rdquo;",
+   "how": "Many peoples&rsquo; names side by side; princes add their principality",
+   "given": [
+    "Lucien",
+    "Kasimir",
+    "Agathe",
+    "Bogdan"
+   ],
+   "family": "de Maurival, Haalendoorn; Prince of Valmorne"
+  },
+  {
+   "id": "callowmerians",
+   "people": "Callowmerians",
+   "nations": [
+    "callowmere"
+   ],
+   "oaths": "&ldquo;By Hermes&rsquo; purse!&rdquo; &ldquo;Tyche smile on it.&rdquo;",
+   "sayings": "&ldquo;Everything has a price, and a better price.&rdquo; &ldquo;Every god in Callowmere pays rent.&rdquo;",
+   "how": "Plain given name and family name, often a trade or a place",
+   "given": [
+    "Benedict",
+    "Edmund",
+    "Rosalind",
+    "Vardon",
+    "Piers",
+    "Aldric"
+   ],
+   "family": "Marrow, Galloway, Mercer, Ashwell"
+  },
+  {
+   "id": "qasiri",
+   "people": "Qasiri",
+   "nations": [
+    "qasirah"
+   ],
+   "oaths": "&ldquo;By Bel&rsquo;s stars!&rdquo; &ldquo;Yarhibol sees it.&rdquo; &ldquo;May your well run dry.&rdquo;",
+   "sayings": "&ldquo;Water first, then talk.&rdquo; &ldquo;Al-Sahir walked further than we will.&rdquo;",
+   "how": "A given name, &ldquo;ibn&rdquo; (son of) or &ldquo;bint&rdquo; (daughter of) and the father&rsquo;s name, and often a tribe or place",
+   "given": [
+    "Idris",
+    "Yusuf",
+    "Hamid",
+    "Yasmin",
+    "Fatima"
+   ],
+   "family": "ibn Faris, bint Salim, of the Makhrani (a Qasiri people)"
+  },
+  {
+   "id": "torghul",
+   "people": "Torghul",
+   "nations": [
+    "torghul"
+   ],
+   "oaths": "&ldquo;Under the Eternal Sky.&rdquo; &ldquo;May the Eastern Host find you&rdquo; (may sickness take you).",
+   "sayings": "&ldquo;The sky chooses khans; the horse chooses men.&rdquo;",
+   "how": "A single name, with &ldquo;Khan&rdquo; for a chief and a clan or tribe for strangers",
+   "given": [
+    "Orghai",
+    "Tolugai",
+    "Bayan",
+    "Arslan",
+    "Toghan"
+   ],
+   "family": "Khan; of the Merget; of the Borgai"
+  },
+  {
+   "id": "northmen",
+   "people": "Northmen",
+   "nations": [
+    "fjordlands",
+    "skaldmark"
+   ],
+   "oaths": "&ldquo;Thor&rsquo;s hammer!&rdquo; &ldquo;Odin&rsquo;s eye!&rdquo; &ldquo;May Hel have you in your bed&rdquo; (a death without glory).",
+   "sayings": "&ldquo;Every winter ends; the skalds say one will not.&rdquo; &ldquo;Never trust a calm sea.&rdquo;",
+   "how": "A given name and a father&rsquo;s name: -son for sons, -dottir for daughters",
+   "given": [
+    "Hakon",
+    "Ragnvald",
+    "Hrolf",
+    "Ingrid",
+    "Sigrid",
+    "Hallvard"
+   ],
+   "family": "Eiriksson, Haraldsdottir; epithets such as the Bold or the Just"
+  },
+  {
+   "id": "corallis",
+   "people": "Corallis",
+   "nations": [
+    "corallis"
+   ],
+   "oaths": "&ldquo;Pele keep me.&rdquo; &ldquo;May Kanaloa drink you.&rdquo;",
+   "sayings": "&ldquo;The sea is free; the crown is won.&rdquo;",
+   "how": "Wailani names, or the mixed names of settlers&rsquo; descendants, with nicknames common",
+   "given": [
+    "Haddon",
+    "Tobias",
+    "Mad Garrow",
+    "Black Heel"
+   ],
+   "family": "Grenlowe; a nickname earned in the Trial or at sea"
+  },
+  {
+   "id": "saltmere",
+   "people": "Saltmere",
+   "nations": [
+    "saltmere"
+   ],
+   "oaths": "&ldquo;By the Guild!&rdquo; &ldquo;Maldred return!&rdquo; &ldquo;Short-weight&rdquo; (a cheat).",
+   "sayings": "&ldquo;Every cargo has two prices: ours and theirs.&rdquo; &ldquo;A guild forgets nothing.&rdquo;",
+   "how": "A given name and a family name, which is usually also the name of the family&rsquo;s guild-clan",
+   "given": [
+    "Oren",
+    "Mirabel",
+    "Halric",
+    "Galen",
+    "Bram"
+   ],
+   "family": "Ventrel, Vasquel, Tarrow, Siveth, Vosk"
+  },
+  {
+   "id": "the-tavoruk-clans",
+   "people": "The Tavoruk clans",
+   "nations": [
+    "tavoruk"
+   ],
+   "oaths": "&ldquo;Tavoruk sees.&rdquo; &ldquo;By the four winds!&rdquo; &ldquo;Jaguar-hearted&rdquo; (a traitor).",
+   "sayings": "&ldquo;The plateau was raised for us; we keep it.&rdquo; &ldquo;Walk softly; the animals are listening.&rdquo;",
+   "how": "A given name and a name earned from an animal or deed",
+   "given": [
+    "Tavoruk",
+    "Yanauluha",
+    "Kesh",
+    "Yaelu",
+    "Qagwaaz"
+   ],
+   "family": "Far Walker, Stoneribs, Jaguarclaw, Shellbearer"
+  },
+  {
+   "id": "amareti",
+   "people": "Amareti",
+   "nations": [
+    "amaret"
+   ],
+   "oaths": "&ldquo;By the Ankh!&rdquo; &ldquo;Thoth records it.&rdquo; &ldquo;May your name be forgotten.&rdquo;",
+   "sayings": "&ldquo;Every name spoken lives.&rdquo; &ldquo;The gods were old before the empire.&rdquo;",
+   "how": "Long, solemn names honoring the gods",
+   "given": [
+    "Nebkharu",
+    "Tiyanet"
+   ],
+   "family": "a number for kings: Nebkharu XXIII"
+  },
+  {
+   "id": "elves",
+   "people": "Elves",
+   "nations": [
+    "sylvaine"
+   ],
+   "oaths": "&ldquo;Corellon&rsquo;s bow!&rdquo; &ldquo;By the Tree.&rdquo; &ldquo;Leaf-blighted&rdquo; (rotten or doomed).",
+   "sayings": "&ldquo;A thousand years is a long time to hold a grudge, but not too long.&rdquo;",
+   "how": "A flowing given name and a clan",
+   "given": [
+    "Lethandrel",
+    "Iriel",
+    "Sorrindel",
+    "Alvendir",
+    "Elaria"
+   ],
+   "family": "of the Aerlinn, of the Thornvale, of the Feyrith, of the Larrani (Valdren), Dawnbough"
+  },
+  {
+   "id": "dwarves",
+   "people": "Dwarves",
+   "nations": [
+    "deepcairn"
+   ],
+   "oaths": "&ldquo;By the Forge!&rdquo; &ldquo;Moradin&rsquo;s hammer!&rdquo; &ldquo;Unfinished!&rdquo; (a dwarf&rsquo;s harshest word for poor work).",
+   "sayings": "&ldquo;Remember Stonegate.&rdquo; &ldquo;Stone forgets nothing, and neither do we.&rdquo;",
+   "how": "A given name, the clan, and often a father&rsquo;s name",
+   "given": [
+    "Thorvast",
+    "Durnhald",
+    "Hargal",
+    "Harbek",
+    "Brandar"
+   ],
+   "family": "Anvilborn, Deepdelve; son of Thorvast"
+  },
+  {
+   "id": "halflings",
+   "people": "Halflings",
+   "nations": [
+    "five-hollows"
+   ],
+   "oaths": "&ldquo;Yondalla&rsquo;s apron!&rdquo; &ldquo;Orc-bait&rdquo; (a coward).",
+   "sayings": "&ldquo;A full larder is a full heart.&rdquo; &ldquo;We rose three times; we can rise again.&rdquo;",
+   "how": "A given name and a homely family name",
+   "given": [
+    "Gundo",
+    "Bram",
+    "Tamsin",
+    "Pip",
+    "Hollis"
+   ],
+   "family": "Quickfinger, Burrowes, Thistlewick, the Clanless"
+  }
  ]
 } as const;

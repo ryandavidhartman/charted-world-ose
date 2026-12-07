@@ -1737,9 +1737,14 @@ art in web-sized copies.
   navigation, the generator as one section), the nations (a page each) and
   the gods (a page per land), and the March of Valdren Player's Guide
   chapter by chapter.
-- [ ] Next slices, one at a time: coins and tongues; names, sayings and
-  oaths; the calendar; the history; the background tables (perhaps as a
-  roller); the Shaman appendix; a search box.
+- [x] Visual refresh (2026-12-06): hero home page, slim header with a
+  phone menu, search, a map viewer, map close-ups on the cards, WebP art,
+  reading progress, scroll memory, link previews, dark-mode ink art.
+- [x] Slice 2 (2026-12-06): Coins and tongues (with the oaths as a card per
+  people) and Names; each nation's page gains its peoples' names and oaths.
+- [ ] Next slices, one at a time: the calendar; the history; the background
+  tables (perhaps as a roller); the Shaman appendix. The nav has six links
+  now; past seven it wants grouping (a "World" menu, say).
 
 ## Reference
 

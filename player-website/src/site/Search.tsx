@@ -36,6 +36,11 @@ function buildIndex(): Doc[] {
       }
     }
   }
+  docs.push({ title: 'Coins and tongues', where: 'Coins and tongues', href: '#/tongues', text: textOf(WORLD.tongues.epigraph + WORLD.tongues.html) });
+  for (const p of WORLD.peoples) {
+    docs.push({ title: `${p.people}: oaths and sayings`, where: 'Sayings, oaths and curses', href: '#/tongues#oaths', text: textOf(`${p.oaths} ${p.sayings}`) });
+    docs.push({ title: `${p.people}: names`, where: 'Names', href: `#/names#${p.id}`, text: textOf(`${p.how} ${p.given.join(', ')} ${p.family}`) });
+  }
   docs.push({ title: 'Make a character', where: 'Character generator', href: '#/characters',
     text: 'Character generator: ability scores, homeland, class, alignment and faith, spells, languages, equipment, name, background, character sheet PDF' });
   return docs.map((d) => ({ ...d, key: fold(`${d.title} ${d.text}`) }));

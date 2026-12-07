@@ -13,6 +13,10 @@ public: the DM's Book and *Gods of the Charted World* stay off it.
   regional guide where there is one.
 - **Gods** (`#/gods`, `#/gods/<land>`): how the world began, the choosing table,
   and each land's gods as the Player's Guide gives them.
+- **Coins and tongues** (`#/tongues`) and **Names** (`#/names`): the Player's
+  Guide's chapters, with "Sayings, oaths and curses" and the names table as a
+  card per people (`PEOPLES` in the extractor says which nations each people
+  lives in; their nation pages show their names and oaths too).
 - **Regional guides** (`#/guide/valdren/<chapter>/<section>`): every chapter of
   each regional Player's Guide, with its art, maps and town plans.
 - **Make a character** (`#/characters`): the generator, below.

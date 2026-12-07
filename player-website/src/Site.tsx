@@ -12,6 +12,7 @@ type Nation = (typeof WORLD.nations)[number];
 type Land = (typeof WORLD.gods.lands)[number];
 type Guide = (typeof WORLD.guides)[number];
 type Chapter = Guide['chapters'][number];
+type People = (typeof WORLD.peoples)[number];
 const art = (a: unknown) => a as Art;
 const MAP = art(WORLD.art.map);
 
@@ -70,7 +71,9 @@ const Span = ({ html }: { html: string }) => <span dangerouslySetInnerHTML={{ __
 const SECTIONS = [
   { href: '#/nations', label: 'Nations', key: 'nations' },
   { href: '#/gods', label: 'Gods', key: 'gods' },
-  ...WORLD.guides.map((g) => ({ href: `#/guide/${g.id}`, label: g.title, key: `guide/${g.id}` })),
+  { href: '#/tongues', label: 'Tongues', key: 'tongues' },
+  { href: '#/names', label: 'Names', key: 'names' },
+  ...WORLD.guides.map((g) => ({ href: `#/guide/${g.id}`, label: g.title.replace(/^The March of /, ''), key: `guide/${g.id}` })),
   { href: '#/characters', label: 'Make a character', key: 'characters' },
 ];
 
@@ -163,6 +166,8 @@ function render(parts: string[]): { title: string; body: ReactNode } {
     if (n) return { title: n.name, body: <NationPage n={n} /> };
   }
   if (top === 'gods' && !a) return { title: 'The gods', body: <Gods /> };
+  if (top === 'tongues' && !a) return { title: 'Coins and tongues', body: <TonguesPage /> };
+  if (top === 'names' && !a) return { title: 'Names', body: <NamesPage /> };
   if (top === 'gods') {
     const l = WORLD.gods.lands.find((x) => x.id === a);
     if (l) return { title: l.name, body: <LandPage l={l} /> };
@@ -296,6 +301,16 @@ function Home() {
           </a>
         ))}
       </div>
+      <div className="mini-tiles">
+        <a className="mini-tile" href="#/tongues">
+          <figure className="ink"><Img a={art(WORLD.tongues.art)} sizes="120px" alt="" /></figure>
+          <span><strong>Coins and tongues</strong><span>What’s in a purse, what’s spoken on the road, and how every people swears.</span></span>
+        </a>
+        <a className="mini-tile" href="#/names">
+          <figure className="ink"><Img a={art(WORLD.tongues.namesArt)} sizes="120px" alt="" /></figure>
+          <span><strong>Names</strong><span>How each people names its children, with names to borrow.</span></span>
+        </a>
+      </div>
       <section className="feature">
         <div>
           <p className="eyebrow">Character generator</p>
@@ -388,6 +403,7 @@ function NationPage({ n }: { n: Nation }) {
           </div>
         ))}
         {!others && <p><a className="button primary" href="#/characters">Make a character from here →</a></p>}
+        <NationPeoples n={n} />
         {n.strangers && (
           <>
             <h2>How strangers are treated</h2>
@@ -405,6 +421,30 @@ function NationPage({ n }: { n: Nation }) {
         </div>
       </div>
       <PrevNext list={WORLD.nations} at={at} href={(x) => `#/nations/${x.id}`} label={(x) => x.name} pic={(x) => <MapCrop n={x} />} />
+    </>
+  );
+}
+
+/** The names and oaths of the peoples who live in a nation. */
+function NationPeoples({ n }: { n: Nation }) {
+  const ps = WORLD.peoples.filter((p) => (p.nations as readonly string[]).includes(n.id));
+  if (!ps.length) return null;
+  return (
+    <>
+      <h2>Names and oaths</h2>
+      {ps.map((p) => (
+        <div key={p.id} className="people-block">
+          {ps.length > 1 && <h3>{p.people}</h3>}
+          <dl className="facts">
+            <dt>Names</dt><dd><Span html={p.how} /></dd>
+            <dt>Given names</dt><dd className="name-chips">{p.given.map((g) => <span key={g}>{g}</span>)}</dd>
+            <dt>Family names</dt><dd><Span html={p.family} /></dd>
+            <dt>Oaths and curses</dt><dd><Span html={p.oaths} /></dd>
+            <dt>Sayings</dt><dd className="sayings"><Span html={p.sayings} /></dd>
+          </dl>
+        </div>
+      ))}
+      <p className="note">Every people’s names: <a href="#/names">Names</a>; and how they all swear: <a href="#/tongues#oaths">Sayings, oaths and curses</a>.</p>
     </>
   );
 }
@@ -487,6 +527,90 @@ function LandPage({ l }: { l: Land }) {
       </div>
       <PrevNext list={WORLD.gods.lands} at={at} href={(x) => `#/gods/${x.id}`} label={(x) => <Span html={x.title} />}
         pic={(x) => <MapCrop n={landNation(x)} />} />
+    </>
+  );
+}
+
+/** Sections of the regional guides whose titles match, as "More in …" links. */
+function guideLinks(match: RegExp) {
+  return WORLD.guides.flatMap((g) => g.chapters.flatMap((ch) => ch.sections.filter((x) => match.test(x.title))
+    .map((x) => ({ href: `#/guide/${g.id}/${ch.id}/${x.id}`, title: x.title, book: g.title }))));
+}
+
+function PeopleHead({ p }: { p: People }) {
+  return (
+    <div className="people-head">
+      <strong>{p.people}</strong>
+      <span>{p.nations.map((id) => {
+        const n = WORLD.nations.find((x) => x.id === id)!;
+        return <a key={id} href={`#/nations/${id}`}>{short(n.name)}</a>;
+      })}</span>
+    </div>
+  );
+}
+
+function TonguesPage() {
+  const [coins, rest] = WORLD.tongues.html.split(/(?=<p><strong>Tongues\.)/);
+  const more = guideLinks(/^(Money|Saying the names)$/);
+  return (
+    <>
+      <div className="measure">
+        <h1>Coins and tongues</h1>
+        <Html className="prose" html={WORLD.tongues.epigraph} />
+        <figure className="spot ink"><Img a={art(WORLD.tongues.art)} sizes="320px" /></figure>
+        <Html className="prose" html={coins} />
+        <div className="coins" aria-label="1 gold piece equals 10 silver pieces equals 100 copper pieces">
+          <span className="coin gold"><b>1</b>gp</span><span className="eq">=</span>
+          <span className="coin silver"><b>10</b>sp</span><span className="eq">=</span>
+          <span className="coin copper"><b>100</b>cp</span>
+        </div>
+        <Html className="prose" html={rest} />
+      </div>
+      <h2 id="oaths" className="section-title">Sayings, oaths and curses</h2>
+      <Html className="prose" html={WORLD.tongues.oathsIntro} />
+      <div className="people-grid">
+        {WORLD.peoples.map((p) => (
+          <div key={p.id} className="people-card">
+            <PeopleHead p={p} />
+            <div className="oaths"><span className="label">Oaths and curses</span><Span html={p.oaths} /></div>
+            <div className="sayings"><span className="label">Sayings</span><Span html={p.sayings} /></div>
+          </div>
+        ))}
+      </div>
+      {more.map((m) => (
+        <a key={m.href} className="guide-panel slim" href={m.href}>
+          <span><span className="eyebrow">More in {m.book}</span><strong><Span html={m.title} /> →</strong></span>
+        </a>
+      ))}
+    </>
+  );
+}
+
+function NamesPage() {
+  const more = guideLinks(/names$/i).filter((m) => !/^Saying/.test(m.title));
+  return (
+    <>
+      <div className="measure">
+        <h1>Names of the Charted World</h1>
+        <figure className="spot ink"><Img a={art(WORLD.tongues.namesArt)} sizes="320px" /></figure>
+        <Html className="prose" html={WORLD.tongues.namesIntro} />
+      </div>
+      <div className="people-grid">
+        {WORLD.peoples.map((p) => (
+          <div key={p.id} id={p.id} className="people-card">
+            <PeopleHead p={p} />
+            <p className="how"><Span html={p.how} /></p>
+            <div><span className="label">Given names</span><span className="name-chips">{p.given.map((g) => <span key={g}>{g}</span>)}</span></div>
+            <div><span className="label">Family names and epithets</span><Span html={p.family} /></div>
+          </div>
+        ))}
+      </div>
+      {more.map((m) => (
+        <a key={m.href} className="guide-panel slim" href={m.href}>
+          <span><span className="eyebrow">More in {m.book}</span><strong><Span html={m.title} /> →</strong></span>
+        </a>
+      ))}
+      <p><a className="button primary" href="#/characters">Name a character →</a></p>
     </>
   );
 }
