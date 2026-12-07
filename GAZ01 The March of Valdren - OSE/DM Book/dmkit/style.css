@@ -231,3 +231,10 @@ td:nth-child(5) a.xref { white-space: nowrap; }   /* the at-a-glance table's See
 .tracker td:first-child { color: var(--red); white-space: nowrap; }
 /* a spot on a full-width page (no columns): sized by height, centered */
 section.spread > figure.spot img { width: auto; max-width: 4.2in; max-height: 2.6in; }
+/* People of the March: the line for the table, and the lesser folk */
+p.want { font-size: 8.9pt; line-height: 1.25; border-left: 2pt solid var(--red); padding-left: 5pt; margin: 2pt 0 5pt; }
+.lesser table { font-size: 8.4pt; }
+.fullblock .lesser { break-inside: avoid; }
+.lesser td:first-child { width: 28%; }
+.lesser td:last-child { width: 31%; }
+.statblock + .statblock { margin-top: 3pt; }

@@ -59,7 +59,7 @@ They came with the Duke, and they came to bury us. They teach that every ghost i
 That is the Mysteries. Thirty years, and they have not changed.
 
 <div class="truth" markdown="1">
-**Thirty years of peace was one old man's doing.** **Patriarch Theron Jorvane**, now in his mid-seventies, founded the Mysteries in the March and has kept them from the groves' throats ever since; he is the cork in the bottle. The list is **Galen Orsinius**'s, not his. When Jorvane dies, Orsinius and the gentle **Patriarch Stelios of Tairsey** will fight for his chair, and if Orsinius wins, the list comes out. See *Powers and Factions*.
+**Thirty years of peace was one old man's doing.** **Patriarch Theron Jorvane**, now in his mid-seventies, founded the Mysteries in the March and has kept them from the groves' throats ever since; he is the cork in the bottle. The list is **Galen Orsinius**'s, not his. When Jorvane dies, Orsinius and the gentle **Baron Edric Varne** of Tairsey, a patriarch too and the Duke's old friend, will fight for his chair, and if Orsinius wins, the list comes out. See *Powers and Factions*.
 </div>
 
 <div class="truth" markdown="1">
@@ -91,5 +91,5 @@ And then there are the good neighbors: the hearth-spirit in every house, the old
 </div>
 
 <div class="curtain" markdown="1">
-GAZ1's Church of Traladara (the Old Faith), Church of Karameikos (the Mysteries of Hades) and Cult of Halav (the Cult of the Hound). GAZ1 makes Patriarch Jowett "the cork in the bottleneck of church schism", with Alfric Oderbry waiting for his death; here they are Jorvane and Orsinius, with Sherlane of Threshold renamed Stelios of Tairsey. GAZ1 never says who answers the Halavists; *Gods of the Charted World* does.
+GAZ1's Church of Traladara (the Old Faith), Church of Karameikos (the Mysteries of Hades) and Cult of Halav (the Cult of the Hound). GAZ1 makes Patriarch Jowett "the cork in the bottleneck of church schism", with Alfric Oderbry waiting for his death; here they are Jorvane and Orsinius, with Sherlane of Threshold, baron and patriarch, as Edric Varne of Tairsey. GAZ1 never says who answers the Halavists; *Gods of the Charted World* does.
 </div>

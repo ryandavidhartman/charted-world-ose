@@ -300,11 +300,11 @@ The groves have no leader, so they make no policy, so they are no threat to anyt
 |---|---|
 | **Public face** | Young Tuath from the hill villages who say Duke Aurek is the Hound come again. |
 | **Private aim** | A new Golden Age, led by the Duke: the Tuath armed, the March great, and then the world. |
-| **Resources** | A few hundred believers, growing; priests whose spells work; **Tadhg Ó Faoláin**, a hill smith and their loudest preacher; spears planted at every milestone on the North Road. |
-| **Internal split** | Tadhg wants the Duke to lead them; the hotter heads want to show him the way. |
+| **Resources** | A few hundred believers, growing; priests whose spells work; **Patriarch Seanán**, who founded the Cult; **Tadhg Ó Faoláin**, a hill smith and its loudest preacher; spears planted at every milestone on the North Road. |
+| **Internal split** | Old Seanán waits for the Duke to lead them. Tadhg and the hotter heads mean to show him the way. |
 | **Doing now** | Preaching, cheering the Duke in the street, and drilling with spears in the hills. |
 | **Escalation trigger** | A Cult member killed by the Iron Crow's men. |
-| **Two ways in** | Ask Tadhg whose voice answers his prayers. Or put a Cult priest before a druid of the Morrigan, and watch. |
+| **Two ways in** | Ask Seanán whose voice answers his prayers. Or put a Cult priest before a druid of the Morrigan, and watch. |
 
 </div>
 

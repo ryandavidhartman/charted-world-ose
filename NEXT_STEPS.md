@@ -1543,8 +1543,8 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    Mysteries, kept the peace (GAZ1's "cork in the bottleneck of church schism"); Orsinius's grove
    list is real. New: the Temple's high priest writes monthly to Aurelion, read by the Senate party.
    Opener 7 (two faiths at one bier) and spot 8 (the ravens) rendered and placed 2026-12-07: 3 pp. Names
-   approved 2026-12-07: Eithne of the Mara Oak, Hierarch Demetrios Lykaon, Patriarch Stelios of
-   Tairsey; the Temple secret kept (logged). Next: ch. 4 *Powers and Factions* (Sarantos).
+   approved 2026-12-07: Eithne of the Mara Oak, Hierarch Demetrios Lykaon (a third, "Stelios of
+   Tairsey", was withdrawn: GAZ1's Sherlane is already Edric Varne); the Temple secret kept (logged). Next: ch. 4 *Powers and Factions* (Sarantos).
    **Ch. 4 Powers and Factions drafted 2026-12-07** (`dmkit/ch4.md`, 9 pp. before art, budget 10):
    a sheet of the quarrels and where the clocks touch, Sarantos's note to his successor, then twelve
    factions, each a sheet, a four-step clock and his assessment (the Iron Crow prototype folded in,
@@ -1563,6 +1563,16 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    *What Frostmoon looks like*, and a tick-box tracker of all twelve clocks with their triggers.
    Spot 11 (Sarantos's calendar board) rendered and placed 2026-12-07. Next: ch. 6 *People of the
    March* (Ruadhán).
+   **Ch. 6 People of the March drafted 2026-12-07** (`dmkit/ch6.md`, 5 pp. of a 10-page budget):
+   Ruadhán's casebook, each entry a line for the table (wants, will, way in), his evidence ("Before
+   me:") and an OSE stat block from GAZ1's levels and gear, capped at 14 (stat lines generated from
+   the OSE class tables). Twenty-three blocks: the High House, the clans, the faiths, over the border;
+   a table of thirteen lesser folk and one of the four narrators. Grey Lantern knights are paladins
+   (Galanis, Sorcha); Gormlaith is a bard. Fixes made on the way: ch. 3's "Stelios of Tairsey" was
+   GAZ1's Sherlane, who is already Edric Varne, so the name is withdrawn; ch. 4's Cult sheet now
+   names Patriarch Seanán (GAZ1's Sergyev) as its founder. The builder now sets a `lesser` table
+   across the page, and a heading no longer swallows the sections before it. Opener 12 (a village
+   assize) and spot 13 (Lady Mairéad) rendered and placed 2026-12-07: 6 pp. with the art. Decided with the user: keep 5 pp. (spare pages to later chapters); Grey Lantern knights are paladins, its priests clerics; Phorion's nephews and Kestrel backing Orsinius kept. Next: ch. 7 *The towns in depth*.
 
 **Player's Guide outline (~32 pp.)**: what a native knows, no secrets.
 1. Welcome to the March (1)

@@ -602,7 +602,6 @@ Greco-Latin; envoys take their homeland's pattern.
 | Bargle the Infamous | Mordrecht the Black |
 | Patriarch Alfric Oderbry | Patriarch Galen Orsinius |
 | Patriarch Olliver Jowett | Patriarch Theron Jorvane (Olliver → Theron decided) |
-| Patriarch Sherlane of Threshold | Patriarch Stelios of Tairsey (approved 2026-12-07) |
 | (new) the Mara Oak's chief druid, who leads the old rite | Eithne of the Mara Oak (approved 2026-12-07) |
 | (new) the Temple of the Twelve's high priest in Glasshaven | Hierarch Demetrios Lykaon (approved 2026-12-07) |
 | (new) the Cult of the Hound's loudest preacher, a hill smith | Tadhg Ó Faoláin (approved 2026-12-07) |
