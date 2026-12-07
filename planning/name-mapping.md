@@ -602,6 +602,9 @@ Greco-Latin; envoys take their homeland's pattern.
 | Bargle the Infamous | Mordrecht the Black |
 | Patriarch Alfric Oderbry | Patriarch Galen Orsinius |
 | Patriarch Olliver Jowett | Patriarch Theron Jorvane (Olliver → Theron decided) |
+| Patriarch Sherlane of Threshold | Patriarch Stelios of Tairsey (approved 2026-12-07) |
+| (new) the Mara Oak's chief druid, who leads the old rite | Eithne of the Mara Oak (approved 2026-12-07) |
+| (new) the Temple of the Twelve's high priest in Glasshaven | Hierarch Demetrios Lykaon (approved 2026-12-07) |
 | Magdel (the patriarch's assistant) | Melina |
 | Flameflicker (Alya), the Thief-King | Sparrow (Aislinn) |
 | Dmitrios, Prince of Beggars | Donnchadh, Prince of Beggars |

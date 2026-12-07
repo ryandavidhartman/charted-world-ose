@@ -1537,6 +1537,14 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    Mairéad is the dead chief's widow (Magda was "the young wife"). Art: her portrait reused; opener
    5 (the war-song) and spot 6 (the watch) rendered and placed 2026-12-07: 3 pp. Still open:
    which village has the real ford (ch. 8). Next: ch. 3 *The Truth Behind the Faiths*.
+   **Ch. 3 The Truth Behind the Faiths drafted 2026-12-07** (`dmkit/ch3.md`, 2 pp. of text, 3 with
+   art): a sheet (each faith's truth in a line), then Gormlaith on the groves, the Twelve, the House
+   of Keys, the Cult and the spirits, six truth boxes. Her bias corrected: Jorvane, not the
+   Mysteries, kept the peace (GAZ1's "cork in the bottleneck of church schism"); Orsinius's grove
+   list is real. New: the Temple's high priest writes monthly to Aurelion, read by the Senate party.
+   Opener 7 (two faiths at one bier) and spot 8 (the ravens) rendered and placed 2026-12-07: 3 pp. Names
+   approved 2026-12-07: Eithne of the Mara Oak, Hierarch Demetrios Lykaon, Patriarch Stelios of
+   Tairsey; the Temple secret kept (logged). Next: ch. 4 *Powers and Factions* (Sarantos).
 
 **Player's Guide outline (~32 pp.)**: what a native knows, no secrets.
 1. Welcome to the March (1)
