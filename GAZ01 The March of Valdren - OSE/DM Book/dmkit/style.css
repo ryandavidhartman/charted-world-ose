@@ -225,3 +225,9 @@ td:nth-child(5) a.xref { white-space: nowrap; }   /* the at-a-glance table's See
 .fullblock h3 { break-after: avoid; }
 .fullblock .sheet, .fullblock .clock { break-inside: avoid; }
 .fullblock h3 { margin-top: 4pt; }
+/* the clock tracker: a faction a row, four tick-boxes */
+.tracker table { font-size: 8.6pt; }
+.tracker td:nth-child(n+3) { white-space: nowrap; }
+.tracker td:first-child { color: var(--red); white-space: nowrap; }
+/* a spot on a full-width page (no columns): sized by height, centered */
+section.spread > figure.spot img { width: auto; max-width: 4.2in; max-height: 2.6in; }

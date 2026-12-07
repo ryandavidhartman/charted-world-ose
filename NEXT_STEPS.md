@@ -1556,6 +1556,13 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    Decided: Irina's match is Ailill Tighearnach; names Tadhg Ó Faoláin and Knight-Commander
    Nikephoros Galanis. Opener 9 (the Long Quay) and spot 10 (Sparrow) rendered and placed 2026-12-07: 9 pp.
    Next: ch. 5 *The Year Without You*.
+   **Ch. 5 The Year Without You drafted 2026-12-07** (`dmkit/ch5.md`, 2 pp., budget 2): Sarantos's
+   month-by-month table of 1000 AC if no one interferes, every clock step placed on its moon and
+   festival (the envoy lands on Ford Day; Korvane and the baron meet in Harvestmoon; the Dún rises
+   at the Duke's Birthday; the Grey Lantern turns on the groves at Samhain), rules for using it,
+   *What Frostmoon looks like*, and a tick-box tracker of all twelve clocks with their triggers.
+   Spot 11 (Sarantos's calendar board) rendered and placed 2026-12-07. Next: ch. 6 *People of the
+   March* (Ruadhán).
 
 **Player's Guide outline (~32 pp.)**: what a native knows, no secrets.
 1. Welcome to the March (1)
