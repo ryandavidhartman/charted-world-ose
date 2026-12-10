@@ -1634,6 +1634,15 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    all but their captain at the stair down to the well; wizards sleepwalk toward it). Ch. 8 changed to
    match: the diggers break into Dún Laoch's upper halls, not the lowest. Opener 22 (the sentence) and
    spot 23 (the watchers) rendered and placed 2026-12-10: 5 pp., one under budget. Next: ch. 12 *Rumors* (the book).
+   **Ch. 12 Rumors drafted 2026-12-10** (`dmkit/ch12.md`, 2 pp., budget 2): the book's voice; the
+   truth behind each of the Player's Guide's twenty rumors (True / Half / False), who could tell a
+   character, and where it goes; a note on starting rumors from the factions' clocks. Decided with the
+   user: **Telamon** is 110, looks fifty by a potion of longevity he brews each decade, came to Dún Mara
+   as an imperial clerk in 912, heard Kestrel's voice in 975 and advised the old baron's ban;
+   **Mordrecht** has gone to Kestrel's Wagon Garth under another name to listen to the voice, and has
+   begun to answer. Rumor 2 is the Iron Crow's lie about Saoirse; 17 is Ghazrak's hobgoblins (King
+   Dorvin arming quietly); 18's spearhead is Dún Laoch's, at Cloghane. Spot 24 (Omen Lane) rendered and
+   placed 2026-12-10: 2 pp. Next: ch. 13 *Secrets at a Glance* (Sarantos).
 
 **Player's Guide outline (~32 pp.)**: what a native knows, no secrets.
 1. Welcome to the March (1)
