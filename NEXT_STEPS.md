@@ -1643,6 +1643,14 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    begun to answer. Rumor 2 is the Iron Crow's lie about Saoirse; 17 is Ghazrak's hobgoblins (King
    Dorvin arming quietly); 18's spearhead is Dún Laoch's, at Cloghane. Spot 24 (Omen Lane) rendered and
    placed 2026-12-10: 2 pp. Next: ch. 13 *Secrets at a Glance* (Sarantos).
+   **Ch. 13 Secrets at a Glance drafted 2026-12-10** (`dmkit/ch13.md`, 2 pp., budget 2): Sarantos's note
+   to his successor, then the book's table of every truth in chapters 2–12 (36 lines under the past,
+   the faiths, the powers, the land and the dead): the secret and its chapter, who knows it and whether
+   Sarantos does (yes, suspects, wrong, no), and what happens if it comes out, with the clock step. A
+   new `secrets` table class in the builder (`build_prototype.py`, `style.css`): the secret gets half
+   the width, 8 pt type, and the table may break across pages. Spot 25 (the box with three locks)
+   rendered and placed 2026-12-10 (top cropped and faded by hand to drop a beard; see the prompt file). Next: ch. 14 *Appendices* (the keyed referee map, encounter tables, the
+   condensed timeline, index).
 
 **Player's Guide outline (~32 pp.)**: what a native knows, no secrets.
 1. Welcome to the March (1)

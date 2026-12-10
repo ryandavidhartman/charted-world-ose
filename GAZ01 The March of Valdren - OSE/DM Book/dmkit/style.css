@@ -241,3 +241,10 @@ p.want { font-size: 8.9pt; line-height: 1.25; border-left: 2pt solid var(--red);
 /* a map plate across the page */
 figure.plate { margin: 4pt 0 8pt; break-inside: avoid; }
 figure.plate img { width: 100%; display: block; }
+
+/* Secrets at a Glance: one long table across the page, the secret given most of the width */
+.secrets table { font-size: 8pt; width: 100%; }
+.secrets td, .secrets th { line-height: 1.18; padding-top: 1.6pt; padding-bottom: 1.6pt; }
+.secrets td:first-child { width: 50%; }
+.secrets td:nth-child(2) { width: 25%; }
+.fullblock .secrets { break-inside: auto; }
