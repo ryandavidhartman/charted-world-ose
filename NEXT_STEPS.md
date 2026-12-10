@@ -1610,6 +1610,19 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    the surety children's tower, Ciarán's windowless room; the baron and Ciarán both want the order
    gone). Stat blocks: Lochlann, the last lord of Varkoszy, Ciarán. Opener 18 (dusk at Dubhros) and
    spot 19 (the boy in the byre) rendered and placed 2026-12-10: 5 pp., one under budget. Next: ch. 10 *The Dead Man Who Comes Home*.
+   **Ch. 10 The Dead Man Who Comes Home drafted 2026-12-10** (`dmkit/ch10.md`, 4 pp. before art, budget
+   6): a starter adventure for 1st level, needing nothing else in the book. Sorcha's case (Bloommoon
+   1000; she is called to Varkoszy and leaves the party in charge for six days), then the book: Tomás Ó
+   Duibhne, a thatcher, saw a Gilded Chain cell carry captives into a sea cave under Gannet Head and was
+   thrown from the cliff; he comes home each night and sets a place for each person taken since. Cell:
+   Breck the fisherman; the reeve Garbhán Ó Néill takes the Chain's silver (why no Dromore case reached
+   Ruadhán in two years). Night-by-night table of what the dead man does; clue table; Gannet Head; the
+   keyed sea cave; the *Fair Livia* (Pelleran's "sold" ship) comes at the new moon for Gallowkeep.
+   Decided 2026-12-10: **Niamh ní Lorcáin is Lord Lorcan's daughter**, taken on night 2 on her way
+   to Dún Scáith. Endings: Tomás goes when the captives come home; Lorcan sends the reeve to Ruadhán;
+   Sorcha asks the party to Dubhros. Leads to all three troubles (the ship, Gallowkeep's harbor fee,
+   the dead). A keyed plan of the sea cave, our own (no source), drawn with the new `tools/redraw/draw_cave.py` from `gaz01_seacave.json` (raw `DM Book/images/seacave_dm_plan.png`), set across the page: 5 pp. before art. Opener 20 (supper) and spot 21 (the pen) rendered and placed 2026-12-10: 5 pp., one under budget. Next: ch. 11 *More
+   Adventures* (Ruadhán).
 
 **Player's Guide outline (~32 pp.)**: what a native knows, no secrets.
 1. Welcome to the March (1)

@@ -616,6 +616,11 @@ Greco-Latin; envoys take their homeland's pattern.
 | (new, ch. 9) the moor werewolf, a trapper | Lochlann (approved 2026-12-10) |
 | (new, ch. 9) the seventh knight dead at Dubhros (998) | Sir Aelius Dorotheos (approved 2026-12-10) |
 | (new, ch. 9) Sorcha's companions at Varkoszy Keep (993) | Sir Theodotus; Dame Irene (approved 2026-12-10) |
+| (new, ch. 10) the dead thatcher and his widow | Tomás Ó Duibhne; Sadhbh (approved 2026-12-10) |
+| (new, ch. 10) Dromore's reeve, in the Chain's pay | Garbhán Ó Néill (approved 2026-12-10) |
+| (new, ch. 10) Dromore's druid | Old Fionnuala (approved 2026-12-10) |
+| (new, ch. 10) the Chain's cellmaster, a fisherman | Breck (approved 2026-12-10) |
+| (new, ch. 10) the headland west of Dromore | Gannet Head (approved 2026-12-10) |
 | Magdel (the patriarch's assistant) | Melina |
 | Flameflicker (Alya), the Thief-King | Sparrow (Aislinn) |
 | Dmitrios, Prince of Beggars | Donnchadh, Prince of Beggars |
