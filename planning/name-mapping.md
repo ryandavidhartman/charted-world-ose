@@ -606,6 +606,11 @@ Greco-Latin; envoys take their homeland's pattern.
 | (new) the Temple of the Twelve's high priest in Glasshaven | Hierarch Demetrios Lykaon (approved 2026-12-07) |
 | (new) the Cult of the Hound's loudest preacher, a hill smith | Tadhg Ó Faoláin (approved 2026-12-07) |
 | (new) the Grey Lantern's Knight-Commander, Orsinius's ally | Knight-Commander Nikephoros Galanis (approved 2026-12-07) |
+| (new, ch. 8) the three villages that claim the ford | Ravenstone, Cloghane, Áthboy (approved 2026-12-10) |
+| (new, ch. 8) the Gloamwood's hobgoblin chief | Ghazrak (approved 2026-12-10) |
+| (new, ch. 8) Greywatch's commander (GAZ1's Castellan Keep) | Commander Gaius Corvinus (approved 2026-12-10) |
+| (new, ch. 8) the Iron Crow officer Scáthach lets across | Ensign Konstans Vell (approved 2026-12-10) |
+| (new, ch. 8) the Dromore girl who means to cross first | Niamh ní Lorcáin (approved 2026-12-10) |
 | Magdel (the patriarch's assistant) | Melina |
 | Flameflicker (Alya), the Thief-King | Sparrow (Aislinn) |
 | Dmitrios, Prince of Beggars | Donnchadh, Prince of Beggars |

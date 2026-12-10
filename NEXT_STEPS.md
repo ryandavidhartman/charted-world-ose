@@ -1582,6 +1582,19 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    Mara Oak's watch is a stone-covered well under the oak. The builder now sets a map plate across the
    page. Opener 14 (Brannock's palisade) and spot 15 (the Undercroft) rendered and placed 2026-12-07: 5 pp.
    Next: ch. 8 *The wild places* (Gormlaith).
+   **Ch. 8 The Wild Places drafted 2026-12-10** (`dmkit/ch8.md`, 4 pp. before art, budget 5): a sheet,
+   a full-width table of the wild places (who holds each, what is wrong in 1000 AC, the way in), then
+   Gormlaith on the Gloamwood (Ghazrak's hobgoblins hold the charcoal burners and are making steel; the
+   Iron Crow has a man in his camp), Lough Aisling and the Ithiel, the Corrachs and the Sealed Glen
+   (a Glen scout spoke to her in the oldest Tuathian at the Cragmoor fair; the next envoy will ask for
+   her), the Greyspine "troll" (Commander Gaius Corvinus of Greywatch, working a secret gold seam),
+   Dún Laoch under Castle Kestrel (Rowan's diggers break in by Brightmoon; its lowest hall holds the
+   first, lapsed watch over what sleeps beneath the rivers), the real ford and Dún Scáith's shore-fort.
+   Decided 2026-12-10: **the real ford is at Kestrel**, under the Ashbrook Bridge, and the Hound's stone
+   (with the belt's groove) lies in the castle's river wall; the three claimant villages, Ravenstone,
+   Cloghane and Áthboy, are all wrong; Gormlaith has kept it secret eleven years. GAZ1's Krakatos is
+   Scáthach's shore-fort, where the bridge begins. Opener 16 (Ford Day at Ravenstone) and spot 17 (the
+   stone in the wall) rendered and placed 2026-12-10: 4 pp., one under budget. Next: ch. 9 *The Dark of the Land* (Sorcha).
 
 **Player's Guide outline (~32 pp.)**: what a native knows, no secrets.
 1. Welcome to the March (1)
@@ -1647,8 +1660,8 @@ Decided 2026-12-06 (in `planning/setting-decisions.md`): the Emperor's
 leash on the Iron Crow (friends in the Senate; the Duke can't move, the
 party can, and is rewarded untraceably); Lord Ciarán, a vampire, dines at
 Gallowkeep, and the baron is mortal; one grove still keeps the old rite in
-secret. Still open: which of the three villages has the real ford, and
-which grove keeps the rite.
+secret. Since settled: the rite is the Mara Oak's (ch. 2), and the real
+ford is at Kestrel, not any of the three villages (ch. 8).
 
 **Background (before 2026-11-29).**
 
