@@ -621,6 +621,9 @@ Greco-Latin; envoys take their homeland's pattern.
 | (new, ch. 10) Dromore's druid | Old Fionnuala (approved 2026-12-10) |
 | (new, ch. 10) the Chain's cellmaster, a fisherman | Breck (approved 2026-12-10) |
 | (new, ch. 10) the headland west of Dromore | Gannet Head (approved 2026-12-10) |
+| (new, ch. 11) the refugees' guide who sells them | Muiris (approved 2026-12-10) |
+| (new, ch. 11) the Chain's clearing in Twinwater Woods | the Ash Hollow (approved 2026-12-10) |
+| (new, ch. 11) the Talon deserter | Varro (approved 2026-12-10) |
 | Magdel (the patriarch's assistant) | Melina |
 | Flameflicker (Alya), the Thief-King | Sparrow (Aislinn) |
 | Dmitrios, Prince of Beggars | Donnchadh, Prince of Beggars |

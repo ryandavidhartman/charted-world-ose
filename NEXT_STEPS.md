@@ -1623,6 +1623,17 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    Sorcha asks the party to Dubhros. Leads to all three troubles (the ship, Gallowkeep's harbor fee,
    the dead). A keyed plan of the sea cave, our own (no source), drawn with the new `tools/redraw/draw_cave.py` from `gaz01_seacave.json` (raw `DM Book/images/seacave_dm_plan.png`), set across the page: 5 pp. before art. Opener 20 (supper) and spot 21 (the pen) rendered and placed 2026-12-10: 5 pp., one under budget. Next: ch. 11 *More
    Adventures* (Ruadhán).
+   **Ch. 11 More Adventures drafted 2026-12-10** (`dmkit/ch11.md`, 5 pp. before art, budget 6):
+   Ruadhán's rules for special service (41 sent, 34 back, two now knights); the truth behind the
+   Player's Guide's ten small jobs (the Glen's envoy above Edgeford, a Master of the Hunt's grey stallion,
+   Shroud masks bound for Kestrel, Lochlann at the Weirs, a ring-chief walking, the clerk's Cult kin,
+   a Varkoszy victim risen at Brannock); hooks by level (1–3, 4–6, 7–10, 11–14), each pointing to its
+   chapter or clock; two special-service scenarios: *The Crossing* (2–4: Muiris the guide sells refugees
+   to a Chain cell at the Ash Hollow; Varro the Talon deserter) and *Under Castle Kestrel* (4–6: Dún
+   Laoch's upper halls, six keyed areas; its watchers are wights who stand aside for Gormlaith's verse,
+   all but their captain at the stair down to the well; wizards sleepwalk toward it). Ch. 8 changed to
+   match: the diggers break into Dún Laoch's upper halls, not the lowest. Opener 22 (the sentence) and
+   spot 23 (the watchers) rendered and placed 2026-12-10: 5 pp., one under budget. Next: ch. 12 *Rumors* (the book).
 
 **Player's Guide outline (~32 pp.)**: what a native knows, no secrets.
 1. Welcome to the March (1)
