@@ -611,6 +611,11 @@ Greco-Latin; envoys take their homeland's pattern.
 | (new, ch. 8) Greywatch's commander (GAZ1's Castellan Keep) | Commander Gaius Corvinus (approved 2026-12-10) |
 | (new, ch. 8) the Iron Crow officer Scáthach lets across | Ensign Konstans Vell (approved 2026-12-10) |
 | (new, ch. 8) the Dromore girl who means to cross first | Niamh ní Lorcáin (approved 2026-12-10) |
+| (new, ch. 9) Sorcha's brother | Donal (approved 2026-12-10) |
+| (new, ch. 9) the wolf-boy of the Weirs and his mother | Fintan; Úna (approved 2026-12-10) |
+| (new, ch. 9) the moor werewolf, a trapper | Lochlann (approved 2026-12-10) |
+| (new, ch. 9) the seventh knight dead at Dubhros (998) | Sir Aelius Dorotheos (approved 2026-12-10) |
+| (new, ch. 9) Sorcha's companions at Varkoszy Keep (993) | Sir Theodotus; Dame Irene (approved 2026-12-10) |
 | Magdel (the patriarch's assistant) | Melina |
 | Flameflicker (Alya), the Thief-King | Sparrow (Aislinn) |
 | Dmitrios, Prince of Beggars | Donnchadh, Prince of Beggars |

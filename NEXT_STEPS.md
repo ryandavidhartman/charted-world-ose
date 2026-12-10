@@ -1595,6 +1595,21 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    Cloghane and Áthboy, are all wrong; Gormlaith has kept it secret eleven years. GAZ1's Krakatos is
    Scáthach's shore-fort, where the bridge begins. Opener 16 (Ford Day at Ravenstone) and spot 17 (the
    stone in the wall) rendered and placed 2026-12-10: 4 pp., one under budget. Next: ch. 9 *The Dark of the Land* (Sorcha).
+   **Ch. 9 The Dark of the Land drafted 2026-12-10** (`dmkit/ch9.md`, 4 pp. before art, budget 6): a
+   sheet, a full-width threat table (what, where, what it really is, what works), then Sorcha's field
+   reports: her brother Donal and her four rules; ghouls; the hill-fort chiefs (wights keeping their
+   burial oath; a clansman who sings the chief's name lays him); the Alderwash river-woman's feud with
+   the order (knights crossing it are thrown; a Tuath offering at the mill-ford ends it); the moors
+   (the boy Fintan chained in his mother Úna's byre since Haymoon 999, bitten on purpose by the trapper
+   Lochlann; the chain gives at the full moon nearest Samhain 1000; Alessa Varne can cure him quietly;
+   Sorcha has not reported it); Varkoszy Keep (GAZ1's key; the lord refused to die, the Collector tied
+   him to the ruin; Sorcha lost Sir Theodotus there in 993); Dubhros (Ciarán has ruled three hundred
+   years and feeds on the condemned of his own court, and the village keeps him by choice; Sir Aelius
+   Dorotheos, the seventh dead knight, 998; his three coffins, the third under the miller's floor; if
+   the order rides in force it fights the villagers); Gallowkeep (Sorcha's visit in 997: the gallows,
+   the surety children's tower, Ciarán's windowless room; the baron and Ciarán both want the order
+   gone). Stat blocks: Lochlann, the last lord of Varkoszy, Ciarán. Opener 18 (dusk at Dubhros) and
+   spot 19 (the boy in the byre) rendered and placed 2026-12-10: 5 pp., one under budget. Next: ch. 10 *The Dead Man Who Comes Home*.
 
 **Player's Guide outline (~32 pp.)**: what a native knows, no secrets.
 1. Welcome to the March (1)
