@@ -72,6 +72,10 @@ Inside the Glen the jackal-folk are not alone. The children of the Tuath they to
 
 The rest of the high country is less strange. The **Cragmoor Hills** are sheep and sky. The **Fennick Hills** are the gnomes', and the gnomes say so with crossbows. The **Greyspine** carries gold in its southern peaks and a troll in its passes, if you believe the trappers. I do not. The hill songs are full of trolls; there is one in every verse about a bridge. There is no troll in any song about the Greyspine, and the shepherds of the eastern valleys, who would have made one up by now, sing nothing about those passes at all. That is not how a people sings about a monster. It is how they sing about soldiers.
 
+### Greywatch
+
+The Duke's northern keep watches the Greyspine passes, and its commander sends down the most careful supply returns in the army.
+
 <div class="truth" markdown="1">
 **The troll is Greywatch.** **Commander Quintus Arrius** found a gold seam above the keep in 994, in the north, while every prospector in the March pans the southern peaks where the old tales put it. He has worked it since with a dozen men he trusts, shipping the gold out by the keep's own riverboat with the supply returns. A prospector who comes too close meets a patrol, and is found days later, torn up so a troll can be blamed. Eleven have died. The latest, the man with the fist-sized nugget, got as far as an inn on the North Road, and the patrol that followed him killed him there. His sister in Pennath has the nugget, and the map he drew. Arrius answers to the Duke; the gold is the Duke's by law, and Sarantos would very much like the proof.
 </div>

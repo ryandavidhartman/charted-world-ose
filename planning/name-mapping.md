@@ -625,6 +625,9 @@ Greco-Latin; envoys take their homeland's pattern.
 | (new, ch. 11) the Chain's clearing in Twinwater Woods | the Ash Hollow (approved 2026-12-10) |
 | (new, ch. 11) the Talon deserter | Jost (approved 2026-12-10; renamed from Varro in review round 2, a clash with Emperor Galerius Varro) |
 | (new, round 2) Mordrecht's alias in the Wagon Garth | Master Fulvius, "a scholar from Aurelion" |
+| (new, round 2) the Mysteries priest in the starter | Brother Tiernan Ó Dubhda (approved 2026-12-10) |
+| (new, round 2) the Chain's go-between, a Long Quay ship-broker | Silas Marrick (approved 2026-12-10) |
+| (new, round 2) the embassy's secretary, the Senate party's man | Aulus Sentius |
 | Magdel (the patriarch's assistant) | Melina |
 | Flameflicker (Alya), the Thief-King | Sparrow (Aislinn) |
 | Dmitrios, Prince of Beggars | Donnchadh, Prince of Beggars |

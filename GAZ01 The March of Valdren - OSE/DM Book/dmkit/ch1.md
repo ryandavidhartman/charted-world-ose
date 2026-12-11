@@ -24,7 +24,7 @@ Three things are about to go wrong in the March, and any of them will start a ca
 ### If you have one evening
 
 1. Read *Secrets at a Glance*: two pages that list every truth in the book.
-2. Read *The Dead Man Who Comes Home*, the starter adventure. It begins in Dromore with characters of 1st level, needs nothing else in the book to run, and ends by pointing at all three of the troubles above.
+2. Read *The Dead Man Who Comes Home*, the starter adventure. It is set in Bloommoon: if you start there, tick the steps *The Year Without You* gives before it. It begins in Dromore with characters of 1st level, needs nothing else in the book to run, and ends by pointing at all three of the troubles above.
 3. Have the players read *Ten things to know first* and make their characters with *Making a Valdrenese character*, in their own book.
 
 Read the faction sheets as the players take an interest in a faction, and the rest whenever you like.

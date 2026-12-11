@@ -174,8 +174,8 @@ The Duke sends someone to dine with Mairéad every few years, to see if she is p
 **The clock.**
 
 1. **The plan.** The Court studies the Temple's strongroom.
-2. **The job.** The Court robs it, and takes, besides the plate, a bundle of the Hierarch's letters. The King does not yet know what they are.
-3. **The hunt.** Sarantos wants the letters; so does the Senate's man in Glasshaven; so, when it hears, does the Iron Crow. Thieves start turning up dead.
+2. **The job.** The Court robs it, and takes, besides the plate, a sealed bundle left there for safekeeping by **Aulus Sentius**, secretary at the Aurelian embassy: the Senate party's letters to him, naming the money sent to Gallowkeep. The King does not yet know what they are.
+3. **The hunt.** Sarantos wants the letters; so does Sentius, the Senate party's man in Glasshaven; so, when it hears, does the Iron Crow. Thieves start turning up dead.
 4. **The sale.** The Shroud finds the King first, and sells the King and the letters to the highest bidder.
 </div>
 
@@ -196,7 +196,7 @@ I do not know who the King Below is. I am told this is a joke at my expense in t
 | **Resources** | Gallowkeep and its harbor on the Gulf of Hallek; some sixty **Crow's Talons**; three hundred orcs and bugbears in his livery; **Mordrecht the Black**; goblin and orc bands out of the Shattered Reach on his pay; friends in the Senate of Aurelion, who send money and advice; a guest at his table, **Lord Ciarán** of Dubhros. |
 | **Internal split** | Mordrecht serves the baron because it suits him, and means to have the barony one day. The Talons despise the hired orcs, and the orcs know it. |
 | **Doing now** | Paying raiders to harry the Hollows' border; sending scouts to count the graves at **Muddlesford**; Ciarán his guest at every dark of the moon. |
-| **Escalation trigger** | Any blow against him that he can blame on the Duke. He writes to Aurelion the same night. |
+| **Escalation trigger** | Any blow against him that he can blame on the Duke. He writes to Aurelion the same night. A party on special service counts as the Duke's, unless no Talon lives to report it. |
 | **Two ways in** | Show the halflings who pays their raiders, and let the Hollows settle it, as they did in 989. Or break him from inside: Mordrecht wants the barony, and a coup is nobody's fault. |
 | **Stops it** | The village burning proved the Talons' work before the envoy lands. |
 
@@ -267,7 +267,7 @@ Someone will end this one day, and it will not be the Duke. It will be whoever d
 4. **The envoy.** The Emperor sends one, as the Iron Crow's step 3. Two pretexts in one ship.
 </div>
 
-The Hierarch is a decent, dull man who writes too much, and his letters go to the capital in the Temple's own bag, as they must. I have the copies made at the harbor. Lately I have noticed that someone in Aurelion is reading them more carefully than the Temple does, and that the questions put to the Duke's envoy in the capital follow them by about a season.
+The Hierarch is a decent, dull man who writes too much, and his letters go to the capital in the Temple's own bag, as they must. I have the copies made at the harbor. Lately I have noticed that someone in Aurelion is reading them more carefully than the Temple does, and that the questions put to the Duke's envoy in the capital follow them within a month or two.
 
 ### The Old Faith
 
@@ -372,9 +372,9 @@ The order is the best thing the Mysteries have done, and Galanis is the worst th
 | **Resources** | Cells of a few rogues in many villages, who do not know each other; ships with no flag; Gallowkeep's harbor, for a fee to the baron. |
 | **Internal split** | None that matters. The cells are loyal to money, and the money comes from a master none of them has seen. |
 | **Doing now** | Taking travelers on the coast road at night; meeting the flagless ship off Dromore; taking refugees as they cross the border to Brannock. |
-| **Escalation trigger** | A cell betrayed. The other cells vanish for a season, and come back somewhere else. |
+| **Escalation trigger** | The one that runs backward: a cell betrayed sets the clock back a step, and the cells near it vanish for a season and come back somewhere else. Cells far off take a month to hear. |
 | **Two ways in** | Follow the flagless ship. Or let one of the party be taken. |
-| **Stops it** | The master's go-between in Glasshaven taken alive, and made to talk. |
+| **Stops it** | **Silas Marrick**, the ship-broker on the Long Quay who is the master's go-between, taken alive and made to talk. |
 
 </div>
 

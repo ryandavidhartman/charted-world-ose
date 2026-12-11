@@ -36,7 +36,7 @@ The Player's Guide gives your players places 1 to 9 and the quarters. Places 10 
 
 **3. The Mara Oak.** The oldest grove in the March, inside its own wall in the middle of the Dún. Eithne's druids keep it. Under the oak's roots is a dry well, covered with a stone that four men cannot lift; a druid sits beside it at every dark of the moon, and no druid has told me why. The old rite is not kept here but in a glade outside the city (*The True History*).
 
-**4. The Temple of the Twelve.** Marble, quiet, and nearly empty except on feast days. Hierarch Lykaon's letters go home from here every month, in the Temple's own bag; copies are in the strongroom under the sacristy, which the Low Court means to rob in Thawmoon (*Powers and Factions*).
+**4. The Temple of the Twelve.** Marble, quiet, and nearly empty except on feast days. Hierarch Lykaon's letters go home from here every month, in the Temple's own bag; copies are in the strongroom under the sacristy, beside a sealed bundle the embassy's secretary left there for safekeeping. The Low Court means to rob it in Thawmoon (*Powers and Factions*).
 
 **5. The Broad Market.** Donnchadh holds court on its steps from dawn to noon. Anyone who wants to find someone in Glasshaven can ask him; the price is a coin and a piece of news he does not have.
 
@@ -68,13 +68,17 @@ The Player's Guide gives your players places 1 to 9 and the quarters. Places 10 
 
 **19. The Tidefort.** The river fort on its island facing the Water Gate. At dusk its garrison raises a chain across the river mouth, and nothing comes into the harbor until dawn without the Duke's leave, which is why smugglers land in the coves to the west.
 
-**20. The Aurelian embassy.** On Envoys' Row: Ambassador Ostorius's house, the biggest on the street. The Emperor's couriers lodge here, and the envoy of *The Year Without You* will lodge here too.
+**20. The Aurelian embassy.** On Envoys' Row: Ambassador Ostorius's house, the biggest on the street. The Emperor's couriers lodge here, and the envoy of *The Year Without You* will lodge here too. The ambassador wants a quiet life; his secretary, **Aulus Sentius**, is the Senate party's man, and keeps his letters in the Temple's strongroom because the embassy is full of couriers.
 
-**21. The burnt warehouse.** Pelleran's, on the Long Quay: the one that did not pay the Shroud (*Powers and Factions*). The shell still stands. A boy sleeps in it who saw the masks that night and has told nobody.
+**21. The burnt warehouse.** Pelleran's, on the Long Quay: the one that did not pay the Shroud (*Powers and Factions*). The shell still stands. A boy sleeps in it who saw the masks that night and has told nobody. Across the quay, under a gilt anchor, **Silas Marrick** brokers ships and cargoes and asks no questions; he sold the *Fair Livia* on, and he is the Chain's go-between (*Powers and Factions*).
 
 ### Kestrel
 
 <p class="want"><strong>Now:</strong> trade at the fork, a young baron growing into his father's castle, and a law against wizardry nobody can explain. <strong>See:</strong> Baron Rowan Kestrel at Castle Kestrel; the wardens at the gate; the wizards waiting in the Wagon Garth. <strong>Trouble:</strong> the Garth, where a dozen wizards with nowhere better to be make bad company for one another.</p>
+
+<div class="atable" markdown="1">
+**Kestrel at a glance.** *The law:* the wardens at the gate bind every spellbook with cord and the baron's seal; a broken seal is a 100 gp fine, and a spell cast inside the walls a month in the castle cells and the book burned. *The Wagon Garth:* a dozen wizards outside the palisade, sleeping badly; one sleeps well (truth below). *The Weirs:* the river quarter, where Úna keeps her son chained in the byre (*The Dark of the Land*). *Under the castle:* the cellars break into Dún Laoch in Brightmoon (*More Adventures*). *The river wall:* the Hound's stone, by the water gate (*The Wild Places*). *The sealed house:* the old court wizard's, shut since 975 (*More Adventures*, small jobs). *The Shroud:* six Kestrel houses on its list (small job 5).
+</div>
 
 *My cases:* more than anywhere but Glasshaven, and most of them at the Garth: theft, brawling, and once a man turned into a goat for three days, which was not, the court found, a spell cast inside the walls, since the Garth is outside them. The Weirs folk come before me for smuggling, and are acquitted for want of witnesses, because their witnesses are always the other Weirs folk.
 
@@ -89,7 +93,7 @@ The baron is twenty-six and honest. He backs Orsinius for Jorvane's chair, and p
 </div>
 
 <div class="truth" markdown="1">
-**Mordrecht is in the Garth.** One of its wizards this year, **Master Fulvius**, a quiet scholar from Aurelion who pays in advance and never leaves the camp by day, is **Mordrecht the Black**. He came to listen, and has begun to answer (*Rumors*).
+**Mordrecht is in the Garth.** One of its wizards this year, **Master Fulvius**, a quiet scholar from Aurelion who pays in advance and never leaves the camp by day, is **Mordrecht the Black**. He is the only wizard in the Garth who sleeps well. He came to listen, and has begun to answer (*Rumors*).
 </div>
 
 ### Tairsey

@@ -107,8 +107,8 @@ Gloamwood, the | Gloamwood | The great eastern forest: Ghazrak's forge, Lough Ai
 Lough Aisling | | The lake of heart's desire, where a Collegium wizard grows thin. | The Gloamwood
 Sealed Glen, the | Sealed Glen | The Sabuti's hidden valley in the Corrachs. | The Corrachs and the Sealed Glen
 Corrachs, the | Corrachs; Corrach | The mountains on the northern border. | The Corrachs and the Sealed Glen
-Greywatch | | The Duke's keep in the Greyspine; its commander works a secret gold seam. | The Corrachs and the Sealed Glen
-Arrius, Commander Quintus | Arrius | Commander of Greywatch; kills prospectors for his gold. | The Corrachs and the Sealed Glen
+Greywatch | | The Duke's keep in the Greyspine; its commander works a secret gold seam. | Greywatch
+Arrius, Commander Quintus | Arrius | Commander of Greywatch; kills prospectors for his gold. | Greywatch
 Dún Laoch | | The Hound's city, under Castle Kestrel, its dead still guarding the stair. | Dún Laoch
 real ford, the | Ford of the Bolga | At Kestrel, under the Ashbrook Bridge; the Hound's stone is in the castle's river wall. | The real ford
 Ravenstone, Cloghane and Áthboy | Ravenstone; Cloghane; Áthboy | The three villages that each claim the ford. All are wrong. | The real ford
@@ -189,3 +189,8 @@ Ashbrook, the | Ashbrook | The river that meets the Glasswater at Kestrel; the o
 Cragmoor Hills | Cragmoor | Sheep and sky, and the hill fair where the Glen's scout came down. | The Corrachs and the Sealed Glen
 Fennick Hills | Fennick | The gnomes' hills, and the Deepdelve dwarves'. | The Corrachs and the Sealed Glen
 Muddlesford | Muddlesford | The Hollows' border village where the Iron Crow's scouts count the graves of 989. | The Iron Crow
+Tiernan Ó Dubhda, Brother | Tiernan | The Mysteries priest the reeve sends for to lay Tomás on night 4. | Supper
+Marrick, Silas | Marrick | Ship-broker on the Long Quay; the Chain's go-between, who sold the *Fair Livia* on. | Glasshaven, for the referee
+Sentius, Aulus | Sentius | The embassy's secretary, the Senate party's man; his letters are in the Temple's strongroom. | The Low Court
+Fulvius, Master | Fulvius | The quiet scholar in Kestrel's Wagon Garth who is Mordrecht the Black. | Kestrel
+Kestrel at a glance | - | The law, the Garth, the Weirs, the cellars, the stone and the sealed house in one box. | Kestrel

@@ -20,7 +20,7 @@ Hesper Cadwell, *A Ledger of the Charted World*
 |---|---|
 | **How an entry runs** | A line for the table: what they want, what they will do, and the way in. Then Ruadhán's case notes, evidence first. Then the stat block. Gazetteer levels above 14 are capped at 14 (the Charted World *DM's Book*). |
 | **If you learn only five** | The Duchess, Anluan Ó Ruairc, Brión Tighearnach, Lady Mairéad and Patriarch Orsinius: the people whose next move turns a clock. |
-| **Kept elsewhere** | Lord Ciarán and the March's dead: *The Dark of the Land*. The Iron Crow's officers are with their baron, in *Powers and Factions*. Sparrow and the Low Court: *Powers and Factions*. |
+| **Kept elsewhere** | Lord Ciarán and the March's dead: *The Dark of the Land*. The Iron Crow's officers are with their baron, in *Powers and Factions*. The Low Court: *Powers and Factions*; Sparrow's stats are in the table at this chapter's end. |
 
 </div>
 
@@ -375,6 +375,14 @@ AC 0 [19], HP 30, Att dagger +2, +3 against spell-casters (1d4+2), THAC0 14 [+5]
 | **Donnchadh, Prince of Beggars** | To hear everything. Sells to Tighearnach, and to anyone else who pays | T6; AC 7 [12]; HP 22; THAC0 17; ML 7 |
 | **King Dorvin Knobbelthorn** of Brasshollow | Humans to stay out of his hills | Gnome 8; AC 4 [15]; HP 30; THAC0 17 [+2]; ML 10 |
 | **Cornelius Ostorius**, the Emperor's ambassador | A tidy report on the Duke, and a quiet posting after it | F7; AC 0 [19]; HP 33; THAC0 14; ML 9 |
+| **Aulus Sentius**, the embassy's secretary | The March back in the empire, and a governor's chair for himself. The Senate party's man | F2; AC 9 [10]; HP 9; THAC0 19 [+0]; ML 6 |
+| **Sparrow** (Aislinn), a palm-reader on Omen Lane | Her own stall, her own rule, and nobody dead. Secretly the King Below (*Powers and Factions*) | T8; AC 6 [13]; HP 27; THAC0 17 [+2]; ML 9 |
+| **Silas Marrick**, ship-broker on the Long Quay | Commission, on anything. The Chain's go-between, and more afraid of its master than of any judge | T4; AC 7 [12]; HP 14; THAC0 19 [+0]; ML 5 |
+| **Garbhán Ó Néill**, Dromore's reeve | Order in Dromore, and the Chain's money. Does not fight (*The Dead Man Who Comes Home*) | F2; AC 9 [10]; HP 10; THAC0 19 [+0]; ML 5 |
+| **Niamh ní Lorcáin** of Dromore | To cross Scáthach's bridge. Will help in any fight | F2; AC 7 [12]; HP 13; THAC0 19 [+0]; ML 11 |
+| **Commander Quintus Arrius**, Greywatch | His gold, and nobody asking (*The Wild Places*) | F7; AC 3 [16]; HP 40; THAC0 14 [+5]; ML 9 |
+| **Ghazrak**, chief of the Gloamwood hobgoblins | A forge, iron, and time. Patient (*The Wild Places*) | Hobgoblin king, HD 5; AC 6 [13]; HP 22; THAC0 15 [+4]; weapon +2 damage; ML 10 |
+| **A Sabuti watcher** of the passes | To be answered politely, and to see who comes. Jackal-headed, in black bronze | HD 3; AC 4 [15]; HP 14; bronze spear 1d6; THAC0 17 [+2]; ML 10; XP 35 |
 
 </div>
 
