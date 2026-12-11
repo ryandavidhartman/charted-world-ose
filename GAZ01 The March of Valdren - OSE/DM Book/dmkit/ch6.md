@@ -38,7 +38,7 @@ I have written the evidence first and my opinion after, as I was taught. Where I
 
 *Before me:* never. He has overturned me once, in 998, when I fined a Talon deserter for theft and the Duke pardoned him for the news he brought. He wrote to explain himself, in his own hand. No other lord in the March has ever explained himself to me.
 
-He is fifty-two, broad, going gray, and still rides his own roads. He is honest, patient, and fonder of the Tuath than they believe, and his patience is the March's greatest strength and its greatest danger: he has let his cousin rule Gallowkeep for thirty years rather than give the Emperor an excuse. He sleeps with a sword by the bed. He has since 970.
+He is fifty-two, broad, going gray, and still rides his own roads. He is honest, patient, and fonder of the Tuath than they believe, and his patience has kept the peace for thirty years: he has let his cousin rule Gallowkeep for thirty years rather than give the Emperor an excuse. He sleeps with a sword by the bed. He has since 970.
 
 <div class="statblock" markdown="1">
 **Duke Aurek Valdren** · Fighter 14 · Lawful
@@ -154,7 +154,7 @@ AC 4 [15], HP 35, Att sword (1d8+1), THAC0 14 [+5], MV 120' (40'), SV D10 W11 P9
 
 <p class="want"><strong>Brión</strong> wants the clan, and Ruairc blamed for everything. <strong>Will</strong> keep poisoning his nephew, slowly. <strong>Way in</strong>: the alchemist in the Exchange (*Powers and Factions*), or Ailill's physicians, who are puzzled.</p>
 
-*Before me:* Brión, twice, for debts owed to the clan, which he collected in court with perfect courtesy and a ledger in his own hand. He keeps the clan's money and knows every figure in it. A clerk of his told me once, unasked, that he had never seen Brión eat at another man's table. I wrote it down. I did not know why.
+*Before me:* Brión, twice, for debts owed to the clan, which he collected in court, unsmiling, with a ledger in his own hand. He keeps the clan's money and knows every figure in it. A clerk of his told me once, unasked, that he had never seen Brión eat at another man's table. I wrote it down. I did not know why.
 
 **Ailill**, twenty-four, is the clan's young head: honest, open, an indifferent swordsman and a good friend. He is ill, and grows worse. His father Cathal died the same way two years ago. Ailill thinks it runs in the family. It does.
 
@@ -225,7 +225,7 @@ AC 9 [10], HP 37, Att mace +3 (1d6+4), THAC0 12 [+7], MV 120' (40'), SV D3 W5 P7
 
 <p class="want"><strong>Wants</strong> the Old Faith outlawed, and Jorvane's chair. <strong>Will</strong> use the Grey Lantern, the Temple's letters, and any proof of the old rite. <strong>Way in</strong>: he pays for evidence about the groves, and asks no questions about how it was got.</p>
 
-*Before me:* as a prosecutor, seven times, against Tuath charged with sacrilege or witchcraft. I acquitted five. He has written to the Duke about me after each. He is not cruel. He has seen what the dead do in this March, and he believes, honestly, that the groves let them walk. That is what makes him dangerous: he is sincere, and he keeps a list.
+*Before me:* as a prosecutor, seven times, against Tuath charged with sacrilege or witchcraft. I acquitted five. He has written to the Duke about me after each. He is not cruel. He has seen what the dead do in this March, and he believes, honestly, that the groves let them walk. That is what makes him dangerous: he is sincere, and he has the groves' names in a locked box.
 
 <div class="statblock" markdown="1">
 **Patriarch Galen Orsinius** · Cleric 14 · Lawful
@@ -243,7 +243,7 @@ AC 2 [17], HP 48, Att mace +1 (1d6+2), THAC0 12 [+7], MV 120' (40'), SV D3 W5 P7
 
 *Before me:* never. In Tairsey the baron judges his own cases, from a chair in the market, and I have never yet heard of one overturned. He is in his sixties, a patriarch of the Mysteries and one of the Duke's oldest friends, and he would rather plant a garden than win an argument, which is why he may lose the one that matters.
 
-His niece Alessa is the March's best healer, and the villages send for her before they send to Glasshaven. She rides alone. She has laid more ghosts than some Grey Lantern knights, and she does it without a sermon, which is why the villages let her in.
+His niece Alessa is the March's best healer, and the villages send for her before they send to Glasshaven. She rides alone. She has laid more ghosts than some Grey Lantern knights, and she does it without a sermon, so the villages let her in.
 
 <div class="statblock" markdown="1">
 **Baron Edric Varne** · Cleric 14 · Lawful
@@ -328,7 +328,7 @@ AC 7 [12], HP 15, Att war hammer (1d6+1), THAC0 19 [+0], MV 120' (40'), SV D11 W
 
 <p class="want"><strong>Wants</strong> the March, with the Emperor's blessing. <strong>Will</strong> provoke the Duke until he strikes. <strong>Way in</strong>: he hires anyone; leaving his service is harder. Full truth: *Powers and Factions*.</p>
 
-*Before me:* only on paper. I have forty-one warrants for his men and none for him, because a baron may be tried only by the Duke. Refugees from his barony come before me every month, for theft, mostly, and I acquit as many as I can. I have seen the rope marks on their wrists.
+*Before me:* only on paper. I have thirty-eight warrants for his men and none for him, because a baron may be tried only by the Duke. Refugees from his barony come before me every month, for theft, mostly, and I acquit as many as I can. I have seen the rope marks on their wrists.
 
 <div class="statblock" markdown="1">
 **Baron Konrad von Raske** · Fighter 12 · Chaotic

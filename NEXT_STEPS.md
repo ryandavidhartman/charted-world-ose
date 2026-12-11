@@ -1689,6 +1689,18 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    war; who-knows cells in *Secrets at a Glance*; Telamon to Glasshaven in 912; Ghursag's gift made
    the wolf's curse; the Grey Lantern's knight a paladin; contents list the sections of six
    chapters; the index gained ~30 entries and better glosses. 65 pp.
+   **Review round 2 (2026-12-10)**: referee (fun 8.5, use 7.5), editor (prose 8.5, mechanics 7),
+   canon (8). Decided with the user: the sheets, clocks and calendar are the book's own voice (true),
+   with Sarantos's assessment after each; the gold: prospectors pan the south, Arrius's seam is in the
+   north; Corvinus and Varro renamed (Commander Quintus Arrius, Jost). Four batches done: corrections
+   (THAC0s, saves, XP on every monster, armored movement, vampire rules, canon one-liners, Kestrel
+   truth box split, index); table content (Brother Tiernan the priest, Silas Marrick the Chain's
+   go-between, the Senate party's letters to Aulus Sentius, Jorvane dies in Haymoon, the Chain's
+   backward trigger, calendar events, nine stat lines, a Kestrel at-a-glance box, a Greywatch
+   heading, the Dún Laoch pool's payoff); dull spots (Pennath: Ita Breslin and Greywatch's men;
+   Larrandel/Brasshollow: the Chain on the Brackwood paths, Dorvin arming); a tic pass. 70 pp.
+   Not done: the tracker's months and stops-it column; a Gallowkeep key; the Sabuti envoy's season
+   (Thawmoon vs GAZ00's passes opening in Seedmoon); "nobody"/"no one" still ~70.
 
 **Player's Guide outline (~32 pp.)**: what a native knows, no secrets.
 1. Welcome to the March (1)

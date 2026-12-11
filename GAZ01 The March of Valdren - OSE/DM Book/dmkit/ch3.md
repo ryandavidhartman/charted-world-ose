@@ -70,7 +70,7 @@ That is the Mysteries. Thirty years, and they have not changed.
 
 The Cult of the Hound is young people who have heard the Song too often and understood it too little. They say the Hound has come again, and that he is an Aurelian duke with a tax office. They plant spears at his milestones. When I was young we would have laughed them out of the valley.
 
-But their priests close wounds, and I have seen it. So someone answers them. I say it is the Hound himself, who was always too generous with the young and the angry, and who would answer a dog that barked his name. The druids who are less fond of him than I am say it proves nothing. The Mysteries say it proves someone is listening, which is the only wise thing I have heard from the House of Keys.
+But their priests close wounds, and I have seen it. So someone answers them. I say it is the Hound himself, who was always too generous with the young and the angry, and who would answer a dog that barked his name. The druids who are less fond of him than I am say it proves nothing. The Mysteries say it proves someone is listening: the only wise thing I have heard from the House of Keys.
 
 <div class="truth" markdown="1">
 **The Dagda answers the Cult, not the Hound.** Its spells come from his warlike side, which favors those who would win back the Golden Age by the sword. The Hound answers only the Old Faith's own prayers. Duke Aurek is no Hound, and Cú Chulainn knows what is being done in his name. If a Cult cleric calls on him at a ford, he may come, and he will be furious.

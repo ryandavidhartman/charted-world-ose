@@ -64,7 +64,7 @@ The Player's Guide gives your players places 1 to 9 and the quarters. Places 10 
 
 **17. The alchemist.** A narrow shop under a green-glass bottle in the Exchange, which sells honest physic to the poor and, to one customer, something no physician can name. The alchemist is frightened of Brión and more frightened of the Watch. See *Powers and Factions*.
 
-**18. The Duke's Docks.** Six warships and Thessalon's flag. The admiral's clerks keep a list of every Ruairc ship and where it says it is going.
+**18. The Duke's Docks.** Six warships and Thessalon's flag. The admiral's clerks log every Ruairc ship and where it says it is going.
 
 **19. The Tidefort.** The river fort on its island facing the Water Gate. At dusk its garrison raises a chain across the river mouth, and nothing comes into the harbor until dawn without the Duke's leave, which is why smugglers land in the coves to the west.
 
@@ -80,7 +80,7 @@ The Player's Guide gives your players places 1 to 9 and the quarters. Places 10 
 **Kestrel at a glance.** *The law:* the wardens at the gate bind every spellbook with cord and the baron's seal; a broken seal is a 100 gp fine, and a spell cast inside the walls a month in the castle cells and the book burned. *The Wagon Garth:* a dozen wizards outside the palisade, sleeping badly; one sleeps well (truth below). *The Weirs:* the river quarter, where Úna keeps her son chained in the byre (*The Dark of the Land*). *Under the castle:* the cellars break into Dún Laoch in Brightmoon (*More Adventures*). *The river wall:* the Hound's stone, by the water gate (*The Wild Places*). *The sealed house:* the old court wizard's, shut since 975 (*More Adventures*, small jobs). *The Shroud:* six Kestrel houses on its list (small job 5).
 </div>
 
-*My cases:* more than anywhere but Glasshaven, and most of them at the Garth: theft, brawling, and once a man turned into a goat for three days, which was not, the court found, a spell cast inside the walls, since the Garth is outside them. The Weirs folk come before me for smuggling, and are acquitted for want of witnesses, because their witnesses are always the other Weirs folk.
+*My cases:* more than anywhere but Glasshaven, and most of them at the Garth: theft, brawling, and spells cast in anger, which are no crime in the Garth, since it lies outside the walls. I would make them one if I could. The Weirs folk come before me for smuggling, and are acquitted for want of witnesses, because their witnesses are always the other Weirs folk.
 
 The baron is twenty-six and honest. He backs Orsinius for Jorvane's chair, and prays at the House of Keys whenever he is in Glasshaven. He does not know why his father banned wizardry either, and it troubles him more than he lets on. This year the wizards in the Garth sleep badly, and two have packed up and left without a job; one told me, in my court, that he would rather be robbed on the road than dream another night by the river.
 
@@ -114,13 +114,15 @@ The **Old Stones**, north of the lake, are older than the Song, and the children
 
 *My cases:* more refugees than anything. They steal because they are hungry; I fine them a cub and find them work. Once a year or so I try a man who has come over the border with a Talon's brand on his arm and a story about deserting, and once a year or so the story is true. Saoirse sits in on every case. She is not entitled to, and I have never asked her to leave.
 
-Brannock is the best place in the March to begin a career, and the worst place to end one. It will feed the party, house it, and remember it for a generation, and it will need it again within the week.
+Brannock is where careers in the March begin. It will feed the party, house it, and remember it for a generation, and it will need it again within the week.
 
 ### Pelleran, Dromore and Pennath
 
 <p class="want"><strong>Pelleran:</strong> Baron Andros's town and his house's ships, every captain hiring guards and none of them trusting the Quay. <strong>Dromore:</strong> Lord Lorcan's Tuath fishing town, quiet because its lord insists. <strong>Pennath:</strong> Lady Aelis's way-station on the North Road, and the best-run fort in the March.</p>
 
-*My cases:* in Pelleran, a captain who swore under oath that the *Fair Livia* had been sold, and could not say by whom, and was found drowned a month later. In Dromore, nothing for two years, which is not natural; Lorcan settles everything himself before it reaches me, because a Tuath lord who needs the Duke's judge is a Tuath lord who cannot keep his own house. In Pennath, a duel, which Lady Aelis fought herself, against a suitor who would not take no. He took it.
+*My cases:* in Pelleran, a captain who swore under oath that the *Fair Livia* had been sold, and could not say by whom, and was found drowned a month later. In Dromore, nothing for two years. That is not natural; Lorcan settles everything himself before it reaches me, because a Tuath lord who needs the Duke's judge is a Tuath lord who cannot keep his own house. In Pennath, a duel, which Lady Aelis fought herself, against a suitor who would not take no. He took it.
+
+That case is closed. The open one is not mine yet. **Ita Breslin**, a chandler's widow, keeps her dead brother's things in a locked chest above her shop, a fist-sized nugget and a map among them (*The Wild Places*). Since Bloommoon three men from Greywatch have been in town, in the Duke's colors, asking politely after "her brother's things". Lady Aelis knows the widow, and she also knows that her road patrols eat Greywatch's bread and ride Greywatch's remounts. She asked me, off the record, what a judge would do if a lady of the March told the Duke's own keep to leave her town. I have not answered her yet.
 
 ### Mara's Rest and Rathmore
 
@@ -132,7 +134,9 @@ Brannock is the best place in the March to begin a career, and the worst place t
 
 <p class="want"><strong>Larrandel:</strong> the Larrani's market town in the Brackwood, kept by Saelith; the White Heron for human guests. <strong>Brasshollow:</strong> King Dorvin's gnomes and the Deepdelve dwarves in the Fennick Hills, who keep their own law.</p>
 
-*My cases:* none in either. The Larrani keep the Duke's Law with humans and their own with each other, and they have never needed me. The gnomes do not admit that I exist. Once, a Brasshollow crossbow turned up on a Talon's body near Brannock, and I wrote to King Dorvin to ask how. He wrote back, at length, about the price of crossbows in the Exchange, and enclosed an invoice for my time.
+*My cases:* none in either, yet. The Larrani keep the Duke's Law with humans and their own with each other, and Saelith has never needed me. She may soon. Chain spotters have been seen on the Brackwood's paths, and the Chain means to take a Larrani child in Embermoon (*Powers and Factions*). If it does, the elves will ask the Duke to act, once, and then act themselves, on the roads, against any human with a covered cart.
+
+The gnomes do not admit that I exist. But a Brasshollow crossbow turned up this spring on a Talon's body near Brannock, and the caravan guards say Brasshollow is buying iron at any price and selling nothing. King Dorvin knows that someone in the Gloamwood is building a forge (*Rumors*, 17), and he would rather arm than ask the Duke for help. A gnome king who is selling crossbows to whoever pays, and keeping the best for himself, is getting ready for a war he has told nobody about.
 
 ### What my circuit does not say
 

@@ -194,3 +194,4 @@ Marrick, Silas | Marrick | Ship-broker on the Long Quay; the Chain's go-between,
 Sentius, Aulus | Sentius | The embassy's secretary, the Senate party's man; his letters are in the Temple's strongroom. | The Low Court
 Fulvius, Master | Fulvius | The quiet scholar in Kestrel's Wagon Garth who is Mordrecht the Black. | Kestrel
 Kestrel at a glance | - | The law, the Garth, the Weirs, the cellars, the stone and the sealed house in one box. | Kestrel
+Breslin, Ita | Ita Breslin | The dead prospector's sister in Pennath, with his nugget and his map; Greywatch's men are asking. | Pelleran, Dromore and Pennath

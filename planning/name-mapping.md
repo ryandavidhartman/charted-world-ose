@@ -628,6 +628,7 @@ Greco-Latin; envoys take their homeland's pattern.
 | (new, round 2) the Mysteries priest in the starter | Brother Tiernan Ó Dubhda (approved 2026-12-10) |
 | (new, round 2) the Chain's go-between, a Long Quay ship-broker | Silas Marrick (approved 2026-12-10) |
 | (new, round 2) the embassy's secretary, the Senate party's man | Aulus Sentius |
+| (new, round 2) the dead prospector's sister in Pennath | Ita Breslin |
 | Magdel (the patriarch's assistant) | Melina |
 | Flameflicker (Alya), the Thief-King | Sparrow (Aislinn) |
 | Dmitrios, Prince of Beggars | Donnchadh, Prince of Beggars |

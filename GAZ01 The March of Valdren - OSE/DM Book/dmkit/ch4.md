@@ -59,7 +59,7 @@ I have kept my opinions to the end of each, and my confidence to myself. Where I
 
 The Duke is a better man than the March deserves and a worse politician than it needs. He listens, he reads every line of the accounts, and he cannot bring himself to dismiss a friend. Korvane knows it.
 
-The Duchess is the opposite, and I serve her gladly. She gathers what the Duke would rather not know, and decides what he must. Her match for Irina is sound policy and bad parenting, and she knows that too. If Irina runs, and I give it one chance in three, she will run to an adventuring company, under another name. I have the names of three companies she has drunk with.
+The Duchess is the opposite, and I serve her gladly. She gathers what the Duke would rather not know, and decides what he must. She knows what her match for Irina costs her daughter, and has decided the March can afford it. If Irina runs, and I give it one chance in three, she will run to an adventuring company, under another name. I have the names of three companies she has drunk with.
 
 ### Clann Ruairc and the Shroud
 
@@ -213,7 +213,7 @@ I do not know who the King Below is. I am told this is a joke at my expense in t
 
 #### The man
 
-I have met Konrad von Raske eleven times, and he was a different man at each meeting, which is the first thing to understand about him. The refugees in Brannock cannot agree whether their baron is a courteous man who never raises his voice, a drunkard or a man who never sleeps. I can tell them that he is all three, in rotation, and that the courtesy is the one to fear.
+I have met Konrad von Raske six times, and he was a different man at each meeting. That is the first thing to understand about him. The refugees in Brannock cannot agree whether their baron is a courteous man who never raises his voice, a drunkard or a man who never sleeps. I can tell them that he is all three, in rotation, and that the courtesy is the one to fear.
 
 He is fifty, and looks forty: he dyes his hair black, wears nothing but black, and has his armor enameled black to match. He lies the way other men breathe, often and without noticing. He is not stupid. He is a man who has spent his life certain that something was taken from him, and he has organized a barony around the certainty. What was taken from him is the March. He came over in 970 as the most eager of the Duke's young lords, took Hallek by force the first week and named it Gallowkeep the second. He had expected, I believe, that his cousin would die in the Tuath revolt, and he has never forgiven him for living.
 
@@ -359,7 +359,7 @@ The Cult is the best thing to happen to the Duke's standing among the Tuath sinc
 4. **The blame.** Galanis says the groves shelter the undead, and the Grey Lantern turns its lanterns on the Old Faith.
 </div>
 
-The order is the best thing the Mysteries have done, and Galanis is the worst thing they could do with it. Watch Sorcha. If the order splits, it splits around her.
+The order is the Mysteries' answer to the dead, and Galanis would turn it on the living. Watch Sorcha. If the order splits, it splits around her.
 
 ### The Gilded Chain
 
