@@ -81,7 +81,15 @@ The Player's Guide gives your players places 1 to 9 and the quarters. Places 10 
 The baron is twenty-six and honest. He backs Orsinius for Jorvane's chair, and prays at the House of Keys whenever he is in Glasshaven. He does not know why his father banned wizardry either, and it troubles him more than he lets on. This year the wizards in the Garth sleep badly, and two have packed up and left without a job; one told me, in my court, that he would rather be robbed on the road than dream another night by the river.
 
 <div class="truth" markdown="1">
-**In Kestrel, wizards dream.** Anyone who has learned a wizard's spells and sleeps inside the walls dreams of dark water and a voice under it, patient and friendly, asking to be let in. Something Unmade sleeps beneath the meeting of the rivers, and a mind trained in wizardry, the Ysari's old art, is the kind it can speak to. The old baron's court wizard heard it every night of 975 and walked into the Ashbrook; the baron banned wizardry and told a different story. Clerics and ordinary folk never hear it. With the Binding weakening, the wizards camped in the Wagon Garth have begun to dream it too. Telamon heard it himself in 975, and advised the ban; he has told no one why. And one of the Garth's wizards this year, a quiet man who pays in advance, is **Mordrecht the Black** under another name, who came to listen, and has begun to answer (*Rumors*).
+**In Kestrel, wizards dream.** Anyone who has learned a wizard's spells and sleeps inside the walls dreams of dark water and a voice under it, patient and friendly, asking to be let in. Something Unmade sleeps beneath the meeting of the rivers, and a mind trained in wizardry, the Ysari's old art, is the kind it can speak to. The old baron's court wizard heard it every night of 975 and walked into the Ashbrook; the baron banned wizardry and told a different story. Clerics and ordinary folk never hear it. With the Binding weakening, the wizards camped in the Wagon Garth have begun to dream it too.
+</div>
+
+<div class="truth" markdown="1">
+**Telamon knows.** He heard the voice himself in 975, visiting the old baron, and it was Telamon who advised the ban. He has told no one why, not even the Duke.
+</div>
+
+<div class="truth" markdown="1">
+**Mordrecht is in the Garth.** One of its wizards this year, **Master Fulvius**, a quiet scholar from Aurelion who pays in advance and never leaves the camp by day, is **Mordrecht the Black**. He came to listen, and has begun to answer (*Rumors*).
 </div>
 
 ### Tairsey
@@ -93,7 +101,7 @@ The baron is twenty-six and honest. He backs Orsinius for Jorvane's chair, and p
 The **Old Stones**, north of the lake, are older than the Song, and the children of Tairsey dare each other into the tunnels under them. The tunnels run a long way north, and end at a fall of rock that nobody has cleared.
 
 <div class="truth" markdown="1">
-**The Old Stones were a Sabuti temple,** from the centuries when the Sabuti ruled the Tuath. Its tunnels once ran toward the Sealed Glen. The rockfall is the Sabuti's own, from 1000 BC, but their watchers still use the Stones as a meeting place, and the jackal-silver in Tairsey's market is theirs. See *Powers and Factions*, the Sabuti.
+**The Old Stones were a Sabuti temple,** from the centuries when the Sabuti ruled the Tuath. Their tunnels once ran toward the Sealed Glen. The rockfall is the Sabuti's own, from 1000 BC, but their watchers still use the Stones as a meeting place, and the jackal-silver in Tairsey's market is theirs. See *Powers and Factions*, the Sabuti.
 </div>
 
 ### Brannock
@@ -102,7 +110,7 @@ The **Old Stones**, north of the lake, are older than the Song, and the children
 
 *My cases:* more refugees than anything. They steal because they are hungry; I fine them a cub and find them work. Once a year or so I try a man who has come over the border with a Talon's brand on his arm and a story about deserting, and once a year or so the story is true. Saoirse sits in on every case. She is not entitled to, and I have never asked her to leave.
 
-Brannock is the best place in the March to begin a career, and the worst place to end one. It will feed the party, house it, and remember it for a generation, and it will need them again within the week.
+Brannock is the best place in the March to begin a career, and the worst place to end one. It will feed the party, house it, and remember it for a generation, and it will need it again within the week.
 
 ### Pelleran, Dromore and Pennath
 

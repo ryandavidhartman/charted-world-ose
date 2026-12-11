@@ -20,13 +20,14 @@ Hesper Cadwell, *A Ledger of the Charted World*
 |---|---|
 | **The quarrels** | Duke against Iron Crow; Ruairc against Tighearnach (and Ruairc against Pelleran); the Old Faith against the Mysteries; Tuath against Aurelian, under all of it. |
 | **The clocks** | Each clock starts at step 1 and moves on the dates in *The Year Without You*; its trigger moves it at once. A way in is how the party gets involved; the **stops it** line is the deed that halts it. Undoing a step sets it back one. |
+| **Whose words** | The sheets and clocks are the book's own, and true. The prose after each is Sarantos's assessment, and the truth boxes correct it. |
 | **Where they touch** | The Iron Crow's step 3 is the Temple's step 4. The Cult's step 4 is the provocation the Iron Crow wants. The Low Court's step 2 puts the Temple's letters loose in the city. Mairéad's step 4 breaks Gormlaith. A party that pulls one thread will feel two others move. |
 
 </div>
 
 ### To my successor
 
-You will have my keys by the time you read this, and I hope you have my patience; you will need it more. What follows is everyone in the March who wants something badly enough to be dangerous, set down as I would brief the Duchess, to whom I report, and to whom you will. I have given each a scale of four steps, from where things stand to where they break. It is the only honest way I know to say how worried I am.
+You will have my keys by the time you read this, and I hope you have my patience; you will need it more. What follows is everyone in the March who wants something badly enough to be dangerous, set down as I would brief the Duchess, to whom I report, and to whom you will.
 
 I have kept my opinions to the end of each, and my confidence to myself. Where I am wrong, and I will be somewhere, I would rather you found out from the March than from me.
 
@@ -38,11 +39,11 @@ I have kept my opinions to the end of each, and my confidence to myself. Where I
 |---|---|
 | **Public face** | A just Duke and his Duchess, building a country from a province: roads, courts, an army paid on time. |
 | **Private aim** | To hand the March to their children whole, and give Aurelion no excuse to come back for it; and one day, when the empire is busy elsewhere, a crown of their own. The Duchess wants one thing more: Tuath and Aurelian made one people, by marriage if nothing else works. |
-| **Resources** | Two thousand soldiers and seamen, with four thousand more in a week; five keeps; the treasury; Telamon of the Collegium; me. |
+| **Resources** | Two thousand soldiers and seamen, with four thousand more in a week; five keeps; the treasury; Telamon of the Collegium; Sarantos and his informers. |
 | **Internal split** | **Lord Alexios Korvane**, the army's commander, wants to march on the Iron Crow and would welcome the war that followed. The Duchess has chosen **Ailill Tighearnach** for her daughter **Irina**, a Tuath match that would make the clans kin to the Duke; Irina refuses him, as she has refused everyone. |
 | **Doing now** | Paying the Emperor's levy early, as always; readying the March for the Millennium envoy; the Duchess pressing the Tighearnach match. |
 | **Escalation trigger** | A blow at the children, or a baron's open defiance. |
-| **Two ways in** | Special service, through a judge or through me. Or open court, if the party has the patience to queue for it. |
+| **Two ways in** | Special service, through a judge or through Sarantos. Or open court, if the party has the patience to queue for it. |
 | **Stops it** | Irina's own yes to a match, or the match dropped without insult to Tighearnach; or Korvane given a command far from the border. |
 
 </div>
@@ -146,7 +147,7 @@ I have dined with Ailill twice. He is the kind of young man the March needs and 
 
 1. **The search.** Mairéad's hirelings question old servants of the Duke's household.
 2. **The mask.** She finds one of the masks from the Duke's bedchamber in 970, kept by an old guardsman as a souvenir, with a Ruairc tailor's mark inside.
-3. **The bargain.** She does not give it to the Duke. She takes it to Anluan, and names her price: Ruairc money for a Mara rising.
+3. **The bargain.** She does not give it to the Duke. She takes it to Anluan, and names her price: Ruairc money to mend her castle, and Ruairc's ruin, in her own time.
 4. **The song.** Anluan, to save himself, tells her why Ruairc never rose: Clann Mara rode out early, because Gormlaith sang them out. Mairéad turns her ollamh out of Mara's Rest, and the songs of Clann Mara have no keeper.
 </div>
 
@@ -174,7 +175,7 @@ The Duke sends someone to dine with Mairéad every few years, to see if she is p
 
 1. **The plan.** The Court studies the Temple's strongroom.
 2. **The job.** The Court robs it, and takes, besides the plate, a bundle of the Hierarch's letters. The King does not yet know what they are.
-3. **The hunt.** I want the letters; so does the Senate's man in Glasshaven; so, when it hears, does the Iron Crow. Thieves start turning up dead.
+3. **The hunt.** Sarantos wants the letters; so does the Senate's man in Glasshaven; so, when it hears, does the Iron Crow. Thieves start turning up dead.
 4. **The sale.** The Shroud finds the King first, and sells the King and the letters to the highest bidder.
 </div>
 
@@ -228,11 +229,11 @@ The baron has friends in the Senate, and they are not his friends because they a
 
 #### His household and his guest
 
-**Mordrecht the Black** is the baron's wizard, and the only man in Gallowkeep the baron is afraid of. He was a Glasshaven gutter boy who killed a wizard's apprentice at fourteen for a spellbook, and he has been improving on the method ever since. He wears gaudy robes at home, I am told to annoy the baron, and black on the road, where it frightens people. He has no plans to kill his master yet. When he makes them, I would like to know first.
+**Mordrecht the Black** is the baron's wizard, and the only man in Gallowkeep the baron is afraid of. He was a Glasshaven gutter boy who killed a wizard's apprentice at fourteen for a spellbook, and he has been improving on the method ever since. He wears gaudy robes at home, I am told to annoy the baron, and black on the road, where it frightens people. He left Gallowkeep in the autumn without a word, and my people have lost him. The baron says he is away on business. I would like to know whose.
 
 The **Crow's Talons** are the baron's own guard: Aurelian veterans and worse, black-cloaked, well paid and loyal to whoever pays them. The **orcs and bugbears** came later, cheaper, by the hundred. The Talons hold the castle and the orcs hold the streets, and they despise one another, which is the only good news I have from Gallowkeep.
 
-**Lord Ciarán of Dubhros** dines at Gallowkeep perhaps once a month, always after dark, always on a night with no moon, and comes home before dawn. I put it down to discretion: a Tuath lord seen at the Iron Crow's table would hang. Ciarán has every reason to hate the Duke, and the baron collects such men.
+**Lord Ciarán of Dubhros** dines at Gallowkeep perhaps once a month, always after dark, always on a night with no moon, and stays three nights. I put it down to discretion: a Tuath lord seen at the Iron Crow's table would hang. Ciarán has every reason to hate the Duke, and the baron collects such men.
 
 <div class="truth" markdown="1">
 **Ciarán is a vampire.** He comes by night because he can come no other way. He and the baron are allies of convenience, and each is sure he is using the other. The baron is mortal, whatever Brannock says. See *The Dark of the Land*.
@@ -399,9 +400,9 @@ Greed is the oldest trade in the March, and slavers are greed with rope. The Cha
 | | |
 |---|---|
 | **Public face** | A Tuath grandmother's tale: the jackal-headed masters in the Sealed Glen. |
-| **Private aim** | To win their thousand-year war with the Tuath of the Glen, and to keep what their temple-city holds. |
+| **Private aim** | To win their eleven-hundred-year war with the Tuath of the Glen, and to keep what their temple-city holds. |
 | **Resources** | A hidden valley in the Corrachs; a temple-city with the only eyewitness record of Nekhara's fall; Inpu, a god at full strength. |
-| **Internal split** | Their priests want the Glen sealed forever; their soldiers, tired of a war two thousand years long, want allies from outside to end it. |
+| **Internal split** | Their priests want the Glen sealed forever; their soldiers, tired of a war eleven hundred years long, want allies from outside to end it. |
 | **Doing now** | Watching the Corrach passes. Something from outside has been asking for them. |
 | **Escalation trigger** | Anyone finding the way into the Glen. |
 | **Two ways in** | Answer a Sabuti watcher on a pass, politely. Or find the Glen's Tuath, who would welcome kin. |

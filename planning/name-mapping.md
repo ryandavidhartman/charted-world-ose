@@ -608,7 +608,7 @@ Greco-Latin; envoys take their homeland's pattern.
 | (new) the Grey Lantern's Knight-Commander, Orsinius's ally | Knight-Commander Nikephoros Galanis (approved 2026-12-07) |
 | (new, ch. 8) the three villages that claim the ford | Ravenstone, Cloghane, Áthboy (approved 2026-12-10) |
 | (new, ch. 8) the Gloamwood's hobgoblin chief | Ghazrak (approved 2026-12-10) |
-| (new, ch. 8) Greywatch's commander (GAZ1's Castellan Keep) | Commander Gaius Corvinus (approved 2026-12-10) |
+| (new, ch. 8) Greywatch's commander (GAZ1's Castellan Keep) | Commander Quintus Arrius (approved 2026-12-10; renamed from Gaius Corvinus in review round 2, a clash with the PG's Corvinus family) |
 | (new, ch. 8) the Iron Crow officer Scáthach lets across | Ensign Konstans Vell (approved 2026-12-10) |
 | (new, ch. 8) the Dromore girl who means to cross first | Niamh ní Lorcáin (approved 2026-12-10) |
 | (new, ch. 9) Sorcha's brother | Donal (approved 2026-12-10) |
@@ -623,7 +623,8 @@ Greco-Latin; envoys take their homeland's pattern.
 | (new, ch. 10) the headland west of Dromore | Gannet Head (approved 2026-12-10) |
 | (new, ch. 11) the refugees' guide who sells them | Muiris (approved 2026-12-10) |
 | (new, ch. 11) the Chain's clearing in Twinwater Woods | the Ash Hollow (approved 2026-12-10) |
-| (new, ch. 11) the Talon deserter | Varro (approved 2026-12-10) |
+| (new, ch. 11) the Talon deserter | Jost (approved 2026-12-10; renamed from Varro in review round 2, a clash with Emperor Galerius Varro) |
+| (new, round 2) Mordrecht's alias in the Wagon Garth | Master Fulvius, "a scholar from Aurelion" |
 | Magdel (the patriarch's assistant) | Melina |
 | Flameflicker (Alya), the Thief-King | Sparrow (Aislinn) |
 | Dmitrios, Prince of Beggars | Donnchadh, Prince of Beggars |

@@ -53,7 +53,7 @@ But a song is a story shaped to be sung, and the Song is shaped to make one thin
 The Song says they left us all. That part I am less sure of. My grandmother's grandmother had a verse, not in the Song, that the jackals took "the ones they had taught to carry", and nobody knew what it meant. I have thought about it for fifty years. I think it meant servants.
 
 <div class="truth" markdown="1">
-**They took some of the Tuath with them.** Several thousand servants went into the Sealed Glen with the Sabuti in 1000 BC. Their descendants rose against their masters about 100 BC, and that war is still going on. They are Tuath, and speak a Tuath older than any in the March. Hardly anyone outside the Glen knows they exist, and nobody in the March believes the trappers who say so.
+**They took some of the Tuath with them.** Several thousand servants went into the Sealed Glen with the Sabuti in 1000 BC. Their descendants rose against their masters about 100 BC, and that war is still going on. They are Tuath, and speak a Tuathian older than any in the March. The trappers say so, and Glasshaven's scholars have written the tale down, but as a tale: nobody in the March believes it, and nobody has gone up to look.
 </div>
 
 ### The long dark
@@ -74,15 +74,15 @@ Worse came by sea, about the time Dún Mara began to grow: the lord in the old r
 
 ### Dún Mara
 
-My clan grew rich on the bay, as fishers who become traders do, and we ruled Dún Mara for six hundred years. Aurelian priests came with the wine ships and wrote the Song down, and got it wrong, and the Temple keeps their copy in Glasshaven to this day, bound in calfskin, so that it can be wrong handsomely.
+My clan grew rich on the bay, as fishers who become traders do, and we ruled Dún Mara for five hundred years. Aurelian priests came with the wine ships and wrote the Song down, and got it wrong, and the Temple keeps their copy in Glasshaven to this day, bound in calfskin, so that it can be wrong handsomely.
 
-In 900 the Emperor's soldiers came. There were five hundred of us in Dún Mara then, and fewer than that under arms. My great-grandfather held the gate for an hour, which is a verse, and then he opened it, which is another, and we sing both. The empire renamed the town for its bay, put a tax man on the quay and a garrison in the old hall, and for seventy years it left us more or less alone. We were still Clann Mara. We still kept the Mara Oak. The Aurelians called us the leading family of Glasshaven, and we let them.
+In 900 the Emperor's soldiers came. There were five thousand of us in Dún Mara then, and fewer than five hundred under arms. My great-grandfather held the gate for an hour, which is a verse, and then he opened it, which is another, and we sing both. The empire renamed the town for its bay, put a tax man on the quay and a garrison in the old hall, and for seventy years it left us more or less alone. We were still Clann Mara. We still kept the Mara Oak. The Aurelians called us the leading family of Glasshaven, and we let them.
 
 ### Nine hundred and seventy
 
 Then the Emperor sold us.
 
-I will tell this plainly, because I have sung it the other way so often that I can no longer hear it. In the late summer of 970 an Aurelian lord landed at Glasshaven with a paper that said the land was his. Three clans met that same month in a back room on the quay: Mara, Ruairc and Tighearnach, the three great families of the Dún. We swore to rise together on Samhain night, when the dead are near and the garrison would be drunk, and take the town back before the new Duke had learned the names of its streets.
+I will tell this plainly, because I have sung it the other way so often that I can no longer hear it. In Harvestmoon of 970 an Aurelian lord landed at Glasshaven with a paper that said the land was his. Three clans met that same month in a back room on the quay: Mara, Ruairc and Tighearnach, the three great families of the Dún. We swore to rise together on Samhain night, when the dead are near and the garrison would be drunk, and take the town back before the new Duke had learned the names of its streets.
 
 Ruairc and Tighearnach did not rise. Clann Mara rode out alone, and the Duke and his garrison met us outside the Mara Wall, and most of the men of my clan died in the road. Our chief, Mairéad's husband of a year, died with an Aurelian spear through him and his sword still in his hand. I sang the lament for forty-one men that winter, and I can sing it still, every name.
 
@@ -113,7 +113,7 @@ The Duke hanged the wounded of my clan on the Mara Wall, and took our lands, and
 
 ### What I have told you
 
-That is the history: four hundred years kneeling, a thousand years in the dark, six hundred on the bay, and thirty under a man with a paper. The Aurelians count from 970 and call everything before it the prologue. I count from the ford. We are both counting the same dead.
+That is the history: four hundred years kneeling, a thousand years in the dark, five hundred on the bay, and thirty under a man with a paper. The Aurelians count from 970 and call everything before it the prologue. I count from the ford. We are both counting the same dead.
 
 You will want to know whether we will rise again. Ask Mairéad. She will give you supper and tell you nothing, and she will be right to. I am an old woman who keeps songs. I have kept them all, and I have told you all the ones that matter.
 

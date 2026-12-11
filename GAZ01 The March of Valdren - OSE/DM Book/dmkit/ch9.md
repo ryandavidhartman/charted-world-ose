@@ -19,7 +19,7 @@ Hesper Cadwell, *A Ledger of the Charted World*
 | | |
 |---|---|
 | **What this chapter settles** | Lord Ciarán has ruled Dubhros for three hundred years, and the village keeps him because he keeps it. He killed the last knight sent there alone, by touch. He has three coffins at home and a fourth at Gallowkeep, where he spends the dark of each moon. The last lord of Varkoszy refused to die and cannot leave his ruin. A boy in a byre near Kestrel is the moor's second wolf. The hill-fort dead are oath-keepers. The river-women are not dead at all. |
-| **Still loaded** | If the order rides on Dubhros while Ciarán is away, it will be fighting the village, not him. Sorcha has kept the wolf-boy secret from her own order for a year. The Alderwash is still at feud with the Grey Lantern. |
+| **Still loaded** | If the order rides on Dubhros while Ciarán is away, it will be fighting the village, not him. Sorcha has kept the wolf-boy secret from her own order since the autumn. The Alderwash is still at feud with the Grey Lantern. |
 | **Where it goes next** | *Powers and Factions* (the Grey Lantern, the Iron Crow); *The Truth Behind the Faiths* (the spirits); *The Dead Man Who Comes Home*, which is my case. |
 
 </div>
@@ -65,7 +65,7 @@ Four rules. Go by day. Ask the village first; they always know, and they will te
 
 ### The moors
 
-Something howls on the moors north-east of Kestrel in autumn, and the people of Kestrel say it is the wind. It is a wolf. Two, now.
+Something howls on the moors east of Kestrel in autumn, and the people of Kestrel say it is the wind. It is a wolf. Two, now.
 
 *Kestrel, Mistmoon 999.* A Weirs widow, Úna, came to me at the Lantern's door in Kestrel by night, and asked me to come and see her son and to bring no one. I went. Her boy Fintan is twelve. In the byre behind her house there is an iron ring set into the wall, and a chain on it, and on the three nights of each full moon she chains him there and sits up with him till dawn, and in the morning she washes the blood out of his hair. He was bitten in Haymoon, on the moors, gathering heather for thatch. She has told no one, because she knows what the order does with werewolves.
 
@@ -79,9 +79,9 @@ I know what the order does with werewolves too. I have done it. I sat in that by
 **Lochlann, the moor wolf** · Werewolf · Chaotic
 {: .sb-name }
 
-AC 5 [14] (9 [10] as a man), HD 4* (24hp), Att bite (2d4), THAC0 16 [+3], MV 180' (60'), SV D10 W11 P12 B13 S14, ML 8
+AC 5 [14] (9 [10] as a man), HD 4* (24hp), Att bite (2d4), THAC0 16 [+3], MV 180' (60'), SV D10 W11 P12 B13 S14, ML 8, XP 125
 
-Silver, magic or magic weapons only, in wolf form. Summons 1–2 wolves of the moor in 1d4 rounds. Fintan: the same, HD 2 (9hp), and he would rather not.
+Silver, magic or magic weapons only, in wolf form. Summons 1–2 wolves of the moor in 1d4 rounds. Fintan: the same, but HD 2* (9hp), THAC0 18 [+1], SV D12 W13 P14 B15 S16, XP 25, and he would rather not.
 </div>
 
 ### Varkoszy Keep
@@ -100,7 +100,7 @@ He is the last lord of Varkoszy. He is mad, and he is clever, and he has had two
 **The last lord of Varkoszy** · Vampire · Chaotic
 {: .sb-name }
 
-AC 2 [17], HD 8** (36hp), Att touch (1d10 + energy drain) or gaze (charm, save at −2), THAC0 12 [+7], MV 120' (40'), SV D8 W9 P10 B10 S12, ML 11
+AC 2 [17], HD 8** (36hp), Att touch (1d10 + energy drain) or gaze (charm, save at −2), THAC0 12 [+7], MV 120' (40'), SV D8 W9 P10 B10 S12, ML 11, XP 1,750
 
 As OSE's vampire; he talks while he fights, about his family, his horses and his guests, and a character who answers him must save versus spells or be charmed. He cannot be away from the keep more than a day and a night. Hidden chamber: his coffin and treasure (TT F, three times). With him: 2d4 ghouls.
 </div>
@@ -122,14 +122,14 @@ The lord is **Ciarán of Dubhros**, who is the latest, the village says, of a lo
 What I know of his habits I have from a Dubhros girl who left to marry in Brannock and was frightened enough to talk. He leaves at the dark of each moon, two hours after dusk, in a closed coach with black horses, and he is gone three nights. He goes to Gallowkeep, and while he is gone every coffin he owns in Dubhros lies empty. She knew where two of them are: under the manor, and in the crypt of the old church. The third, she said, the village does not tell even its children, and then she would not say anything more.
 
 <div class="truth" markdown="1">
-**The coffins are the way.** A vampire cannot rest in a blessed coffin. While Ciarán is at Gallowkeep, a party can bless all three of his coffins at home. That is half the work: he has a fourth, of Dubhros earth, in the windowless room at Gallowkeep, and he will stay there until it too is blessed, and then the sunrise does the rest. The third coffin is under the floor of the miller's house, and the miller will die before he gives it up; finding it means turning one household of Dubhros against the rest. But the order's plan, if it is left to Galanis, is to ride on Dubhros in force (the Grey Lantern's clock, step 3), and at the dark of the moon Ciarán is at Gallowkeep, and the knights meet the villagers instead, with pitchforks, at their own doors, defending their lord. Every Tuath in the March will hear how that ends.
+**The coffins are the way.** A vampire cannot rest in a blessed coffin. While Ciarán is at Gallowkeep, a party can bless all three of his coffins at home. That is half the work: he has a fourth, of Dubhros earth, in the windowless room at Gallowkeep, and he will lie there until it too is blessed. Then he has nowhere left to rest: he loses 2d6 hit points every day (OSE's vampire), and a party that finds him weakened can finish him with a stake. The third coffin is under the floor of the miller's house, and the miller will die before he gives it up; finding it means turning one household of Dubhros against the rest. But the order's plan, if it is left to Galanis, is to ride on Dubhros in force (the Grey Lantern's clock, step 3), and at the dark of the moon Ciarán is at Gallowkeep, and the knights meet the villagers instead, with pitchforks, at their own doors, defending their lord. Every Tuath in the March will hear how that ends.
 </div>
 
 <div class="statblock" markdown="1">
 **Lord Ciarán of Dubhros** · Vampire · Neutral
 {: .sb-name }
 
-AC 2 [17], HD 9** (40hp), Att touch (1d10 + energy drain) or gaze (charm, save at −2), THAC0 12 [+7], MV 120' (40'), SV D8 W9 P10 B10 S12, ML 11
+AC 2 [17], HD 9** (40hp), Att touch (1d10 + energy drain) or gaze (charm, save at −2), THAC0 12 [+7], MV 120' (40'), SV D8 W9 P10 B10 S12, ML 11, XP 2,300
 
 As OSE's vampire; casts spells as a 9th-level magic-user. Courteous, patient, never in a hurry. Four coffins: under the manor, in the old church's crypt, under the miller's floor, and in the windowless room at Gallowkeep.
 </div>

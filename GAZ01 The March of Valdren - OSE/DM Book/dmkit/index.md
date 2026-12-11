@@ -73,7 +73,7 @@ Iron Crow, the | Iron Crow; von Raske | Baron Konrad von Raske of Gallowkeep, th
 Talons, the | Talons | The Iron Crow's soldiers. | The Iron Crow
 Mordrecht the Black | Mordrecht | The Iron Crow's wizard, gone to Kestrel's Wagon Garth to answer the voice. | Mordrecht the Black
 Gilded Chain, the | Gilded Chain; the Chain | Slavers in cells along the coast; their master serves one of Hastur's circles. | The Gilded Chain
-Sabuti, the | Sabuti | The jackal-masked people of the Sealed Glen, priests and soldiers of Nekhara's gods; their watchers are on the passes. | The Sabuti
+Sabuti, the | Sabuti | The jackal-headed people of the Sealed Glen, priests and soldiers of Nekhara's gods; their watchers are on the passes. | The Sabuti
 Glen's Tuath, the | Glen's Tuath | Descendants of the Tuath the Sabuti took in 1000 BC, at war with them since 100 BC. | The Corrachs and the Sealed Glen
 Ghazrak | | Chief of the Gloamwood hobgoblins, building a forge. | The Gloamwood
 Ithiel, the | Ithiel | The elves of Lough Aisling and the Gloamwood's east. | The Gloamwood
@@ -108,8 +108,8 @@ Lough Aisling | | The lake of heart's desire, where a Collegium wizard grows thi
 Sealed Glen, the | Sealed Glen | The Sabuti's hidden valley in the Corrachs. | The Corrachs and the Sealed Glen
 Corrachs, the | Corrachs; Corrach | The mountains on the northern border. | The Corrachs and the Sealed Glen
 Greywatch | | The Duke's keep in the Greyspine; its commander works a secret gold seam. | The Corrachs and the Sealed Glen
-Corvinus, Commander Gaius | Corvinus | Commander of Greywatch; kills prospectors for his gold. | The Corrachs and the Sealed Glen
-Dún Laoch | | The Hound's city, under Castle Kestrel, its dead still keeping the watch. | Dún Laoch
+Arrius, Commander Quintus | Arrius | Commander of Greywatch; kills prospectors for his gold. | The Corrachs and the Sealed Glen
+Dún Laoch | | The Hound's city, under Castle Kestrel, its dead still guarding the stair. | Dún Laoch
 real ford, the | Ford of the Bolga | At Kestrel, under the Ashbrook Bridge; the Hound's stone is in the castle's river wall. | The real ford
 Ravenstone, Cloghane and Áthboy | Ravenstone; Cloghane; Áthboy | The three villages that each claim the ford. All are wrong. | The real ford
 Dún Scáith | | Scáthach's shore-fort, a day east of Silverglass Bay, and the bridge into the mist. | Dún Scáith
@@ -118,7 +118,7 @@ Varkoszy Keep | Varkoszy | The ruin near Brannock, and its last lord, who refuse
 Dubhros | | The village Lord Ciarán has ruled for three hundred years, by its own choice. | Dubhros
 Ciarán, Lord | Ciarán | Lord of Dubhros, a vampire; feeds on his own court's condemned. Three coffins at home, a fourth at Gallowkeep. | Dubhros
 Gallowkeep | | The Iron Crow's castle, with its eleven gallows. | Gallowkeep
-moors, the | moors | North-east of Kestrel, where Lochlann hunts. | The moors
+moors, the | moors | East of Kestrel, where Lochlann hunts. | The moors
 Alderwash, the | Alderwash | The river whose woman is at feud with the Grey Lantern. | What walks
 Gannet Head | | The headland west of Dromore, with the Chain's sea cave below. | Gannet Head
 Ash Hollow, the | Ash Hollow | Where Muiris sells refugee parties to the Chain. | Special service: The Crossing
@@ -139,7 +139,7 @@ Garbhán Ó Néill | Garbhán | Dromore's reeve, on the Chain's silver. | What i
 Fair Livia, the | Fair Livia | The ship that comes for the captives at the new moon. | The night of the new moon
 Twinwater Woods | | The border woods the refugees cross, with the Ash Hollow in them. | Special service: The Crossing
 Muiris | | A Brannock guide who has saved hundreds, and now sells refugee parties to the Chain. | Special service: The Crossing
-Varro | | A Talon deserter the Iron Crow is hunting. | Special service: The Crossing
+Jost | | A Talon deserter the Iron Crow is hunting. | Special service: The Crossing
 special service | special service | Convicts' sentences commuted for a dangerous job. | Special service
 
 # ---- the book ----
@@ -177,3 +177,15 @@ encounter tables | - | By terrain and road. | Appendix B: Encounters
 referee's map, the | - | Every hex numbered, twenty places keyed. | Appendix A: The referee's map
 calendar of the year | - | Every faction's steps, month by month, if the party does nothing. | The Year Without You
 
+
+# ---- added in review round 2 ----
+Morrigan, the | Morrigan | The battle-crow goddess; her druids are the ones who can answer the Cult. | The Cult of the Hound
+Lords of Death | Lords of Death | Hades, Arawn and the rest, who share the dead; their Collector came for Varkoszy's lord. | The House of Keys
+Nekhara | Nekhara | The fallen empire the Sabuti served as priests and soldiers, never as its people. | Before the jackals
+Inpu | Inpu | The Sabuti's jackal god, at full strength in the Glen's temple-city. | The Sabuti
+Exchange, the | Exchange | Glasshaven's money quarter: the Merchants' Guild, and the alchemist under the green-glass bottle. | Glasshaven, for the referee
+Merchants' Guild | Merchants' Guild | Anluan Ó Ruairc's guild and hall, where the loans are made. | Glasshaven, for the referee
+Ashbrook, the | Ashbrook | The river that meets the Glasswater at Kestrel; the old baron's wizard walked into it in 975. | The real ford
+Cragmoor Hills | Cragmoor | Sheep and sky, and the hill fair where the Glen's scout came down. | The Corrachs and the Sealed Glen
+Fennick Hills | Fennick | The gnomes' hills, and the Deepdelve dwarves'. | The Corrachs and the Sealed Glen
+Muddlesford | Muddlesford | The Hollows' border village where the Iron Crow's scouts count the graves of 989. | The Iron Crow

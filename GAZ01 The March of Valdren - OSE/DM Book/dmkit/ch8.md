@@ -30,7 +30,7 @@ Hesper Cadwell, *A Ledger of the Charted World*
 |---|---|---|---|
 | **The Gloamwood** | Goblins, hobgoblins; the Ithiel by the lake on its northern edge | The hobgoblins are making steel, and the burners are burning for them | The smith at Rathmore pays 20 gp to know why |
 | **Lough Aisling** | The Ithiel | A Collegium wizard went to see her heart's desire and stayed | Her brother is hiring |
-| **The Corrachs** | Shepherds in summer; the Duke at the passes | The Sabuti watchers are on the passes, and the Glen's Tuath are coming down | Ronan the shepherd, two silver a day |
+| **The Corrachs** | Shepherds in summer; the Duke at the passes | The Sabuti watchers are on the passes, and the Glen's Tuath are coming down | Ronan the shepherd, two towers a day |
 | **The Greyspine** | Greywatch's garrison | Prospectors die, and a troll gets the blame | The dead man's nugget, and his sister |
 | **Kestrel's ford** | Baron Rowan Kestrel, without knowing it | The baron is digging new cellars | Gormlaith, if she trusts you |
 | **The three fords** | Ravenstone, Cloghane, Áthboy | Ford Day ends in blood more years than not | Any of them, any Embermoon |
@@ -42,11 +42,11 @@ Hesper Cadwell, *A Ledger of the Charted World*
 
 The Duke has a map. I have seen it: roads, keeps, towns, and between them a great deal of green with nothing written on it. The green is where most of the March is, and none of it is empty. Every wood has its people, every hill its dead, and every river its woman. The Aurelians walk into the green as if it were nobody's. That is how they die there.
 
-I have walked most of it in seventy-five years, first behind my teacher and then alone. I will tell you whose each place is. Then I will tell you where the ford is, which I have never told anyone outside my own grove, and I will tell you why I kept it.
+I have walked most of it in seventy-five years, first behind my teacher and then alone. I will tell you whose each place is. Then I will tell you where the ford is, which I have never told anyone, and I will tell you why I kept it.
 
 ### The Gloamwood
 
-The Gloamwood is the oldest forest in the March and the least forgiving. My teacher said it was where the dark years went to sleep. Its oaks were old when the Sabuti came, and its floor has not seen noon since. The goblins hold its southern half in a dozen quarrelling bands, and raid the East Road each summer because the Duke's bounty has taught them that they are worth something. North of them are the hobgoblins, who do not quarrel, and who are a different matter.
+The Gloamwood is the oldest forest in the March and the least forgiving. My teacher said it was where the dark years went to sleep. Its oaks were old when the Sabuti came, and its floor has not seen noon since. The goblins hold its southern half in a dozen quarreling bands, and raid the East Road each summer because the Duke's bounty has taught them that they are worth something. North of them are the hobgoblins, who do not quarrel, and who are a different matter.
 
 The hobgoblins follow one chief, **Ghazrak**, who is older than any hobgoblin should be and has learned patience. Last year his people did something no goblin-kind in the Gloamwood has done in my lifetime: they built a forge.
 
@@ -67,13 +67,13 @@ A post of black bronze stands on the north path past the tree line, taller than 
 Inside the Glen the jackal-folk are not alone. The children of the Tuath they took with them are there too, and have been fighting their old masters for eleven hundred years. I knew it before the merchant did, though I did not know I knew. It is in a verse my grandmother's grandmother had, about "the ones they had taught to carry". I told you that in *The True History*. What I did not tell you is this: last autumn a man came down out of the Corrachs to the hill fair at Cragmoor, lean and silent, in hides and green bronze, and spoke to a shepherd in a Tuathian so old that the shepherd ran for a druid, and the druid sent for me. I went. I understood him, or most of him. It was the tongue of the oldest songs. He asked whether the People across the mountains still held the ford. I told him yes. He wept, and went back up before I could ask anything else.
 
 <div class="truth" markdown="1">
-**The Glen's Tuath are losing.** Fewer every year, and the Sabuti's priests, who have no need to win quickly, can afford to wait. The man at Cragmoor was a scout, sent to learn whether the old kin still exist and still fight. He has gone back to say they do. Their next envoy will come to Gormlaith by name, because he will ask for the one who spoke the old tongue, and she is the only person in the March who can carry their request to anyone who matters. That is the Sabuti's clock, step 3, and Gormlaith's own choice: *Powers and Factions*. In the Glen, Sabuti and Tuath alike speak Tuathian only of the oldest kind; anyone else needs her, or a *comprehend languages*.
+**The Glen's Tuath are losing.** Fewer every year, and the Sabuti's priests, who have no need to win quickly, can afford to wait. The man at Cragmoor was a scout, sent to learn whether the old kin still exist and still fight. He has gone back to say they do. Their next envoy will come to Gormlaith by name, because he will ask for the one who spoke the old tongue, and she is the only person in the March who can carry their request to anyone who matters. That is the Sabuti's clock, step 3, and Gormlaith's own choice: *Powers and Factions*. In the Glen, Sabuti and Tuath alike speak Tuathian only of the oldest kind; anyone else needs her, or an *ESP*.
 </div>
 
 The rest of the high country is less strange. The **Cragmoor Hills** are sheep and sky. The **Fennick Hills** are the gnomes', and the gnomes say so with crossbows. The **Greyspine** carries gold in its southern peaks and a troll in its passes, if you believe the trappers. I do not. The hill songs are full of trolls; there is one in every verse about a bridge. There is no troll in any song about the Greyspine, and the shepherds of the eastern valleys, who would have made one up by now, sing nothing about those passes at all. That is not how a people sings about a monster. It is how they sing about soldiers.
 
 <div class="truth" markdown="1">
-**The troll is Greywatch.** **Commander Gaius Corvinus** found a gold seam above the keep in 994, and has worked it since with a dozen men he trusts, shipping the gold out by the keep's own riverboat with the supply returns. A prospector who comes too close meets a patrol, and is found days later, torn up so a troll can be blamed. Eleven have died. The latest, the man with the fist-sized nugget, got as far as an inn on the North Road, and the patrol that followed him killed him there. His sister in Pennath has the nugget, and the map he drew. Corvinus answers to the Duke; the gold is the Duke's by law, and Sarantos would very much like the proof.
+**The troll is Greywatch.** **Commander Quintus Arrius** found a gold seam above the keep in 994, in the north, while every prospector in the March pans the southern peaks where the old tales put it. He has worked it since with a dozen men he trusts, shipping the gold out by the keep's own riverboat with the supply returns. A prospector who comes too close meets a patrol, and is found days later, torn up so a troll can be blamed. Eleven have died. The latest, the man with the fist-sized nugget, got as far as an inn on the North Road, and the patrol that followed him killed him there. His sister in Pennath has the nugget, and the map he drew. Arrius answers to the Duke; the gold is the Duke's by law, and Sarantos would very much like the proof.
 </div>
 
 ### Dún Laoch
@@ -94,7 +94,7 @@ There are three villages on the Glasswater below Kestrel that each say the Hound
 
 All three are wrong.
 
-The songs under the Song say the Hound went down from his own gate, and that he died at the water's edge "where the hill comes down to meet the ford". At Kestrel the Ashbrook Bridge stands on a ford that the Aurelians built over because it was shallow. And in the river wall of Castle Kestrel, three stones from the water gate, there is a tall grey stone laid on its side among the others. Round it, a hand's width from one end, runs a smooth groove, worn all the way round, the height of a man's waist when the stone stood up. I found it eleven years ago, walking by the river with my hand on the wall, as a half-blind old woman may. I have been back once a year since. I have told no one.
+The songs under the Song say the Hound went down from his own gate, and that he died at the water's edge "where the hill comes down to meet the ford". At Kestrel the Ashbrook Bridge stands on a ford that the Aurelians built over because it was shallow. And in the river wall of Castle Kestrel, three stones from the water gate, there is a tall gray stone laid on its side among the others. Round it, a hand's width from one end, runs a smooth groove, worn all the way round, the height of a man's waist when the stone stood up. I found it eleven years ago, walking by the river with my hand on the wall, as a half-blind old woman may. I have been back once a year since. I have told no one.
 
 <div class="verse" markdown="1">
 He went down from his own gate<br>
@@ -105,7 +105,7 @@ and he did not go farther.
 You will ask me why. Because a ford that three villages hold every summer is a better thing than a stone one baron owns. Because the Cult of the Hound would march on Kestrel the day they heard, and a Mysteries baron would have to decide what to do about a thousand young Tuath at his gate. And because I am an old woman, and I have already sung one song that sent young men down a road. I am in no hurry to sing another.
 
 <div class="truth" markdown="1">
-**Gormlaith is right.** The stone in Castle Kestrel's wall is the Hound's stone, and the groove is his belt's. If the truth gets out, the Cult's clock moves a step at once, and when it marches (step 3) it marches on Kestrel to free the stone, not on Brannock, and Rowan Kestrel must give it up, fight his own people, or call on the Duke. Ravenstone, Cloghane and Áthboy will all deny it, together, for the first time in a thousand years. A party that learns it may tell it, sell it, or keep it, as she has. A druid who prays at the stone, or anyone who plants a spear upright beside it, is heard by the Hound as surely as at a shrine. See *The Truth Behind the Faiths*.
+**Gormlaith is right.** The stone in Castle Kestrel's wall is the Hound's stone, and the groove is his belt's. If the truth gets out, the Cult's clock moves a step at once, and when it marches (step 3) it marches on Kestrel to free the stone, not on Brannock, and Rowan Kestrel must give it up, fight his own people, or call on the Duke. Ravenstone, Cloghane and Áthboy will all deny it, together, for the first time in two thousand years. A party that learns it may tell it, sell it, or keep it, as she has. A druid who prays at the stone, or anyone who plants a spear upright beside it, is heard by the Hound as surely as at a shrine. See *The Truth Behind the Faiths*.
 </div>
 
 ### Dún Scáith

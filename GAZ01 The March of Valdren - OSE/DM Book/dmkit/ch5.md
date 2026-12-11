@@ -14,7 +14,9 @@ Hesper Cadwell, *A Ledger of the Charted World*
 {: .attr }
 </div>
 
-The Duchess once asked me what would become of the March if nobody did anything this year: if every quarrel in *Powers and Factions* were simply left to run. I wrote her this. She read it twice, and has not asked me again.
+The Duchess once asked me what would become of the March if nobody did anything this year: if every quarrel in *Powers and Factions* were simply left to run. I wrote her my answer. She read it twice, and has not asked me again.
+
+*The table is the book's, not Sarantos's letter: the year as it will really run, including what he cannot see.*
 
 | Moon | What happens if no one interferes |
 | --- | --- |

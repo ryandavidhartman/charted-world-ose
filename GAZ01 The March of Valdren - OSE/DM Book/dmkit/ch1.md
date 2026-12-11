@@ -33,7 +33,7 @@ Read the faction sheets as the players take an interest in a faction, and the re
 
 Most of this book is told by four people who know the March better than anyone alive. Each tells the part they know best, in their own words, and each opens their chapters with their name and a mark that heads every page they tell. They know of each other, and mention each other in passing; nothing more connects them.
 
-Each of the four is sure of everything they say, and each is wrong about something that matters. Where they are, a **truth** box follows and puts it right. The truth is always canon.
+Each of the four is sure of everything they say, and each is wrong about something that matters. Where they are wrong, a **truth** box follows and puts it right. The truth is always canon.
 
 <img class="portrait" src="img/dm01_portrait_sarantos.jpg" alt="">**Ilias Sarantos**, Keeper of the Duke's Letters (*a ring of keys*). An Aurelian of sixty who came over with the Duke in 970 as a junior clerk and now runs the ducal letters, which is true, and the March's informers, which is the job. He reports to the Duchess. He tells *Powers and Factions*, *The Year Without You* and *Secrets at a Glance*, for the successor he has never trained. **Where he goes wrong:** he thinks everything is politics, and underestimates anyone who acts from belief.
 
@@ -47,7 +47,7 @@ Each of the four is sure of everything they say, and each is wrong about somethi
 Not one of the four knows the whole truth about the March. Between them, they know nearly all of it, and the boxes know the rest.
 </div>
 
-**The book's own voice** has no narrator. It speaks in this chapter, the stat blocks, the rumors, the encounter tables, the map and the appendices: everything you need at the table, set off from the narration. The faction sheets and clocks are Sarantos's own assessments, and the sheet that opens each chapter is its teller's.
+**The book's own voice** has no narrator. It speaks in this chapter, the stat blocks, the rumors, the encounter tables, the map and the appendices: everything you need at the table, set off from the narration. The faction sheets, the clocks and the year's calendar are the book's own too, and always true, even where Sarantos does not know it; his notes after each sheet are his, and can be wrong. The sheet that opens each chapter is its teller's.
 
 **Behind the curtain** is the designers speaking: where an idea came from in GAZ1, the Ulster Cycle or the old Basic modules, and why it changed. It is never canon, and can always be skipped.
 

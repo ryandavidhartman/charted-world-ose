@@ -38,13 +38,13 @@ I have written the evidence first and my opinion after, as I was taught. Where I
 
 *Before me:* never. He has overturned me once, in 998, when I fined a Talon deserter for theft and the Duke pardoned him for the news he brought. He wrote to explain himself, in his own hand. No other lord in the March has ever explained himself to me.
 
-He is fifty-two, broad, going grey, and still rides his own roads. He is honest, patient, and fonder of the Tuath than they believe, and his patience is the March's greatest strength and its greatest danger: he has let his cousin rule Gallowkeep for thirty years rather than give the Emperor an excuse. He sleeps with a sword by the bed. He has since 970.
+He is fifty-two, broad, going gray, and still rides his own roads. He is honest, patient, and fonder of the Tuath than they believe, and his patience is the March's greatest strength and its greatest danger: he has let his cousin rule Gallowkeep for thirty years rather than give the Emperor an excuse. He sleeps with a sword by the bed. He has since 970.
 
 <div class="statblock" markdown="1">
 **Duke Aurek Valdren** · Fighter 14 · Lawful
 {: .sb-name }
 
-AC 6 [13] at court; −1 [20] at war, HP 80, Att sword +2 (1d8+4), THAC0 10 [+9], MV 120' (40'), at war 90' (30'), SV D4 W5 P6 B5 S8, ML 12
+AC 6 [13] at court; −1 [20] at war, HP 80, Att sword +2 (1d8+4), THAC0 10 [+9], MV 120' (40'), at war 60' (20'), SV D4 W5 P6 B5 S8, ML 12
 
 *Gear:* ring of protection +1; at war, plate mail and shield +2.
 </div>
@@ -126,7 +126,7 @@ AC 2 [17], HP 33, Att dagger (1d4), THAC0 14 [+5], MV 120' (40'), SV D8 W9 P8 B1
 **Lord Alexios Korvane** · Fighter 9 · Lawful
 {: .sb-name }
 
-AC 2 [17] in armour, HP 52, Att sword (1d8+2), THAC0 14 [+5], MV 90' (30'), SV D8 W9 P10 B10 S12, ML 11
+AC 2 [17] in armor, HP 52, Att sword (1d8+2), THAC0 14 [+5], MV 120' (40'), in armor 60' (20'), SV D8 W9 P10 B10 S12, ML 11
 </div>
 
 
@@ -146,7 +146,7 @@ He is fifty, silver-haired, generous, and the best company in Glasshaven, and he
 
 AC 4 [15], HP 35, Att sword (1d8+1), THAC0 14 [+5], MV 120' (40'), SV D10 W11 P9 B12 S10, ML 10
 
-*Gear:* ring of protection +1, leather armour under a merchant's coat.
+*Gear:* ring of protection +1, leather armor under a merchant's coat.
 </div>
 
 
@@ -162,7 +162,7 @@ AC 4 [15], HP 35, Att sword (1d8+1), THAC0 14 [+5], MV 120' (40'), SV D10 W11 P9
 **Brión Tighearnach** · Fighter 3 · Chaotic
 {: .sb-name }
 
-AC 9 [10]; 2 [17] in armour, HP 18, Att sword (1d8+1), THAC0 19 [+0], MV 120' (40'), SV D12 W13 P14 B15 S16, ML 6
+AC 9 [10]; 2 [17] in armor, HP 18, Att sword (1d8+1), THAC0 19 [+0], MV 120' (40'), SV D12 W13 P14 B15 S16, ML 6
 </div>
 
 <div class="statblock" markdown="1">
@@ -175,7 +175,7 @@ AC 9 [10], HP 6 (now 2, and falling), Att sword (1d8), THAC0 19 [+0], MV 120' (4
 
 #### Lady Mairéad of Clann Mara
 
-<p class="want"><strong>Wants</strong> to know who betrayed her husband in 970. <strong>Will</strong> trade what she finds for her clan's future, not for blood. <strong>Way in</strong>: she pays for old servants found, old letters read, and a mask.</p>
+<p class="want"><strong>Wants</strong> to know who betrayed her husband in 970. <strong>Will</strong> use what she finds to ruin whoever it names, slowly, and keep her oath to the Duke while she does it. <strong>Way in</strong>: she pays for old servants found, old letters read, and a mask.</p>
 
 *Before me:* in 998, defending a Mara tenant against an Aurelian neighbor's surveyors. She argued the case herself, from the deeds, in Aurelian, and won. The surveyors had not expected a Tuath widow to have read the deeds. She had read them in 971.
 
@@ -185,7 +185,7 @@ She was a year married when Clann Mara rode out. She is fifty now, and lives in 
 **Lady Mairéad** · Normal human · Neutral
 {: .sb-name }
 
-AC 9 [10], HP 4, Att knife (1d4), THAC0 19 [+0], MV 120' (40'), SV D14 W15 P16 B17 S18, ML 11
+AC 9 [10], HP 4, Att knife (1d4), THAC0 20 [−1], MV 120' (40'), SV D14 W15 P16 B17 S18, ML 11
 </div>
 
 
@@ -256,7 +256,7 @@ AC 9 [10], HP 34, Att mace (1d6), THAC0 12 [+7], MV 120' (40'), SV D3 W5 P7 B8 S
 **Alessa Varne** · Cleric 12 · Lawful
 {: .sb-name }
 
-AC 2 [17], HP 39, Att mace +2 (1d6+3), THAC0 14 [+5], MV 90' (30'), SV D6 W7 P9 B11 S9, ML 10
+AC 2 [17], HP 39, Att mace +2 (1d6+3), THAC0 14 [+5], MV 60' (20'), SV D6 W7 P9 B11 S9, ML 10
 
 *Gear:* plate mail.
 </div>
@@ -272,7 +272,7 @@ AC 2 [17], HP 39, Att mace +2 (1d6+3), THAC0 14 [+5], MV 90' (30'), SV D6 W7 P9 
 **Knight-Commander Nikephoros Galanis** · Paladin 11 · Lawful
 {: .sb-name }
 
-AC 0 [19], HP 61, Att sword +1 (1d8+2), THAC0 12 [+7], MV 90' (30'), SV D6 W7 P8 B8 S10, ML 11
+AC 0 [19], HP 61, Att sword +1 (1d8+2), THAC0 12 [+7], MV 60' (20'), SV D4 W5 P6 B6 S8, ML 11
 
 *Gear:* plate mail and shield, a hooded lantern of black iron.
 </div>
@@ -297,7 +297,7 @@ AC 7 [12], HP 26, Att club (1d4), THAC0 17 [+2], MV 120' (40'), SV D9 W10 P12 B1
 **Eithne of the Mara Oak** · Druid 9 · Neutral
 {: .sb-name }
 
-AC 7 [12], HP 34, Att sickle (1d4) or staff (1d6), THAC0 14 [+5], MV 120' (40'), SV D6 W7 P9 B11 S9, ML 11
+AC 7 [12], HP 34, Att sickle (as dagger, 1d4) or staff (1d4), THAC0 14 [+5], MV 120' (40'), SV D6 W7 P9 B11 S9, ML 11
 </div>
 
 
@@ -311,14 +311,14 @@ AC 7 [12], HP 34, Att sickle (1d4) or staff (1d6), THAC0 14 [+5], MV 120' (40'),
 **Patriarch Seanán** · Cleric 9 · Neutral
 {: .sb-name }
 
-AC 9 [10], HP 34, Att staff (1d6), THAC0 14 [+5], MV 120' (40'), SV D6 W7 P9 B11 S9, ML 5
+AC 9 [10], HP 34, Att staff (1d4), THAC0 14 [+5], MV 120' (40'), SV D6 W7 P9 B11 S9, ML 5
 </div>
 
 <div class="statblock" markdown="1">
 **Tadhg Ó Faoláin** · Cleric 3 · Neutral
 {: .sb-name }
 
-AC 7 [12], HP 15, Att hammer (1d4+1), THAC0 19 [+0], MV 120' (40'), SV D11 W12 P14 B16 S15, ML 10
+AC 7 [12], HP 15, Att war hammer (1d6+1), THAC0 19 [+0], MV 120' (40'), SV D11 W12 P14 B16 S15, ML 10
 </div>
 
 
@@ -326,7 +326,7 @@ AC 7 [12], HP 15, Att hammer (1d4+1), THAC0 19 [+0], MV 120' (40'), SV D11 W12 P
 
 #### Baron Konrad von Raske, the Iron Crow
 
-<p class="want"><strong>Wants</strong> the March, with the Emperor's blessing. <strong>Will</strong> provoke the Duke until he strikes. <strong>Way in</strong>: he hires anyone; leaving his service is harder. Full truth: *The Dark of the Land*.</p>
+<p class="want"><strong>Wants</strong> the March, with the Emperor's blessing. <strong>Will</strong> provoke the Duke until he strikes. <strong>Way in</strong>: he hires anyone; leaving his service is harder. Full truth: *Powers and Factions*.</p>
 
 *Before me:* only on paper. I have forty-one warrants for his men and none for him, because a baron may be tried only by the Duke. Refugees from his barony come before me every month, for theft, mostly, and I acquit as many as I can. I have seen the rope marks on their wrists.
 
@@ -334,7 +334,7 @@ AC 7 [12], HP 15, Att hammer (1d4+1), THAC0 19 [+0], MV 120' (40'), SV D11 W12 P
 **Baron Konrad von Raske** · Fighter 12 · Chaotic
 {: .sb-name }
 
-AC 1 [18], HP 72, Att sword +2 (1d8+4), THAC0 12 [+7], MV 90' (30'), SV D6 W7 P8 B8 S10, ML 10
+AC 1 [18], HP 72, Att sword +2 (1d8+4), THAC0 12 [+7], MV 60' (20'), SV D6 W7 P8 B8 S10, ML 10
 
 *Gear:* plate mail +2.
 </div>
@@ -352,7 +352,7 @@ AC 1 [18], HP 72, Att sword +2 (1d8+4), THAC0 12 [+7], MV 90' (30'), SV D6 W7 P8
 
 AC 0 [19], HP 30, Att dagger +2, +3 against spell-casters (1d4+2), THAC0 14 [+5], MV 120' (40'), SV D8 W9 P8 B11 S8, ML 12
 
-*Gear:* bracers of armour AC 2 [17].
+*Gear:* bracers of armour AC 2 [17]; with his Dexterity of 16, AC 0 [19].
 </div>
 
 
@@ -373,7 +373,7 @@ AC 0 [19], HP 30, Att dagger +2, +3 against spell-casters (1d4+2), THAC0 14 [+5]
 | **Hierarch Demetrios Lykaon**, the Temple | A shrine beside every grove, then a summons home. Writes a letter a month | C7; AC 9 [10]; HP 24; THAC0 17; ML 7 |
 | **Melina**, Jorvane's assistant | Jorvane's health, and nobody to know how bad it is | C4; AC 8 [11]; HP 17; THAC0 19; ML 9 |
 | **Donnchadh, Prince of Beggars** | To hear everything. Sells to Tighearnach, and to anyone else who pays | T6; AC 7 [12]; HP 22; THAC0 17; ML 7 |
-| **King Dorvin Knobbelthorn** of Brasshollow | Humans to stay out of his hills | Gnome 8; AC 4 [15]; HP 30; THAC0 14; ML 10 |
+| **King Dorvin Knobbelthorn** of Brasshollow | Humans to stay out of his hills | Gnome 8; AC 4 [15]; HP 30; THAC0 17 [+2]; ML 10 |
 | **Cornelius Ostorius**, the Emperor's ambassador | A tidy report on the Duke, and a quiet posting after it | F7; AC 0 [19]; HP 33; THAC0 14; ML 9 |
 
 </div>
