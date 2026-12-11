@@ -281,6 +281,18 @@ def text(xy, s_, f, fill, anchor='la', halo=True, angle=0):
     if halo: d.text(xy, s_, font=f, fill=PAPER + (235,), anchor=anchor, stroke_width=round(1.8 * SS), stroke_fill=PAPER + (235,))
     d.text(xy, s_, font=f, fill=fill, anchor=anchor)
 
+# ---- hex numbers (a referee's map): CCRR, columns left to right, rows top to bottom ---------------
+# Columns are j; the row is i + j//2 counted from the first column, so odd columns sit half a hex lower.
+if spec.get('hex_ids'):
+    vis = [(i, j) for (i, j) in CEN if cx0 + 4 < centre(i, j)[0] < cx1 - 4 and cy0 + 4 < centre(i, j)[1] < cy1 - 4]
+    j0 = min(j for _, j in vis); r0 = min(i + (j - j0) // 2 for i, j in vis)
+    HEXID = {(i, j): f'{j - j0 + 1:02d}{i + (j - j0) // 2 - r0 + 1:02d}' for i, j in vis}
+    fid = font('serif', spec.get('hex_id_size', 4.2)); hh = float(np.hypot(*A)) / 2
+    for (i, j), n in HEXID.items():
+        c = centre(i, j); x, y = P(c[0], c[1] - hh * 0.80)
+        d.text((x, y), n, font=fid, fill=INK + (120,), anchor='mt')
+    json.dump({n: [float(v) for v in centre(*k)] for k, n in HEXID.items()}, open(out_path.rsplit('.', 1)[0] + '_hexes.json', 'w'))
+
 ink = INK; red = tuple(C['border'])
 def mark(x, y, k):
     u = SS * spec['scale']
@@ -345,6 +357,12 @@ if lg:
          'h': lambda: hill(x, y + 1 * u, s * 0.8, True), 'M': lambda: peak(x, y + 2 * u, s * 0.6, True, np.random.default_rng(1)),
          'm': lambda: tuft(x, y + 2 * u, s * 0.9, True), 's': lambda: marsh(x, y - 2 * u, s * 0.8, True), 'c': lambda: None}[t_]()
         text((x + 14 * u, y), name, fl, ink, anchor='lm', halo=False)
+
+# ---- keyed sites (a referee's map): red numbered discs -------------------------------------------
+for ks in spec.get('keyed', []):
+    x, y = P(*ks['at']); u = SS * spec['scale']; r_ = 14 * u
+    d.ellipse((x - r_, y - r_, x + r_, y + r_), fill=red, outline=PAPER, width=round(1.2 * u))
+    text((x, y + 0.3 * u), str(ks['n']), font('serif_bold', 6.5), PAPER, anchor='mm', halo=False)
 
 # ---- compass and scale bar ------------------------------------------------------------------------
 cp = spec['compass']; x, y = P(*cp['at']); r = cp['r'] * K

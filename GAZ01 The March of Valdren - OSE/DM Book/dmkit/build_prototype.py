@@ -54,7 +54,7 @@ for part in re.split(r'(?=<h2[^>]*>)', body)[1:]:
     else:
         # a faction block (an optional ### heading, then a sheet and/or clock) runs across the
         # page anywhere in a chapter; the text between blocks goes in two columns
-        block = r'((?:<h3[^>]*>(?:(?!</h3>).)*</h3>\s*)?(?:<div class="(?:sheet|clock|lesser|secrets)">.*?</div>\s*|<figure class="plate">.*?</figure>\s*)+)'
+        block = r'((?:<h3[^>]*>(?:(?!</h3>).)*</h3>\s*)?(?:<div class="(?:sheet|clock|lesser|secrets|mapkey|enc)">.*?</div>\s*|<figure class="plate">.*?</figure>\s*)+)'
         parts = re.split(block, rest, flags=re.S)
         body_html = top + ''.join(
             (f'<div class="fullblock">{p}</div>' if i % 2 else (f'<div class="cols">{p}</div>' if p.strip() else ''))

@@ -11,6 +11,9 @@ outlines and steps are in `../NEXT_STEPS.md` item 12; the names are in
   one as painted for the October drafts) and
   `valdren_overview_map.png` and `valdren_detail_map.png` (our redraws of
   GAZ1's overview map and its big hex map).
+  The DM's Book's own art is in `DM Book/images/`, including
+  `valdren_dm_map.png`, the referee's map (the detail map with hex numbers and
+  keyed sites: `tools/redraw/gaz01_detail_dm.json`).
 - Sources (not in git, in `../reference/gaz01/`): TSR's GAZ1 PDF and map
   scans, the October 2026 drafts (pre-rename; a quarry, not a source of
   canon), and the images those drafts used, which are GAZ1's own art.

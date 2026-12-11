@@ -1651,6 +1651,19 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    the width, 8 pt type, and the table may break across pages. Spot 25 (the box with three locks)
    rendered and placed 2026-12-10 (top cropped and faded by hand to drop a beard; see the prompt file). Next: ch. 14 *Appendices* (the keyed referee map, encounter tables, the
    condensed timeline, index).
+   **Ch. 14 Appendices drafted 2026-12-10** (`dmkit/ch14.md`, 6 pp. now, 7 with the index; budget 7):
+   A, the referee's map: our redraw of GAZ1's hex map with every hex numbered (CCRR, column then
+   row; odd columns sit half a hex lower) and twenty places keyed in red, then the key (hex, place,
+   what is there, chapter). `tools/redraw/redraw_detail.py` gained `hex_ids` and `keyed` spec keys;
+   the spec is `tools/redraw/gaz01_detail_dm.json` (adds Ravenstone, Cloghane and Áthboy as villages
+   on the river below Kestrel); output `DM Book/images/valdren_dm_map.png`, rotated into
+   `dmkit/img/dm_map_referee.jpg` as a full-page plate. B, encounters: OSE check chances by
+   terrain, then six tables (roads, forests, hills and moors, mountains, the Rotmire and rivers,
+   coast and sea), each result with what they want, tied to the book's factions. C, the March in
+   one table: what is told beside what happened, 1000 BC to 1000 AC (Ciarán c. 700, Varkoszy
+   c. 800, Telamon 912). New `mapkey` and `enc` table classes. D, the index: a placeholder; it
+   needs the whole book assembled. Next: assemble the DM's Book (build.py, cover, contents, the
+   index), then the review rounds.
 
 **Player's Guide outline (~32 pp.)**: what a native knows, no secrets.
 1. Welcome to the March (1)
