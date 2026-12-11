@@ -47,7 +47,7 @@ Each of the four is sure of everything they say, and each is wrong about somethi
 Not one of the four knows the whole truth about the March. Between them, they know nearly all of it, and the boxes know the rest.
 </div>
 
-**The book's own voice** has no narrator. It speaks in this chapter, the stat blocks, the faction sheets and clocks, the rumors, the encounter tables, the map and the appendices: everything you need at the table, set off from the narration.
+**The book's own voice** has no narrator. It speaks in this chapter, the stat blocks, the rumors, the encounter tables, the map and the appendices: everything you need at the table, set off from the narration. The faction sheets and clocks are Sarantos's own assessments, and the sheet that opens each chapter is its teller's.
 
 **Behind the curtain** is the designers speaking: where an idea came from in GAZ1, the Ulster Cycle or the old Basic modules, and why it changed. It is never canon, and can always be skipped.
 
@@ -57,9 +57,9 @@ GAZ1 was told in one voice, an encyclopedia's. This book is told by four people 
 
 ### Faction sheets and clocks
 
-Each faction in *Powers and Factions* opens with a sheet: its **public face**, its **private aim**, its **resources**, its **internal split**, what it is **doing now**, the **escalation trigger** that makes it act at once, and **two ways in** for the party. Under the sheet is its **clock**, four steps from where things stand to where they break.
+Each faction in *Powers and Factions* opens with a sheet: its **public face**, its **private aim**, its **resources**, its **internal split**, what it is **doing now**, the **escalation trigger** that makes it act at once, **two ways in** for the party, and what **stops it**. Under the sheet is its **clock**, four steps from where things stand to where they break.
 
-The clock starts at step 1 when play begins. Advance it a step each season the party leaves the faction alone, and at once when the trigger is pulled. Step 4 is the faction's aim achieved, or its plan come to a crisis. The party stops a clock by taking one of the two ways in, and sets it back a step by undoing what the last step did. *The Year Without You* lays every clock out on one calendar, so you can see what happens when.
+The clock starts at step 1 when play begins on 1 Dawnmoon 1000. *The Year Without You* gives the date of every step, if the party does nothing: use those dates. Pull a faction's trigger and its clock moves a step at once. Step 4 is the faction's aim achieved, or its plan come to a crisis. A way in is how the party gets mixed up in a faction's business, and it does not stop anything by itself; the **stops it** line is the deed that halts the clock for good. Undoing what the last step did sets the clock back one. If your campaign runs past the calendar's year, move each clock a step a season.
 
 ### The usual things
 

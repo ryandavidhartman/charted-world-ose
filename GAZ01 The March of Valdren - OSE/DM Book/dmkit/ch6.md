@@ -20,7 +20,7 @@ Hesper Cadwell, *A Ledger of the Charted World*
 |---|---|
 | **How an entry runs** | A line for the table: what they want, what they will do, and the way in. Then Ruadhán's case notes, evidence first. Then the stat block. Gazetteer levels above 14 are capped at 14 (the Charted World *DM's Book*). |
 | **If you learn only five** | The Duchess, Anluan Ó Ruairc, Brión Tighearnach, Lady Mairéad and Patriarch Orsinius: the people whose next move turns a clock. |
-| **Kept elsewhere** | Lord Ciarán and the March's dead: *The Dark of the Land*, with the Iron Crow's officers. Sparrow and the Low Court: *Powers and Factions*. |
+| **Kept elsewhere** | Lord Ciarán and the March's dead: *The Dark of the Land*. The Iron Crow's officers are with their baron, in *Powers and Factions*. Sparrow and the Low Court: *Powers and Factions*. |
 
 </div>
 
@@ -120,7 +120,7 @@ AC 2 [17], HP 33, Att dagger (1d4), THAC0 14 [+5], MV 120' (40'), SV D8 W9 P8 B1
 
 <p class="want"><strong>Wants</strong> the Iron Crow broken, and his cousin the Duke to stop waiting. <strong>Will</strong> march without orders if pushed (*Powers and Factions*, the Duke's Court). <strong>Way in</strong>: soldiers' talk; he trusts anyone who has fought the Crow.</p>
 
-*Before me:* as a plaintiff, in 999, against a Brackwood farmer who called him "the Duke's dog" in a tavern. He wanted the man flogged. I fined the farmer a shilling. Korvane paid it for him, and told him he had called it wrong: the Duke is the dog, and Korvane the one straining at the leash.
+*Before me:* as a plaintiff, in 999, against a Brackwood farmer who called him "the Duke's dog" in a tavern. He wanted the man flogged. I fined the farmer a tower. Korvane paid it for him, and told him he had called it wrong: the Duke is the dog, and Korvane the one straining at the leash.
 
 <div class="statblock" markdown="1">
 **Lord Alexios Korvane** · Fighter 9 · Lawful
@@ -241,7 +241,7 @@ AC 2 [17], HP 48, Att mace +1 (1d6+2), THAC0 12 [+7], MV 120' (40'), SV D3 W5 P7
 
 <p class="want"><strong>Edric</strong> wants Tairsey quiet and the Mysteries gentle. <strong>Alessa</strong> wants the March's sick and haunted seen to, and has no time for politics. <strong>Way in</strong>: Tairsey's order is strict and its baron fair; Alessa needs escorts to the far villages.</p>
 
-*Before me:* never. In Tairsey the baron judges his own cases, from a chair in the market, and I have never yet heard of one overturned. He is in his sixties, a patriarch of the Mysteries and the Duke's oldest friend, and he would rather plant a garden than win an argument, which is why he may lose the one that matters.
+*Before me:* never. In Tairsey the baron judges his own cases, from a chair in the market, and I have never yet heard of one overturned. He is in his sixties, a patriarch of the Mysteries and one of the Duke's oldest friends, and he would rather plant a garden than win an argument, which is why he may lose the one that matters.
 
 His niece Alessa is the March's best healer, and the villages send for her before they send to Glasshaven. She rides alone. She has laid more ghosts than some Grey Lantern knights, and she does it without a sermon, which is why the villages let her in.
 
@@ -398,5 +398,5 @@ Every name here has stood in front of me or near me, and I have written what I s
 If you take my circuit, you will be asked, at every assize, whose side you are on. Answer: the law's. Nobody will believe you. Answer it anyway.
 
 <div class="curtain" markdown="1">
-GAZ1's Section E characters, renamed (`name-mapping.md`), in its own levels and gear, capped at 14. Galanis, Eithne, Lykaon and Tadhg are new; so is the Grey Lantern's paladin, where GAZ1's Order of the Griffon fields clerics and fighters.
+GAZ1's Section E characters, renamed, in its own levels and gear, capped at 14. Galanis, Eithne, Lykaon and Tadhg are new; so is the Grey Lantern's paladin, where GAZ1's Order of the Griffon fields clerics and fighters.
 </div>

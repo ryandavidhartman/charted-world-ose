@@ -20,7 +20,7 @@ Hesper Cadwell, *A Ledger of the Charted World*
 |---|---|
 | **What this chapter settles** | The real Ford of the Bolga is at Kestrel, under the Ashbrook Bridge, and the Hound's stone is in the castle wall. Dún Laoch lies under the castle too. The Greyspine "troll" is Greywatch's own garrison. The charcoal burners are alive. Dún Scáith's ruin on the coast is the shore-fort where Scáthach's bridge begins. |
 | **Still loaded** | The ford at Kestrel would hand the Cult of the Hound a shrine in a Mysteries baron's castle. The Glen's Tuath speak a tongue only Gormlaith can follow. Greywatch's commander has killed eleven men for a gold seam. |
-| **Where it goes next** | *Powers and Factions* (the Cult, the Sabuti); *The Towns in Depth* (Kestrel); *The Dark of the Land* (the moors, the Rotmire, Varkoszy Keep). |
+| **Where it goes next** | *Powers and Factions* (the Cult, the Sabuti); *The Towns in Depth* (Kestrel); *The Dark of the Land* (the moors, Varkoszy Keep); *Appendices* (the Rotmire's encounters). |
 
 </div>
 
@@ -28,13 +28,13 @@ Hesper Cadwell, *A Ledger of the Charted World*
 
 | Place | Who holds it | What is wrong in 1000 AC | Way in |
 |---|---|---|---|
-| **The Gloamwood** | Goblins, hobgoblins; the Ithiel at its heart | The hobgoblins are making steel, and the burners are burning for them | The smith at Rathmore pays 20 gp to know why |
+| **The Gloamwood** | Goblins, hobgoblins; the Ithiel by the lake on its northern edge | The hobgoblins are making steel, and the burners are burning for them | The smith at Rathmore pays 20 gp to know why |
 | **Lough Aisling** | The Ithiel | A Collegium wizard went to see her heart's desire and stayed | Her brother is hiring |
 | **The Corrachs** | Shepherds in summer; the Duke at the passes | The Sabuti watchers are on the passes, and the Glen's Tuath are coming down | Ronan the shepherd, two silver a day |
 | **The Greyspine** | Greywatch's garrison | Prospectors die, and a troll gets the blame | The dead man's nugget, and his sister |
 | **Kestrel's ford** | Baron Rowan Kestrel, without knowing it | The baron is digging new cellars | Gormlaith, if she trusts you |
 | **The three fords** | Ravenstone, Cloghane, Áthboy | Ford Day ends in blood more years than not | Any of them, any Embermoon |
-| **Dún Scáith** | Scáthach | The Iron Crow is sending its officers to the bridge | A Tuath girl who wants to cross |
+| **Dún Scáith** | Scáthach | The Iron Crow is sending his officers to the bridge | A Tuath girl who wants to cross |
 
 </div>
 
@@ -51,12 +51,12 @@ The Gloamwood is the oldest forest in the March and the least forgiving. My teac
 The hobgoblins follow one chief, **Ghazrak**, who is older than any hobgoblin should be and has learned patience. Last year his people did something no goblin-kind in the Gloamwood has done in my lifetime: they built a forge.
 
 <div class="truth" markdown="1">
-**The charcoal burners are alive.** Ghazrak's hobgoblins took the burners' camp in Seedmoon, and keep the six men and their families at work, burning charcoal for a forge in an old quarry two days into the wood. The ore comes down from a hill-vein the gnomes abandoned. The hobgoblins are making steel, badly so far, and better every month. Ghazrak means to arm every goblin band in the Gloamwood and take the East Road, and the Iron Crow has a man in his camp, haggling. The burners have been told their children die if anyone runs. One already has. Brannock is not the only place on the Crow's map.
+**The charcoal burners are alive.** Ghazrak's hobgoblins took the burners' camp a fortnight before the New Year, and keep the six men and their families at work, burning charcoal for a forge in an old quarry two days into the wood. The ore comes down from a hill-vein the gnomes abandoned. The hobgoblins are making steel, badly so far, and better every month. Ghazrak means to arm every goblin band in the Gloamwood and take the East Road, and the Iron Crow has a man in his camp, haggling. The burners have been told their children die if anyone runs. One already has. Brannock is not the only place on the Crow's map.
 </div>
 
 The Gloamwood's druids keep more watches than any other grove's: seven hollows where nothing grows, in a forest where everything grows. They sit by each at the dark of the moon. The goblins stay away from all seven, which is the one thing they and I agree on.
 
-**Lough Aisling** lies where the Gloamwood climbs into the hills, a long, still lake that shows you your heart's desire if you look into it at dawn. It does. I looked at it once, at twenty, and saw my teacher alive again, and I came away. The **Ithiel** live on its far shore, and they do not keep the lake from anyone. They watch who comes back. This spring a young Collegium wizard went up to look, and has not come down; her brother has offered fifty crowns to anyone who brings her home, and the Ithiel will tell you, politely, that she is perfectly well, and very happy, and thinner every day.
+**Lough Aisling** lies where the Gloamwood climbs into the hills, a long, still lake that shows you your heart's desire if you look into it at dawn. It does. I looked at it once, at twenty, and saw my teacher alive again, and I came away. The **Ithiel** live on its far shore, and they do not keep the lake from anyone. They watch who comes back. This spring a young Collegium wizard went up to look, and has not come down; her brother has offered fifty hounds to anyone who brings her home, and the Ithiel will tell you, politely, that she is perfectly well, and very happy, and thinner every day.
 
 ### The Corrachs and the Sealed Glen
 
@@ -83,7 +83,7 @@ The Song says the Hound's city was abandoned after the ford, and that no one has
 The songs under the Song are plainer. They call the Hound's city "the house where two waters meet", and its people "the watchers at the meeting of waters", and they say the Hound went down from his own gate to the ford. There is one place in the March where two waters meet below a hill that would hold a town: the fork where the Ashbrook comes into the Glasswater. The Aurelians built Kestrel there thirty years ago because it was a good place for a castle. So it was. It had been one before.
 
 <div class="truth" markdown="1">
-**Dún Laoch lies under Castle Kestrel,** under twenty feet of silt and rubble. When the castle was built, the old baron's masons found cut stone and Tuath carving in the footings and used it in the walls without asking what it was. Rowan Kestrel is deepening his cellars this year for a new storehouse; by Brightmoon his diggers will break into its upper halls, and word will be all over the March in a week (*More Adventures*, *Under Castle Kestrel*). In its lowest hall, under rubble, is a well with a stone lid, like the one under the Mara Oak. Dún Laoch kept a watch over what sleeps beneath the rivers, the oldest of the watches and the first to lapse when the city died. No one has sat by that well for two thousand years. See *The Towns in Depth*, Kestrel.
+**Dún Laoch lies under Castle Kestrel,** under twenty feet of silt and rubble. When the castle was built, the old baron's masons found cut stone and Tuath carving in the footings and used it in the walls without asking what it was. Rowan Kestrel is deepening his cellars this year for a new storehouse; by Brightmoon his diggers will break into its upper halls, and word will be all over the March in a week (*More Adventures*, *Under Castle Kestrel*). Its lowest hall is a watch-place: a black pool where the two rivers seep through the rock, and a stone bench beside it. Dún Laoch kept a watch there over what sleeps beneath the rivers, the oldest of the watches and the first to lapse when the city died. No one has sat on that bench for two thousand years. See *The Towns in Depth*, Kestrel.
 </div>
 
 ### The real ford
@@ -94,7 +94,7 @@ There are three villages on the Glasswater below Kestrel that each say the Hound
 
 All three are wrong.
 
-The songs under the Song say the Hound went down from his own gate, and that he died at the water's edge "where the hill comes down to meet the ford". At Kestrel the Ashbrook Bridge stands on a ford that the Aurelians built over because it was shallow. And in the river wall of Castle Kestrel, three stones from the water gate, there is a tall grey stone laid on its side among the others. Round it, a hand's width from one end, runs a smooth groove, worn all the way round, the height of a man's waist when the stone stood up. I found it eleven years ago, walking by the river with my hand on the wall, as an old blind woman may. I have been back once a year since. I have told no one.
+The songs under the Song say the Hound went down from his own gate, and that he died at the water's edge "where the hill comes down to meet the ford". At Kestrel the Ashbrook Bridge stands on a ford that the Aurelians built over because it was shallow. And in the river wall of Castle Kestrel, three stones from the water gate, there is a tall grey stone laid on its side among the others. Round it, a hand's width from one end, runs a smooth groove, worn all the way round, the height of a man's waist when the stone stood up. I found it eleven years ago, walking by the river with my hand on the wall, as a half-blind old woman may. I have been back once a year since. I have told no one.
 
 <div class="verse" markdown="1">
 He went down from his own gate<br>
@@ -105,7 +105,7 @@ and he did not go farther.
 You will ask me why. Because a ford that three villages hold every summer is a better thing than a stone one baron owns. Because the Cult of the Hound would march on Kestrel the day they heard, and a Mysteries baron would have to decide what to do about a thousand young Tuath at his gate. And because I am an old woman, and I have already sung one song that sent young men down a road. I am in no hurry to sing another.
 
 <div class="truth" markdown="1">
-**Gormlaith is right.** The stone in Castle Kestrel's wall is the Hound's stone, and the groove is his belt's. If the truth gets out, the Cult's clock jumps to step 3: the march goes to Kestrel to free the stone, not to Brannock, and Rowan Kestrel must give it up, fight his own people, or call on the Duke. Ravenstone, Cloghane and Áthboy will all deny it, together, for the first time in a thousand years. A party that learns it may tell it, sell it, or keep it, as she has. A druid who prays at the stone, or anyone who plants a spear upright beside it, is heard by the Hound as surely as at a shrine. See *The Truth Behind the Faiths*.
+**Gormlaith is right.** The stone in Castle Kestrel's wall is the Hound's stone, and the groove is his belt's. If the truth gets out, the Cult's clock moves a step at once, and when it marches (step 3) it marches on Kestrel to free the stone, not on Brannock, and Rowan Kestrel must give it up, fight his own people, or call on the Duke. Ravenstone, Cloghane and Áthboy will all deny it, together, for the first time in a thousand years. A party that learns it may tell it, sell it, or keep it, as she has. A druid who prays at the stone, or anyone who plants a spear upright beside it, is heard by the Hound as surely as at a shrine. See *The Truth Behind the Faiths*.
 </div>
 
 ### Dún Scáith
@@ -119,12 +119,12 @@ Women who take up the spear leave rings of braided hair on the last stone. The t
 I saw the island once, at nineteen, the summer I was made a bard. I was sitting on the wall at dawn, making a verse, and the mist drew back. I saw the bridge, high and narrow, and the walls at its end, and someone on them, looking at me. I did not go. I was not a warrior, and I knew it, and that is the only answer she wants from someone like me. I have never made a better verse than the one I made walking home.
 
 <div class="truth" markdown="1">
-**Scáthach is there, and choosing.** Her bridge throws off anyone she has not invited (no save). This year the Iron Crow has been sending its young officers to the headland, and she has let one across: **Ensign Konstans Vell**, who will come back in Mistmoon with a feat the baron wants taught to his Talons. A Tuath girl of Dromore, **Niamh ní Lorcáin**, means to try the crossing before he does, and wants witnesses. See *Gods of the Charted World*, Scáthach.
+**Scáthach is there, and choosing.** Her bridge throws off anyone she has not invited (no save). This year the Iron Crow has been sending his young officers to the headland, and she has let one across: **Ensign Konstans Vell**, who will come back in Mistmoon with a feat the baron wants taught to his Talons. A Tuath girl of Dromore, **Niamh ní Lorcáin**, means to try the crossing before he does, and wants witnesses. See *Gods of the Charted World*, Scáthach.
 </div>
 
 ### What I have not told you
 
-The moors above Kestrel howl at night; the Rotmire has things under its water; Varkoszy Keep keeps its guests. Those are Sorcha's, and she is welcome to them. I sing what the land remembers, and those places remember nothing I would sing.
+The moors above Kestrel howl at night; the Rotmire has things under its water (*Appendices*, encounters); Varkoszy Keep keeps its guests. Those are Sorcha's, and she is welcome to them. I sing what the land remembers, and those places remember nothing I would sing.
 
 <div class="curtain" markdown="1">
 GAZ1's Dymrak Forest (the Gloamwood), the Lake of Lost Dreams and its Vyalia elves (Lough Aisling and the Ithiel), the Lost Valley of module B10 (the Sealed Glen), Castellan Keep (Greywatch), Lavv under Kelvin (Dún Laoch under Kestrel), the Volaga (the Bolga) and Petra's Krakatos (Dún Scáith's shore-fort). GAZ1 puts Lavv under Castle Kelvin, and gives the baron's diggers its discovery as an adventure; here it is a clock. The ford at Kestrel, the hobgoblins' forge and Greywatch's gold are new.

@@ -18,7 +18,7 @@ Hesper Cadwell, *A Ledger of the Charted World*
 
 | | |
 |---|---|
-| **What this chapter settles** | Lord Ciarán has ruled Dubhros for three hundred years, and the village keeps him because he keeps it. He killed the last knight sent there alone, by touch. He has three coffins, and on moonless nights he is away from all of them. The last lord of Varkoszy refused to die and cannot leave his ruin. A boy in a byre near Kestrel is the moor's second wolf. The hill-fort dead are oath-keepers. The river-women are not dead at all. |
+| **What this chapter settles** | Lord Ciarán has ruled Dubhros for three hundred years, and the village keeps him because he keeps it. He killed the last knight sent there alone, by touch. He has three coffins at home and a fourth at Gallowkeep, where he spends the dark of each moon. The last lord of Varkoszy refused to die and cannot leave his ruin. A boy in a byre near Kestrel is the moor's second wolf. The hill-fort dead are oath-keepers. The river-women are not dead at all. |
 | **Still loaded** | If the order rides on Dubhros while Ciarán is away, it will be fighting the village, not him. Sorcha has kept the wolf-boy secret from her own order for a year. The Alderwash is still at feud with the Grey Lantern. |
 | **Where it goes next** | *Powers and Factions* (the Grey Lantern, the Iron Crow); *The Truth Behind the Faiths* (the spirits); *The Dead Man Who Comes Home*, which is my case. |
 
@@ -33,7 +33,7 @@ Hesper Cadwell, *A Ledger of the Charted World*
 | **The river-women** | Fords and mill-races | Spirits of place, not souls | Not the Mysteries' rites. An offering, from a Tuath hand |
 | **The moor wolves** | North-east of Kestrel | Lochlann the trapper and the boy he bit | Silver; *cure disease* from a cleric of 11th level |
 | **The last lord of Varkoszy** | Varkoszy Keep, by Brannock | A vampire who refused to die, tied to his ruin | Sunlight, a stake, and three knights who will not run |
-| **Lord Ciarán** | Dubhros; Gallowkeep on moonless nights | A vampire three hundred years in his own village | His three coffins, blessed, on a moonless night |
+| **Lord Ciarán** | Dubhros; Gallowkeep on moonless nights | A vampire three hundred years in his own village | All four of his coffins blessed, three at home while he is away, then the one at Gallowkeep |
 
 </div>
 
@@ -69,10 +69,10 @@ Something howls on the moors north-east of Kestrel in autumn, and the people of 
 
 *Kestrel, Mistmoon 999.* A Weirs widow, Úna, came to me at the Lantern's door in Kestrel by night, and asked me to come and see her son and to bring no one. I went. Her boy Fintan is twelve. In the byre behind her house there is an iron ring set into the wall, and a chain on it, and on the three nights of each full moon she chains him there and sits up with him till dawn, and in the morning she washes the blood out of his hair. He was bitten in Haymoon, on the moors, gathering heather for thatch. She has told no one, because she knows what the order does with werewolves.
 
-I know what the order does with werewolves too. I have done it. I sat in that byre for three nights, and on the third I went home and did not report it, and I have not reported it since. A cleric of the eleventh rank or higher can lift the curse with a prayer against disease. There are four in the March, and three of them are the Mysteries' patriarchs, who would cure him and then take him for the order, which is what they did with me. The fourth is Alessa Varne, who rides alone and does not preach. I have written to her twice. She has been in the hills.
+I know what the order does with werewolves too. I have done it. I sat in that byre for three nights, and on the third I went home and did not report it, and I have not reported it since. A cleric of the eleventh rank or higher can lift the curse with a prayer against disease. There are four in the March, and three of them are the Mysteries' patriarchs, who would cure him and then take him into the order, as they took me. The fourth is Alessa Varne, who rides alone and does not preach. I have written to her twice. She has been in the hills.
 
 <div class="truth" markdown="1">
-**The chain is going.** Úna's ring was set in old mortar, and it is working loose; at the full moon nearest Samhain, 1000, it comes out of the wall. The other wolf is **Lochlann**, a trapper who has lived alone on the moors for nine years with Ghursag's gift, and who bit the boy on purpose: he wants a pack, and he comes to the edge of the Weirs at each full moon to call him. If Fintan runs with him once, he will not come back to the byre. Alessa Varne (*People of the March*) will come to Kestrel for this if someone finds her and asks; her cure costs nothing, and she will keep the secret.
+**The chain is going.** Úna's ring was set in old mortar, and it is working loose; at the full moon nearest Samhain, 1000, it comes out of the wall. The other wolf is **Lochlann**, a trapper who has lived alone on the moors for nine years with the wolf's curse, and who bit the boy on purpose: he wants a pack, and he comes to the edge of the Weirs at each full moon to call him. If Fintan runs with him once, he will not come back to the byre. Alessa Varne (*People of the March*) will come to Kestrel for this if someone finds her and asks; her cure costs nothing, and she will keep the secret.
 </div>
 
 <div class="statblock" markdown="1">
@@ -102,8 +102,10 @@ He is the last lord of Varkoszy. He is mad, and he is clever, and he has had two
 
 AC 2 [17], HD 8** (36hp), Att touch (1d10 + energy drain) or gaze (charm, save at −2), THAC0 12 [+7], MV 120' (40'), SV D8 W9 P10 B10 S12, ML 11
 
-As OSE's vampire; he talks while he fights, about his family, his horses and his guests, and a character who answers him must save versus spells or be charmed. Cannot go farther than a night's travel from the keep. Hidden chamber: his coffin and treasure (TT F, three times). With him: 2d4 ghouls.
+As OSE's vampire; he talks while he fights, about his family, his horses and his guests, and a character who answers him must save versus spells or be charmed. He cannot be away from the keep more than a day and a night. Hidden chamber: his coffin and treasure (TT F, three times). With him: 2d4 ghouls.
 </div>
+
+**The keep, for the referee.** (1) *The north wall:* the fallen stretch, the easy way in; the gatehouse gap is overgrown with briars that hide a pit. (2) *The courtyard:* the chimney, and the well, whose water is good. (3) *The heap:* between the fallen stones a sloping shaft goes down thirty feet. (4) *The cavern:* a great natural cave, bats in the roof; each turn, on a 1 in 6, the lord comes out of the dark talking, by day or night. (5) *The pool chamber:* 2d4 ghouls lying in the shallows, more each year from Brannock's missing. (6) *The stone that moves:* a block beyond the pool that turns on a pivot when pushed at its left edge; behind it, the lord's coffin and his treasure. He fights hardest here.
 
 ### Dubhros
 
@@ -111,16 +113,16 @@ Dubhros is the most pleasant village in the March. It lies in the woods west of 
 
 *Dubhros, Harvestmoon 998.* I found Sir Aelius Dorotheos on the road at the edge of the village at dawn, sitting with his back to a milestone, with his lantern beside him, out. He was twenty-two. He had been sent to look at Dubhros, by the Knight-Commander, alone, against my advice. There was no wound on him anywhere. The villagers who came out to look at him did not look surprised, and did not look sorry; they looked afraid of me. I said "Dubhros" twice at the inquest, and then nothing. I had no proof. I have more now.
 
-The lord is **Ciarán of Dubhros**, who is the latest, the village says, of a long line of Ciaráns. There is no portrait of any earlier Ciarán in the house, which is unusual in a long line. A squad of Aurelian soldiers was quartered in Dubhros when the empire took the coast in 900, and vanished in a month, and the empire did not send another. Seven lanterns hang on the wall of our chapel for knights who died at Dubhros. Aelius was the seventh. The Knight-Commander has a young man in mind for the eighth, and has not asked my advice this time. He is a vampire, and he must be destroyed, and the village is his first victim.
+The lord is **Ciarán of Dubhros**, who is the latest, the village says, of a long line of Ciaráns. There is no portrait of any earlier Ciarán in the house, which is unusual in a long line. A squad of Aurelian soldiers was quartered in Dubhros when the empire took the coast in 900, and vanished in a month, and the empire did not send another. Seven lanterns hang on the wall of our chapel for knights who died at Dubhros. Aelius was the seventh. The Knight-Commander has a young man in mind for the eighth, and has not asked my advice this time. Ciarán is a vampire, and he must be destroyed, and the village is his first victim.
 
 <div class="truth" markdown="1">
 **Ciarán is the village's choice.** He has ruled Dubhros for three hundred years and judged it harshly and fairly, and he feeds on the ones his own court condemns: thieves, killers, the man who beat his wife once too often. Dubhros has no crime because the penalty is known. In return he has kept every raider, tax-farmer and soldier off its fields for three centuries, and the village keeps his secret by choice, every household of it. Sorcha is right about what he is and wrong about who his victims are. He killed Aelius himself; a vampire's touch drains a life without a mark. If Galanis sends another knight alone (the Grey Lantern's clock, step 2), Ciarán will kill him too.
 </div>
 
-What I know of his habits I have from a Dubhros girl who left to marry in Brannock and was frightened enough to talk. He leaves on moonless nights, two hours after dusk, and he is home before the cock. He goes to Gallowkeep, through the woods, and on those nights every coffin he owns lies empty. She knew where two of them are: under the manor, and in the crypt of the old church. The third, she said, the village does not tell even its children, and then she would not say anything more.
+What I know of his habits I have from a Dubhros girl who left to marry in Brannock and was frightened enough to talk. He leaves at the dark of each moon, two hours after dusk, in a closed coach with black horses, and he is gone three nights. He goes to Gallowkeep, and while he is gone every coffin he owns in Dubhros lies empty. She knew where two of them are: under the manor, and in the crypt of the old church. The third, she said, the village does not tell even its children, and then she would not say anything more.
 
 <div class="truth" markdown="1">
-**The coffins are the way.** A vampire cannot rest in a blessed coffin. On a moonless night, while Ciarán is at Gallowkeep, a party that blesses all three of his coffins leaves him nowhere to lie at dawn, and the sunrise does the rest. The third coffin is under the floor of the miller's house, and the miller will die before he gives it up; finding it means turning one household of Dubhros against the rest. But the order's plan, if it is left to Galanis, is to ride on Dubhros in force (the Grey Lantern's clock, step 3), and on a moonless night Ciarán is at Gallowkeep, and the knights meet the villagers instead, with pitchforks, at their own doors, defending their lord. Every Tuath in the March will hear how that ends.
+**The coffins are the way.** A vampire cannot rest in a blessed coffin. While Ciarán is at Gallowkeep, a party can bless all three of his coffins at home. That is half the work: he has a fourth, of Dubhros earth, in the windowless room at Gallowkeep, and he will stay there until it too is blessed, and then the sunrise does the rest. The third coffin is under the floor of the miller's house, and the miller will die before he gives it up; finding it means turning one household of Dubhros against the rest. But the order's plan, if it is left to Galanis, is to ride on Dubhros in force (the Grey Lantern's clock, step 3), and at the dark of the moon Ciarán is at Gallowkeep, and the knights meet the villagers instead, with pitchforks, at their own doors, defending their lord. Every Tuath in the March will hear how that ends.
 </div>
 
 <div class="statblock" markdown="1">
@@ -129,7 +131,7 @@ What I know of his habits I have from a Dubhros girl who left to marry in Branno
 
 AC 2 [17], HD 9** (40hp), Att touch (1d10 + energy drain) or gaze (charm, save at −2), THAC0 12 [+7], MV 120' (40'), SV D8 W9 P10 B10 S12, ML 11
 
-As OSE's vampire; casts spells as a 9th-level magic-user. Courteous, patient, never in a hurry. Three coffins: under the manor, in the old church's crypt, and under the miller's floor.
+As OSE's vampire; casts spells as a 9th-level magic-user. Courteous, patient, never in a hurry. Four coffins: under the manor, in the old church's crypt, under the miller's floor, and in the windowless room at Gallowkeep.
 </div>
 
 ### Gallowkeep
@@ -139,7 +141,7 @@ As OSE's vampire; casts spells as a 9th-level magic-user. Courteous, patient, ne
 The town is a harbor and a hill, with the keep on the hill. The gallows are on the quay, a row of eleven, and they are never empty. The orcs keep the streets and the Talons keep the keep, and they do not mix. In the old tower by the harbor gate are the fishing families' children, the ones left as surety while their parents are at sea; I saw their faces at the windows, about thirty of them, and their guards, who were kind to them, which was worse. On the keep's second floor, at the end of the baron's own passage, there is a guest room with no window, its walls hung with black, kept swept and ready. The baron showed me the door and did not open it. He wanted me to see it. I understood that later.
 
 <div class="truth" markdown="1">
-**The baron and Ciarán each want the order gone.** The Grey Lantern is the Duke's best force in the west, and the only one that goes into the woods. Ciarán wants it ended because it hunts him; the baron wants it ended because it watches him. The baron gives Ciarán a room, a welcome, and the promise that under von Raske's rule no knight with a lantern will ride in the March. Ciarán gives the baron dead knights, and, when the baron asks, a name to look into his eyes. Neither has asked the other for anything he would refuse yet. The baron is mortal. See *Powers and Factions*, the Iron Crow.
+**The baron and Ciarán each want the order gone.** The Grey Lantern is the Duke's best force in the west, and the only one that goes into the woods. Ciarán wants it ended because it hunts him; the baron wants it ended because it watches him. The baron gives Ciarán a room with a coffin in it, a welcome, and the promise that under von Raske's rule no knight with a lantern will ride in the March. Ciarán gives the baron dead knights, and, when the baron asks, a name to look into his eyes. Neither has asked the other for anything he would refuse yet. The baron is mortal. See *Powers and Factions*, the Iron Crow.
 </div>
 
 ### My case

@@ -24,6 +24,7 @@ BOOK = {
     'index_intro': 'The people, places, powers and secrets of this book, with a word on each. Bold page numbers mark the section chiefly about the entry.',
 }
 FILES = [f'ch{n}.md' for n in range(1, 15)]
+TOC_SUBS = ('Powers and Factions', 'People of the March', 'The Towns in Depth', 'The Wild Places', 'The Dark of the Land', 'Appendices')   # chapters whose ### sections go in the contents
 
 def slug(value, separator='-'):
     v = re.sub(r'[^\w\s-]', '', value.lower()).strip()
@@ -90,7 +91,10 @@ for chunk in re.split(r'(?=<h2[^>]*>)', body)[1:]:
     titles[title.lower()] = sid
     nar = re.search(r'<div class="narrator">\s*<p>(.*?)</p>', rest, flags=re.S)
     who = f'<span class="toc-who">{re.sub(r"<[^>]+>", "", nar.group(1)).strip()}</span>' if nar else ''
-    toc.append(f'<li><a href="#{sid}">{smarten(title)}</a>{who}</li>')
+    subs = ''
+    if title in TOC_SUBS:
+        subs = '<ul>' + ''.join(f'<li><a href="#{a}">{smarten(text(t))}</a></li>' for a, t in re.findall(r'<h3 id="([^"]+)">(.*?)</h3>', rest)) + '</ul>'
+    toc.append(f'<li><a href="#{sid}">{smarten(title)}</a>{who}{subs}</li>')
     sections.append(spread(h2, rest))
 
 # page references: explicit [links], and italic text that is exactly a chapter title

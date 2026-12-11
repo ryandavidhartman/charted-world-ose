@@ -98,7 +98,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 **Dún Laoch lies beneath Kestrel.** The Hound's lost city is under Baron Rowan Kestrel's town.
 
-**Who knows:** the druids' eldest. **Might come out:** a cellar collapse in Kestrel opens onto carved stone. **Told in:** the Valdren DM's Book; the city is first named in *The Song of the Hound*.
+**Who knows:** Gormlaith ní Mhara, last ollamh of Clann Mara, who has worked it out; the eldest druids suspect. **Might come out:** Baron Rowan Kestrel's diggers break into its upper halls in Brightmoon 1000. **Told in:** the Valdren DM's Book; the city is first named in *The Song of the Hound*.
 {: .meta }
 
 **The Gilded Chain has a hidden master.** Valdren's slaving ring is ordinary greed and cruelty, its inner circle included. Only its master, whom no one in the Chain has seen, belongs to one of Hastur's circles.
@@ -459,7 +459,7 @@ The Player's Guide gives every character one rumor, from its d20 table *What you
 | 3 | A dragon under Deepcairn, paid in tribute | F | No dragon. What lies under the mountain is a seal, and the dwarves keep a lamp burning beside it for a guest no one wants (*The Watch No One Remembers*). |
 | 4 | Veyrecourt's princes trade in souls | P | Some bargain with the Lords of Chaos, and a pact always costs something (*The Fire-keepers Come South*; *The Broken Middle*). |
 | 5 | The Hound will return at the darkest hour | P | Cú Chulainn is a demigod now, and answers the Tuath's prayers; he does not walk. A stranger with his brooch has been seen holding a ford (*Raised by Prayer*). |
-| 6 | The Iron Crow's baron keeps a vampire at table | ? | The March of Valdren's DM's Book will answer it; until then, the referee's. |
+| 6 | The Iron Crow's baron keeps a vampire at table | T | Lord Ciarán of Dubhros, a vampire, is his guest at every dark of the moon; each wants the Grey Lantern gone. The baron himself is mortal (the March of Valdren's DM's Book). |
 | 7 | The Great Khan will ride west, Veyrecourt first | P | Orghai is probing every border, and the Torghul have not forgotten 585; but he means to choose his war, not ride into one (*The Broken Middle*). |
 | 8 | Elves never sleep | F | They sleep. They simply wake before you. |
 | 9 | Halflings are tougher than they look | T | Three Risings, and the Iron Crow's three expeditions in 989 (*The Southern Coast*). |

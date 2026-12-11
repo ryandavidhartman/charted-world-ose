@@ -36,19 +36,19 @@ The Player's Guide gives your players places 1 to 9 and the quarters. Places 10 
 
 **3. The Mara Oak.** The oldest grove in the March, inside its own wall in the middle of the Dún. Eithne's druids keep it. Under the oak's roots is a dry well, covered with a stone that four men cannot lift; a druid sits beside it at every dark of the moon, and no druid has told me why. The old rite is not kept here but in a glade outside the city (*The True History*).
 
-**4. The Temple of the Twelve.** Marble, quiet, and nearly empty except on feast days. Hierarch Lykaon's letters go home from here every month, by the Senate's courier; copies are in the strongroom under the sacristy, which the Low Court means to rob in Thawmoon (*Powers and Factions*).
+**4. The Temple of the Twelve.** Marble, quiet, and nearly empty except on feast days. Hierarch Lykaon's letters go home from here every month, in the Temple's own bag; copies are in the strongroom under the sacristy, which the Low Court means to rob in Thawmoon (*Powers and Factions*).
 
 **5. The Broad Market.** Donnchadh holds court on its steps from dawn to noon. Anyone who wants to find someone in Glasshaven can ask him; the price is a coin and a piece of news he does not have.
 
 **6. The Nightshade.** The most notorious inn in the city. The front room is for dancing; the back rooms are rented by the night, and Ruairc and Tighearnach men drink in different ones, by long agreement. The Low Court's go-between takes meetings here, at the corner table under the stairs, and is never the same person twice.
 
-**7. The Collegium.** Telamon's tower and the wizards' school. Its library is open to members, and members' guests, at a crown a day. The tower's top floor has no stairs to it.
+**7. The Collegium.** Telamon's tower and the wizards' school. Its library is open to members, and members' guests, at a hound a day. The tower's top floor has no stairs to it.
 
 **8. The Northside Market.** Sailors' goods and stolen ones. The Watch knows which stalls are which, and takes a share.
 
 **9. The Brow Market.** Where the great houses' servants shop and gossip. Sparrow's clients' maids buy their ribbons here, and talk.
 
-**10. The Petition Hall.** Open court every Nightsday, and the queue at its door every day of the week. My chambers when I am in the city are a room off the gallery. The clerks know every petitioner, and for a shilling will tell you who has been waiting longest and why.
+**10. The Petition Hall.** Open court every Nightsday, and the queue at its door every day of the week. My chambers when I am in the city are a room off the gallery. The clerks know every petitioner, and for a tower will tell you who has been waiting longest and why.
 
 **11. The High House.** The Duke's family's home. Sarantos's letter room is on the second floor, behind a door with three locks; the Duchess's sitting room is next to it, which nobody at court thinks is a coincidence. Teodor's window is the one on the north side with the drainpipe.
 
@@ -81,7 +81,7 @@ The Player's Guide gives your players places 1 to 9 and the quarters. Places 10 
 The baron is twenty-six and honest. He backs Orsinius for Jorvane's chair, and prays at the House of Keys whenever he is in Glasshaven. He does not know why his father banned wizardry either, and it troubles him more than he lets on. This year the wizards in the Garth sleep badly, and two have packed up and left without a job; one told me, in my court, that he would rather be robbed on the road than dream another night by the river.
 
 <div class="truth" markdown="1">
-**In Kestrel, wizards dream.** Anyone who has learned a wizard's spells and sleeps inside the walls dreams of dark water and a voice under it, patient and friendly, asking to be let in. Something Unmade sleeps beneath the meeting of the rivers, and a mind trained in wizardry, the Ysari's old art, is the kind it can speak to. The old baron's court wizard heard it every night of 975 and walked into the Ashbrook; the baron banned wizardry and told a different story. Clerics and ordinary folk never hear it. With the Binding weakening, the wizards camped in the Wagon Garth have begun to dream it too.
+**In Kestrel, wizards dream.** Anyone who has learned a wizard's spells and sleeps inside the walls dreams of dark water and a voice under it, patient and friendly, asking to be let in. Something Unmade sleeps beneath the meeting of the rivers, and a mind trained in wizardry, the Ysari's old art, is the kind it can speak to. The old baron's court wizard heard it every night of 975 and walked into the Ashbrook; the baron banned wizardry and told a different story. Clerics and ordinary folk never hear it. With the Binding weakening, the wizards camped in the Wagon Garth have begun to dream it too. Telamon heard it himself in 975, and advised the ban; he has told no one why. And one of the Garth's wizards this year, a quiet man who pays in advance, is **Mordrecht the Black** under another name, who came to listen, and has begun to answer (*Rumors*).
 </div>
 
 ### Tairsey
@@ -100,9 +100,9 @@ The **Old Stones**, north of the lake, are older than the Song, and the children
 
 <p class="want"><strong>Now:</strong> refugees, raiders and nerve. Mistress Saoirse holds the town together; Brackwood Keep watches the border, not the town. <strong>See:</strong> Saoirse at the grain hall; the keep's captain, who will not be glad of you. <strong>Trouble:</strong> everything in *The Year Without You* comes here first: the Chain's crossings, the Cult's march, the baron's pretext.</p>
 
-*My cases:* more refugees than anything. They steal because they are hungry; I fine them a penny and find them work. Once a year or so I try a man who has come over the border with a Talon's brand on his arm and a story about deserting, and once a year or so the story is true. Saoirse sits in on every case. She is not entitled to, and I have never asked her to leave.
+*My cases:* more refugees than anything. They steal because they are hungry; I fine them a cub and find them work. Once a year or so I try a man who has come over the border with a Talon's brand on his arm and a story about deserting, and once a year or so the story is true. Saoirse sits in on every case. She is not entitled to, and I have never asked her to leave.
 
-Brannock is the best place in the March to begin a career, and the worst place to end one. It will feed the party, house it, and remember it for a generation, and it will need it again within the week.
+Brannock is the best place in the March to begin a career, and the worst place to end one. It will feed the party, house it, and remember it for a generation, and it will need them again within the week.
 
 ### Pelleran, Dromore and Pennath
 

@@ -14,7 +14,7 @@ Ruadhán Valerius | Ruadhán | A ford-child circuit judge; sends convicts on spe
 Sorcha, Dame | Sorcha | Knight of the Grey Lantern who lays the dead; wrong about the spirits of place. Hides the boy Fintan. | For whoever goes out next
 
 # ---- the High House and court ----
-Aurek Valdren, Duke | Aurek; Duke Aurek | Lord of the March since 970. Old, careful, and kept on a leash by the Emperor where his cousin is concerned. | Duke Aurek Valdren
+Aurek Valdren, Duke | Aurek; Duke Aurek | Lord of the March since 970, fifty-two and careful; cannot move openly against his cousin. | Duke Aurek Valdren
 Theodora, Duchess | Theodora | The Duke's wife; Sarantos reports to her. Means to marry Irina to Ailill Tighearnach. | Duchess Theodora
 Marcus | | The heir, eighteen; reads trade, sea law, and the whole treaty of 970. | The Duke's children
 Irina | | The Duke's daughter, twenty; refuses every suitor, and is to be matched to Ailill Tighearnach. | The Duke's children
@@ -31,8 +31,8 @@ Duke's Court, the | Duke's Court | The faction of the High House: its sheet, clo
 # ---- the clans ----
 Ruairc, Clann | Ruairc | The richest Tuath clan, merchants of the Long Quay. Its masks of 970 were the first Shroud. | Clann Ruairc and the Shroud
 Anluan Ó Ruairc | Anluan | Head of Clann Ruairc; one of the masked men of 970, a hanging matter if proved. | Anluan Ó Ruairc
-Shroud, the | Shroud | Masked killers for hire, Ruairc's since 970. | Clann Ruairc and the Shroud
-Tighearnach, Clann | Tighearnach | The Tuath clan of the Brow; its match with the Duke's daughter is on the table. | Clann Tighearnach
+Shroud, the | Shroud | Clann Ruairc's masked cells: robbery, vice and protection on the Quay. First seen in 970, in the Duke's bedchamber. | Clann Ruairc and the Shroud
+Tighearnach, Clann | Tighearnach | The Tuath clan loyal to the Duke; its match with the Duke's daughter is on the table. | Clann Tighearnach
 Ailill Tighearnach | Ailill | Young head of Clann Tighearnach, honest and ill: his uncle is poisoning him. | Brión and Ailill Tighearnach
 Brión Tighearnach | Brión | Keeps Tighearnach's money; poisoned his brother Cathal and is poisoning Ailill. | Brión and Ailill Tighearnach
 Mara, Clann | Clann Mara | Gormlaith's clan, broken in 970 and pardoned by the Duke. | Clann Mara
@@ -40,7 +40,7 @@ Mairéad, Lady | Mairéad | Widow of Clann Mara's chief, holding a castle she ca
 Pelleran, Baron Andros | Andros Pelleran; Baron Pelleran | Merchant baron of the south coast, at war with Ruairc on the quays. | Baron Andros Pelleran
 
 # ---- the faiths ----
-Old Faith, the | Old Faith; groves | The druids' faith of the Tuath; its gods are real and answer. | The groves
+Old Faith, the | Old Faith | The druids' faith of the Tuath; its gods are real and answer. | The groves
 Mara Oak, the | Mara Oak | The oldest grove, in Glasshaven; it still keeps the old rite at the four festivals. | The groves
 Eithne of the Mara Oak | Eithne | Chief druid of the Mara Oak, Gormlaith's former pupil; leads the hard-liners. | Fiachra of Rathmore and Eithne of the Mara Oak
 Fiachra of Rathmore | Fiachra | Druid and lord of Rathmore; knows of the rite, and it is eating him alive. | Fiachra of Rathmore and Eithne of the Mara Oak
@@ -54,12 +54,12 @@ Orsinius, Patriarch Galen | Orsinius | Would outlaw the Old Faith; keeps the lis
 Varne, Baron Edric | Edric Varne | Baron of Tairsey, a patriarch, the Duke's old friend; would succeed Jorvane gently. | Baron Edric Varne and Alessa Varne
 Varne, Alessa | Alessa | The March's best healer, Edric's niece; could cure the boy Fintan. | Baron Edric Varne and Alessa Varne
 Melina | | Jorvane's assistant; hides how ill he is. | The rest of my circuit
-Grey Lantern, Order of the | Grey Lantern | Knights of the Mysteries who lay the dead; seven of its knights killed by the dead it went to lay. | The Order of the Grey Lantern
+Grey Lantern, Order of the | Grey Lantern | Knights of the Mysteries who lay the dead: thirty-eight of them dead in the work, seven at Dubhros. | The Order of the Grey Lantern
 Galanis, Knight-Commander Nikephoros | Galanis | Commander of the Grey Lantern; would turn it on the groves, and burn them. | Knight-Commander Nikephoros Galanis
 Cult of the Hound, the | Cult | Believers that the Duke is the Hound come again; answered by the Dagda's warlike side. | The Hound's fools
 Seanán, Patriarch | Seanán | Founder of the Cult of the Hound. | Patriarch Seanán and Tadhg Ó Faoláin
 Tadhg Ó Faoláin | Tadhg | A hill smith and the Cult's loudest preacher. | Patriarch Seanán and Tadhg Ó Faoláin
-Hound, the | Cú Chulainn; the Hound | The hero who died holding the ford in 1000 BC; he answers only the Old Faith. | The real ford
+Hound, the | Cú Chulainn; Hound's stone | The hero who died holding the ford in 1000 BC; he answers only the Old Faith. | The real ford
 Dagda, the | Dagda | The Tuath father-god; his warlike side answers the Cult. | The Hound's fools
 good neighbors, the | good neighbors; river-women; river-woman | Spirits of place, not souls; the Mysteries' rites do not touch them. | The ones who are always here
 Master of the Hunt, the | Master of the Hunt | Heard over Kestrel and the moors this summer, because the Binding weakens. | The ones who are always here
@@ -97,7 +97,7 @@ Brannock | | Saoirse's town on the Iron Crow's border, where the refugees come i
 Saoirse, Mistress | Saoirse | Mistress of Brannock; writes to the Duke weekly. | Brannock
 Dromore | | A Tuath fishing town on the south coast, where Tomás comes home. | Dromore
 Lorcan, Lord | Lorcan | Tuath lord of Dromore; father of Niamh. | Dromore
-Pelleran | | Baron Pelleran's port on the south coast. | Pelleran, Dromore and Pennath
+Pelleran | - | Baron Pelleran's port on the south coast. | Pelleran, Dromore and Pennath
 Pennath | Pennath; Aelis Pennath | Lady Aelis's town on the North Road. | Pelleran, Dromore and Pennath
 Mara's Rest | | Clann Mara's castle, which it cannot mend. | Mara's Rest and Rathmore
 Rathmore | | Fiachra's town in the east. | Mara's Rest and Rathmore
@@ -116,7 +116,7 @@ Dún Scáith | | Scáthach's shore-fort, a day east of Silverglass Bay, and the 
 Scáthach | | The Hound's teacher; across her bridge, choosing. | Dún Scáith
 Varkoszy Keep | Varkoszy | The ruin near Brannock, and its last lord, who refused to die. | Varkoszy Keep
 Dubhros | | The village Lord Ciarán has ruled for three hundred years, by its own choice. | Dubhros
-Ciarán, Lord | Ciarán | Lord of Dubhros, a vampire; feeds on his own court's condemned. Three coffins. | Dubhros
+Ciarán, Lord | Ciarán | Lord of Dubhros, a vampire; feeds on his own court's condemned. Three coffins at home, a fourth at Gallowkeep. | Dubhros
 Gallowkeep | | The Iron Crow's castle, with its eleven gallows. | Gallowkeep
 moors, the | moors | North-east of Kestrel, where Lochlann hunts. | The moors
 Alderwash, the | Alderwash | The river whose woman is at feud with the Grey Lantern. | What walks
@@ -137,10 +137,43 @@ Niamh ní Lorcáin | Niamh | Lord Lorcan's daughter, taken by the Chain. | What 
 Breck | | Cellmaster of the Chain's Dromore cell. | What is really happening
 Garbhán Ó Néill | Garbhán | Dromore's reeve, on the Chain's silver. | What is really happening
 Fair Livia, the | Fair Livia | The ship that comes for the captives at the new moon. | The night of the new moon
-Muiris | | A Brannock guide who has saved hundreds, and sells every third party. | Special service: The Crossing
+Twinwater Woods | | The border woods the refugees cross, with the Ash Hollow in them. | Special service: The Crossing
+Muiris | | A Brannock guide who has saved hundreds, and now sells refugee parties to the Chain. | Special service: The Crossing
 Varro | | A Talon deserter the Iron Crow is hunting. | Special service: The Crossing
 special service | special service | Convicts' sentences commuted for a dangerous job. | Special service
 
 # ---- the book ----
 clocks | clock; clocks | Each faction's four steps toward what it wants if no one stops it. | Faction sheets and clocks
-Ford Day | | The festival of the Song, when the Senate's envoy lands. | The clocks at a glance
+Ford Day | | The festival of the Song, 1 Embermoon. This year the imperial envoy lands, and the Cult marches. | The Year Without You
+
+# ---- added in review round 1 ----
+Song of the Hound, the | Song of the Hound; the Song | The Tuath epic of the ford, and what it leaves out. | What the Song leaves out
+Binding, the | Binding | The gods' binding of the Unmade, weakening now: why the Master of the Hunt rides and Kestrel's wizards dream. | Kestrel
+Hastur | | The Unmade the Chain's master serves; the "King" who takes its tithe. | The Gilded Chain
+Arawn | | Lord of the Tuath dead, who shares the dead with Hades. | The House of Keys
+House of Keys, the | House of Keys | The Mysteries' great church in Glasshaven. | Glasshaven, for the referee
+Lantern Hall, the | Lantern Hall | The Grey Lantern's chapter house in Glasshaven, a lantern hung for every knight dead. | Glasshaven, for the referee
+Nightshade, the | Nightshade | Glasshaven's most notorious inn, where the King Below's go-between meets clients. | Glasshaven, for the referee
+Petition Hall, the | Petition Hall | Open court every Nightsday; Ruadhán's chambers when in the city. | Glasshaven, for the referee
+Undercroft, the | Undercroft | The Low Court's hall under the Warren. | Glasshaven, for the referee
+alchemist, the | alchemist | The Exchange alchemist who sells Brión a poison no physician can name. | Glasshaven, for the referee
+Dún, the | the Dún | Glasshaven's old Tuath town, Dún Mara that was. | Glasshaven, for the referee
+Saelith | | Keeper of Larrandel, the Larrani's market town. | Larrandel and Brasshollow
+Brackwood, the | Brackwood | The forest between Brannock and Glasshaven, the Larrani's wood. | Appendix B: Encounters
+Brackwood Keep | | The Duke's keep facing the Iron Crow, where Korvane would move his companies. | The Duke's Court
+Rotmire, the | Rotmire | The western swamp on the Gulf of Hallek. | Appendix B: Encounters
+Greyspine, the | Greyspine | The eastern mountains, and Greywatch's gold. | The Corrachs and the Sealed Glen
+Silverglass Bay | | The bay below Glasshaven; Dún Scáith's headland lies a day east. | Dún Scáith
+Edgeford | | A village under the Corrachs; Glen men wait in a cave above it. | The small jobs, for the referee
+Ronan | | A shepherd who has guided a stranger to the Sealed Glen and back. | The Corrachs and the Sealed Glen
+Vell, Ensign Konstans | Konstans Vell | The Iron Crow's officer who has crossed Scáthach's bridge. | Dún Scáith
+Aelius Dorotheos, Sir | Aelius | The seventh knight dead at Dubhros, in 998. | Dubhros
+Fionnuala, Old | Fionnuala | Dromore's druid, who says to let the dead man be. | Dromore
+Úna | | Fintan's mother, a widow of Kestrel's Weirs. | The moors
+vampires | vampire; vampires | Ciarán of Dubhros and the last lord of Varkoszy. | Dubhros
+werewolves | werewolf; werewolves | Lochlann and the boy Fintan. | The moors
+ghouls | ghoul; ghouls | Varkoszy's pool, and the March's graves. | What walks
+encounter tables | - | By terrain and road. | Appendix B: Encounters
+referee's map, the | - | Every hex numbered, twenty places keyed. | Appendix A: The referee's map
+calendar of the year | - | Every faction's steps, month by month, if the party does nothing. | The Year Without You
+

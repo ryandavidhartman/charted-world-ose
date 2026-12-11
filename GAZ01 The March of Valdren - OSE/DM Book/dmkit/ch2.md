@@ -53,7 +53,7 @@ But a song is a story shaped to be sung, and the Song is shaped to make one thin
 The Song says they left us all. That part I am less sure of. My grandmother's grandmother had a verse, not in the Song, that the jackals took "the ones they had taught to carry", and nobody knew what it meant. I have thought about it for fifty years. I think it meant servants.
 
 <div class="truth" markdown="1">
-**They took some of the Tuath with them.** Several thousand servants went into the Sealed Glen with the Sabuti in 1000 BC. Their descendants rose against their masters about 100 BC, and that war is still going on. They are Tuath, and speak a Tuath older than any in the March. No one outside the Glen knows they exist.
+**They took some of the Tuath with them.** Several thousand servants went into the Sealed Glen with the Sabuti in 1000 BC. Their descendants rose against their masters about 100 BC, and that war is still going on. They are Tuath, and speak a Tuath older than any in the March. Hardly anyone outside the Glen knows they exist, and nobody in the March believes the trappers who say so.
 </div>
 
 ### The long dark
@@ -105,7 +105,7 @@ A few weeks later, masked men came into the Duke's bedchamber with knives, and h
 
 The Duke's lords came after that, with papers for farms and forests that families had held since the ford. Some were honest men who wanted land, and some were thieves with seals. The worst was his cousin, who took Hallek and named it for the gallows, and who hunted his own people across the border into the Hollows in 989 until the halflings broke three armies of his and sent the dead home in crates. I drank to the halflings that winter, and so did every Tuath in the March.
 
-The Duke hanged the wounded of my clan on the Mara Wall, and took our lands, and left his widow a ruin to live in so that we would remember whose it was.
+The Duke hanged the wounded of my clan on the Mara Wall, and took our lands, and left our chief's widow a ruin to live in so that we would remember whose it was.
 
 <div class="truth" markdown="1">
 **The Duke hanged no one.** He pardoned the Mara wounded, all of them, and gave the clan's estate back to the chief's young widow, Mairéad, on her oath of peace. The ruin at Mara's Rest is the clan's own castle, which it cannot afford to mend. Gormlaith knows it; she has never once sung it.

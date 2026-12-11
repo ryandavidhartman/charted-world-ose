@@ -1675,6 +1675,20 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    and a rider passing her a sealed letter. The first, lore-coded version was set aside.
    Next: the review rounds (as GAZ00's: a read-through for fun and
    consistency, a rules pass on the stat blocks, a proofread).
+   **Review round 1 (2026-12-10)**: referee walkthrough (fun 8.5, use 6.5), editor (prose 8.5,
+   mechanics 7.5), canon (7.5; no TSR leftovers, no secrets in the PG). Decided with the user: the
+   *Fair Livia*: a Ruairc clerk sold her course to pirates, who sold her to the Chain through a Long
+   Quay ship-broker; Ciarán spends the dark of each moon at Gallowkeep, three nights, and keeps a
+   fourth coffin in the windowless room; the Iron Crow's backers are a Senate party, the Emperor
+   tolerating them; Dún Laoch's lowest hall is a plain watch-place (a pool and a bench), the
+   watchers' rule cut. Fixed: a **stops it** row on every faction sheet and a clock rule that uses
+   the calendar's dates; the starter's reeve sends for a priest (night 4) and the ship's timing; ch11's
+   dead-end hooks answered (the Ruairc grave-digger, the old wizard's diary, the widow's bread); the
+   Kestrel truth box names Telamon and Mordrecht; a Varkoszy Keep key; the March's own coins
+   (hound, tower, cub); the burners taken just before the New Year; the Sabuti envoy and the Glen's
+   war; who-knows cells in *Secrets at a Glance*; Telamon to Glasshaven in 912; Ghursag's gift made
+   the wolf's curse; the Grey Lantern's knight a paladin; contents list the sections of six
+   chapters; the index gained ~30 entries and better glosses. 65 pp.
 
 **Player's Guide outline (~32 pp.)**: what a native knows, no secrets.
 1. Welcome to the March (1)

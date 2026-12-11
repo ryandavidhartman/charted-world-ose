@@ -19,7 +19,7 @@ Hesper Cadwell, *A Ledger of the Charted World*
 | | |
 |---|---|
 | **The quarrels** | Duke against Iron Crow; Ruairc against Tighearnach (and Ruairc against Pelleran); the Old Faith against the Mysteries; Tuath against Aurelian, under all of it. |
-| **The clocks** | Each faction's clock starts at step 1. Advance it a step each season the party leaves it alone, and at once when its trigger is pulled. A way in stops it; undoing a step sets it back one. *The Year Without You* lays them all on one calendar. |
+| **The clocks** | Each clock starts at step 1 and moves on the dates in *The Year Without You*; its trigger moves it at once. A way in is how the party gets involved; the **stops it** line is the deed that halts it. Undoing a step sets it back one. |
 | **Where they touch** | The Iron Crow's step 3 is the Temple's step 4. The Cult's step 4 is the provocation the Iron Crow wants. The Low Court's step 2 puts the Temple's letters loose in the city. Mairéad's step 4 breaks Gormlaith. A party that pulls one thread will feel two others move. |
 
 </div>
@@ -36,13 +36,14 @@ I have kept my opinions to the end of each, and my confidence to myself. Where I
 
 | | |
 |---|---|
-| **Public face** | A young, just Duke and his Duchess, building a country from a province: roads, courts, an army paid on time. |
-| **Private aim** | To hand the March to their children whole, and give Aurelion no excuse to come back for it. The Duchess wants one thing more: Tuath and Aurelian made one people, by marriage if nothing else works. |
+| **Public face** | A just Duke and his Duchess, building a country from a province: roads, courts, an army paid on time. |
+| **Private aim** | To hand the March to their children whole, and give Aurelion no excuse to come back for it; and one day, when the empire is busy elsewhere, a crown of their own. The Duchess wants one thing more: Tuath and Aurelian made one people, by marriage if nothing else works. |
 | **Resources** | Two thousand soldiers and seamen, with four thousand more in a week; five keeps; the treasury; Telamon of the Collegium; me. |
 | **Internal split** | **Lord Alexios Korvane**, the army's commander, wants to march on the Iron Crow and would welcome the war that followed. The Duchess has chosen **Ailill Tighearnach** for her daughter **Irina**, a Tuath match that would make the clans kin to the Duke; Irina refuses him, as she has refused everyone. |
 | **Doing now** | Paying the Emperor's levy early, as always; readying the March for the Millennium envoy; the Duchess pressing the Tighearnach match. |
 | **Escalation trigger** | A blow at the children, or a baron's open defiance. |
 | **Two ways in** | Special service, through a judge or through me. Or open court, if the party has the patience to queue for it. |
+| **Stops it** | Irina's own yes to a match, or the match dropped without insult to Tighearnach; or Korvane given a command far from the border. |
 
 </div>
 
@@ -69,9 +70,10 @@ The Duchess is the opposite, and I serve her gladly. She gathers what the Duke w
 | **Private aim** | Glasshaven's trade, all of it, in Tuath hands, which is to say Ruairc hands. **Baron Andros Pelleran**, who wants the shipping, broken. Tighearnach humbled. |
 | **Resources** | A third of the ships on the Long Quay; loans to half the barons; the **Shroud**, masked cells that rob the Ruaircs' rivals, sell vice in the Warren and the Dún, and take protection money from the Quay. |
 | **Internal split** | The young masks want what the old masks wanted: the Duke dead, and the Tuath risen. Anluan wants profit, and holds them back. |
-| **Doing now** | Squeezing Pelleran's captains on the Quay. The *Fair Livia*, Pelleran's lost ship, did not meet pirates by chance: a Ruairc clerk sold her course. |
+| **Doing now** | Squeezing Pelleran's captains on the Quay. The *Fair Livia*, Pelleran's lost ship, did not meet pirates by chance: a Ruairc clerk sold her course. The pirates sold the ship on, and Anluan has not asked to whom: it was the Chain. |
 | **Escalation trigger** | Anyone tying the Shroud to the Ruaircs in public, or the Duke granting Pelleran a shipping charter. |
 | **Two ways in** | Prove what happened to the *Fair Livia*, and Pelleran will pay anything and do the rest. Or find what the Shroud did in 970 (*The True History*), which would hang Anluan. |
+| **Stops it** | The *Fair Livia* proved in open court. Anluan pays Pelleran to keep his own neck, and the Shroud lies low. |
 
 </div>
 
@@ -103,6 +105,7 @@ The Shroud is Ruairc's. I cannot prove it, which is why Anluan still dines at th
 | **Doing now** | Courting Irina for Ailill. Ailill growing weaker, slowly, as Brión intends. |
 | **Escalation trigger** | A Ruairc insult in public, or Ailill's death. |
 | **Two ways in** | Find the alchemist in the Exchange who sells Brión a poison no physician can name. Or carry Ailill's suit, and be thanked by a family that remembers. |
+| **Stops it** | The alchemist found and Brión exposed before the clan, while Ailill can still stand. |
 
 </div>
 
@@ -134,6 +137,7 @@ I have dined with Ailill twice. He is the kind of young man the March needs and 
 | **Doing now** | Hiring adventurers for "family business": old letters, old graves, anyone who was in the Duke's household in 970. |
 | **Escalation trigger** | A Mara grave disturbed, or an Aurelian lord's men on her land. |
 | **Two ways in** | Do her family business, and learn what she is hunting. Or bring her the truth first, and choose which part. |
+| **Stops it** | The truth of 970 told to Mairéad by Gormlaith herself, before Anluan can tell it. |
 
 </div>
 
@@ -156,11 +160,12 @@ The Duke sends someone to dine with Mairéad every few years, to see if she is p
 |---|---|
 | **Public face** | None. To the street, the thieves of Glasshaven, and the **King Below**, whom nobody has seen. |
 | **Private aim** | Money, and the pleasure of the work. The King's rule: steal only from the rich, kill nobody, and keep the Shroud off the Court's streets. |
-| **Resources** | Sixty or so burglars, fences and lookouts, the best in the March; the **Undercroft**, their hall under the Warren; the King's **royal family**, five old friends who alone know who the King is. |
-| **Internal split** | One of the royal family wants to fight the Shroud with knives, and is tired of the rule. |
+| **Resources** | Sixty or so burglars, fences and lookouts, the best in the March; the **Undercroft**, their hall under the Warren; the King's **Royal Family**, five old friends who alone know who the King is. |
+| **Internal split** | One of the Royal Family wants to fight the Shroud with knives, and is tired of the rule. |
 | **Doing now** | Planning the Court's best job in years: the strongroom of the Temple of the Twelve. |
 | **Escalation trigger** | A Low Court thief killed by the Shroud, or a member taken alive by the Guard. |
 | **Two ways in** | Do a job for the Court, and meet the King's go-between in the Nightshade. Or work out who the King is, which nobody has done. |
+| **Stops it** | The strongroom job foiled, or the letters taken off the Court before the Shroud finds the King. |
 
 </div>
 
@@ -189,9 +194,10 @@ I do not know who the King Below is. I am told this is a joke at my expense in t
 | **Private aim** | The ducal throne. Failing that, the Duke humbled, and the Five Hollows paid back for 989. |
 | **Resources** | Gallowkeep and its harbor on the Gulf of Hallek; some sixty **Crow's Talons**; three hundred orcs and bugbears in his livery; **Mordrecht the Black**; goblin and orc bands out of the Shattered Reach on his pay; friends in the Senate of Aurelion, who send money and advice; a guest at his table, **Lord Ciarán** of Dubhros. |
 | **Internal split** | Mordrecht serves the baron because it suits him, and means to have the barony one day. The Talons despise the hired orcs, and the orcs know it. |
-| **Doing now** | Paying raiders to harry the Hollows' border; sending scouts to count the graves at **Muddlesford**; dining with Ciarán on moonless nights. |
+| **Doing now** | Paying raiders to harry the Hollows' border; sending scouts to count the graves at **Muddlesford**; Ciarán his guest at every dark of the moon. |
 | **Escalation trigger** | Any blow against him that he can blame on the Duke. He writes to Aurelion the same night. |
 | **Two ways in** | Show the halflings who pays their raiders, and let the Hollows settle it, as they did in 989. Or break him from inside: Mordrecht wants the barony, and a coup is nobody's fault. |
+| **Stops it** | The village burning proved the Talons' work before the envoy lands. |
 
 </div>
 
@@ -214,7 +220,7 @@ He is fifty, and looks forty: he dyes his hair black, wears nothing but black, a
 
 I am asked, about once a month, why the Duke allows it. The honest answer is that he does not; he tolerates it, which costs him more.
 
-The baron has friends in the Senate, and they are not his friends because they admire him. There is a party in Aurelion that has never liked the bargain of 970, by which an emperor gave away a province for a family's old estates and a promise to stay out. They would very much like a reason to come back in. A duke who makes war on his own baron, one with friends in the Senate who will write to the Emperor that very night, has given them one. So the money comes by sea, in the holds of the wine ships that call at Gallowkeep, and the letters come with it, and the baron understands precisely what he is for. So the Duke waits, and I have advised him to.
+The baron has friends in the Senate, and they are not his friends because they admire him. There is a party in Aurelion that has never liked the bargain of 970, by which an emperor gave away a province for a family's old estates and a promise to stay out. They would very much like a reason to come back in. A duke who makes war on his own baron has given them one. So the money comes by sea, in the holds of the wine ships that call at Gallowkeep, and the letters come with it, and the baron understands precisely what he is for. So the Duke waits, and I have advised him to.
 
 <div class="atable" markdown="1">
 **The leash is real.** Aurek will never order his cousin's fall, and never openly reward it. Anyone who brings the baron down without a ducal warrant, and without leaving the Duke's fingerprints on it, will find a pardon waiting for any crime committed along the way, and before long a knighthood for "services on the western border", with no services named.
@@ -247,6 +253,7 @@ Someone will end this one day, and it will not be the Duke. It will be whoever d
 | **Doing now** | Preparing the Millennium festival; proposing shrines; writing to the capital about the state of Valdrenese souls. |
 | **Escalation trigger** | A Tuath hand raised against a Temple priest or shrine. |
 | **Two ways in** | Read his letters before they sail. Or give him something true and harmless to report, and see where it turns up. |
+| **Stops it** | The Hierarch's letter about the rite taken before it sails, or the rite ended. |
 
 </div>
 
@@ -274,6 +281,7 @@ The Hierarch is a decent, dull man who writes too much, and his letters go to th
 | **Doing now** | Standing in the way of every wood the settlers clear; watching Orsinius; making ready for Samhain. |
 | **Escalation trigger** | A grove burned, or a druid hanged. |
 | **Two ways in** | Fiachra, who will talk to anyone honest. Or defend a grove against settlers, and earn the druids' bargain. |
+| **Stops it** | The glade kept hidden, or Eithne persuaded to give up the old rite, which only Gormlaith could do. |
 
 </div>
 
@@ -305,6 +313,7 @@ The groves have no leader, so they make no policy, so they are no threat to anyt
 | **Doing now** | Preaching, cheering the Duke in the street, and drilling with spears in the hills. |
 | **Escalation trigger** | A Cult member killed by the Iron Crow's men. |
 | **Two ways in** | Ask Seanán whose voice answers his prayers. Or put a Cult priest before a druid of the Morrigan, and watch. |
+| **Stops it** | Seanán shown, by a druid of the Morrigan, whose voice answers him; or the Duke disowning the Cult in public. |
 
 </div>
 
@@ -336,6 +345,7 @@ The Cult is the best thing to happen to the Duke's standing among the Tuath sinc
 | **Doing now** | Stretched thin: a dead man coming home in Dromore, Varkoszy Keep, and the question of Dubhros, which nobody will ask aloud. |
 | **Escalation trigger** | A knight killed in Dubhros. |
 | **Two ways in** | Take the Mysteries' pay and ride with a knight. Or bring Sorcha proof about Ciarán. |
+| **Stops it** | Ciarán ended, which takes all his coffins; or proof that the groves shelter no dead, laid before Jorvane. |
 
 </div>
 
@@ -363,6 +373,7 @@ The order is the best thing the Mysteries have done, and Galanis is the worst th
 | **Doing now** | Taking travelers on the coast road at night; meeting the flagless ship off Dromore; taking refugees as they cross the border to Brannock. |
 | **Escalation trigger** | A cell betrayed. The other cells vanish for a season, and come back somewhere else. |
 | **Two ways in** | Follow the flagless ship. Or let one of the party be taken. |
+| **Stops it** | The master's go-between in Glasshaven taken alive, and made to talk. |
 
 </div>
 
@@ -390,10 +401,11 @@ Greed is the oldest trade in the March, and slavers are greed with rope. The Cha
 | **Public face** | A Tuath grandmother's tale: the jackal-headed masters in the Sealed Glen. |
 | **Private aim** | To win their thousand-year war with the Tuath of the Glen, and to keep what their temple-city holds. |
 | **Resources** | A hidden valley in the Corrachs; a temple-city with the only eyewitness record of Nekhara's fall; Inpu, a god at full strength. |
-| **Internal split** | Their priests want the Glen sealed forever; their soldiers, losing, want allies from outside. |
+| **Internal split** | Their priests want the Glen sealed forever; their soldiers, tired of a war two thousand years long, want allies from outside to end it. |
 | **Doing now** | Watching the Corrach passes. Something from outside has been asking for them. |
 | **Escalation trigger** | Anyone finding the way into the Glen. |
 | **Two ways in** | Answer a Sabuti watcher on a pass, politely. Or find the Glen's Tuath, who would welcome kin. |
+| **Stops it** | An envoy received at the Duke's court and answered, with the passes kept closed meanwhile. |
 
 </div>
 
@@ -401,7 +413,7 @@ Greed is the oldest trade in the March, and slavers are greed with rope. The Cha
 **The clock.**
 
 1. **The watchers.** Tall jackal-headed figures on the passes, seen and gone.
-2. **The envoy.** A Sabuti comes down to Tairsey to buy steel: the first in two thousand years.
+2. **The envoy.** A Sabuti comes down to Tairsey openly, unhooded, and asks for the baron: the first to come as an envoy in two thousand years. (Hooded, they have bought steel there for years.)
 3. **The other envoy.** The Glen's Tuath send their own, asking the March for help against their masters.
 4. **The Glen opens.** Whichever side the March helps, or neither, the war in the Glen spills over the passes.
 </div>
