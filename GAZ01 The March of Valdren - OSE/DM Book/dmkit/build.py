@@ -20,7 +20,7 @@ BOOK = {
     'cover_series': 'The March of Valdren',
     'cover_subtitle': 'Dungeon Master’s Book',
     'cover_tagline': 'A Gazetteer of the Charted World',
-    'cover_blurb': 'The March as its people do not know it: its true history, its powers and their plans, its dark places and its secrets, in the year 1000 AC.',
+    'cover_blurb': 'The March as its people do not know it, in the year 1000 AC.',
     'index_intro': 'The people, places, powers and secrets of this book, with a word on each. Bold page numbers mark the section chiefly about the entry.',
 }
 FILES = [f'ch{n}.md' for n in range(1, 15)]

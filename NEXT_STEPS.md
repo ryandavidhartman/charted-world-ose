@@ -1670,8 +1670,10 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    headings). Italic chapter titles become page references (184 of them). The appendices' own
    Appendix D placeholder is gone: the index follows them. `dmkit/CLAUDE.md` written. The cover
    prompt is written (the real ford at night, Gormlaith's hand on the Hound's stone, Sarantos on the
-   wall above, something asleep under the river); until it is rendered the cover is plain dark.
-   Next: the cover render, then the review rounds (as GAZ00's: a read-through for fun and
+   wall above, something asleep under the river); until it is rendered the cover is plain dark. **Cover placed 2026-12-10**: rewritten as an edit of the
+   Player's Guide cover (attached as a reference image): the same ford at night, a hooded woman with a lantern
+   and a rider passing her a sealed letter. The first, lore-coded version was set aside.
+   Next: the review rounds (as GAZ00's: a read-through for fun and
    consistency, a rules pass on the stat blocks, a proofread).
 
 **Player's Guide outline (~32 pp.)**: what a native knows, no secrets.
