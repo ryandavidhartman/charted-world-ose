@@ -1664,6 +1664,15 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
    c. 800, Telamon 912). New `mapkey` and `enc` table classes. D, the index: a placeholder; it
    needs the whole book assembled. Next: assemble the DM's Book (build.py, cover, contents, the
    index), then the review rounds.
+   **DM's Book assembled 2026-12-10**: `dmkit/build.py` builds the whole book, 62 pp. (budget ~72):
+   cover, contents (each chapter with its teller), chapters 1–14, and a three-column index from
+   `dmkit/index.md` (about 125 entries with referee's glosses; homes may be ##, ### or ####
+   headings). Italic chapter titles become page references (184 of them). The appendices' own
+   Appendix D placeholder is gone: the index follows them. `dmkit/CLAUDE.md` written. The cover
+   prompt is written (the real ford at night, Gormlaith's hand on the Hound's stone, Sarantos on the
+   wall above, something asleep under the river); until it is rendered the cover is plain dark.
+   Next: the cover render, then the review rounds (as GAZ00's: a read-through for fun and
+   consistency, a rules pass on the stat blocks, a proofread).
 
 **Player's Guide outline (~32 pp.)**: what a native knows, no secrets.
 1. Welcome to the March (1)

@@ -138,3 +138,24 @@ P4. How to Use This Book: Dame Sorcha
    File: DM Book/images/dm25_spot_box.png (raw) -> dmkit/img/dm25_spot_box.jpg; rendered and placed 2026-12-10 (a bearded chin showed at the top: after prepare_images.py, the top 11% is cropped and the top 14% faded to the paper colour by hand; redo both if the spot is ever re-prepared)
 
    A black ink illustration on a plain white background in the style of 1980s fantasy role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color, no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background. Landscape (3:2). On a plain wooden desk by candlelight, an iron-bound strongbox with three heavy padlocks stands open. A small, neat old man's hands, one wearing a plain signet ring, are laying a folded paper into it on top of a stack of others; beside the box lies a ring of keys, a pair of round spectacles and a letter half burned in a dish, its smoke curling up. Quiet, careful, secretive mood. No writing legible anywhere.
+
+COVER (written 2026-12-10; not rendered yet). The DM's Book's own cover, a companion to the Player's Guide's
+ford at dusk: the same river, the real ford, at night, and the secret under it. The page is 8.5 x 11 in.
+portrait, with the title lettered over the top fifth and the tagline over the bottom strip, so the prompt
+keeps both clear. Painted in full color like the openers; played straight. When placed: save the raw render
+as DM Book/images/dm00_cover.png, then copy it to dmkit/cover.jpg (as JPEG), and check the title reads
+against the sky (style.css can lay a dark wash over the top, as the Player's Guide's does).
+
+   A classic fantasy illustration in the style of 1980s fantasy role-playing book art: fine pen-and-ink
+   linework under rich, saturated painted color. Portrait composition (4:5), a book cover. Night at the
+   meeting of two rivers below a grey stone castle on a hill, lit by a full moon behind thin cloud. At the
+   foot of the castle's river wall, on a narrow strip of wet stones at the water's edge, an old woman with
+   long white braids, a dark green cloak and a bard's small harp on her back holds up a lantern and lays her
+   other hand flat on one great old stone set low in the wall, worn smooth and carved with a faint spiral,
+   different from all the dressed blocks around it. Her face is grave and fierce. Above her, high on the
+   battlements, one small figure in dark clothes with round spectacles leans on the parapet, watching her.
+   The broad black river runs past her feet, and deep under its surface, faint and vast, a pale shape like
+   a closed eye can just be seen, as if something huge were asleep under the water. Old stone bridge to one
+   side; mist on the water; a raven on the wall. The upper fifth of the picture is dark night sky with the
+   moon and nothing important in it; the lower edge is dark water and stones. Secret, solemn, uneasy mood.
+   No text, no lettering, no logos, no frame or border.
