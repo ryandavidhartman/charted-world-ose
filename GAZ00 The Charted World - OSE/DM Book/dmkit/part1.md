@@ -26,6 +26,10 @@ Before every god, a maker. One maker, who raised the land from the sea, kindled 
 
 From the "proof" of a sage of Callowmere, 989 AC. 60 gold pieces, box included. The box was the better buy.
 {: .attr }
+
+<div class="hand" markdown="1">
+I keep my pens in it now. Sixty gold for a pen-box; still the best I own.
+</div>
 </div>
 
 His proof was no proof at all, but I have kept it, because his argument is the same as mine and he made it first. Since then I have heard it in a dozen ports, always from sages and never from priests, and always under the same name: **the Maker**. No temple stands to it. No cleric draws a single spell from it. Ask a priest of almost any god about the Maker and you will be told it is idle talk; ask twice, and you will be told it is heresy.
@@ -52,6 +56,10 @@ Edrenne, Seedmoon 993
 My friend of the sea: you ask whether our library holds anything on your Maker. It does not. We have a shelf for every god of Nekhara, even the ones no one else remembers, and the old copyists left no shelf for this. I used to think that was carelessness. I think now it was fear.
 
 We teach that every name spoken lives. Your Maker has no name, and it lives anyway, if it lives. I have copied books for fifty years, and that is the only idea I have met that frightens me.
+</div>
+
+<div class="hand" markdown="1">
+Thirty years, and the only time he admitted to fear. I should have asked him more.
 </div>
 
 <div class="truth" markdown="1">
@@ -718,6 +726,10 @@ The second is **Bahamut**, the king of the good dragons, platinum-scaled and pat
 
 I have a story of my own, and I tell it here for the first time. In 980 AC, out of Brinehold, I carried a passenger of that very description: old, courteous, paying in coin I could not identify, with a cage of seven yellow birds that never once sang. He asked me, over the whole voyage, question after question about Corallis and the shipyards of Starwatch Isle. I took him for an Aurelian spy and answered as little as I could. He thanked me as he left, and said that I was right to be careful, and that I would make a good scholar if I ever stopped being a merchant.
 
+<div class="hand" markdown="1">
+If you are reading this, sir: I have nearly stopped.
+</div>
+
 I was offended for a week. I have thought about it every year since.
 
 <div class="truth" markdown="1">
@@ -797,6 +809,10 @@ A net-fisher of Corallis, 988 AC.
 </div>
 
 My own people leave the first fish of the season on the rock at the harbor mouth. I asked my father once whom it was for. He said it was for the rock.
+
+<div class="hand" markdown="1">
+I left a fish there this spring. I still do not know whom it is for.
+</div>
 
 <div class="truth" markdown="1">
 **The spirits are real.** They are mostly Neutral, bargained with rather than worshipped, and a slight to one has consequences at the referee's discretion: a lame horse, a lost path, fouled water. Kept faith earns small help in return. Each regional book gives its land's spirits; *Gods of the Charted World* gives the steppe's, the isles' and the desert's.

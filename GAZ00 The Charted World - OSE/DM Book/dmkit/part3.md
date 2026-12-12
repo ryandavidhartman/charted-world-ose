@@ -78,6 +78,10 @@ It was an Aurelian prison, and the prisoners took it, and they have been taking 
 
 Its wizards on Starwatch Isle have built ships that look like the dragon ships of the old Pale Lords and breathe fire like them, and I will admit that I have never seen anything so beautiful afloat. Its kahuna keep fires burning on the headlands at night, against something out at sea. I asked one what. She did not answer, and would not take the coin I offered for the answer, which is the most honest dealing I have ever had in Corallis.
 
+<div class="hand" markdown="1">
+I struck out three lines here. They were true, but they were not fair.
+</div>
+
 ### Saltmere
 
 My own islands, and I will be honest, since I have been honest about everyone else.
@@ -331,6 +335,10 @@ I sell them nothing that burns. It saves a great deal of paperwork.
 ### Amaret
 
 Amaret is a small kingdom on the Isle of Daybreak, under Caelanthe's rule and a pharaoh of its own, **Nebkharu XXIII**, who wants, Khaemthot says, the old temples full again, and Caelanthe's governors looking somewhere else. It is the one land in the world that remembers Nekhara, and its temples still worship Nekhara's gods, whom everyone else forgot. My friend Khaemthot keeps its library in Edrenne. In thirty years of letters I have never once sailed there; there was always a cargo somewhere else. I mean to go this year.
+
+<div class="hand" markdown="1">
+Paper and ink bought, four reams. He always runs short.
+</div>
 
 <div class="voice" markdown="1">
 Every name spoken lives. That is why we say the old ones every morning, even the ones no one prays to. Someone must.

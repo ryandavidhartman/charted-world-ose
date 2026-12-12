@@ -60,6 +60,9 @@ How the build works (the docstring at the top of `build.py` has the markers):
   `pII-dvtitle`, `pII-blankleaf`) and writes their `@page` rules; the
   contents shows each Part's color. Full-bleed dividers and the plain filler
   pages WeasyPrint adds carry no tab.
+- **Hesper's margin notes:** `<div class="hand" markdown="1">…</div>` after
+  a paragraph sets a short note in her hand (brown, tilted, at the column's
+  edge). Ten exist; they are approved text, written in autumn 1000.
 - **Page references:** italic text that exactly matches a spread title
   (any case) gets "(p. N)", except a spread naming itself and anything in a
   quoted voice, letter or epigraph. Explicit `[links](#id)` get one too.

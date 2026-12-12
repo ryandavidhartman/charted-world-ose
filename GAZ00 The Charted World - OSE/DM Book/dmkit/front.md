@@ -70,6 +70,10 @@ My name is Hesper Cadwell. I have been a ship's boy, a mate, a captain and, sinc
 
 I have bought a great many things in thirty years at sea: pepper, amber, Deepcairn steel, a Torghul saddle I still cannot sit in. The dearest cargo I ever carried was a story, and I have been buying stories ever since. This ledger is the whole hold, opened. You have paid too much for it, I am sure, but you will find nothing in it I did not pay more for first.
 
+<div class="hand" markdown="1">
+Tried again this summer. Still cannot.
+</div>
+
 ### Why a trader
 
 You may wonder why a Saltmere trader should be the one to sell the world its own history. The answer is that we were the only ones going everywhere.

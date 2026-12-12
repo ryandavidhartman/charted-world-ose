@@ -32,6 +32,10 @@ The journal of an astronomer of Starwatch Isle's Observatory. The Corallians wil
 
 The journal never says whose hull. It never says where the dreams come from, either; the astronomer seems to have thought that was the Observatory's business, and the Master's. There are eleven drawings in it. I am no shipwright, but I have stood on more decks than I can count, and I know a keel when I see one.
 
+<div class="hand" markdown="1">
+The Observatory has written twice to ask for it back. I have told them it was lost at sea.
+</div>
+
 ### Fire-ships
 
 Every sailor south of the Fjordlands knows Corallis's **dragon ships**: prowed like a dragon's head, scaled in armor, breathing fire across the water. I saw one burn an Aurelian galley in 979 AC, from far closer than I liked. The Corallians say their wizards rebuilt them from scraps of an old shipcraft, and drive them with fire-spirits bound below decks, since no one alive can bind a dragon. They call it the greatest invention of the age.
@@ -211,6 +215,10 @@ I have bought nearly everything in this ledger, and I have told you what it cost
 ### The offer
 
 In 990, in Callowmere, on the street of the booksellers, a quiet man asked me into a back room and showed me a box. In the box was a book bound in dark, cracked leather, very old, translated, he said, out of the tongue of a lost empire. He named a price that would have bought a ship. He let me read one line, and he told me the name of the book, and I have not written it here, for the same reason I do not write the names of the things it is about.
+
+<div class="hand" markdown="1">
+I passed that street once since. The back room is a chandler's now. I did not go in.
+</div>
 
 I have handled cargo in a hurricane with steady hands. My hands were not steady. I thanked him, and I left without haggling, which is the only time in thirty years I have done that.
 

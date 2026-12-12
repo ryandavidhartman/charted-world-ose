@@ -197,3 +197,7 @@ td:nth-child(5) a.xref { white-space: nowrap; }   /* the at-a-glance table's See
 .glance td:first-child { hyphens: none; width: 15%; }
 /* Thumb tabs (build.py, TABS): the contents marks each Part with its tab's color */
 ul.toc li.toc-part > a::before, ul.toc li.toc-part > span::before { content: ""; display: inline-block; width: 7pt; height: 7pt; margin-right: 5pt; vertical-align: 0.5pt; }
+
+/* Hesper's margin notes (item 16.2): a later hand, in brown ink, set at the column's edge */
+.hand { margin: 2pt 0 8pt 32%; padding: 2pt 0 2pt 7pt; border-left: 0.8pt solid #9a6a3c; color: #6b3f1d; font-style: italic; font-size: 9.6pt; line-height: 1.22; text-align: left; transform: rotate(-1.2deg); break-inside: avoid; }
+.hand p { margin: 0; }

@@ -1967,13 +1967,14 @@ are. Done one item at a time, in this order.
 
 - [x] 1. **Add colored Part tabs to the page edges.** (Done 2026-12-12.) One color band per
   Part, visible on the closed book. CSS only; sets the Part colors used later.
-- [ ] 2. **Style the book as Hesper's ledger.** A receipt box per spread
+- [x] 2. **Style the book as Hesper's ledger.** (Done 2026-12-12.) A receipt box per spread
   (what she bought, from whom, for what); Khaemthot's letters set as letters;
   a few margin notes in her hand. Receipt and note text needs approval.
   Letters done 2026-12-12 (a bordered sheet, dateline at right, signed
   with the ibis; CSS only). Receipt box dropped 2026-12-12: the
-  attribution lines already give every price. Next: about ten margin
-  notes, drafted for approval.
+  attribution lines already give every price. Ten margin notes in her
+  hand added 2026-12-12 (approved text; `.hand` blocks, brown ink, tilted;
+  written in autumn 1000 before she sails; no page moved).
 - [ ] 3. **Design a sigil for each nation.** Used by items 5, 6 and 10.
 - [ ] 4. **Draw the maps.** Full-spread maps for Part II (Ys-Morath at its
   height, Nekhara, the migrations); a regional map per Part III spread.

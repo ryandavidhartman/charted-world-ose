@@ -31,6 +31,10 @@ It is the proudest thing I have ever heard a Northman say, and the saddest. My o
 
 In 986 AC a trapper came down out of the northern ice-fields to the coast with a carving of walrus ivory, no longer than my hand, and sold it to me on the quay. It is the only thing in this ledger that I believe the Pale Lords touched.
 
+<div class="hand" markdown="1">
+It is on my desk as I write this. I have turned it to face the wall.
+</div>
+
 It shows a ship. Her prow is a dragon's head, and not a carved one: the jaws are open and the eyes are alive. Behind it, where a hold should be, the ribs of the hull are cut like the bars of a cage, and inside them, coiled tight, sleeps a second dragon. The work is finer than any carver I know could manage, and I have shown it to the best of them.
 
 <div class="voice" markdown="1">
