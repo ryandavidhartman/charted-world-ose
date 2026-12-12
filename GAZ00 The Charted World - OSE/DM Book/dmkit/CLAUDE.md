@@ -83,7 +83,8 @@ How the build works (the docstring at the top of `build.py` has the markers):
 Save the original with its numbered file name into `../images/`, then run
 `python3 prepare_images.py NN_opener_name.jpg NN_spot_name.jpg ...` to write
 the processed version into `img/` (crop openers to 2:1 and dividers to
-8.5:11; lighten + cream-tint spots — see the top-level `CLAUDE.md` for the
+8.5:11; cut sigils, `NN_sigil_<nation>.png`, out along their outer ring
+as 400px transparent PNGs; lighten + cream-tint spots — see the top-level `CLAUDE.md` for the
 exact rule). A `.png` original
 is fine: the prepared file is always written as a `.jpg` of the same name,
 which is what the markdown refers to. Don't pass the cover

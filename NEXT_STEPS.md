@@ -1975,7 +1975,10 @@ are. Done one item at a time, in this order.
   attribution lines already give every price. Ten margin notes in her
   hand added 2026-12-12 (approved text; `.hand` blocks, brown ink, tilted;
   written in autumn 1000 before she sails; no page moved).
-- [ ] 3. **Design a sigil for each nation.** Used by items 5, 6 and 10.
+- [x] 3. **Design a sigil for each nation.** (Done 2026-12-12.) Used by items 5, 6 and 10.
+  All 21 rendered from prompts dm114–dm134 (national colors, muted
+  armorial-roll roundels) and cut out by `prepare_images.py` as 400px
+  transparent PNGs in `dmkit/img/`. Not yet placed anywhere.
 - [ ] 4. **Draw the maps.** Full-spread maps for Part II (Ys-Morath at its
   height, Nekhara, the migrations); a regional map per Part III spread.
 - [ ] 5. **Add a "where and when" strip under each spread title.** Locator

@@ -4,12 +4,13 @@ Usage: python3 prepare_images.py NN_opener_name.jpg NN_spot_name.jpg ...
 Reads each file from ../images/, processes by its opener/spot naming
 convention (see CLAUDE.md "Preparing new images"), and writes the result
 to img/ under the same filename, always as a JPEG (a .png source becomes
-.jpg). The cover and map.jpg are used unchanged and should not be passed
+.jpg), except sigils (NN_sigil_name.png), which are cut out along their
+outer ring and written as 400px PNGs with a transparent background. The cover and map.jpg are used unchanged and should not be passed
 to this script.
 """
 import os
 import sys
-from PIL import Image
+from PIL import Image, ImageDraw
 
 SRC_DIR = '../images'
 DST_DIR = 'img'
@@ -63,6 +64,26 @@ def process_spot(name):
     im.save(f'{DST_DIR}/{out_name(name)}', 'JPEG', quality=92)
 
 
+def process_sigil(name):
+    # a nation's sigil: find the outer ring (the darkest ink), crop to it,
+    # and make everything outside the circle transparent
+    im = Image.open(f'{SRC_DIR}/{name}').convert('RGB')
+    dark = im.convert('L').point(lambda v: 255 if v < 90 else 0)
+    left, top, right, bottom = dark.getbbox()
+    side = max(right - left, bottom - top)
+    cx, cy = (left + right) / 2, (top + bottom) / 2
+    box = (round(cx - side / 2), round(cy - side / 2),
+           round(cx + side / 2), round(cy + side / 2))
+    im = im.crop(box)
+    big = 4 * im.size[0]  # draw the mask large, then shrink, for a smooth edge
+    mask = Image.new('L', (big, big), 0)
+    ImageDraw.Draw(mask).ellipse((2, 2, big - 3, big - 3), fill=255)
+    mask = mask.resize(im.size, Image.LANCZOS)
+    im.putalpha(mask)
+    im = im.resize((400, 400), Image.LANCZOS)
+    im.save(f'{DST_DIR}/{os.path.splitext(name)[0]}.png', 'PNG', optimize=True)
+
+
 def main(names):
     for name in names:
         if '_opener_' in name:
@@ -71,6 +92,9 @@ def main(names):
         elif '_divider_' in name:
             process_divider(name)
             print(f'divider: {name}')
+        elif '_sigil_' in name:
+            process_sigil(name)
+            print(f'sigil:  {name}')
         elif '_spot_' in name or '_plate_' in name:  # full-page plates are ink, like spots
             process_spot(name)
             print(f'spot:   {name}')
