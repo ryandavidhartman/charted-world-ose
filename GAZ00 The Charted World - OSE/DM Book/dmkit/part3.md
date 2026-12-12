@@ -37,7 +37,7 @@ The nations of the Charted World in 1000 AC, for quick reference. The spreads th
 ## The Southern Coast
 
 <!-- opener: dm57_opener_southern_coast.jpg -->
-<!-- spot: saltmere dm58_spot_headland_fire.jpg -->
+<!-- spot: saltmere dm135_map_southern_coast.jpg -->
 
 <div class="epigraph" markdown="1">
 Four harbors, four flags, and one sea that does not care which you fly.
@@ -113,7 +113,7 @@ And for ninety years, from 360 AC, the Maldred trading houses carried slaves for
 ## The Heartlands
 
 <!-- opener: dm59_opener_heartlands.jpg -->
-<!-- spot: qasirah dm60_spot_winter_count.jpg -->
+<!-- spot: qasirah dm136_map_heartlands.jpg -->
 
 <div class="epigraph" markdown="1">
 Every road in the world comes to Callowmere, and pays the toll.
@@ -181,7 +181,7 @@ The sultan, **Nasir al-Hakim**, rules with the Ulema, Qasirah's council of the w
 ## The Broken Middle
 
 <!-- opener: dm61_opener_broken_middle.jpg -->
-<!-- spot: the-torghul-khanate dm62_spot_smuggled_cleric.jpg -->
+<!-- spot: the-torghul-khanate dm137_map_broken_middle.jpg -->
 
 <div class="epigraph" markdown="1">
 Between the canyons and the steppe there is nothing a sane trader wants, except the road across it.
@@ -241,7 +241,7 @@ He welcomes foreigners at his Sky Court now, and asks a great many questions abo
 ## The North
 
 <!-- opener: dm63_opener_north.jpg -->
-<!-- spot: the-skaldmark-freeholds dm64_spot_hjalvik.jpg -->
+<!-- spot: the-skaldmark-freeholds dm138_map_north.jpg -->
 
 <div class="epigraph" markdown="1">
 North of here the coin is silver, the beer is black, and the winter has opinions.
@@ -303,7 +303,7 @@ A freeholder of the Skaldmark, aboard my ship as far as Vesthavn, 989 AC. He pai
 ## The Empires of the East
 
 <!-- opener: dm65_opener_east.jpg -->
-<!-- spot: amaret dm66_spot_ibis_letter.jpg -->
+<!-- spot: amaret dm139_map_east.jpg -->
 
 <div class="epigraph" markdown="1">
 Two empires, one strait, and a thousand years of each pretending the other started it.

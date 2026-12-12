@@ -25,6 +25,11 @@ house style and conventions; this file covers what's specific to this book.
   few into `<file>.pdf` (quicker for checking a single Part).
 - `prepare_images.py`: processes a raw render from `../images/` into a
   build-ready file in `img/` (openers, spots, and Part dividers).
+- `make_region_maps.py`: cuts the five Part III regional maps (dm135–139)
+  out of the labelled hex map. `make_history_maps.py`: draws the Part II
+  history maps (dm140–142: Ys-Morath, Nekhara, the Long Walk) over the
+  no-names hex map, with the 1000 AC borders, cities and roads taken out.
+  Rerun either after changing it; their output goes straight to `img/`.
 - `cover.jpg`, `img/`, `fonts/`: the cover, the map and the prepared art;
   Uncial Antiqua and EB Garamond.
 - `../The_Charted_World_DMs_Book_Art_Prompts.txt`: image prompts, one file name

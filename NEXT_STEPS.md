@@ -1979,8 +1979,31 @@ are. Done one item at a time, in this order.
   All 21 rendered from prompts dm114–dm134 (national colors, muted
   armorial-roll roundels) and cut out by `prepare_images.py` as 400px
   transparent PNGs in `dmkit/img/`. Not yet placed anywhere.
-- [ ] 4. **Draw the maps.** Full-spread maps for Part II (Ys-Morath at its
+- [x] 4. **Draw the maps.** (Done 2026-12-12.) Full-spread maps for Part II (Ys-Morath at its
   height, Nekhara, the migrations); a regional map per Part III spread.
+  Part III done 2026-12-12: five crops of the labelled hex map
+  (`dmkit/make_region_maps.py`, dm135–dm139) replace the region
+  spreads' spots, no page moved; East has an arrow to the off-map
+  Caelanthe and Isle of Daybreak; Beyond the Map's Edge has no map. The
+  five displaced spots are kept for item 9's art spread. Part II done
+  2026-12-12: three map plates drawn by `dmkit/make_history_maps.py`
+  over the hex map, each with a key (rendered maps were tried and
+  rejected): Ys-Morath and the north (layout of the land beyond the
+  map approved 2026-12-12: Ys on a headland of the Northern Sea, the
+  empire due north of our map, today's ice over its northern half,
+  Frostholm across the Great Bay, the Rimewastes far north-east,
+  Grakmur and the Cradle on its southern fringe), Nekhara (the lost
+  river's course is new) and the Long Walk. The Ys render is a plate
+  of its own before the Ys-Morath map. Part II grew 6 pages (156 → 162).
+  Revised the same day after review: the Ys-Morath map shows the book's
+  whole map (today's names, faint borders) below the north at the same
+  scale; Nekhara's land reaches the southern sea so every red arrow starts
+  inside it; the Long Walk is redrawn zoomed out over a newly approved
+  layout of the south and west: the southern continent across the Sea of
+  Ashmaw (its north coast the Southern Wilds), Pyrrhenna in its west, the
+  elves' first homeland under the polar ice; west of the map Kesaria, a
+  desert, Kharesh beyond it, and the Eldwood far to the north-west. The
+  north, south and west layouts should go into `planning/setting-decisions.md`.
 - [ ] 5. **Add a "where and when" strip under each spread title.** Locator
   map, date marker, one-line summary.
 - [ ] 6. **Add a timeline ribbon to the Part II spreads.** Marks where each

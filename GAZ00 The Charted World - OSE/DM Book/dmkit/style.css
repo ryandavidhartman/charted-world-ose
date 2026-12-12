@@ -131,6 +131,7 @@ p.attr { font-style: normal; font-size: 7.9pt; letter-spacing: 0.4pt; text-trans
 /* spreads: a shallower opener, a smaller spot, a raised initial to open the narrator's text */
 section.spread figure.opener img { height: 2.35in; object-fit: cover; }
 section.spread figure.spot img { max-height: 1.7in; }
+section.spread figure.spot img[src*="_map_"] { max-height: 2.4in; border: 0.8pt solid var(--ink); box-sizing: border-box; }
 section.spread .cols > p:first-of-type::first-letter { font-family: "Uncial", "EBG"; color: var(--red); font-size: 19pt; line-height: 0.8; }
 /* the ledger strip and the curtain close a spread across both columns */
 section.spread .ledger { display: flex; gap: 0.3in; margin-top: 8pt; }

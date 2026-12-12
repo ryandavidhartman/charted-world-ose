@@ -2,6 +2,8 @@
 
 <!-- opener: dm27_opener_ys.jpg -->
 <!-- spot: ships-that-ate dm28_spot_ivory.jpg -->
+<!-- plate: dm143_plate_ys.jpg -->
+<!-- plate: dm140_plate_map_ysmorath.jpg -->
 
 <div class="epigraph" markdown="1">
 Hush now, or the Pale Lords will hear you, and feed you to the ship.
@@ -172,6 +174,7 @@ Aelrhyn is a deliberate nod to Michael Moorcock's Elric: the last emperor of a c
 
 <!-- opener: dm29_opener_long_walk.jpg -->
 <!-- spot: what-the-song-leaves-out dm30_spot_shipwright.jpg -->
+<!-- plate: dm142_plate_map_long_walk.jpg -->
 
 <div class="epigraph" markdown="1">
 Out of the south we came, walking; and we do not look behind.
@@ -611,6 +614,7 @@ Tavoruk is GAZ14's Atruaghin, and Itzaran stands in for Atziann, who became the 
 <!-- opener: dm39_opener_river.jpg -->
 <!-- spot: the-jackal-folk dm40_spot_cartouche.jpg -->
 <!-- spot: trolls-into-dogs dm42_spot_maldred.jpg -->
+<!-- plate: dm141_plate_map_nekhara.jpg -->
 
 <div class="epigraph" markdown="1">
 I am the river's son. My name is cut in stone, that it may live forever.

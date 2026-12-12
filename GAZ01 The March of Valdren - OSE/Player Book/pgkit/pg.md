@@ -1088,7 +1088,7 @@ The March's own history is in [History as the Valdrenese tell it](#history-as-th
 | --- | --- |
 | c.&nbsp;2800&nbsp;BC | The elves lose their southern homeland in the War of the Gods, and the elf-lord Thalorien leads those who reject dangerous magic north. |
 | c.&nbsp;2500&nbsp;BC | As the ice retreats, gnomes and dwarves settle the northern hills and mountains. |
-| c.&nbsp;2100&nbsp;BC | **Valdren:** Thalorien's people reach the Eldwood, the forest that will become Sylvaine. Two clans break away and settle along the southern coast; when the land there splits into islands, they go with it. |
+| c.&nbsp;2100&nbsp;BC | **Valdren:** Thalorien's people pass along this coast on their long walk to the Eldwood, far to the west. Two clans break away and settle along the southern coast; when the land there splits into islands, they go with it. |
 | 1800&nbsp;BC | Thalorien plants the first Tree of Life and passes from the world. The dwarves say Moradin remade them in the same age. |
 | c.&nbsp;1750–1700&nbsp;BC | Eruptions and earthquakes split off the islands of Corallis and Saltmere. |
 | c.&nbsp;1500&nbsp;BC | **Valdren:** the Tuath, a bronze-working people, live in what is now Valdren and spread into Callowmere. |
