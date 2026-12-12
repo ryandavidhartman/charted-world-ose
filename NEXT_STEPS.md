@@ -1957,6 +1957,39 @@ art in web-sized copies.
   tables (perhaps as a roller); the Shaman appendix. The nav has six links
   now; past seven it wants grouping (a "World" menu, say).
 
+## 16. GAZ00 DM's Book: presentation pass (added 2026-12-12)
+
+Goal: easier to use at the table and more fun to browse, without rewriting
+approved text. Diagnosis (2026-12-12, all 156 pp. reviewed): the base design
+is good, but ~60 spreads share one template (banner, two columns, cream
+boxes), so it browses monotonously and nothing on a page says where you
+are. Done one item at a time, in this order.
+
+- [ ] 1. **Add colored Part tabs to the page edges.** One color band per
+  Part, visible on the closed book. CSS only; sets the Part colors used later.
+- [ ] 2. **Style the book as Hesper's ledger.** A receipt box per spread
+  (what she bought, from whom, for what); Khaemthot's letters set as letters;
+  a few margin notes in her hand. Receipt and note text needs approval.
+- [ ] 3. **Design a sigil for each nation.** Used by items 5, 6 and 10.
+- [ ] 4. **Draw the maps.** Full-spread maps for Part II (Ys-Morath at its
+  height, Nekhara, the migrations); a regional map per Part III spread.
+- [ ] 5. **Add a "where and when" strip under each spread title.** Locator
+  map, date marker, one-line summary.
+- [ ] 6. **Add a timeline ribbon to the Part II spreads.** Marks where each
+  story falls in the whole history.
+- [ ] 7. **Draw diagrams for the cosmology and lineages.** The cosmology,
+  "How a God Is Made", the Pale Lords' family tree.
+- [ ] 8. **Redesign the Part opener pages.** Full-page art with the Part's
+  contents over it.
+- [ ] 9. **Add a few spreads that break the template.** A map spread, an
+  art spread with captions, a letter page.
+- [ ] 10. **Make the long tables easier to scan.** Sigils and era shading in
+  the d100 rumors and Appendix B; a visual timeline before Appendix B.
+- [ ] 11. **Add a question-led finder page at the front.** "A player asks
+  where orcs come from → p. 40." Once page numbers settle.
+- [ ] 12. **Fill or close up the underfilled pages.** Near the end of Part V,
+  possibly near the index. Last, after everything has reflowed.
+
 ## Reference
 
 **Which source to trust, when two disagree:**
