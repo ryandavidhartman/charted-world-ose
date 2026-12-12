@@ -106,6 +106,10 @@ p.attr { font-style: normal; font-size: 7.9pt; letter-spacing: 0.4pt; text-trans
 /* the scribe's letters: a quoted voice with an ibis and a dateline */
 .letter p.dateline { font-style: normal; font-size: 8.4pt; letter-spacing: 0.4pt; text-transform: uppercase; color: var(--red); margin-bottom: 2pt; }
 .letter p.dateline::before { content: "\1315E"; font-family: "Hiero"; font-size: 15pt; color: var(--red); vertical-align: -3pt; margin-right: 4pt; }
+/* ...set as a sheet of paper (item 16.2): double border, dateline at right, signed with the ibis */
+.letter { border: 0.6pt solid #b9a27e; outline: 0.6pt solid #b9a27e; outline-offset: 2pt; background: #fffbf2; padding: 6pt 9pt 5pt; margin: 9pt 3pt 11pt; }
+.letter p.dateline { text-align: right; }
+.letter::after { content: "Khaemthot \1315E"; display: block; text-align: right; font-family: "EBG", "Hiero"; font-style: italic; font-size: 11pt; color: var(--ink); margin-top: 3pt; }
 /* the truth: always canon, for the referee */
 .truth { background: var(--truth); border: 1.2pt solid var(--red); padding: 5pt 7pt 2pt; margin: 6pt 0 9pt; text-align: left; break-inside: avoid; }
 .truth::before { content: "The truth"; display: block; font-family: "Uncial", "EBG"; color: var(--red); font-size: 11pt; margin-bottom: 2pt; }
