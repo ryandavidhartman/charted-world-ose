@@ -144,7 +144,7 @@ in EB Garamond, the books' font.
 ## Where the data comes from
 
 - `src/data/pg.generated.ts` is **generated** from the *Player's Guide* source,
-  `../GAZ00 The Known World - OSE/Player Book/pgkit/pg.md`, by
+  `../GAZ00 The Charted World - OSE/Player Book/pgkit/pg.md`, by
   `scripts/extract_pg.py`: the homelands, the homeland lookup, how strangers are
   treated, the gods of each land with their favored weapons and *For clerics*
   lines, names, oaths and sayings, and every background table. Don't edit it by

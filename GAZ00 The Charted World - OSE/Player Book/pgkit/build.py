@@ -219,5 +219,5 @@ for n, page in enumerate(pages, 1):
 # pass 2: the same book, with the index filled in (it comes last, so no earlier page moves)
 doc = document(index_html(found, heads))
 open('pg.html', 'w', encoding='utf-8').write(doc)
-HTML(string=doc, base_url='.').write_pdf('The_Known_World_Players_Guide.pdf')
+HTML(string=doc, base_url='.').write_pdf('The_Charted_World_Players_Guide.pdf')
 print('ok')

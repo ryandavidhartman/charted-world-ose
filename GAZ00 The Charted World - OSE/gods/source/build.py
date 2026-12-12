@@ -1,5 +1,5 @@
 """Build Gods of the Charted World (NEXT_STEPS item 9: the DM's Book system).
-Usage: python3 build.py [--draft]  ->  Gods_of_the_Known_World.pdf  (copy it up to ../ to ship)
+Usage: python3 build.py [--draft]  ->  Gods_of_the_Charted_World.pdf  (copy it up to ../ to ship)
 Needs: pip install weasyprint markdown
 
 gods.md is the one source. Each ## is a chapter. The front chapters (Introduction,
@@ -397,8 +397,8 @@ homes = {e['home']: at.get(e['home']) for e in ENTRIES}
 html = document(index_html(found, homes))
 open('gods.html', 'w', encoding='utf-8').write(html)
 doc = HTML(string=html, base_url='.').render()
-doc.write_pdf('Gods_of_the_Known_World.pdf')
-print(f'ok Gods_of_the_Known_World.pdf, {len(doc.pages)} pages, {len(beings)} statted beings')
+doc.write_pdf('Gods_of_the_Charted_World.pdf')
+print(f'ok Gods_of_the_Charted_World.pdf, {len(doc.pages)} pages, {len(beings)} statted beings')
 
 if DRAFT:
     print(f'\nmissing art: {len(missing)}')

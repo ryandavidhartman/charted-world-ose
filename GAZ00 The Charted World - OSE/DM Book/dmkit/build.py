@@ -1,5 +1,5 @@
 """Build The Charted World — DM's Book PDF (the reworked book, NEXT_STEPS item 8).
-Usage: python3 build.py  ->  The_Known_World_DMs_Book.pdf  (copy it up to ../ to ship)
+Usage: python3 build.py  ->  The_Charted_World_DMs_Book.pdf  (copy it up to ../ to ship)
 Needs: pip install weasyprint markdown
 
 Sources, in order: front.md, part1.md ... part7.md, appendices.md. Each ## heading
@@ -34,6 +34,39 @@ PARTS = [  # file, number, title, subtitle, divider art
     ('part7.md', 'VII', 'Rules', 'The gods by region and the house rules of the Charted World', 'dm109_divider_rules'),
 ]
 BACK = 'appendices.md'
+# Thumb tabs (NEXT_STEPS item 16.1): a colored band on each page's outer edge, one slot
+# per Part from top to bottom, so a closed book shows where each Part lies. key, label, color
+TABS = [('pI', 'I', '#2e3a66'), ('pII', 'II', '#8b1a1a'), ('pIII', 'III', '#3d6640'),
+        ('pIV', 'IV', '#8a6420'), ('pV', 'V', '#5a3768'), ('pVI', 'VI', '#24595f'),
+        ('pVII', 'VII', '#6b4a2f'), ('pA', 'A', '#4b5563'), ('pIx', 'Ix', '#1c1712')]
+TAB_TOP, TAB_STEP, TAB_H, TAB_W = 0.12, 1.02, 0.9, 0.3   # inches, inside the page's top margin edge
+NOHEAD = '@top-left { content: none } @top-right { content: none } @bottom-left { content: none }'
+KIND_HEAD = {'': '', 'plate': NOHEAD, 'dvtitle': NOHEAD, 'blankleaf': NOHEAD + ' @bottom-center { content: none }'}
+def tabs_css():
+    out = ''
+    for slot, (key, label, color) in enumerate(TABS):
+        box = (f'content: "{label}"; height: {TAB_H}in; margin-top: {TAB_TOP + slot * TAB_STEP:.2f}in; '
+               f'background: {color}; color: #fbf1df; font-family: "Uncial", "EBG"; font-size: 9pt; '
+               'text-align: center; vertical-align: middle;')
+        for kind, head in KIND_HEAD.items():
+            name = key + (f'-{kind}' if kind else '')
+            if head:
+                out += f'@page {name} {{ {head} }}\n'
+            out += f'@page {name}:left {{ @left-top {{ {box} margin-right: {0.7 - TAB_W:.2f}in; }} }}\n'
+            out += f'@page {name}:right {{ @right-top {{ {box} margin-left: {0.7 - TAB_W:.2f}in; }} }}\n'
+        out += f'li.toc-part.{key} > a::before, li.toc-part.{key} > span::before {{ background: {color}; }}\n'
+    return out
+def tab(html, key):
+    """Put a Part's pages on its named pages (spreads, plates, title page, blank leaf)."""
+    if not key:
+        return html
+    def name(m):
+        cls = m.group(1).split()
+        kind = next((k for k in ('plate', 'dvtitle', 'blankleaf') if k in cls), '' if 'chapter' in cls else None)
+        if kind is None:
+            return m.group(0)
+        return f'<section class="{m.group(1)}" style="page: {key}{"-" + kind if kind else ""}"'
+    return re.sub(r'<section class="([^"]+)"', name, html)
 MAP = ('<section class="mappage divider-map" id="part-{num}"><figure><img src="img/map.jpg">'
        '<figcaption>The Charted World, 1000 AC.</figcaption></figure></section>')
 
@@ -112,6 +145,7 @@ titles = {}        # spread title (lowercase) -> id, for page references
 sections, toc = [], []
 part_toc = None
 part_lists = {}    # Part number -> its spreads, for the divider's title page
+tab_key = None     # the thumb tab the current section's pages carry
 for chunk in re.split(r'(?=<h2[^>]*>)', body)[1:]:
     h2, rest = re.match(r'\s*(<h2[^>]*>.*?</h2>)(.*)', chunk, flags=re.S).groups()
     title, sid = text(h2), re.search(r'id="([^"]+)"', h2).group(1)
@@ -121,16 +155,19 @@ for chunk in re.split(r'(?=<h2[^>]*>)', body)[1:]:
         sections.append(divider(num, ptitle, sub, art))
         part_toc = []
         part_lists[num] = part_toc
-        toc.append((f'<li class="toc-part"><a href="#part-{slug(num)}">Part {num}: {ptitle}</a>', part_toc))
+        tab_key = f'p{num}'
+        sections[-1] = tab(sections[-1], tab_key)
+        toc.append((f'<li class="toc-part {tab_key}"><a href="#part-{slug(num)}">Part {num}: {ptitle}</a>', part_toc))
     elif title == back_at:
         part_toc = []
-        toc.append(('<li class="toc-part"><span>Appendices</span>', part_toc))
+        tab_key = 'pA'
+        toc.append(('<li class="toc-part pA"><span>Appendices</span>', part_toc))
     entry = f'<li><a href="#{sid}">{smarten(title)}</a></li>'
     if part_toc is None:
         toc.append((f'<li class="toc-front"><a href="#{sid}">{smarten(title)}</a>', None))
     else:
         part_toc.append(entry)
-    sections.append(spread(h2, rest, facing=bool(sections)))
+    sections.append(tab(spread(h2, rest, facing=bool(sections)), tab_key))
 
 # page references: explicit [links], and italic text that is exactly a spread title
 def xrefs(html):
@@ -241,9 +278,9 @@ def index_html(found, spans):
             body += f'<p class="ix-entry"><span class="ix-term">{smarten(e["term"])}.</span> {smarten(gloss)}{pages}</p>'
     return body
 
-toc.append(('<li class="toc-part"><a href="#index">Index</a>', None))
+toc.append(('<li class="toc-part pIx"><a href="#index">Index</a>', None))
 toc_html = ''.join(head + (f'<ul>{"".join(subs)}</ul>' if subs else '') + '</li>' for head, subs in toc)
-css = open('style.css', encoding='utf-8').read()
+css = open('style.css', encoding='utf-8').read() + tabs_css()
 def document(index_body):
     return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>The Charted World — DM's Book</title><style>{css}</style></head><body>
 <section class="cover">
@@ -258,7 +295,7 @@ def document(index_body):
 </section>
 <section class="contents"><h2 class="toc-title">Contents</h2><ul class="toc">{toc_html}</ul></section>
 {''.join(sections)}
-<section class="chapter newpage index"><h2 id="index">Index</h2>
+<section class="chapter newpage index" style="page: pIx"><h2 id="index">Index</h2>
 <p class="ix-intro">Every person, people, place, power, order and relic of note in this book, with a word on who or what each is. Page numbers in bold are the spread chiefly about the entry.</p>
 <div class="ix-cols">{index_body}</div></section>
 </body></html>'''
@@ -277,5 +314,5 @@ spans = {sid: set(range(p, (order[i + 1][1] if i + 1 < len(order) else p + 1))) 
 # pass 2: the same book, with the index filled in (it comes last, so no earlier page moves)
 html = document(index_html(found, spans))
 open('dm.html', 'w', encoding='utf-8').write(html)
-HTML(string=html, base_url='.').write_pdf('The_Known_World_DMs_Book.pdf')
-print('ok The_Known_World_DMs_Book.pdf')
+HTML(string=html, base_url='.').write_pdf('The_Charted_World_DMs_Book.pdf')
+print('ok The_Charted_World_DMs_Book.pdf')

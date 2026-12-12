@@ -21,7 +21,7 @@ outlines and steps are in `../NEXT_STEPS.md` item 12; the names are in
   `city_work/`, as `tools/redraw/` wrote them (rerun its scripts to remake
   any map).
 - Kits to come: `Player Book/pgkit/` and `DM Book/dmkit/`, each built the
-  GAZ00 way (see `../GAZ00 The Known World - OSE/CLAUDE.md`).
+  GAZ00 way (see `../GAZ00 The Charted World - OSE/CLAUDE.md`).
 
 The character generator (`../player-website/`) reads the Player's Guide's
 chapter *Making a Valdrenese character*: after changing that chapter, run

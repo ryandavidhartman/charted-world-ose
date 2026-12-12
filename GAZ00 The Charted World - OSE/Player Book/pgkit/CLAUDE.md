@@ -3,14 +3,14 @@
 Player-facing book in the *Charted World* series: character creation, the nations
 at a glance, the gods, coinage and tongues, the calendar, history, and
 background tables. See the series-wide `CLAUDE.md` one level up
-(`GAZ00 The Known World - OSE/CLAUDE.md`) for shared house style and
+(`GAZ00 The Charted World - OSE/CLAUDE.md`) for shared house style and
 conventions; this file covers what's specific to this book.
 
 ## Files in this folder
 
 - `pg.md`: **the source text of the book.** Edit this, then rebuild. (It was
   exported from a Claude Doc — see `README.txt` — which is now only an archive.)
-- `build.py`, `style.css`: turn `pg.md` into `The_Known_World_Players_Guide.pdf`.
+- `build.py`, `style.css`: turn `pg.md` into `The_Charted_World_Players_Guide.pdf`.
 - `index.md`: the index, one line per entry (term | names to look for | gloss |
   home heading). Glosses use only what this book tells players. The build
   finds the pages; see the file's header for the format.
@@ -22,7 +22,7 @@ conventions; this file covers what's specific to this book.
   render stays in `../images/`, saved for the Empire of Aurelion (GAZ15)
   Player's Guide.
   `fonts/`: Uncial Antiqua and EB Garamond.
-- `../The_Known_World_Players_Guide_Art_Prompts.txt`: image prompts, one file
+- `../The_Charted_World_Players_Guide_Art_Prompts.txt`: image prompts, one file
   name per line followed by its prompt.
 
 ## Building the PDF
@@ -32,8 +32,8 @@ pip install weasyprint markdown
 python3 build.py
 ```
 
-After a successful build, copy `The_Known_World_Players_Guide.pdf` up to
-`Player Book/The_Known_World_Players_Guide.pdf` — that copy is the shipped one.
+After a successful build, copy `The_Charted_World_Players_Guide.pdf` up to
+`Player Book/The_Charted_World_Players_Guide.pdf` — that copy is the shipped one.
 
 How the build works (more involved than the other two books' builds):
 - Each `##` heading is a chapter and starts a new page, except "Names of the

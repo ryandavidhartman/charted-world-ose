@@ -5,7 +5,7 @@ and the secrets register common to every land. Since 2026-10-27 its Cosmology
 chapter keeps only the principles and the gods-by-region table, with short
 pointers for the Unmade, the Lords of Death and the dragon powers; every
 god's full write-up lives in *Gods of the Charted World*. See the series-wide
-`CLAUDE.md` one level up (`GAZ00 The Known World - OSE/CLAUDE.md`) for shared
+`CLAUDE.md` one level up (`GAZ00 The Charted World - OSE/CLAUDE.md`) for shared
 house style and conventions; this file covers what's specific to this book.
 
 ## Files in this folder
@@ -21,13 +21,13 @@ house style and conventions; this file covers what's specific to this book.
 - `dm.md`: the **old** book's text, an archive only (its *Names to know*
   glossary now lives in the index). It no longer reaches the PDF.
 - `build.py`, `style.css`: build the whole book into
-  `The_Known_World_DMs_Book.pdf`. `build_prototype.py` builds one file or a
+  `The_Charted_World_DMs_Book.pdf`. `build_prototype.py` builds one file or a
   few into `<file>.pdf` (quicker for checking a single Part).
 - `prepare_images.py`: processes a raw render from `../images/` into a
   build-ready file in `img/` (openers, spots, and Part dividers).
 - `cover.jpg`, `img/`, `fonts/`: the cover, the map and the prepared art;
   Uncial Antiqua and EB Garamond.
-- `../The_Known_World_DMs_Book_Art_Prompts.txt`: image prompts, one file name
+- `../The_Charted_World_DMs_Book_Art_Prompts.txt`: image prompts, one file name
   per line followed by its prompt.
 
 ## Building the PDF
@@ -38,8 +38,8 @@ python3 build.py              # whole book with its index, about 2.5 minutes
 python3 build_prototype.py part3.md   # one Part, to part3.pdf
 ```
 
-After a successful build, copy `The_Known_World_DMs_Book.pdf` up to
-`DM Book/The_Known_World_DMs_Book.pdf`; that copy is the shipped one.
+After a successful build, copy `The_Charted_World_DMs_Book.pdf` up to
+`DM Book/The_Charted_World_DMs_Book.pdf`; that copy is the shipped one.
 
 How the build works (the docstring at the top of `build.py` has the markers):
 - Each `##` heading is a **spread** and starts a new page. Art goes in
@@ -54,6 +54,12 @@ How the build works (the docstring at the top of `build.py` has the markers):
   spreads on the right. Part III's painting is the map (`img/map.jpg`, the
   labeled hex map, `planning/experimental/New World Hex (Charted).png`,
   as a 2400px JPEG).
+- **Thumb tabs:** each Part (and the appendices and the index) has a colored
+  tab on the outer page edge, one slot lower per Part (`TABS` in `build.py`).
+  The build puts each Part's pages on named pages (`pII`, `pII-plate`,
+  `pII-dvtitle`, `pII-blankleaf`) and writes their `@page` rules; the
+  contents shows each Part's color. Full-bleed dividers and the plain filler
+  pages WeasyPrint adds carry no tab.
 - **Page references:** italic text that exactly matches a spread title
   (any case) gets "(p. N)", except a spread naming itself and anything in a
   quoted voice, letter or epigraph. Explicit `[links](#id)` get one too.

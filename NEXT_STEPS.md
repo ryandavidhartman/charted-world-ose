@@ -209,7 +209,7 @@ The text of all three GAZ00 books, `unified-timeline.md` and
   generation with different geography) is kept but unused.
 - `setting-decisions.md` and `timeline-faithful-pass.md` keep the TSR names
   on purpose (a background log, and a TSR-faithful record). The old Atlas map
-  (`known-world-8-150dpi.png`) is still in the DM's Book's and Player's
+  (`charted-world-8-150dpi.png`) is still in the DM's Book's and Player's
   Guide's `images/` folders, unused.
 
 ## 7. Consistency check across the three GAZ00 books (done 2026-10-29, two rounds)
@@ -356,7 +356,7 @@ part, reviewing each; (4) art list and prompts; (5) index and final
 layout.
 
 **Step 1, narrator profile: approved 2026-10-29.** See
-`GAZ00 The Known World - OSE/DM Book/narrator-profile.md`: Hesper Cadwell,
+`GAZ00 The Charted World - OSE/DM Book/narrator-profile.md`: Hesper Cadwell,
 a Saltmere merchant-prince, narrates *A Ledger of the Known World*; her
 correspondent is Khaemthot, a scribe of Thoth in Edrenne (Amaret's capital,
 newly named). Their story ends as a Part V Mystery, the letter that never
@@ -395,7 +395,7 @@ belongs on the Ysari spread.
    `narrator-profile.md`. The art list (step 4) must allow an opener and a
    spot for every spread.
 3. ~~Step 3's spread list~~ (drafted 2026-10-30):
-   `GAZ00 The Known World - OSE/DM Book/spread-list.md` lists every
+   `GAZ00 The Charted World - OSE/DM Book/spread-list.md` lists every
    spread of Parts I–V (title, its one story, pages; about 95 pages) and
    maps each section of the current book to its new home. Decided with
    it: Part III is four nations to a spread; *The god with no name* is a
@@ -426,7 +426,7 @@ belongs on the Ysari spread.
    the last spread of Part I.
    I.10 approved and committed: **Part I is drafted** (ten spreads).
    **Part I art list (2026-10-30):** 17 new prompts, `dm09`–`dm25`,
-   appended to `DM Book/The_Known_World_DMs_Book_Art_Prompts.txt` in the
+   appended to `DM Book/The_Charted_World_DMs_Book_Art_Prompts.txt` in the
    existing style (openers told to keep the subject in the middle band,
    since spreads crop them to a shallow strip). Every spread gets an
    opener and a spot:
@@ -935,7 +935,7 @@ once the art is in.
 **Step 2 decisions (2026-11-15):** greater-god portraits are **black ink**
 like the spots; prompts go **one Part at a time** (portraits and its
 divider; the user renders, then they're placed and checked) into
-`Gods_of_the_Known_World_Art_Prompts_4.txt`. Part I (Corallis) prompts
+`Gods_of_the_Charted_World_Art_Prompts_4.txt`. Part I (Corallis) prompts
 written: 44_divider_corallis, 45–53 portraits (Kāne, Kanaloa, Kū, Lono
 landscape 4:3; Hina, Nāmaka, Hiʻiaka, Kamapuaʻa, Milu square). Pele and
 Māui reuse their spots. Next free number: 54.
@@ -1128,7 +1128,7 @@ where the art lands; **a short index/glossary** for players; and **one
 or two Hesper Cadwell epigraphs**, the book's own voice otherwise
 unchanged. No Parts or dividers: too short to need them. Opener prompts
 pg06–09 and spot prompts pg10–19 written 2026-11-23
-(`Player Book/The_Known_World_Players_Guide_Art_Prompts.txt`).
+(`Player Book/The_Charted_World_Players_Guide_Art_Prompts.txt`).
 
 **Art placed 2026-11-23.** All 14 rendered; 13 placed (book now 35 pp.,
 the two-line last page gone: the Shaman appendix ends half-way down
@@ -1965,7 +1965,7 @@ is good, but ~60 spreads share one template (banner, two columns, cream
 boxes), so it browses monotonously and nothing on a page says where you
 are. Done one item at a time, in this order.
 
-- [ ] 1. **Add colored Part tabs to the page edges.** One color band per
+- [x] 1. **Add colored Part tabs to the page edges.** (Done 2026-12-12.) One color band per
   Part, visible on the closed book. CSS only; sets the Part colors used later.
 - [ ] 2. **Style the book as Hesper's ledger.** A receipt box per spread
   (what she bought, from whom, for what); Khaemthot's letters set as letters;

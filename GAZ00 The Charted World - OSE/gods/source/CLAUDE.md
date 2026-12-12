@@ -1,14 +1,14 @@
 # Gods of the Charted World
 
-A *Deities & Demigods*-style book for the Charted World (Mystara), with every god converted to Old-School Essentials (OSE). It is **referee-only**: since 2026-10-27 each god's entry also carries the campaign write-up (nature, appearance, realm, worship, relationships, secrets, hooks) that used to be in the DM's Book, and the book has chapters for the Lords of Death and the Dragon Powers. Players get the player-facing version in each regional Player's Guide. It is one book in the *Charted World* series of PDFs — see the series-wide `CLAUDE.md` two levels up (`GAZ00 The Known World - OSE/CLAUDE.md`) for shared house style and conventions across all three books.
+A *Deities & Demigods*-style book for the Charted World (Mystara), with every god converted to Old-School Essentials (OSE). It is **referee-only**: since 2026-10-27 each god's entry also carries the campaign write-up (nature, appearance, realm, worship, relationships, secrets, hooks) that used to be in the DM's Book, and the book has chapters for the Lords of Death and the Dragon Powers. Players get the player-facing version in each regional Player's Guide. It is one book in the *Charted World* series of PDFs — see the series-wide `CLAUDE.md` two levels up (`GAZ00 The Charted World - OSE/CLAUDE.md`) for shared house style and conventions across all three books.
 
 ## Files in this folder
 
 - `gods.md`: **the source text of the book.** Edit this, then rebuild. It was exported from the Gods doc's current book tab. (That doc still has an older, out-of-date book tab from before Thothia and the Unmade were added — ignore or delete it; `gods.md` is the only source now, doc or no doc.)
-- `build.py`, `style.css`: turn `gods.md` into `Gods_of_the_Known_World.pdf` (copy it up to `../` to ship).
+- `build.py`, `style.css`: turn `gods.md` into `Gods_of_the_Charted_World.pdf` (copy it up to `../` to ship).
 - `cover.jpg`, `img/`: the cover and the prepared images (43 before item 9). `fonts/`: Uncial Antiqua and EB Garamond.
 - `prepare_images.py`: processes a raw render from `../images/` into a build-ready file in `img/`, per the rules below.
-- `Gods_of_the_Known_World_Art_Prompts.txt` (images 1–20), `..._2.txt` (21–32), `..._3.txt` (33–43, Thothia and the Unmade), and `..._4.txt` (44 on, item 9's portraits, dividers and plates, one Part at a time): image prompts, as a file name on one line and the prompt on the next. Every image can now be regenerated from a saved prompt. Note: these prompt files use British spelling ("colour", "armour", "grey") consistently across all three — that's the established convention for this file specifically (prompt text for an image generator, not reader-facing prose), unlike the book text itself.
+- `Gods_of_the_Charted_World_Art_Prompts.txt` (images 1–20), `..._2.txt` (21–32), `..._3.txt` (33–43, Thothia and the Unmade), and `..._4.txt` (44 on, item 9's portraits, dividers and plates, one Part at a time): image prompts, as a file name on one line and the prompt on the next. Every image can now be regenerated from a saved prompt. Note: these prompt files use British spelling ("colour", "armour", "grey") consistently across all three — that's the established convention for this file specifically (prompt text for an image generator, not reader-facing prose), unlike the book text itself.
 
 ## Building the PDF
 

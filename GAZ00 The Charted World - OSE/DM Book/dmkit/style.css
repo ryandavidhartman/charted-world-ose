@@ -191,3 +191,5 @@ td:nth-child(5) a.xref { white-space: nowrap; }   /* the at-a-glance table's See
 .glance table { font-size: 8pt; line-height: 1.12; }
 .glance td { padding: 1.6pt 4pt; }
 .glance td:first-child { hyphens: none; width: 15%; }
+/* Thumb tabs (build.py, TABS): the contents marks each Part with its tab's color */
+ul.toc li.toc-part > a::before, ul.toc li.toc-part > span::before { content: ""; display: inline-block; width: 7pt; height: 7pt; margin-right: 5pt; vertical-align: 0.5pt; }

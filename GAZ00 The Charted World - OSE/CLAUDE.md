@@ -12,9 +12,9 @@ folder, with its own `CLAUDE.md` for the details specific to that book.
 
 | Book | Kit folder | Shipped PDF |
 |---|---|---|
-| Player's Guide | `Player Book/pgkit/` | `Player Book/The_Known_World_Players_Guide.pdf` |
-| DM's Book | `DM Book/dmkit/` | `DM Book/The_Known_World_DMs_Book.pdf` |
-| Gods of the Charted World | `gods/source/` | `gods/Gods_of_the_Known_World.pdf` |
+| Player's Guide | `Player Book/pgkit/` | `Player Book/The_Charted_World_Players_Guide.pdf` |
+| DM's Book | `DM Book/dmkit/` | `DM Book/The_Charted_World_DMs_Book.pdf` |
+| Gods of the Charted World | `gods/source/` | `gods/Gods_of_the_Charted_World.pdf` |
 
 Open a kit folder to work on that book — its `CLAUDE.md` there has the chapter
 list, image maps, and open items. This file only covers what's shared across all
