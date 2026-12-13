@@ -193,6 +193,19 @@ section.dvtitle .dv-num { font-family: "Uncial", "EBG"; color: var(--red); font-
 section.dvtitle h1.dv-title { font-family: "Uncial", "EBG"; font-weight: normal; color: var(--red); font-size: 32pt; line-height: 1.1; margin: 6pt 0 0; string-set: chap content(); }
 section.dvtitle .dv-sub { font-style: italic; font-size: 12pt; margin: 8pt 0 0; padding-bottom: 14pt; border-bottom: 1pt solid var(--red); }
 ul.dv-list { list-style: none; padding: 0; margin: 20pt auto 0; width: 4.2in; text-align: left; font-size: 11pt; }
+/* Part title pages (16.8): the Part's painting washed into the paper (make_dvbg.py, set on
+   the @page by build.py), the contents on a paper panel over it, each spread with its date */
+section.dvtitle { padding-top: 0; margin-top: 0.9in; }
+section.dvtitle .dv-panel { width: 5.6in; margin: 0 auto; padding: 26pt 0.45in 22pt;
+  background: rgba(251, 246, 234, 0.93); border: 1.4pt solid var(--red); outline: 0.6pt solid var(--red); outline-offset: 2.5pt; }
+section.dvtitle .dv-roman { font-family: "Uncial", "EBG"; color: var(--red); font-size: 54pt; line-height: 1; }
+section.dvtitle ul.dv-list { width: auto; margin-top: 16pt; }
+ul.dv-list li { margin: 0 0 6pt; }
+ul.dv-list li { position: relative; }
+ul.dv-list .dv-date { position: absolute; left: -0.05in; top: 0; width: 1.05in; text-align: right;
+  font-style: italic; font-size: 9.5pt; color: #6e5c48; line-height: 1.5; }
+ul.dv-list .dv-date + a { display: block; margin-left: 1.12in; }
+ul.toc .dv-date { display: none; }
 ul.dv-list li { margin: 0 0 5pt; }
 ul.dv-list a { color: var(--ink); text-decoration: none; }
 ul.dv-list a::after { content: leader(". ") target-counter(attr(href), page); }

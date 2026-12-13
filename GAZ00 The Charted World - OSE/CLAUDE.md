@@ -103,7 +103,8 @@ kit's own `CLAUDE.md`, with a `prepare_images.py` script in each kit folder):
   2026-10-27 these are the project's own maps from `planning/experimental/`:
   the Player's Guide uses `New World Stylized 4x.jpg` (a 4× Real-ESRGAN upscale of `New World Stylized.jpg`) resized to 3000px wide, and the DM's
   Book uses `New World Hex (Charted).png` (the labeled `New World Hex.png` with its legend title and "Broken Land" key repainted, 2026-11-13), converted to a 2400px JPEG.
-  Don't recrop or reprocess them.
+  Don't recrop or reprocess them. (The DM's Book's Part III page shows
+  `img/map_framed.jpg`, which `dmkit/make_map_frame.py` makes from `map.jpg`.)
 - Covers and frontispieces are used unchanged in every book, except the DM's
   Book cover, which `dmkit/make_cover.py` draws (2026-12-12).
 

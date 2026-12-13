@@ -39,6 +39,14 @@ house style and conventions; this file covers what's specific to this book.
   of the World* (plate after *The Binding*), dm145 *How a God Lives and
   Dies* (in place of a spot in *How a God Is Made*), dm146 *The Children of
   Ys-Morath* (plate after *The Children of the Slave-Pens*).
+- `make_dvbg.py`: draws the backgrounds of the Part title pages (16.8):
+  each Part's painting (Part III: the framed map) washed back into the
+  paper, `img/dvbg_<art>.jpg`. build.py sets them on the title pages'
+  `@page` rules; the contents sit on a framed paper panel over them, each
+  spread with its cartouche date.
+- `make_map_frame.py`: crops the old TSR-style border off `img/map.jpg`
+  and sets the map in the house frame (red double rule, corner lozenges)
+  as `img/map_framed.jpg`, used on Part III's divider page.
 - `make_locators.py`: draws the small maps in the "where and when"
   cartouches over the openers (`<!-- where: x,y date -->` markers).
 - `cover.jpg`, `img/`, `fonts/`: the cover, the map and the prepared art;

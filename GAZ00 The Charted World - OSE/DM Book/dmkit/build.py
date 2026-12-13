@@ -53,6 +53,10 @@ def tabs_css():
             name = key + (f'-{kind}' if kind else '')
             if head:
                 out += f'@page {name} {{ {head} }}\n'
+            if kind == 'dvtitle':   # the Part's painting, washed back (make_dvbg.py), behind its contents
+                art = next((p[4] for p in PARTS if 'p' + p[1] == key), None)
+                if art and os.path.exists(f'img/dvbg_{art}.jpg'):
+                    out += f'@page {name} {{ background: #fbf6ea url(img/dvbg_{art}.jpg) -0.7in -0.85in / 8.5in 11in no-repeat; }}\n'
             out += f'@page {name}:left {{ @left-top {{ {box} margin-right: {0.7 - TAB_W:.2f}in; }} }}\n'
             out += f'@page {name}:right {{ @right-top {{ {box} margin-left: {0.7 - TAB_W:.2f}in; }} }}\n'
         out += f'li.toc-part.{key} > a::before, li.toc-part.{key} > span::before {{ background: {color}; }}\n'
@@ -68,7 +72,7 @@ def tab(html, key):
             return m.group(0)
         return f'<section class="{m.group(1)}" style="page: {key}{"-" + kind if kind else ""}"'
     return re.sub(r'<section class="([^"]+)"', name, html)
-MAP = ('<section class="mappage divider-map" id="part-{num}"><figure><img src="img/map.jpg">'
+MAP = ('<section class="mappage divider-map" id="part-{num}"><figure><img src="img/map_framed.jpg">'
        '<figcaption>The Charted World, 1000 AC.</figcaption></figure></section>')
 
 def slug(value, separator='-'):
@@ -170,8 +174,9 @@ def divider(num, title, sub, art):
         band = '' if bg else (f'<div class="dv-band"><div class="dv-num">Part {num}</div>'
                               f'<div class="dv-title">{title}</div><div class="dv-sub">{sub}</div></div>')
         left = f'<section class="divider" id="part-{slug(num)}"{bg}>{band}</section>'
-    return (left + f'<section class="dvtitle"><div class="dv-num">Part {num}</div><h1 class="dv-title">{title}</h1>'
-            f'<div class="dv-sub">{sub}</div><ul class="dv-list">@@LIST-{num}@@</ul></section>')
+    return (left + f'<section class="dvtitle"><div class="dv-panel"><div class="dv-roman">{num}</div>'
+            f'<div class="dv-num">Part {num}</div><h1 class="dv-title">{title}</h1>'
+            f'<div class="dv-sub">{sub}</div><ul class="dv-list">@@LIST-{num}@@</ul></div></section>')
 
 titles = {}        # spread title (lowercase) -> id, for page references
 sections, toc = [], []
@@ -194,7 +199,9 @@ for chunk in re.split(r'(?=<h2[^>]*>)', body)[1:]:
         part_toc = []
         tab_key = 'pA'
         toc.append(('<li class="toc-part pA"><span>Appendices</span>', part_toc))
-    entry = f'<li><a href="#{sid}">{smarten(title)}</a></li>'
+    wd = re.search(r'<!-- where(?:-right)?: \S+ (.*?) -->', rest)   # its cartouche date, for the Part's title page
+    date = f'<span class="dv-date">{wd.group(1) if wd else ""}</span>'
+    entry = f'<li>{date}<a href="#{sid}">{smarten(title)}</a></li>'
     if part_toc is None:
         toc.append((f'<li class="toc-front"><a href="#{sid}">{smarten(title)}</a>', None))
     else:
@@ -232,7 +239,10 @@ def inparen(html):
     return ''.join(out) + html[last:]
 sections = [inparen(s) for s in sections]
 
-sections = [re.sub(r'@@LIST-(\w+)@@', lambda m: ''.join(part_lists[m.group(1)]), s) for s in sections]
+def dv_list(num):   # a Part none of whose spreads has a date lists titles only
+    items = ''.join(part_lists[num])
+    return items if re.search(r'class="dv-date">[^<]', items) else items.replace('<span class="dv-date"></span>', '')
+sections = [re.sub(r'@@LIST-(\w+)@@', lambda m: dv_list(m.group(1)), s) for s in sections]
 
 # ---- the index: a who's who (index.md), with every page each entry appears on ----
 def read_index(path='index.md'):

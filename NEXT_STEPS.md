@@ -2028,8 +2028,13 @@ are. Done one item at a time, in this order.
   Ys-Morath* (a plate after *The Children of the Slave-Pens*: the Ysari,
   the elves' lines, the beastmen and their descendants, the thralls and
   the Morathine). The book grew 4 pages (162 to 166).
-- [ ] 8. **Redesign the Part opener pages.** Full-page art with the Part's
-  contents over it.
+- [x] 8. **Redesign the Part opener pages.** (Done 2026-12-12.) The
+  painting stays on the left; the facing title page now carries it washed
+  back into the paper, full bleed (`dmkit/make_dvbg.py`), with the
+  contents on a framed paper panel over it: a large numeral, the title,
+  and each spread with its cartouche date. No page moved. Also: the map on
+  Part III's divider lost its old TSR border for the house frame
+  (`dmkit/make_map_frame.py`).
 - [ ] 9. **Add a few spreads that break the template.** A map spread, an
   art spread with captions, a letter page.
 - [ ] 10. **Make the long tables easier to scan.** Sigils and era shading in
