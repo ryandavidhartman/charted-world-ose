@@ -1,6 +1,7 @@
 ## The Pale Lords
 
 <!-- opener: dm27_opener_ys.jpg -->
+<!-- where: 330,-400 4000–3000 BC -->
 <!-- spot: ships-that-ate dm28_spot_ivory.jpg -->
 <!-- plate: dm143_plate_ys.jpg -->
 <!-- plate: dm140_plate_map_ysmorath.jpg -->
@@ -89,6 +90,7 @@ Ys-Morath takes the place of TSR's Blackmoor, and the Ysari owe their cold beaut
 ## The Working of the Unending Crown
 
 <!-- opener: dm02_opener_ysmorath.jpg -->
+<!-- where: 330,-400 3000 BC -->
 
 <div class="epigraph" markdown="1">
 First the fire, and the sky burning; then the winter, and no spring after it. That is how the world ended the first time.
@@ -173,6 +175,7 @@ Aelrhyn is a deliberate nod to Michael Moorcock's Elric: the last emperor of a c
 ## The Kin Who Never Speak of It
 
 <!-- opener: dm29_opener_long_walk.jpg -->
+<!-- where: 470,650 3000–2100 BC -->
 <!-- spot: what-the-song-leaves-out dm30_spot_shipwright.jpg -->
 <!-- plate: dm142_plate_map_long_walk.jpg -->
 
@@ -263,6 +266,7 @@ Thalorien and the Homeward stand where TSR's Ilsundal led the elves north from V
 ## The Children of the Slave-Pens
 
 <!-- opener: dm31_opener_running.jpg -->
+<!-- where: 330,-400 3500–2400 BC -->
 <!-- spot: the-running dm32_spot_teller.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -350,6 +354,7 @@ The Running follows GAZ10's humanoid history (Hyborea, Urzud), here the Rimewast
 ## The Day the Ground Opened
 
 <!-- opener: dm33_opener_ground_opened.jpg -->
+<!-- where: 307,291 1700 BC -->
 <!-- spot: the-khan-who-did-not-die dm34_spot_tower.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -434,6 +439,7 @@ The day the ground opened replaces GAZ10's and GAZ13's Blackmoor device and the 
 ## A God Made in the Dark
 
 <!-- opener: dm35_opener_city_of_stars.jpg -->
+<!-- where: 307,300 1104 BC -->
 <!-- spot: down-from-the-burning-hills dm36_spot_lavender.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -523,6 +529,7 @@ The shadow elves' history follows GAZ13, with Lolth in place of the original's b
 ## The King Who Became a God
 
 <!-- opener: dm37_opener_plateau.jpg -->
+<!-- where-right: 86,539 about 800 BC -->
 <!-- spot: a-long-life-and-its-price dm38_spot_waiting.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -612,6 +619,7 @@ Tavoruk is GAZ14's Atruaghin, and Itzaran stands in for Atziann, who became the 
 ## The River Kings
 
 <!-- opener: dm39_opener_river.jpg -->
+<!-- where: 840,520 1000 BC -->
 <!-- spot: the-jackal-folk dm40_spot_cartouche.jpg -->
 <!-- spot: trolls-into-dogs dm42_spot_maldred.jpg -->
 <!-- plate: dm141_plate_map_nekhara.jpg -->
@@ -679,6 +687,7 @@ Nekhara is TSR's Nithia, with Egyptian gods from *Deities & Demigods*; the Sabut
 ## The Forgetting
 
 <!-- opener: dm03_opener_nekhara.jpg -->
+<!-- where: 840,520 500 BC -->
 <!-- spot: the-pharaoh-with-no-face dm41_spot_faceless.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -756,6 +765,7 @@ The Forgetting replaces Nithia's erasure by the Immortals. Nyarlathotep's pharao
 ## The Song of the Hound
 
 <!-- opener: dm43_opener_ford.jpg -->
+<!-- where: 540,560 1000 BC -->
 <!-- spot: the-masters-who-left dm44_spot_hearth.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -842,6 +852,7 @@ The rest of the Hound's story, after the raven, is told in *Raised by Prayer*; w
 ## The First Crown
 
 <!-- opener: dm45_opener_crowning.jpg 0% -->
+<!-- where: 905,813 0 AC -->
 <!-- spot: the-morning-of-the-crown dm46_spot_coin.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -926,6 +937,7 @@ Aurelion is TSR's Thyatis and Caelanthe its Alphatia; Andrion I and Cassian are 
 ## The Fire-keepers Come South
 
 <!-- opener: dm47_opener_fire_keepers.jpg -->
+<!-- where: 232,124 395 AC -->
 <!-- spot: brael dm48_spot_ember.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -1017,6 +1029,7 @@ The Morathine replace GAZ3's Flaems, who were an Alphatian faction from another 
 ## The War on Heresy
 
 <!-- opener: dm49_opener_braestan.jpg -->
+<!-- where: 232,124 828 AC -->
 <!-- spot: lord-veyre dm50_spot_full_fare.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -1099,6 +1112,7 @@ Irzhaldan is GAZ3's Halzunthram, whose Alphatian protectorate was colonial; here
 ## The Dream of the Green Sands
 
 <!-- opener: dm51_opener_garden.jpg -->
+<!-- where: 862,501 800–900 AC -->
 <!-- spot: into-the-deep-desert dm52_spot_footprints.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -1183,6 +1197,7 @@ Al-Sahir is GAZ2's Al-Kalim, and the Nashid is its Nahmeh. His pilgrimage to the
 ## The Gladiator Emperor
 
 <!-- opener: dm53_opener_counterattack.jpg -->
+<!-- where: 905,813 958 AC -->
 <!-- spot: the-emperor dm54_spot_helm_crown.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -1263,6 +1278,7 @@ Galerius is Thincol the Brave of *Dawn of the Emperors*, Severina is Gabriela, a
 ## The Year of the Thousand
 
 <!-- opener: dm55_opener_millennium.jpg -->
+<!-- where: - 1000 AC -->
 <!-- spot: what-the-sailors-say dm56_spot_fishing_boat.jpg -->
 
 <div class="epigraph" markdown="1">

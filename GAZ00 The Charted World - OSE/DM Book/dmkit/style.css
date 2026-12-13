@@ -131,6 +131,14 @@ p.attr { font-style: normal; font-size: 7.9pt; letter-spacing: 0.4pt; text-trans
 /* spreads: a shallower opener, a smaller spot, a raised initial to open the narrator's text */
 section.spread figure.opener img { height: 2.35in; object-fit: cover; }
 section.spread figure.spot img { max-height: 1.7in; }
+/* the "where and when" cartouche, set over the opener's lower left corner (16.5) */
+figure.opener { position: relative; }
+figure.opener .where { position: absolute; left: 8pt; bottom: 10pt; width: 1.2in; background: var(--paper); border: 1.4pt solid var(--red); outline: 0.6pt solid var(--red); outline-offset: 1.6pt; padding: 3pt 3pt 1.5pt; }
+figure.opener .where.right { left: auto; right: 8pt; }
+figure.opener .where.dateonly { width: auto; padding: 3pt 9pt; }
+figure.opener .where.dateonly span { margin: 0; line-height: 1; }
+section.spread figure.opener .where img { width: 100%; height: auto; object-fit: fill; display: block; border: 0.6pt solid var(--ink); box-sizing: border-box; }
+figure.opener .where span { display: block; text-align: center; font-family: "Uncial", "EBG"; color: var(--red); font-size: 10pt; line-height: 1.15; margin-top: 1.5pt; }
 section.spread figure.spot img[src*="_map_"] { max-height: 2.4in; border: 0.8pt solid var(--ink); box-sizing: border-box; }
 section.spread .cols > p:first-of-type::first-letter { font-family: "Uncial", "EBG"; color: var(--red); font-size: 19pt; line-height: 0.8; }
 /* the ledger strip and the curtain close a spread across both columns */

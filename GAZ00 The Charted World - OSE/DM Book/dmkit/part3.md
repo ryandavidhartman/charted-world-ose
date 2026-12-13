@@ -37,6 +37,7 @@ The nations of the Charted World in 1000 AC, for quick reference. The spreads th
 ## The Southern Coast
 
 <!-- opener: dm57_opener_southern_coast.jpg -->
+<!-- where: 480,700 1000 AC -->
 <!-- spot: saltmere dm135_map_southern_coast.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -113,6 +114,7 @@ And for ninety years, from 360 AC, the Maldred trading houses carried slaves for
 ## The Heartlands
 
 <!-- opener: dm59_opener_heartlands.jpg -->
+<!-- where: 300,430 1000 AC -->
 <!-- spot: qasirah dm136_map_heartlands.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -181,6 +183,7 @@ The sultan, **Nasir al-Hakim**, rules with the Ulema, Qasirah's council of the w
 ## The Broken Middle
 
 <!-- opener: dm61_opener_broken_middle.jpg -->
+<!-- where: 330,250 1000 AC -->
 <!-- spot: the-torghul-khanate dm137_map_broken_middle.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -241,6 +244,7 @@ He welcomes foreigners at his Sky Court now, and asks a great many questions abo
 ## The North
 
 <!-- opener: dm63_opener_north.jpg -->
+<!-- where: 760,180 1000 AC -->
 <!-- spot: the-skaldmark-freeholds dm138_map_north.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -303,6 +307,7 @@ A freeholder of the Skaldmark, aboard my ship as far as Vesthavn, 989 AC. He pai
 ## The Empires of the East
 
 <!-- opener: dm65_opener_east.jpg -->
+<!-- where: 900,700 1000 AC -->
 <!-- spot: amaret dm139_map_east.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -376,6 +381,7 @@ My friend of the sea: you ask after our pharaoh. He is the most devout in a cent
 ## Beyond the Map's Edge
 
 <!-- opener: dm67_opener_beyond.jpg -->
+<!-- where: - 1000 AC -->
 <!-- spot: the-mistveil-isles dm68_spot_pyramid.jpg -->
 
 <div class="epigraph" markdown="1">

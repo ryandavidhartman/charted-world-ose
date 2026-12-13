@@ -1,6 +1,7 @@
 ## What the Ice Kept
 
 <!-- opener: dm69_opener_ice.jpg -->
+<!-- where: 330,-400 993 AC -->
 <!-- spot: a-journal-from-brinehold dm05_spot_sleeper.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -69,6 +70,7 @@ A merchant asks one question of any shipyard: who is paying for the ships? A fle
 ## Aelrhyn's Blade
 
 <!-- opener: dm70_opener_blade.jpg -->
+<!-- where: - 3000 BC -->
 <!-- spot: the-third-sword dm71_spot_sailcloth.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -140,6 +142,7 @@ The hungry sword nods to Elric's Stormbringer, but it is not a copy: it does not
 ## Fragments of Eternity
 
 <!-- opener: dm72_opener_vellodrin.jpg -->
+<!-- where: - 400–987 AC -->
 <!-- spot: the-third-fragment dm73_spot_page.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -201,6 +204,7 @@ I did not sell. I had seen what the first two fragments made. The page is in my 
 ## A Book I Would Not Buy
 
 <!-- opener: dm74_opener_book.jpg 15% -->
+<!-- where: 140,426 990 AC -->
 <!-- spot: the-man-who-bought-it dm75_spot_lantern_street.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -268,6 +272,7 @@ The Necronomicon and Alhazred come from H. P. Lovecraft, by way of the Cthulhu M
 ## The Sealed Glen
 
 <!-- opener: dm76_opener_valley.jpg -->
+<!-- where-right: 545,530 1000 AC -->
 <!-- spot: the-ridge dm77_spot_jackal_post.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -359,6 +364,7 @@ The Sabuti are the Hutaakans of GAZ1, *The Grand Duchy of Karameikos*, and their
 ## The Drowned Dreamer
 
 <!-- opener: dm78_opener_canoe.jpg 10% -->
+<!-- where: 320,1400 993 AC -->
 <!-- spot: the-boy-who-swam-out dm79_spot_footprints.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -437,6 +443,7 @@ The changing villagers come from H. P. Lovecraft's *The Shadow over Innsmouth*, 
 ## The Sleepers in the Sand
 
 <!-- opener: dm80_opener_city.jpg 25% -->
+<!-- where: 880,470 951 AC -->
 <!-- spot: the-one-who-waited dm81_spot_sleeper_hall.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -504,6 +511,7 @@ The Great Race come from H. P. Lovecraft's *The Shadow out of Time*, by way of *
 ## The Jungle Empire
 
 <!-- opener: dm82_opener_river_town.jpg -->
+<!-- where: 90,650 982 AC -->
 <!-- spot: the-green-feather dm83_spot_feather.jpg -->
 
 <div class="epigraph" markdown="1">

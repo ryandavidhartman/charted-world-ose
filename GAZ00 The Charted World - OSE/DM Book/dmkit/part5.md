@@ -1,6 +1,7 @@
 ## The Missing Seal
 
 <!-- opener: dm84_opener_auction.jpg -->
+<!-- where: 307,291 1700 BC -->
 <!-- spot: the-light-in-the-tower dm85_spot_star_stone.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -92,6 +93,7 @@ The Elder Sign comes from August Derleth's additions to Lovecraft's Mythos, by w
 ## The Black Weaver's Master
 
 <!-- opener: dm86_opener_night_temple.jpg 10% -->
+<!-- where: 1400,600 999 AC -->
 <!-- spot: the-snake-on-the-quay dm87_spot_snake_quay.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -187,6 +189,7 @@ In *Dawn of the Emperors*, Thothia's Night Spider is an Immortal of its own; her
 ## How Long the Binding Holds
 
 <!-- opener: dm88_opener_loss_book.jpg 15% -->
+<!-- where: 636,846 999 AC -->
 <!-- spot: three-wardens dm89_spot_tally_wall.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -278,6 +281,7 @@ Canon says only that in 1000 AC the Binding is weakening, as cult rites fray it 
 ## The God with No Name
 
 <!-- opener: dm90_opener_summit_shrine.jpg 0% -->
+<!-- where: 620,850 1100 BC -->
 <!-- spot: the-dream-of-the-key dm91_spot_key.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -366,6 +370,7 @@ The Maldredists are GAZ9's Minrothists, and Maldred is its prophet Minroth. Ptah
 ## The Letter That Never Came
 
 <!-- opener: dm92_opener_lower_archive.jpg 8% -->
+<!-- where: 1400,600 999 AC -->
 <!-- spot: the-queen-writes dm93_spot_sea_chest.jpg -->
 <!-- plate: dm111_plate_eavesdropper.jpg -->
 <!-- blank-page -->

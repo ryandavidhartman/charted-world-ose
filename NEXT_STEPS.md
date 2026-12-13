@@ -2004,8 +2004,14 @@ are. Done one item at a time, in this order.
   elves' first homeland under the polar ice; west of the map Kesaria, a
   desert, Kharesh beyond it, and the Eldwood far to the north-west. The
   north, south and west layouts should go into `planning/setting-decisions.md`.
-- [ ] 5. **Add a "where and when" strip under each spread title.** Locator
-  map, date marker, one-line summary.
+- [x] 5. **Add a "where and when" strip under each spread title.** (Done 2026-12-12.)
+  Became a cartouche over each opener's lower corner (no page moved): a
+  small copy of the hex map with a red dot, or an arrow at its edge for
+  places beyond it, and the date. Every spread in Parts I-V has one; the
+  general Part I spreads and *Aelrhyn's Blade* show the date only. The
+  one-line summary was dropped: the epigraphs already do it. Markers
+  `<!-- where: x,y date -->` (or `where-right`); `dmkit/make_locators.py`
+  draws the maps.
 - [ ] 6. **Add a timeline ribbon to the Part II spreads.** Marks where each
   story falls in the whole history.
 - [ ] 7. **Draw diagrams for the cosmology and lineages.** The cosmology,

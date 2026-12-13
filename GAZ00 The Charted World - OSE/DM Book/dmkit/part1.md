@@ -1,6 +1,7 @@
 ## The Silence of the Maker
 
 <!-- opener: dm09_opener_maker.jpg -->
+<!-- where: - 6000 BC -->
 <!-- spot: a-proof-for-sale dm08_spot_secrets.jpg -->
 
 
@@ -99,6 +100,7 @@ The Maker stands where TSR's Known World put its Immortals and their source of p
 ## The Things That Were Never Made
 
 <!-- opener: dm04_opener_cosmology.jpg -->
+<!-- where: - before the gods -->
 <!-- spot: a-name-in-wax dm10_spot_wax.jpg -->
 
 
@@ -193,6 +195,7 @@ The Unmade are the Cthulhu Mythos of *Deities & Demigods*, recast: not visitors 
 ## The Watch No One Remembers
 
 <!-- opener: dm11_opener_headland.jpg -->
+<!-- where: - since 3000 BC -->
 <!-- spot: the-guest-no-one-wants dm12_spot_lamp.jpg -->
 
 
@@ -259,6 +262,7 @@ The watches are real wardenships. When the gods bound the Unmade, most temples t
 ## The Binding
 
 <!-- opener: dm01_opener_history.jpg -->
+<!-- where: - 3000 BC -->
 <!-- spot: five-witnesses dm14_spot_witnesses.jpg -->
 <!-- spot: the-prisons dm06_spot_seal.jpg -->
 <!-- spot: the-elder-signs dm13_spot_elder_sign.jpg -->
@@ -395,6 +399,7 @@ The watches I wrote of in *The Watch No One Remembers* were set over these seals
 ## How a God Is Made, and How One Dies
 
 <!-- opener: dm15_opener_temples.jpg -->
+<!-- where: - since 3000 BC -->
 <!-- spot: gods-go-where-their-people-go dm16_spot_ship_shrine.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -469,6 +474,7 @@ I did not answer that letter for some months.
 ## Raised by Prayer
 
 <!-- opener: dm17_opener_red_orcs.jpg -->
+<!-- where: - 1263 BC -->
 <!-- spot: the-king-who-was-not-let-go dm18_spot_orc_guard.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -549,6 +555,7 @@ You know how that story ends. I would rather your desert king stayed lost.
 ## When a Prayer Reaches the Wrong Ear
 
 <!-- opener: dm19_opener_false_hero.jpg -->
+<!-- where: 86,539 1259 BC -->
 <!-- spot: the-god-who-answered-kindly dm20_spot_mirror.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -622,6 +629,7 @@ That is the question I have been left with, and I have put it to priests of six 
 ## The Council of the Dead
 
 <!-- opener: dm21_opener_stranger.jpg -->
+<!-- where: - since 3000 BC -->
 <!-- spot: one-land-many-doors dm07_spot_lords.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -694,6 +702,7 @@ It is not for the dead, you understand. It is so that someone has said them. Osi
 ## The Dragons' Grudge
 
 <!-- opener: dm22_opener_dragons.jpg 15% -->
+<!-- where: - since 3000 BC -->
 <!-- spot: the-old-man-on-the-road dm23_spot_old_man.jpg -->
 
 <div class="epigraph" markdown="1">
@@ -769,6 +778,7 @@ I will be honest, since this ledger is meant to be. I do not love Corallis, and 
 ## Small Gods of Springs and Doorways
 
 <!-- opener: dm24_opener_spring.jpg -->
+<!-- where: - since 3000 BC -->
 <!-- spot: the-thirteen dm25_spot_whale.jpg -->
 
 <div class="epigraph" markdown="1">
