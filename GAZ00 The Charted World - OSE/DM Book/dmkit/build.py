@@ -383,6 +383,21 @@ def index_html(found, spans):
 
 toc.append(('<li class="toc-part pIx"><a href="#index">Index</a>', None))
 toc_html = ''.join(head + (f'<ul>{"".join(subs)}</ul>' if subs else '') + '</li>' for head, subs in toc)
+# The finder (16.11): questions a player asks at the table, each pointing to its spread
+FINDER = [('Where do orcs come from?', 'The Children of the Slave-Pens'), ('Who were the Pale Lords?', 'The Pale Lords'),
+    ('Are elves related to them?', 'The Kin Who Never Speak of It'), ('Who made the world?', 'The Silence of the Maker'),
+    ('What sleeps under the world?', 'The Things That Were Never Made'), ('Where did the gods come from?', 'The Binding'),
+    ('Why does my cleric lose spells abroad?', 'How a God Is Made, and How One Dies'), ('Can a hero become a god?', 'Raised by Prayer'),
+    ('Who answers when I pray to the wrong god?', 'When a Prayer Reaches the Wrong Ear'), ('Where do the dead go?', 'The Council of the Dead'),
+    ('Why do dragons hate us?', "The Dragons' Grudge"), ('Is the spirit of this spring real?', 'Small Gods of Springs and Doorways'),
+    ('How was the Shattered Reach made?', 'The Day the Ground Opened'), ('Whom do the shadow elves pray to?', 'A God Made in the Dark'),
+    ('What happened to Nekhara?', 'The Forgetting'), ('Why are clerics outlawed in Veyrecourt?', 'The War on Heresy'),
+    ("What's under the northern ice?", 'What the Ice Kept'), ('What lies beyond the map?', "Beyond the Map's Edge"),
+    ('Who rules where?', 'The Charted World at a Glance'), ('Who worships whom here?', 'The Gods by Region'),
+    ("What's today's date?", 'Appendix C: The Calendar')]
+finder_html = ('<div class="finder-q"><h3>When a Player Asks</h3><ul>' + ''.join(
+    f'<li><a href="#{next(v for k, v in titles.items() if plain(k) == t.lower())}"><span class="fq">{smarten(q)}</span> <em>{smarten(t)}</em></a></li>' for q, t in FINDER)
+    + '</ul></div>')
 css = open('style.css', encoding='utf-8').read() + tabs_css()
 def document(index_body):
     return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>The Charted World — DM's Book</title><style>{css}</style></head><body>
@@ -396,7 +411,7 @@ def document(index_body):
     </div>
   </div>
 </section>
-<section class="contents"><h2 class="toc-title">Contents</h2><ul class="toc">{toc_html}</ul></section>
+<section class="contents"><h2 class="toc-title">Contents</h2><ul class="toc">{toc_html}</ul>{finder_html}</section>
 {''.join(sections)}
 <section class="chapter newpage index" style="page: pIx"><h2 id="index">Index</h2>
 <p class="ix-intro">Every person, people, place, power, order and relic of note in this book, with a word on who or what each is. Page numbers in bold are the spread chiefly about the entry.</p>

@@ -275,3 +275,12 @@ h3.era { string-set: chap "The Full Timeline: " content(); margin: 7pt 0 2pt; pa
 .eraribbon { position: relative; height: 5pt; margin: 0 0 5pt; break-before: avoid; break-after: avoid; background: var(--band); border: 0.5pt solid var(--rule); }
 .eraribbon span { position: absolute; top: 0; height: 5pt; box-sizing: border-box; border-left: 0.5pt solid var(--rule); }
 .eraribbon span.on { background: var(--red); }
+/* The finder (16.11), under the contents: a player's question, the spread that answers it */
+.finder-q { margin-top: 18pt; border-top: 1pt solid var(--red); padding-top: 4pt; }
+.finder-q h3 { border-bottom: none; margin: 4pt 0 6pt; }
+.finder-q ul { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 18pt; font-size: 10.5pt; }
+.finder-q li { margin: 0 0 7pt; break-inside: avoid; }
+.finder-q a { color: var(--ink); text-decoration: none; display: block; }
+.finder-q .fq { display: block; }
+.finder-q em { color: var(--red); }
+.finder-q a::after { content: leader(". ") target-counter(attr(href), page); }

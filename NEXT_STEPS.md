@@ -2063,8 +2063,10 @@ are. Done one item at a time, in this order.
   that era in red, and the running header names the era. No page moved.
   The visual timeline page was dropped (agreed 2026-12-13): Appendix A
   and the era ribbons already do its work.
-- [ ] 11. **Add a question-led finder page at the front.** "A player asks
-  where orcs come from → p. 40." Once page numbers settle.
+- [x] 11. **Add a question-led finder page at the front.** (Done 2026-12-13.)
+  *When a Player Asks*: 21 approved questions, each with its spread and
+  page, on the second contents page, which held only the Index line
+  (`FINDER` in `build.py`). No page moved.
 - [ ] 12. **Fill or close up the underfilled pages.** Near the end of Part V,
   possibly near the index. Last, after everything has reflowed.
 
