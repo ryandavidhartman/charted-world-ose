@@ -60,6 +60,7 @@ def tabs_css():
                     out += f'@page {name} {{ background: #fbf6ea url(img/dvbg_{art}.jpg) -0.7in -0.85in / 8.5in 11in no-repeat; }}\n'
             out += f'@page {name}:left {{ @left-top {{ {box} margin-right: {0.7 - TAB_W:.2f}in; }} }}\n'
             out += f'@page {name}:right {{ @right-top {{ {box} margin-left: {0.7 - TAB_W:.2f}in; }} }}\n'
+        out += f'tr.rp.{key} td:first-child {{ border-left: 4pt solid {color}; }}\n'
         out += f'li.toc-part.{key} > a::before, li.toc-part.{key} > span::before {{ background: {color}; }}\n'
     return out
 def tab(html, key):
@@ -211,6 +212,7 @@ def divider(num, title, sub, art):
             f'<div class="dv-sub">{sub}</div><ul class="dv-list">@@LIST-{num}@@</ul></div></section>')
 
 titles = {}        # spread title (lowercase) -> id, for page references
+part_of = {}       # spread id -> its Part's tab key, for the rumors' Part bars
 sections, toc = [], []
 part_toc = None
 part_lists = {}    # Part number -> its spreads, for the divider's title page
@@ -231,6 +233,7 @@ for chunk in re.split(r'(?=<h2[^>]*>)', body)[1:]:
         part_toc = []
         tab_key = 'pA'
         toc.append(('<li class="toc-part pA"><span>Appendices</span>', part_toc))
+    part_of[sid] = tab_key
     wd = re.search(r'<!-- where(?:-right)?: \S+ (.*?) -->', rest)   # its cartouche date, for the Part's title page
     date = f'<span class="dv-date">{wd.group(1) if wd else ""}</span>'
     entry = f'<li>{date}<a href="#{sid}">{smarten(title)}</a></li>'
@@ -270,6 +273,32 @@ def inparen(html):
             last = m.end()
     return ''.join(out) + html[last:]
 sections = [inparen(s) for s in sections]
+
+# the d100 rumors (16.10): each row carries a bar in the color of the Part its See spread is in
+def rumor_bars(html):
+    if '<h2 id="rumors"' not in html:
+        return html
+    def row(m):
+        t = re.search(r'href="#([^"]+)"', m.group(0))
+        key = part_of.get(t.group(1)) if t else None
+        return m.group(0).replace('<tr>', f'<tr class="rp {key}">', 1) if key else m.group(0)
+    return re.sub(r'<tr>.*?</tr>', row, html, flags=re.S)
+sections = [rumor_bars(s) for s in sections]
+
+# Appendix B (16.10): under each era's heading, the ages to scale with this one marked, and the
+# era's name in the running header, so a reader in the middle of a table knows where they are
+def era_ribbons(html):
+    if '<h2 id="appendix-b-the-full-timeline"' not in html:
+        return html
+    k = iter(range(len(ERAS)))
+    def era(m):
+        i = next(k)
+        pc = lambda y: 100 * (y - T0) / (T1 - T0)
+        segs = ''.join(f'<span class="{"on" if j == i else "off"}" style="left:{pc(a):.2f}%;width:{pc(b) - pc(a):.2f}%"></span>'
+                       for j, (a, b, _) in enumerate(ERAS))
+        return f'<h3 class="era"{m.group(1)}>{m.group(2)}</h3><div class="eraribbon">{segs}</div>'
+    return re.sub(r'<h3([^>]*)>(.*?)</h3>', era, html, flags=re.S)
+sections = [era_ribbons(s) for s in sections]
 
 def dv_list(num):   # a Part none of whose spreads has a date lists titles only
     items = ''.join(part_lists[num])

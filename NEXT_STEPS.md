@@ -2055,8 +2055,14 @@ are. Done one item at a time, in this order.
   ways", its name cut away (Ptah, Maldred's god; neither of them knows);
   the forger put Thoth's name to it; Hesper bought it in Brinehold from a
   man who would not say where he had it, and has asked ever since.
-- [ ] 10. **Make the long tables easier to scan.** Sigils and era shading in
+- [x] 10. **Make the long tables easier to scan.** (Done 2026-12-13.) Sigils and era shading in
   the d100 rumors and Appendix B; a visual timeline before Appendix B.
+  Rumors and Appendix B done 2026-12-13: each rumor row has a bar in its
+  See spread's Part color (sigils dropped: few rumors are about one
+  nation); each Appendix B era heading has a thin ribbon of the ages with
+  that era in red, and the running header names the era. No page moved.
+  The visual timeline page was dropped (agreed 2026-12-13): Appendix A
+  and the era ribbons already do its work.
 - [ ] 11. **Add a question-led finder page at the front.** "A player asks
   where orcs come from → p. 40." Once page numbers settle.
 - [ ] 12. **Fill or close up the underfilled pages.** Near the end of Part V,

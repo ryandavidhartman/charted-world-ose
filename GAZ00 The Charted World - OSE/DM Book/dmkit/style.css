@@ -11,7 +11,7 @@
   margin: 0.85in 0.7in 0.8in 0.7in;
   background: var(--paper);
   @top-left { content: "The Charted World"; font-family: "Uncial", "EBG"; color: var(--red); font-size: 10pt; vertical-align: bottom; padding-bottom: 6pt; }
-  @top-right { content: string(chap); font-family: "EBG"; font-style: italic; color: var(--ink); font-size: 9pt; vertical-align: bottom; padding-bottom: 6pt; }
+  @top-right { content: string(chap, start); font-family: "EBG"; font-style: italic; color: var(--ink); font-size: 9pt; vertical-align: bottom; padding-bottom: 6pt; }
   @bottom-left { content: "DM\2019s Book"; font-family: "EBG"; font-style: italic; color: var(--ink); font-size: 9pt; vertical-align: top; padding-top: 8pt; }
   @bottom-center { content: counter(page); font-family: "EBG"; color: var(--ink); font-size: 9pt; vertical-align: top; padding-top: 8pt; }
 }
@@ -270,3 +270,8 @@ section.lpage .letter p.dateline::before { font-size: 19pt; }
 section.lpage .letter::after { font-size: 14pt; margin-top: 8pt; }
 section.lpage p.attr { text-align: center; margin-top: 10pt; }
 section.lpage .letter em { font-style: normal; }
+/* Appendix B's eras (16.10): a ribbon under each heading, the era in the running header */
+h3.era { string-set: chap "The Full Timeline: " content(); margin: 7pt 0 2pt; padding-bottom: 0; border-bottom: none; }
+.eraribbon { position: relative; height: 5pt; margin: 0 0 5pt; break-before: avoid; break-after: avoid; background: var(--band); border: 0.5pt solid var(--rule); }
+.eraribbon span { position: absolute; top: 0; height: 5pt; box-sizing: border-box; border-left: 0.5pt solid var(--rule); }
+.eraribbon span.on { background: var(--red); }
