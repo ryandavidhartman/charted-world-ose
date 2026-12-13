@@ -22,6 +22,9 @@ html { font-family: "EBG", serif; font-size: 10pt; color: var(--ink); line-heigh
 body { margin: 0; }
 
 .cover { page: cover; width: 8.5in; height: 11in; background: url(cover.jpg) center / cover no-repeat; position: relative; }
+/* the cover's lettering is part of cover.jpg (make_cover.py); the text stays for search, unseen */
+.cover .frame { color: transparent !important; text-shadow: none !important; border: 0 !important; }
+.cover .frame * { color: transparent !important; text-shadow: none !important; }
 .cover .frame { position: absolute; top: 0.3in; left: 0.3in; right: 0.3in; bottom: 0.3in; border: 1.2pt solid #c9a24a; }
 .cover .series { font-family: "Uncial"; color: #b3201c; font-size: 52pt; text-align: center; margin-top: 0.18in;
   text-shadow: 0 0 6pt rgba(0,0,0,0.9), 0 0 2pt rgba(0,0,0,0.9); line-height: 1.1; }

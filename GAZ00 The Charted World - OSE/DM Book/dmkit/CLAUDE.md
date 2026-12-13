@@ -30,6 +30,13 @@ house style and conventions; this file covers what's specific to this book.
   history maps (dm140–142: Ys-Morath, Nekhara, the Long Walk) over the
   no-names hex map, with the 1000 AC borders, cities and roads taken out.
   Rerun either after changing it; their output goes straight to `img/`.
+- `make_cover.py`: draws `cover.jpg` (2026-12-12): Hesper's ledger in
+  leather, gilt and brass, the painted map (`planning/experimental/New
+  World Stylized 4x.jpg`) burned into a tan leather panel, and the 21
+  sigils round it, each on its land's side. `--color` sets the painted map
+  in as it is. The old painted cover is `../images/World Book Cover.jpg`.
+- `make_locators.py`: draws the small maps in the "where and when"
+  cartouches over the openers (`<!-- where: x,y date -->` markers).
 - `cover.jpg`, `img/`, `fonts/`: the cover, the map and the prepared art;
   Uncial Antiqua and EB Garamond.
 - `../The_Charted_World_DMs_Book_Art_Prompts.txt`: image prompts, one file name
