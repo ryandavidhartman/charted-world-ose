@@ -10,6 +10,7 @@ blocks (md_in_html), attribution lines {: .attr }. Markers, right after a ##:
 <!-- where: 840,520 500 BC -->  after the opener: the "where and when" cartouche (x,y on the map, see make_locators.py; "-" for a date only)
 <!-- wide -->        anywhere in a spread: no columns (a rules-text page or a wide table)
 <!-- blank-page -->  anywhere in a spread: after it, a page left blank but for one ruled line
+<!-- letterpage --> ... <!-- /letterpage -->  a letter set on a page of its own after the spread
 <!-- plate: dm110_plate_x.jpg -->  anywhere in a spread: a full-page ink drawing on the page after (several: one page each, in order)
   it (fills the page a spread of odd length leaves; skipped until img/ has the file)
 Facing pages: every spread but the first starts on a left-hand page, so it lies open
@@ -174,6 +175,8 @@ def spread(h2, rest, facing=True, timeline=False):
     rest = rest[:ledger.start()] if ledger else rest
     wide = '<!-- wide -->' in rest
     blank = '<!-- blank-page -->' in rest
+    letterpages = re.findall(r'<!-- letterpage -->(.*?)<!-- /letterpage -->', rest, flags=re.S)
+    rest = re.sub(r'<!-- letterpage -->.*?<!-- /letterpage -->', '', rest, flags=re.S)
     plates = re.findall(r'<!-- plate: (\S+) -->', rest)
     rest = re.sub(r'<!-- plate: \S+ -->', '', rest)
     mapspread = '<!-- map-spread -->' in rest
@@ -184,6 +187,8 @@ def spread(h2, rest, facing=True, timeline=False):
     for plate in plates:  # each a page of its own, in the order given
         if os.path.exists(f'img/{plate}'):
             out += f'<section class="plate"><img src="img/{plate}"></section>'
+    for lp in letterpages:  # a letter given a page of its own (16.9), after the spread
+        out += f'<section class="plate lpage">{lp}</section>'
     if mapspread:  # the map across two pages, the nations' sigils beside it
         out += MAPSPREAD
     if blank:  # a right-hand page, like the last leaf of a book

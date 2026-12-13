@@ -55,6 +55,30 @@ Most spreads end with a **ledger strip** for the referee (the regional spreads o
 
 Dates are given as AC (after the crowning of Aurelion's first emperor) or BC (before it). The full timeline is in the appendices.
 
+<!-- letterpage -->
+<div class="letterpage" markdown="1">
+<div class="letter" markdown="1">
+Edrenne, Mistmoon 970
+{: .dateline }
+
+To Hesper Cadwell, mate, of the Saltmere isles, by the hand of any captain bound west.
+
+You sold me a forgery, and I promised you a list of its faults. There are eleven.
+
+Ten are what you would expect of a man who was never taught: the ink too fresh, the ibis facing out of its own prayer, a word for harvest that no one wrote before the Caelanthines came. My novices found all ten in two days. I was proud of them.
+
+The eleventh I found myself, and I have not slept well since. The hymn praises a god who opens the ways and makes new lands, as a mason makes a wall. Your forger has put Thoth's name to it. Thoth opens nothing; he writes things down. Wherever the true hymn lies, its god's name had been cut away, and your forger filled the gap with the first god he could think of.
+
+I know the names of forty-one gods, my friend. This hymn is to none of them.
+
+Where did you buy it? I enclose four silver more. That makes it the dearest forgery in Amaret, and you the only Saltmerer I have ever overpaid.
+</div>
+
+The first of his letters. I bought the scroll in Brinehold, from a man who would not say where he had it. I have been asking ever since.
+{: .attr }
+</div>
+<!-- /letterpage -->
+
 ## To Whoever Buys This Ledger
 
 <!-- opener: dm26_opener_hesper.jpg -->

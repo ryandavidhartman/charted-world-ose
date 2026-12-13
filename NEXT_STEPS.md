@@ -2035,7 +2035,7 @@ are. Done one item at a time, in this order.
   and each spread with its cartouche date. No page moved. Also: the map on
   Part III's divider lost its old TSR border for the house frame
   (`dmkit/make_map_frame.py`).
-- [ ] 9. **Add a few spreads that break the template.** A map spread, an
+- [x] 9. **Add a few spreads that break the template.** (Done 2026-12-13.) A map spread, an
   art spread with captions, a letter page.
   Map spread done 2026-12-13: after *The Charted World at a Glance*, the
   hex map's lands across two full-bleed pages in the house frame
@@ -2048,7 +2048,13 @@ are. Done one item at a time, in this order.
   58, 60, 62, 64, 66) with captions in Hesper's voice (approved; new: the
   ship's boy of the *Kittiwake*, who drew them for a copper each), each
   pointing to its spread. The book grew 2 pages (169 to 171, counting the
-  inside cover). Still to do: the letter page.
+  inside cover). Letter page done 2026-12-13: Khaemthot's first letter
+  (Mistmoon 970) on the blank page facing *How to Read This Book*
+  (`<!-- letterpage -->` in `front.md`), no page moved. Approved new canon:
+  the forged scroll Hesper sold him copied a hymn to a god who "opens the
+  ways", its name cut away (Ptah, Maldred's god; neither of them knows);
+  the forger put Thoth's name to it; Hesper bought it in Brinehold from a
+  man who would not say where he had it, and has asked ever since.
 - [ ] 10. **Make the long tables easier to scan.** Sigils and era shading in
   the d100 rumors and Appendix B; a visual timeline before Appendix B.
 - [ ] 11. **Add a question-led finder page at the front.** "A player asks

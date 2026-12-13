@@ -261,3 +261,12 @@ section.msright { background-image: url(img/mapspread_right.jpg); }
 .gallery .g-page { break-before: page; padding-top: 0.15in; display: grid; grid-template-columns: 3.35in 3.35in; column-gap: 0.3in; row-gap: 14pt; }
 .gallery .g-cell img { width: 3.35in; display: block; margin-bottom: 5pt; }
 .gallery .g-cap p.g-see { font-size: 8.8pt; margin-top: 2pt; color: #5b4c3c; }
+/* The letter page (16.9): one of Khaemthot's letters given a whole page */
+section.lpage .letterpage { width: 5.6in; }
+section.lpage .letter { padding: 26pt 30pt 20pt; margin: 0; font-size: 12pt; line-height: 1.42; background: #fffbf2; }
+section.lpage .letter p { margin: 0 0 9pt; }
+section.lpage .letter p.dateline { font-size: 9.5pt; margin-bottom: 14pt; }
+section.lpage .letter p.dateline::before { font-size: 19pt; }
+section.lpage .letter::after { font-size: 14pt; margin-top: 8pt; }
+section.lpage p.attr { text-align: center; margin-top: 10pt; }
+section.lpage .letter em { font-style: normal; }
