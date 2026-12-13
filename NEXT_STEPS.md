@@ -2012,8 +2012,13 @@ are. Done one item at a time, in this order.
   one-line summary was dropped: the epigraphs already do it. Markers
   `<!-- where: x,y date -->` (or `where-right`); `dmkit/make_locators.py`
   draws the maps.
-- [ ] 6. **Add a timeline ribbon to the Part II spreads.** Marks where each
-  story falls in the whole history.
+- [x] 6. **Add a timeline ribbon to the Part II spreads.** (Done 2026-12-12.)
+  A thin band over the foot of each Part II opener: Appendix A's ages to
+  scale, 4000 BC to 1000 AC, with the story's span (read from its
+  cartouche date) marked in red. No page moved. Also done the same day:
+  Part II reordered into date order, and a new cover drawn by
+  `dmkit/make_cover.py` (the ledger, with the painted map burned into
+  leather and the sigils round it).
 - [ ] 7. **Draw diagrams for the cosmology and lineages.** The cosmology,
   "How a God Is Made", the Pale Lords' family tree.
 - [ ] 8. **Redesign the Part opener pages.** Full-page art with the Part's

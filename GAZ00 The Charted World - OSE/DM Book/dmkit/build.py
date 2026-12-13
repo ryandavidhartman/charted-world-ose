@@ -99,7 +99,30 @@ body = markdown.markdown(md, extensions=['tables', 'sane_lists', 'attr_list', 'm
 part_at = {first_h2(p[0]): p for p in PARTS}       # a Part's divider goes before its first spread
 back_at = first_h2(BACK)
 
-def spread(h2, rest, facing=True):
+ERAS = [  # Appendix A's ages, for the Part II timeline ribbon (16.6)
+    (-4000, -3000, 'the godless age'), (-3000, -2000, 'the War of the Gods'), (-2000, -500, 'the age of Nekhara'),
+    (-500, 0, 'to the Crowning'), (0, 500, 'kings and colonies'), (500, 900, 'nations'), (900, 1000, '')]
+T0, T1 = -4000, 1000
+
+def years(text):
+    """A cartouche's date as a span of years (BC negative): '4000\u20133000 BC', 'about 800 BC', '0 AC'."""
+    m = re.search(r'(\d+)(?:\u2013(\d+))? (BC|AC)', text)
+    sign = -1 if m.group(3) == 'BC' else 1
+    a = sign * int(m.group(1))
+    b = sign * int(m.group(2)) if m.group(2) else a
+    return min(a, b), max(a, b)
+
+def ribbon(date):
+    """The timeline ribbon over the foot of a Part II opener: the ages to scale, this story marked."""
+    pc = lambda y: 100 * (max(T0, min(T1, y)) - T0) / (T1 - T0)
+    segs = ''.join(f'<span class="era{k % 2}" style="left:{pc(a):.2f}%;width:{pc(b) - pc(a):.2f}%">{name}</span>'
+                   for k, (a, b, name) in enumerate(ERAS))
+    a, b = years(date)
+    w = max(pc(b) - pc(a), 0.9)
+    mark = f'<span class="mark" style="left:{pc(a) + (pc(b) - pc(a)) / 2 - w / 2:.2f}%;width:{w:.2f}%"></span>'
+    return f'<div class="ribbon">{segs}{mark}</div>'
+
+def spread(h2, rest, facing=True, timeline=False):
     """One ## spread, as build_prototype.py lays it out; facing: starts on a left-hand page."""
     m = re.search(r'<!-- opener: (\S+)(?: (\S+))? -->', rest)
     pos = f' style="object-position: center {m.group(2)}"' if m and m.group(2) else ''
@@ -109,7 +132,8 @@ def spread(h2, rest, facing=True):
         sid = re.search(r'id="([^"]+)"', h2).group(1)
         loc = f'<img src="img/loc_{sid}.jpg">' if wm.group(2) != '-' else ''
         where = f'<div class="where{" right" if wm.group(1) else ""}{"" if loc else " dateonly"}">{loc}<span>{wm.group(3)}</span></div>'
-    opener = f'<figure class="opener"><img src="img/{m.group(1)}"{pos}>{where}</figure>' if m else ''
+    rib = ribbon(wm.group(3)) if timeline and wm and re.search(r'\d+(?:\u2013\d+)? (BC|AC)', wm.group(3)) else ''
+    opener = f'<figure class="opener{" ribboned" if rib else ""}"><img src="img/{m.group(1)}"{pos}>{where}{rib}</figure>' if m else ''
     for h3, img in re.findall(r'<!-- spot: (\S+) (\S+) -->', rest):
         if h3 == 'end':
             rest = re.sub(r'(\s*(<div class="ledger">.*?</div>\s*)?)$', f'<figure class="spot"><img src="img/{img}"></figure>\\1', rest, count=1, flags=re.S)
@@ -175,7 +199,7 @@ for chunk in re.split(r'(?=<h2[^>]*>)', body)[1:]:
         toc.append((f'<li class="toc-front"><a href="#{sid}">{smarten(title)}</a>', None))
     else:
         part_toc.append(entry)
-    sections.append(tab(spread(h2, rest, facing=bool(sections)), tab_key))
+    sections.append(tab(spread(h2, rest, facing=bool(sections), timeline=(tab_key == 'pII')), tab_key))
 
 # page references: explicit [links], and italic text that is exactly a spread title
 def xrefs(html):

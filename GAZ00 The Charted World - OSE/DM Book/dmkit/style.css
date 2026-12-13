@@ -138,6 +138,13 @@ section.spread figure.spot img { max-height: 1.7in; }
 figure.opener { position: relative; }
 figure.opener .where { position: absolute; left: 8pt; bottom: 10pt; width: 1.2in; background: var(--paper); border: 1.4pt solid var(--red); outline: 0.6pt solid var(--red); outline-offset: 1.6pt; padding: 3pt 3pt 1.5pt; }
 figure.opener .where.right { left: auto; right: 8pt; }
+/* the timeline ribbon over the foot of a Part II opener (16.6): the ages to scale, the story in red */
+figure.opener .ribbon { position: absolute; left: 0; right: 0; bottom: 2pt; height: 11pt; background: rgba(28, 23, 18, 0.82); border-top: 0.6pt solid #c9a24a; }
+figure.opener .ribbon span { position: absolute; top: 0; height: 11pt; box-sizing: border-box; }
+figure.opener .ribbon .era0, figure.opener .ribbon .era1 { font-family: "EBG"; font-style: italic; font-size: 6.4pt; line-height: 11pt; color: #e9dcc0; text-align: center; overflow: hidden; white-space: nowrap; border-left: 0.5pt solid rgba(201, 162, 74, 0.7); }
+figure.opener .ribbon .era1 { background: rgba(255, 255, 255, 0.07); }
+figure.opener .ribbon .mark { top: -4.5pt; height: 15.5pt; background: rgba(178, 32, 28, 0.38); border: 1pt solid #d23a2c; border-top: 3.5pt solid #d23a2c; border-radius: 1pt; }
+figure.opener.ribboned .where { bottom: 19pt; }
 figure.opener .where.dateonly { width: auto; padding: 3pt 9pt; }
 figure.opener .where.dateonly span { margin: 0; line-height: 1; }
 section.spread figure.opener .where img { width: 100%; height: auto; object-fit: fill; display: block; border: 0.6pt solid var(--ink); box-sizing: border-box; }
