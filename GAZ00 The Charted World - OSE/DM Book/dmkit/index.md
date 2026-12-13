@@ -219,7 +219,7 @@ Yog-Sothoth | Yog-Sothoth | The gate and the Key: the Unmade the Working opened 
 Yondalla | Yondalla | Goddess of the halflings of the Five Hollows.
 Ys | Ys | Ys-Morath's capital, frozen under the northern ice, where Aelrhyn still sits enthroned. | What the Ice Kept
 Ys-Morath | Ys-Morath | The empire of the Ysari sorcerers, sealed under the northern ice in 3000 BC. | The Pale Lords
-Ysari | Ysari; Pale Lords | The Pale Lords, sorcerers of Ys-Morath and the elves' estranged kin. | The Pale Lords
+Ysari | Ysari; Pale Lords | The Pale Lords, sorcerers of Ys-Morath: elves who remade themselves by sorcery. | The Pale Lords
 Konrad von Raske | Konrad von Raske; von Raske | Baron of the Iron Crow Barony in Valdren, who lost three armies in the Five Hollows (989 AC).
 Nasir al-Hakim | Nasir al-Hakim | Sultan of the Emirates of Qasirah, of the Ulema faction.
 Rowan Kestrel | Rowan Kestrel | Baron of Kestrel in Valdren, whose town stands over Dún Laoch.

@@ -2019,8 +2019,15 @@ are. Done one item at a time, in this order.
   Part II reordered into date order, and a new cover drawn by
   `dmkit/make_cover.py` (the ledger, with the painted map burned into
   leather and the sigils round it).
-- [ ] 7. **Draw diagrams for the cosmology and lineages.** The cosmology,
-  "How a God Is Made", the Pale Lords' family tree.
+- [x] 7. **Draw diagrams for the cosmology and lineages.** (Done 2026-12-12.)
+  Drawn by `dmkit/make_diagrams.py`: *The Shape of the World* (a plate
+  after *The Binding*: the Maker, the gods and the dragon gods, spirits,
+  mortals, the Land of the Dead, the Unmade's prisons with the lost seal),
+  *How a God Lives and Dies* (in the column of *How a God Is Made*, in
+  place of the ship-shrine spot, kept for item 9) and *The Children of
+  Ys-Morath* (a plate after *The Children of the Slave-Pens*: the Ysari,
+  the elves' lines, the beastmen and their descendants, the thralls and
+  the Morathine). The book grew 4 pages (162 to 166).
 - [ ] 8. **Redesign the Part opener pages.** Full-page art with the Part's
   contents over it.
 - [ ] 9. **Add a few spreads that break the template.** A map spread, an

@@ -39,6 +39,7 @@ Save the original with its numbered file name into `../images/`, then run `pytho
 - **Spots, portraits and plates** (`_spot_`, `_portrait_`, `_plate_`; black ink on white): lighten (each channel × 255/232, capped at 255), then multiply by the paper colour #fbf6ea so the white paper turns cream.
 - The cover and the frontispiece (`01_frontispiece.jpg`) are used unchanged; don't pass them to the script.
 - Portraits and dividers need no build edit; a plate needs its marker in `gods.md`, a spot its `SPOTS` entry.
+- `img/260_plate_shape_of_the_world.png` and `img/261_spot_god_cycle.png` are copies of the DM's Book diagrams (dm144, dm145; transparent PNGs, so the page's paper shows through), drawn by `DM Book/dmkit/make_diagrams.py`; recopy them after redrawing. They are not prepared images: copy them as they are. The god cycle sits in *Where the gods are strong* as a raw `<figure>` in `gods.md`, because the front chapters don't use `SPOTS`.
 
 ## House style
 

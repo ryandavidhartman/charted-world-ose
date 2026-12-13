@@ -9,6 +9,7 @@ Design decisions, 2026-10-16/17. All are now applied in the Gods book, the Campa
 ## Core cosmology
 - **The Maker** made the world and its peoples (c. 6000 BC), then fell silent. Its nature (ultimate god vs demiurge) is deliberately left open.
 - **The Unmade** slept beneath the world's foundations. **The Cthulhu Mythos beings are the Unmade.**
+- **The Ysari were elves** (decided 2026-12-12). The Maker's elder race is the first elves; the Ysari are the line that remade itself over centuries by sorcery, seeking never to end, into the cold, inhuman Pale Lords. That is why the split took under a thousand years, and why elves will not say *Ilvarethi* before outsiders. Likewise the beastmen changed so fast (into orcs, goblins, ogres, giants and trolls by 2000 BC) because they were bred from the Black Goat's dreams and never breed true: sorcery and taint, not time. Supersedes "an inhuman elder race distantly related to the elves" in `setting-decisions.md`.
 - **The godless age (6000–3000 BC):** no gods existed. The Ysari bargained with the only powers there were, the sleeping Unmade.
 - **Gods are born from mortal prayer** (3000 BC onward). Their power follows their worshippers; they travel with their peoples; a forgotten god dies; mortals can be raised by worship (Tavoruk and Cú Chulainn confirmed; Grokhar raised by the Painted Orcs; Al-Sahir might yet be).
 - **The War of the Gods (3000 BC)** replaces the Great Rain of Fire. Every creation myth is one people's memory of it.

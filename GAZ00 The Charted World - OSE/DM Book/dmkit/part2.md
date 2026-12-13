@@ -80,7 +80,7 @@ An elf vintner of Sylvaine, 985 AC. He raised his price after, and I had earned 
 Elder-blooded. Elder than whom? A word that means nothing does not make a man raise his price. I set the adept's sneer beside the vintner's word, as I would set two bills against each other, and I did not like the sum. I have never said it to an elf. I have noticed that they never say it to me.
 
 <div class="truth" markdown="1">
-The Pale Lords called themselves the **Ysari**: an inhuman elder race, and the elves' own kin. The two peoples parted so long ago that neither remembers it willingly. *Ilvarethi* admits the common blood, which is why elves rarely say it before outsiders. Most elves know; none will say so.
+The Pale Lords called themselves the **Ysari**, and they were elves once: the same elder race, remade over centuries by their own sorcery, in their hunt for a way never to end, into something colder that elves no longer count as kin. The two peoples parted so long ago that neither remembers it willingly. *Ilvarethi* admits the common blood, which is why elves rarely say it before outsiders. Most elves know; none will say so.
 </div>
 
 <div class="curtain" markdown="1">
@@ -268,6 +268,7 @@ Thalorien and the Homeward stand where TSR's Ilsundal led the elves north from V
 <!-- opener: dm31_opener_running.jpg -->
 <!-- where: 330,-400 3500–2400 BC -->
 <!-- spot: the-running dm32_spot_teller.jpg -->
+<!-- plate: dm146_plate_pale_lords_kin.png -->
 
 <div class="epigraph" markdown="1">
 Sleep with one eye open. He-Who-Watches keeps the other.

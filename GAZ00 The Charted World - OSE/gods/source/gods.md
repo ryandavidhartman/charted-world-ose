@@ -65,6 +65,8 @@ Many of these gods were once worshipped by real peoples, and some still are. The
 
 In TSR's official Known World, divine power belongs to the Immortals, mortals who earned their place through great quests. Referees who prefer that cosmology can treat each god in this book as an Immortal wearing a mask that a particular people recognizes, and the Unmade as the servants of Entropy. The rest of the book assumes the cosmology above: the Maker, the Unmade, and gods born of prayer.
 
+<!-- plate: 260_plate_shape_of_the_world.png -->
+
 ## Using Deities in OSE
 
 Nearly every divine being in this book belongs to one of four tiers, and the tier sets its baseline numbers. The few that do not (the titans, the two wizards the Seven-Eyed Gossip and the Eyeless Witch, and the two Dragon Powers) give every number in their own blocks. Individual gods vary within the ranges below, except Armor Class: each god keeps the AC its myth gives it, so the AC column shows only what is typical.
@@ -88,6 +90,8 @@ These THAC0 values are a house rule and run past the standard OSE attack tables 
 - **Greater gods** may also send an **aspect**: a lesser projection with half the god's HD, hp, and powers. If an aspect is destroyed, the god cannot send another for a year and a day.
 
 ### Where the gods are strong
+
+<figure class="spot"><img src="img/261_spot_god_cycle.png"></figure>
 
 This is a house rule new to this book. A god's strength in any place depends on how many people there honor it.
 

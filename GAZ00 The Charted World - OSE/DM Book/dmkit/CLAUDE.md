@@ -35,6 +35,10 @@ house style and conventions; this file covers what's specific to this book.
   World Stylized 4x.jpg`) burned into a tan leather panel, and the 21
   sigils round it, each on its land's side. `--color` sets the painted map
   in as it is. The old painted cover is `../images/World Book Cover.jpg`.
+- `make_diagrams.py`: draws the three diagrams (16.7): dm144–146 are transparent PNGs. dm144 *The Shape
+  of the World* (plate after *The Binding*), dm145 *How a God Lives and
+  Dies* (in place of a spot in *How a God Is Made*), dm146 *The Children of
+  Ys-Morath* (plate after *The Children of the Slave-Pens*).
 - `make_locators.py`: draws the small maps in the "where and when"
   cartouches over the openers (`<!-- where: x,y date -->` markers).
 - `cover.jpg`, `img/`, `fonts/`: the cover, the map and the prepared art;
