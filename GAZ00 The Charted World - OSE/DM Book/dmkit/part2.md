@@ -526,6 +526,161 @@ The shadow elves' history follows GAZ13, with Lolth in place of the original's b
 </div>
 </div>
 
+## The River Kings
+
+<!-- opener: dm39_opener_river.jpg -->
+<!-- where: 840,520 1000 BC -->
+<!-- spot: the-jackal-folk dm40_spot_cartouche.jpg -->
+<!-- spot: trolls-into-dogs dm42_spot_maldred.jpg -->
+<!-- plate: dm141_plate_map_nekhara.jpg -->
+
+<div class="epigraph" markdown="1">
+I am the river's son. My name is cut in stone, that it may live forever.
+
+A carved stone from the Qasirah desert, bought in 983 AC. The name itself has been cut out of the stone with a chisel. I paid by the pound.
+{: .attr }
+</div>
+
+There is a desert in Qasirah that is full of ruins: temple doors standing in the sand with no temple behind them, avenues of broken statues that lead nowhere, a pyramid so worn that the caravans use it as a landmark and call it the Old Woman. The people who live beside them, the **Sahruni**, are the builders' own descendants, and they cannot tell you who built them. Ask, and they will tell you it was giants, or djinn, or nobody. They are not lying. They do not know.
+
+An empire was here once, and its own grandchildren have forgotten its name. I learned it, as I learned most of what follows, from the one people who still remember: the scribes of Amaret, and one scribe above all. For once in this ledger I paid nothing for my history, and it is the best I have.
+
+The empire's name was **Nekhara**.
+
+### The river
+
+Where the desert is now, a river ran: wide, slow and brown, flooding every year and leaving black earth behind it, as Nekhara's own hymns describe it. Farmers settled its banks three thousand years ago. Within a few centuries they had kings, and the kings had become **pharaohs**: god-kings who built mountains of stone to be buried in, and who ruled a land so rich that its tombs were richer than most countries.
+
+Their gods were many, and old, and most of them wore the heads of animals: a falcon, an ibis, a cat, a jackal. The Nekharans kept every god's name written down, on temple walls and tomb walls and papyrus, so that no god would ever be forgotten. Khaemthot says that was their great pride. I will come to what it was worth.
+
+<div class="letter" markdown="1">
+Edrenne, Haymoon 983
+{: .dateline }
+
+My friend of the sea: the stone you sent me reads, "I am the river's son. My name is cut in stone, that it may live forever." The chisel-marks are deliberate, and old; whoever cut the name out knew how to read it. I have shown it to the novices, and told them to look at it every morning before they begin to copy. Thank you. It is the most instructive thing you have ever sent me, including the forgery.
+</div>
+
+### The jackal-folk
+
+Nekhara's gods were served by more than humans. In the mountains to the west lived the **Sabuti**: tall, jackal-headed, devout, and very old, who served the gods of Nekhara as priests and soldiers, though they were never Nekharans themselves. Where the empire wanted a subject people taught to worship, it sent the Sabuti; and so, some twenty-four centuries ago, the Sabuti came to the Tuath of what is now Valdren, made them their subjects, and built them temples to Nekhara's gods. How the Sabuti abandoned them, and what answered instead, is told in *The Song of the Hound*. The Sabuti themselves still keep a hidden valley; I tell that in *The Sealed Glen*.
+
+### The empire at its height
+
+Two thousand years ago Nekhara was at its height: its fleets held the southern islands, its armies held the north, and the Northmen's ancestors, who had been the Pale Lords' cattle once, became Nekhara's slaves. I have never told a Northman that. I think he would rather not know he was a slave twice.
+
+And it sent colonists across the sea. Some eleven hundred years before Aurelion's first crown, a Nekharan prophet named **Maldred** led a company of settlers to a volcanic isle in what are now my own islands, and founded a town there. I was raised on his story: how he brought our ancestors over the water, and taught them, and one day climbed the mountain of the isle and did not come down, promising to return. My mother told it to me every winter.
+
+<div class="voice" markdown="1">
+He crossed the water with us, and he climbed the mountain without us, and he will come down again when we have learned what he came to teach. Now go to sleep.
+
+My mother, on a winter night on our island, about 952 AC. Free, every winter, and I never once thanked her for it.
+{: .attr }
+</div>
+
+I said in my preface that I would speak of my own faith only once, and I will keep to that. But I will say that I never knew, until Khaemthot told me, that Maldred was a Nekharan.
+
+### Trolls into dogs
+
+Every empire keeps a room it does not show visitors. Nekhara's was in its temples, where its sorcerer-priests, some two thousand years ago, took a horde of captured trolls and remade them. What came out walked on two legs, with the heads of hyenas, and bred true. They were the first **gnolls**, and they rebelled almost at once, escaped, and became the terror of half the continent.
+
+<div class="letter" markdown="1">
+Edrenne, Embermoon 984
+{: .dateline }
+
+My friend of the sea: yes, it is true. We have the priests' own records, and I have read them; I wish I had not. You ask why Amaret keeps such things. Because a people that remembers only its glories is not remembering. It is advertising. If we keep the names of our gods, we must keep the names of what was done in their temples, too. That is the price of memory, and we pay it.
+</div>
+
+<div class="curtain" markdown="1">
+Nekhara is TSR's Nithia, with Egyptian gods from *Deities & Demigods*; the Sabuti are the Hutaakans of GAZ1, and the gnolls' making follows GAZ10.
+</div>
+
+## The Song of the Hound
+
+<!-- opener: dm43_opener_ford.jpg -->
+<!-- where: 540,560 1000 BC -->
+<!-- spot: the-masters-who-left dm44_spot_hearth.jpg -->
+
+<div class="epigraph" markdown="1">
+He bound himself to the stone with his own belt, that he might die standing; and the raven came down.
+
+*The Song of the Hound*, as it is sung by the hearths of the Tuath. I have heard it nine times, and paid for it once.
+{: .attr }
+</div>
+
+Valdren is an Aurelian province now, with an Aurelian duke, Aurelian roads and Aurelian taxes, and its port is the best place on the south coast to sell Saltmere salt fish. But go a day inland, into the hills, and you are among the **Tuath**, the people who were there first; and if you are lucky, and patient, and stay the night, you will hear *The Song of the Hound*.
+
+I heard it first in 983 AC, by a hearth in a hill village, from an old druid who wanted nothing from me and got it. It took the whole night. Every child in the house knew it by heart, and every one of them stayed awake to the end, which is more than I can say for any sermon I have sat through.
+
+### The masters who left
+
+The Song begins with a betrayal. For four hundred years, it says, the Tuath had been ruled by the jackal-headed Sabuti, who taught them to bow to Nekhara's gods in Nekhara's temples; I told how that came about in *The River Kings*. Then the gnolls came down out of the north, a horde of them, and the Sabuti looked at the horde, and went home. They withdrew into their own hidden valley, shut the way behind them, and left the Tuath to it.
+
+The gnolls, if you remember, were Nekhara's own making. I did not point that out to the druid. I think he knew.
+
+<div class="voice" markdown="1">
+They taught us to kneel to their gods, and their gods did not come. They taught us to trust them, and they did not stay. That is the first verse, and the Song makes us sing it every time, so that we do not forget it.
+
+The druid, by his hearth in the hills of Valdren, 983 AC. He wanted nothing; I left a ham.
+{: .attr }
+</div>
+
+### The gods of the hills
+
+Then, the Song says, the Tuath turned to the gods of their own forests and hills: the father-god with his cauldron and his club, the god of every skill, the smith, the war-goddess who goes as a raven. And the gods answered.
+
+I wrote in my notes that night, being younger and pleased with myself, that the Tuath had changed suppliers when the old one failed to deliver. In the morning I made the mistake of reading it to the druid.
+
+<div class="voice" markdown="1">
+We did not find new gods. We came home. The groves were here the whole time, in the hills where the jackals never climbed. Somebody kept them. Somebody always does.
+
+The druid, in the morning, 983 AC. He did not ask me to stay another night.
+{: .attr }
+</div>
+
+<div class="truth" markdown="1">
+**The Celtic gods were the Tuath's own all along,** born in the War of the Gods. Under the Sabuti most Tuath knelt to Nekhara's gods, but the hill clans and their druids kept the groves, so the old gods grew thin and never died. When the Tuath turned back, they answered.
+</div>
+
+### The ford
+
+The heart of the Song is a single fight. The gnolls drove the Tuath back until there was nowhere left to go but across a river, at a place called **the Ford of the Bolga**, and three people held it while the rest crossed: the warrior-queen **Scáthach**, a huntsman whom the Song does not name, and the champion **Cú Chulainn** of Dún Laoch, called the Hound. The god of every skill had taught him war, the Song says, and the smith-god had forged his arms.
+
+They held for days. At the end the Hound met the gnolls' king, a hyena-headed giant, alone in the ford, and killed him, and took his own death-wound doing it. He would not fall. He tied himself to a standing stone at the water's edge with his own belt, so that he would die on his feet, facing them, and the horde, seeing him there, dared not cross. Not until a raven came down out of the sky and settled on his shoulder did they know that he was dead; and by then they had spent themselves on the ford, and they turned back.
+
+Only one Tuath in five lived through that war. The Song calls what they lost the Golden Age, and Dún Laoch, the Hound's city, has never been found.
+
+### Two Songs
+
+I have since bought a written copy, made by Aurelian clerics some four hundred years after the Crowning: the first time anyone wrote the Song down. It is a handsome book, and I paid a handsome price for it. It is also not quite the Song I heard.
+
+In the Aurelian copy the Sabuti are "the Tuath's allies", who are "forced to withdraw". The gods of the hills are given Aurelian titles. And the raven is a figure of speech. I have read the two side by side, the way I would compare two copies of a contract, and I know which one I believe: the one sung by people whose grandmothers' grandmothers crossed that ford. A copy made by the winners always tidies up the losers' gods.
+
+The rest of the Hound's story, after the raven, is told in *Raised by Prayer*; what answers in his name today, in *When a Prayer Reaches the Wrong Ear*.
+
+<div class="curtain" markdown="1">
+*The Song of the Hound* replaces GAZ1's *Song of King Halav*: Cú Chulainn, Scáthach and the Master of the Hunt stand where Halav, Petra and Zirchev stood, and Cú Chulainn's death bound to a standing stone, with the Morrigan as a raven on his shoulder, comes from the Ulster Cycle.
+</div>
+
+<div class="ledger" markdown="1">
+<div class="lcol" markdown="1">
+**Who knows.** Every Tuath knows the Song. The druids know their gods never left; the Aurelian clergy prefer their own copy.
+
+**Who would kill to keep it.** No one. The Cult of the Hound would rather the Song were read their way.
+
+**Echoes.** Valdren (the Song, the druids, the Cult of the Hound); the Sabuti's valley (*The Sealed Glen*); Callowmere (whose humans fled north before the gnolls).
+
+**Elsewhere in this age.** The same wave of beastmen sends orcs and goblins against the dwarves, and orcs of the Shattered Reach take the land that will be the Five Hollows. See Appendix A.
+
+</div>
+<div class="lcol" markdown="1">
+**Seeds.**
+
+- Quarrymen in the hills are cutting up a standing stone by a river. The marks of a belt are worn into it at chest height.
+- A druid hires the party to find Dún Laoch, and asks them to sing the Song's last verse at its gate, if they find one.
+- A gnoll chieftain who claims descent from the hyena-headed king wants his ancestor's skull back from a Tuath barrow, and will pay in Tuath captives.
+</div>
+</div>
+
 ## The King Who Became a God
 
 <!-- opener: dm37_opener_plateau.jpg -->
@@ -616,74 +771,6 @@ Tavoruk is GAZ14's Atruaghin, and Itzaran stands in for Atziann, who became the 
 </div>
 </div>
 
-## The River Kings
-
-<!-- opener: dm39_opener_river.jpg -->
-<!-- where: 840,520 1000 BC -->
-<!-- spot: the-jackal-folk dm40_spot_cartouche.jpg -->
-<!-- spot: trolls-into-dogs dm42_spot_maldred.jpg -->
-<!-- plate: dm141_plate_map_nekhara.jpg -->
-
-<div class="epigraph" markdown="1">
-I am the river's son. My name is cut in stone, that it may live forever.
-
-A carved stone from the Qasirah desert, bought in 983 AC. The name itself has been cut out of the stone with a chisel. I paid by the pound.
-{: .attr }
-</div>
-
-There is a desert in Qasirah that is full of ruins: temple doors standing in the sand with no temple behind them, avenues of broken statues that lead nowhere, a pyramid so worn that the caravans use it as a landmark and call it the Old Woman. The people who live beside them, the **Sahruni**, are the builders' own descendants, and they cannot tell you who built them. Ask, and they will tell you it was giants, or djinn, or nobody. They are not lying. They do not know.
-
-An empire was here once, and its own grandchildren have forgotten its name. I learned it, as I learned most of what follows, from the one people who still remember: the scribes of Amaret, and one scribe above all. For once in this ledger I paid nothing for my history, and it is the best I have.
-
-The empire's name was **Nekhara**.
-
-### The river
-
-Where the desert is now, a river ran: wide, slow and brown, flooding every year and leaving black earth behind it, as Nekhara's own hymns describe it. Farmers settled its banks three thousand years ago. Within a few centuries they had kings, and the kings had become **pharaohs**: god-kings who built mountains of stone to be buried in, and who ruled a land so rich that its tombs were richer than most countries.
-
-Their gods were many, and old, and most of them wore the heads of animals: a falcon, an ibis, a cat, a jackal. The Nekharans kept every god's name written down, on temple walls and tomb walls and papyrus, so that no god would ever be forgotten. Khaemthot says that was their great pride. I will come to what it was worth.
-
-<div class="letter" markdown="1">
-Edrenne, Haymoon 983
-{: .dateline }
-
-My friend of the sea: the stone you sent me reads, "I am the river's son. My name is cut in stone, that it may live forever." The chisel-marks are deliberate, and old; whoever cut the name out knew how to read it. I have shown it to the novices, and told them to look at it every morning before they begin to copy. Thank you. It is the most instructive thing you have ever sent me, including the forgery.
-</div>
-
-### The jackal-folk
-
-Nekhara's gods were served by more than humans. In the mountains to the west lived the **Sabuti**: tall, jackal-headed, devout, and very old, who served the gods of Nekhara as priests and soldiers, though they were never Nekharans themselves. Where the empire wanted a subject people taught to worship, it sent the Sabuti; and so, some twenty-four centuries ago, the Sabuti came to the Tuath of what is now Valdren, made them their subjects, and built them temples to Nekhara's gods. How the Sabuti abandoned them, and what answered instead, is told in *The Song of the Hound*. The Sabuti themselves still keep a hidden valley; I tell that in *The Sealed Glen*.
-
-### The empire at its height
-
-Two thousand years ago Nekhara was at its height: its fleets held the southern islands, its armies held the north, and the Northmen's ancestors, who had been the Pale Lords' cattle once, became Nekhara's slaves. I have never told a Northman that. I think he would rather not know he was a slave twice.
-
-And it sent colonists across the sea. Some eleven hundred years before Aurelion's first crown, a Nekharan prophet named **Maldred** led a company of settlers to a volcanic isle in what are now my own islands, and founded a town there. I was raised on his story: how he brought our ancestors over the water, and taught them, and one day climbed the mountain of the isle and did not come down, promising to return. My mother told it to me every winter.
-
-<div class="voice" markdown="1">
-He crossed the water with us, and he climbed the mountain without us, and he will come down again when we have learned what he came to teach. Now go to sleep.
-
-My mother, on a winter night on our island, about 952 AC. Free, every winter, and I never once thanked her for it.
-{: .attr }
-</div>
-
-I said in my preface that I would speak of my own faith only once, and I will keep to that. But I will say that I never knew, until Khaemthot told me, that Maldred was a Nekharan.
-
-### Trolls into dogs
-
-Every empire keeps a room it does not show visitors. Nekhara's was in its temples, where its sorcerer-priests, some two thousand years ago, took a horde of captured trolls and remade them. What came out walked on two legs, with the heads of hyenas, and bred true. They were the first **gnolls**, and they rebelled almost at once, escaped, and became the terror of half the continent.
-
-<div class="letter" markdown="1">
-Edrenne, Embermoon 984
-{: .dateline }
-
-My friend of the sea: yes, it is true. We have the priests' own records, and I have read them; I wish I had not. You ask why Amaret keeps such things. Because a people that remembers only its glories is not remembering. It is advertising. If we keep the names of our gods, we must keep the names of what was done in their temples, too. That is the price of memory, and we pay it.
-</div>
-
-<div class="curtain" markdown="1">
-Nekhara is TSR's Nithia, with Egyptian gods from *Deities & Demigods*; the Sabuti are the Hutaakans of GAZ1, and the gnolls' making follows GAZ10.
-</div>
-
 ## The Forgetting
 
 <!-- opener: dm03_opener_nekhara.jpg -->
@@ -759,93 +846,6 @@ The Forgetting replaces Nithia's erasure by the Immortals. Nyarlathotep's pharao
 - A Sahruni guide offers the party a statue with no face, buried to the shoulders. He wants it gone from his land, and will pay them to take it.
 - A stonecutter's chisel from the edict, its handle carved with a god's name the cutter could not bring himself to forget, comes up for sale in Qasirah. Amaret's scribes and someone else both bid.
 - A Maldredist cleric of the poorer islands begins to dream of a river.
-</div>
-</div>
-
-## The Song of the Hound
-
-<!-- opener: dm43_opener_ford.jpg -->
-<!-- where: 540,560 1000 BC -->
-<!-- spot: the-masters-who-left dm44_spot_hearth.jpg -->
-
-<div class="epigraph" markdown="1">
-He bound himself to the stone with his own belt, that he might die standing; and the raven came down.
-
-*The Song of the Hound*, as it is sung by the hearths of the Tuath. I have heard it nine times, and paid for it once.
-{: .attr }
-</div>
-
-Valdren is an Aurelian province now, with an Aurelian duke, Aurelian roads and Aurelian taxes, and its port is the best place on the south coast to sell Saltmere salt fish. But go a day inland, into the hills, and you are among the **Tuath**, the people who were there first; and if you are lucky, and patient, and stay the night, you will hear *The Song of the Hound*.
-
-I heard it first in 983 AC, by a hearth in a hill village, from an old druid who wanted nothing from me and got it. It took the whole night. Every child in the house knew it by heart, and every one of them stayed awake to the end, which is more than I can say for any sermon I have sat through.
-
-### The masters who left
-
-The Song begins with a betrayal. For four hundred years, it says, the Tuath had been ruled by the jackal-headed Sabuti, who taught them to bow to Nekhara's gods in Nekhara's temples; I told how that came about in *The River Kings*. Then the gnolls came down out of the north, a horde of them, and the Sabuti looked at the horde, and went home. They withdrew into their own hidden valley, shut the way behind them, and left the Tuath to it.
-
-The gnolls, if you remember, were Nekhara's own making. I did not point that out to the druid. I think he knew.
-
-<div class="voice" markdown="1">
-They taught us to kneel to their gods, and their gods did not come. They taught us to trust them, and they did not stay. That is the first verse, and the Song makes us sing it every time, so that we do not forget it.
-
-The druid, by his hearth in the hills of Valdren, 983 AC. He wanted nothing; I left a ham.
-{: .attr }
-</div>
-
-### The gods of the hills
-
-Then, the Song says, the Tuath turned to the gods of their own forests and hills: the father-god with his cauldron and his club, the god of every skill, the smith, the war-goddess who goes as a raven. And the gods answered.
-
-I wrote in my notes that night, being younger and pleased with myself, that the Tuath had changed suppliers when the old one failed to deliver. In the morning I made the mistake of reading it to the druid.
-
-<div class="voice" markdown="1">
-We did not find new gods. We came home. The groves were here the whole time, in the hills where the jackals never climbed. Somebody kept them. Somebody always does.
-
-The druid, in the morning, 983 AC. He did not ask me to stay another night.
-{: .attr }
-</div>
-
-<div class="truth" markdown="1">
-**The Celtic gods were the Tuath's own all along,** born in the War of the Gods. Under the Sabuti most Tuath knelt to Nekhara's gods, but the hill clans and their druids kept the groves, so the old gods grew thin and never died. When the Tuath turned back, they answered.
-</div>
-
-### The ford
-
-The heart of the Song is a single fight. The gnolls drove the Tuath back until there was nowhere left to go but across a river, at a place called **the Ford of the Bolga**, and three people held it while the rest crossed: the warrior-queen **Scáthach**, a huntsman whom the Song does not name, and the champion **Cú Chulainn** of Dún Laoch, called the Hound. The god of every skill had taught him war, the Song says, and the smith-god had forged his arms.
-
-They held for days. At the end the Hound met the gnolls' king, a hyena-headed giant, alone in the ford, and killed him, and took his own death-wound doing it. He would not fall. He tied himself to a standing stone at the water's edge with his own belt, so that he would die on his feet, facing them, and the horde, seeing him there, dared not cross. Not until a raven came down out of the sky and settled on his shoulder did they know that he was dead; and by then they had spent themselves on the ford, and they turned back.
-
-Only one Tuath in five lived through that war. The Song calls what they lost the Golden Age, and Dún Laoch, the Hound's city, has never been found.
-
-### Two Songs
-
-I have since bought a written copy, made by Aurelian clerics some four hundred years after the Crowning: the first time anyone wrote the Song down. It is a handsome book, and I paid a handsome price for it. It is also not quite the Song I heard.
-
-In the Aurelian copy the Sabuti are "the Tuath's allies", who are "forced to withdraw". The gods of the hills are given Aurelian titles. And the raven is a figure of speech. I have read the two side by side, the way I would compare two copies of a contract, and I know which one I believe: the one sung by people whose grandmothers' grandmothers crossed that ford. A copy made by the winners always tidies up the losers' gods.
-
-The rest of the Hound's story, after the raven, is told in *Raised by Prayer*; what answers in his name today, in *When a Prayer Reaches the Wrong Ear*.
-
-<div class="curtain" markdown="1">
-*The Song of the Hound* replaces GAZ1's *Song of King Halav*: Cú Chulainn, Scáthach and the Master of the Hunt stand where Halav, Petra and Zirchev stood, and Cú Chulainn's death bound to a standing stone, with the Morrigan as a raven on his shoulder, comes from the Ulster Cycle.
-</div>
-
-<div class="ledger" markdown="1">
-<div class="lcol" markdown="1">
-**Who knows.** Every Tuath knows the Song. The druids know their gods never left; the Aurelian clergy prefer their own copy.
-
-**Who would kill to keep it.** No one. The Cult of the Hound would rather the Song were read their way.
-
-**Echoes.** Valdren (the Song, the druids, the Cult of the Hound); the Sabuti's valley (*The Sealed Glen*); Callowmere (whose humans fled north before the gnolls).
-
-**Elsewhere in this age.** The same wave of beastmen sends orcs and goblins against the dwarves, and orcs of the Shattered Reach take the land that will be the Five Hollows. See Appendix A.
-
-</div>
-<div class="lcol" markdown="1">
-**Seeds.**
-
-- Quarrymen in the hills are cutting up a standing stone by a river. The marks of a belt are worn into it at chest height.
-- A druid hires the party to find Dún Laoch, and asks them to sing the Song's last verse at its gate, if they find one.
-- A gnoll chieftain who claims descent from the hyena-headed king wants his ancestor's skull back from a Tuath barrow, and will pay in Tuath captives.
 </div>
 </div>
 
