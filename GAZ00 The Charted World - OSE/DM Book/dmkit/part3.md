@@ -1,6 +1,7 @@
 ## The Charted World at a Glance
 
 <!-- wide -->
+<!-- map-spread -->
 
 The nations of the Charted World in 1000 AC, for quick reference. The spreads that follow give each of them half a page in Hesper's hand; the regional books give each a book of its own. The full map faces the title page of this Part: see [the map](#part-iii).
 

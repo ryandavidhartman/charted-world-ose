@@ -75,6 +75,29 @@ def tab(html, key):
 MAP = ('<section class="mappage divider-map" id="part-{num}"><figure><img src="img/map_framed.jpg">'
        '<figcaption>The Charted World, 1000 AC.</figcaption></figure></section>')
 
+# The map spread (16.9): make_map_spread.py draws the two pages; the finder sits on the right
+NATIONS = [  # region, then (sigil, name, the h3 id of its entry in Part III)
+    ('The Southern Coast', [('valdren', 'The March of Valdren', 'the-march-of-valdren'), ('hollows', 'The Five Hollows', 'the-five-hollows'),
+                            ('corallis', 'Kingdom of Corallis', 'corallis'), ('saltmere', 'Saltmere Compact', 'saltmere')]),
+    ('The Heartlands', [('callowmere', 'Republic of Callowmere', 'callowmere'), ('sylvaine', 'Elves of Sylvaine', 'sylvaine'),
+                        ('tavoruk', 'The Clans of Tavoruk', 'the-clans-of-tavoruk'), ('qasirah', 'Emirates of Qasirah', 'qasirah')]),
+    ('The Broken Middle', [('reach', 'The Shattered Reach', 'the-shattered-reach'), ('umbreth', 'The Shadow Elves', 'the-shadow-elves'),
+                           ('veyrecourt', 'Principalities of Veyrecourt', 'veyrecourt'), ('torghul', 'Torghul Khanate', 'the-torghul-khanate')]),
+    ('The North', [('deepcairn', 'Dwarves of Deepcairn', 'deepcairn'), ('fjordlands', 'The Fjordlands', 'the-fjordlands'),
+                   ('skaldmark', 'The Skaldmark Freeholds', 'the-skaldmark-freeholds')]),
+    ('The Empires of the East', [('aurelion', 'Empire of Aurelion', 'aurelion'), ('caelanthe', 'Empire of Caelanthe', 'caelanthe'),
+                                 ('amaret', 'Amaret', 'amaret')]),
+    ("Beyond the Map's Edge", [('kesaria', 'Kesaria', 'kesaria'), ('kharesh', 'Kharesh', 'kharesh'), ('mistveil', 'The Mistveil Isles', 'the-mistveil-isles')]),
+]
+def _sigil(key):
+    import glob
+    return os.path.basename(glob.glob(f'img/dm1[0-9][0-9]_sigil_{key}.png')[0])
+MAPSPREAD = ('<section class="mapspread msleft"></section><section class="mapspread msright"><div class="finder">'
+             '<div class="fd-title">The Nations</div><div class="fd-sub">The Charted World, 1000 AC</div>'
+             + ''.join(f'<div class="fd-region">{region}</div>' + ''.join(
+                 f'<a class="fd" href="#{sid}"><img src="img/{_sigil(k)}">{name}</a>' for k, name, sid in rows)
+                 for region, rows in NATIONS) + '</div></section>')
+
 def slug(value, separator='-'):
     v = re.sub(r'[^\w\s-]', '', value.lower()).strip()
     return re.sub(r'\s+', separator, v)
@@ -153,12 +176,16 @@ def spread(h2, rest, facing=True, timeline=False):
     blank = '<!-- blank-page -->' in rest
     plates = re.findall(r'<!-- plate: (\S+) -->', rest)
     rest = re.sub(r'<!-- plate: \S+ -->', '', rest)
+    mapspread = '<!-- map-spread -->' in rest
+    rest = rest.replace('<!-- map-spread -->', '')
     rest = rest.replace('<!-- wide -->', '').replace('<!-- blank-page -->', '')
     inner = rest if wide else f'<div class="cols">{rest}</div>'
     out = f'<section class="chapter newpage spread{" facing" if facing else ""}">{h2}{opener}{inner}{strip}</section>'
     for plate in plates:  # each a page of its own, in the order given
         if os.path.exists(f'img/{plate}'):
             out += f'<section class="plate"><img src="img/{plate}"></section>'
+    if mapspread:  # the map across two pages, the nations' sigils beside it
+        out += MAPSPREAD
     if blank:  # a right-hand page, like the last leaf of a book
         out += '<section class="blankleaf"><div class="ruled"></div></section>'
     return out
@@ -358,3 +385,14 @@ html = document(index_html(found, spans))
 open('dm.html', 'w', encoding='utf-8').write(html)
 HTML(string=html, base_url='.').write_pdf('The_Charted_World_DMs_Book.pdf')
 print('ok The_Charted_World_DMs_Book.pdf')
+
+# The inside cover (2026-12-13): Chrome's two-page view puts odd pages on the left, so it
+# split the book's spreads. One plain paper page after the cover lines them up; the
+# printed page numbers are unchanged, so the viewer's page box reads one more than the page.
+import io
+from pypdf import PdfReader, PdfWriter
+leaf = HTML(string='<style>@page { size: letter; margin: 0; background: #fbf6ea }</style><p></p>').write_pdf()
+w = PdfWriter(clone_from='The_Charted_World_DMs_Book.pdf')
+w.insert_page(PdfReader(io.BytesIO(leaf)).pages[0], 1)
+w.write('The_Charted_World_DMs_Book.pdf')
+print('ok inside cover added')

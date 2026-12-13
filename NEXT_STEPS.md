@@ -2037,6 +2037,11 @@ are. Done one item at a time, in this order.
   (`dmkit/make_map_frame.py`).
 - [ ] 9. **Add a few spreads that break the template.** A map spread, an
   art spread with captions, a letter page.
+  Map spread done 2026-12-13: after *The Charted World at a Glance*, the
+  hex map's lands across two full-bleed pages in the house frame
+  (`dmkit/make_map_spread.py`), with *The Nations* on the right page: each
+  nation's sigil, name and page, by region (`<!-- map-spread -->`,
+  `NATIONS` in `build.py`). The book grew 2 pages (166 to 168).
 - [ ] 10. **Make the long tables easier to scan.** Sigils and era shading in
   the d100 rumors and Appendix B; a visual timeline before Appendix B.
 - [ ] 11. **Add a question-led finder page at the front.** "A player asks

@@ -234,3 +234,16 @@ ul.toc li.toc-part > a::before, ul.toc li.toc-part > span::before { content: "";
 /* Hesper's margin notes (item 16.2): a later hand, in brown ink, set at the column's edge */
 .hand { margin: 2pt 0 8pt 32%; padding: 2pt 0 2pt 7pt; border-left: 0.8pt solid #9a6a3c; color: #6b3f1d; font-style: italic; font-size: 9.6pt; line-height: 1.22; text-align: left; transform: rotate(-1.2deg); break-inside: avoid; }
 .hand p { margin: 0; }
+
+/* The map spread (16.9): the map across two pages, full bleed; the nations' finder on the right */
+@page mapspread { margin: 0; @top-left { content: none } @top-right { content: none } @bottom-left { content: none } @bottom-center { content: none } }
+section.mapspread { page: mapspread; break-before: page; width: 8.5in; height: 11in; position: relative; background-size: 8.5in 11in; background-repeat: no-repeat; }
+section.msleft { break-before: left; background-image: url(img/mapspread_left.jpg); }
+section.msright { background-image: url(img/mapspread_right.jpg); }
+.finder { position: absolute; left: 2.95in; top: 1.1in; width: 4.85in; }
+.finder .fd-title { font-family: "Uncial", "EBG"; color: var(--red); font-size: 20pt; text-align: center; }
+.finder .fd-sub { font-style: italic; font-size: 9.5pt; text-align: center; padding-bottom: 5pt; border-bottom: 1pt solid var(--red); margin-bottom: 4pt; }
+.finder .fd-region { font-family: "Uncial", "EBG"; color: var(--red); font-size: 10pt; margin: 6pt 0 1pt; }
+.finder a.fd { display: block; color: var(--ink); text-decoration: none; font-size: 10.5pt; line-height: 0.3in; height: 0.3in; }
+.finder a.fd img { width: 0.26in; height: 0.26in; vertical-align: middle; margin: 0 6pt 0 2pt; }
+.finder a.fd::after { content: leader(". ") target-counter(attr(href), page); }

@@ -47,6 +47,10 @@ house style and conventions; this file covers what's specific to this book.
 - `make_map_frame.py`: crops the old TSR-style border off `img/map.jpg`
   and sets the map in the house frame (red double rule, corner lozenges)
   as `img/map_framed.jpg`, used on Part III's divider page.
+- `make_map_spread.py`: draws the map spread (16.9), `img/mapspread_left.jpg`
+  and `_right.jpg`: the hex map's lands across two pages in the house
+  frame. `<!-- map-spread -->` in a spread puts it after that spread;
+  build.py sets the nations' sigils and pages (`NATIONS`) on the right.
 - `make_locators.py`: draws the small maps in the "where and when"
   cartouches over the openers (`<!-- where: x,y date -->` markers).
 - `cover.jpg`, `img/`, `fonts/`: the cover, the map and the prepared art;
@@ -64,6 +68,9 @@ python3 build_prototype.py part3.md   # one Part, to part3.pdf
 
 After a successful build, copy `The_Charted_World_DMs_Book.pdf` up to
 `DM Book/The_Charted_World_DMs_Book.pdf`; that copy is the shipped one.
+The build adds a plain page after the cover (an inside cover), so Chrome's
+two-page view, which puts odd pages on the left, shows the spreads paired.
+Chrome's page box then reads one more than the printed page number.
 
 How the build works (the docstring at the top of `build.py` has the markers):
 - Each `##` heading is a **spread** and starts a new page. Art goes in
