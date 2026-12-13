@@ -2003,7 +2003,7 @@ are. Done one item at a time, in this order.
   Ashmaw (its north coast the Southern Wilds), Pyrrhenna in its west, the
   elves' first homeland under the polar ice; west of the map Kesaria, a
   desert, Kharesh beyond it, and the Eldwood far to the north-west. The
-  north, south and west layouts should go into `planning/setting-decisions.md`.
+  north, south and west layouts are recorded in `planning/setting-decisions.md` (*Beyond the map*).
 - [x] 5. **Add a "where and when" strip under each spread title.** (Done 2026-12-12.)
   Became a cartouche over each opener's lower corner (no page moved): a
   small copy of the hex map with a red dot, or an arrow at its edge for

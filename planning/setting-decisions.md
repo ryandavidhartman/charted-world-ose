@@ -105,7 +105,7 @@ Not yet decided. These are ideas to weigh at the pantheon stage, once the timeli
 
 ## Ys-Morath and the Ysari
 
-Ys-Morath replaces Blackmoor. Its people are the **Ysari**, an inhuman elder race distantly related to the elves. The tone is Melniboné-like: ancient, beautiful, cruel and decadent.
+Ys-Morath replaces Blackmoor. Its people are the **Ysari**, an inhuman elder race distantly related to the elves. *(Superseded 2026-12-12: the Ysari were elves who remade themselves by sorcery; see `cosmology-decisions.md`.)* The tone is Melniboné-like: ancient, beautiful, cruel and decadent.
 
 - **Rule:** the Ysari ruled humans as a lesser people. Their power came from pacts with demons and from bound dragons.
 - **The beastmen:** Ysari slaves or failed experiments, which makes the origin of orcs, goblins and other humanoids one of the empire's crimes.
@@ -139,6 +139,15 @@ The ritual that caused the Great Rain of Fire in 3000 BC.
 - **The Unending Crown** still rests on Aelrhyn's head, where he sits enthroned in frozen Ys: the setting's ultimate artifact.
 - **Aelrhyn's blade.** His sword holds a bound demon like the empire's other relics. It was flung across the world when the working broke and is still hungry. Not a copy of Stormbringer: a cursed blade players might one day find.
 - **The first vampires.** Earlier trial workings, tested on slaves, produced souls that refused death.
+
+## Beyond the map (decided 2026-12-12)
+
+The lands off the edges of the book's hex map, as the DM's Book's Part II maps draw them (`GAZ00 …/DM Book/dmkit/make_history_maps.py`, plates dm140 and dm142). Both maps share one geography; check any new map against them.
+
+- **North.** Ys-Morath lay due north of the map. Ys, its capital, stood on a headland of the Northern Sea. Today's ice covers the empire's northern half. Frostholm lies across the Great Bay; the Rimewastes are far to the north-east. Grakmur and the Cradle lay on the empire's southern fringe, just north of the map's top edge.
+- **South.** Across the Sea of Ashmaw lies the southern continent; its north coast is the Southern Wilds. Pyrrhenna stands in its west. The elves' first homeland lies under the polar ice at its far south.
+- **West.** West of the map lie Kesaria, then a desert, and Kharesh beyond it. The Eldwood is far to the north-west.
+- **The Long Walk** (Thalorien's Homeward) ran from Pyrrhenna north and west through these lands to the Eldwood and Veyrecourt.
 
 ## Knock-on changes
 
@@ -249,3 +258,4 @@ Dated entries for every decision from 2026-10-10 on. Earlier decisions are recor
 | 2026-12-10 | **Decided: the referee's map and the March's dates (GAZ01 DM's Book ch. 14).** Ravenstone, Cloghane and Áthboy stand on the river below Kestrel (hexes 2415, 2217, 2218); the Sealed Glen is reached up the north path from the Corrachs at 1707; Lough Aisling is at 3315, where the Gloamwood meets the hills; Ghazrak's forge is in an old quarry at 3018; the Ash Hollow is at 0813; the Alderwash mill-ford at 0613; Dún Scáith's shore-fort at 2223; Gannet Head at 2526; the Mara Oak's glade at 1719. Ciarán has ruled Dubhros since about 700 AC; Varkoszy Keep fell about 800 AC. | GAZ01 DM's Book |
 | 2026-12-10 | **Decided: GAZ01 DM's Book review round 1.** The *Fair Livia*: a Ruairc clerk sold her course to pirates, who sold the ship to the Gilded Chain through a ship-broker on Glasshaven's Long Quay; Ruairc is guilty of the piracy, not the slaving. Lord Ciarán spends the dark of each moon (three nights) at Gallowkeep and keeps a fourth coffin, of Dubhros earth, in the windowless room there; ending him takes all four. The Iron Crow is backed by a party in the Senate; the Emperor tolerates it. Dún Laoch's lowest hall is a plain watch-place (a black pool and a stone bench), with no well and no rule binding its watchers. The charcoal burners were taken a fortnight before the New Year. The March's coins in both books: the gold hound, silver tower, copper cub. | GAZ01 DM's Book |
 | 2026-12-10 | **Decided: the Duke's crown, Varkoszy, GAZ00 sync.** Duke Aurek and Duchess Theodora want, one day, a crown of their own (GAZ00's line kept; now in the GAZ01 Duke's Court sheet). Varkoszy keeps its name. GAZ00 DM's Book updated to match GAZ01: rumor 6 (Ciarán at the Iron Crow's table) is True; Dún Laoch is known to Gormlaith, suspected by the eldest druids, and found by Rowan Kestrel's diggers in Brightmoon 1000. | GAZ00 + GAZ01 DM's Books |
+| 2026-12-12 | **Decided: the lands beyond the map, and the Ysari's origin.** North, south and west layouts as drawn on the Part II maps (section *Beyond the map*). The Ysari were elves who remade themselves by sorcery (`cosmology-decisions.md`). |
