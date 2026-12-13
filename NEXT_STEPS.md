@@ -2042,6 +2042,13 @@ are. Done one item at a time, in this order.
   (`dmkit/make_map_spread.py`), with *The Nations* on the right page: each
   nation's sigil, name and page, by region (`<!-- map-spread -->`,
   `NATIONS` in `build.py`). The book grew 2 pages (166 to 168).
+  An inside cover (a plain page after the cover) was added the same day,
+  so Chrome's two-page view pairs the spreads. Art spread done 2026-12-13:
+  *Pictures I Paid For* closes Part III, the six spare ink spots (dm16,
+  58, 60, 62, 64, 66) with captions in Hesper's voice (approved; new: the
+  ship's boy of the *Kittiwake*, who drew them for a copper each), each
+  pointing to its spread. The book grew 2 pages (169 to 171, counting the
+  inside cover). Still to do: the letter page.
 - [ ] 10. **Make the long tables easier to scan.** Sigils and era shading in
   the d100 rumors and Appendix B; a visual timeline before Appendix B.
 - [ ] 11. **Add a question-led finder page at the front.** "A player asks

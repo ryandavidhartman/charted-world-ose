@@ -247,3 +247,17 @@ section.msright { background-image: url(img/mapspread_right.jpg); }
 .finder a.fd { display: block; color: var(--ink); text-decoration: none; font-size: 10.5pt; line-height: 0.3in; height: 0.3in; }
 .finder a.fd img { width: 0.26in; height: 0.26in; vertical-align: middle; margin: 0 6pt 0 2pt; }
 .finder a.fd::after { content: leader(". ") target-counter(attr(href), page); }
+/* The art spread (16.9): six ink pictures, two on the left page, four on the right */
+.gallery .g-intro p { font-style: italic; font-size: 10.5pt; text-align: center; margin: 0 0.5in 10pt; }
+.gallery .g-row { overflow: hidden; margin: 0 0 10pt; break-inside: avoid; }
+.gallery .g-row img { float: left; width: 3.3in; margin-right: 0.3in; }
+.gallery .g-row.flip img { float: right; margin: 0 0 0 0.3in; }
+.gallery .g-row:first-of-type img { width: 2.9in; }
+.gallery .g-row .g-cap { padding-top: 1.2in; }
+.gallery .g-row.flip .g-cap { text-align: right; }
+.gallery .g-cap p { font-size: 9.6pt; line-height: 1.3; margin: 0; text-align: left; hyphens: manual; }
+.gallery .g-row.flip .g-cap p { text-align: right; }
+.gallery .g-cap p.g-title { color: var(--red); font-family: "Uncial", "EBG"; font-size: 10pt; margin-bottom: 2pt; }
+.gallery .g-page { break-before: page; padding-top: 0.15in; display: grid; grid-template-columns: 3.35in 3.35in; column-gap: 0.3in; row-gap: 14pt; }
+.gallery .g-cell img { width: 3.35in; display: block; margin-bottom: 5pt; }
+.gallery .g-cap p.g-see { font-size: 8.8pt; margin-top: 2pt; color: #5b4c3c; }

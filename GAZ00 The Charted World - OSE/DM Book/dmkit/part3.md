@@ -437,3 +437,84 @@ That is the edge of my map, and the edge of the lands I can vouch for. What lies
 - **The Mistveil Isles.** A Corallis privateer has come back from the isles with a hold of gold and no crew but himself. He wants to go back, and he is hiring.
 </div>
 </div>
+
+## Pictures I Paid For
+
+<!-- wide -->
+
+<div class="gallery" markdown="1">
+
+<div class="g-intro" markdown="1">
+A ship's boy on the *Kittiwake* could draw anything he had seen once, and some things he had only heard about. I paid him a copper a picture. These are the six I kept.
+</div>
+
+<div class="g-row" markdown="1">
+<img src="img/dm16_spot_ship_shrine.jpg">
+<div class="g-cap" markdown="1">
+<p class="g-title">Below decks, on a Saltmere ship.</p>
+
+Every ship I sailed in had a shrine like this one. I used to think it was for luck.
+
+<p class="g-see" markdown="1">*How a God Is Made, and How One Dies*</p>
+</div>
+</div>
+
+<div class="g-row flip" markdown="1">
+<img src="img/dm58_spot_headland_fire.jpg">
+<div class="g-cap" markdown="1">
+<p class="g-title">A kahuna's fire, Corallis.</p>
+
+She watched the sea all night and would not tell me what for. The boy drew the sea flat and black, because she told him to.
+
+<p class="g-see" markdown="1">*The Southern Coast*</p>
+</div>
+</div>
+
+<div class="g-page" markdown="1">
+
+<div class="g-cell" markdown="1">
+<img src="img/dm60_spot_winter_count.jpg">
+<div class="g-cap" markdown="1">
+<p class="g-title">My winter-count, from the Tavoruk clans.</p>
+
+A year on every picture, read from the middle outward. The best history I own.
+
+<p class="g-see" markdown="1">*The Heartlands*</p>
+</div>
+</div>
+
+<div class="g-cell" markdown="1">
+<img src="img/dm62_spot_smuggled_cleric.jpg">
+<div class="g-cap" markdown="1">
+<p class="g-title">A passenger of the Hidden Hand, crossing into Veyrecourt.</p>
+
+I asked him no questions. He asked me for water.
+
+<p class="g-see" markdown="1">*The Broken Middle*</p>
+</div>
+</div>
+
+<div class="g-cell" markdown="1">
+<img src="img/dm64_spot_hjalvik.jpg">
+<div class="g-cap" markdown="1">
+<p class="g-title">The khan's helmet, in the Skaldmark council hall.</p>
+
+One axe did that. They hang it where every envoy has to walk past it.
+
+<p class="g-see" markdown="1">*The North*</p>
+</div>
+</div>
+
+<div class="g-cell" markdown="1">
+<img src="img/dm66_spot_ibis_letter.jpg">
+<div class="g-cap" markdown="1">
+<p class="g-title">Khaemthot's desk in Edrenne, as he describes it.</p>
+
+Thirty years of letters, and I have never seen it. I mean to, this year.
+
+<p class="g-see" markdown="1">*The Empires of the East*</p>
+</div>
+</div>
+
+</div>
+</div>
