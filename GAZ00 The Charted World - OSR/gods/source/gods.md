@@ -1685,7 +1685,7 @@ AC −3 \[22\], HD 24 (300 hp), Att 1 × weapon (3d10; double damage under water
 
 **Casts as:** cleric 19, magic-user 12, illusionist 12; fights as fighter 15; bard 10. **Spheres:** the sea elves, dolphins, the knowledge of the sea. **Symbol:** a dolphin. **Worshippers:** aquatic elves and human sailors. **Spell immunity:** 90% under water; none out of water.
 
-Nerisael always knows where food or enemies can be found beneath the waves. Twenty great dolphins follow him everywhere. Mortal sailors on any of the Charted World's coasts make offerings to him for safe passage, and his sea-elf clerics trade with them for the good of their people. His followers hunt sharks, and so they are the bitter enemies of Kharvex's sahuagin.
+Nerisael always knows where food or enemies can be found beneath the waves. Twenty great dolphins follow him everywhere. Mortal sailors on any of the Charted World's coasts make offerings to him for safe passage, and his sea-elf clerics trade with them for the good of their people. His followers hunt sharks, and so they are the bitter enemies of Kharvex's Bloodfin.
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: trident. Clerics of Nerisael rise no higher than 7th level. They time their ceremonies to the highest and lowest tides.
 
@@ -2053,15 +2053,15 @@ AC 0 \[19\], or −6 \[25\] in amorphous form, HD 24 (227 hp), Att 1 × weapon, 
 
 **S** 21 **I** 22 **W** 18 **D** 22 **C** 21 **Ch** 19
 
-**Casts as:** cleric 20; fights as fighter 15. **Spheres:** locathah, mermen, the sea's life. **Symbol:** a cresting wave. **Worshippers:** locathah and mermen. **Spell immunity:** 72%.
+**Casts as:** cleric 20; fights as fighter 15. **Spheres:** Reefkin, mermen, the sea's life. **Symbol:** a cresting wave. **Worshippers:** Reefkin and mermen. **Spell immunity:** 72%.
 
-Ulmaran is a being of living water who can take any shape, but usually appears as a locathah or a merman. In battle his body rises out of the sea and lashes out with long whips of water. His worshippers believe he bathes their gills in the Water of Life before they are born, and watches over their spirits after death.
+Ulmaran is a being of living water who can take any shape, but usually appears as one of the Reefkin or as a merman. In battle his body rises out of the sea and lashes out with long whips of water. His worshippers believe he bathes their gills in the Water of Life before they are born, and watches over their spirits after death.
 
 **Powers.** Ulmaran can summon 2d4 water elementals of 16 HD at will.
 
-**Clerics.** Must be Neutral. Favored weapon: spear (a trident). Locathah shamans rise no higher than 3rd level; merman clerics, no higher than 5th. The two peoples share a god but often compete for the same waters.
+**Clerics.** Must be Neutral. Favored weapon: spear (a trident). Reefkin shamans rise no higher than 3rd level; merman clerics, no higher than 5th. The two peoples share a god but often compete for the same waters.
 
-**In the Charted World.** The mermen and locathah of the Sea of Ashmaw honor him, and they have kept watch over the sunken city beneath it since before anyone remembers. They have begun to leave the waters near the Isle of Ashmaw, and they will not say why.
+**In the Charted World.** The mermen and Reefkin of the Sea of Ashmaw honor him, and they have kept watch over the sunken city beneath it since before anyone remembers. They have begun to leave the waters near the Isle of Ashmaw, and they will not say why.
 
 **Hooks.** A merman comes up beside a Saltmere ship with a warning in a language only the ship's oldest sailor speaks, and the sailor will not translate it.
 
@@ -2073,15 +2073,15 @@ AC −1 \[20\], HD 24 (310 hp), Att 2 × claw (4d6/4d6), THAC0 4 \[+15\], MV 120
 
 **S** 21 **I** 20 **W** 10 **D** 21 **C** 23 **Ch** 11
 
-**Casts as:** cleric 15, magic-user 20; fights as fighter 15; assassin 15. **Spheres:** the kuo-toa, the deep sea, madness. **Symbol:** a black pearl. **Worshippers:** kuo-toa. **Spell immunity:** 55%.
+**Casts as:** cleric 15, magic-user 20; fights as fighter 15; assassin 15. **Spheres:** the Deepborn, the deep sea, madness. **Symbol:** a black pearl. **Worshippers:** Deepborn. **Spell immunity:** 55%.
 
-Graamuul appears as a vast, pallid woman with a fish's gaping mouth, drowned white eyes, webbed and clawed hands, and hair of trailing weed. She hates humans, demihumans, and humanoids for driving the kuo-toa into the underworld. She demands sacrifices of gems and above all pearls, and on the greatest occasions her clerics drown captured humans in her honor.
+Graamuul appears as a vast, pallid woman with a fish's gaping mouth, drowned white eyes, webbed and clawed hands, and hair of trailing weed. She hates humans, demihumans, and humanoids for driving the Deepborn into the underworld. She demands sacrifices of gems and above all pearls, and on the greatest occasions her clerics drown captured humans in her honor.
 
 **Powers.** A creature hit by both of her claws in one round is drawn to her face and must meet her gaze: save vs. spells at −4 or go insane. Once per day she can summon 3d10 giant crabs and 1d10 water elementals of 16 HD.
 
-**Clerics.** Must be Chaotic. Favored weapon: spear. For every 1,000 gp of gems sacrificed, there is a 1% chance she grants a worshipper's request; pearls count double. Kuo-toa clerics rise no higher than 12th level.
+**Clerics.** Must be Chaotic. Favored weapon: spear. For every 1,000 gp of gems sacrificed, there is a 1% chance she grants a worshipper's request; pearls count double. Deepborn clerics rise no higher than 12th level.
 
-**In the Charted World.** The kuo-toa of the coastal caves of the Sea of Ashmaw pray to her. They have begun to trade pearls with the drowned one's cult in exchange for human captives.
+**In the Charted World.** The Deepborn of the coastal caves of the Sea of Ashmaw pray to her. They have begun to trade pearls with the drowned one's cult in exchange for human captives.
 
 **Hooks.** A pearl-diver has vanished from a Saltmere village, and the shrine in the cave where she was last seen is new, and wet.
 
@@ -2093,17 +2093,17 @@ AC 0 \[19\], HD 24 (329 hp), Att 2 × bite (6d10), THAC0 4 \[+15\], MV swim 360'
 
 **S** 25 **I** 18 **W** 18 **D** 19 **C** 25 **Ch** 16
 
-**Casts as:** cleric 15. **Spheres:** sahuagin, the hunt, predators. **Symbol:** a shark. **Worshippers:** sahuagin. **Spell immunity:** 47%.
+**Casts as:** cleric 15. **Spheres:** Bloodfin, the hunt, predators. **Symbol:** a shark. **Worshippers:** Bloodfin. **Spell immunity:** 47%.
 
-Kharvex always appears as a giant white shark. Sahuagin say he swims in the deepest seas of the underworld, hunting only the largest and fiercest prey. When the tides are right, the sahuagin feed their weak, crippled, and old to the holy sharks that accompany their clerics.
+Kharvex always appears as a giant white shark. The Bloodfin say he swims in the deepest seas of the underworld, hunting only the largest and fiercest prey. When the tides are right, the Bloodfin feed their weak, crippled, and old to the holy sharks that accompany their clerics.
 
 **Powers.** On an unmodified attack roll of 16 or better, Kharvex swallows a man-sized or smaller creature whole.
 
-**Clerics.** Must be Chaotic. Favored weapon: spear (a trident). Sahuagin clerics rise no higher than 5th level.
+**Clerics.** Must be Chaotic. Favored weapon: spear (a trident). Bloodfin clerics rise no higher than 5th level.
 
-**In the Charted World.** The sahuagin of the outer reefs beyond Corallis serve him, and they test every new dragon ship of Starwatch Isle by attacking it. Kharvex respects only the largest and fiercest prey. Lately the dragon ships have been sinking sahuagin.
+**In the Charted World.** The Bloodfin of the outer reefs beyond Corallis serve him, and they test every new dragon ship of Starwatch Isle by attacking it. Kharvex respects only the largest and fiercest prey. Lately the dragon ships have been sinking Bloodfin raiders.
 
-**Hooks.** A Corallis fishing village wants the party to guard the reef during the sahuagin's holy tide, when the weak and old are fed to the sharks, and some of this year's weak are human captives.
+**Hooks.** A Corallis fishing village wants the party to guard the reef during the Bloodfin's holy tide, when the weak and old are fed to the sharks, and some of this year's weak are human captives.
 
 ### Ixmorra
 
@@ -6041,9 +6041,9 @@ Every god, demigod, and titan in this book, by region. Tiers are G (greater god)
 | Ardwen | L | Neutral | Nature's balance, forests, the hunt | Forests |
 | Korrastone | L | Neutral | Stone giants, living rock | Mountains |
 | Velkessa | L | Neutral | Lizard men, survival | Mirefen |
-| Ulmaran | L | Neutral | Locathah, mermen | Seas |
-| Graamuul | L | Chaotic | Kuo-toa, madness | Deep seas |
-| Kharvex | L | Chaotic | Sahuagin, predators | Seas |
+| Ulmaran | L | Neutral | Reefkin, mermen | Seas |
+| Graamuul | L | Chaotic | Deepborn, madness | Deep seas |
+| Kharvex | L | Chaotic | Bloodfin, predators | Seas |
 | Ixmorra | L | Chaotic | Shadow-elf outcasts, spiders | Underworld |
 | Aelvorn | L | Neutral | Shadow elves, hidden light, memory | Shadow elves' caverns |
 

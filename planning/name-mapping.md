@@ -822,3 +822,11 @@ name is original (no sound-alikes), and look, details and story are rewritten.
 | Eadro | Ulmaran |
 | Blibdoolpoolp | Graamuul, Mother of the Drowned Caves |
 | Sekolah | Kharvex, the Blood in the Water |
+
+### G3. D&D creature names (approved 2026-12-14)
+
+| Original | New |
+|---|---|
+| Kuo-toa | the Deepborn |
+| Locathah | the Reefkin |
+| Sahuagin | the Bloodfin |
