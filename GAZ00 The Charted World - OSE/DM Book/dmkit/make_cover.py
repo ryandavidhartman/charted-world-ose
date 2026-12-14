@@ -229,7 +229,22 @@ def main():
         img.paste(s, (int(x - SIG / 2), int(y - SIG / 2)), s)
     # lettering
     gilt_text(img, (W / 2, 380), 'The Charted World', font('UncialAntiqua-Regular.ttf', 205))
-    gilt_text(img, (W / 2, 560), 'Dungeon Master’s Book', font('UncialAntiqua-Regular.ttf', 92))
+    # the book's name on an oxblood label, gilt-ruled, so it reads at thumbnail size
+    lf = font('UncialAntiqua-Regular.ttf', 128)
+    tw = ImageDraw.Draw(img).textlength('Dungeon Master’s Book', font=lf)
+    lb = (round(W / 2 - tw / 2 - 90), 522, round(W / 2 + tw / 2 + 90), 707)
+    grain = img.crop(lb).convert('L').filter(ImageFilter.GaussianBlur(1))
+    g = np.asarray(grain, np.float32) / 255.0
+    g = 0.75 + 0.5 * (g - g.mean())                  # keep the leather's grain, in red
+    red = np.clip(np.array((112, 26, 22), np.float32) * g[..., None] * 1.0, 0, 255).astype(np.uint8)
+    sh = Image.new('L', img.size, 0)
+    ImageDraw.Draw(sh).rectangle((lb[0] + 6, lb[1] + 10, lb[2] + 12, lb[3] + 16), fill=190)
+    img.paste((14, 8, 6), (0, 0), sh.filter(ImageFilter.GaussianBlur(10)))
+    img.paste(Image.fromarray(red), lb[:2])
+    d = ImageDraw.Draw(img)
+    gilt_rect(d, lb, 5)
+    gilt_rect(d, (lb[0] + 16, lb[1] + 16, lb[2] - 16, lb[3] - 16), 2)
+    gilt_text(img, (W / 2, (lb[1] + lb[3]) / 2 + 4), 'Dungeon Master’s Book', lf)
     gilt_text(img, (W / 2, 2930), 'A Ledger of the Charted World', font('UncialAntiqua-Regular.ttf', 68))
     gilt_text(img, (W / 2, 3020), 'The world beyond the world, its ages, lands, relics, mysteries and secrets, in the year 1000 AC.',
               font('EBGaramond-Italic.ttf', 44))

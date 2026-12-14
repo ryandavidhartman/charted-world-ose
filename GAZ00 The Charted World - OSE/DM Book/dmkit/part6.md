@@ -3,7 +3,7 @@
 <!-- opener: dm94_opener_strongbox.jpg 25% -->
 <!-- spot: the-far-future dm95_spot_padlocked_ledger.jpg -->
 
-The world's hidden truths, for the referee, region by region in the order of *The Charted World at a Glance*. Each entry gives the secret, then **who knows** it, how it **might come out** in play, and where this book **tells** it. Where a secret has no spread of its own, its region's DM's Book tells it in full. The Skaldmark Freeholds, Kesaria and Kharesh have no world-level secrets yet.
+The world's hidden truths, for the referee, region by region in the order of *The Charted World at a Glance*. Each entry gives the secret, then **who knows** it, how it **might come out** in play, and where this book **tells** it. Where a secret has no spread of its own, its region's DM's Book tells it in full. The Skaldmark Freeholds, Kesaria and Kharesh have no world-level secrets; their regional books add their own.
 
 Nothing here is meant to come out all at once. A secret is worth most while the players are still guessing.
 

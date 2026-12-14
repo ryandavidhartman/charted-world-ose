@@ -3,6 +3,8 @@
 <!-- opener: dm84_opener_auction.jpg -->
 <!-- where: 307,291 1700 BC -->
 <!-- spot: the-light-in-the-tower dm85_spot_star_stone.jpg -->
+<!-- plate-before: dm160_plate_mysteries_web.png -->
+<!-- plate-before: dm161_plate_mysteries_choices.png -->
 
 <div class="epigraph" markdown="1">
 You do not own one of those. You keep it, until something comes for it.

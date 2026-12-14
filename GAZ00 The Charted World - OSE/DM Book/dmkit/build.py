@@ -13,6 +13,7 @@ blocks (md_in_html), attribution lines {: .attr }. Markers, right after a ##:
 <!-- letterpage --> ... <!-- /letterpage -->  a letter set on a page of its own after the spread
 <!-- plate: dm110_plate_x.jpg -->  anywhere in a spread: a full-page ink drawing on the page after (several: one page each, in order)
   it (fills the page a spread of odd length leaves; skipped until img/ has the file)
+<!-- plate-before: dm160_x.png -->  the same, on a page before the spread (two after a Part's title page lie facing)
 Facing pages: every spread but the first starts on a left-hand page, so it lies open
 across two; the build adds a plain page where a Part runs odd. Each Part opens with a
 two-page divider (PARTS below): its painting on the left (used if img/ has it), and a
@@ -184,11 +185,14 @@ def spread(h2, rest, facing=True, timeline=False):
     rest = re.sub(r'<!-- letterpage -->.*?<!-- /letterpage -->', '', rest, flags=re.S)
     plates = re.findall(r'<!-- plate: (\S+) -->', rest)
     rest = re.sub(r'<!-- plate: \S+ -->', '', rest)
+    before = re.findall(r'<!-- plate-before: (\S+) -->', rest)
+    rest = re.sub(r'<!-- plate-before: \S+ -->', '', rest)
     mapspread = '<!-- map-spread -->' in rest
     rest = rest.replace('<!-- map-spread -->', '')
     rest = rest.replace('<!-- wide -->', '').replace('<!-- blank-page -->', '')
     inner = rest if wide else f'<div class="cols">{rest}</div>'
-    out = f'<section class="chapter newpage spread{" facing" if facing else ""}">{h2}{opener}{inner}{strip}{foot}</section>'
+    out = ''.join(f'<section class="plate"><img src="img/{p}"></section>' for p in before if os.path.exists(f'img/{p}'))
+    out += f'<section class="chapter newpage spread{" facing" if facing else ""}">{h2}{opener}{inner}{strip}{foot}</section>'
     for plate in plates:  # each a page of its own, in the order given
         if os.path.exists(f'img/{plate}'):
             out += f'<section class="plate"><img src="img/{plate}"></section>'
@@ -317,9 +321,10 @@ def read_index(path='index.md'):
         if not line or line.startswith('#'):
             continue
         f = [x.strip() for x in line.split('|')] + ['']
-        term, names, gloss, home = f[0], f[1], f[2], f[3]
+        f += ['']
+        term, names, gloss, home, say = f[0], f[1], f[2], f[3], f[4]
         names = [n.strip() for n in names.split(';') if n.strip()] if names else ([] if gloss.startswith('See ') else [term])
-        entries.append({'term': term, 'names': names, 'gloss': gloss, 'home': home})
+        entries.append({'term': term, 'names': names, 'gloss': gloss, 'home': home, 'say': say})
     return entries
 ENTRIES = read_index()
 PATTERNS = [(k, re.compile(r'(?<![\w-])' + re.escape(n).replace(r'\ ', r'\s+') + r'(?![\w-])'))
@@ -382,7 +387,8 @@ def index_html(found, spans):
         for _, e, pg in sorted(groups[letter], key=lambda x: x[0]):
             gloss = re.sub(r'\*([^*]+)\*', r'<em>\1</em>', e['gloss'])
             pages = f' <span class="ix-pages">{pg}</span>' if pg else ''
-            body += f'<p class="ix-entry"><span class="ix-term">{smarten(e["term"])}.</span> {smarten(gloss)}{pages}</p>'
+            say = f' <span class="ix-say">({e["say"]})</span>' if e['say'] else ''
+            body += f'<p class="ix-entry"><span class="ix-term">{smarten(e["term"])}{say}.</span> {smarten(gloss)}{pages}</p>'
     return body
 
 toc.append(('<li class="toc-part pIx"><a href="#index">Index</a>', None))
@@ -418,7 +424,7 @@ def document(index_body):
 <section class="contents"><h2 class="toc-title">Contents</h2><ul class="toc">{toc_html}</ul>{finder_html}</section>
 {''.join(sections)}
 <section class="chapter newpage index" style="page: pIx"><h2 id="index">Index</h2>
-<p class="ix-intro">Every person, people, place, power, order and relic of note in this book, with a word on who or what each is. Page numbers in bold are the spread chiefly about the entry.</p>
+<p class="ix-intro">Every person, people, place, power, order and relic of note in this book, with a word on who or what each is. Page numbers in bold are the spread chiefly about the entry. The harder names carry a guide to saying them, near enough: <i>kh</i> is the <i>ch</i> of Scottish <i>loch</i>.</p>
 <div class="ix-cols">{index_body}</div></section>
 </body></html>'''
 

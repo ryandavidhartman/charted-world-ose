@@ -221,6 +221,7 @@ section.index .ix-intro { font-style: italic; font-size: 9pt; margin: 0 0 8pt; }
 h3.ix-letter { font-family: "Uncial", "EBG"; color: var(--red); font-size: 12pt; margin: 6pt 0 2pt; break-after: avoid; border-bottom: none; }
 p.ix-entry { font-size: 7.6pt; line-height: 1.22; text-align: left; margin: 0 0 3pt; padding-left: 0.8em; text-indent: -0.8em; hyphens: auto; break-inside: avoid; }
 p.ix-entry .ix-term { font-weight: bold; color: var(--ink); }
+p.ix-entry .ix-say { font-style: italic; font-weight: normal; color: #4a3d30; }
 p.ix-entry .ix-pages { white-space: normal; color: #4a3d30; }
 td:nth-child(5) a.xref { white-space: nowrap; }   /* the at-a-glance table's See column */
 

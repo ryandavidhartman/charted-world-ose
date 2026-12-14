@@ -38,7 +38,9 @@ house style and conventions; this file covers what's specific to this book.
 - `make_diagrams.py`: draws the three diagrams (16.7): dm144–146 are transparent PNGs. dm144 *The Shape
   of the World* (plate after *The Binding*), dm145 *How a God Lives and
   Dies* (in place of a spot in *How a God Is Made*), dm146 *The Children of
-  Ys-Morath* (plate after *The Children of the Slave-Pens*).
+  Ys-Morath* (plate after *The Children of the Slave-Pens*). dm160 *How the Mysteries Meet* and dm161 *What
+  Is Fixed, and What Is Yours* (2026-12-13) face each other at the start of
+  Part V (`<!-- plate-before: -->` on *The Missing Seal*).
 - `make_dvbg.py`: draws the backgrounds of the Part title pages (16.8):
   each Part's painting (Part III: the framed map) washed back into the
   paper, `img/dvbg_<art>.jpg`. build.py sets them on the title pages'

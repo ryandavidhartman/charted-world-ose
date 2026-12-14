@@ -4,6 +4,8 @@ history maps' house style: ink on cream, red accents, Uncial titles.
   dm144_plate_shape_of_the_world.png   the cosmology, after The Binding
   dm145_diagram_god.png                how a god lives and dies (a column figure)
   dm146_plate_pale_lords_kin.png       the peoples descended from Ys-Morath
+  dm160_plate_mysteries_web.png        how the five mysteries connect, opening Part V
+  dm161_plate_mysteries_choices.png    what canon settles in each, and what the referee chooses
 
 Every fact is the book's own (Part I and II truth boxes, the unified
 timeline). Rerun after changing any; output goes to img/.
@@ -402,6 +404,153 @@ def pale_lords_kin():
     return im
 
 
+# --- 4. How the mysteries meet (Part V) ----------------------------------------
+
+MYSTERIES = {   # key: (title, question)
+    'seal': ('The Missing Seal', 'Where is the Elder Sign the elves took?'),
+    'weaver': ('The Black Weaver’s Master', 'Whom do Amaret’s rulers serve?'),
+    'binding': ('How Long the Binding Holds', 'What fails first, and when?'),
+    'noname': ('The God with No Name', 'Whom do the Maldredists pray to?'),
+    'letter': ('The Letter That Never Came', 'What became of Khaemthot?'),
+}
+
+
+def mysteries_web():
+    W, H = 2200, 2820
+    im = Image.new('RGB', (W, H), PAPER)
+    d = ImageDraw.Draw(im)
+    heading(d, W, 'How the Mysteries Meet', 'five questions, and the threads between them')
+    P = {'seal': (520, 560), 'binding': (520, 1450), 'noname': (520, 2380),
+         'weaver': (1680, 1000), 'letter': (1680, 1950)}
+    bw = 640
+    size = {}
+    for k, (t, q) in MYSTERIES.items():
+        tl = wrap(d, t, UNC(46), bw - 50)
+        ql = wrap(d, q, ITAL(38), bw - 50)
+        size[k] = (bw, 40 + len(tl) * 54 + 14 + len(ql) * 44 + 30)
+    def bbox(k):
+        (x, y), (w, h) = P[k], size[k]
+        return (x - w / 2, y - h / 2, x + w / 2, y + h / 2)
+    def edge_pt(k, toward):
+        """Where the line from k's centre toward a point leaves k's box."""
+        x0, y0, x1, y1 = bbox(k)
+        cx, cy = P[k]
+        dx, dy = toward[0] - cx, toward[1] - cy
+        t = min((x1 - cx) / abs(dx) if dx else 1e9, (y1 - cy) / abs(dy) if dy else 1e9)
+        return (cx + dx * t, cy + dy * t)
+    E = [  # a, b, the thread, solid (canon) or dashed (one of the referee's answers)
+        ('seal', 'binding', 'the Black Goat’s prison: its Sign is gone, and it may be the first to fail', False),
+        ('binding', 'weaver', 'if the master is Nyarlathotep, the Messenger, the one Unmade who walks free', True),
+        ('binding', 'noname', 'the drowned one’s cult, in the same poor isles as the Maldredists', False),
+        ('weaver', 'noname', 'the Forgetting: the Black Weaver wants Nekhara’s gods forgotten, and the nameless god is one', False),
+        ('weaver', 'letter', 'Queen Tiyanet, reading Khaemthot’s letters for the faceless pharaohs and the Sabuti page', False),
+        ('noname', 'letter', 'the god’s name, on the stone Khaemthot found', False),
+    ]
+    def dashed(p, q, col, step=26, width=6):
+        L = math.dist(p, q)
+        n = max(1, int(L / step))
+        for i in range(0, n, 2):
+            t0, t1 = i / n, min((i + 1) / n, 1)
+            d.line([(p[0] + (q[0] - p[0]) * t0, p[1] + (q[1] - p[1]) * t0),
+                    (p[0] + (q[0] - p[0]) * t1, p[1] + (q[1] - p[1]) * t1)], fill=col, width=width)
+    labels = []
+    for a, b, text, dash in E:
+        p, q = edge_pt(a, P[b]), edge_pt(b, P[a])
+        if dash:
+            dashed(p, q, RED)
+        else:
+            d.line([p, q], fill=RED, width=6)
+        labels.append(((p[0] + q[0]) / 2, (p[1] + q[1]) / 2, text, dash))
+    for x, y, text, dash in labels:   # each thread named in a paper label over its line
+        lw = 470
+        f = ITAL(34) if dash else REG(34)
+        lines = wrap(d, text, f, lw - 40)
+        h = len(lines) * 40 + 34
+        box(d, (x - lw / 2, y - h / 2, x + lw / 2, y + h / 2), fill=PAPER, outline=RULE, width=2, r=8)
+        para(d, (x - lw / 2 + 20, y - h / 2 + 14), text, f, lw - 40, align='c', gap=40 / 34)
+    for k, (t, q) in MYSTERIES.items():
+        x0, y0, x1, y1 = bbox(k)
+        box(d, (x0, y0, x1, y1), fill=BAND, outline=RED, width=5, r=16)
+        y = para(d, (x0 + 25, y0 + 34), t, UNC(46), bw - 50, fill=RED, align='c', gap=54 / 46)
+        para(d, (x0 + 25, y + 14), q, ITAL(38), bw - 50, align='c', gap=44 / 38)
+    # top right: how to use it; bottom left: the key
+    para(d, (1260, 440), 'Every thread is a way in. Players who pull on one mystery find the next one tied to it, wherever the campaign began.',
+         ITAL(40), 780, fill=INK)
+    kx, ky, kw, kh = 1400, 2420, 520, 220
+    box(d, (kx, ky, kx + kw, ky + kh), fill=PAPER, outline=INK, width=3, r=12)
+    d.text((kx + 30, ky + 22), 'Key', font=BOLD(38), fill=INK)
+    d.line([(kx + 30, ky + 110), (kx + 130, ky + 110)], fill=RED, width=6)
+    d.text((kx + 150, ky + 110), 'always true', font=ITAL(34), fill=INK, anchor='lm')
+    dashed((kx + 30, ky + 170), (kx + 130, ky + 170), RED)
+    d.text((kx + 150, ky + 170), 'true if you choose it', font=ITAL(34), fill=INK, anchor='lm')
+    return im
+
+
+def mysteries_choices():
+    W, H = 2200, 2820
+    im = Image.new('RGB', (W, H), PAPER)
+    d = ImageDraw.Draw(im)
+    heading(d, W, 'What Is Fixed, and What Is Yours', 'the five mysteries: what canon settles, and what the referee chooses')
+    R = {
+        'seal': ('In 1700 BC the elves of Veyrecourt dug up the Elder Sign over the Black Goat’s prison, and the ground opened under the Shattered Reach.',
+                 ['In a Veyrecourt vault. The warm stone was the true Sign, and a wizard-prince bought it in 997 knowing what it was.',
+                  'In the lich’s tower. Ulzhai-Khan has kept it for centuries; the warm stone was a fake.'],
+                 'Whether a recovered Sign can be set back, and by whom.'),
+        'weaver': ('Amaret’s pharaoh serves it. Queen Tiyanet is Set’s centuries-old daughter, a vampire and giant spider in human form.',
+                   ['Set, truly, fed by a pharaoh.', 'Nyarlathotep, wearing Set’s face.',
+                    'Both: Set is the mask the Messenger wears, by consent.'],
+                   'Whether the queen knows whom she prays to.'),
+        'binding': ('In 1000 AC the Binding is weakening, as the cults’ rites fray it.',
+                    ['The Black Goat’s prison first, with the orc war of the Reach, around 1020 AC.',
+                     'The drowned city first, when the stars are right.',
+                     'Slowly, everywhere: no prison breaks in this generation.'],
+                    ''),
+        'noname': ('The god is Ptah, the Opener of the Ways, and Maldred was his agent. Maldred lies dead under Cinderholm and will not return. Hesper never learns the name.',
+                   [], 'Nothing: canon answers this one.'),
+        'letter': ('The name on the mason’s stone is Ptah. Hesper sails for Edrenne in Windmoon 1000.',
+                   ['The letter was taken. Khaemthot is the queen’s prisoner in the lower archive.',
+                    'He was turned, and serves the Black Weaver.',
+                    'He is hiding, with the stone; the queen’s note is a lie.'],
+                   'Whether Hesper arrives, and what she finds.'),
+    }
+    L, Rt = 80, W - 80
+    c0, c1, c2 = L, L + 560, L + 560 + 690   # columns: the mystery, canon, the choices
+    cw = [c1 - c0 - 50, c2 - c1 - 50, Rt - c2 - 40]
+    y = 320
+    d.text((c1 + 25, y), 'Canon settles', font=BOLD(42), fill=INK)
+    d.text((c2 + 25, y), 'The referee chooses', font=BOLD(42), fill=INK)
+    y += 76
+    d.line([(L, y), (Rt, y)], fill=RED, width=4)
+    fixf, chf, chi = REG(38), REG(38), ITAL(38)
+    rows = []
+    for k, (fixed, choices, open_) in R.items():
+        t, q = MYSTERIES[k]
+        h1 = len(wrap(d, t, UNC(46), cw[0])) * 54 + 10 + len(wrap(d, q, ITAL(40), cw[0])) * 46
+        h2 = len(wrap(d, fixed, fixf, cw[1])) * 46
+        h3 = sum(len(wrap(d, c, chf, cw[2] - 50)) * 46 + 14 for c in choices) + (len(wrap(d, open_, chi, cw[2])) * 46 if open_ else 0)
+        rows.append((k, fixed, choices, open_, max(h1, h2, h3)))
+    gap = (H - 60 - y - sum(r[4] for r in rows)) / len(rows)
+    for i, (k, fixed, choices, open_, h) in enumerate(rows):
+        top = y + gap / 2
+        if i % 2 == 0:
+            d.rectangle((L, y + 2, Rt, y + h + gap - 2), fill=BAND)
+        t, q = MYSTERIES[k]
+        yy = para(d, (c0 + 25, top), t, UNC(46), cw[0], fill=RED, gap=54 / 46)
+        para(d, (c0 + 25, yy + 10), q, ITAL(40), cw[0], gap=46 / 40)
+        para(d, (c1 + 25, top), fixed, fixf, cw[1], gap=46 / 38)
+        yy = top
+        for n, c in enumerate(choices, 1):
+            d.text((c2 + 25, yy), f'{n}.', font=BOLD(38), fill=RED)
+            yy = para(d, (c2 + 75, yy), c, chf, cw[2] - 50, gap=46 / 38) + 14
+        if open_:
+            para(d, (c2 + 25, yy), ('Left open: ' + open_[0].lower() + open_[1:]) if choices else open_, chi, cw[2], gap=46 / 38)
+        y += h + gap
+        d.line([(L, y), (Rt, y)], fill=RULE, width=2)
+    for x in (c1, c2):
+        d.line([(x, 396), (x, y)], fill=RULE, width=2)
+    return im
+
+
 def clear_paper(im):
     """The open paper round the drawing turns transparent, so the page's own paper shows
     (a viewer renders an image's cream a shade off the page's, which shows as a box)."""
@@ -417,3 +566,7 @@ if __name__ == '__main__':
     print('dm145_diagram_god')
     clear_paper(pale_lords_kin()).save('img/dm146_plate_pale_lords_kin.png')
     print('dm146_plate_pale_lords_kin')
+    clear_paper(mysteries_web()).save('img/dm160_plate_mysteries_web.png')
+    print('dm160_plate_mysteries_web')
+    clear_paper(mysteries_choices()).save('img/dm161_plate_mysteries_choices.png')
+    print('dm161_plate_mysteries_choices')
