@@ -69,18 +69,19 @@ to two folders:
   local, gitignored. (Confirmed by checking one: `GAZ02 ... (Basic)` holds
   `GAZ2-9194-The_Emirates_of_Ylaruam.pdf` — a TSR product code, same pattern
   as the Deities & Demigods and X1 PDFs already in `reference/`.)
-- **`GAZxx ... - OSE`** — **this project's own converted content**: your
+- **`GAZxx ... - OSR`** — **this project's own converted content**: your
   prose, your prepared art, eventually a build kit. This is what gets
   migrated into this repo, the same way GAZ00 was (see
   `GAZ00 The Charted World - OSR/CLAUDE.md` for exactly how that migration and
   its build pipeline work — every future gazetteer should follow the same
   pattern: its own top-level folder here, named `GAZxx <new name> - OSR`
-  (the repo uses the generic OSR label; the Drive folders keep `- OSE`),
+  (both the repo and Drive use the generic OSR label; the Drive folders
+  were renamed from `- OSE` on 2026-12-13),
   its own kit subfolder with
   `<name>.md`/`build.py`/`style.css`/`fonts/`/`img/`, its own `CLAUDE.md`).
 
-When a `- OSE` folder's `images/` mixes your own prepared art with scans from
-the original product (as `GAZ11 Darokin - OSE/images/` currently does), sort
+When a `- OSR` folder's `images/` mixes your own prepared art with scans from
+the original product (as `GAZ11 Darokin - OSR/images/` currently does), sort
 that out *before* migrating: your art goes into the repo, the scans go into
 `reference/` instead.
 

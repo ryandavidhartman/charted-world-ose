@@ -16,7 +16,7 @@ Goal: rework TSR's classic Known World / Mystara Gazetteers into a homebrew sett
 ## Where things live
 - Google Drive root: "Known World" folder (id 1T5zsIE3Jhpg8EJ5esBDwh7i-dFbYeUvY); synced on the user's PC at C:\Users\RyanD\Google Drive\The Known World (reachable when the session is linked to the computer).
   - GAZ00 The Charted World - OSR/ → DM Book/ (The_Known_World_DMs_Book.pdf, 48 pp with 8 images, rebuilt 2026-10-17; DM_PDF_build_kit.zip; images/), Player Book/ (The_Known_World_Players_Guide.pdf, 30 pp with 5 images, rebuilt 2026-10-17 after proofread; PG_PDF_build_kit.zip), gods/ (Gods_of_the_Known_World.pdf, Gods_PDF_build_kit.zip, images/)
-  - GAZ01 Karameikos - OSE, GAZ11 Darokin - OSE, GAZ15 Dawn of the Emperors (source), Summary/ (Deities & Demigods PDF 35 MB, X1 Isle of Dread, Known World map, Original Time Line.pdf, OSE Demonic Grimoire, "Each nation in half a page")
+  - GAZ01 Karameikos - OSR, GAZ11 Darokin - OSR, GAZ15 Dawn of the Emperors (source), Summary/ (Deities & Demigods PDF 35 MB, X1 Isle of Dread, Known World map, Original Time Line.pdf, OSE Demonic Grimoire, "Each nation in half a page")
 - Claude Docs (source of truth for each book):
   - "Gods of the Known World": https://claude.ai/code/artifact/f6adfb1d-ebc2-4b9f-8a04-825fbdd679da (tabs: book text 4e872d64-2e51 [node a677e71b-42cc; replaced 2026-10-17, old tab 5b21a5ac deleted], Handoff notes, Art prompts)
   - "The Known World — Player's Guide": https://claude.ai/code/artifact/81192d51-c383-4b77-b97d-6680b9f9e208 (one tab, file 7e6d9af1-d31e, node 889d5cd1-4baa)
