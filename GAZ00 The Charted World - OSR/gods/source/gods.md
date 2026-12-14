@@ -51,19 +51,19 @@ The gods in this book are not monsters to be slain. Their stats exist so the ref
 - **The Lords of Death** describes the council that rules the Land of the Dead, and **The Dragon Powers** the two great dragons, Ashkarra and Orvathen.
 - **The Unmade** describes the powers the gods bound beneath the world, their cults, their servants, and the forbidden books that tell of them.
 - **The Quick Reference** lists every god by land, with tier, alignment, and spheres.
-- **The appendix** explains how the original AD&D stats were converted, for referees who want to convert more.
+- **The appendix** explains how the stat blocks are built, for referees who want to add more gods.
 
 ### Sources
 
-Most of these gods began in *Deities & Demigods* (TSR, 1980). They are converted here to OSR rules and rewritten for the Charted World. Three pantheons are new to this book: the Hawaiian akua of Corallis, the Tengri sky faith of the Torghul, and the oasis gods of Qasirah, together with the Path of the Lamp, an original reform faith. The thirteen lesser lords of Chaos are also new; only their names come from the original book. The story of the Maker, the Unmade, and gods born of prayer is new as well; the Unmade are the book's Cthulhu Mythos, recast for the Charted World. The heroes of Michael Moorcock's and Fritz Leiber's stories have been left out, and the two wizards of Leiber's tales appear under new names.
+Most of these gods come from the world's own myths and religions. They are given OSR statistics here and rewritten for the Charted World. Three pantheons are new to this book: the Hawaiian akua of Corallis, the Tengri sky faith of the Torghul, and the oasis gods of Qasirah, together with the Path of the Lamp, an original reform faith. The thirteen lesser lords of Chaos are also new; only their names come from the original book. The story of the Maker, the Unmade, and gods born of prayer is new as well; the Unmade are H. P. Lovecraft's Cthulhu Mythos, recast for the Charted World. The heroes of Michael Moorcock's and Fritz Leiber's stories have been left out, and the two wizards of Leiber's tales appear under new names.
 
 ### A word on real faiths
 
 Many of these gods were once worshipped by real peoples, and some still are. The Hawaiian and Tengri faiths, the traditions of the Native nations whose figures appear among the gods of the Clans of Tavoruk, and the religions of the Aztec and Maya all have living heirs. This book adapts them as game material, and referees should treat them with the respect they would want for their own beliefs.
 
-### The Immortals
+### Ascended Gods
 
-In TSR's official Known World, divine power belongs to the Immortals, mortals who earned their place through great quests. Referees who prefer that cosmology can treat each god in this book as an Immortal wearing a mask that a particular people recognizes, and the Unmade as the servants of Entropy. The rest of the book assumes the cosmology above: the Maker, the Unmade, and gods born of prayer.
+Some referees prefer a cosmology in which divine power belongs to mortals who earned their place through great quests. They can treat each god in this book as an Immortal wearing a mask that a particular people recognizes, and the Unmade as the servants of Entropy. The rest of the book assumes the cosmology above: the Maker, the Unmade, and gods born of prayer.
 
 <!-- plate: 260_plate_shape_of_the_world.png -->
 
@@ -962,7 +962,7 @@ The Path does not deny the old gods exist. It teaches that they are powers, not 
 
 **Lampkeepers.** The Path's teachers are called lampkeepers. They use the cleric class, with these changes:
 
-- Lampkeepers draw their power from the Lamp itself, not from a god. Its followers say the Lamp is the Maker's own light; whether that is true, no one knows. In the cosmology of TSR's official Known World, an Immortal of light may stand behind the movement, unknown to its followers.
+- Lampkeepers draw their power from the Lamp itself, not from a god. Its followers say the Lamp is the Maker's own light; whether that is true, no one knows. In a cosmology where mortals can ascend, an ascended being of light may stand behind the movement, unknown to its followers.
 - A lampkeeper's holy symbol is their lamp. If its flame is ever used to light something stolen, they lose their spells until they atone.
 - Lampkeepers may never accept payment for healing or for water.
 - Lampkeepers turn undead and ghuls at +1 level.
@@ -1011,7 +1011,7 @@ Gods live on prayer, and these gods lost nearly all of theirs. They survive on w
 
 ### The starved gods
 
-This is a house rule new to this book. The gods of Amaret are weaker than *Deities & Demigods* describes them, because so few mortals still pray to them. Each counts **one tier lower** than its rank in the book: Ra, Osiris, Isis, Thoth, Ptah, Set, and Geb are lesser gods, and the book's lesser gods are demigods. Their hit points are three-quarters of the book's, and their spell immunity is 25 points lower. Apshai, already a demigod, keeps his tier but has lost a quarter of his hit points. The stat blocks below already include these changes.
+This is a house rule new to this book. The gods of Amaret are weaker than their old myths describe them, because so few mortals still pray to them. Each counts **one tier lower** than its rank in the book: Ra, Osiris, Isis, Thoth, Ptah, Set, and Geb are lesser gods, and the book's lesser gods are demigods. Their hit points are three-quarters of the book's, and their spell immunity is 25 points lower. Apshai, already a demigod, keeps his tier but has lost a quarter of his hit points. The stat blocks below already include these changes.
 
 **Anubis is the exception.** The Sabuti of Valdren never stopped worshipping him, under the name Inpu, and so he alone stands at his full strength.
 
@@ -1487,7 +1487,7 @@ The phoenix watched the making of the world, and it stands for an everlasting li
 
 ## Nonhumans' Deities
 
-The gods of the elves, dwarves, halflings, gnomes, and humanoids are converted from *Deities & Demigods* with this book's rules. Each keeps the book's hit points, damage, spell immunity, and class levels, with HD clamped to its tier. Where the book prints a Charisma below 3, it is listed here as 3. These gods rarely have human worshippers, and their shamans and clerics advance only to the low levels noted for each.
+The gods of the elves, dwarves, halflings, gnomes, and humanoids are given statistics by this book's rules, set by tier: hit points, damage, spell immunity and class levels, with HD clamped to its tier. No Charisma is listed below 3. These gods rarely have human worshippers, and their shamans and clerics advance only to the low levels noted for each.
 
 A demihuman played as a race-class cannot be a cleric. Referees who want demihuman clergy can allow it using the optional rules for choosing race and class separately, capped at the level given for each god.
 
@@ -2655,7 +2655,7 @@ Thrym is the leader and god of the frost giants. Like Surtur, he waits for the d
 
 ### Heroes and servants of the gods
 
-Heroes use their class stats rather than the divine tiers. Where *Deities & Demigods*' class level is above the standard level cap, the hero uses the cap's attack and save values.
+Heroes use their class stats rather than the divine tiers. Where a hero's class level is above the standard level cap, the hero uses the cap's attack and save values.
 
 ### The Valkyries
 
@@ -2927,7 +2927,7 @@ Hades rules the realm of the dead that bears his name. In a good mood, speaking 
 
 **Powers.** Hades changes shape at will. If he is not in melee, his eyes can cast two *death spells* per round at a range of 120'. Touching his body with any non-metal object sets off an explosion of death rays in a 30' radius (save vs. death). He controls all things of earth and can reshape any amount of it in a word, turning a sword to dust or armor to gold (save allowed). He fights with a +4 sword. His chariot, drawn by nightmares, cannot be touched by mortals or gods while he rides it. He also owns a helm of invisibility, which he may use only against the enemies of Olympus.
 
-**Clerics.** Must be Lawful. Favored weapon: sword. *Deities & Demigods* makes Hades evil; this book keeps him Lawful, as the stern warden of the dead's order (see the conversion appendix). Initiates of the Mysteries of Hades in Valdren wear a black key, for the door of the dead that only Hades may open.
+**Clerics.** Must be Lawful. Favored weapon: sword. Some traditions make Hades evil; this book keeps him Lawful, as the stern warden of the dead's order (see the conversion appendix). Initiates of the Mysteries of Hades in Valdren wear a black key, for the door of the dead that only Hades may open.
 
 **Nature.** The stern and just warden of the dead, who sees every soul to its proper place. He is cold, possessive and unbending: a soul that belongs to him will come to him, sooner or later. He hates disorder among the dead above all things, which makes him the undead's oldest enemy.
 
@@ -6207,7 +6207,7 @@ Every god, demigod, and titan in this book, by region. Tiers are G (greater god)
 
 ### Amaret
 
-The gods of Amaret are listed at their starved tiers; their tiers in *Deities & Demigods* are one higher, except Anubis's and Apshai's.
+The gods of Amaret are listed at their starved tiers; their tiers in the old stories are one higher, except Anubis's and Apshai's.
 
 | God | Tier | Alignment | Spheres |
 | --- | --- | --- | --- |
@@ -6313,27 +6313,27 @@ Surtur and Thrym, listed with the Norse gods, are the fire and frost giants' fac
 
 ### Not converted
 
-The Babylonian, Sumerian, Chinese, Japanese, Finnish, and Arthurian sections of *Deities & Demigods* are not converted, and the Indian section only in part (the Judge of the Dead and Kesaria's other gods). They could serve lands beyond this map.
+The Babylonian, Sumerian, Chinese, Japanese, Finnish, and Arthurian mythologies are not covered here, and the Indian only in part (the Judge of the Dead and Kesaria's other gods). They could serve lands beyond this map.
 
-## Appendix: Converting AD&D to OSR Rules
+## Appendix: Building Gods in OSR Rules
 
-The AD&D stats in *Deities & Demigods* convert to OSR rules line by line with the rules below. When a converted number feels wrong, the tier table in Using Deities in Play wins.
+Gods written for older descending-AC editions can be brought to OSR rules line by line with the rules below. When a converted number feels wrong, the tier table in Using Deities in Play wins.
 
-| AD&D entry | OSR conversion |
+| Older-edition entry | OSR conversion |
 | --- | --- |
 | Armor Class | Keep the descending number. Add ascending AC in brackets: 19 − AC (AC −4 becomes −4 \[23\]). |
 | Move | Multiply inches by 10 for feet per turn, then divide by 3 for the encounter rate (12" becomes 120' (40')). |
-| Hit points | Keep the book's hp. Set HD to hp ÷ 8, rounded, then clamp it to the tier's range. |
-| Attacks and damage | Keep the number of attacks and the damage dice. Add the AD&D Strength damage bonus (+7 at 19, +8 at 20, +9 at 21, +10 at 22, +11 at 23, +12 at 24, +14 at 25) only if the book's damage doesn't already include it. |
-| To-hit | Ignore the AD&D matrices. Use the tier THAC0. |
-| Saving throws | Use the tier saves. A god whose book entry names a special save weakness keeps it. |
+| Hit points | Keep the printed hp. Set HD to hp ÷ 8, rounded, then clamp it to the tier's range. |
+| Attacks and damage | Keep the number of attacks and the damage dice. Add the older-edition Strength damage bonus (+7 at 19, +8 at 20, +9 at 21, +10 at 22, +11 at 23, +12 at 24, +14 at 25) only if the damage doesn't already include it. |
+| To-hit | Ignore the older to-hit matrices. Use the tier THAC0. |
+| Saving throws | Use the tier saves. A god whose entry names a special save weakness keeps it. |
 | Magic resistance | Becomes spell immunity at the same percentage, capped at 90%. |
 | Psionics | Drop the psionic ability points. Keep any psionic disciplines that matter to the god's myth as spell-like powers usable at will or 3 times a day. |
 | Class levels | Map each class to its standard advanced-class equivalent (cleric, druid, fighter, illusionist, magic-user, paladin, ranger, thief, and so on). Levels above the standard cap cast from the cap's spell table. |
 | Alignment | Lawful Good, Lawful Neutral, and most Neutral Good gods become **Lawful**. True Neutral, Chaotic Neutral, and Chaotic Good gods become **Neutral**. Every evil god becomes **Chaotic**, unless it is a tyrant of order, which the referee may keep Lawful; this book keeps Hades Lawful. |
 | Ability scores | Keep them. Use the extended modifier table. |
-| Plane | The book's outer planes become a short line on where the god dwells. Use the Charted World's own cosmology if preferred. |
+| Plane | Outer planes become a short line on where the god dwells. Use the Charted World's own cosmology if preferred. |
 | Items and artifacts | Keep them as written descriptions. Convert any bonuses straight across. |
 | Treasure and XP | Drop both. |
 
-A god's description, myths, and clerics' notes should be rewritten in the referee's own words for each region, not copied from the book.
+A god's description, myths, and clerics' notes should be rewritten in the referee's own words for each region, not copied from any source.
