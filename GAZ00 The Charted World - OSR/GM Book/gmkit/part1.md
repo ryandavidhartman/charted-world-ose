@@ -171,7 +171,7 @@ Their statistics, cults and servant races are in *Gods of the Charted World*, un
 </div>
 
 <div class="curtain" markdown="1">
-The Unmade are the Cthulhu Mythos of *Deities & Demigods*, recast: not visitors from beyond the stars, but powers older than the world's gods. The rule against naming them is from the same book, and so is Hastur's keen ear.
+The Unmade are H. P. Lovecraft's Cthulhu Mythos, recast: not visitors from beyond the stars, but powers older than the world's gods. The rule against naming them and Hastur's keen ear are borrowed from the same tradition.
 </div>
 
 <div class="ledger" markdown="1">
@@ -344,7 +344,7 @@ But I will grant you this, since you are far away and the queen does not read my
 </div>
 
 <div class="curtain" markdown="1">
-The War of the Gods takes the place of TSR's Great Rain of Fire, 3000 BC. The myths are those of *Deities & Demigods*; we have only noticed that they rhyme.
+The War of the Gods takes the place of the old Great Rain of Fire, 3000 BC. The myths are those the world's cultures already tell; we have only noticed that they rhyme.
 </div>
 
 ### The prisons
@@ -508,7 +508,7 @@ I did not want the first ascension I could prove to belong to an orc. The eviden
 
 ### An upstart, say the old gods
 
-Not every god welcomes a new arrival. The shamans of Gruumsh, the one-eyed god of the orcs, call Grokhar an upstart and a usurper, and in the Shattered Reach the two cults feud inside King Durgash's own army. That, more than anything, convinced me Grokhar was real. No one feuds with a story.
+Not every god welcomes a new arrival. The shamans of Vashnak, the one-eyed god of the orcs, call Grokhar an upstart and a usurper, and in the Shattered Reach the two cults feud inside King Durgash's own army. That, more than anything, convinced me Grokhar was real. No one feuds with a story.
 
 <div class="truth" markdown="1">
 **Grokhar is a god.** He was a mortal orc king, dead in 1263 BC, raised to a demigod by his tribe's prayers; the tribe became the Painted Orcs. He is the only humanoid god known to have been raised by worship. Once in a generation, when his people must move or die, he truly does send a floating gri-gri to lead them, and it always points toward plunder.
@@ -541,9 +541,9 @@ You know how that story ends. I would rather your desert king stayed lost.
 <div class="lcol" markdown="1">
 **Who knows.** Every faith with a raised hero knows it; few outside them believe it. The gods know exactly how it is done.
 
-**Who would kill to keep it.** Rival cults, like Gruumsh's shamans, who would rather the newcomer were forgotten; the gods of a people, if a hero threatens to take their worshippers.
+**Who would kill to keep it.** Rival cults, like Vashnak's shamans, who would rather the newcomer were forgotten; the gods of a people, if a hero threatens to take their worshippers.
 
-**Echoes.** The Shattered Reach (Grokhar and Gruumsh); Valdren (the Hound); the Clans of Tavoruk; Sylvaine (Thalorien and Sorrindel); Qasirah (Al-Sahir).
+**Echoes.** The Shattered Reach (Grokhar and Vashnak); Valdren (the Hound); the Clans of Tavoruk; Sylvaine (Thalorien and Sorrindel); Qasirah (Al-Sahir).
 
 </div>
 <div class="lcol" markdown="1">
@@ -656,7 +656,7 @@ An initiate of the Mysteries of Hades, near Kestrel, 989 AC. She died that winte
 </div>
 
 <div class="truth" markdown="1">
-**The dead have one land and many lords.** The Land of the Dead is ruled jointly by a council of gods, one for each great human people: Hades, Osiris, Hel and their peers. The dead go to the gods of the faith they followed in life; elves pass to their own god, dwarves to Moradin's forge, halflings to Yondalla. The Unmade claim the souls of those who served them. *Gods of the Charted World* names every Lord under *The Lords of Death*.
+**The dead have one land and many lords.** The Land of the Dead is ruled jointly by a council of gods, one for each great human people: Hades, Osiris, Hel and their peers. The dead go to the gods of the faith they followed in life; elves pass to their own god, dwarves to Thrunvald's forge, halflings to Odalie. The Unmade claim the souls of those who served them. *Gods of the Charted World* names every Lord under *The Lords of Death*.
 </div>
 
 ### The gray stranger
@@ -706,7 +706,7 @@ It is not for the dead, you understand. It is so that someone has said them. Osi
 
 <!-- opener: gm22_opener_dragons.jpg 15% -->
 <!-- where: - since 3000 BC -->
-<!-- spot: the-old-man-on-the-road gm23_spot_old_man.jpg -->
+<!-- spot: the-tinker-on-the-road gm23_spot_old_man.jpg -->
 
 <div class="epigraph" markdown="1">
 Where are the Pale Lords? Tell me, and I will leave your village standing.
@@ -719,24 +719,24 @@ I have seen one dragon in my life, a long way off, over the mountains of the nor
 
 Dragons, the sages agree, have gods of their own. They were born, like every other god, of prayer, but of dragonkind's own prayers, and they belong to no people's pantheon. There are two of them, and they have hated each other since the war at the beginning of the world. What surprised me, when I set the stories side by side, is that on one subject they agree.
 
-### The mother of five colors
+### The mother of the hoard
 
-The first is **Tiamat**, the mother of the evil dragons, with five heads of five colors and a hoard no one has ever seen the end of. She forgets nothing, the stories say, and forgives less. And the thing she has least forgotten is the north.
+The first is **Ashkarra**, the mother of the evil dragons, many-headed, her scales the dull red of old coals, with a hoard no one has ever seen the end of. She forgets nothing, the stories say, and forgives less. And the thing she has least forgotten is the north.
 
 The Pale Lords of Ys-Morath kept dragons as other empires keep horses. They harnessed them to their ships, and bound some into the very hulls; I have written elsewhere of a journal that describes a beast "sung into the wood" of a keel, in *What the Ice Kept*. And when the last emperor's great Working came, the dragons were what it burned.
 
 <div class="voice" markdown="1">
 The Mother counts her children. She counts the ones who burned. She has counted them every day for three thousand years, and the count is never less.
 
-A kobold priest of Tiamat, in a Callowmere gaol, 993 AC. The gaoler let me in for a silver piece; the kobold said nothing else, and bit him.
+A kobold priest of Ashkarra, in a Callowmere gaol, 993 AC. The gaoler let me in for a silver piece; the kobold said nothing else, and bit him.
 {: .attr }
 </div>
 
-### The old man on the road
+### The tinker on the road
 
-The second is **Bahamut**, the king of the good dragons, platinum-scaled and patient, who is said to walk the world in disguise to see how it fares. The traveler's tale is always the same: a kindly old man, met on a lonely road, with seven golden canaries in a cage.
+The second is **Orvathen**, the king of the good dragons, silver-scaled and patient, who is said to walk the world in disguise to see how it fares. The traveler's tale is always the same: a tired old tinker, met on a lonely road, pushing a handcart of mended lanterns.
 
-I have a story of my own, and I tell it here for the first time. In 980 AC, out of Brinehold, I carried a passenger of that very description: old, courteous, paying in coin I could not identify, with a cage of seven yellow birds that never once sang. He asked me, over the whole voyage, question after question about Corallis and the shipyards of Starwatch Isle. I took him for an Aurelian spy and answered as little as I could. He thanked me as he left, and said that I was right to be careful, and that I would make a good scholar if I ever stopped being a merchant.
+I have a story of my own, and I tell it here for the first time. In 980 AC, out of Brinehold, I carried a passenger of that very description: old, courteous, paying in coin I could not identify, with a handcart of mended lanterns, every one of them lit and none of them burning down. He asked me, over the whole voyage, question after question about Corallis and the shipyards of Starwatch Isle. I took him for an Aurelian spy and answered as little as I could. He thanked me as he left, and said that I was right to be careful, and that I would make a good scholar if I ever stopped being a merchant.
 
 <div class="hand" markdown="1">
 If you are reading this, sir: I have nearly stopped.
@@ -745,7 +745,7 @@ If you are reading this, sir: I have nearly stopped.
 I was offended for a week. I have thought about it every year since.
 
 <div class="truth" markdown="1">
-**It was Bahamut.** He remembers Ys-Morath as clearly as Tiamat does; his good dragons were bound and burned beside her children. Unlike her, he does not blame every people for what the Ysari did, which is why good dragons sometimes help mortals at all.
+**It was Orvathen.** He remembers Ys-Morath as clearly as Ashkarra does; his good dragons were bound and burned beside her children. Unlike her, he does not blame every people for what the Ysari did, which is why good dragons sometimes help mortals at all.
 </div>
 
 ### What they watch
@@ -757,14 +757,14 @@ The Corallians have spent three centuries building dragon-prowed fire-ships from
 I will be honest, since this ledger is meant to be. I do not love Corallis, and for years I took a certain quiet satisfaction in the thought of its fleet being watched by dragons. I take less now. A dragon that is watching for the Pale Lords' ships is watching for the Pale Lords. And I have come to believe, as you will read in *What the Ice Kept*, that there is something under the northern ice for them to find.
 
 <div class="truth" markdown="1">
-**Tiamat watches with fury, Bahamut warily.** Tiamat's children have struck at the dragon ships before and will again. Bahamut holds back while nothing bound burns in them, but he wants to know everything that happens in Starwatch Isle's shipyards. And should the sleeping Ysari ever stir, Tiamat means to be there.
+**Ashkarra watches with fury, Orvathen warily.** Ashkarra's children have struck at the dragon ships before and will again. Orvathen holds back while nothing bound burns in them, but he wants to know everything that happens in Starwatch Isle's shipyards. And should the sleeping Ysari ever stir, Ashkarra means to be there.
 </div>
 
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
-**Who knows.** Every dragon knows. Among mortals, a few sages, Tiamat's cults, and the knightly orders that take the platinum dragon as their badge.
+**Who knows.** Every dragon knows. Among mortals, a few sages, Ashkarra's cults, and the knightly orders that take the silver lantern as their badge.
 
-**Who would kill to keep it.** Tiamat's cults, who want any fragment of Ysari shipcraft destroyed; Starwatch Isle, which wants its ships left alone.
+**Who would kill to keep it.** Ashkarra's cults, who want any fragment of Ysari shipcraft destroyed; Starwatch Isle, which wants its ships left alone.
 
 **Echoes.** Corallis (the dragon ships); the Fjordlands (the red dragon's question); Saltmere (the old man on the road).
 
@@ -773,7 +773,7 @@ I will be honest, since this ledger is meant to be. I do not love Corallis, and 
 **Seeds.**
 
 - A red dragon wakes from a long sleep with one question: where are the Pale Lords?
-- A Corallian dragon ship limps into port with claw marks down its hull. Five colors of scale are caught in the wood.
+- A Corallian dragon ship limps into port with claw marks down its hull. Scales of three different colors are caught in the wood.
 - An old man shares the party's campfire, with a cage of seven silent birds, and asks about the dragon they killed last year.
 </div>
 </div>

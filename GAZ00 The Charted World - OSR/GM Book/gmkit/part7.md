@@ -9,7 +9,7 @@ Which powers each people honors, for quick reference. *Gods of the Charted World
 
 ### Principles
 
-- **The Unmade and the demons.** Demons exist, as *Deities & Demigods* describes them (Yeenoghu, Demogorgon, Orcus and the like; Lolth, once one of them, is now a goddess), but they are lesser powers. The great enemy is the Unmade, bound beneath the world by the gods and loosened by every rite their cults perform. They are the same everywhere, though cultures remember them in their own myths.
+- **The Unmade and the demons.** Demons exist (Hargosh, Ommerath, Sepulgaar and the like; Ixmorra, once one of them, is now a goddess), but they are lesser powers. The great enemy is the Unmade, bound beneath the world by the gods and loosened by every rite their cults perform. They are the same everywhere, though cultures remember them in their own myths.
 - **Alignment.** Every god's alignment is the one given in *Gods of the Charted World*.
 - **Naming.** Gods keep the names *Gods of the Charted World* gives them. Pantheons drawn from living traditions are presented as fictional cultures of the Charted World and treated with respect.
 - **Speaking a name.** Speaking one of the Unmade's names aloud has a 5% chance of being heard (25% for Hastur). A power that hears its name sends something to kill the speaker.
@@ -28,16 +28,16 @@ Which powers each people honors, for quick reference. *Gods of the Charted World
 | Veyrecourt | Pacts with the Lords of Law and Chaos; clerics outlawed | Arioch, Xiombarg, the lesser lords of Chaos; the Seven-Eyed Gossip; the Founders | The Lords of Law and Chaos |
 | Callowmere | The Nehwon gods, and every faith besides | Death, Kos, the Old Gods of the City; Hermes, Tyche and Manannan among merchants | The Gods of Callowmere; The Greek Gods; The Celtic Gods |
 | Corallis | The akua of the isles; settlers' gods | Pele, Kanaloa, Kāne, Lono | The Akua of the Isles |
-| Saltmere | The Greek gods; the elven and dwarven beliefs; Maldredism | Poseidon, Hermes; Deep Sashelas, Rillifane, Moradin, Ptah | The Greek Gods; Nonhumans' Deities; The Gods of Amaret |
+| Saltmere | The Greek gods; the elven and dwarven beliefs; Maldredism | Poseidon, Hermes; Nerisael, Yrranel, Thrunvald, Ptah | The Greek Gods; Nonhumans' Deities; The Gods of Amaret |
 | Torghul | The Eternal Sky | Tengri, Etügen, Ülgen, Erlik Khan | The Eternal Sky |
 | Tavoruk clans | The gods of the clans | Raven, Heng, Hotoru; Tavoruk | The Gods of the Clans of Tavoruk |
 | Xocani, Tolmani, the Mistveil | The southern gods | Quetzalcoatl, Tezcatlipoca, Mictlantecuhtli | The Gods of the Mistveil Isles |
 | Kesaria | The gods of the southwest | The Judge of the Dead; other gods known only by their titles | The Lords of Death |
-| Elves (Sylvaine) | The elven gods | Corellon, Rillifane, Deep Sashelas | Nonhumans' Deities |
+| Elves (Sylvaine) | The elven gods | Laevenar, Yrranel, Nerisael | Nonhumans' Deities |
 | Shadow elves (under the Shattered Reach) | Their own god | Aelvorn, the Light Below | Nonhumans' Deities |
-| Dwarves (Deepcairn) | The dwarven gods | Moradin, Clanggedin, Dumathoin, Abbathor | Nonhumans' Deities |
-| Halflings (the Five Hollows), gnomes | The Hollowfolk and gnomish gods | Yondalla; Garl Glittergold | Nonhumans' Deities |
-| Humanoids (the Shattered Reach) | The humanoid gods | Gruumsh, Maglubiyet, Kurtulmak; Grokhar | Nonhumans' Deities |
+| Dwarves (Deepcairn) | The dwarven gods | Thrunvald, Clanggedin, Orrunhal, Gorvenn | Nonhumans' Deities |
+| Halflings (the Five Hollows), gnomes | The Hollowfolk and gnomish gods | Odalie; Ormund Brightvein | Nonhumans' Deities |
+| Humanoids (the Shattered Reach) | The humanoid gods | Vashnak, Skreggoth, Tikkazul; Grokhar | Nonhumans' Deities |
 
 ## Rules of the Charted World
 
@@ -47,8 +47,8 @@ The house rules that hold across the whole Charted World. Each regional book add
 
 ### Conversion principles
 
-- **System.** Old School Renaissance compatible: any OSR rules built on the classic Basic/Expert game. Gazetteer statistics from BECMI convert almost directly.
-- **Level cap.** The standard rules cap human classes at level 14. Gazetteer characters of higher level are capped at 14; their reputations stay as grand as ever. The greatest heroes of the world are mortal, and their legends are made in life.
+- **System.** Old School Renaissance compatible: any OSR rules built on the classic game. Statistics from other classic-game material convert almost directly.
+- **Level cap.** The standard rules cap human classes at level 14. Characters of higher level are capped at 14; their reputations stay as grand as ever. The greatest heroes of the world are mortal, and their legends are made in life.
 - **Regional rules** (special classes, magic schools, clan relics and the like) are in each land's own GM's Book. Until a land has one, run it with the core rules as written.
 - **Mortal heroes.** A very few, honored widely and long enough after death, are raised up by their people's prayers, as Cú Chulainn and Tavoruk were; that is the work of generations, not of a campaign.
 - **Gods and the Unmade.** Statistics for every god, hero and Unmade power, and the house rules *Where the gods are strong* and *Madness*, are in *Gods of the Charted World*.
@@ -59,7 +59,7 @@ The Charted World uses the core rules' own tools instead of the general skills s
 
 - **Ability checks** (a common optional rule) for most uncertain tasks.
 - **Secondary skills** (a common optional rule) for a character's background trade.
-- **Gazetteer skills on NPCs** are flavor: an NPC "with Tracking" is simply good at tracking.
+- **Skills on NPCs** are flavor: an NPC "with Tracking" is simply good at tracking.
 - **Regional skills that matter** become racial traits, cultural or clan secondary skills, or short special rules: for example, Tree-running and Tracking for Sylvaine elves, the Sylvaine clans' signature skills, and Saltmere's naval rules such as Shipboard Fighting.
 - **Skills never replace class abilities.** A thief's own abilities are always better than any matching skill.
 
@@ -83,7 +83,7 @@ The Charted World uses the core rules' own tools instead of the general skills s
 | --- | --- | --- |
 | Lawful | Lawful only | Demeter, Tavoruk and Quetzalcoatl also take Neutral clerics |
 | Chaotic | Chaotic only | Hel and Tobadzistsini also take Neutral clerics |
-| Neutral | Any alignment | No Chaotic clerics: Zeus, Apollo, Idun, Isis, Nephthys, Seker, Aglibol, Etügen, Hotoru, the Snake-Man, Corellon, Rillifane, Deep Sashelas, Misha, Kos. No Lawful clerics: Bast, Coyote. Neutral clerics only: Ra, Geb, Dumathoin, Aelvorn |
+| Neutral | Any alignment | No Chaotic clerics: Zeus, Apollo, Idun, Isis, Nephthys, Seker, Aglibol, Etügen, Hotoru, the Snake-Man, Laevenar, Yrranel, Nerisael, Misha, Kos. No Lawful clerics: Bast, Coyote. Neutral clerics only: Ra, Geb, Orrunhal, Aelvorn |
 
 ### Names and languages
 

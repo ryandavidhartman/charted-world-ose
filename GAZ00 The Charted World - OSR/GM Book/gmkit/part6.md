@@ -130,7 +130,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** no one. **Might come out:** the Observatory's newest plans match an Ysari carving. **Told in:** *What the Ice Kept*.
 {: .meta }
 
-**Two dragon gods watch the shipyards.** Tiamat's children have struck at the dragon ships before and will again; Bahamut holds back, but wants to know everything that happens there.
+**Two dragon gods watch the shipyards.** Ashkarra's children have struck at the dragon ships before and will again; Orvathen holds back, but wants to know everything that happens there.
 
 **Who knows:** the dragons. **Might come out:** a good dragon in human shape asks the party to take work in Starwatch Isle's yards. **Told in:** *The Dragons' Grudge*.
 {: .meta }
@@ -224,7 +224,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 ### The Shadow Elves {: #secrets-shadow-elves }
 
-**Aelvorn is young.** He was born of the shadow elves' own prayers in 1104 BC, and no older; Lolth still whispers to their outcasts.
+**Aelvorn is young.** He was born of the shadow elves' own prayers in 1104 BC, and no older; Ixmorra still whispers to their outcasts.
 
 **Who knows:** Aelvorn's eldest shamans. **Might come out:** a shadow-elf hymn counts its god's years, and the count is short. **Told in:** *A God Made in the Dark*.
 {: .meta }
@@ -250,9 +250,9 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 ### Dwarves of Deepcairn
 
-**Abbathor's cult survives.** Its clerics keep their faith hidden among Deepcairn's own; it is a ready source of villains.
+**Gorvenn's cult survives.** Its clerics keep their faith hidden among Deepcairn's own; it is a ready source of villains.
 
-**Who knows:** Abbathor's clerics. **Might come out:** a dwarf merchant who will not swear on Moradin's anvil. **Told in:** *The North*.
+**Who knows:** Gorvenn's clerics. **Might come out:** a dwarf merchant who will not swear on Thrunvald's anvil. **Told in:** *The North*.
 {: .meta }
 
 ### The Fjordlands {: #secrets-fjordlands }

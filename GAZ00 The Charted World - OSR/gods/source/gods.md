@@ -4,7 +4,7 @@ Oct 14, 2026 · @Ryan Hartman
 
 ## Introduction
 
-*Every road in the Charted World passes a shrine. A Northman pours ale for Thor before his longship leaves the fjord. An Aurelian senator burns incense to Zeus before he rises to speak. A Torghul herder flicks drops of mare's milk to the sky at every dawn, and in the canyons of the Shattered Reach, orc shamans paint the unwinking eye of Gruumsh in blood. The gods are everywhere, and they are not the same gods.*
+*Every road in the Charted World passes a shrine. A Northman pours ale for Thor before his longship leaves the fjord. An Aurelian senator burns incense to Zeus before he rises to speak. A Torghul herder flicks drops of mare's milk to the sky at every dawn, and in the canyons of the Shattered Reach, orc shamans paint the unwinking eye of Vashnak in blood. The gods are everywhere, and they are not the same gods.*
 
 This book gathers them all. It gives every land of the Charted World its pantheon: the greater gods, lesser gods, and demigods its people honor, the heroes who walk in their stories, and the beasts and spirits that serve them. Every one of them has stats for OSR games, and the powers each land honors most are described in full, for play.
 
@@ -48,7 +48,7 @@ The gods in this book are not monsters to be slain. Their stats exist so the ref
 - **Using Deities in Play** gives the rules every divine being follows: the four tiers of divine power, the powers all gods share, and how to read a stat block.
 - **Pantheons of the Charted World** shows which gods each land honors.
 - **The pantheon chapters**, one for each land or people, give every god a stat block, a description, its powers, and notes for its clerics, along with the heroes, holy beasts, and magic items of its myths. Many chapters add rules and adventure hooks of their own, such as mana and kapu in Corallis or the Mandate of Heaven on the steppe.
-- **The Lords of Death** describes the council that rules the Land of the Dead, and **The Dragon Powers** the two great dragons, Tiamat and Bahamut.
+- **The Lords of Death** describes the council that rules the Land of the Dead, and **The Dragon Powers** the two great dragons, Ashkarra and Orvathen.
 - **The Unmade** describes the powers the gods bound beneath the world, their cults, their servants, and the forbidden books that tell of them.
 - **The Quick Reference** lists every god by land, with tier, alignment, and spheres.
 - **The appendix** explains how the original AD&D stats were converted, for referees who want to convert more.
@@ -1495,9 +1495,9 @@ A demihuman played as a race-class cannot be a cleric. Referees who want demihum
 
 These gods belong to Sylvaine, Deepcairn, and the Five Hollows, plus the gnomes and sea elves found along the Charted World's hills and coasts.
 
-### Moradin
+### Thrunvald
 
-**Moradin** (the Soul Forger) · *Greater god* · Lawful
+**Thrunvald** (the Anvilfather) · *Greater god* · Lawful
 
 AC −9 \[28\], HD 30 (400 hp), Att 2 × hammer (4d10 +14), THAC0 2 \[+17\], MV 120' (40'), SV D2 W2 P2 B2 S2, ML 12, AL Lawful, XP —
 
@@ -1505,13 +1505,13 @@ AC −9 \[28\], HD 30 (400 hp), Att 2 × hammer (4d10 +14), THAC0 2 \[+17\], MV 
 
 **Casts as:** cleric 15, druid 14, magic-user 19; fights as fighter 20. **Spheres:** dwarves, creation, smithing, protection. **Symbol:** a hammer and anvil. **Worshippers:** dwarves. **Spell immunity:** 60%.
 
-Moradin forged the first dwarves from iron and mithril in the fire at the heart of the world, and their souls woke when he blew on them to cool them. He leads a large dwarven pantheon whose other members vary from clan to clan. Deepcairn's great forges are his shrines, and every one holds an ever-burning hearth where offerings of metal are melted and recast into tools for his clergy.
+Thrunvald forged the first dwarves from iron and mithril in the fire at the heart of the world, and their souls woke when he blew on them to cool them. He leads a large dwarven pantheon whose other members vary from clan to clan. Deepcairn's great forges are his shrines, and every one holds an ever-burning hearth where offerings of metal are melted and recast into tools for his clergy.
 
-**Powers.** No forged weapon of any kind can harm Moradin. His glowing hammer is a +5 weapon that no one else can wield; it vanishes from any other hand and returns to him. His armor and shield, which give him his AC, cannot be taken from him.
+**Powers.** No forged weapon of any kind can harm Thrunvald. His glowing hammer is a +5 weapon that no one else can wield; it vanishes from any other hand and returns to him. His armor and shield, which give him his AC, cannot be taken from him.
 
-**Clerics.** Must be Lawful. Favored weapon: war hammer. Dwarven clerics of Moradin rise no higher than 7th level, and that only after centuries of service.
+**Clerics.** Must be Lawful. Favored weapon: war hammer. Dwarven clerics of Thrunvald rise no higher than 7th level, and that only after centuries of service.
 
-**Other dwarven gods.** *Deities & Demigods* names three more dwarven gods without stats: **Clanggedin**, **Dumathoin** and **Abbathor**. They are given stats here for the first time.
+**Other dwarven gods.** *Deities & Demigods* names three more dwarven gods without stats: **Clanggedin**, **Orrunhal** and **Gorvenn**. They are given stats here for the first time.
 
 **Nature.** He still keeps the souls he forged. He is stern, steadfast and just, values craft, loyalty and endurance, and despises waste, sloth and sorcery that corrupts.
 
@@ -1521,13 +1521,13 @@ Moradin forged the first dwarves from iron and mithril in the fire at the heart 
 
 **Associations.** Fire, iron, stone and the dwarven rune for "made well."
 
-**In the Charted World.** In 1800 BC Moradin remade the ancient dwarves at his forge, turning them into the modern, craft-minded race, forged to resist sorcery and corruption so that they could never fall as Ys-Morath did. The dwarves remember the Battle of Stonegate Pass (492 BC), year 0 of their calendar, as his victory over Gruumsh's people. In Saltmere, the Anvil Creed of dwarves and some humans honors his twelve Watchers over craftsmen.
+**In the Charted World.** In 1800 BC Thrunvald remade the ancient dwarves at his forge, turning them into the modern, craft-minded race, forged to resist sorcery and corruption so that they could never fall as Ys-Morath did. The dwarves remember the Battle of Stonegate Pass (492 BC), year 0 of their calendar, as his victory over Vashnak's people. In Saltmere, the Anvil Creed of dwarves and some humans honors his twelve Watchers over craftsmen.
 
 **Worship and cults.** Every dwarven clan and every dwarven forge. Deepcairn's smiths offer the first piece of each new work to him, and no dwarf lets a forge fire die with a work unfinished.
 
-**Relationships.** Chief of the dwarven gods. Gruumsh and Shub-Niggurath are his enemies.
+**Relationships.** Chief of the dwarven gods. Vashnak and Shub-Niggurath are his enemies.
 
-**Hooks.** A dwarven masterwork made in Moradin's name has been sold to a Veyrean wizard, and the clan wants it back. A forge in a ruined dwarven hall has lit itself. A dwarf who swore by the Soul Forger has broken his word, and his clan has cast him out until he makes it right.
+**Hooks.** A dwarven masterwork made in Thrunvald's name has been sold to a Veyrean wizard, and the clan wants it back. A forge in a ruined dwarven hall has lit itself. A dwarf who swore by the Anvilfather has broken his word, and his clan has cast him out until he makes it right.
 
 ### Clanggedin
 
@@ -1539,7 +1539,7 @@ AC −3 \[22\], HD 24 (300 hp), Att 2 × battle axe (3d10 +12), THAC0 4 \[+15\],
 
 **Casts as:** cleric 12; fights as fighter 20. **Spheres:** battle, war, the defense of the clan. **Symbol:** two crossed battle axes. **Worshippers:** dwarven warriors, Deepcairn's border garrisons. **Spell immunity:** 50%.
 
-Clanggedin is a broad, silver-bearded dwarf in battered plate, always armed, always watching the passes. He is Moradin's war-leader, and dwarves say he stood in the front rank at Stonegate Pass, unseen, beside the dwarves who held it. Every Deepcairn fortress keeps a shrine to him by its gate, where soldiers leave a notched blade after their first battle.
+Clanggedin is a broad, silver-bearded dwarf in battered plate, always armed, always watching the passes. He is Thrunvald's war-leader, and dwarves say he stood in the front rank at Stonegate Pass, unseen, beside the dwarves who held it. Every Deepcairn fortress keeps a shrine to him by its gate, where soldiers leave a notched blade after their first battle.
 
 **Powers.** Clanggedin's two axes return to his hands after each throw and strike giants and orcs for double damage. Any dwarf fighting within sight of him is immune to fear.
 
@@ -1547,19 +1547,19 @@ Clanggedin is a broad, silver-bearded dwarf in battered plate, always armed, alw
 
 **Nature.** The dwarves' war-god: steady, grim and unbreakable. He fights to defend, never to conquer, and he honors every dwarf who has held a line.
 
-**Realm.** A great fortress-hall beside Moradin's forge, where the dwarves who fell holding a gate keep watch over it.
+**Realm.** A great fortress-hall beside Thrunvald's forge, where the dwarves who fell holding a gate keep watch over it.
 
 **In the Charted World.** The dwarven war-god, honored by warriors and Deepcairn's defenders.
 
 **Worship and cults.** Every Deepcairn fortress keeps his shrine by its gate. Soldiers leave a notched blade there after their first battle, and the halls' wall-wardens take their oath before it.
 
-**Relationships.** Moradin's war-leader. Gruumsh and Maglubiyet are his ancient enemies, and the giants after them.
+**Relationships.** Thrunvald's war-leader. Vashnak and Skreggoth are his ancient enemies, and the giants after them.
 
 **Hooks.** A gate-shrine's notched blades have begun to ring at night, as they did before the last orc assault. A young dwarf who fled her first battle wants the party's help to earn her blade back before her clan learns of it.
 
-### Dumathoin
+### Orrunhal
 
-**Dumathoin** (the Keeper of Secrets under the Mountain) · *Lesser god* · Neutral
+**Orrunhal** (the Keeper of Secrets under the Mountain) · *Lesser god* · Neutral
 
 AC −4 \[23\], HD 24 (320 hp), Att 1 × mattock (4d10 +14), THAC0 4 \[+15\], MV 90' (30') / burrow 90' (30'), SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
 
@@ -1567,11 +1567,11 @@ AC −4 \[23\], HD 24 (320 hp), Att 1 × mattock (4d10 +14), THAC0 4 \[+15\], MV
 
 **Casts as:** cleric 14, druid 12; fights as fighter 18. **Spheres:** mining, gems and metals, the secrets of the deep earth, the dwarven dead. **Symbol:** a cut gem inside a mountain. **Worshippers:** miners, gemcutters, dwarves who guard the tombs. **Spell immunity:** 50%.
 
-Dumathoin is silent and patient: a huge dwarf with a beard of stone and eyes like uncut gems. He hides the earth's riches and grants them only to those who mine with care. He also guards the dwarven dead in their stone tombs until Moradin calls them to his forge. Miners in Deepcairn tap three times on a new seam and wait, in case he answers.
+Orrunhal is silent and patient: a huge dwarf with a beard of stone and eyes like uncut gems. He hides the earth's riches and grants them only to those who mine with care. He also guards the dwarven dead in their stone tombs until Thrunvald calls them to his forge. Miners in Deepcairn tap three times on a new seam and wait, in case he answers.
 
-**Powers.** Dumathoin moves through solid rock as easily as through air and knows the location of every vein and gem within a mile. Once per day he may *stone to flesh* or *flesh to stone* by touch.
+**Powers.** Orrunhal moves through solid rock as easily as through air and knows the location of every vein and gem within a mile. Once per day he may *stone to flesh* or *flesh to stone* by touch.
 
-**Clerics.** Must be Neutral. Favored weapon: mattock or pick. Dwarven clerics of Dumathoin rise no higher than 6th level and may never sell a gem they mined themselves.
+**Clerics.** Must be Neutral. Favored weapon: mattock or pick. Dwarven clerics of Orrunhal rise no higher than 6th level and may never sell a gem they mined themselves.
 
 **Nature.** The silent keeper of the earth's secrets, of its gems and of the dwarven dead. He gives slowly and only to the patient, and he hates waste.
 
@@ -1581,13 +1581,13 @@ Dumathoin is silent and patient: a huge dwarf with a beard of stone and eyes lik
 
 **Worship and cults.** Miners tap three times on a new seam and wait. His clerics bless every new mine and every dwarven tomb, and keep the clans' burial vaults.
 
-**Relationships.** Moradin's brother in the dwarves' tales. He hates Abbathor, who would dig up the earth's riches for their own sake, and he keeps the dwarven dead until Moradin calls them.
+**Relationships.** Thrunvald's brother in the dwarves' tales. He hates Gorvenn, who would dig up the earth's riches for their own sake, and he keeps the dwarven dead until Thrunvald calls them.
 
 **Hooks.** A new seam in Deepcairn answered the miners' three taps with three of its own. A Deepcairn tomb has been opened from the inside.
 
-### Abbathor
+### Gorvenn
 
-**Abbathor** (the Great Master of Greed) · *Demigod* · Chaotic
+**Gorvenn** (the Great Master of Greed) · *Demigod* · Chaotic
 
 AC −1 \[20\], HD 19 (200 hp), Att 1 × jeweled dagger (2d10 +8), THAC0 6 \[+13\], MV 120' (40'), SV D4 W4 P4 B4 S5, ML 12, AL Chaotic, XP —
 
@@ -1595,11 +1595,11 @@ AC −1 \[20\], HD 19 (200 hp), Att 1 × jeweled dagger (2d10 +8), THAC0 6 \[+13
 
 **Casts as:** cleric 10, thief 15; fights as fighter 15. **Spheres:** greed, theft, envy. **Symbol:** a jeweled dagger. **Worshippers:** greedy dwarves, thieves, dwarves who have broken with their clans. **Spell immunity:** 25%.
 
-Abbathor is a dwarf in gold-chased armor, his fingers heavy with rings, who loves treasure for its own sake and hates to see it in anyone else's hands. He was once honored beside the other dwarven gods, but he was cast out for his greed, and he has schemed against them ever since. He is never worshipped openly in Deepcairn.
+Gorvenn is a dwarf in gold-chased armor, his fingers heavy with rings, who loves treasure for its own sake and hates to see it in anyone else's hands. He was once honored beside the other dwarven gods, but he was cast out for his greed, and he has schemed against them ever since. He is never worshipped openly in Deepcairn.
 
-**Powers.** Abbathor knows the exact value of any treasure he can see. Once per day he may make a hoard appear worthless, or a worthless thing appear precious, to every mortal who looks on it.
+**Powers.** Gorvenn knows the exact value of any treasure he can see. Once per day he may make a hoard appear worthless, or a worthless thing appear precious, to every mortal who looks on it.
 
-**Clerics.** Must be Chaotic. Favored weapon: dagger. Dwarven clerics of Abbathor rise no higher than 5th level and must keep their faith secret. In Deepcairn, Abbathor's cult is a good source of villains.
+**Clerics.** Must be Chaotic. Favored weapon: dagger. Dwarven clerics of Gorvenn rise no higher than 5th level and must keep their faith secret. In Deepcairn, Gorvenn's cult is a good source of villains.
 
 **Nature.** Greed, pure and patient. He wants every treasure, and he wants others not to have it; he will betray anyone for gold and expects to be betrayed in turn.
 
@@ -1609,13 +1609,13 @@ Abbathor is a dwarf in gold-chased armor, his fingers heavy with rings, who love
 
 **Worship and cults.** Never openly in Deepcairn. His hidden cult meets in sealed workshops and old mine-galleries, and its clerics keep their faith secret even from their families. Their sign is a jeweled dagger, worn under the shirt.
 
-**Relationships.** Cast out by Moradin and hated by Dumathoin. He bargains with anyone who has gold, and Deepcairn's enemies have found him a useful friend.
+**Relationships.** Cast out by Thrunvald and hated by Orrunhal. He bargains with anyone who has gold, and Deepcairn's enemies have found him a useful friend.
 
 **Hooks.** A dwarven guild's accounts have balanced to the copper for thirty years, and an auditor has just realized that no honest books could. A jeweled dagger falls from a respected Deepcairn elder's coat at a funeral.
 
-### Corellon Larethian
+### Laevenar, the First Song
 
-**Corellon Larethian** (Creator of the Elves) · *Greater god* · Neutral
+**Laevenar, the First Song** (Creator of the Elves) · *Greater god* · Neutral
 
 AC −4 \[23\], HD 30 (350 hp), Att 2 × longbow (2d10) or 2 × sword (3d10 +9), THAC0 2 \[+17\], MV 150' (50') / fly 180' (60'), SV D2 W2 P2 B2 S2, ML 12, AL Neutral, XP —
 
@@ -1623,13 +1623,13 @@ AC −4 \[23\], HD 30 (350 hp), Att 2 × longbow (2d10) or 2 × sword (3d10 +9),
 
 **Casts as:** cleric 13, druid 13, magic-user 20, illusionist 20; fights as ranger 20; bard 15. **Spheres:** elves, magic, art, music, poetry, war. **Symbol:** a crescent moon. **Worshippers:** elves. **Spell immunity:** 90%.
 
-Corellon is the ideal of the elves: a master of every art and craft, of music and magic, and of war. The god is male, female, both, or neither as it pleases. Elven legend says the elves sprang from drops of Corellon's blood shed in battle against Lolth, then a queen of demons, whom the god drove from the sunlit world. In Sylvaine, Corellon is the patron of the elven king.
+Laevenar is the ideal of the elves: a master of every art and craft, of music and magic, and of war. The god is male, female, both, or neither as it pleases. Elven legend says the elves sprang from drops of Laevenar's blood shed in battle against Ixmorra, then a queen of demons, whom the god drove from the sunlit world. In Sylvaine, Laevenar is the patron of the elven king.
 
-**Powers.** Corellon's arrows never miss. The god's +5 sword, forged from a fallen star, always knows which opponent is most dangerous; any other creature that picks it up takes 10d10 damage.
+**Powers.** Laevenar's arrows never miss. The god's +5 sword, forged from a fallen star, always knows which opponent is most dangerous; any other creature that picks it up takes 10d10 damage.
 
-**Clerics.** Any non-Chaotic alignment. Favored weapon: sword. Corellon's elven clerics rise no higher than 7th level and wear a blue crescent-moon talisman. The elves build no temples to Corellon. They worship in natural amphitheaters and forest glades.
+**Clerics.** Any non-Chaotic alignment. Favored weapon: sword. Laevenar's elven clerics rise no higher than 7th level and wear a blue crescent-moon talisman. The elves build no temples to Laevenar. They worship in natural amphitheaters and forest glades.
 
-**Other elven gods.** *Deities & Demigods* names **Rillifane Rallathil** (below), **Labelas Enoreth**, god of long life, and **Hanali Celanil**, goddess of romantic love.
+**Other elven gods.** *Deities & Demigods* names **Yrranel, Lord of the Green** (below), **Labelas Enoreth**, god of long life, and **Hanali Celanil**, goddess of romantic love.
 
 **Nature.** The creator and protector of the elves, embodying the highest ideals of elvenkind: art, music, magic, beauty and the defense of the world against the Unmade.
 
@@ -1639,17 +1639,17 @@ Corellon is the ideal of the elves: a master of every art and craft, of music an
 
 **Associations.** Starlight, the bow, music and the high magic of the elves.
 
-**In the Charted World.** Elven lore says the elves sprang from the blood Corellon shed driving the Spider Queen, Lolth, from the sunlit world. The elves of Sylvaine believe that Thalorien and Sorrindel passed beyond the world to Corellon's side; whether their prayers truly raised them, even their priests cannot say. The shadow elves turned from Lolth to a god of their own, Aelvorn, and Corellon has never reached them in the dark.
+**In the Charted World.** Elven lore says the elves sprang from the blood Laevenar shed driving the Weaver, Ixmorra, from the sunlit world. The elves of Sylvaine believe that Thalorien and Sorrindel passed beyond the world to Laevenar's side; whether their prayers truly raised them, even their priests cannot say. The shadow elves turned from Ixmorra to a god of their own, Aelvorn, and Laevenar has never reached them in the dark.
 
-**Worship and cults.** Every elven clan; Corellon's clerics wear a blue crescent-moon talisman. Elven wizards honor the god as the source of their art.
+**Worship and cults.** Every elven clan; Laevenar's clerics wear a blue crescent-moon talisman. Elven wizards honor the god as the source of their art.
 
-**Relationships.** Chief of the elven gods. Lolth is Corellon's ancient enemy.
+**Relationships.** Chief of the elven gods. Ixmorra is Laevenar's ancient enemy.
 
-**Hooks.** An elven bard's song, unsung for a thousand years, names the place where Corellon's blood first fell. A shadow elf priest and a Sylvaine cleric receive the same vision on the same night. A blue crescent-moon talisman found on a dead human makes an elf clan very uneasy.
+**Hooks.** An elven bard's song, unsung for a thousand years, names the place where Laevenar's blood first fell. A shadow elf priest and a Sylvaine cleric receive the same vision on the same night. A blue crescent-moon talisman found on a dead human makes an elf clan very uneasy.
 
-### Rillifane Rallathil
+### Yrranel, Lord of the Green
 
-**Rillifane Rallathil** (the Leaflord) · *Lesser god* · Neutral
+**Yrranel, Lord of the Green** (the Leaflord) · *Lesser god* · Neutral
 
 AC −2 \[21\], HD 24 (317 hp), Att 2 × longbow (slaying arrows), THAC0 4 \[+15\], MV 120' (40'), SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
 
@@ -1657,11 +1657,11 @@ AC −2 \[21\], HD 24 (317 hp), Att 2 × longbow (slaying arrows), THAC0 4 \[+15
 
 **Casts as:** cleric 14, druid 14, magic-user 12, illusionist 12; fights as ranger 15; bard 10. **Spheres:** forests, nature, the balance of life. **Symbol:** an oak. **Worshippers:** wood elves. **Spell immunity:** 75%.
 
-Rillifane's clerics describe him as a vast, ghostly oak whose roots touch the roots of every plant in the world. On the mortal plane he appears as a green-skinned elf in bark armor carrying a bow. He wants every creature to live out its place in nature without abuse, and his followers are deadly enemies of those who hunt for sport or harm trees for no reason. Elderwold, Sylvaine's great forest, is his greatest work in the Charted World, and its elves are his chosen people.
+Yrranel's clerics describe him as a vast, ghostly oak whose roots touch the roots of every plant in the world. On the mortal plane he appears as a green-skinned elf in bark armor carrying a bow. He wants every creature to live out its place in nature without abuse, and his followers are deadly enemies of those who hunt for sport or harm trees for no reason. Elderwold, Sylvaine's great forest, is his greatest work in the Charted World, and its elves are his chosen people.
 
-**Powers.** Any creature hit by one of Rillifane's arrows dies, with no saving throw.
+**Powers.** Any creature hit by one of Yrranel's arrows dies, with no saving throw.
 
-**Clerics.** Any non-Chaotic alignment. Favored weapon: bow. Clerics of Rillifane rise no higher than 7th level. Many neutral wood elves honor Skerrit the Forester alongside him, and the two faiths work together without friction.
+**Clerics.** Any non-Chaotic alignment. Favored weapon: bow. Clerics of Yrranel rise no higher than 7th level. Many neutral wood elves honor Skerrit the Forester alongside him, and the two faiths work together without friction.
 
 **Nature.** The god of the living forest, patient and protective, who keeps every creature in its place in nature.
 
@@ -1671,17 +1671,17 @@ Rillifane's clerics describe him as a vast, ghostly oak whose roots touch the ro
 
 **Associations.** Acorns, deer, leaves and the green of spring.
 
-**In the Charted World.** Rillifane blessed the first Tree of Life, which Thalorien planted in 1800 BC, and every clan's Tree of Life since is under his care. With Corellon he is the greatest god of Sylvaine. Saltmere's wood elves honor him through the Sylwenna.
+**In the Charted World.** Yrranel blessed the first Tree of Life, which Thalorien planted in 1800 BC, and every clan's Tree of Life since is under his care. With Laevenar he is the greatest god of Sylvaine. Saltmere's wood elves honor him through the Sylwenna.
 
 **Worship and cults.** Wood elves above all, and every elven clan that keeps a Tree of Life. Elven rangers and foresters are his most devoted followers.
 
-**Relationships.** Corellon's ally. Shub-Niggurath, the Unmade whose curse is lycanthropy, is his enemy.
+**Relationships.** Laevenar's ally. Shub-Niggurath, the Unmade whose curse is lycanthropy, is his enemy.
 
 **Hooks.** A clan's Tree of Life sickens, and its keepers fear the blight is no accident. An Aurelian lumber company's camp keeps finding its axes buried in the trees. A beast hunted for sport turns out to be one of the Thirteen of its kind.
 
-### Deep Sashelas
+### Nerisael
 
-**Deep Sashelas** (the Knowledgeable One) · *Lesser god* · Neutral
+**Nerisael** (the Knowledgeable One) · *Lesser god* · Neutral
 
 AC −3 \[22\], HD 24 (300 hp), Att 1 × weapon (3d10; double damage under water), THAC0 4 \[+15\], MV 120' (40') / swim 240' (80'), SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
 
@@ -1689,9 +1689,9 @@ AC −3 \[22\], HD 24 (300 hp), Att 1 × weapon (3d10; double damage under water
 
 **Casts as:** cleric 19, magic-user 12, illusionist 12; fights as fighter 15; bard 10. **Spheres:** the sea elves, dolphins, the knowledge of the sea. **Symbol:** a dolphin. **Worshippers:** aquatic elves and human sailors. **Spell immunity:** 90% under water; none out of water.
 
-Sashelas always knows where food or enemies can be found beneath the waves. Twenty great dolphins follow him everywhere. Mortal sailors on any of the Charted World's coasts make offerings to him for safe passage, and his sea-elf clerics trade with them for the good of their people. His followers hunt sharks, and so they are the bitter enemies of Sekolah's sahuagin.
+Nerisael always knows where food or enemies can be found beneath the waves. Twenty great dolphins follow him everywhere. Mortal sailors on any of the Charted World's coasts make offerings to him for safe passage, and his sea-elf clerics trade with them for the good of their people. His followers hunt sharks, and so they are the bitter enemies of Sekolah's sahuagin.
 
-**Clerics.** Any non-Chaotic alignment. Favored weapon: trident. Clerics of Sashelas rise no higher than 7th level. They time their ceremonies to the highest and lowest tides.
+**Clerics.** Any non-Chaotic alignment. Favored weapon: trident. Clerics of Nerisael rise no higher than 7th level. They time their ceremonies to the highest and lowest tides.
 
 **Nature.** The elven god of the sea, wise in its currents, creatures and moods. He is curious, kindly and fiercely protective of those who sail or swim under his care.
 
@@ -1705,9 +1705,9 @@ Sashelas always knows where food or enemies can be found beneath the waves. Twen
 
 **Worship and cults.** Saltmere's water elves above all, and sea elves everywhere. Water elf sailors pour a cup of fresh water into the sea before a voyage.
 
-**Relationships.** Corellon's ally among the elven gods.
+**Relationships.** Laevenar's ally among the elven gods.
 
-**Hooks.** A Saltmere ship's sea elf navigator refuses to sail past a certain reef, and won't say why. A dolphin follows the adventurers' ship for three days, then leads it off course. A pearl from Deep Sashelas's palace is offered for sale in a Glasshaven market.
+**Hooks.** A Saltmere ship's sea elf navigator refuses to sail past a certain reef, and won't say why. A dolphin follows the adventurers' ship for three days, then leads it off course. A pearl from Nerisael's palace is offered for sale in a Glasshaven market.
 
 ### Aelvorn
 
@@ -1719,9 +1719,9 @@ AC −3 \[22\], HD 24 (290 hp), Att 2 × staff of light (3d10 +6) or 2 × longbo
 
 **Casts as:** cleric 16, magic-user 14, illusionist 12; fights as fighter 12. **Spheres:** the shadow elves, hidden light, endurance, memory. **Symbol:** a white star of crystal on black. **Worshippers:** the shadow elves. **Spell immunity:** 70%.
 
-Aelvorn is the god of the shadow elves, and they made him. When Lolth drowned Umbreth in lava (1290 BC), the elves who survived fled into the deepest tunnels beneath the Shattered Reach, with no god willing to hear them. For nearly two hundred years they prayed into the dark, and in 1104 BC, in the great cavern they named Starhollow, their prayers were answered by a god of their own. He appears as a tall, pale elf with white hair and eyes like lamps, or as a cold light moving through the stone. He is patient, watchful, and jealous: a god of the light that survives underground, of endurance, and of the long memory of wrongs. He has never forgiven the surface elves for living in the sun while his people suffered, and he promises the shadow elves that one day they will walk under the sky again. Aelvorn is new to this book.
+Aelvorn is the god of the shadow elves, and they made him. When Ixmorra drowned Umbreth in lava (1290 BC), the elves who survived fled into the deepest tunnels beneath the Shattered Reach, with no god willing to hear them. For nearly two hundred years they prayed into the dark, and in 1104 BC, in the great cavern they named Starhollow, their prayers were answered by a god of their own. He appears as a tall, pale elf with white hair and eyes like lamps, or as a cold light moving through the stone. He is patient, watchful, and jealous: a god of the light that survives underground, of endurance, and of the long memory of wrongs. He has never forgiven the surface elves for living in the sun while his people suffered, and he promises the shadow elves that one day they will walk under the sky again. Aelvorn is new to this book.
 
-**Powers.** Aelvorn sees perfectly in total darkness and hears every word spoken in the shadow elves' caverns. Once per round he can shine a beam of white light from his staff: undead and creatures of the deep take 3d10 damage, and any other creature it strikes must save vs. spells or be blinded for 1d6 turns. Once per day he can fill a cavern with gentle light that heals every shadow elf within it of 2d8 hp. Spiders will not approach him, and Lolth's servants within 60' of him must save vs. spells or flee. He regenerates 3 hp per round while touching living crystal.
+**Powers.** Aelvorn sees perfectly in total darkness and hears every word spoken in the shadow elves' caverns. Once per round he can shine a beam of white light from his staff: undead and creatures of the deep take 3d10 damage, and any other creature it strikes must save vs. spells or be blinded for 1d6 turns. Once per day he can fill a cavern with gentle light that heals every shadow elf within it of 2d8 hp. Spiders will not approach him, and Ixmorra's servants within 60' of him must save vs. spells or flee. He regenerates 3 hp per round while touching living crystal.
 
 **Clerics.** Must be Neutral. Favored weapon: staff. Shadow elf shamans of Aelvorn (see the GM's Book, *Shadow-elf shamans*) rise no higher than 9th level, higher than the surface elves' clergy, because their god lives so close to his people. The shamans have chosen the shadow elves' kings ever since Ivrandor (1040 BC), and every king is crowned at Aelvorn's temple. Their teaching is that Aelvorn is older than the sun; only the eldest shamans know that he was born of their ancestors' prayers, and they guard that secret closely.
 
@@ -1731,13 +1731,13 @@ Aelvorn is the god of the shadow elves, and they made him. When Lolth drowned Um
 
 **Worship and cults.** Every shadow elf city keeps a temple of living crystal, and every king is crowned in the temple at Starhollow. The shamans read his will in the light the crystals give, and teach that the shadow elves will one day walk under the true sun again.
 
-**Relationships.** Lolth's enemy, and the shadow elves' answer to her. He has no dealings with Corellon or the surface elves' gods, who left his people in the dark, and he has never forgiven them.
+**Relationships.** Ixmorra's enemy, and the shadow elves' answer to her. He has no dealings with Laevenar or the surface elves' gods, who left his people in the dark, and he has never forgiven them.
 
 **Hooks.** A crystal in Aelvorn's temple has gone dark, and the shamans blame a surface elf who was seen near it. A shadow elf shaman wants the party to carry a shard of living crystal up into sunlight, to see what it does.
 
-### Garl Glittergold
+### Ormund Brightvein
 
-**Garl Glittergold** (the Joker) · *Greater god* · Lawful
+**Ormund Brightvein** (the Joker) · *Greater god* · Lawful
 
 AC −2 \[21\], HD 30 (350 hp), Att 3 attacks every 2 rounds × Arumdina (3d10 +8), THAC0 2 \[+17\], MV 120' (40'), SV D2 W2 P2 B2 S2, ML 12, AL Lawful, XP —
 
@@ -1761,13 +1761,13 @@ Garl appears as a handsome, golden-skinned gnome whose eyes are always-changing 
 
 **Worship and cults.** Every gnome community. Gnomish craftsmen hide a tiny joke somewhere in every piece they make, for him.
 
-**Relationships.** Yondalla's friend. Kurtulmak, the kobolds' god, is his enemy.
+**Relationships.** Odalie's friend. Tikkazul, the kobolds' god, is his enemy.
 
 **Hooks.** A Brasshollow prank goes badly wrong and an Aurelian noble demands satisfaction. A gnome claims the kobold warrens of the Fjordlands still hold his ancestors' lost treasures. A gem with a gnome's laugh trapped inside is found in a dragon's hoard.
 
-### Yondalla
+### Odalie
 
-**Yondalla** (the Provider and Protector) · *Greater god* · Lawful
+**Odalie** (the Provider and Protector) · *Greater god* · Lawful
 
 AC 2 \[17\], HD 30 (350 hp), Att 3 attacks every 2 rounds × weapon, THAC0 2 \[+17\], MV 120' (40'), SV D2 W2 P2 B2 S2, ML 12, AL Lawful, XP —
 
@@ -1775,11 +1775,11 @@ AC 2 \[17\], HD 30 (350 hp), Att 3 attacks every 2 rounds × weapon, THAC0 2 \[+
 
 **Casts as:** cleric 12, druid 12, illusionist 25; fights as fighter 10; thief 15. **Spheres:** halflings, fertility, growth, protection. **Symbol:** a shield. **Worshippers:** halflings. **Spell immunity:** 75%.
 
-Yondalla has two aspects. As the **Provider**, she makes barren things fertile, and she can make plants and animals grow as fast as she pleases. As the **Protector**, she wards off evil and gives halflings the strength to defend their homes, using her illusions to shield her people. Halflings keep one day a week as **safeday**, a day of rest and play in her honor. In the Five Hollows, the sheriffs' four great feasts each year are also holy days of Yondalla.
+Odalie has two aspects. As the **Provider**, she makes barren things fertile, and she can make plants and animals grow as fast as she pleases. As the **Protector**, she wards off evil and gives halflings the strength to defend their homes, using her illusions to shield her people. Halflings keep one day a week as **safeday**, a day of rest and play in her honor. In the Five Hollows, the sheriffs' four great feasts each year are also holy days of Odalie.
 
-**Powers.** Once per round, with a wave of her hand, Yondalla can wither a creature as if struck by three charges from a staff of withering: 1d4+1 damage, 10 years of aging, and one limb shriveled and useless. There is no saving throw.
+**Powers.** Once per round, with a wave of her hand, Odalie can wither a creature as if struck by three charges from a staff of withering: 1d4+1 damage, 10 years of aging, and one limb shriveled and useless. There is no saving throw.
 
-**Clerics.** Must be Lawful. Favored weapon: short sword. Halfling clerics of Yondalla rise no higher than 5th level.
+**Clerics.** Must be Lawful. Favored weapon: short sword. Halfling clerics of Odalie rise no higher than 5th level.
 
 **Nature.** The mother of the halflings, warm as the Provider and fierce as the Protector.
 
@@ -1793,19 +1793,19 @@ Yondalla has two aspects. As the **Provider**, she makes barren things fertile, 
 
 **Worship and cults.** Every Hollowfolk household keeps a small shrine to her by the hearth. Sheriffs and clan masters honor the Protector; farmers and families, the Provider.
 
-**Relationships.** A friend to Garl Glittergold and the gnomes.
+**Relationships.** A friend to Ormund Brightvein and the gnomes.
 
 **Hooks.** A Hollow's harvest fails for the first time in living memory, and the clan masters fear the Provider has turned away. A Protector's shield, carried in the Second Rising, has been stolen from a Hollow's Moothall. A Hollowfolk village's horn of plenty, the centerpiece of its harvest festival, is stolen a week before the feast.
 
 ### Humanoid gods
 
-These gods rule the outcasts and monsters of the Shattered Reach. They hate each other almost as much as they hate the demihumans, and the endless spirit war between Gruumsh's orcs and Maglubiyet's goblins is a mirror of the tribal raids in the badlands.
+These gods rule the outcasts and monsters of the Shattered Reach. They hate each other almost as much as they hate the demihumans, and the endless spirit war between Vashnak's orcs and Skreggoth's goblins is a mirror of the tribal raids in the badlands.
 
 Humanoid shamans use the Shaman class (see the GM's Book, *Humanoid shamans*) or the cleric class. They gain hit points and fighting ability as they rise in level, as *Deities & Demigods* describes; in play, use the creature's own HD and add 1 HD per 2 shaman levels. Their gods answer them; the Unmade sometimes answer instead, when a shaman reaches too deep.
 
-### Gruumsh
+### Vashnak
 
-**Gruumsh** (He-Who-Never-Sleeps) · *Greater god* · Chaotic
+**Vashnak** (He-Who-Never-Sleeps) · *Greater god* · Chaotic
 
 AC −1 \[20\], HD 30 (350 hp), Att 1 × spear (3d10 +10 + paralysis), THAC0 2 \[+17\], MV 120' (40'), SV D2 W2 P2 B2 S2, ML 12, AL Chaotic, XP —
 
@@ -1813,27 +1813,27 @@ AC −1 \[20\], HD 30 (350 hp), Att 1 × spear (3d10 +10 + paralysis), THAC0 2 \
 
 **Casts as:** cleric 15 (destructive spells only), magic-user 6; assassin 8. **Spheres:** orcs, war, conquest, survival. **Symbol:** an unwinking eye. **Worshippers:** orcs. **Spell immunity:** 75%.
 
-Gruumsh is the chief of the orc gods, a huge one-eyed orc in black plate who carries a flaming torch in one hand and a great iron spear in the other. Ordinary orcs never speak his name and call him He-Who-Watches instead, believing his single eye judges every one of them. In the afterlife, his spirit army of orcs wars forever against Maglubiyet's goblins, and the orcs always win, though the goblin spirits always re-form.
+Vashnak is the chief of the orc gods, a huge one-eyed orc in black plate who carries a flaming torch in one hand and a great iron spear in the other. Ordinary orcs never speak his name and call him He-Who-Watches instead, believing his single eye judges every one of them. In the afterlife, his spirit army of orcs wars forever against Skreggoth's goblins, and the orcs always win, though the goblin spirits always re-form.
 
-**Powers.** Gruumsh's spear is a +5 weapon; anyone it hits must save vs. paralysis at −4 or be paralyzed.
+**Powers.** Vashnak's spear is a +5 weapon; anyone it hits must save vs. paralysis at −4 or be paralyzed.
 
-**Clerics.** Must be Chaotic. Favored weapon: spear. An orc who would become Gruumsh's shaman must put out their own left eye. The god demands blood, preferably from humans or demihumans, and best of all from elves. Orc shamans rise no higher than 5th level.
+**Clerics.** Must be Chaotic. Favored weapon: spear. An orc who would become Vashnak's shaman must put out their own left eye. The god demands blood, preferably from humans or demihumans, and best of all from elves. Orc shamans rise no higher than 5th level.
 
 **Nature.** War, conquest and hatred, especially of elves. He is never satisfied, and he judges every orc by one measure: what it took by force.
 
-**Realm.** A battlefield that never ends, where his spirit army wars with Maglubiyet's goblins.
+**Realm.** A battlefield that never ends, where his spirit army wars with Skreggoth's goblins.
 
-**In the Charted World.** The one-eyed war-god every humanoid horde has marched under, from Gorvak's Great Horde (1725 BC) to Queen Mozgra's (493 BC). The dwarves remember Stonegate Pass as Moradin's victory over his people. In 1200 AC the Veiled Master will court Durgash's tribes in his name.
+**In the Charted World.** The one-eyed war-god every humanoid horde has marched under, from Gorvak's Great Horde (1725 BC) to Queen Mozgra's (493 BC). The dwarves remember Stonegate Pass as Thrunvald's victory over his people. In 1200 AC the Veiled Master will court Durgash's tribes in his name.
 
 **Worship and cults.** Every orc tribe has its one-eyed shamans, and every horde has marched under his banner. In Durgash's Legion his shamans are powerful and jealous of their power.
 
-**Relationships.** Corellon's ancient enemy, who put out his eye in the tales. Maglubiyet's rival, Grokhar's scorner, and Clanggedin's foe at every gate.
+**Relationships.** Laevenar's ancient enemy, who put out his eye in the tales. Skreggoth's rival, Grokhar's scorner, and Clanggedin's foe at every gate.
 
-**Hooks.** An orc who has just put out his eye to become Gruumsh's shaman claims a vision of the Legion marching on Callowmere. Gruumsh's shamans and Grokhar's are close to open war inside the Legion, and Durgash wants it stopped quietly.
+**Hooks.** An orc who has just put out his eye to become Vashnak's shaman claims a vision of the Legion marching on Callowmere. Vashnak's shamans and Grokhar's are close to open war inside the Legion, and Durgash wants it stopped quietly.
 
-### Maglubiyet
+### Skreggoth
 
-**Maglubiyet** (the Mighty One, Lord of the Depths and Darkness) · *Greater god* · Chaotic
+**Skreggoth** (the Mighty One, Lord of the Depths and Darkness) · *Greater god* · Chaotic
 
 AC −2 \[21\], HD 30 (350 hp), Att 2 × axe (2d10), THAC0 2 \[+17\], MV 120' (40'), SV D2 W2 P2 B2 S2, ML 12, AL Chaotic, XP —
 
@@ -1841,23 +1841,23 @@ AC −2 \[21\], HD 30 (350 hp), Att 2 × axe (2d10), THAC0 2 \[+17\], MV 120' (4
 
 **Casts as:** cleric 10, illusionist 6; assassin 10. **Spheres:** goblins, hobgoblins, war, rulership. **Symbol:** a bloody axe. **Worshippers:** goblins and hobgoblins. **Spell immunity:** 50%.
 
-Maglubiyet is a huge black goblin with red flames for eyes, sharp fangs, and clawed hands. He is a war god and a great general, and he rules the other goblin gods with an iron hand. He commands the goblin spirit armies in their endless war against Gruumsh's orcs, and his shamans insist he wins every battle. Some referees may prefer to keep him Lawful, as a tyrant of order.
+Skreggoth is a huge black goblin with red flames for eyes, sharp fangs, and clawed hands. He is a war god and a great general, and he rules the other goblin gods with an iron hand. He commands the goblin spirit armies in their endless war against Vashnak's orcs, and his shamans insist he wins every battle. Some referees may prefer to keep him Lawful, as a tyrant of order.
 
-**Clerics.** Must be Chaotic. Favored weapon: battle axe. Maglubiyet demands the sacrifice of creatures with souls, offered on nights of the new moon. Goblin and hobgoblin shamans rise no higher than 7th level.
+**Clerics.** Must be Chaotic. Favored weapon: battle axe. Skreggoth demands the sacrifice of creatures with souls, offered on nights of the new moon. Goblin and hobgoblin shamans rise no higher than 7th level.
 
 **Nature.** Order through terror: the goblin war-god who rules his kind with an iron hand and expects every goblin to rule those beneath it the same way.
 
-**Realm.** A dark, endless battlefield, where his goblin spirits fight Gruumsh's orcs forever.
+**Realm.** A dark, endless battlefield, where his goblin spirits fight Vashnak's orcs forever.
 
 **Worship and cults.** Every goblin and hobgoblin tribe, with sacrifices on nights of the new moon. In the Shattered Reach his shamans are the Legion's drillmasters in all but name.
 
-**Relationships.** Gruumsh's rival. He rules the lesser goblin gods, and hates every god of the dwarves and gnomes.
+**Relationships.** Vashnak's rival. He rules the lesser goblin gods, and hates every god of the dwarves and gnomes.
 
-**Hooks.** A goblin tribe in the Reach has captured travelers for a new-moon sacrifice, and the moon is three days off. A hobgoblin officer of the Legion, sworn to Maglubiyet, wants to defect, and brings drill-books Durgash would kill to keep.
+**Hooks.** A goblin tribe in the Reach has captured travelers for a new-moon sacrifice, and the moon is three days off. A hobgoblin officer of the Legion, sworn to Skreggoth, wants to defect, and brings drill-books Durgash would kill to keep.
 
-### Kurtulmak
+### Tikkazul
 
-**Kurtulmak** (the Kobold King) · *Lesser god* · Chaotic
+**Tikkazul** (the Kobold King) · *Lesser god* · Chaotic
 
 AC 0 \[19\], HD 24 (219 hp), Att 1 × spear (2d12 +10) and 1 × tail sting (1d6 + poison), THAC0 4 \[+15\], MV 120' (40'), SV D3 W3 P3 B3 S3, ML 12, AL Chaotic, XP —
 
@@ -1865,9 +1865,9 @@ AC 0 \[19\], HD 24 (219 hp), Att 1 × spear (2d12 +10) and 1 × tail sting (1d6 
 
 **Casts as:** cleric 10; assassin 12. **Spheres:** kobolds, mining, ambush, war. **Symbol:** a gnome's skull. **Worshippers:** kobolds. **Spell immunity:** 55%.
 
-Kurtulmak is a giant kobold with steel scales and a poisonous tail. He taught the first kobolds to mine, to lay ambushes, and to loot, and he hates all life except his own people. Above all he hates gnomes, since Garl Glittergold buried him under his own cavern, and he can smell a gnome a mile away.
+Tikkazul is a giant kobold with steel scales and a poisonous tail. He taught the first kobolds to mine, to lay ambushes, and to loot, and he hates all life except his own people. Above all he hates gnomes, since Ormund Brightvein buried him under his own cavern, and he can smell a gnome a mile away.
 
-**Powers.** Kurtulmak's spear is +4. His tail sting forces a save vs. poison or death. He gives off an aura of fear: enemies within 10' must save vs. spells or flee (gnomes save at −4). The scent of a gnome drives him into a killing frenzy.
+**Powers.** Tikkazul's spear is +4. His tail sting forces a save vs. poison or death. He gives off an aura of fear: enemies within 10' must save vs. spells or flee (gnomes save at −4). The scent of a gnome drives him into a killing frenzy.
 
 **Clerics.** Must be Chaotic. Favored weapon: spear. Kobold shamans wear orange robes with a white skull on the chest. They rise no higher than 5th level.
 
@@ -1875,9 +1875,9 @@ Kurtulmak is a giant kobold with steel scales and a poisonous tail. He taught th
 
 **In the Charted World.** The kobolds of the Fennick Hills worship him, and the Fennick Hills are where the gnomes of Brasshollow dig. Every gnome in Brasshollow knows the kobolds are there, and every kobold shaman knows to the yard where Brasshollow's deepest gallery ends.
 
-**Worship and cults.** Every kobold warren, with orange-robed shamans and offerings of stolen goods. Kobolds also creep into Tiamat's cults, and some say Kurtulmak serves her.
+**Worship and cults.** Every kobold warren, with orange-robed shamans and offerings of stolen goods. Kobolds also creep into Ashkarra's cults, and some say Tikkazul serves her.
 
-**Relationships.** Garl Glittergold's enemy, who buried him in his own cavern, and every gnome's. He fawns on Tiamat.
+**Relationships.** Ormund Brightvein's enemy, who buried him in his own cavern, and every gnome's. He fawns on Ashkarra.
 
 **Hooks.** A gnome mine has gone quiet, and the tunnels are full of new traps. A kobold shaman in orange offers the party a map to a gnome vault, at half shares.
 
@@ -1959,7 +1959,7 @@ Laogzed looks like a cross between a toad and a lizard, covered in loose patches
 
 **Hooks.** A troglodyte, alone and shedding, has come up into a Deepcairn mine and begs for help in a language of clicks.
 
-**Gnolls.** Gnolls have no god of their own in *Deities & Demigods*. They serve **Yeenoghu**, a demon prince from the *Monster Manual*, out of fear. His symbol is a triple flail, and every gnoll shaman carries one. Gnoll shamans rise no higher than 5th level.
+**Gnolls.** Gnolls have no god of their own in *Deities & Demigods*. They serve **Hargosh**, a demon prince from the *Monster Manual*, out of fear. His symbol is a triple flail, and every gnoll shaman carries one. Gnoll shamans rise no higher than 5th level.
 
 ### Grokhar
 
@@ -1975,13 +1975,13 @@ Grokhar was a mortal orc king, and he is the only humanoid god known to have bee
 
 **Powers.** Grokhar's war cry gives every orc within 120' +2 to hit and morale 12 for 1 turn. He cannot be surprised, and he rides and shoots as if born in the saddle. Once in a generation, when his people must move or die, he sends a floating gri-gri to lead them, and it always points toward plunder. As a demigod, he can be harmed only by +1 or better weapons and regenerates 1 hp per round.
 
-**Clerics.** Must be Chaotic. Favored weapon: short bow. Painted Orc shamans wear red war paint and carry gri-gri; they rise no higher than 5th level. Gruumsh's shamans call Grokhar an upstart and a usurper, and the two cults feud bitterly in King Durgash's Legion.
+**Clerics.** Must be Chaotic. Favored weapon: short bow. Painted Orc shamans wear red war paint and carry gri-gri; they rise no higher than 5th level. Vashnak's shamans call Grokhar an upstart and a usurper, and the two cults feud bitterly in King Durgash's Legion.
 
 **Realm.** None of his own. His spirit rides with the Painted Orcs, and they say he sleeps under the hill where they buried him.
 
 **Worship and cults.** The Painted Orcs, in red war paint, around their gri-gri. They say freely that their king became a god; few outsiders believe them.
 
-**Relationships.** Gruumsh's rival for the Legion's orcs, whose shamans scorn him. He has never forgiven the ogres who killed his Great Shaman.
+**Relationships.** Vashnak's rival for the Legion's orcs, whose shamans scorn him. He has never forgiven the ogres who killed his Great Shaman.
 
 **Hooks.** A floating gri-gri drifts over a Painted Orc camp, and the whole tribe packs up to follow it. An ogre clan in the Reach is being hunted down one by one, and the hunters wear red paint.
 
@@ -1999,7 +1999,7 @@ AC 2 \[17\] or better, HD 24 (290 hp), Att varies by form; as a centaur, 1 × bo
 
 **Casts as:** cleric 14, druid 14, illusionist 10; bard 9. **Spheres:** the balance of nature, forests, the hunt. **Symbol:** an oak growing from an acorn. **Worshippers:** centaurs, satyrs, and some neutral wood elves. **Spell immunity:** 35%.
 
-Skerrit is the guiding hand of nature that keeps everything in balance, providing prey for hunters and food for the hunted. He can take the form of any forest creature and can briefly possess plants and animals to carry out his will. Centaurs picture him as the perfect centaur, and they worship him with dances and mock hunts on every night of the full moon. In Sylvaine, the more neutral elves honor him alongside Rillifane.
+Skerrit is the guiding hand of nature that keeps everything in balance, providing prey for hunters and food for the hunted. He can take the form of any forest creature and can briefly possess plants and animals to carry out his will. Centaurs picture him as the perfect centaur, and they worship him with dances and mock hunts on every night of the full moon. In Sylvaine, the more neutral elves honor him alongside Yrranel.
 
 **Powers.** In a forest, everyone attacking Skerrit takes −4 to hit as branches move to block their blows. His spear is +3.
 
@@ -2109,9 +2109,9 @@ Sekolah always appears as a giant white shark. Sahuagin say he swims in the deep
 
 **Hooks.** A Corallis fishing village wants the party to guard the reef during the sahuagin's holy tide, when the weak and old are fed to the sharks, and some of this year's weak are human captives.
 
-### Lolth
+### Ixmorra
 
-**Lolth** (the Spider Queen) · *Lesser god* · Chaotic
+**Ixmorra** (the Weaver) · *Lesser god* · Chaotic
 
 Spider form: AC −10 \[29\], HD 20 (66 hp), Att 1 × bite (4d4 + poison) and webs, THAC0 4 \[+15\], MV 10' (3') / on webs 90' (30'), SV D3 W3 P3 B3 S3, ML 12, AL Chaotic, XP —
 
@@ -2121,19 +2121,19 @@ Humanoid form: AC −2 \[21\], Att 1 × weapon, MV 150' (50'); otherwise as abov
 
 **Casts as:** cleric 16 and magic-user 14, in humanoid form only. **Spheres:** the drow, spiders, darkness, intrigue. **Symbol:** a spider. **Worshippers:** the dark elves. **Spell immunity:** 70%.
 
-Lolth was once a demon princess, until the prayers of elves lost in the dark made her a goddess. She appears as a giant black widow spider in the mortal world, or as a beautiful dark elf. In the Charted World she was a demon princess with one forgotten temple beneath the Shattered Reach, until the elves who fled Veyrecourt's cataclysm into the darkness found it. They had no other god to pray to, and their prayers made her one. They built the city of Umbreth around her temple beneath the Shattered Reach (1420 BC), and she betrayed them, as she always does, drowning Umbreth in lava (1290 BC). The survivors became the shadow elves and turned from her, but some of their outcasts still hear her whispering in the dark. This history is new to this book.
+Ixmorra was once a demon princess, until the prayers of elves lost in the dark made her a goddess. She appears as a giant black widow spider in the mortal world, or as a beautiful dark elf. In the Charted World she was a demon princess with one forgotten temple beneath the Shattered Reach, until the elves who fled Veyrecourt's cataclysm into the darkness found it. They had no other god to pray to, and their prayers made her one. They built the city of Umbreth around her temple beneath the Shattered Reach (1420 BC), and she betrayed them, as she always does, drowning Umbreth in lava (1290 BC). The survivors became the shadow elves and turned from her, but some of their outcasts still hear her whispering in the dark. This history is new to this book.
 
-**Powers.** In spider form, Lolth spins webs 30' long that work like *web* and deal 1d4 damage per round from their poison. Her bite forces a save vs. poison at −4 or death. At will, one per round, she can use *comprehend languages*, *confusion* (on a creature she looks at), *darkness* (10' radius), *dispel magic*, *teleport* (without error), *tongues*, and *true seeing*; twice per day she can use *phase door* (treat as *dimension door*), *read magic*, and change shape. Once per day she can open a gate to bring a demon (66% chance of success), and she can summon spiders: roll 1d10 for 1d8+8 large spiders (1–2), 1d6+6 huge spiders (3–5), 2d4 giant spiders (6–9), or 1d4 phase spiders (10). She can converse with all spiders, and they obey her. She can heal herself fully three times per day.
+**Powers.** In spider form, Ixmorra spins webs 30' long that work like *web* and deal 1d4 damage per round from their poison. Her bite forces a save vs. poison at −4 or death. At will, one per round, she can use *comprehend languages*, *confusion* (on a creature she looks at), *darkness* (10' radius), *dispel magic*, *teleport* (without error), *tongues*, and *true seeing*; twice per day she can use *phase door* (treat as *dimension door*), *read magic*, and change shape. Once per day she can open a gate to bring a demon (66% chance of success), and she can summon spiders: roll 1d10 for 1d8+8 large spiders (1–2), 1d6+6 huge spiders (3–5), 2d4 giant spiders (6–9), or 1d4 phase spiders (10). She can converse with all spiders, and they obey her. She can heal herself fully three times per day.
 
 Only silver or +1 or better weapons can harm her. Cold, lightning, and gas attacks do half damage. Holy water deals 6 damage from a splash or 3d6+3 from a direct hit.
 
 **Clerics.** Must be Chaotic. Favored weapon: dagger. Her clerics are shadow elf outcasts, almost all of them women, and with Wisdom 18 they can rise as high as 14th level. They sacrifice both blood and treasure to her.
 
-**In the Charted World.** Lolth is a goddess because the elves made her one, and they stopped. For more than two thousand years she has lived on the prayers of a few outcasts. She wants back the people who made her, and she whispers to every shadow elf who has quarreled with the shamans of Aelvorn. Her outcasts are behind the things that go missing from the edges of Sylvaine, and they leave the things to be blamed on the shamans' king. She has never forgiven Aelvorn for being the god they chose instead.
+**In the Charted World.** Ixmorra is a goddess because the elves made her one, and they stopped. For more than two thousand years she has lived on the prayers of a few outcasts. She wants back the people who made her, and she whispers to every shadow elf who has quarreled with the shamans of Aelvorn. Her outcasts are behind the things that go missing from the edges of Sylvaine, and they leave the things to be blamed on the shamans' king. She has never forgiven Aelvorn for being the god they chose instead.
 
 **Hooks.** A shadow elf exile hires the party to escort her to the surface. On the way she sings in her sleep, in a language no living elf speaks. A spider the size of a dog has spun a web across the door of a Sylvaine treehouse, and the elves inside will not cut it, because the web spells out a name.
 
-**Demon princes.** The book lists several *Monster Manual* and *Fiend Folio* beings as lesser gods with rare worshippers, including Demogorgon (worshipped by ixitxachitl), Juiblex, Orcus, and Yeenoghu. The fire giants follow Surtur and the frost giants Thrym, both found in the Norse pantheon.
+**Demon princes.** The book lists several *Monster Manual* and *Fiend Folio* beings as lesser gods with rare worshippers, including Ommerath (worshipped by ixitxachitl), Juiblex, Sepulgaar, and Hargosh. The fire giants follow Surtur and the frost giants Thrym, both found in the Norse pantheon.
 
 <!-- plate: 253_plate_nonhuman_faiths.jpg -->
 
@@ -5506,7 +5506,7 @@ The Spider God appears as a giant black spider, 18' at the shoulder, and delight
 
 **Clerics.** Must be Chaotic. Favored weapon: dagger. For every ten sacrifices, the god rewards a cleric with a pet large spider.
 
-**In the Charted World.** Its temple stands in the salt marsh at the edge of the Mirefen, among the salt spiders' webs. It is not Lolth, though Lolth's outcasts have come to look at it. The Spider God's clerics take their sacrifices from the river barges that pass the marsh.
+**In the Charted World.** Its temple stands in the salt marsh at the edge of the Mirefen, among the salt spiders' webs. It is not Ixmorra, though Ixmorra's outcasts have come to look at it. The Spider God's clerics take their sacrifices from the river barges that pass the marsh.
 
 **Hooks.** A river barge has come up out of the south with its crew cocooned in white silk and still breathing.
 
@@ -5608,7 +5608,7 @@ The water cobra is invisible in water, because it can change color to match what
 
 ## The Lords of Death
 
-The Land of the Dead is ruled jointly by a council of gods, one for each great human people: **Hades** (Aurelion; the Greek gods), **Osiris** (Nekhara and Amaret; the gods of Amaret), **Hel** (Fjordlands; the Norse gods), **Arawn** (the Tuath; the Celtic gods), **Erlik Khan** (Torghul; the Eternal Sky), **Mictlantecuhtli** (the south; the gods of the Mistveil Isles), **the Judge of the Dead** (Kesaria) and **Manat** (Qasirah; the Oasis Cities). Milu sits for Corallis's island dead, though the others treat him as a junior member. Their agent, **the Collector**, carries out the dying they decree. The dead go to the gods of the faith they followed in life; where a faith has no god of the dead, its chief power receives them. Elves pass to Corellon, dwarves to Moradin's forge, halflings to Yondalla; the Unmade claim the souls of those who served them.
+The Land of the Dead is ruled jointly by a council of gods, one for each great human people: **Hades** (Aurelion; the Greek gods), **Osiris** (Nekhara and Amaret; the gods of Amaret), **Hel** (Fjordlands; the Norse gods), **Arawn** (the Tuath; the Celtic gods), **Erlik Khan** (Torghul; the Eternal Sky), **Mictlantecuhtli** (the south; the gods of the Mistveil Isles), **the Judge of the Dead** (Kesaria) and **Manat** (Qasirah; the Oasis Cities). Milu sits for Corallis's island dead, though the others treat him as a junior member. Their agent, **the Collector**, carries out the dying they decree. The dead go to the gods of the faith they followed in life; where a faith has no god of the dead, its chief power receives them. Elves pass to Laevenar, dwarves to Thrunvald's forge, halflings to Odalie; the Unmade claim the souls of those who served them.
 
 Each Lord of Death is described with its own pantheon, as listed above. The Judge of the Dead belongs to no pantheon in this book, and the Collector, which Callowmere worships as Death, is the council's servant rather than its member; both are described here.
 
@@ -5680,65 +5680,65 @@ AC −1 \[20\], HD 19 (229 hp), Att 2 × mace (2d6 +9) or 1 × noose (see below)
 
 ## The Dragon Powers
 
-Two great dragons stand apart from the other gods, born of the prayers of dragonkind itself, and every dragon in the world owes something to one or the other. **Tiamat** is Chaotic and **Bahamut** is Lawful; their enmity is as old as the War of the Gods. Both remember what the Ysari did to dragonkind.
+Two great dragons stand apart from the other gods, born of the prayers of dragonkind itself, and every dragon in the world owes something to one or the other. **Ashkarra** is Chaotic and **Orvathen** is Lawful; their enmity is as old as the War of the Gods. Both remember what the Ysari did to dragonkind.
 
-**Dragon powers in play.** Tiamat and Bahamut are not ranked like the gods. They have the powers common to all gods and demigods (see *Using Deities in Play*), except that they send no aspects; they can be harmed only by +1 or better weapons, and they do not regenerate.
+**Dragon powers in play.** Ashkarra and Orvathen are not ranked like the gods. They have the powers common to all gods and demigods (see *Using Deities in Play*), except that they send no aspects; they can be harmed only by +1 or better weapons, and they do not regenerate.
 
-### Tiamat
+### Ashkarra
 
 **Nature.** The mother of all evil dragonkind, who hoards treasure as passionately as she hates the good. She is a power in her own right and answers to no one. She forgets nothing, and forgives less.
 
-**Appearance.** A vast dragon with five heads: white, black, green, blue and red. Each head's color runs down its neck in stripes along her back, blending into gray, blue-green and purple before merging into a muddy, dark brown tail. Each head can bite, breathe or cast spells, and her tail stings. If all five heads are silenced, or her total damage reaches her hit points, she is driven back to her own plane rather than slain.
+**Appearance.** A vast dragon with four heads on long necks: ash-gray, ember-red, verdigris-green and bone-white. The colors run down her back in bands and darken into a tail the color of old soot. Each head can bite, breathe or cast spells, and her tail stings. If all four heads are silenced, or her total damage reaches her hit points, she is driven back to her own plane rather than slain.
 
-**Realm.** Her lair in a realm of her own, where she spawns evil dragons and guards her hoard. Five huge dragons, one of each color, attend her. She seldom leaves, except to set a new dragon loose in the world or to seek fresh plunder.
+**Realm.** Her lair in a realm of her own, where she spawns evil dragons and guards her hoard. Four huge dragons, one of each head's color, attend her. She seldom leaves, except to set a new dragon loose in the world or to seek fresh plunder.
 
-**Symbol and associations.** A five-headed dragon. Hoards, eggs, the five colors, poison, lightning, frost, flame and acid.
+**Symbol and associations.** A four-headed dragon. Hoards, eggs, ash, ember, verdigris and bone; smoke, flame, acid and frost.
 
-**In the Charted World.** Tiamat holds an ancient grievance against the Ysari, who enslaved her children as Ys-Morath's bound dragons: harnessed to ships, bound into hulls, and finally burned as the fire of the Working of the Unending Crown. She may hate Cthuga as well, since Ys-Morath's red dragons burned in its fire. She watches Starwatch Isle's dragon ships with fury. They are driven by fire elementals rather than bound dragons, but they are built from Ysari designs, and that is enough. Should the sleeping Ysari ever stir, she wants to be there.
+**In the Charted World.** Ashkarra holds an ancient grievance against the Ysari, who enslaved her children as Ys-Morath's bound dragons: harnessed to ships, bound into hulls, and finally burned as the fire of the Working of the Unending Crown. She may hate Cthuga as well, since Ys-Morath's red dragons burned in its fire. She watches Starwatch Isle's dragon ships with fury. They are driven by fire elementals rather than bound dragons, but they are built from Ysari designs, and that is enough. Should the sleeping Ysari ever stir, she wants to be there.
 
 **Worship and cults.** Evil dragons revere her as their mother. A few mortals worship her too: kobold tribes, lizard-kin and dragon cults who hope to share in her hoards.
 
-**Relationships.** Bahamut's eternal enemy. She hates the Ysari and may hate Cthuga. Ithaqua's northern cults keep white dragons, which Tiamat regards as theft.
+**Relationships.** Orvathen's eternal enemy. She hates the Ysari and may hate Cthuga. Ithaqua's northern cults keep white dragons, which Ashkarra regards as theft.
 
-**Hooks.** A red dragon emerges from long sleep with a question: where are the Ysari? A Corallis dragon ship is attacked by five dragons of five colors. A dragon cult offers a fortune for any fragment of Ysari shipcraft, which it means to destroy.
+**Hooks.** A red dragon emerges from long sleep with a question: where are the Ysari? A Corallis dragon ship is attacked by four dragons of four colors. A dragon cult offers a fortune for any fragment of Ysari shipcraft, which it means to destroy.
 
-**Statistics.** Tiamat · *Dragon power* · Chaotic
+**Statistics.** Ashkarra · *Dragon power* · Chaotic
 
-AC 0 \[19\], HD 16 (128 hp), Att 5 × bite (white 2d8, black 3d6, green 2d10, blue 3d8, red 3d10) and 1 × tail sting (1d6 + poison), THAC0 8 \[+11\], MV 60' (20'), fly 180' (60'), SV D4 W5 P6 B5 S8, ML 12, AL Chaotic, XP —
+AC 0 \[19\], HD 16 (128 hp), Att 4 × bite (ash-gray 2d8, ember-red 3d10, verdigris 2d10, bone-white 3d6) and 1 × tail sting (1d6 + poison), THAC0 8 \[+11\], MV 60' (20'), fly 180' (60'), SV D4 W5 P6 B5 S8, ML 12, AL Chaotic, XP —
 
-**Casts as:** each head casts two spells a day as a magic-user: white two 1st-level, black two 2nd, green two 3rd, blue two 4th, red two 5th. **Spheres:** evil dragons, hoards. **Symbol:** a five-headed dragon. **Worshippers:** evil dragons, kobolds, dragon cults. **Spell immunity:** 70%.
+**Casts as:** each head casts two spells a day as a magic-user: ash-gray two 1st-level, bone-white two 2nd, verdigris two 3rd, ember-red two 4th. **Spheres:** evil dragons, hoards. **Symbol:** a four-headed dragon. **Worshippers:** evil dragons, kobolds, dragon cults. **Spell immunity:** 70%.
 
-**Powers.** Each head may breathe once per day as a dragon of its color, for damage equal to a fifth of her current hit points. Her tail sting forces a save vs. poison or death. Each head can be attacked separately (each has a fifth of her hit points); a head brought to 0 hit points falls silent until she rests a day.
+**Powers.** Each head may breathe once per day, for damage equal to a quarter of her current hit points: smoke (ash-gray, save vs. poison or death), fire (ember-red), acid (verdigris) or frost (bone-white). Her tail sting forces a save vs. poison or death. Each head can be attacked separately (each has a quarter of her hit points); a head brought to 0 hit points falls silent until she rests a day.
 
-**Clerics.** Must be Chaotic. Favored weapon: spear. Her priests are mostly kobolds and dragon cultists; they wear the five colors, one more for each new rank.
+**Clerics.** Must be Chaotic. Favored weapon: spear. Her priests are mostly kobolds and dragon cultists; they wear the four colors, one more band for each new rank.
 
-### Bahamut
+### Orvathen
 
 **Nature.** The King of the good dragons, calm, patient and watchful. He belongs to no pantheon, and he judges mortals by what they do rather than what they say. He spends about a quarter of his time walking the world in disguise, as a human, an animal or almost anything else, seeing for himself how it fares.
 
-**Appearance.** A dragon seventy feet long whose scales shine a deep, burnished platinum from nose to tail. He moves with unhurried calm that hides great speed and fury. His breath can freeze, turn foes to vapor, or unmake solid matter with a disintegrating roar. He knows a vast range of spells and keeps books of all of them.
+**Appearance.** A dragon seventy feet long whose scales are a dull pewter-gray that kindles to lamp-bright silver when he is roused. He moves with unhurried calm that hides great speed and fury. His breath can burn like a lantern's glare, scatter foes on a gale, or unmake solid matter with a roar. He knows a vast range of spells and keeps books of all of them.
 
 **Realm.** A fortified palace behind the east wind. No one is certain whether it lies on the elemental plane of air or somewhere between it and the heavens.
 
-**Symbol and associations.** A platinum dragon's scale. The east wind, the old man met on the road, oaths kept, and the color platinum.
+**Symbol and associations.** A lit lantern. The east wind, the tinker met on the road, oaths kept, and the color pewter.
 
-**In the Charted World.** Bahamut remembers Ys-Morath as clearly as Tiamat does, and his dragons were bound and burned beside hers. Unlike her, he does not blame every people for what the Ysari did, which is why good dragons sometimes help mortals at all. He watches Starwatch Isle's dragon ships warily: nothing bound burns in them yet, but he knows whose designs they are. Travelers' tales of a kindly old stranger who appears on lonely roads with seven golden canaries are, sometimes, true.
+**In the Charted World.** Orvathen remembers Ys-Morath as clearly as Ashkarra does, and his dragons were bound and burned beside hers. Unlike her, he does not blame every people for what the Ysari did, which is why good dragons sometimes help mortals at all. He watches Starwatch Isle's dragon ships warily: nothing bound burns in them yet, but he knows whose designs they are. Travelers' tales of a tired old tinker who appears on lonely roads pushing a handcart of mended lanterns are, sometimes, true.
 
-**Worship and cults.** Good dragons honor him as their king. Among mortals he has no church, only scattered admirers: dragon-friends, oath-keepers, and a few knightly orders that take the platinum dragon as their badge.
+**Worship and cults.** Good dragons honor him as their king. Among mortals he has no church, only scattered admirers: dragon-friends, oath-keepers, and a few knightly orders that take the silver lantern as their badge.
 
-**Relationships.** Tiamat's eternal enemy. Seven huge, ancient gold dragons serve as his guards and counselors, and one is almost always at his side. He keeps his distance from the other gods, and from the Unmade above all.
+**Relationships.** Ashkarra's eternal enemy. Seven huge, ancient dragons, his lantern-bearers, serve as his guards and counselors, and one is almost always at his side. He keeps his distance from the other gods, and from the Unmade above all.
 
-**Hooks.** An old man shares the adventurers' campfire and asks pointed questions about a dragon they slew. A gold dragon offers help against Tiamat's cult, for a price measured in deeds. Bahamut wants a report on Starwatch Isle's shipyards, and he will not say why.
+**Hooks.** An old tinker shares the adventurers' campfire and asks pointed questions about a dragon they slew. One of his lantern-bearers offers help against Ashkarra's cult, for a price measured in deeds. Orvathen wants a report on Starwatch Isle's shipyards, and he will not say why.
 
-**Statistics.** Bahamut · *Dragon power* · Lawful
+**Statistics.** Orvathen · *Dragon power* · Lawful
 
 AC −3 \[22\], HD 21 (168 hp), Att 2 × claw (2d6), 1 × bite (6d8), THAC0 6 \[+13\], MV 90' (30'), fly 300' (100'), SV D4 W5 P6 B5 S8, ML 12, AL Lawful, XP —
 
-**Casts as:** magic-user, two spells a day of each level from 1st to 6th, from his own books. **Spheres:** good dragons, justice, oaths. **Symbol:** a platinum dragon's scale. **Worshippers:** good dragons, dragon-friends, oath-keepers. **Spell immunity:** 70%.
+**Casts as:** magic-user, two spells a day of each level from 1st to 6th, from his own books. **Spheres:** good dragons, justice, oaths. **Symbol:** a lit lantern. **Worshippers:** good dragons, dragon-friends, oath-keepers. **Spell immunity:** 70%.
 
-**Powers.** Three times a day he may breathe one of three breaths: a cone of cold 70' long and 20' wide (damage equal to his current hit points; save vs. breath for half); a vapor that turns those caught in it gaseous for 12 rounds (save vs. breath to resist); or a roar 10' wide and 100' long that disintegrates anything that fails a save vs. death. He can take the shape of any human or animal at will.
+**Powers.** Three times a day he may breathe one of three breaths: a cone of blazing white light 70' long and 20' wide (damage equal to his current hit points; save vs. breath for half; survivors are blinded for 1d6 turns); a gale that sweeps those caught in it 60' away and knocks them prone (save vs. breath to resist); or a roar 10' wide and 100' long that unmakes anything that fails a save vs. death. He can take the shape of any human or animal at will.
 
-**Clerics.** Must be Lawful. Favored weapon: sword. Bahamut has no church, but a few knightly orders keep chaplains in his name.
+**Clerics.** Must be Lawful. Favored weapon: sword. Orvathen has no church, but a few knightly orders keep chaplains in his name.
 
 ## The Unmade (the Cthulhu Mythos)
 
@@ -6025,18 +6025,18 @@ Every god, demigod, and titan in this book, by region. Tiers are G (greater god)
 
 | God | Tier | Alignment | Spheres | Home |
 | --- | --- | --- | --- | --- |
-| Moradin | G | Lawful | Dwarves, smithing, creation | Deepcairn |
+| Thrunvald | G | Lawful | Dwarves, smithing, creation | Deepcairn |
 | Clanggedin | L | Lawful | Battle, defense of the clan | Deepcairn |
-| Dumathoin | L | Neutral | Mining, gems, secrets of the deep earth | Deepcairn |
-| Abbathor | D | Chaotic | Greed, theft | Deepcairn |
-| Corellon Larethian | G | Neutral | Elves, magic, art, war | Sylvaine |
-| Rillifane Rallathil | L | Neutral | Forests, nature | Sylvaine |
-| Yondalla | G | Lawful | Halflings, fertility, protection | Five Hollows |
-| Garl Glittergold | G | Lawful | Gnomes, humor, gemcutting | Gnome communities |
-| Deep Sashelas | L | Neutral | Sea elves, dolphins | Coasts |
-| Gruumsh | G | Chaotic | Orcs, war, conquest | Shattered Reach |
-| Maglubiyet | G | Chaotic | Goblins, hobgoblins, war | Shattered Reach |
-| Kurtulmak | L | Chaotic | Kobolds, mining, ambush | Shattered Reach |
+| Orrunhal | L | Neutral | Mining, gems, secrets of the deep earth | Deepcairn |
+| Gorvenn | D | Chaotic | Greed, theft | Deepcairn |
+| Laevenar, the First Song | G | Neutral | Elves, magic, art, war | Sylvaine |
+| Yrranel, Lord of the Green | L | Neutral | Forests, nature | Sylvaine |
+| Odalie | G | Lawful | Halflings, fertility, protection | Five Hollows |
+| Ormund Brightvein | G | Lawful | Gnomes, humor, gemcutting | Gnome communities |
+| Nerisael | L | Neutral | Sea elves, dolphins | Coasts |
+| Vashnak | G | Chaotic | Orcs, war, conquest | Shattered Reach |
+| Skreggoth | G | Chaotic | Goblins, hobgoblins, war | Shattered Reach |
+| Tikkazul | L | Chaotic | Kobolds, mining, ambush | Shattered Reach |
 | Hruggek | L | Chaotic | Bugbears, battle | Shattered Reach |
 | Grolantor | L | Chaotic | Hill giants, ettins | Shattered Reach |
 | Vaprak | D | Chaotic | Ogres, trolls, hunger | Shattered Reach |
@@ -6048,7 +6048,7 @@ Every god, demigod, and titan in this book, by region. Tiers are G (greater god)
 | Eadro | L | Neutral | Locathah, mermen | Seas |
 | Blibdoolpoolp | L | Chaotic | Kuo-toa, madness | Deep seas |
 | Sekolah | L | Chaotic | Sahuagin, predators | Seas |
-| Lolth | L | Chaotic | Drow, spiders | Underworld |
+| Ixmorra | L | Chaotic | Drow, spiders | Underworld |
 | Aelvorn | L | Neutral | Shadow elves, hidden light, memory | Shadow elves' caverns |
 
 ### Clans of Tavoruk
@@ -6311,8 +6311,8 @@ Surtur and Thrym, listed with the Norse gods, are the fire and frost giants' fac
 
 | Power | Tier | Alignment | Spheres |
 | --- | --- | --- | --- |
-| Tiamat | Dragon | Chaotic | Evil dragons, hoards |
-| Bahamut | Dragon | Lawful | Good dragons, justice |
+| Ashkarra | Dragon | Chaotic | Evil dragons, hoards |
+| Orvathen | Dragon | Lawful | Good dragons, justice |
 | The Founders | Undead wizards | Neutral | Veyre, wizardly rule |
 
 ### Not converted

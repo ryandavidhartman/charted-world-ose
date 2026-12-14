@@ -41,7 +41,7 @@ for (const reg of REGIONS) {
 // a ford-child thief and an Advanced Brasshollow gnome, every regional table filled in
 const kits = [
   { homeland: 'valdren-ford-children', classId: 'thief', story: 7, faith: 'valdren-the-old-faith-of-the-tuath', name: 'Titus mac Fergusa' },
-  { homeland: 'valdren-the-gnomes-of-brasshollow', rules: 'advanced', race: 'gnome', classId: 'fighter', story: 1, faith: 'the-demihumans-and-humanoids', god: 'Garl Glittergold', name: 'Orryn Copperkettle', oath: 'Garl’s grin!' },
+  { homeland: 'valdren-the-gnomes-of-brasshollow', rules: 'advanced', race: 'gnome', classId: 'fighter', story: 1, faith: 'the-demihumans-and-humanoids', god: 'Ormund Brightvein', name: 'Orryn Copperkettle', oath: 'Garl’s grin!' },
 ] as const;
 for (const k of kits) {
   const c = blankCharacter();

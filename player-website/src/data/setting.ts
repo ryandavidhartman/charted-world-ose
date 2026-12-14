@@ -123,23 +123,23 @@ export interface God { name: string; full: string; alignment: Alignment; favored
 const NO_CLERICS = new Set([
   'Dagda', 'Lugh', 'Brigit', 'Goibhnie', 'Manannan mac Lir', 'The Morrigan', 'Silvanus', 'Nuada', 'Oghma', 'Dunatis',
   'Scáthach', 'the Master of the Hunt', 'Artemis', 'Grome', 'Straasha', 'The beast lords', 'Arsu and Azizu', 'Māui',
-  'The Norns', 'Shakak', 'Geser', 'Gruumsh', 'Maglubiyet', 'Kurtulmak', 'Grokhar', 'Old Gods of the City',
+  'The Norns', 'Shakak', 'Geser', 'Vashnak', 'Skreggoth', 'Tikkazul', 'Grokhar', 'Old Gods of the City',
 ]);
 const WARNINGS: Record<string, string> = {
   'Erlik Khan': 'His few shamans are feared outcasts: play one only with your GM’s permission.',
   Hastsezini: 'His shamans are Chaotic and feared: play one only with your GM’s permission.',
   Tobadzistsini: 'His shamans are feared: play one only with your GM’s permission.',
   Set: 'Amaret forbade his worship until the pharaoh reopened his temple last year; his priests still forbid it.',
-  Abbathor: 'His clerics must keep their faith secret.',
+  Gorvenn: 'His clerics must keep their faith secret.',
   Loki: 'His cults hide; ask your GM.',
 };
 
 // The cleric alignment rule (Player's Guide, The gods of each land).
 const ALSO_NEUTRAL = new Set(['Demeter', 'Tavoruk', 'Quetzalcoatl', 'Hel', 'Tobadzistsini']);
 const NO_CHAOTIC = new Set(['Zeus', 'Apollo', 'Idun', 'Isis', 'Nephthys', 'Seker', 'Aglibol', 'Etügen', 'Hotoru', 'Snake-Man',
-  'Corellon Larethian', 'Rillifane Rallathil', 'Deep Sashelas', 'Misha', 'Kos']);
+  'Laevenar Larethian', 'Yrranel, Lord of the Green', 'Nerisael', 'Misha', 'Kos']);
 const NO_LAWFUL = new Set(['Bast', 'Coyote']);
-const ONLY_NEUTRAL = new Set(['Ra', 'Geb', 'Dumathoin', 'Aelvorn']);
+const ONLY_NEUTRAL = new Set(['Ra', 'Geb', 'Orrunhal', 'Aelvorn']);
 
 export function allowedAlignments(god: God): Alignment[] {
   const n = god.name;

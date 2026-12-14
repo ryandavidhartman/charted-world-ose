@@ -192,7 +192,7 @@ export const PG = {
    "fromHome": "a pipe and a pouch of good Hollow leaf, or a sling and a bag of smooth stones.",
    "shortName": "The Five Hollows",
    "tongue": "As the halfling class",
-   "faith": "Yondalla"
+   "faith": "Odalie"
   }
  ],
  "othersNote": "Characters from the Shattered Reach (humanoids), the shadow elves, Kesaria, Kharesh or the far southern jungles need your GM's permission. Few surface folk have ever met a shadow elf, and fewer still have trusted one.",
@@ -903,7 +903,7 @@ export const PG = {
     "**For clerics of Maldredism.** *Asks:* work, charity and patience until Maldred returns. *Forbids:* idleness; cruelty to the poor. *Holy symbol:* a ship's wheel. *Enemies:* greed."
    ],
    "text": [
-    "**Saltmere**'s official faith is the Aurelian gods, **Poseidon** and **Hermes** above all. Its water elves keep the **Merellis**, which honors Nerissa Wavecrest, who taught them the sea, as Deep Sashelas's servant; its wood elves keep the **Sylwenna**, under Rillifane; and its dwarves keep **the Anvil Creed**. The Compact's oldest families, the Ventrels and the Vasquels, are elves of the two clans that first reached the isles, and Oren Ventrel, its ruling guild master, is one of them. On the poorer islands **Maldredism** (L) is spreading, to the guilds' alarm: it honors Maldred, the founder of the first colony, who its followers say will return."
+    "**Saltmere**'s official faith is the Aurelian gods, **Poseidon** and **Hermes** above all. Its water elves keep the **Merellis**, which honors Nerissa Wavecrest, who taught them the sea, as Nerisael's servant; its wood elves keep the **Sylwenna**, under Yrranel; and its dwarves keep **the Anvil Creed**. The Compact's oldest families, the Ventrels and the Vasquels, are elves of the two clans that first reached the isles, and Oren Ventrel, its ruling guild master, is one of them. On the poorer islands **Maldredism** (L) is spreading, to the guilds' alarm: it honors Maldred, the founder of the first colony, who its followers say will return."
    ]
   },
   {
@@ -1059,15 +1059,15 @@ export const PG = {
    "id": "the-demihumans-and-humanoids",
    "gods": [
     {
-     "name": "Corellon Larethian",
+     "name": "Laevenar Larethian",
      "alignment": "N"
     },
     {
-     "name": "Rillifane Rallathil",
+     "name": "Yrranel, Lord of the Green",
      "alignment": "N"
     },
     {
-     "name": "Deep Sashelas",
+     "name": "Nerisael",
      "alignment": "N"
     },
     {
@@ -1075,7 +1075,7 @@ export const PG = {
      "alignment": "N"
     },
     {
-     "name": "Moradin, the Soul Forger",
+     "name": "Thrunvald, the Anvilfather",
      "alignment": "L"
     },
     {
@@ -1083,31 +1083,31 @@ export const PG = {
      "alignment": "L"
     },
     {
-     "name": "Dumathoin",
+     "name": "Orrunhal",
      "alignment": "N"
     },
     {
-     "name": "Abbathor",
+     "name": "Gorvenn",
      "alignment": "C"
     },
     {
-     "name": "Yondalla",
+     "name": "Odalie",
      "alignment": "L"
     },
     {
-     "name": "Garl Glittergold",
+     "name": "Ormund Brightvein",
      "alignment": "L"
     },
     {
-     "name": "Gruumsh",
+     "name": "Vashnak",
      "alignment": "C"
     },
     {
-     "name": "Maglubiyet",
+     "name": "Skreggoth",
      "alignment": "C"
     },
     {
-     "name": "Kurtulmak",
+     "name": "Tikkazul",
      "alignment": "C"
     },
     {
@@ -1116,31 +1116,31 @@ export const PG = {
     }
    ],
    "favoredWeapons": {
-    "Corellon Larethian": "sword",
-    "Rillifane Rallathil": "bow",
-    "Deep Sashelas": "spear",
+    "Laevenar Larethian": "sword",
+    "Yrranel, Lord of the Green": "bow",
+    "Nerisael": "spear",
     "Aelvorn": "staff",
-    "Moradin": "war hammer",
+    "Thrunvald": "war hammer",
     "Clanggedin": "battle axe",
-    "Dumathoin": "war hammer",
-    "Abbathor": "dagger",
-    "Yondalla": "short sword",
-    "Garl Glittergold": "battle axe",
-    "Gruumsh": "spear",
-    "Maglubiyet": "battle axe",
-    "Kurtulmak": "spear"
+    "Orrunhal": "war hammer",
+    "Gorvenn": "dagger",
+    "Odalie": "short sword",
+    "Ormund Brightvein": "battle axe",
+    "Vashnak": "spear",
+    "Skreggoth": "battle axe",
+    "Tikkazul": "spear"
    },
    "forClerics": [
-    "**For clerics of the elven gods.** *Asks:* protect the forests and your kin. *Forbids:* harming the Tree of Life. *Holy symbol:* a silver leaf, or a crescent moon. *Enemies:* orcs; Lolth, the Spider Queen. *Rules:* Under the Advanced rules, elven clerics rise no higher than 7th level (the shadow elves' shamans excepted).",
-    "**For clerics of the dwarven gods.** *Asks:* craft, clan and honest work. *Forbids:* shoddy work; betraying the clan. *Holy symbol:* a hammer and anvil. *Enemies:* orcs and goblins; Abbathor's greedy followers. *Rules:* Under the Advanced rules, dwarven clerics rise no higher than 5th to 7th level, as their god allows (Abbathor's stop at 5th).",
-    "**For clerics of Yondalla.** *Asks:* protect the Hollowfolk and their homes; share the harvest. *Forbids:* leaving a hungry guest unfed. *Holy symbol:* a cornucopia, or a shield. *Enemies:* those who would conquer the Hollows again. *Rules:* Under the Advanced rules, halfling clerics rise no higher than 5th level."
+    "**For clerics of the elven gods.** *Asks:* protect the forests and your kin. *Forbids:* harming the Tree of Life. *Holy symbol:* a silver leaf, or a crescent moon. *Enemies:* orcs; Ixmorra, the Weaver. *Rules:* Under the Advanced rules, elven clerics rise no higher than 7th level (the shadow elves' shamans excepted).",
+    "**For clerics of the dwarven gods.** *Asks:* craft, clan and honest work. *Forbids:* shoddy work; betraying the clan. *Holy symbol:* a hammer and anvil. *Enemies:* orcs and goblins; Gorvenn's greedy followers. *Rules:* Under the Advanced rules, dwarven clerics rise no higher than 5th to 7th level, as their god allows (Gorvenn's stop at 5th).",
+    "**For clerics of Odalie.** *Asks:* protect the Hollowfolk and their homes; share the harvest. *Forbids:* leaving a hungry guest unfed. *Holy symbol:* a cornucopia, or a shield. *Enemies:* those who would conquer the Hollows again. *Rules:* Under the Advanced rules, halfling clerics rise no higher than 5th level."
    ],
    "text": [
-    "- Elves: **Corellon Larethian** (N), creator of the elves; **Rillifane Rallathil** (N), the forest and the Tree of Life; **Deep Sashelas** (N), the sea. Beside them the elves honor **Thalorien**, who led them north and planted the first Tree of Life with Rillifane's blessing; they hold that he rose to join the gods, though he takes no clerics. The shadow elves honor **Aelvorn, the Light Below** (N), their own god.",
-    "- Dwarves: **Moradin, the Soul Forger** (L), maker of the dwarves; **Clanggedin** (L), battle; **Dumathoin** (N), the secrets beneath the mountains; **Abbathor** (C), greed.",
-    "- Halflings: **Yondalla** (L), the Provider and Protector.",
-    "- Gnomes: **Garl Glittergold** (L), humor and gemcutting.",
-    "- Humanoids: **Gruumsh** (C), the one-eyed god of the orcs; **Maglubiyet** (C) of the goblins; **Kurtulmak** (C) of the kobolds; **Grokhar** (C), the Painted Orcs' king, whom his orcs prayed into a god."
+    "- Elves: **Laevenar Larethian** (N), creator of the elves; **Yrranel, Lord of the Green** (N), the forest and the Tree of Life; **Nerisael** (N), the sea. Beside them the elves honor **Thalorien**, who led them north and planted the first Tree of Life with Yrranel's blessing; they hold that he rose to join the gods, though he takes no clerics. The shadow elves honor **Aelvorn, the Light Below** (N), their own god.",
+    "- Dwarves: **Thrunvald, the Anvilfather** (L), maker of the dwarves; **Clanggedin** (L), battle; **Orrunhal** (N), the secrets beneath the mountains; **Gorvenn** (C), greed.",
+    "- Halflings: **Odalie** (L), the Provider and Protector.",
+    "- Gnomes: **Ormund Brightvein** (L), humor and gemcutting.",
+    "- Humanoids: **Vashnak** (C), the one-eyed god of the orcs; **Skreggoth** (C) of the goblins; **Tikkazul** (C) of the kobolds; **Grokhar** (C), the Painted Orcs' king, whom his orcs prayed into a god."
    ]
   },
   {
@@ -1182,7 +1182,7 @@ export const PG = {
    "favoredWeapons": {},
    "forClerics": [],
    "text": [
-    "**Gods of the dead.** Each faith teaches that its faithful go after death to its own lord of the dead: Hades, Arawn, Hel, Osiris, Erlik Khan, Mictlantecuhtli, Manat, Milu and the Judge of the Dead of Kesaria. Where a faith has no lord of the dead, its chief god receives them. Elves pass beyond the world to Corellon, dwarves return to Moradin's forge, and halflings go to Yondalla.",
+    "**Gods of the dead.** Each faith teaches that its faithful go after death to its own lord of the dead: Hades, Arawn, Hel, Osiris, Erlik Khan, Mictlantecuhtli, Manat, Milu and the Judge of the Dead of Kesaria. Where a faith has no lord of the dead, its chief god receives them. Elves pass beyond the world to Laevenar, dwarves return to Thrunvald's forge, and halflings go to Odalie.",
     "**Demons and darker things.** Demons are real, and every people fears them. Older and worse are the things beneath the world that the myths say the gods chained in the War of the Gods. Every land has tales of secret cults that whisper to them in the dark, and those who join such cults are hunted wherever they are found.",
     "**Lay worship.** Most people pray to the god who suits the moment: an Aurelian sailor swears by Poseidon in a storm and by Tyche at dice; a Tuath farmer leaves a little milk at the standing stone; a Callowmerian merchant lights a lamp to Hermes before a sale. Your character may do the same, and can name a god to swear by even if they serve none."
    ]
@@ -1436,17 +1436,17 @@ export const PG = {
   },
   {
    "people": "Elves",
-   "oaths": "\"Corellon's bow!\" \"By the Tree.\" \"Leaf-blighted\" (rotten or doomed).",
+   "oaths": "\"Laevenar's bow!\" \"By the Tree.\" \"Leaf-blighted\" (rotten or doomed).",
    "sayings": "\"A thousand years is a long time to hold a grudge, but not too long.\""
   },
   {
    "people": "Dwarves",
-   "oaths": "\"By the Forge!\" \"Moradin's hammer!\" \"Unfinished!\" (a dwarf's harshest word for poor work).",
+   "oaths": "\"By the Forge!\" \"Thrunvald's hammer!\" \"Unfinished!\" (a dwarf's harshest word for poor work).",
    "sayings": "\"Remember Stonegate.\" \"Stone forgets nothing, and neither do we.\""
   },
   {
    "people": "Halflings",
-   "oaths": "\"Yondalla's apron!\" \"Orc-bait\" (a coward).",
+   "oaths": "\"Odalie's apron!\" \"Orc-bait\" (a coward).",
    "sayings": "\"A full larder is a full heart.\" \"We rose three times; we can rise again.\""
   }
  ],
@@ -1609,7 +1609,7 @@ export const PG = {
     "The shadow elf invasion (560 AC)"
    ],
    "deepcairn": [
-    "Moradin remakes the dwarves (c. 1800 BC)",
+    "Thrunvald remakes the dwarves (c. 1800 BC)",
     "The Battle of Stonegate Pass (492 BC)",
     "The founding of the Senate (98 BC)",
     "The Years of Shame and the expulsion from Veyrecourt (802–829 AC)"

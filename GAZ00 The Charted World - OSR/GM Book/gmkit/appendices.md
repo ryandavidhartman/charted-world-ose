@@ -36,7 +36,7 @@ The turning points of the Charted World's history, from the dawn of the sentient
 
 <span class="d">2500 BC</span> Dwarves and gnomes move into the northern hills as the ice draws back.
 
-<span class="d">2400 BC</span> Beastmen gather at Grakmur under gods of their own: Gruumsh, Maglubiyet and the rest.
+<span class="d">2400 BC</span> Beastmen gather at Grakmur under gods of their own: Vashnak, Skreggoth and the rest.
 
 <span class="d">2100 BC</span> Thalorien's elves reach the Eldwood.
 
@@ -48,11 +48,11 @@ The turning points of the Charted World's history, from the dawn of the sentient
 
 <div class="brief" markdown="1">
 
-<span class="d">1800 BC</span> Thalorien plants the first Tree of Life and passes from the world. Moradin remakes the dwarves to resist sorcery.
+<span class="d">1800 BC</span> Thalorien plants the first Tree of Life and passes from the world. Thrunvald remakes the dwarves to resist sorcery.
 
 <span class="d">c. 1750 BC</span> Quakes split off the islands of Corallis and Saltmere, stranding elves on the Saltmere isles.
 
-<span class="d">1725–1709 BC</span> Gorvak's Great Horde marches east under Gruumsh and breaks at the Battle of Tsagaan.
+<span class="d">1725–1709 BC</span> Gorvak's Great Horde marches east under Vashnak and breaks at the Battle of Tsagaan.
 
 <span class="d">1700 BC</span> **The Binding cracked.** Elves of Veyrecourt dig up the Elder Sign over Shub-Niggurath; its spawn carves the Shattered Reach and buries Gorvak's horde. Giants and trolls are driven into the Fjordlands.
 
@@ -60,7 +60,7 @@ The turning points of the Charted World's history, from the dawn of the sentient
 
 <span class="d">1500 BC</span> Itzaran sells himself to Tezcatlipoca and turns the Xocani priesthood. Nekharan traders reach the Tuath.
 
-<span class="d">1420 BC</span> Underground elves turn to Lolth and build Umbreth.
+<span class="d">1420 BC</span> Underground elves turn to Ixmorra and build Umbreth.
 
 <span class="d">1410 BC</span> Tavotzin, now Tavoruk, unites the Children of Tavoruk.
 
@@ -68,7 +68,7 @@ The turning points of the Charted World's history, from the dawn of the sentient
 
 <span class="d">c. 1300 BC</span> Halflings come to the Five Hollows and meet the fading Quiet Folk.
 
-<span class="d">1290 BC</span> Lolth drowns Umbreth in lava, and its survivors turn from her.
+<span class="d">1290 BC</span> Ixmorra drowns Umbreth in lava, and its survivors turn from her.
 
 <span class="d">1263 BC</span> The Painted Orcs raise their dead King Grokhar as their god, then sack the Tavoruk capital.
 
@@ -248,7 +248,7 @@ Ys-Morath's final working wakes the Unmade, and the world begins to come apart. 
 | 2800 BC | The Xocani shatter the Tolmani and become the great jungle empire of the south, near the later Tavoruk Plateau. War and ecological ruin nearly destroy them too. |
 | 2500 BC | The lands of Ys-Morath and the old elven south lie dead under ice, while the region of the Charted World becomes a cradle for new societies. |
 | 2500 BC | As the ice sheets retreat, gnomes and dwarves move into the Fjordlands and settle its hills and mountains. |
-| 2400 BC | The runaway beastmen come down from the Rimewastes into the empty fringes of fallen Ys-Morath and gather at Grakmur. Their own prayers have given them gods: Gruumsh, Maglubiyet and the other humanoid gods. |
+| 2400 BC | The runaway beastmen come down from the Rimewastes into the empty fringes of fallen Ys-Morath and gather at Grakmur. Their own prayers have given them gods: Vashnak, Skreggoth and the other humanoid gods. |
 | 2200 BC | Some elven migrants settle in Veyrecourt's frozen valleys. |
 | 2100 BC | Thalorien's migration reaches the Eldwood. The Ventrel and Vasquel clans break away and settle in what is now southern Valdren. |
 | 2000 BC | Bronze and Iron Age cultures appear in the Charted World; farming settlements line the River Nekhara. |
@@ -258,15 +258,15 @@ Ys-Morath's final working wakes the Unmade, and the world begins to come apart. 
 
 ### The age of Nekhara and the early peoples (2000–500 BC)
 
-The Veyrecourt elves crack the seal on Shub-Niggurath's prison, Tezcatlipoca steals the Xocani faith from the inside, the humanoid hordes march under Gruumsh, and Nekhara rises only to be taught to forget. The age ends in 500 BC, when Nekhara and its gods are erased from the world.
+The Veyrecourt elves crack the seal on Shub-Niggurath's prison, Tezcatlipoca steals the Xocani faith from the inside, the humanoid hordes march under Vashnak, and Nekhara rises only to be taught to forget. The age ends in 500 BC, when Nekhara and its gods are erased from the world.
 
 | Date | Event |
 | --- | --- |
-| 1800 BC | Thalorien plants the first Tree of Life with the blessing of Rillifane Rallathil, the elven god of nature, whose roots are said to mingle with those of every plant in the world, then passes from the world. The elves honor him among their gods; whether their prayers have truly raised him, even their priests cannot say. |
-| 1800 BC | Moradin, the Soul Forger, remakes the ancient dwarves at his forge in the fires at the center of the world, turning them into the modern, craft-minded race, forged to resist sorcery and corruption so they can never fall as Ys-Morath did. |
+| 1800 BC | Thalorien plants the first Tree of Life with the blessing of Yrranel, Lord of the Green, the elven god of nature, whose roots are said to mingle with those of every plant in the world, then passes from the world. The elves honor him among their gods; whether their prayers have truly raised him, even their priests cannot say. |
+| 1800 BC | Thrunvald, the Anvilfather, remakes the ancient dwarves at his forge in the fires at the center of the world, turning them into the modern, craft-minded race, forged to resist sorcery and corruption so they can never fall as Ys-Morath did. |
 | 1800 BC | The Steel Wars divide the humanoid tribes. Plague, famine and massacres ravage Grakmur and the population dwindles. |
 | c. 1750–1700 BC | Eruptions and earthquakes split land away south of the Five Hollows and Tavoruk lands, forming the islands of later Corallis and Saltmere. The Wailani and the Mirefen lizard men are stranded, and the Ventrel elves are left on the new Saltmere isles. The quakes also shake the Xocani jungle empire. Corallis's kahuna say Cthulhu turned in its drowned tomb. |
-| 1725 BC | Gorvak, a champion of Gruumsh, raises the Great Horde at Grakmur and leads it east on his Quest for the Obsidian Fang, ravaging human lands. |
+| 1725 BC | Gorvak, a champion of Vashnak, raises the Great Horde at Grakmur and leads it east on his Quest for the Obsidian Fang, ravaging human lands. |
 | 1722 BC | The Great Horde ravages Frostholm and picks up Norse culture. |
 | 1720 BC | Ulzhai-Khan conquers the southern steppes. |
 | c. 1720 BC | The land splits further into ten islands south of the Five Hollows; the Vasquel elves build ships and join their Ventrel cousins. |
@@ -287,7 +287,7 @@ The Veyrecourt elves crack the seal on Shub-Niggurath's prison, Tezcatlipoca ste
 | 1500 BC | Modest Bronze Age human cultures grow in the eastern lowlands of the Fjordlands. In the western uplands, advanced gnomish and dwarven cultures live alongside primitive giant clans. |
 | 1494–1468 BC | Tavotzin is driven from the Xocani throne to the fortress of Quauhnahuac, vanishes when the usurper attacks it, and with loyal companions founds Mictlan, a hidden refuge in the caverns beneath the jungle. |
 | 1485–1450 BC | Arslan Khan leads his tribe to victory and makes himself Lord of the Steppes (1485). After his death, a second War of Succession wracks the steppes (1450). |
-| 1420 BC | Far from Corellon in the dark, the underground elves turn to Lolth, the Spider Queen. They discover a temple to her beneath the Shattered Reach and build the city of Umbreth around it. Tezcatlipoca's Xocani priesthood finds and destroys Mictlan; Tavotzin alone escapes. |
+| 1420 BC | Far from Laevenar in the dark, the underground elves turn to Ixmorra, the Weaver. They discover a temple to her beneath the Shattered Reach and build the city of Umbreth around it. Tezcatlipoca's Xocani priesthood finds and destroys Mictlan; Tavotzin alone escapes. |
 | 1410–1400 BC | Tavotzin emerges from the caverns, finds the descendants of the Xocani and Tolmani who fled the empire, takes the name Tavoruk and unites them as the Children of Tavoruk. |
 | 1400 BC | The Sabuti, a jackal-headed people of the Corrach Mountains who serve Nekhara's gods, make the Tuath their subjects and teach them to worship those gods. |
 | 1400 BC | Durnhald finds the great cavern of Drunmor and disappears into the deeps. Thorvast I is crowned the second dwarven king, and the dwarves begin their greatest city in Drunmor. |
@@ -295,14 +295,14 @@ The Veyrecourt elves crack the seal on Shub-Niggurath's prison, Tezcatlipoca ste
 | c. 1300 BC | The Early Days: halflings arrive at Fennerly and build Fennerly Keep. They meet the Quiet Folk, a fading elven race. |
 | 1299 BC | Trolls from Vesthavn take a wrong turn and pop up in the Shattered Reach, founding Trollhame (and Grubba Bellyrot eats an elephant). Nekhara enslaves the Black Moon horde. |
 | 1296 BC | Ogres kill King Grokhar's Great Shaman at the Battle of Khazrun and flee with his treasure. They settle in the Marudhar Desert and adopt the local culture. |
-| 1290 BC | Lolth betrays her own worshippers, as is her nature: she drowns Umbreth in lava, killing many of the underground elves. The survivors flee into the deepest tunnels beneath the Shattered Reach and turn from her. |
+| 1290 BC | Ixmorra betrays her own worshippers, as is her nature: she drowns Umbreth in lava, killing many of the underground elves. The survivors flee into the deepest tunnels beneath the Shattered Reach and turn from her. |
 | 1270–1269 BC | The Great Drought dries up the ogres' wells. They migrate east, devastating and enslaving the villages of Kesaria, and settle in the Shattered Reach, founding Ogrefell. |
 | 1265–1259 BC | Tavoruk and Yaelu Shellbearer become lovers, but his unnaturally long life, the mark of the favor of Quetzalcoatl, the Law-Giver, rules out marriage. In 1260 he leaves to explore the world, appoints clan chiefs and sets down the Words of Tavoruk. Yanauluha becomes the first of the clan priests. Priests of the Stallion Clan, claiming to speak for Qagwaaz, ally with Tezcatlipoca against Tavoruk; the voice they hear is Tezcatlipoca's own, wearing Qagwaaz's face. |
 | 1263 BC | King Grokhar dies. His tribe worships him, and its prayers raise him up as the Painted Orcs' own god of war. The tribe continues along the coast toward the Tavoruk lands, picking up feathers, war paint, light cavalry tactics and scalping. |
 | 1257 BC | Grokhar's Painted Orcs sack the Tavoruk capital and enslave the clans. |
 | 1254 BC | The Grokhar Tribe splits into three nations. One settles south of the Tavoruk lands and another in the Five Hollows. The third heads north, burns a trading post called Larkwater and moves into the central Shattered Reach. |
 | 1190 BC | Descendants of the Great Horde surface in the Shattered Reach. The tribes meet again and discover the Rock of Gorzhul, and Gorvak's Obsidian Fang turns out to be the sacrificial dagger in its temple of Tezcatlipoca. The Quest for the Obsidian Fang ends and a truce is proclaimed. |
-| 1104 BC | The underground elves who survived Lolth's betrayal find a vast cavern sanctuary and call themselves shadow elves. In the dark their prayers give birth to a god of their own, Aelvorn, the Light Below. Work begins on Starhollow, and Myrrandel the Old is chosen as temporary king. |
+| 1104 BC | The underground elves who survived Ixmorra's betrayal find a vast cavern sanctuary and call themselves shadow elves. In the dark their prayers give birth to a god of their own, Aelvorn, the Light Below. Work begins on Starhollow, and Myrrandel the Old is chosen as temporary king. |
 | 1100 BC | Nekharans led by Maldred, agent of Ptah, the Opener of the Ways, colonize Cinderholm, in the isles that will become Saltmere, and found Maldred's Landing. Maldred later vanishes from a volcanic peak on Cinderholm; he dies and is entombed there, though his followers expect his return. |
 | 1050 BC | Foul experiments in Nekhara turn the Black Moon trolls into gnolls. The gnolls rebel, escape and later invade Valdren. Nekharan priests visit the shamans of Gorzhul, increasingly offending Tezcatlipoca. |
 | 1040 BC | Ivrandor, chosen by the shamans of Aelvorn, is enthroned as the first King of the Shadow Elves. |
@@ -337,8 +337,8 @@ The dwarves secure Deepcairn, Sylvaine's founder passes from the world, and Aure
 | Date | Event |
 | --- | --- |
 | c. 500 BC | After long fighting against the humanoids, Deepcairn's borders become more secure. |
-| 493 BC | Queen Mozgra, a mortal war-queen driven by her own ambition, raises a new Great Horde under Gruumsh's banners. She recruits goblins and gnolls in the Greyspines and marches north. She is his worshipper, not his chosen. |
-| 492 BC | The Battle of Stonegate Pass secures Deepcairn against the humanoids; this is year 0 of the dwarven calendar. The orcs are slaughtered and Mozgra dies. The routed hordes scatter south and west, crowding the Cragmoor Hills and Greyspines and driving out the gnomes. The dwarves remember it as Moradin's victory over Gruumsh's people. |
+| 493 BC | Queen Mozgra, a mortal war-queen driven by her own ambition, raises a new Great Horde under Vashnak's banners. She recruits goblins and gnolls in the Greyspines and marches north. She is his worshipper, not his chosen. |
+| 492 BC | The Battle of Stonegate Pass secures Deepcairn against the humanoids; this is year 0 of the dwarven calendar. The orcs are slaughtered and Mozgra dies. The routed hordes scatter south and west, crowding the Cragmoor Hills and Greyspines and driving out the gnomes. The dwarves remember it as Thrunvald's victory over Vashnak's people. |
 | 490 BC | Kobold clans driven into the Fjordlands uplands from the west overrun the gnomes, wipe them out and take over their underground kingdoms. |
 | 475 BC | The dwarves begin exploring beyond Deepcairn, meet the Sahruni nomads and open trade. |
 | 452 BC | Yanauluha, the First Priest, dies after an unnaturally long life. He remains among the clans as a friendly spirit whom their priests call on for the greatest favors from the gods. |
@@ -544,7 +544,7 @@ The shadow elves' priests are shamans of **Aelvorn**. They are NPCs; a player ma
 - **Underground.** *Pass without trace* and path-finding work underground instead of in woodland, and a shaman's shape change at 7th level takes the forms of cave animals: bats, blind fish, cave lizards, never spiders.
 - **Kingmakers.** The shamans have chosen every King of the Shadow Elves since Ivrandor (1040 BC), and every king is crowned at Aelvorn's temple. No shadow elf rises far in the kingdom against the shamans' will.
 - **The secret.** The shamans teach that Aelvorn is older than the sun. Only the eldest know that he was born of their ancestors' prayers (1104 BC), and they guard it.
-- **Lolth's whisper.** Outcasts who turn from Aelvorn sometimes find Lolth listening. A fallen shaman keeps the class, becomes Chaotic, and swaps *light* and *continual light* for their reversed forms.
+- **Ixmorra's whisper.** Outcasts who turn from Aelvorn sometimes find Ixmorra listening. A fallen shaman keeps the class, becomes Chaotic, and swaps *light* and *continual light* for their reversed forms.
 
 ### Humanoid shamans
 
@@ -555,10 +555,10 @@ Orcs, goblins, gnolls and the other humanoids are served by shamans, who use the
 - **Alignment:** as their god allows, almost always Chaotic. A Chaotic shaman may cast the reversed form of any reversible spell.
 - **Maximum level** depends on the god:
     - **3rd:** ogre, troll, troglodyte and ettin shamans.
-    - **5th:** orc shamans of Gruumsh, Painted Orc shamans of Grokhar, kobold, bugbear and gnoll shamans.
-    - **7th:** goblin and hobgoblin shamans of Maglubiyet, hill giant shamans of Grolantor.
-- **Holy symbol:** a drum of stretched hide, or the god's own sign: a Painted Orc's gri-gri, a gnoll's triple flail. Gruumsh's shamans put out their own left eye when they take up the drum.
+    - **5th:** orc shamans of Vashnak, Painted Orc shamans of Grokhar, kobold, bugbear and gnoll shamans.
+    - **7th:** goblin and hobgoblin shamans of Skreggoth, hill giant shamans of Grolantor.
+- **Holy symbol:** a drum of stretched hide, or the god's own sign: a Painted Orc's gri-gri, a gnoll's triple flail. Vashnak's shamans put out their own left eye when they take up the drum.
 - **Spells.** Replace *warp wood* (2nd) with *bless* and *tree shape* (3rd) with *remove curse*; a Chaotic shaman usually casts both reversed, as *blight* and *curse*.
 - **As monsters.** A humanoid shaman keeps their race's HD and gains 1 HD for every 2 shaman levels.
-- **Rivalries.** Gruumsh's shamans call Grokhar an upstart and a usurper, and the two cults feud inside King Durgash's Legion. Goblin and orc shamans fight a spirit war that mirrors the raids in the badlands.
+- **Rivalries.** Vashnak's shamans call Grokhar an upstart and a usurper, and the two cults feud inside King Durgash's Legion. Goblin and orc shamans fight a spirit war that mirrors the raids in the badlands.
 - **Reaching too deep.** A shaman who prays in the canyon depths, close to Shub-Niggurath's cracked seal, may be answered by something other than their god. When a desperate humanoid shaman calls for help, the referee may decide the Unmade answer instead: the spell works, but stronger than it should and with a price paid later. Such shamans become the Black Goat's cultists, often without knowing it.

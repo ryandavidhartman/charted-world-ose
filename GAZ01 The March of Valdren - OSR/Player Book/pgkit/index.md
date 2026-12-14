@@ -156,7 +156,7 @@ Lantern Hall | Lantern Hall | The Grey Lantern's hall, beside the House of Keys.
 Duke's Chase | Duke's Chase | The Duke's walled hunting park in Glasshaven. | Appendix: Glasshaven street by street
 Wagon Garth | Wagon Garth | Where wizards wait outside Kestrel's ban. | Kestrel
 White Heron | White Heron | The halfling-kept inn for humans at Larrandel. | Elves and gnomes
-Garl Glittergold | Garl Glittergold | The gnomes' god, the Joker. | The gnomes of Brasshollow
+Ormund Brightvein | Ormund Brightvein | The gnomes' god, the Joker. | The gnomes of Brasshollow
 Lough Aisling | Lough Aisling | A lake in the hills, said to show your heart's desire. | What they're saying this year
 Greywatch | Greywatch | The keep high in the eastern mountains, where soldiers are sent to be forgotten. | The keeps
 Cairnwatch | Cairnwatch | The keep in the pass to Callowmere. | The keeps

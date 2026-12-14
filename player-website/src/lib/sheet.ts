@@ -27,11 +27,11 @@ export function spellCount(perDay: number[]): string {
 /** A faith's name for the sheet: the demihumans' section is named by the god's people. */
 function faithLabel(id: string, title: string, god?: string): string {
   if (id !== 'the-demihumans-and-humanoids') return title.split(':').slice(-1)[0].trim().replace(/^./, (ch) => ch.toUpperCase());
-  if (god && /Corellon|Rillifane|Sashelas/.test(god)) return 'The elven gods';
+  if (god && /Laevenar|Yrranel|Nerisael/.test(god)) return 'The elven gods';
   if (god === 'Aelvorn') return 'Aelvorn, the Light Below';
-  if (god && /Moradin|Clanggedin|Dumathoin|Abbathor/.test(god)) return 'The dwarven gods';
-  if (god === 'Yondalla') return 'Yondalla';
-  if (god === 'Garl Glittergold') return 'The gnome gods';
+  if (god && /Thrunvald|Clanggedin|Orrunhal|Gorvenn/.test(god)) return 'The dwarven gods';
+  if (god === 'Odalie') return 'Odalie';
+  if (god === 'Ormund Brightvein') return 'The gnome gods';
   return 'The gods of the demihumans';
 }
 

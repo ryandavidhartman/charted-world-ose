@@ -24,7 +24,7 @@ Aurek Valdren III | Aurek | Duke of the March of Valdren since 970 AC. Some Tuat
 Aurelion, Empire of | Aurelion; Aurelian; Aurelians | The old empire to the east, founded by refugees from Thessara. It crowned its first emperor in 0 AC and keeps its millennium in 1000 AC. | The Empires of the East
 Austrheim | Austrheim | The raiding kingdom of the Fjordlands, and Aurelion's ally.
 Azathoth | Azathoth; Center of All Things | The Center of All Things: the one Unmade that never rose at all. |  | AZ-uh-thoth
-Bahamut | Bahamut | King of the good dragons, who is said to walk the world in disguise to see how it fares. | The Dragons' Grudge
+Orvathen | Orvathen | King of the good dragons, who is said to walk the world in disguise to see how it fares. | The Dragons' Grudge
 Bayan | Bayan | First Khan of all the Torghul (1688 BC), poisoned in 1681 BC; the clans split apart after him.
 Bast | Bast | Nekharan cat-goddess, honored in Amaret.
 Benedict Marrow | Benedict Marrow | Chancellor of Callowmere since 988 AC.
@@ -44,7 +44,7 @@ Coldbridge | Coldbridge | Callowmere town on the edge of the Shattered Reach, sa
 Collector, the | Collector | The power Callowmere honors as Death, said to keep a ledger of the hours. | The Council of the Dead
 Corallis, Kingdom of | Corallis; Corallian; Corallians | Free island realm of convicts' heirs and privateers, ruled by a Fire-King and Fire-Queen chosen by ordeal.
 Corathen | Corathen | The wizard who became the first Emperor of Caelanthe (c. 1000 BC).
-Corellon | Corellon | Chief of the elven gods.
+Laevenar | Laevenar | Chief of the elven gods.
 Cthuga | Cthuga; Living Flame | The Living Flame: the Unmade whose fire Ys-Morath commanded, sealed in a realm of fire with one door on the Isle of Ashmaw. |  | kuh-THOO-guh
 Cthulhu | Cthulhu | The drowned one: the Unmade dreaming in a sunken city beneath the Sea of Ashmaw. | The Drowned Dreamer | kuh-THOO-loo
 Cú Chulainn | Cú Chulainn | The Hound: the Tuath champion who held the Ford of the Bolga, raised by his people's prayers. | The Song of the Hound | koo KHULL-in
@@ -71,13 +71,13 @@ Galerius I | Galerius; Hallvard Thorsson | Emperor of Aurelion: Hallvard Thorsso
 Quiet Folk | Quiet Folk | A fading elven race the halflings met in the Five Hollows; gone by 1000 BC.
 Glasshaven | Glasshaven | Capital of the March of Valdren, once the Tuath town of Dún Mara.
 Sky Court | Sky Court | Orghai Khan's court, where foreigners are now welcome.
-Gorvak | Gorvak | Gruumsh's champion, who led the Great Horde east on the Quest for the Obsidian Fang (1725 BC). | The Day the Ground Opened
+Gorvak | Gorvak | Vashnak's champion, who led the Great Horde east on the Quest for the Obsidian Fang (1725 BC). | The Day the Ground Opened
 Grakmur | Grakmur | Where the runaway beastmen gathered in 2400 BC, on the edge of fallen Ys-Morath.
 Grand Council | Grand Council | Caelanthe's council of master wizards, which rules beside the throne and has deposed emperors (2 BC, and Orlian IV after the war of 959–962).
 Great Horde | Great Horde | Gorvak's horde, buried when the Shattered Reach opened (1700 BC). Queen Mozgra raised another, broken at Stonegate Pass.
 Great Race | Great Race | Masters of the world in the godless age; some froze themselves to wait out their fall.
 Grokhar | Grokhar | King of the Painted Orcs, raised by his tribe's prayers as their own god of war (1263 BC). |  | GROH-khar
-Gruumsh | Gruumsh | One-eyed chief god of the orcs.
+Vashnak | Vashnak | One-eyed chief god of the orcs.
 Haalendoorn | Haalendoorn | The old Morathine house that holds Veyrecourt's one Morathine principality. |  | HAH-len-dorn
 Hades | Hades | Aurelian god of the dead, served in Valdren by the Mysteries of Hades.
 Halls of the Founders | Halls of the Founders | Veyrecourt's official cult of its mummified founder-wizards, kept by wizards called Keepers; it grants no spells.
@@ -111,7 +111,7 @@ Nasab | Nasab | The Qasiri faction that traces Al-Sahir's succession by blood; r
 Glass Steppe | Glass Steppe | The steppe's western edge, burned to glass and black grit; nothing grows there. The Torghul say it burned the day the Black Goat's prison broke open (1700 BC).
 Lethandrel | Lethandrel | King of Sylvaine from 100 AC, who turned the shadow elves away. |  | leh-THAN-drel
 Livia the Justiciar | Livia | Andrion's widow, who made every free subject an Aurelian citizen (20 AC); secretly a wizard.
-Lolth | Lolth; Spider Queen | The Spider Queen, who drowned Umbreth in lava (1290 BC).
+Ixmorra | Ixmorra; the Weaver | Ixmorra the Weaver, who drowned Umbreth in lava (1290 BC).
 Lords of Death | Lords of Death | The council of gods that rules the Land of the Dead together, one for each great people. | The Council of the Dead
 Lords of Law and Chaos | Lords of Law; lords of Chaos; Lords of Law and Chaos | The powers with whom Veyrecourt's wizard-princes make pacts; Caelanthe honors the Lords of Law.
 Sealed Glen | Sealed Glen | Hidden valley of the Corrach Mountains, where the Tuath's descendants still war with the Sabuti. | The Sealed Glen
@@ -122,7 +122,7 @@ Merchants' Council | Merchants' Council | Callowmere's standing council of fifte
 Messenger, the | | See Nyarlathotep.
 Mictlan | Mictlan | Tavotzin's hidden refuge in caverns beneath the jungle, destroyed in 1420 BC. |  | MEEKT-lahn
 Mistveil Isles | Mistveil | Islands a thousand miles out to sea, known to the mainland mostly through myth.
-Moradin | Moradin | The dwarves' Soul Forger, who remade them to resist sorcery (1800 BC).
+Thrunvald | Thrunvald | The dwarves' Anvilfather, who remade them to resist sorcery (1800 BC).
 Morathine | Morathine | Veyrecourt's fire-sorcerers: heirs of Ys-Morath's sorcerer caste, who came south in 395 AC. | The Fire-keepers Come South
 Mysteries of Hades | Mysteries of Hades | The Aurelian mystery faith of Hades in Valdren, with graded initiations and a war on the undead.
 Nalani | Nalani | A kahuna of Kanaloa, saved from the sea by Hesper's crew in 993 AC.
@@ -155,7 +155,7 @@ Ragnvald the Just | Ragnvald | Founder of the Kingdom of Vesthavn (614 AC).
 Rashid the Lampbearer | Rashid | Water-carrier who preached the Path of the Lamp (c. 970 AC) and vanished into the desert.
 Painted Orcs | Painted Orc; Painted Orcs | Grokhar's tribe, who raised their king as a god.
 Homeward | Homeward | The elves who followed Thalorien north, turning from the Ysari arts: "home to what we were."
-Rillifane | Rillifane | Elven god of nature, under whose blessing the first Tree of Life was planted.
+Yrranel | Yrranel | Elven god of nature, under whose blessing the first Tree of Life was planted.
 Rimewastes | Rimewastes | Frozen north where the runaway beastmen fled their hunters.
 Rock of Gorzhul | Gorzhul | Temple-rock in the Shattered Reach where the Obsidian Fang was found; it sank into the earth in 500 BC.
 Ronan | Ronan | Shepherd of the Valdren hills who guides travelers north; he took Hesper up into the passes.
@@ -168,7 +168,7 @@ Sea of Ashmaw | Sea of Ashmaw | The southern sea, beneath which Cthulhu dreams.
 Seraphine the Wise | Seraphine | Empress of Caelanthe since 962 AC.
 Set | Set | Nekharan god of evil and the night, served by the pharaoh's hidden cult.
 Severina | Severina | Empress of Aurelion, Severinus V's daughter, married to Galerius for her claim.
-Shadow elves | shadow elves; shadow elf; Shadow Elves | Elves of the caverns beneath the Shattered Reach, survivors of Lolth's betrayal. | A God Made in the Dark
+Shadow elves | shadow elves; shadow elf; Shadow Elves | Elves of the caverns beneath the Shattered Reach, survivors of Ixmorra's betrayal. | A God Made in the Dark
 Shattered Reach | Shattered Reach | Canyon maze carved when Shub-Niggurath's seal cracked (1700 BC), crowded with humanoid tribes. | The Day the Ground Opened
 Keepers | | See Halls of the Founders.
 Shub-Niggurath | Shub-Niggurath; Black Goat | The Black Goat of the Woods, the spawning Unmade, chained in the caverns beneath the Shattered Reach. |  | shub-NIG-oo-rath
@@ -193,7 +193,7 @@ Thessara | Thessara; Thessaran | Southern empire the Aurelians fled; it destroye
 Thirteen of Every Kind | Thirteen of Every Kind | Thirteen perfect specimens of every kind of animal, who come to its aid when it is gravely wronged.
 Thorvast XV | Thorvast | King of Deepcairn.
 Thoth | Thoth | Nekharan god of writing, whom Khaemthot serves.
-Tiamat | Tiamat | Queen of the evil dragons, who holds a grudge against the Ysari for enslaving her dragons. | The Dragons' Grudge
+Ashkarra | Ashkarra | Queen of the evil dragons, who holds a grudge against the Ysari for enslaving her dragons. | The Dragons' Grudge
 Tolmani | Tolmani | Southern people shattered by the Xocani (2800 BC); ancestors, in part, of the Tavoruk clans. |  | tol-MAH-nee
 Tolugai Khan | Tolugai | Torghul khan who died besieging Hjalvik (926 AC).
 Torghul Khanate | Torghul | Horse clans of the steppe, newly united under Orghai Khan. |  | TOR-gool
@@ -203,7 +203,7 @@ Trial of the Fire Mountain | Trial of the Fire Mountain | Corallis's yearly orde
 Tuath | Tuath | The Celtic native people of Valdren. | The Song of the Hound | TOO-uh
 Tuathia | Tuathia | Outsiders' name for the Tuath's land: Aurelion's protectorate from 900 AC, the March of Valdren from 970 AC.
 Ulzhai-Khan | Ulzhai-Khan | Traitor-khan who rose as Hastur's lich (1688 BC) and broods in the Shattered Reach. |  | ool-ZHY KHAHN
-Umbreth | Umbreth | City of the underground elves, built around Lolth's temple and drowned in lava (1290 BC). |  | UM-breth
+Umbreth | Umbreth | City of the underground elves, built around Ixmorra's temple and drowned in lava (1290 BC). |  | UM-breth
 Unending Crown | Unending Crown | Aelrhyn's crown, the greatest artifact in the world, still on his head under the ice. | The Working of the Unending Crown
 Unmade, the | Unmade | The powers beneath the world from before the gods: bound, but not destroyed. | The Things That Were Never Made
 Valdren, March of | Valdren | A Celtic land being remade by Aurelion, ruled by Duke Aurek.
@@ -216,7 +216,7 @@ War of the Gods | War of the Gods | The newborn gods' war on the waking Unmade (
 Working of the Unending Crown | Working of the Unending Crown | Aelrhyn's attempt to wall Ys-Morath off from time, which woke the Unmade (3000 BC). | The Working of the Unending Crown
 Xocani | Xocani | The southern jungle empire, turned from within by Tezcatlipoca. | The Jungle Empire | shoh-KAH-nee
 Yog-Sothoth | Yog-Sothoth | The gate and the Key: the Unmade the Working opened to reach outside time. |  | yog-SOH-thoth
-Yondalla | Yondalla | Goddess of the halflings of the Five Hollows.
+Odalie | Odalie | Goddess of the halflings of the Five Hollows.
 Ys | Ys | Ys-Morath's capital, frozen under the northern ice, where Aelrhyn still sits enthroned. | What the Ice Kept | EESS
 Ys-Morath | Ys-Morath | The empire of the Ysari sorcerers, sealed under the northern ice in 3000 BC. | The Pale Lords | eess-MOR-ath
 Ysari | Ysari; Pale Lords | The Pale Lords, sorcerers of Ys-Morath: elves who remade themselves by sorcery. | The Pale Lords | ee-SAR-ee
@@ -226,7 +226,7 @@ Rowan Kestrel | Rowan Kestrel | Baron of Kestrel in Valdren, whose town stands o
 Sigurd Ragnvaldsson | Sigurd Ragnvaldsson | King of Vesthavn in the Fjordlands.
 Ulfar Ironbrow | Ulfar Ironbrow | King of Austrheim in the Fjordlands, Aurelion's ally.
 Lucenne | Lucenne | Seraphine's son, King of Frostholm at Caela since 992 AC.
-Abbathor | Abbathor | Dwarven god of greed and theft, whose hidden cult survives in Deepcairn.
+Gorvenn | Gorvenn | Dwarven god of greed and theft, whose hidden cult survives in Deepcairn.
 Ragnarok | Ragnarok | The Northmen's end of the world, sung as prophecy; truly a memory of Ys-Morath's fall, and a warning of the Binding's failing.
 Muddlesford | Muddlesford | Where the Five Hollows wiped out the Iron Crow's army (989 AC).
 Tavoruk, Clans of | Clans of Tavoruk; Tavoruk clans | The Children of Tavoruk, on their plateau in the southwest. | The Heartlands
@@ -238,11 +238,11 @@ Athena | Athena | Greek goddess of wisdom and strategy.
 Bel | Bel | Chief of the Oasis gods: cosmic order, stars and fate (Qasirah).
 Brigit | Brigit | Celtic goddess of fire, poetry and the hearth.
 Clanggedin | Clanggedin | Dwarven god of battle and the clan's defense.
-Deep Sashelas | Deep Sashelas | Elven god of the sea elves and dolphins.
+Nerisael | Nerisael | Elven god of the sea elves and dolphins.
 Donblas | Donblas | The Justice Maker, first of the Lords of Law and Caelanthe's highest god.
-Dumathoin | Dumathoin | Dwarven god of mining, gems and the deep earth's secrets.
+Orrunhal | Orrunhal | Dwarven god of mining, gems and the deep earth's secrets.
 Etügen | Etügen | The Torghul's earth-mother: grass and herds. |  | EH-too-gen
-Garl Glittergold | Garl Glittergold | God of the gnomes: humor and gemcutting.
+Ormund Brightvein | Ormund Brightvein | God of the gnomes: humor and gemcutting.
 Heng | Heng | Clan god of thunder, rain and luck (Tavoruk).
 Hermes | Hermes | Greek god of trade, thieves and messengers; Saltmere's and the merchants' patron.
 Hotoru | Hotoru | Clan god of wind, weather and crops (Tavoruk).
@@ -251,7 +251,7 @@ Kos | Kos | Nehwon god of doom, battle and courage (Callowmere).
 Loki | Loki | Norse god of mischief and strife.
 Lono | Lono | Akua of rain, farming and peace (Corallis).
 Lugh | Lugh | Celtic god of skill and kingship, who taught Cú Chulainn war. |  | LOO
-Maglubiyet | Maglubiyet | God of goblins and hobgoblins.
+Skreggoth | Skreggoth | God of goblins and hobgoblins.
 Manannan | Manannan | Celtic god of the sea, honored by sailors.
 Manat | Manat | Oasis goddess of fate, time and death; Qasirah's Lord of Death.
 Mictlantecuhtli | Mictlantecuhtli | The southern peoples' lord of death and the underworld. |  | meekt-lahn-teh-KOOT-lee
@@ -267,7 +267,7 @@ Tyr | Tyr | Norse god of war, law and oaths.
 Xiombarg | Xiombarg | A Lord of Chaos: blood and souls.
 Yarhibol | Yarhibol | Oasis god of the sun, sacred springs and oracles (Qasirah). |  | yar-hee-BOL
 Zeus | Zeus | Chief of the Greek gods: sky, rule and law.
-Kurtulmak | Kurtulmak | God of the kobolds: mining and ambush.
+Tikkazul | Tikkazul | God of the kobolds: mining and ambush.
 Goibhnie | Goibhnie | Celtic smith-god, who forged Cú Chulainn's arms. |  | GUV-nyeh
 Seven-Eyed Gossip | Seven-Eyed Gossip | A many-eyed wizard power in the caves near Veyre, who sends heroes on quests for his own ends; the princes are his best customers.
 Old Gods of the City | Old Gods of the City | Callowmere's mummified guardians, who rise only when the city faces grave danger; honored out of fear.

@@ -13,10 +13,10 @@ const outDir = process.argv[2] ?? (await import('node:os')).tmpdir();
 const c = blankCharacter();
 Object.assign(c, {
   method: 'manual', manual: { STR: 15, INT: 16, WIS: 10, DEX: 16, CON: 12, CHA: 13 }, homeland: 'sylvaine', classId: 'elf',
-  alignment: 'N', faith: 'the-demihumans-and-humanoids', god: 'Corellon Larethian', hpRolls: [5], gold: 150,
+  alignment: 'N', faith: 'the-demihumans-and-humanoids', god: 'Laevenar Larethian', hpRolls: [5], gold: 150,
   bought: { Longbow: 1 }, spellBook: ['Charm Person'], memorised: { 1: ['Charm Person'] }, extraLanguages: ['Gnomish', 'Goblin'],
   name: 'Alvendir', detailedEncumbrance: true,
-  background: { trade: 3, family: 2, debt: 1, keepsake: 5, story: 0, ancestor: 1, born: 1, heard: 2, oath: 'Corellon’s bow!' },
+  background: { trade: 3, family: 2, debt: 1, keepsake: 5, story: 0, ancestor: 1, born: 1, heard: 2, oath: 'Laevenar’s bow!' },
 });
 const d = buildSheet(c);
 console.log('warnings:', equipmentWarnings(c));

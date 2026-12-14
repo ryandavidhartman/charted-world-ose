@@ -263,7 +263,7 @@ A Larrani who makes a friend of a human knows how it will end, and makes the fri
 
 ### The gnomes of Brasshollow
 
-In the Fennick Hills between Tairsey and Kestrel, five clans of gnomes and one of dwarves, the **Deepdelve**, have dug themselves a town called **Brasshollow**, and they are very nearly self-sufficient, and mean to stay that way. Their king is **Dorvin Knobbelthorn**. Their god is Garl Glittergold, the Joker, whose priests teach that a gnome who can't laugh at a cave-in won't live through the next one, and every Brasshollow craftsman hides a small mark for him somewhere in his work. A Brasshollow lock is the best in the March.
+In the Fennick Hills between Tairsey and Kestrel, five clans of gnomes and one of dwarves, the **Deepdelve**, have dug themselves a town called **Brasshollow**, and they are very nearly self-sufficient, and mean to stay that way. Their king is **Dorvin Knobbelthorn**. Their god is Ormund Brightvein, the Joker, whose priests teach that a gnome who can't laugh at a cave-in won't live through the next one, and every Brasshollow craftsman hides a small mark for him somewhere in his work. A Brasshollow lock is the best in the March.
 
 Brasshollow has three worries this year, and any gnome you meet will raise at least one. Last autumn the Caravan lost eleven wagons and nine gnomes in the hills to raiders no one has put a name to, and the clans blame each other's scouts. The Deepdelve dwarves have dug deeper than the gnomes think wise, and won't say what they found. And Brasshollow governs itself only because Duke Aurek's charter says so; the gnomes have read the charter, and know how easily the next duke could rewrite it.
 
@@ -346,7 +346,7 @@ Most Tuath think the Cult a joke: an Aurelian with red hair and a tax office, th
 
 ### Other gods, spirits and the dead
 
-**The other peoples' gods.** The Larrani and Ithiel honor the elf gods, **Corellon Larethian** and **Rillifane Rallathil** above all. Brasshollow's gnomes honor **Garl Glittergold**, whose mark is hidden in everything they make, and its dwarves **Moradin**; the halflings keep **Yondalla**'s blessing over every kitchen. Glasshaven has a shrine or two for nearly every faith in the Charted World, mostly near the docks, where sailors thank whatever god got them home.
+**The other peoples' gods.** The Larrani and Ithiel honor the elf gods, **Laevenar Larethian** and **Yrranel, Lord of the Green** above all. Brasshollow's gnomes honor **Ormund Brightvein**, whose mark is hidden in everything they make, and its dwarves **Thrunvald**; the halflings keep **Odalie**'s blessing over every kitchen. Glasshaven has a shrine or two for nearly every faith in the Charted World, mostly near the docks, where sailors thank whatever god got them home.
 
 **The good neighbors.** The Tuath share their land with spirits: the spirit of every hearth, the women in the rivers, and the old ones in the hills, whom the Tuath call **the good neighbors** in case they're listening. All Tuath also know, the way they know the sea is wet, that vampires and werewolves are real, and keep a charm against them. In Valdren, the dead are everyone's business.
 
@@ -649,11 +649,11 @@ These add to the homelands of the Charted World *Player's Guide*. For background
 
 **Valdren: the gnomes of Brasshollow.** You grew up underground in the Fennick Hills among forges, clockwork and long tunnels, and you have ridden the Caravan since you could hold a crossbow. Gnomes are Advanced characters, from the advanced rules, where race and class are chosen apart: ask your GM. You think humans are well-meaning and badly made.
 
-- **Common classes:** gnome (with your GM's leave), or fighter, thief or cleric of Garl Glittergold if your GM lets gnomes take human classes.
+- **Common classes:** gnome (with your GM's leave), or fighter, thief or cleric of Ormund Brightvein if your GM lets gnomes take human classes.
 - **Others assume** that you're joking, even when you aren't.
 - **Why adventure?** To find a gem, a secret or a mechanism nobody has seen before, and take it apart.
 - **From home:** a clockwork trinket that does one small thing very well.
-- **Native tongue and faith:** Gnomish; Garl Glittergold. Your favorite oath is "Garl's grin!"
+- **Native tongue and faith:** Gnomish; Ormund Brightvein. Your favorite oath is "Garl's grin!"
 - **Your family's story:** roll 1d4: 1, the gnomes settle the northern hills as the ice retreats (c. 2500 BC); 2, the clans come down to dig Brasshollow (c. 0 AC); 3, Clann Mara's revolt (970 AC); 4, the Iron Crow's war on the Five Hollows (989 AC).
 
 **Valdren: halflings.** Your family came over from the Five Hollows, a generation or three ago, for the trade, and stayed for the land. Use the halfling homeland of the Charted World *Player's Guide*; you probably grew up in Glasshaven, Kestrel or Brannock, in or above a kitchen. For your family's story, use the Five Hollows row.
@@ -1089,7 +1089,7 @@ The March's own history is in [History as the Valdrenese tell it](#history-as-th
 | c.&nbsp;2800&nbsp;BC | The elves lose their southern homeland in the War of the Gods, and the elf-lord Thalorien leads those who reject dangerous magic north. |
 | c.&nbsp;2500&nbsp;BC | As the ice retreats, gnomes and dwarves settle the northern hills and mountains. |
 | c.&nbsp;2100&nbsp;BC | **Valdren:** Thalorien's people pass along this coast on their long walk to the Eldwood, far to the west. Two clans break away and settle along the southern coast; when the land there splits into islands, they go with it. |
-| 1800&nbsp;BC | Thalorien plants the first Tree of Life and passes from the world. The dwarves say Moradin remade them in the same age. |
+| 1800&nbsp;BC | Thalorien plants the first Tree of Life and passes from the world. The dwarves say Thrunvald remade them in the same age. |
 | c.&nbsp;1750–1700&nbsp;BC | Eruptions and earthquakes split off the islands of Corallis and Saltmere. |
 | c.&nbsp;1500&nbsp;BC | **Valdren:** the Tuath, a bronze-working people, live in what is now Valdren and spread into Callowmere. |
 | c.&nbsp;1400&nbsp;BC | **Valdren:** the Tuath fall under the rule of the jackal-headed Sabuti. Tavoruk unites the southern peoples. |

@@ -781,3 +781,28 @@ Lesser GAZ1 characters are renamed as the books need them.
 | the Hinterlands | the Southern Wilds |
 | the Night Spider (Amaret's hidden cult) | the Black Weaver |
 | Aketheti (queen of Amaret) | Tiyanet |
+
+## G. D&D/TSR/WotC gods → new names (approved 2026-12-14)
+
+Part of `NEXT_STEPS.md` item 17. Each god keeps its role in the pantheon; the new
+name is original (no sound-alikes), and look, details and story are rewritten.
+
+| Original | New | Role |
+|---|---|---|
+| Tiamat | Ashkarra, the Hoard-Mother | Mother of the evil dragons |
+| Bahamut | Orvathen the Wayfarer | King of the good dragons; walks the roads as a tired old tinker with a handcart of mended lanterns |
+| Corellon | Laevenar, the First Song | Creator of the elves |
+| Rillifane Rallathil | Yrranel, Lord of the Green | Elven god of forests |
+| Deep Sashelas | Nerisael, the Tide-Singer | Elven god of the sea |
+| Moradin | Thrunvald the Anvilfather | Dwarven maker |
+| Dumathoin | Orrunhal, Keeper Under the Mountain | Dwarven god of buried things, secrets and the dead |
+| Abbathor | Gorvenn the Gilded | Dwarven god of greed |
+| Yondalla | Odalie, the Hearth-Mother | Hollowfolk protector of home, harvest and the young |
+| Garl Glittergold | Ormund Brightvein | Gnome god of gems, craft and careful cunning; serious tone, no epithet |
+| Gruumsh | Vashnak, He-Who-Watches | Orc father-god with the unclosing eye |
+| Maglubiyet | Skreggoth the Marshal | Goblin war-general |
+| Kurtulmak | Tikkazul the Trapmaker | Kobold god of traps and cunning |
+| Lolth | Ixmorra the Weaver | Spider-goddess who betrayed the shadow elves |
+| Yeenoghu | Hargosh the Howling | Demon lord of gnolls and slaughter |
+| Demogorgon | Ommerath, the Twinned Prince | Two-faced demon prince of madness |
+| Orcus | Sepulgaar, the Grave-Prince | Demon lord of undeath |

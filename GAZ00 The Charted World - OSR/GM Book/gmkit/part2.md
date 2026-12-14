@@ -238,7 +238,7 @@ Be gentle with your shipwright. A man who has told a secret four thousand years 
 
 ### The tree
 
-Thalorien's road ended in a forest far to the west, and there, the elves say, he planted the first **Tree of Life**, with the blessing of their god of the green, **Rillifane**, and then passed out of the world. The elves believe he went to the gods; whether he did is a question I leave to them, and the sages argue it in *Raised by Prayer*.
+Thalorien's road ended in a forest far to the west, and there, the elves say, he planted the first **Tree of Life**, with the blessing of their god of the green, **Yrranel**, and then passed out of the world. The elves believe he went to the gods; whether he did is a question I leave to them, and the sages argue it in *Raised by Prayer*.
 
 Every elven clan has kept a Tree since. I have seen the one on my own isles, from a respectful distance: vast, silver-barked, and guarded more carefully than any treasury in Brinehold. Outsiders call it the elves' great wonder. I have come to think it is something else as well. It is what a people plants when it means to stay where it is, and keep its hands clean, and never borrow from the cold again.
 
@@ -311,10 +311,10 @@ The same teller, 992 AC. This part she told standing up.
 
 In the ice, the Running says, the beastmen learned to pray. I had always assumed, as most of my people do, that the orcs' gods were demons of some kind, or the dark thing in the deep their masters bred them from. The teller laughed at me for an inch of story I had not paid for.
 
-Who would hunted things pray to? To something that would keep watch while they slept. The orcs' great god is **Gruumsh**, whom ordinary orcs call He-Who-Watches, with one eye that never closes. The goblins have **Maglubiyet**, a general, because a people who are always fleeing want, more than anything, someone to tell them where to stand. That is not a demon's theology. It is a refugee's.
+Who would hunted things pray to? To something that would keep watch while they slept. The orcs' great god is **Vashnak**, whom ordinary orcs call He-Who-Watches, with one eye that never closes. The goblins have **Skreggoth**, a general, because a people who are always fleeing want, more than anything, someone to tell them where to stand. That is not a demon's theology. It is a refugee's.
 
 <div class="truth" markdown="1">
-**The beastmen's gods are their own.** Gruumsh, Maglubiyet and the other humanoid gods were born of the runaways' prayers, as every people's gods were, and owe nothing to the Ysari or to what the Ysari bred them from. Cruel gods, for a cruel life; but the beastmen raised them, and no one else.
+**The beastmen's gods are their own.** Vashnak, Skreggoth and the other humanoid gods were born of the runaways' prayers, as every people's gods were, and owe nothing to the Ysari or to what the Ysari bred them from. Cruel gods, for a cruel life; but the beastmen raised them, and no one else.
 </div>
 
 ### Grakmur
@@ -331,7 +331,7 @@ The same teller, 992 AC. The ending, thrown in.
 What came after is told in *The Day the Ground Opened*. I will say only this here. The elves walked away from the Pale Lords, and the beastmen ran, and both peoples have made their own gods and their own songs about it since. Neither would thank me for saying they have anything in common. I have never said it to either, and I am saying it now only because I have been paid in advance.
 
 <div class="curtain" markdown="1">
-The Running follows GAZ10's humanoid history (Hyborea, Urzud), here the Rimewastes and Grakmur. He-Who-Watches is the orcs' own name for Gruumsh in *Gods of the Charted World*; the reading of it as a sentry is ours.
+The Running follows GAZ10's humanoid history (Hyborea, Urzud), here the Rimewastes and Grakmur. He-Who-Watches is the orcs' own name for Vashnak in *Gods of the Charted World*; the reading of it as a sentry is ours.
 </div>
 
 <div class="ledger" markdown="1">
@@ -427,7 +427,7 @@ The day the ground opened replaces GAZ10's and GAZ13's Blackmoor device and the 
 
 **Echoes.** The Shattered Reach (the canyons, the tribes, the lich); the Torghul Khanate (the Glass Steppe, the traitor-khan); Veyrecourt (its vanished elves); the shadow elves.
 
-**Elsewhere in this age.** The dwarves say Moradin remade them at his forge, to resist sorcery. Giants and trolls are driven south into the Fjordlands. In the southern grasslands, Qagwaaz tames the first horses. See Appendix A.
+**Elsewhere in this age.** The dwarves say Thrunvald remade them at his forge, to resist sorcery. Giants and trolls are driven south into the Fjordlands. In the southern grasslands, Qagwaaz tames the first horses. See Appendix A.
 
 </div>
 <div class="lcol" markdown="1">
@@ -473,9 +473,9 @@ A shadow elf exile in Callowmere, 994 AC. 30 gold pieces; she counted them twice
 
 ### The Spider's city
 
-In the dark, she said, her people found a temple, already old, of a goddess they knew: the **Spider Queen**, whom the elves of the sunlit world call their god's ancient enemy. Far from their own gods, hungry and frightened, they worshipped her anyway, and built a great city around her temple, which they called **Umbreth**. For more than a century it was the most beautiful place under the world.
+In the dark, she said, her people found a temple, already old, of a goddess they knew: the **Ixmorra**, whom the elves of the sunlit world call their god's ancient enemy. Far from their own gods, hungry and frightened, they worshipped her anyway, and built a great city around her temple, which they called **Umbreth**. For more than a century it was the most beautiful place under the world.
 
-Then the Spider Queen did what spiders do. One day, by her will, the rock beneath Umbreth turned to fire, and the city drowned in it.
+Then the Weaver did what spiders do. One day, by her will, the rock beneath Umbreth turned to fire, and the city drowned in it.
 
 <div class="voice" markdown="1">
 We gave her a city. She gave it back to us burning. Never pray to anything that is hungrier than you are.
@@ -506,7 +506,7 @@ I have put her two accounts side by side, as I have learned to: two hundred year
 </div>
 
 <div class="curtain" markdown="1">
-The shadow elves' history follows GAZ13, with Lolth in place of the original's betrayer and Aelvorn, new to this setting, in place of Rafiel and the Refuge of Stone.
+The shadow elves' history follows GAZ13, with Ixmorra in place of the original's betrayer and Aelvorn, new to this setting, in place of Rafiel and the Refuge of Stone.
 </div>
 
 <div class="ledger" markdown="1">
@@ -595,7 +595,7 @@ My friend of the sea: yes, it is true. We have the priests' own records, and I h
 </div>
 
 <div class="curtain" markdown="1">
-Nekhara is TSR's Nithia, with Egyptian gods from *Deities & Demigods*; the Sabuti are the Hutaakans of GAZ1, and the gnolls' making follows GAZ10.
+Nekhara is built on the old Nithia of the Gazetteers, with Egyptian gods from the historical pantheon; the Sabuti are the Hutaakans of GAZ1, and the gnolls' making follows GAZ10.
 </div>
 
 ## The Song of the Hound

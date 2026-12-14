@@ -190,7 +190,7 @@ Your homeland's native tongue and its chief faith. Names and oaths for each peop
 | **Amaret** | Amareti | The gods of Amaret |
 | **Sylvaine** | As the elf class | The elven gods |
 | **Deepcairn** | As the dwarf class | The dwarven gods |
-| **The Five Hollows** | As the halfling class | Yondalla |
+| **The Five Hollows** | As the halfling class | Odalie |
 
 ### Classes in the Charted World
 
@@ -315,7 +315,7 @@ Every people honors its own gods, and a cleric serves one faith. Alignments are 
 | Saltmere | Maldredism (L; war hammer), and the Aurelian gods |
 | The Tavoruk clans (shamans) | Raven (any; club), Snake-Man (L or N; staff), Coyote (N or C; dagger), Hastseltsi (any; hand axe), Heng (L; bow), Hotoru (L or N; spear), Hastsezini (C; hand axe), Tobadzistsini (N or C; spear), Tavoruk (L or N; spear), Quetzalcoatl (L or N; club) |
 | Amaret | Ra (N; mace), Thoth (any; staff), Ptah (L; war hammer), Osiris (L; mace), Isis (L or N; staff), Horus (L; spear), Anubis (L; staff), Bast (N or C; dagger), Bes (any; sword), Nephthys (L or N; mace), Seker (L or N; mace), Geb (N; club), Set (C; spear) |
-| Elves, dwarves, halflings, gnomes | Corellon Larethian (L or N; sword), Rillifane Rallathil (L or N; bow), Deep Sashelas (L or N; spear), Aelvorn (N; staff), Moradin (L; war hammer), Clanggedin (L; battle axe), Dumathoin (N; war hammer), Abbathor (C; dagger), Yondalla (L; short sword), Garl Glittergold (L; battle axe) |
+| Elves, dwarves, halflings, gnomes | Laevenar Larethian (L or N; sword), Yrranel, Lord of the Green (L or N; bow), Nerisael (L or N; spear), Aelvorn (N; staff), Thrunvald (L; war hammer), Clanggedin (L; battle axe), Orrunhal (N; war hammer), Gorvenn (C; dagger), Odalie (L; short sword), Ormund Brightvein (L; battle axe) |
 | The south | Quetzalcoatl (L or N; club), Mictlantecuhtli (C; club), Tezcatlipoca (C; club), Huitzilopochtli (any; battle axe) |
 
 The lands are listed in the same order as the homelands. Under each, **For clerics** tells you what that faith asks of its priests.
@@ -427,7 +427,7 @@ The Wailani honor the akua through priests called kahuna: **Pele** (N) of the vo
 
 ### Saltmere: the guild faiths
 
-**Saltmere**'s official faith is the Aurelian gods, **Poseidon** and **Hermes** above all. Its water elves keep the **Merellis**, which honors Nerissa Wavecrest, who taught them the sea, as Deep Sashelas's servant; its wood elves keep the **Sylwenna**, under Rillifane; and its dwarves keep **the Anvil Creed**. The Compact's oldest families, the Ventrels and the Vasquels, are elves of the two clans that first reached the isles, and Oren Ventrel, its ruling guild master, is one of them. On the poorer islands **Maldredism** (L) is spreading, to the guilds' alarm: it honors Maldred, the founder of the first colony, who its followers say will return.
+**Saltmere**'s official faith is the Aurelian gods, **Poseidon** and **Hermes** above all. Its water elves keep the **Merellis**, which honors Nerissa Wavecrest, who taught them the sea, as Nerisael's servant; its wood elves keep the **Sylwenna**, under Yrranel; and its dwarves keep **the Anvil Creed**. The Compact's oldest families, the Ventrels and the Vasquels, are elves of the two clans that first reached the isles, and Oren Ventrel, its ruling guild master, is one of them. On the poorer islands **Maldredism** (L) is spreading, to the guilds' alarm: it honors Maldred, the founder of the first colony, who its followers say will return.
 
 **For clerics of Maldredism.** *Asks:* work, charity and patience until Maldred returns. *Forbids:* idleness; cruelty to the poor. *Holy symbol:* a ship's wheel. *Enemies:* greed.
 
@@ -453,19 +453,19 @@ Amaret's priests have a quarrel no one expected: last year their own pharaoh reo
 
 ### The demihumans and humanoids
 
-- Elves: **Corellon Larethian** (N), creator of the elves; **Rillifane Rallathil** (N), the forest and the Tree of Life; **Deep Sashelas** (N), the sea. Beside them the elves honor **Thalorien**, who led them north and planted the first Tree of Life with Rillifane's blessing; they hold that he rose to join the gods, though he takes no clerics. The shadow elves honor **Aelvorn, the Light Below** (N), their own god.
-- Dwarves: **Moradin, the Soul Forger** (L), maker of the dwarves; **Clanggedin** (L), battle; **Dumathoin** (N), the secrets beneath the mountains; **Abbathor** (C), greed.
-- Halflings: **Yondalla** (L), the Provider and Protector.
-- Gnomes: **Garl Glittergold** (L), humor and gemcutting.
-- Humanoids: **Gruumsh** (C), the one-eyed god of the orcs; **Maglubiyet** (C) of the goblins; **Kurtulmak** (C) of the kobolds; **Grokhar** (C), the Painted Orcs' king, whom his orcs prayed into a god.
+- Elves: **Laevenar Larethian** (N), creator of the elves; **Yrranel, Lord of the Green** (N), the forest and the Tree of Life; **Nerisael** (N), the sea. Beside them the elves honor **Thalorien**, who led them north and planted the first Tree of Life with Yrranel's blessing; they hold that he rose to join the gods, though he takes no clerics. The shadow elves honor **Aelvorn, the Light Below** (N), their own god.
+- Dwarves: **Thrunvald, the Anvilfather** (L), maker of the dwarves; **Clanggedin** (L), battle; **Orrunhal** (N), the secrets beneath the mountains; **Gorvenn** (C), greed.
+- Halflings: **Odalie** (L), the Provider and Protector.
+- Gnomes: **Ormund Brightvein** (L), humor and gemcutting.
+- Humanoids: **Vashnak** (C), the one-eyed god of the orcs; **Skreggoth** (C) of the goblins; **Tikkazul** (C) of the kobolds; **Grokhar** (C), the Painted Orcs' king, whom his orcs prayed into a god.
 
-**Favored weapons.** Corellon Larethian sword; Rillifane Rallathil bow; Deep Sashelas spear; Aelvorn staff; Moradin war hammer; Clanggedin battle axe; Dumathoin war hammer; Abbathor dagger; Yondalla short sword; Garl Glittergold battle axe; Gruumsh spear; Maglubiyet battle axe; Kurtulmak spear.
+**Favored weapons.** Laevenar Larethian sword; Yrranel, Lord of the Green bow; Nerisael spear; Aelvorn staff; Thrunvald war hammer; Clanggedin battle axe; Orrunhal war hammer; Gorvenn dagger; Odalie short sword; Ormund Brightvein battle axe; Vashnak spear; Skreggoth battle axe; Tikkazul spear.
 
-**For clerics of the elven gods.** *Asks:* protect the forests and your kin. *Forbids:* harming the Tree of Life. *Holy symbol:* a silver leaf, or a crescent moon. *Enemies:* orcs; Lolth, the Spider Queen. *Rules:* Under the Advanced rules, elven clerics rise no higher than 7th level (the shadow elves' shamans excepted).
+**For clerics of the elven gods.** *Asks:* protect the forests and your kin. *Forbids:* harming the Tree of Life. *Holy symbol:* a silver leaf, or a crescent moon. *Enemies:* orcs; Ixmorra, the Weaver. *Rules:* Under the Advanced rules, elven clerics rise no higher than 7th level (the shadow elves' shamans excepted).
 
-**For clerics of the dwarven gods.** *Asks:* craft, clan and honest work. *Forbids:* shoddy work; betraying the clan. *Holy symbol:* a hammer and anvil. *Enemies:* orcs and goblins; Abbathor's greedy followers. *Rules:* Under the Advanced rules, dwarven clerics rise no higher than 5th to 7th level, as their god allows (Abbathor's stop at 5th).
+**For clerics of the dwarven gods.** *Asks:* craft, clan and honest work. *Forbids:* shoddy work; betraying the clan. *Holy symbol:* a hammer and anvil. *Enemies:* orcs and goblins; Gorvenn's greedy followers. *Rules:* Under the Advanced rules, dwarven clerics rise no higher than 5th to 7th level, as their god allows (Gorvenn's stop at 5th).
 
-**For clerics of Yondalla.** *Asks:* protect the Hollowfolk and their homes; share the harvest. *Forbids:* leaving a hungry guest unfed. *Holy symbol:* a cornucopia, or a shield. *Enemies:* those who would conquer the Hollows again. *Rules:* Under the Advanced rules, halfling clerics rise no higher than 5th level.
+**For clerics of Odalie.** *Asks:* protect the Hollowfolk and their homes; share the harvest. *Forbids:* leaving a hungry guest unfed. *Holy symbol:* a cornucopia, or a shield. *Enemies:* those who would conquer the Hollows again. *Rules:* Under the Advanced rules, halfling clerics rise no higher than 5th level.
 
 ### The south
 
@@ -475,7 +475,7 @@ The Tolmani and the free peoples of the southern jungles honor **Quetzalcoatl, t
 
 ### The dead and darker powers
 
-**Gods of the dead.** Each faith teaches that its faithful go after death to its own lord of the dead: Hades, Arawn, Hel, Osiris, Erlik Khan, Mictlantecuhtli, Manat, Milu and the Judge of the Dead of Kesaria. Where a faith has no lord of the dead, its chief god receives them. Elves pass beyond the world to Corellon, dwarves return to Moradin's forge, and halflings go to Yondalla.
+**Gods of the dead.** Each faith teaches that its faithful go after death to its own lord of the dead: Hades, Arawn, Hel, Osiris, Erlik Khan, Mictlantecuhtli, Manat, Milu and the Judge of the Dead of Kesaria. Where a faith has no lord of the dead, its chief god receives them. Elves pass beyond the world to Laevenar, dwarves return to Thrunvald's forge, and halflings go to Odalie.
 
 **Demons and darker things.** Demons are real, and every people fears them. Older and worse are the things beneath the world that the myths say the gods chained in the War of the Gods. Every land has tales of secret cults that whisper to them in the dark, and those who join such cults are hunted wherever they are found.
 
@@ -519,9 +519,9 @@ You can tell where a traveler comes from by how they swear.
 | **Saltmere** | "By the Guild!" "Maldred return!" "Short-weight" (a cheat). | "Every cargo has two prices: ours and theirs." "A guild forgets nothing." |
 | **The Tavoruk clans** | "Tavoruk sees." "By the four winds!" "Jaguar-hearted" (a traitor). | "The plateau was raised for us; we keep it." "Walk softly; the animals are listening." |
 | **Amareti** | "By the Ankh!" "Thoth records it." "May your name be forgotten." | "Every name spoken lives." "The gods were old before the empire." |
-| **Elves** | "Corellon's bow!" "By the Tree." "Leaf-blighted" (rotten or doomed). | "A thousand years is a long time to hold a grudge, but not too long." |
-| **Dwarves** | "By the Forge!" "Moradin's hammer!" "Unfinished!" (a dwarf's harshest word for poor work). | "Remember Stonegate." "Stone forgets nothing, and neither do we." |
-| **Halflings** | "Yondalla's apron!" "Orc-bait" (a coward). | "A full larder is a full heart." "We rose three times; we can rise again." |
+| **Elves** | "Laevenar's bow!" "By the Tree." "Leaf-blighted" (rotten or doomed). | "A thousand years is a long time to hold a grudge, but not too long." |
+| **Dwarves** | "By the Forge!" "Thrunvald's hammer!" "Unfinished!" (a dwarf's harshest word for poor work). | "Remember Stonegate." "Stone forgets nothing, and neither do we." |
+| **Halflings** | "Odalie's apron!" "Orc-bait" (a coward). | "A full larder is a full heart." "We rose three times; we can rise again." |
 
 ## Names of the Charted World
 
@@ -585,7 +585,7 @@ Seasons begin on the first of Thawmoon (spring), Brightmoon (summer), Harvestmoo
 | Brightmoon | **The Trial of the Fire Mountain** | Corallis | Champions climb the volcano, and the islands choose the year's Fire-King and Fire-Queen |
 | Haymoon | **The Gathering** | The Torghul | The clans meet for horse races, wrestling and archery before the khan |
 | 1 Embermoon | **Lughnasadh** and **Ford Day** | Valdren | The first harvest, and the night the Song of the Hound is sung from dusk to dawn |
-| Harvestmoon | **Harvest feasts** | Everywhere | Demeter's in Aurelion, Frey's in the Fjordlands, Yondalla's in the Hollows |
+| Harvestmoon | **Harvest feasts** | Everywhere | Demeter's in Aurelion, Frey's in the Fjordlands, Odalie's in the Hollows |
 | 1 Mistmoon | **Samhain** | Valdren, and beyond | The door between the worlds opens; the Tuath set a place for their dead and the Mysteries keep vigil |
 | Frostmoon | **Yule** | The Fjordlands and the Skaldmark | Midwinter fires, oaths sworn on the boar, and the year's sagas told |
 
@@ -616,7 +616,7 @@ Every northern people tells some version of the same tale. Long ago, before the 
 | c. 2500 BC | As the ice retreats, gnomes and dwarves settle the hills and mountains of the north. |
 | c. 2100 BC | Thalorien's people reach the Eldwood. The Ventrel and Vasquel clans break away and settle in what is now southern Valdren. |
 | c. 2000 BC | The Torghul arrive on the steppes. The first humans settle the coasts and islands of the Fjordlands. The humanoid tribes, orcs, goblins, ogres, giants and trolls, spread across the wild lands. |
-| 1800 BC | Thalorien plants the first Tree of Life and is seen no more; the elves say he went to the gods. The dwarves say that in the same age Moradin remade their people at his forge, to resist sorcery and corruption. |
+| 1800 BC | Thalorien plants the first Tree of Life and is seen no more; the elves say he went to the gods. The dwarves say that in the same age Thrunvald remade their people at his forge, to resist sorcery and corruption. |
 | c. 1750–1700 BC | Eruptions and earthquakes split land away from the southern coast, forming the islands of Corallis and Saltmere. The Wailani and the Ventrel elves are left on the new islands, and the Vasquel later sail to join them. |
 | 1725–1709 BC | King Gorvak raises the Great Horde of the humanoids and ravages Frostholm and the steppes, where the warlord Ulzhai-Khan joins him. Ulzhai-Khan betrays Gorvak at the Battle of Tsagaan (1709), and the horde splinters into the land that becomes the Shattered Reach. |
 | 1701–1681 BC | Faith in the Eternal Sky revives, and the Torghul turn on Ulzhai-Khan. He builds a fortress in the Shattered Reach and raids the borders of Veyrecourt and Torghul until 1688, when he disappears and is believed dead. Bayan becomes the first Khan of all the Torghul; his poisoning (1681) begins the first War of Succession. |
@@ -811,7 +811,7 @@ Every family in the Charted World remembers something: a battle, a flight, a bet
 | **The Tavoruk clans** | Qagwaaz tames the horses (1675 BC) | The Painted Orcs conquer the clans (1257 BC) | Tavoruk raises the plateau (c. 800 BC) | Kesh Jaguarclaw turns the Jaguar Clan (c. 795 BC) |
 | **Amaret** | A tomb opened that should have stayed shut | A priest who defied the Caelanthine governor | The war between Aurelion and Caelanthe (959–962 AC) | A family scroll older than Caelanthe itself |
 | **Sylvaine** | The long journey with Thalorien (c. 2800–2100 BC) | The first Tree of Life (1800 BC) | Vellodrin's beast-men (550 AC) | The shadow elf invasion (560 AC) |
-| **Deepcairn** | Moradin remakes the dwarves (c. 1800 BC) | The Battle of Stonegate Pass (492 BC) | The founding of the Senate (98 BC) | The Years of Shame and the expulsion from Veyrecourt (802–829 AC) |
+| **Deepcairn** | Thrunvald remakes the dwarves (c. 1800 BC) | The Battle of Stonegate Pass (492 BC) | The founding of the Senate (98 BC) | The Years of Shame and the expulsion from Veyrecourt (802–829 AC) |
 | **The Five Hollows** | The coming to Fennerly (c. 1300 BC) | The three Risings (965–744 BC) | The Battle of Shadowfire (700 AC) | The Iron Crow's invasion (989 AC) |
 
 **What your ancestor did.**

@@ -51,11 +51,11 @@ export const REGIONS_PG = [
     "name": "Valdren: the gnomes of Brasshollow",
     "id": "valdren-the-gnomes-of-brasshollow",
     "intro": "You grew up underground in the Fennick Hills among forges, clockwork and long tunnels, and you have ridden the Caravan since you could hold a crossbow. Gnomes are Advanced characters, from the advanced rules, where race and class are chosen apart: ask your GM. You think humans are well-meaning and badly made.",
-    "commonClasses": "gnome (with your GM's leave), or fighter, thief or cleric of Garl Glittergold if your GM lets gnomes take human classes.",
+    "commonClasses": "gnome (with your GM's leave), or fighter, thief or cleric of Ormund Brightvein if your GM lets gnomes take human classes.",
     "othersAssume": "that you're joking, even when you aren't.",
     "whyAdventure": "To find a gem, a secret or a mechanism nobody has seen before, and take it apart.",
     "fromHome": "a clockwork trinket that does one small thing very well.",
-    "tongueFaith": "Gnomish; Garl Glittergold. Your favorite oath is \"Garl's grin!\"",
+    "tongueFaith": "Gnomish; Ormund Brightvein. Your favorite oath is \"Garl's grin!\"",
     "storyText": "roll 1d4: 1, the gnomes settle the northern hills as the ice retreats (c. 2500 BC); 2, the clans come down to dig Brasshollow (c. 0 AC); 3, Clann Mara's revolt (970 AC); 4, the Iron Crow's war on the Five Hollows (989 AC).",
     "story": {
      "rows": [

@@ -57,7 +57,7 @@ Cosmology first, so that every later spread can lean on it.
 8. **The council of the dead** (2 pp). *Where the dead go, and who comes for
    them:* the Lords of Death sit as one council, the Collector carries out
    its decrees, and every undead is a soul cheating the council.
-9. **The dragons' grudge** (2 pp). *Tiamat and Bahamut,* born of
+9. **The dragons' grudge** (2 pp). *Ashkarra and Orvathen,* born of
    dragonkind's own prayers, and what both remember of Ys-Morath.
 10. **Small gods of springs and doorways** (2 pp). *Spirits:* born of every
    prayer too small to raise a god, bargained with rather than worshipped;
@@ -88,9 +88,9 @@ text, a sentence each, pointing to Appendix A), so nothing is lost.
 4. **The day the ground opened** (2 pp, 1700–1688 BC). *The Shattered
    Reach:* Gorvak's horde, the Veyrecourt elves digging up an Elder Sign,
    the spawn carving the canyons, and Ulzhai-Khan giving himself to Hastur.
-   Elsewhere: Moradin remakes the dwarves.
+   Elsewhere: Thrunvald remakes the dwarves.
 5. **A god made in the dark** (2 pp, 1700–1104 BC). *The shadow elves:* the
-   elves who fled underground, Lolth's betrayal, and Aelvorn born of their
+   elves who fled underground, Ixmorra's betrayal, and Aelvorn born of their
    prayers.
 6. **The king who became a god** (2 pp, 1500–800 BC). *Tavoruk:* the Xocani
    priesthood corrupted through Itzaran, Tavotzin's escape, the Plateau

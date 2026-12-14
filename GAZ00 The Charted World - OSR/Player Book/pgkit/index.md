@@ -88,7 +88,7 @@ Akua | akua | The gods of Corallis's Wailani, served by the kahuna. | Corallis: 
 Arawn | Arawn | Lord of the Tuath's dead (C); one of the three Tuath gods who take clerics.
 Athena | Athena | Aurelian goddess of wisdom and skilled war (L); patron of the legions.
 Aurelian gods | Aurelian gods; gods of Olympus | The gods of Olympus, honored in Aurelion, by Valdren's Aurelians and officially in Saltmere. | Aurelion and Valdren's Aurelians: the Aurelian gods
-Corellon Larethian | Corellon | Creator of the elves (N).
+Laevenar Larethian | Laevenar | Creator of the elves (N).
 Dagda | Dagda | The Good God (N), chief of the Tuath's gods.
 Diancecht | Diancecht | Tuath god of healing (L), whose clerics must be Lawful.
 Donblas | Donblas | The Justice Maker (L), chief of Caelanthe's Lords of Law.
@@ -96,17 +96,17 @@ Erlik Khan | Erlik Khan | The Judge Below (C): the Torghul lord of the dead and 
 Eternal Sky | Eternal Sky; Eternal Blue Sky | The Torghul faith, led by Tengri, the Eternal Blue Sky. | Torghul: the Eternal Sky
 Gods of Amaret | gods of Amaret | Ra, Thoth, Osiris, Isis, Anubis and the rest, who Amaret's priests say came from a homeland across the sea. | Amaret: its ancient gods
 Gods of the Oasis Cities | Oasis Cities | Bel, Allat, Manat and the other gods of Qasirah's ancient temples. | Qasirah: the gods of the Oasis Cities
-Gruumsh | Gruumsh | The one-eyed god of the orcs (C).
+Vashnak | Vashnak | The one-eyed god of the orcs (C).
 Hades | Hades | Aurelian god of the underworld (L). See also Mysteries of Hades.
 Halls of the Founders | Halls of the Founders | Veyrecourt's halls honoring its founding wizards; they grant no spells.
 Hermes | Hermes | Aurelian god of merchants and thieves (N), favored in Callowmere.
 Kahuna | kahuna | The priests of the akua in Corallis.
 Lampkeepers | lampkeepers; lampkeeper | The Path of the Lamp's clerics, who draw their power from the Lamp, not a god. | Qasirah: the gods of the Oasis Cities
-Lolth | Lolth | The Spider Queen, enemy of the elven gods.
+Ixmorra | Ixmorra | The Ixmorra, enemy of the elven gods.
 Lords of Chaos | Arioch; Xiombarg | Dark powers some wizard-princes of Veyrecourt are whispered to bargain with.
 Lords of Law | Lords of Law | Caelanthe's chief faith, led by Donblas. | Caelanthe: the Lords of Law and the elemental lords
 Maldredism | Maldredism | A faith of Saltmere's poorer islands (L), awaiting Maldred's return.
-Moradin | Moradin | The Soul Forger (L), maker of the dwarves.
+Thrunvald | Thrunvald | The Anvilfather (L), maker of the dwarves.
 Mysteries of Hades | Mysteries of Hades | Hades' initiates, who hunt the undead.
 Norse gods | Norse gods | Odin, Thor, Tyr and the gods of the Fjordlands. | The Fjordlands: the Norse gods
 Odin | Odin | The All-Father (L): rulership, wisdom and the honored dead.
@@ -122,7 +122,7 @@ Thor | Thor | Norse god of thunder and the common folk (N); the giants' enemy.
 Thoth | Thoth | Amaret's god of knowledge and its patron (N).
 Tyche | Tyche | Aurelian goddess of luck (N).
 Ülgen | Ülgen | Torghul god of the upper world, goodness and healing (L).
-Yondalla | Yondalla | The Provider and Protector (L), goddess of the halflings.
+Odalie | Odalie | The Provider and Protector (L), goddess of the halflings.
 
 # ---- history ----
 Crowning, the | Crowning | The crowning of Andrion, first Emperor of Aurelion, in 0 AC; years are counted AC (After Crowning) and BC.

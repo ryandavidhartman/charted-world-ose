@@ -167,7 +167,7 @@ Canon leaves the power behind the Black Weaver open; the evidence fits all three
 </div>
 
 <div class="curtain" markdown="1">
-In *Dawn of the Emperors*, Thothia's Night Spider is an Immortal of its own; here the hidden cult's god, renamed the Black Weaver, is Set, as *Deities & Demigods* gives him. The question of Nyarlathotep wearing a god's face is ours.
+In the original setting, Thothia's Night Spider is an Immortal of its own; here the hidden cult's god, renamed the Black Weaver, is Set, the Egyptian god of storms and disorder. The question of Nyarlathotep wearing a god's face is ours.
 </div>
 
 <div class="ledger" markdown="1">
@@ -348,7 +348,7 @@ Khaemthot writes that he is very close to something. I have not let myself hope.
 </div>
 
 <div class="curtain" markdown="1">
-The Maldredists are GAZ9's Minrothists, and Maldred is its prophet Minroth. Ptah, and his look in Amaret's temples, come from *Deities & Demigods*.
+The Maldredists are GAZ9's Minrothists, and Maldred is its prophet Minroth. Ptah's look in Amaret's temples follows the Egyptian tradition.
 </div>
 
 <div class="ledger" markdown="1">
