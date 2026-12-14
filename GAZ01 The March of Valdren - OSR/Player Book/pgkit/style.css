@@ -75,7 +75,7 @@ figure.opener img { width: 100%; display: block; }
 figure.spot { margin: 6pt 0 8pt; text-align: center; break-inside: avoid; }
 figure.spot img { width: 100%; max-height: 3.6in; object-fit: contain; display: block; margin: 0 auto; }
 
-/* --- DM's Book additions --- */
+/* --- GM's Book additions --- */
 h4 { font-family: "Uncial", "EBG"; font-weight: normal; color: var(--red); font-size: 11pt; line-height: 1.2;
   margin: 10pt 0 2pt; break-after: avoid; }
 h4 + p em:only-child { font-size: 9.2pt; }
@@ -126,7 +126,7 @@ ul.toc li { margin: 0 0 4pt; }
 ul.toc ul { font-size: 9pt; margin: 2pt 0 0; columns: 2; column-gap: 18pt; }
 ul.toc ul li { margin: 0 0 1.5pt; }
 
-/* the index (forked from the DM's Book's) */
+/* the index (forked from the GM's Book's) */
 section.index .ix-intro { font-style: italic; font-size: 9pt; margin: 0 0 8pt; }
 .ix-cols { columns: 3; column-gap: 14pt; column-rule: 0.4pt solid var(--rule); }
 h3.ix-letter { font-family: "Uncial", "EBG"; color: var(--red); font-size: 12pt; margin: 6pt 0 2pt; break-after: avoid; border-bottom: none; }
@@ -134,7 +134,7 @@ p.ix-entry { font-size: 7.6pt; line-height: 1.2; text-align: left; margin: 0 0 2
 p.ix-entry .ix-term { font-weight: bold; color: var(--ink); }
 p.ix-entry .ix-pages { white-space: normal; color: #4a3d30; }
 
-/* an in-world epigraph under the chapter title or opener (as in the DM's Book) */
+/* an in-world epigraph under the chapter title or opener (as in the GM's Book) */
 .epigraph { margin: 0 0.6in 10pt; text-align: center; font-style: italic; font-size: 10.5pt; }
 .epigraph p { margin: 0 0 2pt; }
 .epigraph p.attr { text-align: center; font-style: normal; font-size: 7.9pt; letter-spacing: 0.4pt; text-transform: uppercase; color: #5b4c3c; line-height: 1.25; margin-top: 3pt; }

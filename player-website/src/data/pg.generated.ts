@@ -6,7 +6,7 @@ export const PG = {
    "name": "Valdren: the Tuath",
    "id": "valdren-the-tuath",
    "intro": "You are of the old people of the land, the people of the Hound. For two thousand years and more your ancestors farmed these valleys, kept the sacred groves and sang *The Song of the Hound* by the fire. A century ago the Aurelians took Dún Mara and renamed it Glasshaven; thirty years ago Duke Aurek came with roads, taxes and Aurelian lords. Some of your kin have made their peace with the newcomers, some trade with them, and some wait for the day the Hound returns. You are clannish, superstitious, loyal and slow to forgive.",
-   "commonClasses": "fighters, thieves; druids of the Old Faith, if your DM uses them, or clerics of Diancecht, Arawn or the Hound, the only Tuath gods who take clerics.",
+   "commonClasses": "fighters, thieves; druids of the Old Faith, if your GM uses them, or clerics of Diancecht, Arawn or the Hound, the only Tuath gods who take clerics.",
    "othersAssume": "that you are a backward peasant, a bandit, or a rebel waiting for an excuse.",
    "whyAdventure": "To win back what the Aurelians took. To prove the old songs true. To earn enough to buy your family's land back from an Aurelian lord.",
    "fromHome": "a bronze torc or cloak-pin with your clan's knotwork.",
@@ -102,7 +102,7 @@ export const PG = {
    "name": "The Fjordlands",
    "id": "the-fjordlands",
    "intro": "You come from the fjords. Choose your realm: **Vesthavn**, whose king trades with all comers; **Austrheim**, Aurelion's ally, whose king still sends out the raiding ships; **Sundvik**, whose jarls feud without end and unite only against outsiders; or the **Skaldmark Freeholds** to the north, where every farmer is master of his own hold and there is no king at all. Your people honor courage, oaths, open hands and a good death. The skalds will remember you, or they will not.",
-   "commonClasses": "fighters (and barbarians, if your DM uses them), clerics of the Norse gods, thieves; dwarves of the mountains nearby.",
+   "commonClasses": "fighters (and barbarians, if your GM uses them), clerics of the Norse gods, thieves; dwarves of the mountains nearby.",
    "othersAssume": "that you are a raider, a drunkard and a danger to anyone with a monastery.",
    "whyAdventure": "To earn a name the skalds will sing. An outlawry for a killing that was not your fault. A sea-chest of silver to bring home and buy a farm with.",
    "fromHome": "a sea-chest, or a silver arm-ring.",
@@ -138,7 +138,7 @@ export const PG = {
    "name": "The Clans of Tavoruk",
    "id": "the-tavoruk-clans",
    "intro": "You are a Child of Tavoruk, of the Cave Bear, Antelope, Stallion, Tortoise or Jaguar clan, from the high plateau few outsiders ever climb. Your people remember Tavoruk, who led them there and became a god, and they keep his laws. You know the land, the animals and the spirits, and you know your clan's deeds by heart.",
-   "commonClasses": "fighters, shamans of the clan gods (see [Appendix: The Shaman](#appendix-the-shaman)), thieves (rarely); rangers, if your DM uses them.",
+   "commonClasses": "fighters, shamans of the clan gods (see [Appendix: The Shaman](#appendix-the-shaman)), thieves (rarely); rangers, if your GM uses them.",
    "othersAssume": "that you are simple, and that you can track anything.",
    "whyAdventure": "Your clan sent you to learn about the outsiders. A vision quest. To win a name worthy of your clan.",
    "fromHome": "a medicine bundle from your clan's shaman.",
@@ -195,7 +195,7 @@ export const PG = {
    "faith": "Yondalla"
   }
  ],
- "othersNote": "Characters from the Shattered Reach (humanoids), the shadow elves, Kesaria, Kharesh or the far southern jungles need your DM's permission. Few surface folk have ever met a shadow elf, and fewer still have trusted one.",
+ "othersNote": "Characters from the Shattered Reach (humanoids), the shadow elves, Kesaria, Kharesh or the far southern jungles need your GM's permission. Few surface folk have ever met a shadow elf, and fewer still have trusted one.",
  "classNotes": {
   "clerics": "**Clerics** serve one god or faith, whose temple trained them. They are welcome almost everywhere, though a cleric of a foreign god may be watched. In **Veyrecourt**, any cleric is put to death if discovered. In Torghul and the Tavoruk clans, priests are shamans, who speak to spirits as well as gods; they use the Shaman class, a variant of the druid (see [Appendix: The Shaman](#appendix-the-shaman)). In Qasirah, the Path of the Lamp's lampkeepers have the powers of clerics, though they teach that the gods are powers, not masters.",
   "fighters": "**Fighters** are found everywhere: Aurelian legionaries, Northern huscarls, Torghul horse archers, Callowmerian caravan guards, Corallis marines, Qasiri desert riders, Veyrean princes' household troops and mercenaries of every land. A fighter who served in an army can say which one, and who there still remembers them.",
@@ -1188,7 +1188,7 @@ export const PG = {
    ]
   }
  ],
- "faithRule": "Every people honors its own gods, and a cleric serves one faith. Alignments are given as Lawful (L), Neutral (N) or Chaotic (C). A Lawful or Chaotic god usually takes only clerics of its own alignment, and a Neutral god clerics of any, but many gods make exceptions, and some take only druids or no priests at all. The gods offered here are the ones your alignment may serve. A cleric or druid may fight with their god's favored weapon even if their class does not otherwise allow it (weapons are given as the nearest standard weapon). Your DM has the full story of every god in *Gods of the Charted World*, a book for the referee alone; what your character knows is what the summaries below give, and what your temple has taught you. Each land's regional Player's Guide tells more of its own gods.",
+ "faithRule": "Every people honors its own gods, and a cleric serves one faith. Alignments are given as Lawful (L), Neutral (N) or Chaotic (C). A Lawful or Chaotic god usually takes only clerics of its own alignment, and a Neutral god clerics of any, but many gods make exceptions, and some take only druids or no priests at all. The gods offered here are the ones your alignment may serve. A cleric or druid may fight with their god's favored weapon even if their class does not otherwise allow it (weapons are given as the nearest standard weapon). Your GM has the full story of every god in *Gods of the Charted World*, a book for the referee alone; what your character knows is what the summaries below give, and what your temple has taught you. Each land's regional Player's Guide tells more of its own gods.",
  "names": [
   {
    "people": "The Tuath",
@@ -1713,6 +1713,6 @@ export const PG = {
    "There is a lost Caelanthine tower in the Shattered Reach, full of magic no one has claimed.",
    "A sage in Callowmere can prove the world was made by a single maker, before any god."
   ],
-  "giftRule": "**Optional rule.** If your DM uses it, each character starts with their homeland's *From home* item (the last line of its entry), free. It is worth no more than about 25 gp, and it marks where you come from as plainly as your accent does. It is in addition to the keepsake from *Before you were an adventurer*."
+  "giftRule": "**Optional rule.** If your GM uses it, each character starts with their homeland's *From home* item (the last line of its entry), free. It is worth no more than about 25 gp, and it marks where you come from as plainly as your accent does. It is in addition to the keepsake from *Before you were an adventurer*."
  }
 } as const;

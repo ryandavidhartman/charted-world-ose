@@ -54,7 +54,7 @@ How the build works (more involved than the other two books' builds):
   `OPENERS` dict. Spot illustrations go right after a chapter's `##` heading
   (`SPOTS_H2`) or before the `###` heading whose text matches (`SPOTS_H3`).
   A new image needs an entry in one of these.
-- **The index** is built as in the DM's Book: every text block gets an id,
+- **The index** is built as in the GM's Book: every text block gets an id,
   the book is laid out once to read off which page each mention starts on,
   then laid out again with the index filled in at the back (so no earlier
   page moves). An entry's home is any `##` or `###` heading's text; the page

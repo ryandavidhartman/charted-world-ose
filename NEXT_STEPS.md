@@ -30,7 +30,7 @@ Built 2026-10-27:
   *protection from plants and animals* → *bless*, *remove curse*, *commune*). The homeland entries,
   *Classes in the Known World* and both "For shamans" lines now point to it;
   the holy symbols there are now drums (sky-disc / clan animal).
-- **DM's Book, *Rules of the Known World* → Classes:** the broken *"Shaman —
+- **GM's Book, *Rules of the Known World* → Classes:** the broken *"Shaman —
   OSE Druid Variant"* reference is fixed, and two NPC write-ups added:
   **Shadow-elf shamans** (Aelvorn, Neutral, max 9th, crystal-star symbol,
   kingmakers since Tarasfir, the "older than the sun" secret, Lolth's
@@ -53,11 +53,11 @@ nine/three/one limit at 12th level and above.
 Balance checked under item 3 (2026-10-27): spirit journey once a month;
 the clan shaman's true-name protection from 7th level.
 
-## 2. DM's Book usability review (done 2026-10-27, three rounds)
+## 2. GM's Book usability review (done 2026-10-27, three rounds)
 
 The Player's Guide went through a fresh-eyes review loop (new-player
 walkthrough agent + editor agent + canon/secrets checker, fix only
-serious/medium findings, stop after 3 rounds or a clean pass). The DM's Book
+serious/medium findings, stop after 3 rounds or a clean pass). The GM's Book
 review asks "can a referee find things fast?" instead.
 
 Round 1 (a single read-through, not the agent loop) fixed:
@@ -124,11 +124,11 @@ The items the review deferred are now item 5 below.
 - **Cross-book pass** (scripted, all three books): every link and section
   reference resolves; every god's alignment in the Player's Guide matches
   the Gods book; every date matches unified-timeline.md; British "sabre"
-  → "saber". The DM's Book had its own canon check in item 2.
+  → "saber". The GM's Book had its own canon check in item 2.
 
-## 4. Smooth the god entries moved from the DM's Book (done 2026-10-27)
+## 4. Smooth the god entries moved from the GM's Book (done 2026-10-27)
 
-The DM's Book's god write-ups (~16,000 words) were moved into *Gods of the
+The GM's Book's god write-ups (~16,000 words) were moved into *Gods of the
 Known World* mechanically, so 37 entries had a *Deities & Demigods*-derived
 description followed by the campaign's **Nature**/**Appearance**/**Symbol and
 associations**. Done:
@@ -157,7 +157,7 @@ Also new: **each regional Player's Guide needs a player-facing gods
 section**, because the Gods book is referee-only (see the root
 `CLAUDE.md`). Add it to each regional book's outline when that book starts.
 
-## 5. DM's Book items deferred from its review (done 2026-10-27)
+## 5. GM's Book items deferred from its review (done 2026-10-27)
 
 - **Repeated tellings.** *The shape of history* now gives Ys-Morath's rise
   and fall in a few sentences with page-numbered links to *Ys-Morath and the
@@ -173,13 +173,13 @@ section**, because the Gods book is referee-only (see the root
   regional book it belongs to. The secrets register links to it.
 - **Rulers.** Amaret's row names Pharaoh Nebkharu XXIII. New rows for the
   Skaldmark Freeholds (free farmers' holds, no king) and the Mistveil Isles.
-  New names, in both the DM's Book and the Player's Guide and added to
+  New names, in both the GM's Book and the Player's Guide and added to
   name-mapping.md: Sultan Nasir al-Hakim (Qasirah; GAZ2 leaves the sultan
   unnamed), King Sigurd Ragnvaldsson (Vesthavn) and King Ulfar Ironbrow
   (Austrheim). Kesaria's government and Kharesh's faith stay a dash: no
   source says.
 
-The DM's Book is now 30 pages.
+The GM's Book is now 30 pages.
 
 ## 6. Finish the TSR → new-name changeover (done 2026-10-27)
 
@@ -190,11 +190,11 @@ The text of all three GAZ00 books, `unified-timeline.md` and
   `02_opener_corallis`, `03_opener_torghul`, `04_opener_qasirah`,
   `09_opener_tavoruk`, `10_opener_mistveil`, `11_opener_veyrecourt`,
   `12_opener_callowmere`, `37_opener_amaret`, `43_spot_grokhar` (Gods book)
-  and `dm03_opener_nekhara` (DM's Book). `32_spot_elenoin_grahluk` keeps its
+  and `gm03_opener_nekhara` (GM's Book). `32_spot_elenoin_grahluk` keeps its
   name: the Elenoin and Grahluk are Moorcock's, not TSR's.
 - **Art prompts:** checked; the prompt texts never used TSR names, only their
   filename headers did, and those are fixed.
-- **Kit docs:** the GAZ00, DM's Book and Player's Guide `CLAUDE.md` files no
+- **Kit docs:** the GAZ00, GM's Book and Player's Guide `CLAUDE.md` files no
   longer describe the old Atlas of Mystara map.
 - **Higher-resolution Stylized map (2026-10-27).** `New World Stylized.jpg`
   (1200×896) was upscaled 4× with Real-ESRGAN (`RealESRGAN_x4plus`, chosen
@@ -209,12 +209,12 @@ The text of all three GAZ00 books, `unified-timeline.md` and
   generation with different geography) is kept but unused.
 - `setting-decisions.md` and `timeline-faithful-pass.md` keep the TSR names
   on purpose (a background log, and a TSR-faithful record). The old Atlas map
-  (`charted-world-8-150dpi.png`) is still in the DM's Book's and Player's
+  (`charted-world-8-150dpi.png`) is still in the GM's Book's and Player's
   Guide's `images/` folders, unused.
 
 ## 7. Consistency check across the three GAZ00 books (done 2026-10-29, two rounds)
 
-A full read of the DM's Book, *Gods of the Known World* and the Player's
+A full read of the GM's Book, *Gods of the Known World* and the Player's
 Guide against each other, done after items 4–6 because those change all
 three. Item 3's pass was scripted (links, section references, alignments,
 dates); this one reads for meaning:
@@ -224,7 +224,7 @@ dates); this one reads for meaning:
   (`unified-timeline.md` for dates, `cosmology-decisions.md` for design,
   `name-mapping.md` for names).
 - **Each book keeps to its readers.** Nothing in the Player's Guide reveals
-  a secret from the DM's Book's register or the Gods book. The DM's Book
+  a secret from the GM's Book's register or the Gods book. The GM's Book
   and the Gods book don't contradict what players are told, except where a
   secret deliberately does.
 - **Terms and rules match.** The same name for the same thing (e.g. the Old
@@ -233,7 +233,7 @@ dates); this one reads for meaning:
 - **Cross-references land.** Every pointer from one book to another names a
   section that exists and says what the pointer claims.
 
-Round 1 (2026-10-29): the DM's Book and Player's Guide read in full; in the
+Round 1 (2026-10-29): the GM's Book and Player's Guide read in full; in the
 Gods book, the framing chapters (Introduction, Pantheons, the Lords of
 Death, the Dragon Powers, the Unmade), every pantheon introduction, every
 **In the Known World** paragraph, and every entry the other two books point
@@ -256,10 +256,10 @@ to. Fixed:
   Hollowfolk (Yondalla).
 - **Player's Guide.** "Galen Vasquel founds the Guilds" → the Saltmere
   Compact; the Callowmere kings row is 21–88 AC, not 21–122; the 360 AC
-  slave-trade row reworded to match the DM's Book; Amaret's ruler named
+  slave-trade row reworded to match the GM's Book; Amaret's ruler named
   (Nebkharu XXIII); the worked example no longer places Dún Lavv in the
   hills (it lies beneath Kestrel, a secret).
-- **DM's Book.** Nothing needed changing.
+- **GM's Book.** Nothing needed changing.
 
 Kept as descriptive names, like Black Eagle Barony: the Order of the
 Griffon, the Order of the White Drake, the Followers of the Air and of the
@@ -295,7 +295,7 @@ entries (they agree). Fixed:
 - **Player's Guide:** the clan shaman no longer gives Shakak shamans (the
   Gods book says no one prays to him).
 
-## 8. DM's Book rework (done 2026-11-12: written, illustrated, laid out and indexed; begun 2026-10-29)
+## 8. GM's Book rework (done 2026-11-12: written, illustrated, laid out and indexed; begun 2026-10-29)
 
 The weakest of the three books: hard to follow and, worse, boring.
 
@@ -309,7 +309,7 @@ sit in the in-world text; the cosmology chapter is mostly pointers to the
 Gods book; no art after p. 17, no sidebars or quotations. The canon itself
 is clean after item 7, so text can be moved freely.
 
-**What the book is for (decided 2026-10-29).** The regional DM's Books are
+**What the book is for (decided 2026-10-29).** The regional GM's Books are
 the *campaign* books. This book is optional reference for the whole world,
 for referees who want to deep-dive: not needed to run a game, but it must
 be easy to find things in and, above all, **fun to read and browse**. Page
@@ -356,7 +356,7 @@ part, reviewing each; (4) art list and prompts; (5) index and final
 layout.
 
 **Step 1, narrator profile: approved 2026-10-29.** See
-`GAZ00 The Charted World - OSR/DM Book/narrator-profile.md`: Hesper Cadwell,
+`GAZ00 The Charted World - OSR/GM Book/narrator-profile.md`: Hesper Cadwell,
 a Saltmere merchant-prince, narrates *A Ledger of the Known World*; her
 correspondent is Khaemthot, a scribe of Thoth in Edrenne (Amaret's capital,
 newly named). Their story ends as a Part V Mystery, the letter that never
@@ -365,7 +365,7 @@ are in `style.css` (scoped to `section.spread`, so the current book is
 unchanged).
 
 **Step 2, prototype spread: done 2026-10-29.** *The Working of the
-Unending Crown*, in `DM Book/dmkit/prototype.md`, built by
+Unending Crown*, in `GM Book/gmkit/prototype.md`, built by
 `build_prototype.py` to `prototype.pdf` (two pages; build output, not
 tracked). The user: "very good", Hesper's wit "nice", the layout good,
 "a STRONG start", but too much lore at once, so it needs careful editing.
@@ -395,7 +395,7 @@ belongs on the Ysari spread.
    `narrator-profile.md`. The art list (step 4) must allow an opener and a
    spot for every spread.
 3. ~~Step 3's spread list~~ (drafted 2026-10-30):
-   `GAZ00 The Charted World - OSR/DM Book/spread-list.md` lists every
+   `GAZ00 The Charted World - OSR/GM Book/spread-list.md` lists every
    spread of Parts I–V (title, its one story, pages; about 95 pages) and
    maps each section of the current book to its new home. Decided with
    it: Part III is four nations to a spread; *The god with no name* is a
@@ -403,7 +403,7 @@ belongs on the Ysari spread.
    crown, and the sword gets IV.2, *Aelrhyn's blade* (the prototype is
    updated to match). Next: write Part I, spread by spread, reviewing
    each.
-   **Part I, in progress (2026-10-30):** drafts go in `dmkit/part1.md`,
+   **Part I, in progress (2026-10-30):** drafts go in `gmkit/part1.md`,
    built by `python3 build_prototype.py part1.md` (art now set by
    `<!-- opener: -->` and `<!-- spot: -->` comments after each `##`).
    I.1 *The Silence of the Maker* approved and committed. I.2 was too
@@ -425,54 +425,54 @@ belongs on the Ysari spread.
    of Springs and Doorways* drafted, awaiting review (needs an opener):
    the last spread of Part I.
    I.10 approved and committed: **Part I is drafted** (ten spreads).
-   **Part I art list (2026-10-30):** 17 new prompts, `dm09`–`dm25`,
-   appended to `DM Book/The_Charted_World_DMs_Book_Art_Prompts.txt` in the
+   **Part I art list (2026-10-30):** 17 new prompts, `gm09`–`gm25`,
+   appended to `GM Book/The_Charted_World_GMs_Book_Art_Prompts.txt` in the
    existing style (openers told to keep the subject in the middle band,
    since spreads crop them to a shallow strip). Every spread gets an
    opener and a spot:
 
    | Spread | Opener | Spot |
    |---|---|---|
-   | I.1 The Silence of the Maker | dm09 maker (new) | dm08 secrets |
-   | I.2 The Things That Were Never Made | dm04 cosmology | dm10 wax (new) |
-   | I.3 The Watch No One Remembers | dm11 headland (new) | dm12 lamp (new) |
-   | I.4 The Binding (feature) | dm01 history | dm06 seal; dm13 Elder Sign; dm14 witnesses (new) |
-   | I.5 How a God Is Made | dm15 temples (new) | dm16 ship shrine (new) |
-   | I.6 Raised by Prayer | dm17 Red Orcs (new) | dm18 orc guard (new) |
-   | I.7 When a Prayer Reaches the Wrong Ear | dm19 false hero (new) | dm20 mirror (new) |
-   | I.8 The Council of the Dead | dm21 stranger (new) | dm07 lords |
-   | I.9 The Dragons' Grudge | dm22 dragons (new) | dm23 old man (new) |
-   | I.10 Small Gods of Springs and Doorways | dm24 spring (new) | dm25 whale (new) |
+   | I.1 The Silence of the Maker | gm09 maker (new) | gm08 secrets |
+   | I.2 The Things That Were Never Made | gm04 cosmology | gm10 wax (new) |
+   | I.3 The Watch No One Remembers | gm11 headland (new) | gm12 lamp (new) |
+   | I.4 The Binding (feature) | gm01 history | gm06 seal; gm13 Elder Sign; gm14 witnesses (new) |
+   | I.5 How a God Is Made | gm15 temples (new) | gm16 ship shrine (new) |
+   | I.6 Raised by Prayer | gm17 Red Orcs (new) | gm18 orc guard (new) |
+   | I.7 When a Prayer Reaches the Wrong Ear | gm19 false hero (new) | gm20 mirror (new) |
+   | I.8 The Council of the Dead | gm21 stranger (new) | gm07 lords |
+   | I.9 The Dragons' Grudge | gm22 dragons (new) | gm23 old man (new) |
+   | I.10 Small Gods of Springs and Doorways | gm24 spring (new) | gm25 whale (new) |
 
    **Rendered and placed 2026-10-30.** All 17 prepared into `img/` and set
    in `part1.md`; every ordinary spread now fills exactly two pages, and
    *The Binding* three (with three spots). Hesper's look (now in
    `narrator-profile.md`) holds across the deathbed and spring paintings.
    An opener's crop can be moved with a second word in its comment
-   (`<!-- opener: dm22_opener_dragons.jpg 15% -->`, used to keep Tiamat's
-   heads in the strip). Known mismatch: in `dm21` the gray stranger stands
+   (`<!-- opener: gm22_opener_dragons.jpg 15% -->`, used to keep Tiamat's
+   heads in the strip). Known mismatch: in `gm21` the gray stranger stands
    by the door, while the text has it sitting in the chair.
-   **Front matter drafted 2026-10-30** (`dmkit/front.md`): *How to Read
+   **Front matter drafted 2026-10-30** (`gmkit/front.md`): *How to Read
    This Book* (one page: the book's purpose, Hesper named at once, the
    five voices with a sample of each, the spreads and the ledger strip)
    and Hesper's preface, *To Whoever Buys This Ledger* (her one admission
    of the nameless god, how she met Khaemthot, signed Thawmoon 1000 AC).
    Build with `python3 build_prototype.py front.md part1.md` to
-   `draft.pdf`. The preface has its frontispiece (`dm26`, Hesper at her
+   `draft.pdf`. The preface has its frontispiece (`gm26`, Hesper at her
    desk in Brinehold) and Khaemthot's full reply to her plan ("write it
    down, then"); its epigraph is now a Saltmere factors' saying.
    `prepare_images.py` now crops renders wider than 2:1 at the sides
    instead of padding them.
-   **Part II, in progress (2026-11-01):** drafts go in `dmkit/part2.md`
+   **Part II, in progress (2026-11-01):** drafts go in `gmkit/part2.md`
    (`python3 build_prototype.py part2.md`). II.1 *Ys-Morath* (feature)
    drafted, awaiting review: a new first half, *The Pale Lords* (the
    nursery threat, Ys, the ivory dragon-ship carving, the Morathine
    adept's "strays", the elf vintner's *Ilvarethi*; two truth boxes, the
    beastmen and the Ysari kinship), then the prototype's *Working*, with
    the Ysari reveal moved out of its first truth box and the adept no
-   longer introduced twice. Art swap: `dm02` (the Working's ritual and
+   longer introduced twice. Art swap: `gm02` (the Working's ritual and
    falling star) stays on the Working; *The Pale Lords* gets two new
-   prompts, `dm27_opener_ys` and `dm28_spot_ivory`, rendered and placed
+   prompts, `gm27_opener_ys` and `gm28_spot_ivory`, rendered and placed
    2026-11-01; the spread fills its two pages.
    *What the Ice Kept* stays in `prototype.md` until Part IV.
    II.1 committed 2026-11-01. II.2 *The Kin Who Never Speak of It*
@@ -481,23 +481,23 @@ belongs on the Ysari spread.
    box: Ithaqua collected the southern homeland), the ones who stayed in
    Pyrrhenna (left unanswered, since canon does not say what became of
    them), Khaemthot on hiding versus forgetting, and the first Tree of
-   Life. Art prompts `dm29_opener_long_walk` and `dm30_spot_shipwright`
+   Life. Art prompts `gm29_opener_long_walk` and `gm30_spot_shipwright`
    rendered and placed 2026-11-01; the spread fills its two pages.
    II.2 committed 2026-11-01. II.3 *The Children of the Slave-Pens*
    drafted, awaiting review: a goblin teller's *Running* (the pens, the
    flight north to the Rimewastes, the empire burning behind them, the
    gods born of hunted things' prayers, the gathering at Grakmur); one
    truth box (the beastmen's gods are their own); the first *Elsewhere
-   in this age* line in a ledger strip. Art prompts `dm31_opener_running`
-   and `dm32_spot_teller` rendered and placed 2026-11-01; the spread
+   in this age* line in a ledger strip. Art prompts `gm31_opener_running`
+   and `gm32_spot_teller` rendered and placed 2026-11-01; the spread
    fills its two pages.
    II.3 committed 2026-11-01. II.4 *The Day the Ground Opened* drafted,
    awaiting review: Hesper rides the Reach's rim in 990 AC; Gorvak's
    Great Horde and Ulzhai-Khan's double betrayal; the black years and
    the Land of Black Sand; the vanished Veyrecourt elves as a cheap rumor,
    then two truth boxes (the elves broke the Black Goat's seal; Ulzhai-Khan
-   is Hastur's lich). Art prompts `dm33_opener_ground_opened` and
-   `dm34_spot_tower` rendered and placed 2026-11-01; the spread fills
+   is Hastur's lich). Art prompts `gm33_opener_ground_opened` and
+   `gm34_spot_tower` rendered and placed 2026-11-01; the spread fills
    its two pages.
    II.4 committed 2026-11-01. II.5 *A God Made in the Dark* drafted,
    awaiting review: a shadow elf buys lavender at Hesper's stall (988 AC);
@@ -505,7 +505,7 @@ belongs on the Ysari spread.
    Spider Queen's city of Umbreth drowned in fire, two hundred years of
    praying to no one, and the Light Below answering in the City of the
    Stars; one truth box (Aelvorn was born of their prayers in 1104 BC).
-   Art prompts `dm35_opener_city_of_stars` and `dm36_spot_lavender`
+   Art prompts `gm35_opener_city_of_stars` and `gm36_spot_lavender`
    rendered and placed 2026-11-01; the spread fills its two pages.
    II.5 committed 2026-11-01. II.6 *The King Who Became a God* drafted,
    awaiting review: the Plateau as land lifted; a clan priest's three
@@ -513,7 +513,7 @@ belongs on the Ysari spread.
    life and the Turtle Clan woman who waited, the return and the raising,
    pointing to *Raised by Prayer* for the orcs and the ascension); the
    pale stranger, and one truth box (he is Itzaran, a Veyrecourt elf).
-   Art prompts `dm37_opener_plateau` and `dm38_spot_waiting` rendered
+   Art prompts `gm37_opener_plateau` and `gm38_spot_waiting` rendered
    and placed 2026-11-01; the spread fills its two pages.
    II.6 committed 2026-11-01. II.7 *Nekhara* (feature) drafted, awaiting
    review. *The River Kings*: the chiseled name on Hesper's desert stone,
@@ -524,12 +524,12 @@ belongs on the Ysari spread.
    eulogy in full (the letter the How to Read page quotes, with the keys
    to the lower archive), and who forgot. Khaemthot says Amaret was spared
    because its priests burned the edict unread; canon gives no reason,
-   so this is his account. Art: `dm03` stays on *The Forgetting*;
-   `dm39_opener_river`, `dm40_spot_cartouche` and `dm41_spot_faceless`
+   so this is his account. Art: `gm03` stays on *The Forgetting*;
+   `gm39_opener_river`, `gm40_spot_cartouche` and `gm41_spot_faceless`
    rendered and placed 2026-11-01. *The Forgetting* fills its two pages;
    *The River Kings* (no ledger strip) left page 16 half empty, so it got
    one more voice (Hesper's mother's winter tale of Maldred) and a second
-   spot, `dm42_spot_maldred` (rendered and placed 2026-11-01; page 16
+   spot, `gm42_spot_maldred` (rendered and placed 2026-11-01; page 16
    is now about four-fifths full).
    II.7 committed 2026-11-01. **Decided 2026-11-01:** the Celtic gods
    are the Tuath's old gods returning (born in the War of the Gods, kept
@@ -540,7 +540,7 @@ belongs on the Ysari spread.
    "changed suppliers" note and the druid's "We came home" (truth box:
    the old gods returning); the ford, the standing stone and the raven;
    the Aurelian written copy against the sung Song. Art prompts
-   `dm43_opener_ford` and `dm44_spot_hearth` rendered and placed
+   `gm43_opener_ford` and `gm44_spot_hearth` rendered and placed
    2026-11-01; the spread fills its two pages.
    II.8 committed 2026-11-01. II.9 *The First Crown* drafted, awaiting
    review: AC as "after a murder"; the tribes' crossing with their gods,
@@ -548,7 +548,7 @@ belongs on the Ysari spread.
    Andrion's revolt; the Aurelian story of Cassian's madness against a
    Caelanthine wizard's, which Hesper wrote off as sour grapes (truth
    box: Andrion's invention); Elsewhere: Stonegate Pass, Thessara's fall.
-   Art prompts `dm45_opener_crowning` and `dm46_spot_coin` rendered (as PNGs)
+   Art prompts `gm45_opener_crowning` and `gm46_spot_coin` rendered (as PNGs)
    and placed 2026-11-01, the opener's crop moved to the top (`0%`) to keep
    Andrion's crown; the spread fills its two pages. `prepare_images.py`
    now takes `.png` originals and always writes a `.jpg` to `img/`.
@@ -560,15 +560,15 @@ belongs on the Ysari spread.
    Kakatal, and no one can be sure which answers); "the Pale Ones";
    Brael (450 AC) and the Torghul raid (585 AC); Khaemthot's Brightmoon
    998 letter ("It is keeping someone"; the queen reads Hesper's letters
-   now). New names: Haalendoorn, Brael, Kakatal. Art prompts `dm47_opener_fire_keepers` and
-   `dm48_spot_ember` rendered and placed 2026-11-02 (the renders came as
+   now). New names: Haalendoorn, Brael, Kakatal. Art prompts `gm47_opener_fire_keepers` and
+   `gm48_spot_ember` rendered and placed 2026-11-02 (the renders came as
    JPEGs); the spread fills its two pages (`part2.md`, 24 pages). Kept (2026-11-02): the
    queen reading the letters "as a matter of course", and Hesper's
    Corallis jab in the Elsewhere line.
    **Pick up here (2026-11-07):** Part II is finished: II.1–II.14 are
    drafted, illustrated and committed in `part2.md` (32 pages, its
    planned length; II.14 *The Year of the Thousand* closes it).
-   **Part III, in progress (2026-11-07):** drafts go in `dmkit/part3.md`
+   **Part III, in progress (2026-11-07):** drafts go in `gmkit/part3.md`
    (`python3 build_prototype.py part3.md`; a `<!-- wide -->` comment sets
    a spread full width, for the glance table). Decided: shallow openers
    on the four-nation spreads, a seeds-only ledger strip (one seed per
@@ -600,12 +600,12 @@ belongs on the Ysari spread.
    unknown to Hesper, as canon leaves them; one truth: the Mistveil gods
    were born of prayer) is drafted, illustrated and committed. Part III
    is finished at 14 pages, its planned length.
-   **Part IV, in progress (2026-11-07):** drafts go in `dmkit/part4.md`
+   **Part IV, in progress (2026-11-07):** drafts go in `gmkit/part4.md`
    (`python3 build_prototype.py part4.md`). IV.1 *What the Ice Kept* is
    ported from `prototype.md` (approved 2026-10-30) with only a bold
    lead added to its truth box (decided 2026-11-07), keeping
-   its spot `dm05_spot_sleeper`, with its new colour opener
-   `dm69_opener_ice` placed; it fits two pages, and is committed.
+   its spot `gm05_spot_sleeper`, with its new colour opener
+   `gm69_opener_ice` placed; it fits two pages, and is committed.
    IV.2 *Aelrhyn's Blade* (the three swords Hesper was offered; decided:
    the cheapest, a beggar's on Brinehold quay in 995, was real, and every
    soul it takes goes to Cthuga; recorded in the secrets register and the
@@ -618,7 +618,7 @@ belongs on the Ysari spread.
    refused; its buyer Osric Pell torn apart in 991; decided: the copy was
    a true translation and vanished, now in the secrets register and the
    decision log) is drafted, illustrated and committed (8 pages so far;
-   `dm74_opener_book` is cropped at 15% to keep both faces).
+   `gm74_opener_book` is cropped at 15% to keep both faces).
    IV.5 *The Lost Valley* (2026-11-08) is drafted: Khaemthot asks Hesper,
    for the queen's collection, for a page from the Sabuti temple-city
    (the profile's Part IV beat); she buys a black stone tablet from the
@@ -626,7 +626,7 @@ belongs on the Ysari spread.
    keeps it. Decided: the temple keeps the Sabuti's eyewitness record of
    Nekhara's fall and the faceless pharaoh (V.2 stays open); its rites are
    only hinted, in a seed. In the secrets register and the decision log.
-   New name: Ronan. Art `dm76_opener_valley` and `dm77_spot_jackal_post`
+   New name: Ronan. Art `gm76_opener_valley` and `gm77_spot_jackal_post`
    rendered and placed 2026-11-08; it fits two pages (10 pages so far),
    and is committed. IV.6 *The Drowned Dreamer* (2026-11-08) is drafted:
    in 993 Hesper pulls the kahuna Nalani from a drifting canoe, and by
@@ -636,8 +636,8 @@ belongs on the Ysari spread.
    sorrow and is told to count the young men of her own island. One
    truth, from canon: villages from Corallis to Saltmere's poorer isles
    trade brides to the Deep Ones and are the heart of the drowned one's
-   cult. New name: Nalani. Art `dm78_opener_canoe` (cropped at 10% to keep
-   Hesper's face) and `dm79_spot_footprints` rendered and placed
+   cult. New name: Nalani. Art `gm78_opener_canoe` (cropped at 10% to keep
+   Hesper's face) and `gm79_spot_footprints` rendered and placed
    2026-11-08; it fits two pages (12 pages so far). Kept (2026-11-08): the hint
    that Hesper's own island trades with the Deep Ones (decision log).
    Committed. IV.7 *The Sleepers in the Sand* (2026-11-08) is drafted: a
@@ -649,8 +649,8 @@ belongs on the Ysari spread.
    before he dies in 985. Hesper bought them from his son (988). One
    truth, from canon: the Great Race froze themselves in time in buried
    cities under the deep desert; their bond with the Unmade is unknown.
-   New name: Tariq. Art `dm80_opener_city` (cropped at 25% to show
-   the round doorway) and `dm81_spot_sleeper_hall` rendered and placed
+   New name: Tariq. Art `gm80_opener_city` (cropped at 25% to show
+   the round doorway) and `gm81_spot_sleeper_hall` rendered and placed
    2026-11-08; it fits two pages (14 pages so far), and is committed.
    IV.8 *The Jungle Empire* (2026-11-08) is drafted: in 982, at a river
    town on the jungle's edge, the town and the quiet men in black pamper
@@ -659,10 +659,10 @@ belongs on the Ysari spread.
    green feather and "Take him home. Tonight."; she sails at midnight.
    One truth, from canon: the Xocani priesthood still rules the ruins
    under Itzaran and sacrifices a pampered captive each year. New name:
-   Tam Fenwick. Art `dm82_opener_river_town` and
-   `dm83_spot_feather` rendered and placed 2026-11-08; it fits two pages.
+   Tam Fenwick. Art `gm82_opener_river_town` and
+   `gm83_spot_feather` rendered and placed 2026-11-08; it fits two pages.
    It closes Part IV (16 pages, its planned length), and is committed.
-   **Part V, in progress (2026-11-08):** drafts go in `dmkit/part5.md`
+   **Part V, in progress (2026-11-08):** drafts go in `gmkit/part5.md`
    (`python3 build_prototype.py part5.md`). Format decided: Hesper's
    evidence and guesses, then a new *The answers* box (`.answers` in
    `style.css`) giving the referee each option. V.1 *The Missing Seal*
@@ -670,8 +670,8 @@ belongs on the Ysari spread.
    star-shaped stone at a dead prince's auction in 997 (outbid by a
    nameless servant), and Ulzhai-Khan riding into the Reach to search
    for it; answers: a Veyrecourt vault, or the lich's tower. No new
-   names. Art `dm84_opener_auction` and
-   `dm85_spot_star_stone` rendered and placed 2026-11-08; it fits two
+   names. Art `gm84_opener_auction` and
+   `gm85_spot_star_stone` rendered and placed 2026-11-08; it fits two
    pages.
    V.1 is committed (c4b7a2e).
    V.2 *The Night Spider's Master* (2026-11-10) is drafted: Hesper sees
@@ -683,9 +683,9 @@ belongs on the Ysari spread.
    the priests Set's hymns from memory, in a form seen only on a shelf
    from the last pharaohs' reign. Answers: Set; Nyarlathotep wearing his
    face; both. Decided: the cult is named for the queen (secrets register,
-   decision log). Art `dm86_opener_night_temple` (cropped
+   decision log). Art `gm86_opener_night_temple` (cropped
    at 10% to keep the spider shadow and the god's statue) and
-   `dm87_spot_snake_quay` rendered and placed 2026-11-10; it fits two
+   `gm87_spot_snake_quay` rendered and placed 2026-11-10; it fits two
    pages.
    Committed (6ea7207).
    V.3 *How Long the Binding Holds* (2026-11-10) is drafted: Hesper
@@ -698,9 +698,9 @@ belongs on the Ysari spread.
    sailing master no longer looks at certain southern stars. Answers:
    the Black Goat's prison first (with the orc war around 1020, Durgash
    its herald); the drowned city first; slowly, everywhere. No new canon.
-   New name: Oswin Marrable. Art `dm88_opener_loss_book` (cropped at
+   New name: Oswin Marrable. Art `gm88_opener_loss_book` (cropped at
    15% to keep both faces and the lights on the water) and
-   `dm89_spot_tally_wall` rendered and placed 2026-11-10; it fits two
+   `gm89_spot_tally_wall` rendered and placed 2026-11-10; it fits two
    pages. Committed (e7e1430).
    V.4 *The God with No Name* (2026-11-10) is drafted: Hesper breaks
    her preface's promise. What Maldredists know of their god; her climb
@@ -713,8 +713,8 @@ belongs on the Ysari spread.
    all forty-one of which she has prayed to once by name). Truth box:
    Ptah; Maldred dead beneath the mountain, soul with Osiris. Decided:
    the edict reached the colony; the summit shrine (decision log). No
-   new names. Art `dm90_opener_summit_shrine` (cropped
-   at 0%, the top edge, to keep the chiseled panel) and `dm91_spot_key`
+   new names. Art `gm90_opener_summit_shrine` (cropped
+   at 0%, the top edge, to keep the chiseled panel) and `gm91_spot_key`
    rendered and placed 2026-11-10; it fits two pages. Committed
    (e7bda6e).
    V.5 *The Letter That Never Came* (2026-11-10) is drafted and closes
@@ -729,16 +729,16 @@ belongs on the Ysari spread.
    with her factor; she has left its last page blank for the name.
    Answers: the letter was taken; he was turned; he is hiding and the
    letter is still at sea. Decision log updated. No new names. Art
-   `dm92_opener_lower_archive` (cropped at 8% to keep the queen's face
+   `gm92_opener_lower_archive` (cropped at 8% to keep the queen's face
    and leave out a faint scrawl in the render's top-left corner) and
-   `dm93_spot_sea_chest` rendered and placed 2026-11-10; it fits two
-   pages. Part V is finished at 10 pages, its planned length. Next free art number is dm94.
+   `gm93_spot_sea_chest` rendered and placed 2026-11-10; it fits two
+   pages. Part V is finished at 10 pages, its planned length. Next free art number is gm94.
    Decided (2026-11-10): at final layout, add a nearly blank cream page
    after V.5, before Part VI, with one empty ruled line: the ledger's
    last page, left blank for the name.
    V.5 committed (40d7a33); Part V is finished.
    **Part VI, for the referee (2026-11-10):** drafted in
-   `dmkit/part6.md` (`python3 build_prototype.py part6.md`), no narrator.
+   `gmkit/part6.md` (`python3 build_prototype.py part6.md`), no narrator.
    Decided: the register is entries by region (at-a-glance order), each
    secret followed by a small detail line (`p.meta` in `style.css`):
    who knows, how it might come out, and the spread that tells it
@@ -750,43 +750,43 @@ belongs on the Ysari spread.
    Itzaran, the Mistveil gods, Khaemthot and the mason's stone). Secrets
    with no spread (Dún Lavv under Kestrel, the Iron Ring, the Voice of
    the Founders, Livia, Caelanthe's fire door) point to their regional
-   DM's Books. Then a full-width d100 rumor table, each rumor marked
+   GM's Books. Then a full-width d100 rumor table, each rumor marked
    T/F/P (53/27/20) with the spread it points to. 8 pages (register
    5, rumors 3, with art). Decided: an opener for each section and an
    ink spot for the register (the rumor table fills its three pages
    exactly, so its spot was dropped). `build_prototype.py` gained
    `<!-- spot: end file -->` for a spot after a spread's last text.
-   Art `dm95_spot_padlocked_ledger` and `dm96_opener_tavern` rendered
-   and placed 2026-11-10, then `dm94_opener_strongbox` (cropped at 25%
+   Art `gm95_spot_padlocked_ledger` and `gm96_opener_tavern` rendered
+   and placed 2026-11-10, then `gm94_opener_strongbox` (cropped at 25%
    to keep the moon in the window); Part VI is 8 pages with all its art.
    Part VI committed (cb186eb).
-   **Part VII (2026-11-10):** drafted in `dmkit/part7.md`, built from
-   the old `dm.md` as planned (confirmed with the user: the gods-by-
-   region table stays in the DM's Book, per the 2026-10-27 decision).
+   **Part VII (2026-11-10):** drafted in `gmkit/part7.md`, built from
+   the old `gm.md` as planned (confirmed with the user: the gods-by-
+   region table stays in the GM's Book, per the 2026-10-27 decision).
    *The Gods by Region* (full width): a short intro, the principles not
    told in Part I (demons, alignment, naming) plus the two Unmade table
    rules (speaking a name, warning signs), and the region table.
    *Rules of the Known World*: unchanged but for a one-line intro (to
    carry the drop cap); links now styled red (`style.css`). The NPC shaman
    classes moved, as planned, to Appendix D, begun in
-   `dmkit/appendices.md`. Decided: an opener for each chapter and an
-   ink spot after the gods table. 4 pages. Art `dm97_opener_temples`,
-   `dm98_spot_wayside_shrine` and `dm99_opener_campfire` rendered and
+   `gmkit/appendices.md`. Decided: an opener for each chapter and an
+   ink spot after the gods table. 4 pages. Art `gm97_opener_temples`,
+   `gm98_spot_wayside_shrine` and `gm99_opener_campfire` rendered and
    placed 2026-11-12 (campfire opener shifted to 30% so every head and
    the fire both show); still 4 pages.
    Part VII committed 2026-11-12 (fe0cb6d).
-   **Appendices drafted 2026-11-12** (`dmkit/appendices.md`, 15 pp with
+   **Appendices drafted 2026-11-12** (`gmkit/appendices.md`, 15 pp with
    art): A, *The Timeline in Brief* (new; 2 pp, about 75 dated entries in
    a compact red-date format, `.brief` and `h3.tl` in `style.css`; it is
-   the one copied into every regional DM's Book, so it points to "Appendix
-   B of *The Known World DM's Book*" by name); B, *The Full Timeline*
-   (moved unchanged from `dm.md`; already matches Parts I–VII); C, *The
+   the one copied into every regional GM's Book, so it points to "Appendix
+   B of *The Known World GM's Book*" by name); B, *The Full Timeline*
+   (moved unchanged from `gm.md`; already matches Parts I–VII); C, *The
    Calendar*; D, *NPC Shaman Classes*. Decided: A about 2 pages; an opener
    for each appendix. Every Part II "Elsewhere in this age" item has an
-   entry in A. Art `dm100_opener_frieze`, `dm101_opener_chroniclers`,
-   `dm102_opener_calendar`, `dm103_opener_shamans` rendered and placed
+   entry in A. Art `gm100_opener_frieze`, `gm101_opener_chroniclers`,
+   `gm102_opener_calendar`, `gm103_opener_shamans` rendered and placed
    2026-11-12 (crops shifted: frieze 20%, chroniclers 30%, shamans 0% to
-   keep the crystal star). Next free art number is dm104.
+   keep the crystal star). Next free art number is gm104.
    Appendices committed 2026-11-12 (2e732f0).
    **The ledger's last page** (2026-11-12): a `<!-- blank-page -->`
    marker in V.5 makes `build_prototype.py` add a page after the spread
@@ -794,20 +794,20 @@ belongs on the Ysari spread.
    (`section.blankleaf`, `@page blankleaf` in `style.css`). Part V is now
    11 pages. Carry the marker over when the builders are merged.
    **Final layout (2026-11-12):** `build.py` now builds the whole new book
-   (front.md, part1–7.md, appendices.md) into one PDF, shipped to `DM
-   Book/` (145 pp; `dm.md` is now an archive). Decided: a **two-page
+   (front.md, part1–7.md, appendices.md) into one PDF, shipped to `GM
+   Book/` (145 pp; `gm.md` is now an archive). Decided: a **two-page
    divider** per Part (painting left, title page listing its spreads
    right; Part III's painting is the map); **automatic page references**
    for italic spread titles (230 of them; none inside quoted voices,
    letters or epigraphs); **facing pages**: every spread starts on a
    left-hand page. Fixed one dangling reference (*Ys-Morath* → *The Pale
    Lords*, I.1). Cover tagline now *A Ledger of the Known World*. Divider
-   art `dm104_divider_beyond`, `dm105_divider_ages`,
-   `dm106_divider_relics`, `dm107_divider_mysteries` (Hesper at 55),
-   `dm108_divider_referee`, `dm109_divider_rules` awaits rendering
+   art `gm104_divider_beyond`, `gm105_divider_ages`,
+   `gm106_divider_relics`, `gm107_divider_mysteries` (Hesper at 55),
+   `gm108_divider_referee`, `gm109_divider_rules` awaits rendering
    (portrait 3:4; prompts at the end of the art prompts file); until
    then each shows a dark page with its title. Next free art number is
-   dm110. Four filler pages keep the rhythm: after *The Binding*
+   gm110. Four filler pages keep the rhythm: after *The Binding*
    (3 pp), *The Secrets Register*, *Rumors*, and *The Calendar* (1 p).
    Final layout committed (477cc60).
    **Plates (2026-11-12):** decided, the four filler pages get full-page
@@ -815,21 +815,21 @@ belongs on the Ysari spread.
    the page after it (skipped, leaving the page plain, until `img/` has
    the file; `_plate_` files are prepared like spots); tested with a
    stand-in, the book stays 145 pp. Markers placed for
-   `dm110_plate_war_of_gods` (The Binding), `dm111_plate_eavesdropper`
-   (The Secrets Register), `dm112_plate_quayside` (Rumors),
-   `dm113_plate_astronomer` (The Calendar). Next free art number is dm114.
-   Dividers dm104–109 rendered and placed 2026-11-12 (3:4, trimmed to
-   8.5:11; dm106–109 are 896×1200, fine on screen but soft if printed).
-   dm109 re-rendered 2026-11-12 without the banner lettering (the first
-   render had god names on its banners). Plates dm110–113 rendered and
+   `gm110_plate_war_of_gods` (The Binding), `gm111_plate_eavesdropper`
+   (The Secrets Register), `gm112_plate_quayside` (Rumors),
+   `gm113_plate_astronomer` (The Calendar). Next free art number is gm114.
+   Dividers gm104–109 rendered and placed 2026-11-12 (3:4, trimmed to
+   8.5:11; gm106–109 are 896×1200, fine on screen but soft if printed).
+   gm109 re-rendered 2026-11-12 without the banner lettering (the first
+   render had god names on its banners). Plates gm110–113 rendered and
    placed the same night; each fills the page its spread leaves, and the
    book stays 145 pp with no blank filler pages left (only the intended
    pair after V.5). All art for item 8 is in. Next free art number is
-   dm114.
+   gm114.
    **The index (2026-11-12):** decided, a fully glossed who's who.
-   `dmkit/index.md` holds 205 entries (people, peoples, places, powers,
+   `gmkit/index.md` holds 205 entries (people, peoples, places, powers,
    orders, relics), each with a one-line gloss drawn from the book's own
-   text, and absorbs all 19 *Names to know* entries; `dm.md` is now an
+   text, and absorbs all 19 *Names to know* entries; `gm.md` is now an
    archive only. `build.py` finds each entry's pages in two layout passes
    (block ids, so line breaks never move) and bolds the home spread. The
    index is 4 pages; the book is 149 pp. While indexing, fixed a slip in
@@ -848,10 +848,10 @@ belongs on the Ysari spread.
    notes keep their TSR citations. **The setting is now the Charted
    World** (the Known World is TSR's own term): book titles, covers,
    running heads and captions changed; folder, file and Drive names keep
-   "Known World" as internal labels. Three DM's Book spreads were
+   "Known World" as internal labels. Three GM's Book spreads were
    retitled (*The Black Weaver's Master*, *The Dream of the Green
-   Sands*, *The Sealed Glen*). All three PDFs rebuilt (DM's Book still
-   149 pp). The DM's hex map legend read "THE CONTINENTAL MAP M-1" and
+   Sands*, *The Sealed Glen*). All three PDFs rebuilt (GM's Book still
+   149 pp). The GM's hex map legend read "THE CONTINENTAL MAP M-1" and
    "Broken Land" (TSR's); repainted 2026-11-13 as "THE CHARTED WORLD" and
    "Badlands" in `planning/experimental/New World Hex (Charted).png`
    (URW Bookman, matched to the original lettering), which now feeds
@@ -865,7 +865,7 @@ belongs on the Ysari spread.
    Earlier, on 2026-11-01, three open questions were settled: the fate of the
    elves who stayed in Pyrrhenna stays open (II.2's seed softened to a
    whaler's unproven rumor); Khaemthot's reason for Amaret's survival
-   (the edict burned unread) stays his own account, not canon; `dm45` is
+   (the edict burned unread) stays his own account, not canon; `gm45` is
    kept as it is.
    Six more answered the same night: Lolth's whisper to the outcasts stays
    unspoken (II.5); one ledger strip per feature; *Elsewhere* stays in the
@@ -894,7 +894,7 @@ or facing pages.
 **Decided (2026-11-15):**
 - **Order:** keep the current pantheon order; make the Quick Reference
   match it.
-- **Full DM's Book system:** each pantheon is a **Part** with a two-page
+- **Full GM's Book system:** each pantheon is a **Part** with a two-page
   divider (painting left, title page listing its gods right); the existing
   2:1 openers stay on each chapter's first page; Parts start on a
   left-hand page; full-page **plates** fill the gaps where a Part runs
@@ -909,7 +909,7 @@ or facing pages.
   beasts appear in plates, not portraits.
 
 **Steps:**
-1. Port the DM's Book build to the Gods book: Parts and placeholder
+1. Port the GM's Book build to the Gods book: Parts and placeholder
    dividers, facing pages, greater-god page starts, portrait slots (with
    placeholders), plates, page references, index. Build to see the real
    page count and where plates are needed.
@@ -1144,7 +1144,7 @@ to match the new spots; layout unchanged.
 **Index done 2026-11-23** (`pgkit/index.md`, ~115 entries over pp. 36–37,
 book now 37 pp.): lands, places, peoples, figures, gods and faiths,
 events, and everyday terms, each glossed only from the Player's Guide's
-own text; the DM's Book index code, adapted (homes are `##`/`###`
+own text; the GM's Book index code, adapted (homes are `##`/`###`
 headings; `-` lists only the home page, for words such as the Aurelian
 tongue that appear everywhere).
 
@@ -1153,7 +1153,7 @@ tongue that appear everywhere).
 World*, 1000 AC), *The nations at a glance*, *Coins and tongues* and *The
 history* (attributed "Hesper Cadwell" alone). Player-safe lines in her
 trader's voice; the chapters keep the book's own voice. Same markup and
-style as the DM's Book's epigraphs (`<div class="epigraph" markdown="1">`,
+style as the GM's Book's epigraphs (`<div class="epigraph" markdown="1">`,
 `{: .attr }`; the build now loads `attr_list` and `md_in_html` and puts an
 epigraph under the opener, above any spot). Layout unchanged, 37 pp.
 **Item 10 is done.** Next: item 11, the deep proofread (note from the
@@ -1162,7 +1162,7 @@ index: "Aurelion, Empire of" has an odd break after "crowned").
 ## 11. Deep proofread of all three GAZ00 books (done 2026-11-23; added 2026-10-29)
 
 Last, because items 8–10 change much of the text. Line by line through
-the DM's Book, *Gods of the Known World* and the Player's Guide: typos,
+the GM's Book, *Gods of the Known World* and the Player's Guide: typos,
 grammar, awkward or unclear sentences, consistent style (American spelling,
 capitalization, italics, number formats), and layout faults in the built
 PDFs (bad breaks, widows, overflowing tables, misplaced art).
@@ -1170,7 +1170,7 @@ PDFs (bad breaks, widows, overflowing tables, misplaced art).
 Begun 2026-11-23. **Rules agreed:** typos, grammar, punctuation and
 consistency are fixed directly; any rewording of an awkward or unclear
 sentence is collected per book for the user's yes/no. Order: Player's
-Guide, DM's Book, Gods book, each read in order and committed when done,
+Guide, GM's Book, Gods book, each read in order and committed when done,
 then its PDF checked page by page. **Scripted sweep (all three books):**
 six British spellings fixed (afterward, catalog, amphitheaters, aging ×2,
 defenses, mustache) and sceptre → scepter ×6 (including the Gods book's
@@ -1189,7 +1189,7 @@ character's hit die". Layout: `###` headings were justified, stretching
 two-line headings; now left-aligned (`style.css`). Every page checked;
 37 pp.
 
-**DM's Book proofread done 2026-11-23.** The text was very clean; fixed:
+**GM's Book proofread done 2026-11-23.** The text was very clean; fixed:
 missed renames ("the Reaches" once more; TSR's Ten Thousand Fists, left
 as "Fists" three times, now the Hidden Hand), and a check of all 355 old
 names in name-mapping.md found no others; two letters dated "Leafmoon",
@@ -1222,7 +1222,7 @@ Mistveil Isles (it is TSR's Isle of Dread). Approved rewrites: Bel's
 "one of that mortal's rolls", Yarhibol's duplicated toll sentence cut,
 Jormungandr's "Thor will kill the serpent", and the Dragons of Melniboné
 ridden by the Ysari. Serial commas stay mixed across the books, by
-decision. All three PDFs rebuilt and checked page by page (PG 37, DM's
+decision. All three PDFs rebuilt and checked page by page (PG 37, GM's
 Book 149, Gods 244 pp.) and shipped.
 
 
@@ -1230,8 +1230,8 @@ Book 149, Gods 244 pp.) and shipped.
 
 **Decided 2026-11-29:** a fresh write in GAZ00's style and canon, using the
 October drafts and GAZ1 as a quarry (keep draft passages that still fit,
-renamed); about **32 pages** for the Player's Guide and **64** for the DM's
-Book, like GAZ1's own split; the DM's Book has **a new local narrator**
+renamed); about **32 pages** for the Player's Guide and **64** for the GM's
+Book, like GAZ1's own split; the GM's Book has **a new local narrator**
 (Hesper Cadwell may appear in epigraphs as the link to GAZ00); the Player's
 Guide comes first. Folder: `GAZ01 The March of Valdren - OSR/`.
 
@@ -1255,7 +1255,7 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSR/`.
    redrawn as our own art, like the overview. Open: the Glasshaven city plan.
 3. **Write the Player's Guide**, a chapter at a time, with art prompts.
    Decided 2026-12-03: chapters 1–5 first, then the big map before chapter
-   6; epigraphs in local voices (Hesper stays in the DM's Book); above all,
+   6; epigraphs in local voices (Hesper stays in the GM's Book); above all,
    make it fun to read. Done so far: ch. 1 *Welcome to the March* (with its
    opener art), ch. 2 *The Song of the Hound* (with its opener art; keeps the
    Irish-myth tales of how the Hound got his name and his marriages), ch. 3
@@ -1279,7 +1279,7 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSR/`.
    re-render it from the revised prompt 4. Ch. 6 *The land* drafted
    2026-12-04 (the high country, the forests, the wet places, rivers and
    coast with the Glasswater as the Bolga of the Song (canon, decided
-   2026-12-04; the DM's Book says which of the three villages has the real
+   2026-12-04; the GM's Book says which of the three villages has the real
    ford), the Duke's roads with
    a travel-times table, the ruins; opener rendered; fits two pages). Decided 2026-12-04 for ch. 7:
    Glasshaven gets both a redrawn district plan (from GAZ1's Specularum
@@ -1324,7 +1324,7 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSR/`.
    rumors, a glossary; two pages, the second half full; art prompt 11
    written). The build now lets dice tables over 12 rows break across
    columns. Ch. 8 now introduces the Shroud. Appendix drafted 2026-12-04:
-   condensed from the GAZ00 *Player's Guide* history, not the DM's Book
+   condensed from the GAZ00 *Player's Guide* history, not the GM's Book
    Appendix A, which is referee-only (decided 2026-12-04); Valdren's entries
    flagged; two pages. Every chapter is now drafted (34 pp. before the
    openers for ch. 8–11 are rendered). Index filled 2026-12-04 (`index.md`,
@@ -1384,7 +1384,7 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSR/`.
    exaggeration (the dye-works, the fish's opinion, the road curves...),
    keeping the peoples' sayings and the wit that comes from character.
    **Engagement ideas (decided 2026-12-04):** "People you might meet" (named
-   Valdrenese with reputations and rumors) goes in the DM's Book; "Prices and
+   Valdrenese with reputations and rumors) goes in the GM's Book; "Prices and
    goods of the March" becomes a Player's Guide appendix; in-world tales
    become one large story told across all the gazetteers (shape to be settled).
    **Engagement rework (begun 2026-12-04):** an audit found the dull parts are
@@ -1421,16 +1421,16 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSR/`.
    (done: five tables of local goods and services in gp, 44 pp.); (2) the
    cross-gazetteer story is **cancelled**: improving the content itself
    matters more; (3) a fresh-eyes review of this Player's Guide; (4) the same
-   for the three GAZ00 books; (5) then the DM's Book (step 5).
+   for the three GAZ00 books; (5) then the GM's Book (step 5).
    **Review round 2 (2026-12-05):** reader 8/10, editor 8.5/7.5, canon 8.
    Mechanical fixes done (prices appendix contradictions, repeats, index +26);
    the Song no longer names the hill clans (a referee secret); the gnoll king
-   is hyena-headed in canon too (timeline, Gods book, GAZ00 DM's Book). Done: players'
+   is hyena-headed in canon too (timeline, Gods book, GAZ00 GM's Book). Done: players'
    questions (*Your class in the March*, *Where the work is found*). Done: the flat
    sections (rivers, ministers, Pelleran's lost ship, Lady Mairéad's family
    business, dress and table). Done: Kestrel travel days and the layout (price tables kept
    whole, the history title shortened). Round 2 is finished; next, step 4 of
-   the new order: fresh-eyes reviews of the GAZ00 Player's Guide, then the DM's
+   the new order: fresh-eyes reviews of the GAZ00 Player's Guide, then the GM's
    Book, then the Gods book.
    **Paused 2026-12-05** after the GAZ00 Player's Guide's reader and editor
    reports (7.5/10; 8.5/8), canon check stopped, to take up an outside
@@ -1447,8 +1447,8 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSR/`.
    (all done 2026-12-05; maps.py writes The_March_of_Valdren_Maps.pdf). Next:
    the user rereads the Valdren PDFs; then back to the GAZ00 reviews (the
    Player's Guide's reader and editor reports are in; rerun its canon check).
-   Also for the GAZ00 DM's Book: it still says "Black Eagle Barony", "Fort Doom" and
-   "Fools' Ford" (`dm.md` lines 26, 367, 666), where Valdren has the Iron Crow Barony.
+   Also for the GAZ00 GM's Book: it still says "Black Eagle Barony", "Fort Doom" and
+   "Fools' Ford" (`gm.md` lines 26, 367, 666), where Valdren has the Iron Crow Barony.
    **Second outside review** (2026-12-05, `Valdren_Revised_Review_and_Commercial_Roadmap.pdf`
    in the user's Downloads, 9.1/10). Its "chronology error" isn't one (two thousand years since
    the Hound's 1000 BC). Done: connection consent, the Iron Crow row no longer ties Chaotic to
@@ -1459,7 +1459,7 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSR/`.
    a ruled verse record; 46 pp.); "Four March folk" (Orla ní Néill, Stephanos Valens,
    Niall Corvinus, Brisa Lanternwright) at the chapter's end. Then an every/nobody pass (16 flat claims about
    whole peoples varied by age, region and degree). All of the review's chosen items are done.
-   For the GAZ01 DM's Book (from the same review): faction sheets with a public face, private
+   For the GAZ01 GM's Book (from the same review): faction sheets with a public face, private
    aim, resources, internal split, current action, escalation trigger and two ways to
    intervene, on a four-step clock; rumor truths and a rumor-to-location index; encounter
    tables by terrain and road; a calendar of events without the party; a keyed referee map
@@ -1480,10 +1480,10 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSR/`.
    in 989, gnomes (Brasshollow) and half-elves, Hesper introduced, Veyrecourt's secret clerics,
    Callowmere's Death and Old Gods, Siobhan's mace; Saltmere's Merellis/Sylwenna/Ventrels
    explained, repeated phrases varied; layout (strangers table kept whole, index tightened):
-   38 pp. **The GAZ00 Player's Guide review is finished; next the DM's Book** (include the
-   Black Eagle/Fort Doom/Fools' Ford names in `dm.md`), then the Gods book.
-   **GAZ00 DM's Book review done 2026-12-05** (reader 8.5 fun / 7 use, editor 8, canon 8). The
-   Black Eagle names live only in the archived `dm.md`, which no longer builds. Fixed: Hesper's
+   38 pp. **The GAZ00 Player's Guide review is finished; next the GM's Book** (include the
+   Black Eagle/Fort Doom/Fools' Ford names in `gm.md`), then the Gods book.
+   **GAZ00 GM's Book review done 2026-12-05** (reader 8.5 fun / 7 use, editor 8, canon 8). The
+   Black Eagle names live only in the archived `gm.md`, which no longer builds. Fixed: Hesper's
    plateau visit, the preface redated to Harvestmoon, Set's 999 reopening in Appendices A and B,
    Mirabel Ventrel an elf, TSR leftovers renamed (the Hearthcrown, Fort Harrowell, Haddon
    Saltblood, the Battle of Cinder Tor), canon calls logged in `planning/setting-decisions.md`
@@ -1496,7 +1496,7 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSR/`.
    matching), the At a Glance table on one page, ~25 index entries and search names (Pale
    Lords, Light Below, Wind Walker, Spider Queen). Plates moved so no spread leaves a blank
    page: 156 pp. Not done (user's choice): a find-by-subject index. **Next: the Gods book
-   review**, then the GAZ01 DM's Book.
+   review**, then the GAZ01 GM's Book.
    **GAZ00 Gods book review done 2026-12-05** (278 pp.). Fixed: Lolth a goddess (clerics are
    shadow elf outcasts; the setting has no drow), the Trial of the Fire Mountain in Brightmoon
    apart from Lono's winter Makahiki, Set's temple open but the pharaoh's devotion secret, Death
@@ -1514,22 +1514,22 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSR/`.
    plates, 256 (the first prayer), 257 (Set's night rites), 258 (the song of the end), 259 (the
    Street of the Gods), fill the last four blank pages (before Part I and after Parts IV, VI and
    XII); the book has no blank pages now. Next free
-   Gods art number 260. **Next: the GAZ01 DM's Book.**
+   Gods art number 260. **Next: the GAZ01 GM's Book.**
    Art prompts: `Player Book/The_March_of_Valdren_Players_Guide_Art_Prompts.txt`.
 4. **Review the Player's Guide** (fresh-eyes rounds as in item 13), build and
    ship.
-5. **DM's Book** (begun 2026-12-06; narrator profile and the Iron Crow
+5. **GM's Book** (begun 2026-12-06; narrator profile and the Iron Crow
    prototype done): narrator profile and a prototype spread first, then the
    chapters, art, review and ship.
-   **Ch. 1 How to Use This Book drafted 2026-12-07** (`dmkit/ch1.md`, 2 pp.): what you need, the
+   **Ch. 1 How to Use This Book drafted 2026-12-07** (`gmkit/ch1.md`, 2 pp.): what you need, the
    March's three troubles in 1000 AC, *If you have one evening*, the four narrators each with
    where they go wrong, the faction sheets and clocks (decided: a way in stops a clock; undoing
    the last step sets it back one), the usual things. Four portrait prompts (P1-P4, black-and-
-   white spots) in `DM Book/The_March_of_Valdren_DMs_Book_Art_Prompts.txt`, for the space on
+   white spots) in `GM Book/The_March_of_Valdren_GMs_Book_Art_Prompts.txt`, for the space on
    page 2; rendered and placed 2026-12-07 (small, floated beside each narrator's paragraph;
-   `dmkit/prepare_images.py` greys them, since Gormlaith's torc came out gold). Next: ch. 2
+   `gmkit/prepare_images.py` greys them, since Gormlaith's torc came out gold). Next: ch. 2
    *The True History* (Gormlaith).
-   **Ch. 2 The True History drafted 2026-12-07** (`dmkit/ch2.md`, 3 pp. before art, budget 4):
+   **Ch. 2 The True History drafted 2026-12-07** (`gmkit/ch2.md`, 3 pp. before art, budget 4):
    a sheet up top (what it settles, what's still loaded, where it goes next), then Gormlaith from
    the Sabuti to 1000 AC, seven truth boxes. Decided (in `setting-decisions.md`): her war-song sent
    Clann Mara out early; Ruairc's masked killers in 970 were the first Shroud (Anluan Ó Ruairc one
@@ -1537,7 +1537,7 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSR/`.
    Mairéad is the dead chief's widow (Magda was "the young wife"). Art: her portrait reused; opener
    5 (the war-song) and spot 6 (the watch) rendered and placed 2026-12-07: 3 pp. Still open:
    which village has the real ford (ch. 8). Next: ch. 3 *The Truth Behind the Faiths*.
-   **Ch. 3 The Truth Behind the Faiths drafted 2026-12-07** (`dmkit/ch3.md`, 2 pp. of text, 3 with
+   **Ch. 3 The Truth Behind the Faiths drafted 2026-12-07** (`gmkit/ch3.md`, 2 pp. of text, 3 with
    art): a sheet (each faith's truth in a line), then Gormlaith on the groves, the Twelve, the House
    of Keys, the Cult and the spirits, six truth boxes. Her bias corrected: Jorvane, not the
    Mysteries, kept the peace (GAZ1's "cork in the bottleneck of church schism"); Orsinius's grove
@@ -1545,7 +1545,7 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSR/`.
    Opener 7 (two faiths at one bier) and spot 8 (the ravens) rendered and placed 2026-12-07: 3 pp. Names
    approved 2026-12-07: Eithne of the Mara Oak, Hierarch Demetrios Lykaon (a third, "Stelios of
    Tairsey", was withdrawn: GAZ1's Sherlane is already Edric Varne); the Temple secret kept (logged). Next: ch. 4 *Powers and Factions* (Sarantos).
-   **Ch. 4 Powers and Factions drafted 2026-12-07** (`dmkit/ch4.md`, 9 pp. before art, budget 10):
+   **Ch. 4 Powers and Factions drafted 2026-12-07** (`gmkit/ch4.md`, 9 pp. before art, budget 10):
    a sheet of the quarrels and where the clocks touch, Sarantos's note to his successor, then twelve
    factions, each a sheet, a four-step clock and his assessment (the Iron Crow prototype folded in,
    its subheads now h4). The builder (`build_prototype.py`) now sets any `###` + sheet + clock
@@ -1556,14 +1556,14 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSR/`.
    Decided: Irina's match is Ailill Tighearnach; names Tadhg Ó Faoláin and Knight-Commander
    Nikephoros Galanis. Opener 9 (the Long Quay) and spot 10 (Sparrow) rendered and placed 2026-12-07: 9 pp.
    Next: ch. 5 *The Year Without You*.
-   **Ch. 5 The Year Without You drafted 2026-12-07** (`dmkit/ch5.md`, 2 pp., budget 2): Sarantos's
+   **Ch. 5 The Year Without You drafted 2026-12-07** (`gmkit/ch5.md`, 2 pp., budget 2): Sarantos's
    month-by-month table of 1000 AC if no one interferes, every clock step placed on its moon and
    festival (the envoy lands on Ford Day; Korvane and the baron meet in Harvestmoon; the Dún rises
    at the Duke's Birthday; the Grey Lantern turns on the groves at Samhain), rules for using it,
    *What Frostmoon looks like*, and a tick-box tracker of all twelve clocks with their triggers.
    Spot 11 (Sarantos's calendar board) rendered and placed 2026-12-07. Next: ch. 6 *People of the
    March* (Ruadhán).
-   **Ch. 6 People of the March drafted 2026-12-07** (`dmkit/ch6.md`, 5 pp. of a 10-page budget):
+   **Ch. 6 People of the March drafted 2026-12-07** (`gmkit/ch6.md`, 5 pp. of a 10-page budget):
    Ruadhán's casebook, each entry a line for the table (wants, will, way in), his evidence ("Before
    me:") and an OSE stat block from GAZ1's levels and gear, capped at 14 (stat lines generated from
    the OSE class tables). Twenty-three blocks: the High House, the clans, the faiths, over the border;
@@ -1573,16 +1573,16 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSR/`.
    names Patriarch Seanán (GAZ1's Sergyev) as its founder. The builder now sets a `lesser` table
    across the page, and a heading no longer swallows the sections before it. Opener 12 (a village
    assize) and spot 13 (Lady Mairéad) rendered and placed 2026-12-07: 6 pp. with the art. Decided with the user: keep 5 pp. (spare pages to later chapters); Grey Lantern knights are paladins, its priests clerics; Phorion's nephews and Kestrel backing Orsinius kept. 
-   **Ch. 7 The Towns in Depth drafted 2026-12-07** (`dmkit/ch7.md`, 4 pp. of a 7-page budget):
-   Ruadhán's referee's Glasshaven, a new plan (`images/glasshaven_dm_plan.png`, from
-   `tools/redraw/gaz01_glasshaven_dm.json`: the Player's Guide's numbers 1-9 kept, 10-21 added, keyed
+   **Ch. 7 The Towns in Depth drafted 2026-12-07** (`gmkit/ch7.md`, 4 pp. of a 7-page budget):
+   Ruadhán's referee's Glasshaven, a new plan (`images/glasshaven_gm_plan.png`, from
+   `tools/redraw/gaz01_glasshaven_gm.json`: the Player's Guide's numbers 1-9 kept, 10-21 added, keyed
    in the text, two-digit rings widened in `redraw_city.py`), then each town: a line for the table,
    his cases there, and truth boxes for Kestrel's ban (a binding under the castle, 979) and Tairsey's
    Old Stones (a Sabuti temple, the watchers' meeting place). Kestrel: wizards dream there (an Unmade under the rivers; decided after five tries, no more bindings). The Tidefort chains the Water Gate; the
    Mara Oak's watch is a stone-covered well under the oak. The builder now sets a map plate across the
    page. Opener 14 (Brannock's palisade) and spot 15 (the Undercroft) rendered and placed 2026-12-07: 5 pp.
    Next: ch. 8 *The wild places* (Gormlaith).
-   **Ch. 8 The Wild Places drafted 2026-12-10** (`dmkit/ch8.md`, 4 pp. before art, budget 5): a sheet,
+   **Ch. 8 The Wild Places drafted 2026-12-10** (`gmkit/ch8.md`, 4 pp. before art, budget 5): a sheet,
    a full-width table of the wild places (who holds each, what is wrong in 1000 AC, the way in), then
    Gormlaith on the Gloamwood (Ghazrak's hobgoblins hold the charcoal burners and are making steel; the
    Iron Crow has a man in his camp), Lough Aisling and the Ithiel, the Corrachs and the Sealed Glen
@@ -1595,7 +1595,7 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSR/`.
    Cloghane and Áthboy, are all wrong; Gormlaith has kept it secret eleven years. GAZ1's Krakatos is
    Scáthach's shore-fort, where the bridge begins. Opener 16 (Ford Day at Ravenstone) and spot 17 (the
    stone in the wall) rendered and placed 2026-12-10: 4 pp., one under budget. Next: ch. 9 *The Dark of the Land* (Sorcha).
-   **Ch. 9 The Dark of the Land drafted 2026-12-10** (`dmkit/ch9.md`, 4 pp. before art, budget 6): a
+   **Ch. 9 The Dark of the Land drafted 2026-12-10** (`gmkit/ch9.md`, 4 pp. before art, budget 6): a
    sheet, a full-width threat table (what, where, what it really is, what works), then Sorcha's field
    reports: her brother Donal and her four rules; ghouls; the hill-fort chiefs (wights keeping their
    burial oath; a clansman who sings the chief's name lays him); the Alderwash river-woman's feud with
@@ -1610,7 +1610,7 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSR/`.
    the surety children's tower, Ciarán's windowless room; the baron and Ciarán both want the order
    gone). Stat blocks: Lochlann, the last lord of Varkoszy, Ciarán. Opener 18 (dusk at Dubhros) and
    spot 19 (the boy in the byre) rendered and placed 2026-12-10: 5 pp., one under budget. Next: ch. 10 *The Dead Man Who Comes Home*.
-   **Ch. 10 The Dead Man Who Comes Home drafted 2026-12-10** (`dmkit/ch10.md`, 4 pp. before art, budget
+   **Ch. 10 The Dead Man Who Comes Home drafted 2026-12-10** (`gmkit/ch10.md`, 4 pp. before art, budget
    6): a starter adventure for 1st level, needing nothing else in the book. Sorcha's case (Bloommoon
    1000; she is called to Varkoszy and leaves the party in charge for six days), then the book: Tomás Ó
    Duibhne, a thatcher, saw a Gilded Chain cell carry captives into a sea cave under Gannet Head and was
@@ -1621,9 +1621,9 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSR/`.
    Decided 2026-12-10: **Niamh ní Lorcáin is Lord Lorcan's daughter**, taken on night 2 on her way
    to Dún Scáith. Endings: Tomás goes when the captives come home; Lorcan sends the reeve to Ruadhán;
    Sorcha asks the party to Dubhros. Leads to all three troubles (the ship, Gallowkeep's harbor fee,
-   the dead). A keyed plan of the sea cave, our own (no source), drawn with the new `tools/redraw/draw_cave.py` from `gaz01_seacave.json` (raw `DM Book/images/seacave_dm_plan.png`), set across the page: 5 pp. before art. Opener 20 (supper) and spot 21 (the pen) rendered and placed 2026-12-10: 5 pp., one under budget. Next: ch. 11 *More
+   the dead). A keyed plan of the sea cave, our own (no source), drawn with the new `tools/redraw/draw_cave.py` from `gaz01_seacave.json` (raw `GM Book/images/seacave_gm_plan.png`), set across the page: 5 pp. before art. Opener 20 (supper) and spot 21 (the pen) rendered and placed 2026-12-10: 5 pp., one under budget. Next: ch. 11 *More
    Adventures* (Ruadhán).
-   **Ch. 11 More Adventures drafted 2026-12-10** (`dmkit/ch11.md`, 5 pp. before art, budget 6):
+   **Ch. 11 More Adventures drafted 2026-12-10** (`gmkit/ch11.md`, 5 pp. before art, budget 6):
    Ruadhán's rules for special service (41 sent, 34 back, two now knights); the truth behind the
    Player's Guide's ten small jobs (the Glen's envoy above Edgeford, a Master of the Hunt's grey stallion,
    Shroud masks bound for Kestrel, Lochlann at the Weirs, a ring-chief walking, the clerk's Cult kin,
@@ -1634,7 +1634,7 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSR/`.
    all but their captain at the stair down to the well; wizards sleepwalk toward it). Ch. 8 changed to
    match: the diggers break into Dún Laoch's upper halls, not the lowest. Opener 22 (the sentence) and
    spot 23 (the watchers) rendered and placed 2026-12-10: 5 pp., one under budget. Next: ch. 12 *Rumors* (the book).
-   **Ch. 12 Rumors drafted 2026-12-10** (`dmkit/ch12.md`, 2 pp., budget 2): the book's voice; the
+   **Ch. 12 Rumors drafted 2026-12-10** (`gmkit/ch12.md`, 2 pp., budget 2): the book's voice; the
    truth behind each of the Player's Guide's twenty rumors (True / Half / False), who could tell a
    character, and where it goes; a note on starting rumors from the factions' clocks. Decided with the
    user: **Telamon** is 110, looks fifty by a potion of longevity he brews each decade, came to Dún Mara
@@ -1643,7 +1643,7 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSR/`.
    begun to answer. Rumor 2 is the Iron Crow's lie about Saoirse; 17 is Ghazrak's hobgoblins (King
    Dorvin arming quietly); 18's spearhead is Dún Laoch's, at Cloghane. Spot 24 (Omen Lane) rendered and
    placed 2026-12-10: 2 pp. Next: ch. 13 *Secrets at a Glance* (Sarantos).
-   **Ch. 13 Secrets at a Glance drafted 2026-12-10** (`dmkit/ch13.md`, 2 pp., budget 2): Sarantos's note
+   **Ch. 13 Secrets at a Glance drafted 2026-12-10** (`gmkit/ch13.md`, 2 pp., budget 2): Sarantos's note
    to his successor, then the book's table of every truth in chapters 2–12 (36 lines under the past,
    the faiths, the powers, the land and the dead): the secret and its chapter, who knows it and whether
    Sarantos does (yes, suspects, wrong, no), and what happens if it comes out, with the clock step. A
@@ -1651,24 +1651,24 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSR/`.
    the width, 8 pt type, and the table may break across pages. Spot 25 (the box with three locks)
    rendered and placed 2026-12-10 (top cropped and faded by hand to drop a beard; see the prompt file). Next: ch. 14 *Appendices* (the keyed referee map, encounter tables, the
    condensed timeline, index).
-   **Ch. 14 Appendices drafted 2026-12-10** (`dmkit/ch14.md`, 6 pp. now, 7 with the index; budget 7):
+   **Ch. 14 Appendices drafted 2026-12-10** (`gmkit/ch14.md`, 6 pp. now, 7 with the index; budget 7):
    A, the referee's map: our redraw of GAZ1's hex map with every hex numbered (CCRR, column then
    row; odd columns sit half a hex lower) and twenty places keyed in red, then the key (hex, place,
    what is there, chapter). `tools/redraw/redraw_detail.py` gained `hex_ids` and `keyed` spec keys;
-   the spec is `tools/redraw/gaz01_detail_dm.json` (adds Ravenstone, Cloghane and Áthboy as villages
-   on the river below Kestrel); output `DM Book/images/valdren_dm_map.png`, rotated into
-   `dmkit/img/dm_map_referee.jpg` as a full-page plate. B, encounters: OSE check chances by
+   the spec is `tools/redraw/gaz01_detail_gm.json` (adds Ravenstone, Cloghane and Áthboy as villages
+   on the river below Kestrel); output `GM Book/images/valdren_gm_map.png`, rotated into
+   `gmkit/img/gm_map_referee.jpg` as a full-page plate. B, encounters: OSE check chances by
    terrain, then six tables (roads, forests, hills and moors, mountains, the Rotmire and rivers,
    coast and sea), each result with what they want, tied to the book's factions. C, the March in
    one table: what is told beside what happened, 1000 BC to 1000 AC (Ciarán c. 700, Varkoszy
    c. 800, Telamon 912). New `mapkey` and `enc` table classes. D, the index: a placeholder; it
-   needs the whole book assembled. Next: assemble the DM's Book (build.py, cover, contents, the
+   needs the whole book assembled. Next: assemble the GM's Book (build.py, cover, contents, the
    index), then the review rounds.
-   **DM's Book assembled 2026-12-10**: `dmkit/build.py` builds the whole book, 62 pp. (budget ~72):
+   **GM's Book assembled 2026-12-10**: `gmkit/build.py` builds the whole book, 62 pp. (budget ~72):
    cover, contents (each chapter with its teller), chapters 1–14, and a three-column index from
-   `dmkit/index.md` (about 125 entries with referee's glosses; homes may be ##, ### or ####
+   `gmkit/index.md` (about 125 entries with referee's glosses; homes may be ##, ### or ####
    headings). Italic chapter titles become page references (184 of them). The appendices' own
-   Appendix D placeholder is gone: the index follows them. `dmkit/CLAUDE.md` written. The cover
+   Appendix D placeholder is gone: the index follows them. `gmkit/CLAUDE.md` written. The cover
    prompt is written (the real ford at night, Gormlaith's hand on the Hound's stone, Sarantos on the
    wall above, something asleep under the river); until it is rendered the cover is plain dark. **Cover placed 2026-12-10**: rewritten as an edit of the
    Player's Guide cover (attached as a reference image): the same ford at night, a hooded woman with a lantern
@@ -1720,11 +1720,11 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSR/`.
 10. Making a Valdrenese character: homeland notes, Valdren background
     tables, names (3)
 11. Common knowledge and rumors; glossary (2)
-12. Appendix: the condensed timeline (from GAZ00's DM's Book, App. A) (3)
+12. Appendix: the condensed timeline (from GAZ00's GM's Book, App. A) (3)
 
-**DM's Book outline (~72 pp.)** (revised 2026-12-06): the campaign book for
+**GM's Book outline (~72 pp.)** (revised 2026-12-06): the campaign book for
 the region, told by four narrators with no frame around them (profile:
-`GAZ01 The March of Valdren - OSR/DM Book/narrator-profile.md`). **Ilias
+`GAZ01 The March of Valdren - OSR/GM Book/narrator-profile.md`). **Ilias
 Sarantos**, Keeper of the Duke's Letters (the spymaster, who reports to the
 Duchess); **Gormlaith ní Mhara**, last ollamh of Clann Mara (the druid-bard);
 **Ruadhán Valerius**, a ford-child circuit judge; **Dame Sorcha** of the Grey
@@ -1742,7 +1742,7 @@ appears only in epigraphs.
    Gilded Chain, the Sabuti. Each a faction sheet (public face, private aim,
    resources, internal split, doing now, escalation trigger, two ways in)
    with a four-step clock, then his assessment. **Pattern: the Iron Crow
-   prototype** (`DM Book/dmkit/prototype.md`, approved 2026-12-06).
+   prototype** (`GM Book/gmkit/prototype.md`, approved 2026-12-06).
 5. The year without you: a calendar of 1000 AC if the party does nothing
    (Sarantos) (2)
 6. People of the March, with OSE stats (Ruadhán) (10)
@@ -1772,7 +1772,7 @@ ford is at Kestrel, not any of the three villages (ch. 8).
 **Background (before 2026-11-29).**
 
 `GAZ01 The Grand Duchy of Karameikos - OSE/` already has
-`Karameikos_DMs_Book.pdf` and `Karameikos_Players_Guide.pdf`, but they're
+`Karameikos_GMs_Book.pdf` and `Karameikos_Players_Guide.pdf`, but they're
 dated **Oct 11**, before the Oct 16–17 cosmology/naming decisions. They
 almost certainly still use the original gazetteer names (Halav, Petra,
 Zirchev, Traladaran, Blackmoor, etc.) rather than the Tuath/Celtic names
@@ -1788,13 +1788,13 @@ new names there for every place GAZ1 needs that GAZ00 never mentioned.
 ## 13. Fresh-eyes review of the three GAZ00 books (done 2026-11-29; begun 2026-11-28)
 
 The user asked for one more fresh-eyes pass on each finished book, one at a
-time: the DM's Book, then the Gods book, then the Player's Guide. Same loop
+time: the GM's Book, then the Gods book, then the Player's Guide. Same loop
 as item 2: three reviewers read the shipped PDF cold (a referee walkthrough,
 an editor, a canon/secrets checker); fix serious and medium findings, ask
 about anything that adds canon or touches another book; stop after three
 rounds or a clean pass.
 
-**DM's Book, round 1 (2026-11-28).** Fixed: the map pointer (p. 66), the
+**GM's Book, round 1 (2026-11-28).** Fixed: the map pointer (p. 66), the
 Torghul register link, Saltmere's age ("my own nation"), the Galerius index
 alias, who wore Qagwaaz's face, the Collector secret (sages guess Death is
 the Collector; the secret is that it serves the council), gnolls dropped
@@ -1808,7 +1808,7 @@ register entry. Build: a page reference already inside parentheses prints
 ", p. N". The Gods book and Player's Guide each had a one-line change and
 still need rebuilding.
 
-**DM's Book, round 2 (2026-11-28).** One serious slip (Hesper's two shadow
+**GM's Book, round 2 (2026-11-28).** One serious slip (Hesper's two shadow
 elves were a buyer and an exile, not two exiles), fixed with the new
 Ilthenor line. Aligned the Collector and Ulzhai-Khan "Who knows" lines, Set's
 temple "empty since before anyone can remember", the Gilded Chain gist;
@@ -1817,13 +1817,13 @@ Tavoruk, every god in the Gods by Region table); a "wants" line for the
 pharaoh; the whaler renamed Captain Ingvar. Gods book: "the Ring" → "the
 Chain", the Black Weaver's "or both". The book is now 150 pages.
 
-**DM's Book, round 3 (2026-11-28): clean.** Canon checker and referee found
+**GM's Book, round 3 (2026-11-28): clean.** Canon checker and referee found
 nothing serious; the editor found a duplicated Erlik Khan index entry (fixed)
 and two wording slips. Fixed besides: "in Hastur's name" (not "the King's"),
 Hesper had "meant to for months" to sail, four more index entries
 (Goibhnie, the Seven-Eyed Gossip, the Old Gods of the City, the Judge of the
 Dead), a 999 AC timeline row for Set's temple, and small glosses. **The
-DM's Book review is done.** Next: the Gods book (rebuild its PDF first; it
+GM's Book review is done.** Next: the Gods book (rebuild its PDF first; it
 has changes from these rounds).
 
 **Gods book, round 1 (2026-11-28).** The editor's ~30 wording and stat
@@ -1837,9 +1837,9 @@ Founders; Surtur and Thrym's aspect exception; a **favored-weapon house
 rule** (Using Deities, and the PG) with non-OSE weapons mapped; non-OSE
 cleric spells defined or swapped; the PG's Norse and Greek For clerics lines
 gain their restrictions; Clerics lines for every core god; **full write-ups
-for the 34 gods** the DM's Book's Gods by Region table names (Lugh, Tyr,
+for the 34 gods** the GM's Book's Gods by Region table names (Lugh, Tyr,
 Loki, Hermes, Kanaloa, Tavoruk, Gruumsh, …). Also: Ragnarok aligned in the
-DM's Book with the 2026-11-21 decision (a memory and a warning); the
+GM's Book with the 2026-11-21 decision (a memory and a warning); the
 Pantheons table uses chapter names; the index gains the Judge, Collector,
 Tiamat, Bahamut, Founders, Gossip, Eyeless Witch and Inpu, and bolds only an
 entry's own page. Not done (user's choice): attack damage for the 21 blocks
@@ -1851,11 +1851,11 @@ twenty-five, with his c. 800 BC return and the plateau's raising per the
 timeline), Allat vs Baalshamin, Anubis weighing hearts, the Gossip's hook,
 the Judge's staff; 18 new write-ups reordered so *In the Charted World*
 follows Realm. **Qagwaaz corrected to the timeline in all books:**
-Tezcatlipoca himself wore the hero's face (DM's Book round 1 had wrongly
+Tezcatlipoca himself wore the hero's face (GM's Book round 1 had wrongly
 made it his priests). Added: a *Dragon powers in play* rule for Tiamat and
 Bahamut, Clerics lines for Grome and Straasha, the Cult of the Hound's
 cleric rules, page links for chapter titles with a parenthetical; Ragnarok
-as a warning in Odin and Hel; the Storm King dropped from the DM's Book's
+as a warning in Odin and Hel; the Storm King dropped from the GM's Book's
 notable powers; the PG's Greek clerics: only Poseidon's may ride.
 
 **Gods book, round 3 (2026-11-28): clean.** No serious findings from any
@@ -1869,13 +1869,13 @@ pointer). **The Gods book review is done.** Next: the Player's Guide.
 **Player's Guide, round 1 (2026-11-28).** No leaks of referee secrets.
 Fixed: the cleric alignment rule now matches the Gods book exactly (most
 Lawful and Chaotic gods take only their own alignment; exceptions listed),
-in the PG and the DM's Book's Rules; the two older "two Tuath gods take
+in the PG and the GM's Book's Rules; the two older "two Tuath gods take
 clerics" passages; druids-only and priestless gods flagged; the Greek
 other-faiths rule and the demihuman cleric caps; Caelanthe's amber arrow,
 Odin's eye; secrets softened (the Xocani priests, the northern saying,
 Cassian); Sylvaine clans named (Aerlinn, Thornvale, Feyrith); Thalorien
 beside the elven gods, as belief; the shaman's turning defined; Saltmere's
-850 AC explained (also in the DM's Book); index entries for Tengri, Zeus,
+850 AC explained (also in the GM's Book); index entries for Tengri, Zeus,
 the Hound, Elves, Dwarves, Halflings. Decided: **each land's gods section
 lists its favored weapons**, from the Gods book's Clerics lines, mapped to
 OSE weapons. Gods book: the Mysteries of Hades' black key.
@@ -1925,7 +1925,7 @@ asks):
 - [ ] **A portrait on the sheet.** The player adds an image (kept in the
   browser) that prints in the record sheet's portrait space.
 - [ ] **Visible dice.** Show the dice as they roll, with a keep-or-reroll
-  moment under the DM variants.
+  moment under the GM variants.
 - [ ] **Quick-start equipment packs** per class, priced within starting gold.
 - [ ] **Print-friendly summary cards** (AC, HP, attacks, saves) for the table.
 
@@ -1939,7 +1939,7 @@ Small rules gaps left out so far:
 ## 15. The Charted World website (begun 2026-12-06)
 
 The character generator grew into a players' website (`player-website/`,
-same address). Decided 2026-12-06: **players only** (no DM's Book or Gods
+same address). Decided 2026-12-06: **players only** (no GM's Book or Gods
 book content; the site is public), **text generated from the books**
 (`scripts/extract_world.py`), built **one slice at a time**, with the books'
 art in web-sized copies.
@@ -1957,7 +1957,7 @@ art in web-sized copies.
   tables (perhaps as a roller); the Shaman appendix. The nav has six links
   now; past seven it wants grouping (a "World" menu, say).
 
-## 16. GAZ00 DM's Book: presentation pass (added 2026-12-12)
+## 16. GAZ00 GM's Book: presentation pass (added 2026-12-12)
 
 Goal: easier to use at the table and more fun to browse, without rewriting
 approved text. Diagnosis (2026-12-12, all 156 pp. reviewed): the base design
@@ -1976,17 +1976,17 @@ are. Done one item at a time, in this order.
   hand added 2026-12-12 (approved text; `.hand` blocks, brown ink, tilted;
   written in autumn 1000 before she sails; no page moved).
 - [x] 3. **Design a sigil for each nation.** (Done 2026-12-12.) Used by items 5, 6 and 10.
-  All 21 rendered from prompts dm114–dm134 (national colors, muted
+  All 21 rendered from prompts gm114–gm134 (national colors, muted
   armorial-roll roundels) and cut out by `prepare_images.py` as 400px
-  transparent PNGs in `dmkit/img/`. Not yet placed anywhere.
+  transparent PNGs in `gmkit/img/`. Not yet placed anywhere.
 - [x] 4. **Draw the maps.** (Done 2026-12-12.) Full-spread maps for Part II (Ys-Morath at its
   height, Nekhara, the migrations); a regional map per Part III spread.
   Part III done 2026-12-12: five crops of the labelled hex map
-  (`dmkit/make_region_maps.py`, dm135–dm139) replace the region
+  (`gmkit/make_region_maps.py`, gm135–gm139) replace the region
   spreads' spots, no page moved; East has an arrow to the off-map
   Caelanthe and Isle of Daybreak; Beyond the Map's Edge has no map. The
   five displaced spots are kept for item 9's art spread. Part II done
-  2026-12-12: three map plates drawn by `dmkit/make_history_maps.py`
+  2026-12-12: three map plates drawn by `gmkit/make_history_maps.py`
   over the hex map, each with a key (rendered maps were tried and
   rejected): Ys-Morath and the north (layout of the land beyond the
   map approved 2026-12-12: Ys on a headland of the Northern Sea, the
@@ -2010,17 +2010,17 @@ are. Done one item at a time, in this order.
   places beyond it, and the date. Every spread in Parts I-V has one; the
   general Part I spreads and *Aelrhyn's Blade* show the date only. The
   one-line summary was dropped: the epigraphs already do it. Markers
-  `<!-- where: x,y date -->` (or `where-right`); `dmkit/make_locators.py`
+  `<!-- where: x,y date -->` (or `where-right`); `gmkit/make_locators.py`
   draws the maps.
 - [x] 6. **Add a timeline ribbon to the Part II spreads.** (Done 2026-12-12.)
   A thin band over the foot of each Part II opener: Appendix A's ages to
   scale, 4000 BC to 1000 AC, with the story's span (read from its
   cartouche date) marked in red. No page moved. Also done the same day:
   Part II reordered into date order, and a new cover drawn by
-  `dmkit/make_cover.py` (the ledger, with the painted map burned into
+  `gmkit/make_cover.py` (the ledger, with the painted map burned into
   leather and the sigils round it).
 - [x] 7. **Draw diagrams for the cosmology and lineages.** (Done 2026-12-12.)
-  Drawn by `dmkit/make_diagrams.py`: *The Shape of the World* (a plate
+  Drawn by `gmkit/make_diagrams.py`: *The Shape of the World* (a plate
   after *The Binding*: the Maker, the gods and the dragon gods, spirits,
   mortals, the Land of the Dead, the Unmade's prisons with the lost seal),
   *How a God Lives and Dies* (in the column of *How a God Is Made*, in
@@ -2030,21 +2030,21 @@ are. Done one item at a time, in this order.
   the Morathine). The book grew 4 pages (162 to 166).
 - [x] 8. **Redesign the Part opener pages.** (Done 2026-12-12.) The
   painting stays on the left; the facing title page now carries it washed
-  back into the paper, full bleed (`dmkit/make_dvbg.py`), with the
+  back into the paper, full bleed (`gmkit/make_dvbg.py`), with the
   contents on a framed paper panel over it: a large numeral, the title,
   and each spread with its cartouche date. No page moved. Also: the map on
   Part III's divider lost its old TSR border for the house frame
-  (`dmkit/make_map_frame.py`).
+  (`gmkit/make_map_frame.py`).
 - [x] 9. **Add a few spreads that break the template.** (Done 2026-12-13.) A map spread, an
   art spread with captions, a letter page.
   Map spread done 2026-12-13: after *The Charted World at a Glance*, the
   hex map's lands across two full-bleed pages in the house frame
-  (`dmkit/make_map_spread.py`), with *The Nations* on the right page: each
+  (`gmkit/make_map_spread.py`), with *The Nations* on the right page: each
   nation's sigil, name and page, by region (`<!-- map-spread -->`,
   `NATIONS` in `build.py`). The book grew 2 pages (166 to 168).
   An inside cover (a plain page after the cover) was added the same day,
   so Chrome's two-page view pairs the spreads. Art spread done 2026-12-13:
-  *Pictures I Paid For* closes Part III, the six spare ink spots (dm16,
+  *Pictures I Paid For* closes Part III, the six spare ink spots (gm16,
   58, 60, 62, 64, 66) with captions in Hesper's voice (approved; new: the
   ship's boy of the *Kittiwake*, who drew them for a copper each), each
   pointing to its spread. The book grew 2 pages (169 to 171, counting the
@@ -2068,8 +2068,8 @@ are. Done one item at a time, in this order.
   page, on the second contents page, which held only the Index line
   (`FINDER` in `build.py`). No page moved.
 - [x] 12. **Fill or close up the underfilled pages.** (Done 2026-12-13.)
-  Four plates (dm147-150) fill the blank pages that the new map and
-  diagram plates had forced in Parts I and II; nine spots (dm151-159) sit
+  Four plates (gm147-150) fill the blank pages that the new map and
+  diagram plates had forced in Parts I and II; nine spots (gm151-159) sit
   large below the ledger strip of each spread whose last page was two
   thirds empty (`<!-- spot: foot ... -->`). No page moved (171). The only
   blank page left is the ruled leaf after *The Letter That Never Came*.
@@ -2078,13 +2078,13 @@ are. Done one item at a time, in this order.
 
 **Which source to trust, when two disagree:**
 - **Dates and events:** `planning/unified-timeline.md` (the Campaign
-  Rewrite) is the authority. The DM's Book's Appendix A is a condensed
+  Rewrite) is the authority. The GM's Book's Appendix A is a condensed
   derivative of it, not the other way around.
 - **Design decisions** (cosmology, naming, god/hero swaps): `planning/
   cosmology-decisions.md` is the authority.
 - **Names:** `planning/name-mapping.md` is the authority for every TSR →
   new name (decided 2026-10-27). The maps are `experimental/New World
-  Stylized.jpg` (Player's Guide) and the labeled `New World Hex.png` (DM's
+  Stylized.jpg` (Player's Guide) and the labeled `New World Hex.png` (GM's
   Book). The `.txt` drafts in `experimental/` are superseded by
   `name-mapping.md`.
 - **Everything else in `planning/`** (`project-overview.md`,
@@ -2092,7 +2092,7 @@ are. Done one item at a time, in this order.
   also `reference/each-nation-in-half-a-page.pdf`, a TSR page kept out of
   git) is background, not canon to
   override either of the above. `setting-decisions.md` carries its own
-  banner saying so, but is kept for its DM secrets and flavor detail — see
+  banner saying so, but is kept for its GM secrets and flavor detail — see
   its own entry below. The still-older docs it names in turn (World
   Backbone, Pantheon, The Book of Gods and Fiends, the early Player's Guide
   and Karameikos drafts, the Punchlist, the Handoff Brief, the Desktop
@@ -2125,7 +2125,7 @@ are. Done one item at a time, in this order.
   American-spelling pass), with a Change column per row (Kept / Rewritten /
   New / Cut, some with a dated note), a Source column naming the
   originating gazetteer, review notes per era, and a Placeholder register
-  at the end. The DM's Book's Appendix A timeline is a condensed derivative
+  at the end. The GM's Book's Appendix A timeline is a condensed derivative
   of this; this file has the reasoning and sourcing Appendix A doesn't
   carry.
 - `planning/timeline-faithful-pass.md` — the predecessor doc: a more literal
@@ -2139,7 +2139,7 @@ are. Done one item at a time, in this order.
   wasn't carried forward anywhere else: the full "Working of the Unending
   Crown" mechanics (Aelrhyn the White, the Unending Crown artifact, why
   Avaraz froze Ys-Morath instead of ending it, Honor Island's Observatory
-  secretly fed by the sleepers' dreams), DM secrets (Al-Kalim trapped in
+  secretly fed by the sleepers' dreams), GM secrets (Al-Kalim trapped in
   Enki's deep, the Night Spider is Set, vampirism's Ysari origin, Koriszegy,
   the Iron Ring), and a long dated decision log with flavor details for
   gods already in the current books (Odin, Thor, Zeus, Athena, Ra, Ptah,

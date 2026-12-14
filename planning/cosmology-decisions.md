@@ -1,10 +1,10 @@
 # Cosmology decisions
 
-Design decisions, 2026-10-16/17. All are now applied in the Gods book, the Campaign Rewrite timeline and the DM's Book (every chapter and Appendix A).
+Design decisions, 2026-10-16/17. All are now applied in the Gods book, the Campaign Rewrite timeline and the GM's Book (every chapter and Appendix A).
 
 ## Names
 - **Ys-Morath** replaces TSR's **Blackmoor** everywhere in our setting. Its people are the Ysari (the Pale Lords; elves call them the Ilvarethi). Blackmoor appears only when citing TSR sources.
-- **Every TSR name is replaced** (decided 2026-10-27): regions, cities, geography, peoples, characters, clans and houses, and the calendar. `planning/name-mapping.md` is the authority for every old → new name, and the maps are `planning/experimental/New World Stylized.jpg` (Player's Guide) and `New World Hex.png` (DM's Book). Mystara becomes the Charted World (see `name-mapping.md`, section G); the Traldar become the old Tuath. TSR names survive only where a note cites a source (the timeline's "Replaces …" notes and Change column, "GAZn has …" comparisons).
+- **Every TSR name is replaced** (decided 2026-10-27): regions, cities, geography, peoples, characters, clans and houses, and the calendar. `planning/name-mapping.md` is the authority for every old → new name, and the maps are `planning/experimental/New World Stylized.jpg` (Player's Guide) and `New World Hex.png` (GM's Book). Mystara becomes the Charted World (see `name-mapping.md`, section G); the Traldar become the old Tuath. TSR names survive only where a note cites a source (the timeline's "Replaces …" notes and Change column, "GAZn has …" comparisons).
 
 ## Core cosmology
 - **The Maker** made the world and its peoples (c. 6000 BC), then fell silent. Its nature (ultimate god vs demiurge) is deliberately left open.
@@ -17,7 +17,7 @@ Design decisions, 2026-10-16/17. All are now applied in the Gods book, the Campa
 - **Other peoples' names for the Unmade** (decided 2026-11-21): the Greek titans of the pit (Kronos, Coeus, Crius, Oceanus) and Atlas, whose Binding is the sky he holds, are Unmade; Prometheus and Epimetheus are gods born in the War of the Gods, called titans only for their age. Surtur is the fire giants' face of **Cthuga** and Thrym the frost giants' face of **Ithaqua**; Ragnarok is the Binding failing. Giants themselves are a mortal race descended from the Ysari's beastmen, not Unmade.
 
 ## Demon lords replaced by the Mythos Unmade
-"No demon lords" means **only the demon lords of the OSE Demonic Grimoire** (the old DM's Book's fiends) and the Nine Hells. **Demons from Deities & Demigods are fine** and stay as written (Yeenoghu for the gnolls, Demogorgon, Orcus, Juiblex, Quaolnargn, demons in myths and spells). **Lolth** was one of them, but since 2026-12-05 she is a goddess, once a demon princess, raised by the prayers of the elves lost in the dark. Mapping of the Grimoire lords:
+"No demon lords" means **only the demon lords of the OSE Demonic Grimoire** (the old GM's Book's fiends) and the Nine Hells. **Demons from Deities & Demigods are fine** and stay as written (Yeenoghu for the gnolls, Demogorgon, Orcus, Juiblex, Quaolnargn, demons in myths and spells). **Lolth** was one of them, but since 2026-12-05 she is a goddess, once a demon princess, raised by the prayers of the elves lost in the dark. Mapping of the Grimoire lords:
 - Infernus → **Cthuga** (the Morathine's fire-arts). Avaraz → **Ithaqua** (holds the Ysari sleepers).
 - Ghursag and Ooyxblix → **Shub-Niggurath**, chained beneath the Shattered Reach (seal cracked 1700 BC).
 - The working's breach → **Yog-Sothoth**.
@@ -41,8 +41,8 @@ Design decisions, 2026-10-16/17. All are now applied in the Gods book, the Campa
 - New Gods book chapter, placed after the Oasis Cities. Since the Gods book became referee-only (2026-10-27) it names Nekhara and Nyarlathotep outright; the *Player's Guide* keeps the veil (Amaret's gods came from "a lost homeland whose people forgot them").
 - All 17 D&DG Egyptian gods get full entries, plus Apep, Minions of Set, Flame Snakes, the Phoenix and the True Ankh.
 - **Starved gods rule:** each counts one tier below its D&DG rank (hp ×¾, spell immunity −25); Apshai stays a demigod at ¾ hp. **Anubis is at full strength** because the Sabuti never stopped worshipping him as Inpu. A god regains its tier if new temples flourish for a generation.
-- Alignments follow the DM's Book list (Ra, Isis, Thoth, Geb, Nephthys, Seker, Anhur, Bast, Bes, Apshai Neutral; Osiris, Horus, Ptah, Anubis, Shu, Tefnut Lawful; Set Chaotic).
-- Set's worship is outlawed in Amaret, and his old temples stand empty until the pharaoh reopens one for "night rites" in 999 AC. Since the Gods book became referee-only (2026-10-27) it states the Black Weaver secret outright; the DM's Book tells it as a mystery (V.2).
+- Alignments follow the GM's Book list (Ra, Isis, Thoth, Geb, Nephthys, Seker, Anhur, Bast, Bes, Apshai Neutral; Osiris, Horus, Ptah, Anubis, Shu, Tefnut Lawful; Set Chaotic).
+- Set's worship is outlawed in Amaret, and his old temples stand empty until the pharaoh reopens one for "night rites" in 999 AC. Since the Gods book became referee-only (2026-10-27) it states the Black Weaver secret outright; the GM's Book tells it as a mystery (V.2).
 
 ## Other hero and god swaps (Gods book wins, including alignments)
 - Tavoruk: Mahmatti → **Yanauluha**, Hattani → **Stoneribs**, Tahkati → **Qagwaaz**; patron Quetzalcoatl.
@@ -60,7 +60,7 @@ Design decisions, 2026-10-16/17. All are now applied in the Gods book, the Campa
 - Ardhrim, Vaszhur and Morvane are gone; Veyrecourt rumours use Arioch and Xiombarg.
 
 ## Still to do
-- Art for the DM's Book and Player's Guide.
+- Art for the GM's Book and Player's Guide.
 - Valdren regional books: apply the Tuath names (family names such as Radu and Torenescu, Hallek, etc.).
 
 ## Open threads

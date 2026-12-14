@@ -18,8 +18,8 @@ export const sum = (xs: number[]) => xs.reduce((a, b) => a + b, 0);
 export type RollMethod = '3d6-in-order' | '4d6-drop-arrange' | '3d6-arrange' | 'manual';
 export const ROLL_METHODS: { id: RollMethod; label: string; note: string }[] = [
   { id: '3d6-in-order', label: '3d6 in order', note: 'The Player’s Guide’s rule: roll 3d6 for each ability, in order.' },
-  { id: '3d6-arrange', label: '3d6, arrange to taste', note: 'A common DM variant: roll six times, then assign the results.' },
-  { id: '4d6-drop-arrange', label: '4d6 drop lowest, arrange', note: 'A generous DM variant: roll 4d6 and drop the lowest die, six times, then assign.' },
+  { id: '3d6-arrange', label: '3d6, arrange to taste', note: 'A common GM variant: roll six times, then assign the results.' },
+  { id: '4d6-drop-arrange', label: '4d6 drop lowest, arrange', note: 'A generous GM variant: roll 4d6 and drop the lowest die, six times, then assign.' },
   { id: 'manual', label: 'Enter my own', note: 'Scores rolled at the table, typed in.' },
 ];
 

@@ -8,7 +8,7 @@
 # - The home heading is the text of the ## or ### heading chiefly about the entry;
 #   the page it starts on prints in bold.
 # - A gloss beginning "See " makes a cross-reference with no page numbers.
-# - Glosses use only what this book tells players: no secrets from the DM's books.
+# - Glosses use only what this book tells players: no secrets from the GM's books.
 # build.py reads this file, finds every page each entry appears on, and sets the
 # index at the back of the book. Lines starting with # are ignored.
 

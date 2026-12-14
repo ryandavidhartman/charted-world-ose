@@ -11,7 +11,7 @@ it was applied to the GAZ00 books, `unified-timeline.md` and
 
 Add new names here as each regional book needs them, before using them.
 
-Hit counts are occurrences in `dm.md` + `pg.md` + `gods.md` +
+Hit counts are occurrences in `gm.md` + `pg.md` + `gods.md` +
 `unified-timeline.md` as of 2026-10-27.
 
 ## A. Approved (user's list)
@@ -362,12 +362,12 @@ Proposed rules:
 | The king of Vesthavn | King Sigurd Ragnvaldsson, a descendant of Ragnvald the Just |
 | The king of Austrheim | King Ulfar Ironbrow |
 
-### The DM's Book narrators (new, decided 2026-10-29)
+### The GM's Book narrators (new, decided 2026-10-29)
 | Character | Name |
 |---|---|
 | The framing narrator, a Saltmere merchant-prince | Hesper Cadwell |
 | Her correspondent, a scribe of Thoth in Edrenne | Khaemthot |
-| The DM's Book's in-world title | *A Ledger of the Known World* |
+| The GM's Book's in-world title | *A Ledger of the Known World* |
 
 ### Uncertain origin (decided 2026-10-27: rename all)
 | Original | Proposed |
@@ -661,7 +661,7 @@ Greco-Latin; envoys take their homeland's pattern.
 
 Lesser GAZ1 characters are renamed as the books need them.
 
-**The DM's Book narrators** (new, approved 2026-12-06): no originals; GAZ1 has no narrator.
+**The GM's Book narrators** (new, approved 2026-12-06): no originals; GAZ1 has no narrator.
 | Role | Name |
 |---|---|
 | The Duke's spymaster, who reports to the Duchess | Ilias Sarantos, **Keeper of the Duke's Letters** |

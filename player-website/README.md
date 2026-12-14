@@ -3,7 +3,7 @@
 The players' website for the Charted World: the nations, the gods each land
 honors, the regional Player's Guides to read chapter by chapter, and the
 character generator. Only player-facing books feed it, since the site is
-public: the DM's Book and *Gods of the Charted World* stay off it.
+public: the GM's Book and *Gods of the Charted World* stay off it.
 
 - **Home** (`#/`): the Player's Guide's welcome, and the world map with a pin
   on every nation.
@@ -71,7 +71,7 @@ own free copy of it in the browser (see below).
     thief, and the dwarf, elf and halfling as classes.
   - **Advanced Fantasy:** race and class chosen apart. All ten OSE races (human,
     dwarf, elf, gnome, half-elf, halfling; drow, duergar, half-orc and
-    svirfneblin marked "DM's permission"), with their ability modifiers,
+    svirfneblin marked "GM's permission"), with their ability modifiers,
     minimums, languages, abilities, CON resilience and weapon-size limits, and
     each race's maximum level per class. All nine Advanced classes (acrobat,
     assassin, barbarian, bard, druid, illusionist, knight, paladin, ranger),
@@ -79,7 +79,7 @@ own free copy of it in the browser (see below).
     *Player's Guide*'s notes on where each fits in the Charted World.
   - Either way, the *Player's Guide*'s Shaman (Torghul and the Clans of
     Tavoruk) and the lampkeeper (Qasirah), and OSE's optional Advanced hit dice.
-- **The *Player's Guide*'s steps:** ability scores (3d6 in order; DM variants and
+- **The *Player's Guide*'s steps:** ability scores (3d6 in order; GM variants and
   manual entry), homeland, class (with ability adjustments and hit points), the
   cleric alignment rule and each god's favored weapon, languages, equipment,
   names, and the background tables (trade, family, debt, keepsake, family's

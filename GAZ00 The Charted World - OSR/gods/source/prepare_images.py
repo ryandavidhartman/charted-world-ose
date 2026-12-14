@@ -1,7 +1,7 @@
 """Process raw rendered art into build-ready images for img/.
 
 Usage: python3 prepare_images.py NN_opener_name.jpg NN_portrait_name.jpg ...
-(Shared with the DM's Book's dmkit/prepare_images.py; this copy also takes portraits.)
+(Shared with the GM's Book's gmkit/prepare_images.py; this copy also takes portraits.)
 Reads each file from ../images/, processes by its opener/spot naming
 convention (see CLAUDE.md "Preparing new images"), and writes the result
 to img/ under the same filename, always as a JPEG (a .png source becomes

@@ -96,7 +96,7 @@ for i in range(1, len(chunks), 2):
     brk = '' if title in SAME_PAGE else ' newpage'
     top = fig('opener', OPENERS[title]) if title in OPENERS else ''
     first = fig('spot', SPOTS_H2[title]) if title in SPOTS_H2 else ''
-    # an epigraph right after the ## goes under the opener, above any spot (as in the DM's Book)
+    # an epigraph right after the ## goes under the opener, above any spot (as in the GM's Book)
     ep = re.match(r'\s*(<div class="epigraph">.*?</div>)', inner, flags=re.S)
     if ep:
         top, inner = top + ep.group(1), inner[ep.end():]

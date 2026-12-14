@@ -37,7 +37,7 @@ export function AbilitiesStep({ c, set }: StepProps) {
   return (
     <section>
       <h2>Roll your ability scores</h2>
-      <p>Roll 3d6 for each ability, in order, as the rules describe. Your DM may allow one of the variants.</p>
+      <p>Roll 3d6 for each ability, in order, as the rules describe. Your GM may allow one of the variants.</p>
       <div className="choices row">
         {ROLL_METHODS.map((m) => (
           <label key={m.id} className={`chip ${c.method === m.id ? 'on' : ''}`}>
@@ -99,7 +99,7 @@ export function AbilitiesStep({ c, set }: StepProps) {
         </table>
       )}
       {arrange && rolled && !base && <p className="note">Place each roll on an ability; each roll can be used once.</p>}
-      {subPar && <p className="warn">Sub-par character: all scores below 9, or two below 7. Your DM may let you roll again.</p>}
+      {subPar && <p className="warn">Sub-par character: all scores below 9, or two below 7. Your GM may let you roll again.</p>}
     </section>
   );
 }
@@ -262,8 +262,8 @@ export function ClassStep({ c, set }: StepProps) {
         ))}
       </div>
       <p className="note">{advanced
-        ? 'Advanced rules: choose a race, then a class open to it. Demihumans have a maximum level in each class. Ask your DM before playing the races marked “DM’s permission”.'
-        : 'Classic rules, the Player’s Guide’s default: dwarves, elves and halflings are classes of their own. Your DM may use the Advanced rules instead.'}</p>
+        ? 'Advanced rules: choose a race, then a class open to it. Demihumans have a maximum level in each class. Ask your GM before playing the races marked “GM’s permission”.'
+        : 'Classic rules, the Player’s Guide’s default: dwarves, elves and halflings are classes of their own. Your GM may use the Advanced rules instead.'}</p>
       <label className="check"><input type="checkbox" checked={c.advancedHitDice} onChange={(e) => set({ advancedHitDice: e.target.checked, hpRolls: [] })} />
         Optional rule, Advanced hit dice: the larger advanced dice (fighters d10, clerics d8, thieves d6…)</label>
 
@@ -279,7 +279,7 @@ export function ClassStep({ c, set }: StepProps) {
                   onClick={() => set({ ...reset, race: r.id })}>
                   <strong>{r.name}</strong>
                   <small>{!home.ok ? home.why : !mins ? `Needs ${Object.entries(r.minimums).map(([a, v]) => `${a} ${v}`).join(', ')}` : modText(r) || 'No ability modifiers'}</small>
-                  {r.dmPermission && home.ok && <small className="warn">DM’s permission</small>}
+                  {r.gmPermission && home.ok && <small className="warn">GM’s permission</small>}
                 </button>
               );
             })}
@@ -288,7 +288,7 @@ export function ClassStep({ c, set }: StepProps) {
             <article className="detail">
               <h3>{race.name}</h3>
               {ADVANCED_FITS[race.id] && <p><strong>In the Charted World:</strong> {ADVANCED_FITS[race.id]}</p>}
-              {race.dmPermission && <p className="warn">The Player’s Guide doesn’t place {race.name.toLowerCase()}s in the Charted World: ask your DM first.</p>}
+              {race.gmPermission && <p className="warn">The Player’s Guide doesn’t place {race.name.toLowerCase()}s in the Charted World: ask your GM first.</p>}
               <dl>
                 {modText(race) && <><dt>Ability modifiers</dt><dd>{modText(race)} (already applied below)</dd></>}
                 <dt>Languages</dt><dd>{race.languages.join(', ')}</dd>
@@ -299,7 +299,7 @@ export function ClassStep({ c, set }: StepProps) {
                   {race.size && <li>{race.size === 'small' ? 'Small: small weapons only (no longbows, two-handed swords, battle axes, lances or pole arms); armour tailored to size.' : 'Small or normal-sized weapons only (no longbows or two-handed swords).'}</li>}
                 </ul></dd></>}
               </dl>
-              {race.npcOption?.length ? <p className="note">In some settings, {race.name.toLowerCase()} {race.npcOption.map((k) => classById(k).name.toLowerCase() + 's').join(' and ')} exist only as NPCs: your DM’s choice.</p> : null}
+              {race.npcOption?.length ? <p className="note">In some settings, {race.name.toLowerCase()} {race.npcOption.map((k) => classById(k).name.toLowerCase() + 's').join(' and ')} exist only as NPCs: your GM’s choice.</p> : null}
             </article>
           )}
           {c.race && <h3>Class</h3>}
@@ -329,7 +329,7 @@ export function ClassStep({ c, set }: StepProps) {
         <article className="detail">
           <h3>{advanced && race.id !== 'human' ? `${race.name} ${cls.name.toLowerCase()}` : cls.name}</h3>
           {CLASS_NOTE_KEY[cls.id] && notes[CLASS_NOTE_KEY[cls.id]] && <p><Inline text={notes[CLASS_NOTE_KEY[cls.id]]} /></p>}
-          {advanced && race.npcOption?.includes(cls.id) && <p className="warn">In some settings, {race.name.toLowerCase()} {cls.name.toLowerCase()}s exist only as NPCs: check with your DM.</p>}
+          {advanced && race.npcOption?.includes(cls.id) && <p className="warn">In some settings, {race.name.toLowerCase()} {cls.name.toLowerCase()}s exist only as NPCs: check with your GM.</p>}
           <dl>
             <dt>Armour</dt><dd>{cls.armour}</dd>
             <dt>Weapons</dt><dd>{cls.weapons}{race.size ? ` (${race.size === 'small' ? 'small weapons only' : 'no longbows or two-handed swords'})` : ''}</dd>
@@ -825,7 +825,7 @@ function RegionBackground({ reg, c, set }: StepProps & { reg: (typeof REGIONS)[n
           <option value="">Choose…</option>
           {pg.family.home.map((x, i) => <option key={i} value={i}>{spanText(x.span)}. {x.home.replace(/\*/g, '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')}</option>)}
         </select>
-        <p className="note"><Inline text={pg.family.homeRule.replace(/^\*\*[^*]+\*\* ?/, '')} />{b.standing === undefined ? ' (Roll your family’s standing on the Homeland step for its modifier.)' : ''}{!human ? ' These rolls are for humans: elves, gnomes and halflings choose with their DM.' : ''}</p>
+        <p className="note"><Inline text={pg.family.homeRule.replace(/^\*\*[^*]+\*\* ?/, '')} />{b.standing === undefined ? ' (Roll your family’s standing on the Homeland step for its modifier.)' : ''}{!human ? ' These rolls are for humans: elves, gnomes and halflings choose with their GM.' : ''}</p>
       </div>
       <Table label={pg.growing.title} dice={pg.growing.rows.length} options={pg.growing.rows} value={b.regional} onPick={(i) => set({ background: { ...b, regional: i } })} />
       <p className="note"><Inline text={pg.growing.intro} /></p>

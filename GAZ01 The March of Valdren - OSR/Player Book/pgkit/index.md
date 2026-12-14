@@ -5,7 +5,7 @@
 # - The home heading is the text of the ## or ### heading chiefly about the entry; its
 #   page prints in bold.
 # - A gloss beginning "See " makes a cross-reference with no page numbers.
-# - Glosses use only what this book tells players: no secrets from the DM's Book.
+# - Glosses use only what this book tells players: no secrets from the GM's Book.
 
 # ---- the March and its peoples ----
 Valdren, March of | - | The Duke's frontier land between the Corrachs and the sea, founded in 970 AC; thirty years old in 1000 AC. | Welcome to the March

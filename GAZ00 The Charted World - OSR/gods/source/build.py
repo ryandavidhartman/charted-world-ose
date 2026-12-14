@@ -1,4 +1,4 @@
-"""Build Gods of the Charted World (NEXT_STEPS item 9: the DM's Book system).
+"""Build Gods of the Charted World (NEXT_STEPS item 9: the GM's Book system).
 Usage: python3 build.py [--draft]  ->  Gods_of_the_Charted_World.pdf  (copy it up to ../ to ship)
 Needs: pip install weasyprint markdown
 

@@ -350,7 +350,7 @@ Most Tuath think the Cult a joke: an Aurelian with red hair and a tax office, th
 
 **The good neighbors.** The Tuath share their land with spirits: the spirit of every hearth, the women in the rivers, and the old ones in the hills, whom the Tuath call **the good neighbors** in case they're listening. All Tuath also know, the way they know the sea is wet, that vampires and werewolves are real, and keep a charm against them. In Valdren, the dead are everyone's business.
 
-**For priests.** A Valdrenese priest can be a druid of the Old Faith, if your DM uses them; a cleric of the Old Faith's **Diancecht**, **Arawn** or **the Hound**, the only powers of the Old Faith who take clerics; a cleric of the Twelve; or a cleric of the Mysteries of Hades, sworn to hunt the undead. A priest of the Cult of the Hound prays to the Hound in the Duke's name; ask your DM how that works. The rules for each are in the Charted World *Player's Guide*. An Aurelian cleric may share a druid's road and fight at his side, but not his prayers.
+**For priests.** A Valdrenese priest can be a druid of the Old Faith, if your GM uses them; a cleric of the Old Faith's **Diancecht**, **Arawn** or **the Hound**, the only powers of the Old Faith who take clerics; a cleric of the Twelve; or a cleric of the Mysteries of Hades, sworn to hunt the undead. A priest of the Cult of the Hound prays to the Hound in the Duke's name; ask your GM how that works. The rules for each are in the Charted World *Player's Guide*. An Aurelian cleric may share a druid's road and fight at his side, but not his prayers.
 
 ## The land
 
@@ -645,11 +645,11 @@ These add to the homelands of the Charted World *Player's Guide*. For background
 - **Native tongue and faith:** Tuathian and Aurelian both; the Old Faith, the Twelve or the Mysteries, as your family settled it, or didn't.
 - **Your family's story:** roll on either parent's row, Tuath or Aurelian.
 
-**Valdren: the Larrani.** Your clan has ridden the March's middle forests for a thousand years, and you have horses, boats and opinions to match. Humans you treat as delightful, brief, slightly alarming friends. Use the homeland *Sylvaine: the elves* in the Charted World *Player's Guide*, but your clan is the Larrani, and your town is Larrandel. For your family's story, roll 1d4: on 1–2, use that roll on the Sylvaine row; on 3, Clann Mara's revolt (970 AC); on 4, the Iron Crow's war on the Five Hollows (989 AC). The Ithiel of the Gloamwood are rarely seen outside it; ask your DM before playing one.
+**Valdren: the Larrani.** Your clan has ridden the March's middle forests for a thousand years, and you have horses, boats and opinions to match. Humans you treat as delightful, brief, slightly alarming friends. Use the homeland *Sylvaine: the elves* in the Charted World *Player's Guide*, but your clan is the Larrani, and your town is Larrandel. For your family's story, roll 1d4: on 1–2, use that roll on the Sylvaine row; on 3, Clann Mara's revolt (970 AC); on 4, the Iron Crow's war on the Five Hollows (989 AC). The Ithiel of the Gloamwood are rarely seen outside it; ask your GM before playing one.
 
-**Valdren: the gnomes of Brasshollow.** You grew up underground in the Fennick Hills among forges, clockwork and long tunnels, and you have ridden the Caravan since you could hold a crossbow. Gnomes are Advanced characters, from the advanced rules, where race and class are chosen apart: ask your DM. You think humans are well-meaning and badly made.
+**Valdren: the gnomes of Brasshollow.** You grew up underground in the Fennick Hills among forges, clockwork and long tunnels, and you have ridden the Caravan since you could hold a crossbow. Gnomes are Advanced characters, from the advanced rules, where race and class are chosen apart: ask your GM. You think humans are well-meaning and badly made.
 
-- **Common classes:** gnome (with your DM's leave), or fighter, thief or cleric of Garl Glittergold if your DM lets gnomes take human classes.
+- **Common classes:** gnome (with your GM's leave), or fighter, thief or cleric of Garl Glittergold if your GM lets gnomes take human classes.
 - **Others assume** that you're joking, even when you aren't.
 - **Why adventure?** To find a gem, a secret or a mechanism nobody has seen before, and take it apart.
 - **From home:** a clockwork trinket that does one small thing very well.
@@ -672,7 +672,7 @@ Most who go out unsung don't go far. They walk to the next valley and take work:
 
 ### Your family and your home
 
-If you don't know enough about Valdren to choose, roll. These rolls are for humans; elves, gnomes and halflings choose with their DM.
+If you don't know enough about Valdren to choose, roll. These rolls are for humans; elves, gnomes and halflings choose with their GM.
 
 Roll your family's standing before you choose your homeland (step 2 of the Charted World *Player's Guide*), and your home town after you choose your alignment (step 4).
 
@@ -687,7 +687,7 @@ Roll your family's standing before you choose your homeland (step 2 of the Chart
 | 86–95 | **Wealthy and titled.** Your parent is a lord or a court lord, or a patriarch of the Mysteries | pocket money, and a warning |
 | 96–97 | **Very wealthy.** A great Glasshaven family, Tuath or Aurelian, such as Clann Tighearnach | an insult, and they know it |
 | 98–99 | **Very wealthy and titled.** A baron's or general's family | the same, with a coat of arms |
-| 00 | **The Duke's own kin**, a cousin or nephew or something nearer; your DM decides | a test, and a bodyguard you are not supposed to notice |
+| 00 | **The Duke's own kin**, a cousin or nephew or something nearer; your GM decides | a test, and a bodyguard you are not supposed to notice |
 
 If *Your family* in the Charted World *Player's Guide* gives you something that can't sit with your standing, the standing wins: reroll the other, or make a story of it. Your standing doesn't change your starting gold; it changes what people expect of you, and what they'll do to you to get at your family.
 
@@ -705,9 +705,9 @@ If *Your family* in the Charted World *Player's Guide* gives you something that 
 
 | Total | Home |
 | --- | --- |
-| 1–3 | **The Iron Crow Barony.** You fled across the border the night you went out unsung, and your family is still there; or you served the baron, and left him. Either way, tell your DM |
-| 4–10 | **A homestead** in the woods or hills; choose where with your DM |
-| 11–13 | **A village or town**; choose one from [Towns and baronies](#towns-and-baronies) with your DM |
+| 1–3 | **The Iron Crow Barony.** You fled across the border the night you went out unsung, and your family is still there; or you served the baron, and left him. Either way, tell your GM |
+| 4–10 | **A homestead** in the woods or hills; choose where with your GM |
+| 11–13 | **A village or town**; choose one from [Towns and baronies](#towns-and-baronies) with your GM |
 | 14–16 | **Kestrel**; a magic-user learned the Art outside its walls, or left for Glasshaven's Collegium |
 | 17+ | **Glasshaven** |
 
@@ -738,7 +738,7 @@ Use this table with the background steps of the Charted World *Player's Guide*, 
 
 ### Earning your verse
 
-Before the first game, decide what you want your verse to say when you are sung back in. It is a hope, not a quest: your DM won't hold you to it, and you can change it whenever your character does. Roll 1d6 or choose, and put your own name in front.
+Before the first game, decide what you want your verse to say when you are sung back in. It is a hope, not a quest: your GM won't hold you to it, and you can change it whenever your character does. Roll 1d6 or choose, and put your own name in front.
 
 | d6 | The verse you want |
 | --- | --- |
@@ -749,7 +749,7 @@ Before the first game, decide what you want your verse to say when you are sung 
 | 5 | "…who found where Colm went." The truth about a relative who went out unsung and never came back. |
 | 6 | "…whose name the Duke spoke in the Petition Hall." Fame beyond the valley; the Aurelians call it a line in the house book. |
 
-**Who sings it.** You don't write your own verse; your family does, and they want to hear it from someone besides you. Keep a note of what you do and who saw it. When you think you have earned it, go home and ask, and your DM will play your family. They may sing you a different verse from the one you wanted.
+**Who sings it.** You don't write your own verse; your family does, and they want to hear it from someone besides you. Keep a note of what you do and who saw it. When you think you have earned it, go home and ask, and your GM will play your family. They may sing you a different verse from the one you wanted.
 
 *For example:* Nessa ní Bhriain went out to kill something in the Gloamwood. She spent her first autumn finding out why the charcoal burners had stopped coming to Rathmore, and carried the dead men's wages home to their widows. When she went home at Samhain, her grandmother sang *Nessa, who brought the burners' pay home*. Nessa can take that verse and sit down at the family table, or thank them and go back out until the Gloamwood gives her the one she wanted.
 
@@ -824,7 +824,7 @@ Four characters made with this chapter. They share no people, faith or side, but
 
 **Niall Corvinus, ford-child thief.** His Aurelian father served his twenty years and was given land; the bronze tablet still hangs over the hearth. His roll was 23, *penniless*, and *Growing up* says why: an Aurelian lord took the family's best field with a piece of paper. That lord was Stephanos's father, and Niall hasn't told him. He went out unsung the same night as Orla, and walked the first road with her. The verse he wants: *Niall, who bought back the high field.*
 
-**Brisa Lanternwright, gnome of Brasshollow.** Brisa and her DM chose her family: lampmakers, comfortable and loud. Her uncle Hobb was one of the nine gnomes lost with the Caravan last autumn. Gnomes think going out unsung is cruel, but the Lanternwrights scratch their good deeds into a brass wall, and Brisa means to be on it. She guarded the Caravan with Niall; when raiders came, one of them ran, and each says it was the other.
+**Brisa Lanternwright, gnome of Brasshollow.** Brisa and her GM chose her family: lampmakers, comfortable and loud. Her uncle Hobb was one of the nine gnomes lost with the Caravan last autumn. Gnomes think going out unsung is cruel, but the Lanternwrights scratch their good deeds into a brass wall, and Brisa means to be on it. She guarded the Caravan with Niall; when raiders came, one of them ran, and each says it was the other.
 
 ## Common knowledge and rumors
 
@@ -887,7 +887,7 @@ What every Valdrenese grandmother tells every grandchild going out unsung:
 
 ### What they're saying this year
 
-Roll 1d20 for what your character has heard lately, or let your DM roll for what the tavern is talking about. Some of these are true. Some were true once. Some are lies that someone is paying to have spread. Your DM knows which.
+Roll 1d20 for what your character has heard lately, or let your GM roll for what the tavern is talking about. Some of these are true. Some were true once. Some are lies that someone is paying to have spread. Your GM knows which.
 
 | d20 | Rumor |
 | --- | --- |

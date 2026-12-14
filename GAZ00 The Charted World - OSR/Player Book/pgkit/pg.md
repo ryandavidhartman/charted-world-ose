@@ -17,7 +17,7 @@ It is the world as its people believe it. Some of what they believe is true, som
 
 The words that open most chapters are **Hesper Cadwell**'s: a merchant-prince of Saltmere who has traded in every port in this book, and whose *Ledger of the Charted World* says what she thinks of each of them. She is usually right about prices.
 
-**How to use this book.** Start with [Making a character of the Charted World](#making-a-character-of-the-charted-world): it walks you through your character step by step and points you to the pages your character would know. The chapters after it describe the world your character grew up in. Most open with a shaded box of questions *for your character*: optional prompts for your backstory, not rules. The background tables, a worked example and a blank background sheet are at the back of the book. Your DM may also have a regional *Player's Guide* for your homeland, which goes deeper.
+**How to use this book.** Start with [Making a character of the Charted World](#making-a-character-of-the-charted-world): it walks you through your character step by step and points you to the pages your character would know. The chapters after it describe the world your character grew up in. Most open with a shaded box of questions *for your character*: optional prompts for your backstory, not rules. The background tables, a worked example and a blank background sheet are at the back of the book. Your GM may also have a regional *Player's Guide* for your homeland, which goes deeper.
 
 ### The map
 
@@ -47,7 +47,7 @@ This chapter tells you about yourself: where you were born, what your class mean
 9. **Your family's story:** roll 1d4 for an event from your homeland's past, then 1d6 for what your ancestor did in it.
 10. **Born under:** roll 1d12 for your birth month.
 11. **What you've heard:** roll 1d20 for something your character believes.
-12. **A favorite oath** from [Sayings, oaths and curses](#sayings-oaths-and-curses), and, if your DM uses the optional rule, [A gift from home](#a-gift-from-home).
+12. **A favorite oath** from [Sayings, oaths and curses](#sayings-oaths-and-curses), and, if your GM uses the optional rule, [A gift from home](#a-gift-from-home).
 
 Write the results on the [Charted World background sheet](#charted-world-background-sheet). [A worked example](#a-worked-example) shows a character made this way, start to finish.
 
@@ -57,7 +57,7 @@ Each entry tells you how your people see themselves, which classes are common am
 
 **Valdren: the Tuath.** You are of the old people of the land, the people of the Hound. For two thousand years and more your ancestors farmed these valleys, kept the sacred groves and sang *The Song of the Hound* by the fire. A century ago the Aurelians took Dún Mara and renamed it Glasshaven; thirty years ago Duke Aurek came with roads, taxes and Aurelian lords. Some of your kin have made their peace with the newcomers, some trade with them, and some wait for the day the Hound returns. You are clannish, superstitious, loyal and slow to forgive.
 
-- **Common classes:** fighters, thieves; druids of the Old Faith, if your DM uses them, or clerics of Diancecht, Arawn or the Hound, the only Tuath gods who take clerics.
+- **Common classes:** fighters, thieves; druids of the Old Faith, if your GM uses them, or clerics of Diancecht, Arawn or the Hound, the only Tuath gods who take clerics.
 - **Others assume** that you are a backward peasant, a bandit, or a rebel waiting for an excuse.
 - **Why adventure?** To win back what the Aurelians took. To prove the old songs true. To earn enough to buy your family's land back from an Aurelian lord.
 - **From home:** a bronze torc or cloak-pin with your clan's knotwork.
@@ -113,7 +113,7 @@ Each entry tells you how your people see themselves, which classes are common am
 
 **The Fjordlands.** You come from the fjords. Choose your realm: **Vesthavn**, whose king trades with all comers; **Austrheim**, Aurelion's ally, whose king still sends out the raiding ships; **Sundvik**, whose jarls feud without end and unite only against outsiders; or the **Skaldmark Freeholds** to the north, where every farmer is master of his own hold and there is no king at all. Your people honor courage, oaths, open hands and a good death. The skalds will remember you, or they will not.
 
-- **Common classes:** fighters (and barbarians, if your DM uses them), clerics of the Norse gods, thieves; dwarves of the mountains nearby.
+- **Common classes:** fighters (and barbarians, if your GM uses them), clerics of the Norse gods, thieves; dwarves of the mountains nearby.
 - **Others assume** that you are a raider, a drunkard and a danger to anyone with a monastery.
 - **Why adventure?** To earn a name the skalds will sing. An outlawry for a killing that was not your fault. A sea-chest of silver to bring home and buy a farm with.
 - **From home:** a sea-chest, or a silver arm-ring.
@@ -134,7 +134,7 @@ Each entry tells you how your people see themselves, which classes are common am
 
 **The Clans of Tavoruk.** You are a Child of Tavoruk, of the Cave Bear, Antelope, Stallion, Tortoise or Jaguar clan, from the high plateau few outsiders ever climb. Your people remember Tavoruk, who led them there and became a god, and they keep his laws. You know the land, the animals and the spirits, and you know your clan's deeds by heart.
 
-- **Common classes:** fighters, shamans of the clan gods (see [Appendix: The Shaman](#appendix-the-shaman)), thieves (rarely); rangers, if your DM uses them.
+- **Common classes:** fighters, shamans of the clan gods (see [Appendix: The Shaman](#appendix-the-shaman)), thieves (rarely); rangers, if your GM uses them.
 - **Others assume** that you are simple, and that you can track anything.
 - **Why adventure?** Your clan sent you to learn about the outsiders. A vision quest. To win a name worthy of your clan.
 - **From home:** a medicine bundle from your clan's shaman.
@@ -167,7 +167,7 @@ Each entry tells you how your people see themselves, which classes are common am
 - **Why adventure?** The Iron Crow has not forgotten 989, and someone must watch the border and the refugees who still cross it. A relative's mysterious inheritance. To prove your clan's courage.
 - **From home:** a pipe and a pouch of good Hollow leaf, or a sling and a bag of smooth stones.
 
-**Others.** Characters from the Shattered Reach (humanoids), the shadow elves, Kesaria, Kharesh or the far southern jungles need your DM's permission. Few surface folk have ever met a shadow elf, and fewer still have trusted one.
+**Others.** Characters from the Shattered Reach (humanoids), the shadow elves, Kesaria, Kharesh or the far southern jungles need your GM's permission. Few surface folk have ever met a shadow elf, and fewer still have trusted one.
 
 ### Homeland lookup
 
@@ -208,7 +208,7 @@ Your homeland's native tongue and its chief faith. Names and oaths for each peop
 
 **Halflings** come from the Five Hollows, or from halfling families in Callowmere, Valdren, Corallis and the Saltmere Compact.
 
-**Advanced classes.** If your DM uses the Advanced rules, these fit the Charted World best:
+**Advanced classes.** If your GM uses the Advanced rules, these fit the Charted World best:
 
 | Class or race | Where it fits |
 | --- | --- |
@@ -223,7 +223,7 @@ Your homeland's native tongue and its chief faith. Names and oaths for each peop
 | Gnome | The hills of Valdren and Deepcairn |
 | Half-elf | Valdren, Callowmere, Veyrecourt, the Saltmere Compact |
 
-**Gnomes** come mostly from **Brasshollow**, in Valdren's Fennick Hills: five gnome clans and a dwarf clan who govern themselves under the Duke's charter, send a great caravan down to the coast each spring, and make the best locks in the March. A Brasshollow gnome is a craftsman first and a long way from home; Valdren's *Player's Guide* has their homeland. **Half-elves** belong to both peoples and neither. In Valdren most are children of the Tuath and the Larrani, who fought side by side for centuries; in Callowmere and the Saltmere ports they grow up in cities where nobody asks. Gnomes and half-elves use the homeland they grew up in. Ask your DM before playing any other Advanced class or race.
+**Gnomes** come mostly from **Brasshollow**, in Valdren's Fennick Hills: five gnome clans and a dwarf clan who govern themselves under the Duke's charter, send a great caravan down to the coast each spring, and make the best locks in the March. A Brasshollow gnome is a craftsman first and a long way from home; Valdren's *Player's Guide* has their homeland. **Half-elves** belong to both peoples and neither. In Valdren most are children of the Tuath and the Larrani, who fought side by side for centuries; in Callowmere and the Saltmere ports they grow up in cities where nobody asks. Gnomes and half-elves use the homeland they grew up in. Ask your GM before playing any other Advanced class or race.
 
 ## The nations at a glance
 
@@ -297,7 +297,7 @@ A few sages go further. They argue that beneath all the myths there was a single
 
 ### The gods of each land
 
-Every people honors its own gods, and a cleric serves one faith. Alignments are given as Lawful (L), Neutral (N) or Chaotic (C). A Lawful or Chaotic god usually takes only clerics of its own alignment, and a Neutral god clerics of any, but many gods make exceptions, and some take only druids or no priests at all: the table below lists the gods each land's clerics most often serve, who may serve them and their favored weapon. A few lesser gods also take clerics; ask your DM. A cleric or druid may fight with their god's favored weapon even if their class does not otherwise allow it (weapons are given as the nearest standard weapon). Your DM has the full story of every god in *Gods of the Charted World*, a book for the referee alone; what your character knows is what the summaries below give, and what your temple has taught you. Each land's regional Player's Guide tells more of its own gods.
+Every people honors its own gods, and a cleric serves one faith. Alignments are given as Lawful (L), Neutral (N) or Chaotic (C). A Lawful or Chaotic god usually takes only clerics of its own alignment, and a Neutral god clerics of any, but many gods make exceptions, and some take only druids or no priests at all: the table below lists the gods each land's clerics most often serve, who may serve them and their favored weapon. A few lesser gods also take clerics; ask your GM. A cleric or druid may fight with their god's favored weapon even if their class does not otherwise allow it (weapons are given as the nearest standard weapon). Your GM has the full story of every god in *Gods of the Charted World*, a book for the referee alone; what your character knows is what the summaries below give, and what your temple has taught you. Each land's regional Player's Guide tells more of its own gods.
 
 **Choosing a god.** Find your land, then a god your alignment may serve. *Any* means any alignment.
 
@@ -727,7 +727,7 @@ Roll on these tables, or choose. They are meant to suggest a story, not to tie y
 
 ### Before you were an adventurer
 
-**Your trade.** What did you do before you took up adventuring? If your DM uses the rules' optional secondary skills, this is yours.
+**Your trade.** What did you do before you took up adventuring? If your GM uses the rules' optional secondary skills, this is yours.
 
 | d20 | Trade | d20 | Trade |
 | --- | --- | --- | --- |
@@ -846,7 +846,7 @@ Roll 1d12, or choose, for the month of your birth. These are the folk beliefs mo
 
 ### What you've heard
 
-Roll once. This is something your character has heard and believes. Some of these tales are true, some half-true, and some nonsense; only your DM knows which.
+Roll once. This is something your character has heard and believes. Some of these tales are true, some half-true, and some nonsense; only your GM knows which.
 
 | d20 | What you've heard |
 | --- | --- |
@@ -873,7 +873,7 @@ Roll once. This is something your character has heard and believes. Some of thes
 
 ### A gift from home
 
-**Optional rule.** If your DM uses it, each character starts with their homeland's *From home* item (the last line of its entry), free. It is worth no more than about 25 gp, and it marks where you come from as plainly as your accent does. It is in addition to the keepsake from *Before you were an adventurer*.
+**Optional rule.** If your GM uses it, each character starts with their homeland's *From home* item (the last line of its entry), free. It is worth no more than about 25 gp, and it marks where you come from as plainly as your accent does. It is in addition to the keepsake from *Before you were an adventurer*.
 
 ## A worked example
 
@@ -935,7 +935,7 @@ On the Torghul steppe and among the Clans of Tavoruk, the priests are shamans. A
 
 ### Shaman abilities
 
-**Serving a god.** A shaman serves a god and the spirits, not nature in the abstract, so the druid's rule that you must be Neutral does not apply. Your god must accept your alignment, by the rule in [The gods of each land](#the-gods-of-each-land). Some gods ask and give more; your DM will tell you.
+**Serving a god.** A shaman serves a god and the spirits, not nature in the abstract, so the druid's rule that you must be Neutral does not apply. Your god must accept your alignment, by the rule in [The gods of each land](#the-gods-of-each-land). Some gods ask and give more; your GM will tell you.
 
 **Spells.** A shaman casts spells from the druid's list, with the changes your homeland's version gives below. The new spells come from the cleric's list, at the same level.
 
@@ -943,22 +943,22 @@ On the Torghul steppe and among the Clans of Tavoruk, the priests are shamans. A
 
 **Speaking with spirits.** A shaman cannot turn most undead, but can turn spirits as a cleric of the same level: incorporeal undead such as ghosts, spectres and wraiths, and the spirits of places and ancestors, using the turning table by Hit Dice. On a success, the shaman may ask the spirit one question instead of driving it off; it must answer truthfully, if briefly.
 
-**Spirit journey.** At 7th level, at most once a month, a shaman can enter a trance for 1 turn and travel in spirit to the upper or lower world of their faith, to bargain for the soul of someone sick or newly dead. Your DM may run it as a short adventure. A successful bargain works as *cure disease* or *raise dead*; no shaman spell restores the dead. The spirits always ask a price.
+**Spirit journey.** At 7th level, at most once a month, a shaman can enter a trance for 1 turn and travel in spirit to the upper or lower world of their faith, to bargain for the soul of someone sick or newly dead. Your GM may run it as a short adventure. A successful bargain works as *cure disease* or *raise dead*; no shaman spell restores the dead. The spirits always ask a price.
 
 **The druid's other abilities.** A shaman keeps all of them, including shape change at 7th level (into the animals of their homeland), with three changes. *Pass without trace* and path-finding work in the shaman's home country: the steppe, or the clans' plateau. A shaman speaks the secret tongue of their own people's shamans, not the druids' tongue, and learns the tongues of their homeland's spirits and creatures. Shamans have no limit on numbers at 12th level and above.
 
 ### The Torghul shaman
 
-The Torghul call their shamans **böö** if men and **udgan** if women. They serve the gods of the Eternal Sky (see [Torghul: the Eternal Sky](#torghul-the-eternal-sky)). Geser takes no shamans, and Erlik Khan's few shamans are feared outcasts: play one only with your DM's permission.
+The Torghul call their shamans **böö** if men and **udgan** if women. They serve the gods of the Eternal Sky (see [Torghul: the Eternal Sky](#torghul-the-eternal-sky)). Geser takes no shamans, and Erlik Khan's few shamans are feared outcasts: play one only with your GM's permission.
 
 - **Drum:** hung with a felt or silver sky-disc.
-- **Your patron spirit.** At 1st level, choose one of the fifty-five kindly spirits of the western sky as your patron. Once per day, you may read the omens (a burned sheep's shoulder-blade, smoke, the flight of birds) and ask it one question about the day ahead. Your DM answers *yes*, *no* or *unclear*.
+- **Your patron spirit.** At 1st level, choose one of the fifty-five kindly spirits of the western sky as your patron. Once per day, you may read the omens (a burned sheep's shoulder-blade, smoke, the flight of birds) and ask it one question about the day ahead. Your GM answers *yes*, *no* or *unclear*.
 - **Spirit journey:** up the nine heavens to Ülgen, or down to the iron palace of Erlik Khan, who judges the dead and keeps their souls. Bargain hard.
 - **Spells.** The steppe has few trees. Use the druid's list, but replace *warp wood* (2nd) with *bless*, *tree shape* (3rd) with *remove curse*, *speak with plants* (4th) with *protection from evil 10′ radius*, and *pass plant* (5th) with *commune*.
 
 ### The clan shaman
 
-The shamans of the Clans of Tavoruk serve the clan gods, Tavoruk himself or the Law-Giver behind him (see [The Tavoruk clans: the gods of the clans](#the-tavoruk-clans-the-gods-of-the-clans)). Hastsezini and Tobadzistsini have shamans too, but those shamans are Chaotic (Tobadzistsini's may also be Neutral) and feared: play one only with your DM's permission. Shakak has none; no one prays to him.
+The shamans of the Clans of Tavoruk serve the clan gods, Tavoruk himself or the Law-Giver behind him (see [The Tavoruk clans: the gods of the clans](#the-tavoruk-clans-the-gods-of-the-clans)). Hastsezini and Tobadzistsini have shamans too, but those shamans are Chaotic (Tobadzistsini's may also be Neutral) and feared: play one only with your GM's permission. Shakak has none; no one prays to him.
 
 - **Drum:** painted with your clan's animal.
 - **Relics.** At 1st level a vision shows you the relics you must carry, such as feathers, a claw or a painted shell. One always shows your god's sign.

@@ -1,10 +1,10 @@
 # Build output (regenerate with each book's build.py) — not tracked.
 *.html
 Gods_of_the_Charted_World.pdf
-The_Charted_World_DMs_Book.pdf
+The_Charted_World_GMs_Book.pdf
 The_Charted_World_Players_Guide.pdf
 The_March_of_Valdren_Players_Guide.pdf
-The_March_of_Valdren_DMs_Book.pdf
+The_March_of_Valdren_GMs_Book.pdf
 prototype.pdf
 part[0-9]*.pdf
 appendices.pdf

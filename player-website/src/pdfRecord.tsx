@@ -125,7 +125,7 @@ function FrontPage({ d, size }: { d: SheetData; size: 'LETTER' | 'A4' }) {
             </View>
           </View>
 
-          <H note="Use the attack bonus (ascending AC) or the matrix (descending AC), as your DM prefers.">Attack rolls</H>
+          <H note="Use the attack bonus (ascending AC) or the matrix (descending AC), as your GM prefers.">Attack rolls</H>
           <View style={{ flexDirection: 'row', gap: 10 }}>
             {[['Mel', d.mods.melee, 'STR modifier to melee attack and damage'], ['Mis', d.mods.missile, 'DEX modifier to missile attacks'], ['AB', d.attackBonus, 'Attack bonus (ascending AC)']].map(([l, v, t]) => (
               <View key={l} style={{ flex: 1 }}>

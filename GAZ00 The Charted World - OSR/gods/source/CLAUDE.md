@@ -1,6 +1,6 @@
 # Gods of the Charted World
 
-A *Deities & Demigods*-style book for the Charted World (Mystara), with every god converted to Old-School Essentials (OSE). It is **referee-only**: since 2026-10-27 each god's entry also carries the campaign write-up (nature, appearance, realm, worship, relationships, secrets, hooks) that used to be in the DM's Book, and the book has chapters for the Lords of Death and the Dragon Powers. Players get the player-facing version in each regional Player's Guide. It is one book in the *Charted World* series of PDFs — see the series-wide `CLAUDE.md` two levels up (`GAZ00 The Charted World - OSR/CLAUDE.md`) for shared house style and conventions across all three books.
+A *Deities & Demigods*-style book for the Charted World (Mystara), with every god converted to Old-School Essentials (OSE). It is **referee-only**: since 2026-10-27 each god's entry also carries the campaign write-up (nature, appearance, realm, worship, relationships, secrets, hooks) that used to be in the GM's Book, and the book has chapters for the Lords of Death and the Dragon Powers. Players get the player-facing version in each regional Player's Guide. It is one book in the *Charted World* series of PDFs — see the series-wide `CLAUDE.md` two levels up (`GAZ00 The Charted World - OSR/CLAUDE.md`) for shared house style and conventions across all three books.
 
 ## Files in this folder
 
@@ -19,7 +19,7 @@ python build.py
 
 WeasyPrint needs the Pango/GTK libraries. On Windows, install them as the WeasyPrint documentation describes (for example through MSYS2), or run the build under WSL.
 
-How the build works (since NEXT_STEPS item 9, 2026-11-15: the DM's Book system; the docstring at the top of `build.py` has the details):
+How the build works (since NEXT_STEPS item 9, 2026-11-15: the GM's Book system; the docstring at the top of `build.py` has the details):
 - `python3 build.py --draft` shows a labeled dashed box wherever art is still missing, and prints each Part's last page and whether a blank page follows it (a place for a plate). Without `--draft`, missing art is simply left out. A full build takes about 80 seconds (two layout passes, for the index).
 - **Front and back:** the Introduction, Using Deities and Pantheons chapters come first; the Quick Reference, the Appendix and the index come last.
 - **Parts:** every pantheon chapter is a Part (`PARTS` in `build.py`, I–XIII, in the book's existing order). Part XIII, *Powers Beyond the Lands*, holds the Lords of Death, the Dragon Powers and the Unmade. Each Part opens with a two-page divider: a full-page painting on a left-hand page (`img/NNN_divider_<name>.jpg`, the name being the last word of the `divider_*` art name in `PARTS`; until it exists, a dark page with the title in a band) and, facing it, a title page listing the Part's beings with page numbers, greater gods in bold. A Part's later chapters start on a left-hand page.
@@ -39,7 +39,7 @@ Save the original with its numbered file name into `../images/`, then run `pytho
 - **Spots, portraits and plates** (`_spot_`, `_portrait_`, `_plate_`; black ink on white): lighten (each channel × 255/232, capped at 255), then multiply by the paper colour #fbf6ea so the white paper turns cream.
 - The cover and the frontispiece (`01_frontispiece.jpg`) are used unchanged; don't pass them to the script.
 - Portraits and dividers need no build edit; a plate needs its marker in `gods.md`, a spot its `SPOTS` entry.
-- `img/260_plate_shape_of_the_world.png` and `img/261_spot_god_cycle.png` are copies of the DM's Book diagrams (dm144, dm145; transparent PNGs, so the page's paper shows through), drawn by `DM Book/dmkit/make_diagrams.py`; recopy them after redrawing. They are not prepared images: copy them as they are. The god cycle sits in *Where the gods are strong* as a raw `<figure>` in `gods.md`, because the front chapters don't use `SPOTS`.
+- `img/260_plate_shape_of_the_world.png` and `img/261_spot_god_cycle.png` are copies of the GM's Book diagrams (gm144, gm145; transparent PNGs, so the page's paper shows through), drawn by `GM Book/gmkit/make_diagrams.py`; recopy them after redrawing. They are not prepared images: copy them as they are. The god cycle sits in *Where the gods are strong* as a raw `<figure>` in `gods.md`, because the front chapters don't use `SPOTS`.
 
 ## House style
 

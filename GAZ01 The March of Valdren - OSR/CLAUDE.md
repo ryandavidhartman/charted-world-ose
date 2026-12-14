@@ -1,7 +1,7 @@
 # The March of Valdren (GAZ01, OSR)
 
 The regional books for Valdren (TSR's Karameikos): a Player's Guide (~32 pp.)
-and a DM's Book (~64 pp.), written fresh in GAZ00's style and canon. The plan,
+and a GM's Book (~64 pp.), written fresh in GAZ00's style and canon. The plan,
 outlines and steps are in `../NEXT_STEPS.md` item 12; the names are in
 `../planning/name-mapping.md` ("Valdren (GAZ1 regional books)").
 
@@ -11,16 +11,16 @@ outlines and steps are in `../NEXT_STEPS.md` item 12; the names are in
   one as painted for the October drafts) and
   `valdren_overview_map.png` and `valdren_detail_map.png` (our redraws of
   GAZ1's overview map and its big hex map).
-  The DM's Book's own art is in `DM Book/images/`, including
-  `valdren_dm_map.png`, the referee's map (the detail map with hex numbers and
-  keyed sites: `tools/redraw/gaz01_detail_dm.json`).
+  The GM's Book's own art is in `GM Book/images/`, including
+  `valdren_gm_map.png`, the referee's map (the detail map with hex numbers and
+  keyed sites: `tools/redraw/gaz01_detail_gm.json`).
 - Sources (not in git, in `../reference/gaz01/`): TSR's GAZ1 PDF and map
   scans, the October 2026 drafts (pre-rename; a quarry, not a source of
   canon), and the images those drafts used, which are GAZ1's own art.
   The maps' work data lives there too: `overview_work/`, `detail_work/` and
   `city_work/`, as `tools/redraw/` wrote them (rerun its scripts to remake
   any map).
-- Kits to come: `Player Book/pgkit/` and `DM Book/dmkit/`, each built the
+- Kits to come: `Player Book/pgkit/` and `GM Book/gmkit/`, each built the
   GAZ00 way (see `../GAZ00 The Charted World - OSR/CLAUDE.md`).
 
 The character generator (`../player-website/`) reads the Player's Guide's

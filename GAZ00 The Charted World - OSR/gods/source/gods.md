@@ -473,7 +473,7 @@ The Torghul build no temples. They worship under the open sky, at **ovoo** (ston
 
 ### Shamans
 
-Torghul priests are shamans: **böö** if men, **udgan** if women. They use the **Shaman** class, a variant of the standard druid that also serves the Tavoruk clans. The class and both playable versions are in the Player's Guide, *Appendix: The Shaman*: alignment as the god allows, the drum as holy symbol, turning spirits instead of undead, the spirit journey to Ülgen or Erlik Khan at 7th level (once a month), and the druid's spell list with a few spells swapped. The shadow-elf and humanoid shamans are NPC versions, in the DM's Book, *Appendix D: NPC Shaman Classes*.
+Torghul priests are shamans: **böö** if men, **udgan** if women. They use the **Shaman** class, a variant of the standard druid that also serves the Tavoruk clans. The class and both playable versions are in the Player's Guide, *Appendix: The Shaman*: alignment as the god allows, the drum as holy symbol, turning spirits instead of undead, the spirit journey to Ülgen or Erlik Khan at 7th level (once a month), and the druid's spell list with a few spells swapped. The shadow-elf and humanoid shamans are NPC versions, in the GM's Book, *Appendix D: NPC Shaman Classes*.
 
 ### The ninety-nine tenggeri
 
@@ -1723,7 +1723,7 @@ Aelvorn is the god of the shadow elves, and they made him. When Lolth drowned Um
 
 **Powers.** Aelvorn sees perfectly in total darkness and hears every word spoken in the shadow elves' caverns. Once per round he can shine a beam of white light from his staff: undead and creatures of the deep take 3d10 damage, and any other creature it strikes must save vs. spells or be blinded for 1d6 turns. Once per day he can fill a cavern with gentle light that heals every shadow elf within it of 2d8 hp. Spiders will not approach him, and Lolth's servants within 60' of him must save vs. spells or flee. He regenerates 3 hp per round while touching living crystal.
 
-**Clerics.** Must be Neutral. Favored weapon: staff. Shadow elf shamans of Aelvorn (see the DM's Book, *Shadow-elf shamans*) rise no higher than 9th level, higher than the surface elves' clergy, because their god lives so close to his people. The shamans have chosen the shadow elves' kings ever since Ivrandor (1040 BC), and every king is crowned at Aelvorn's temple. Their teaching is that Aelvorn is older than the sun; only the eldest shamans know that he was born of their ancestors' prayers, and they guard that secret closely.
+**Clerics.** Must be Neutral. Favored weapon: staff. Shadow elf shamans of Aelvorn (see the GM's Book, *Shadow-elf shamans*) rise no higher than 9th level, higher than the surface elves' clergy, because their god lives so close to his people. The shamans have chosen the shadow elves' kings ever since Ivrandor (1040 BC), and every king is crowned at Aelvorn's temple. Their teaching is that Aelvorn is older than the sun; only the eldest shamans know that he was born of their ancestors' prayers, and they guard that secret closely.
 
 **Realm.** Starhollow, the great cavern where he was born, whose crystal ceiling his light makes shine like the night sky the shadow elves left behind.
 
@@ -1801,7 +1801,7 @@ Yondalla has two aspects. As the **Provider**, she makes barren things fertile, 
 
 These gods rule the outcasts and monsters of the Shattered Reach. They hate each other almost as much as they hate the demihumans, and the endless spirit war between Gruumsh's orcs and Maglubiyet's goblins is a mirror of the tribal raids in the badlands.
 
-Humanoid shamans use the Shaman class (see the DM's Book, *Humanoid shamans*) or the cleric class. They gain hit points and fighting ability as they rise in level, as *Deities & Demigods* describes; in play, use the creature's own HD and add 1 HD per 2 shaman levels. Their gods answer them; the Unmade sometimes answer instead, when a shaman reaches too deep.
+Humanoid shamans use the Shaman class (see the GM's Book, *Humanoid shamans*) or the cleric class. They gain hit points and fighting ability as they rise in level, as *Deities & Demigods* describes; in play, use the creature's own HD and add 1 HD per 2 shaman levels. Their gods answer them; the Unmade sometimes answer instead, when a shaman reaches too deep.
 
 ### Gruumsh
 
@@ -2391,7 +2391,7 @@ Bragi is the gods' poet, husband of Idun. Every jarl's hall in the north keeps a
 
 **Clerics.** Must be Lawful. Favored weapon: sword. Each skald of Bragi has a 5% chance, at their first performance before more than 50 listeners, to receive a vision revealing the nearest lost treasure.
 
-**In the Charted World.** Patron of the skalds who sing the song of the end, and so, without knowing it, of the North's only memory of the Binding (see the chapter opening, and *The Binding* in the DM's Book). Bragi's skalds change no word of the song, by the god's law. That is why it has survived.
+**In the Charted World.** Patron of the skalds who sing the song of the end, and so, without knowing it, of the North's only memory of the Binding (see the chapter opening, and *The Binding* in the GM's Book). Bragi's skalds change no word of the song, by the god's law. That is why it has survived.
 
 **Hooks.** A young skald of Bragi has begun singing a verse of the song of the end that no one taught him. The old skalds want him silenced, and he will not stop.
 

@@ -13,7 +13,7 @@ folder, with its own `CLAUDE.md` for the details specific to that book.
 | Book | Kit folder | Shipped PDF |
 |---|---|---|
 | Player's Guide | `Player Book/pgkit/` | `Player Book/The_Charted_World_Players_Guide.pdf` |
-| DM's Book | `DM Book/dmkit/` | `DM Book/The_Charted_World_DMs_Book.pdf` |
+| GM's Book | `GM Book/gmkit/` | `GM Book/The_Charted_World_GMs_Book.pdf` |
 | Gods of the Charted World | `gods/source/` | `gods/Gods_of_the_Charted_World.pdf` |
 
 Open a kit folder to work on that book — its `CLAUDE.md` there has the chapter
@@ -30,7 +30,7 @@ three.
   Ys-Morath/Tuath naming, hero/god swaps — the design authority),
   `unified-timeline.md` (the full era-by-era timeline — the dates
   authority), `timeline-faithful-pass.md` and `setting-decisions.md` (older,
-  superseded layers kept for reasoning and DM secrets not carried forward
+  superseded layers kept for reasoning and GM secrets not carried forward
   elsewhere), and `project-overview.md` (session log, with a note at its top
   marking which sections are superseded by this repo's own structure). See
   `../NEXT_STEPS.md`'s Reference section for which source wins when two
@@ -80,7 +80,7 @@ copy it again.
   right. Footer: the individual book's title (not the series name) and the page
   number.
 - `style.css` is forked per book from a common base — each adds its own footer
-  label and small per-book rules (e.g. the DM's Book and Player's Guide add an
+  label and small per-book rules (e.g. the GM's Book and Player's Guide add an
   `h4` level and a full-bleed `mappage` layout that the Gods book doesn't need).
   Keep deltas between the three small and intentional; don't let them drift
   without a reason.
@@ -97,16 +97,16 @@ kit's own `CLAUDE.md`, with a `prepare_images.py` script in each kit folder):
   each channel by ×255/232 (capped at 255), then multiply by the paper colour
   `#fbf6ea` so the white paper turns cream.
 - Raw/original renders live in each book's own `images/` folder next to its kit
-  folder (e.g. `DM Book/images/`), one level up from `img/`.
-- The DM's Book and Player's Guide both place `img/map.jpg` as a full-bleed
+  folder (e.g. `GM Book/images/`), one level up from `img/`.
+- The GM's Book and Player's Guide both place `img/map.jpg` as a full-bleed
   page early in the book, captioned "The Charted World, 1000 AC." Since
   2026-10-27 these are the project's own maps from `planning/experimental/`:
-  the Player's Guide uses `New World Stylized 4x.jpg` (a 4× Real-ESRGAN upscale of `New World Stylized.jpg`) resized to 3000px wide, and the DM's
+  the Player's Guide uses `New World Stylized 4x.jpg` (a 4× Real-ESRGAN upscale of `New World Stylized.jpg`) resized to 3000px wide, and the GM's
   Book uses `New World Hex (Charted).png` (the labeled `New World Hex.png` with its legend title and "Broken Land" key repainted, 2026-11-13), converted to a 2400px JPEG.
-  Don't recrop or reprocess them. (The DM's Book's Part III page shows
-  `img/map_framed.jpg`, which `dmkit/make_map_frame.py` makes from `map.jpg`.)
-- Covers and frontispieces are used unchanged in every book, except the DM's
-  Book cover, which `dmkit/make_cover.py` draws (2026-12-12).
+  Don't recrop or reprocess them. (The GM's Book's Part III page shows
+  `img/map_framed.jpg`, which `gmkit/make_map_frame.py` makes from `map.jpg`.)
+- Covers and frontispieces are used unchanged in every book, except the GM's
+  Book cover, which `gmkit/make_cover.py` draws (2026-12-12).
 
 ## Open items (series-wide)
 

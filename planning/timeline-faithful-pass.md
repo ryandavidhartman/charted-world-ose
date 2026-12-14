@@ -1323,7 +1323,7 @@
 
      Halav, Petra and Zirchev                         GAZ1 gives two versions: the Traldar legend,
                                                       in which the Immortals teach the heroes and
-                                                      later take them away, and the DM's history, in
+                                                      later take them away, and the GM's history, in
                                                       which they are mortal leaders who learned
                                                       from the Hutaaka and the beast-men were
                                                       gnolls.

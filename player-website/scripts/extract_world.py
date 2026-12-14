@@ -9,7 +9,7 @@ books' art to public/img/. Run it again whenever a book changes:
 
     python3 scripts/extract_world.py
 
-Only player-facing books are read: the site is public, and the DM's Book and
+Only player-facing books are read: the site is public, and the GM's Book and
 Gods of the Charted World are for the referee alone.
 """
 import ast

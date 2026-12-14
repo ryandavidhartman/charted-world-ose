@@ -229,7 +229,7 @@ The first five centuries of the new era bring Callowmere's early kings, colonies
 
 **Settled:**
 
-- **The source of vampirism.** No patron. Following the *Demonic Grimoire*'s cosmology, vampirism is a soul's refusal to pass to the Land of the Dead, spreading one stolen soul at a time. That makes vampires enemies of the Lords of Death, the gods who jointly rule that land. The DM's secret: vampirism began as a failed Ysari working for eternal life. See Setting Decisions.
+- **The source of vampirism.** No patron. Following the *Demonic Grimoire*'s cosmology, vampirism is a soul's refusal to pass to the Land of the Dead, spreading one stolen soul at a time. That makes vampires enemies of the Lords of Death, the gods who jointly rule that land. The GM's secret: vampirism began as a failed Ysari working for eternal life. See Setting Decisions.
 - **The Flaems become the Morathine.** Heirs of Ys-Morath's human sorcerer caste, not Caelanthines from another world. Alphaks is dropped. Later eras will rename the Flaems and give their feud with Caelanthe a new cause.
 - **Slavery.** Cthulhu's cult is named only in a few key entries: here, its hidden hold on the Maldred slave trade (360 AC) and Bram Quickfinger's revolt breaking it (450 AC). Elsewhere slavery stays human cruelty.
 
@@ -288,7 +288,7 @@ These four centuries make most of the modern nations. Corallis breaks free of Au
 
 - **Qasirah's faith** (changed 2026-10-16). Al-Sahir unites the tribes under the old gods of the Oasis Cities, the pantheon the Sahruni took up after Nekhara was forgotten, as in *Gods of the Charted World*. The Sumerian Guardians and Enki's deep are dropped. Amaret and the Sabuti alone still remember Nekhara's gods.
 - **Vellodrin (550 AC).** A lone renegade wizard, driven by a fragment of an ancient Ysari ritual for eternal life. No Unmade is involved; the lure of Ys-Morath's eternity is enough.
-- **Corallis's war engines (691 AC).** Replaced by Starwatch Isle's recreated Ysari dragon ships, driven by fire elementals because the wizards cannot bind true dragons. The gnomes are dropped entirely. Outwardly this is scholarship; the DM's secret is that Starwatch Isle's Observatory has long been catching the dreams of the sleeping Ysari, who are feeding the designs to the wizards for reasons of their own. See Setting Decisions.
+- **Corallis's war engines (691 AC).** Replaced by Starwatch Isle's recreated Ysari dragon ships, driven by fire elementals because the wizards cannot bind true dragons. The gnomes are dropped entirely. Outwardly this is scholarship; the GM's secret is that Starwatch Isle's Observatory has long been catching the dreams of the sleeping Ysari, who are feeding the designs to the wizards for reasons of their own. See Setting Decisions.
 
 ## 900–1000 AC, the modern era
 
@@ -297,7 +297,7 @@ The last century brings Aurelion's conquest of Tuathia, Callowmere's merchant re
 | Date | Event | Change | Source |
 | --- | --- | --- | --- |
 | 900 AC | Emperor Severinus IV of Aurelion conquers Dún Mara, a trade town of about 500, renames it Glasshaven and claims Tuathia as a protectorate. Refugees flee to Callowmere. Severinus also expands Aurelion's holdings on the Isle of Daybreak and founds Farstrand in Frostholm. | Changed (2026-10-16): Dún Mara replaces Marilenev. | GAZ1, GAZ11, GAZ15 |
-| 900 AC | Al-Sahir's death is announced. In truth he has vanished into the deep desert, still seeking eternal life on the Undying Road. His followers believe he achieved immortality and pray to him. The DM's secret: he lives, and if his people's prayers grow strong enough they may raise him up as a god. | Changed (2026-10-16): Enki's deep is dropped; Al-Kalim may ascend through worship. | GAZ2 |
+| 900 AC | Al-Sahir's death is announced. In truth he has vanished into the deep desert, still seeking eternal life on the Undying Road. His followers believe he achieved immortality and pray to him. The GM's secret: he lives, and if his people's prayers grow strong enough they may raise him up as a god. | Changed (2026-10-16): Enki's deep is dropped; Al-Kalim may ascend through worship. | GAZ2 |
 | 900 AC | Saltmere annexes Northholm and founds the refuge colony of Saltrest. | Kept | GAZ9 |
 | 913 AC | Severinus V takes the Aurelian throne. A scholarly emperor, he promotes the arts and goodwill but lets the military decline, which Caelanthe notes. | Kept | GAZ15 |
 | 919 AC | The Torghul Horde under Tolugai Khan attacks Hjalvik in the Skaldmark Freeholds. It is repulsed and returns to the steppes. | Kept | GAZ12 |
@@ -338,15 +338,15 @@ The last century brings Aurelion's conquest of Tuathia, Callowmere's merchant re
 | 1000 AC | Trouble is beginning to stir again in the Five Hollows, a time ripe for adventurers. | Kept | GAZ8 |
 | 1000 AC | Orghai Khan begins modernizing the Torghul. Foreign travelers are welcome at the Sky Court, while he turns Torghul aggression outward, probing the defenses of neighboring states. | Kept | GAZ12 |
 | 1000 AC | In Veyrecourt, the Morathine hold only a single principality under the old Haalendoorn family, but still believe they are the land's rightful rulers. | Rewritten | GAZ3 |
-| 1000 AC | **Beneath the surface (DM's view).** The Binding is weakening. Ulzhai-Khan, Hastur's lich, still nurses his grudge in the Shattered Reach, above the caverns where Shub-Niggurath seethes. Cthulhu's cult works quietly along the southern coasts. Starwatch Isle's dragon ships sail for Corallis, their designs fed by the dreams of the Ysari sleeping in Ithaqua's frozen library. Veyrecourt's wizard-princes bargain with the Lords of Law and Chaos and walk the road that Ys-Morath and Nekhara walked before them. Nyarlathotep walks free. | Changed (2026-10-16) | — |
+| 1000 AC | **Beneath the surface (GM's view).** The Binding is weakening. Ulzhai-Khan, Hastur's lich, still nurses his grudge in the Shattered Reach, above the caverns where Shub-Niggurath seethes. Cthulhu's cult works quietly along the southern coasts. Starwatch Isle's dragon ships sail for Corallis, their designs fed by the dreams of the Ysari sleeping in Ithaqua's frozen library. Veyrecourt's wizard-princes bargain with the Lords of Law and Chaos and walk the road that Ys-Morath and Nekhara walked before them. Nyarlathotep walks free. | Changed (2026-10-16) | — |
 
 Several gazetteers also look ahead to the period of modules X4, X5 and X10. Around 1020 AC, joint Callowmerian and Aurelian operations against the Shattered Reach spark all-out war between humans and orcs (GAZ10). Around 1050 AC, Qasirah passes to sultans of the Nasab faction (GAZ2). Around 1150 AC, the deaths of High King Eystein of Vesthavn and his only heir throw Vesthavn into turmoil as factions chase the Hearthcrown, its enchanted crown (GAZ7). In 1200 AC, the Veiled Master wages a great war against Callowmere. In this setting he is Nyarlathotep's high priest: to the nomads he wears the face of a desert god they believe is their own, and he courts Durgash's humanoid tribes in Gruumsh's name. By then Valdren is ruled by Archduke Aurek VI and Deepcairn by Thorvast XVII, and Callowmere and the Veiled Master's nomads court the Fjordlands and the Torghul Khanate as allies while the Master tempts Durgash's tribes to join him (GAZ1, GAZ2, GAZ6, GAZ7, GAZ10, GAZ12).
 
 **Settled:**
 
-- **Al-Sahir's fate** (changed 2026-10-16). Publicly a matter of faith. The DM's secret: he is alive in the deep desert, no longer simply mortal but not a god. His followers' prayers may yet raise him up, as Tavoruk's people raised Tavoruk; whether they do is the DM's call. Proof that he lives would reopen the succession dispute between the Ulema and the Nasab.
+- **Al-Sahir's fate** (changed 2026-10-16). Publicly a matter of faith. The GM's secret: he is alive in the deep desert, no longer simply mortal but not a god. His followers' prayers may yet raise him up, as Tavoruk's people raised Tavoruk; whether they do is the GM's call. Proof that he lives would reopen the succession dispute between the Ulema and the Nasab.
 - **The Veiled Master (1200 AC).** Nyarlathotep's high priest. He binds the nomad tribes by wearing the face of a desert god, and wins Durgash's tribes through Gruumsh. Background only unless the campaign reaches that future.
-- **The 998 AC assassin.** Left as written: a hired Veyrean wizard with ordinary political motives, not tied to the Morathine, Starwatch Isle, Ys-Morath or the Unmade. Not every conspiracy leads back to the hidden threads, and "reportedly" leaves the DM free to decide the truth later.
+- **The 998 AC assassin.** Left as written: a hired Veyrean wizard with ordinary political motives, not tied to the Morathine, Starwatch Isle, Ys-Morath or the Unmade. Not every conspiracy leads back to the hidden threads, and "reportedly" leaves the GM free to decide the truth later.
 
 ## Placeholder register
 

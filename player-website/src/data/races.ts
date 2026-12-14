@@ -20,8 +20,8 @@ export interface RaceDef {
   size?: 'small' | 'small-normal';
   /** Saving throw bonus by CON (dwarf, duergar, halfling, gnome): which saves it covers. */
   resilience?: string;
-  /** Not placed in the Charted World by the Player's Guide: the DM must agree. */
-  dmPermission?: boolean;
+  /** Not placed in the Charted World by the Player's Guide: the GM must agree. */
+  gmPermission?: boolean;
   listen: number; secretDoors: number; roomTraps: number;
   /** Homelands the race comes from in the Charted World (undefined = any human homeland). */
   homelands?: string[];
@@ -84,7 +84,7 @@ export const RACES: RaceDef[] = [
     homelands: ['the-five-hollows', 'callowmere', ...VALDREN, 'corallis', 'saltmere'],
   },
   {
-    id: 'drow', name: 'Drow', minimums: { INT: 9 }, mods: { CON: -1, DEX: 1 }, dmPermission: true,
+    id: 'drow', name: 'Drow', minimums: { INT: 9 }, mods: { CON: -1, DEX: 1 }, gmPermission: true,
     languages: ['Alignment', COMMON, 'Deepcommon', 'Elvish', 'Gnomish'],
     classes: { acrobat: 10, assassin: 10, cleric: 11, fighter: 7, knight: 9, 'magic-user': 9, ranger: 9, thief: 11 }, npcOption: ['cleric'],
     abilities: ['Detect secret doors: 2-in-6.', 'Immune to ghoul paralysis.', 'Infravision 90′.',
@@ -93,7 +93,7 @@ export const RACES: RaceDef[] = [
     listen: 2, secretDoors: 2, roomTraps: 1,
   },
   {
-    id: 'duergar', name: 'Duergar', minimums: { CON: 9, INT: 9 }, mods: { CHA: -1, CON: 1 }, dmPermission: true,
+    id: 'duergar', name: 'Duergar', minimums: { CON: 9, INT: 9 }, mods: { CHA: -1, CON: 1 }, gmPermission: true,
     languages: ['Alignment', COMMON, 'Deepcommon', 'Dwarvish', 'Gnomish', 'Goblin', 'Kobold'],
     classes: { assassin: 9, cleric: 8, fighter: 9, thief: 9 }, npcOption: ['cleric'], size: 'small-normal',
     resilience: 'poison, wands, paralysis, spells, rods and staves',
@@ -102,14 +102,14 @@ export const RACES: RaceDef[] = [
     listen: 2, secretDoors: 1, roomTraps: 2,
   },
   {
-    id: 'half-orc', name: 'Half-orc', minimums: {}, mods: { CHA: -2, CON: 1, STR: 1 }, dmPermission: true,
+    id: 'half-orc', name: 'Half-orc', minimums: {}, mods: { CHA: -2, CON: 1, STR: 1 }, gmPermission: true,
     languages: ['Alignment', COMMON, 'Orcish'],
     classes: { acrobat: 8, assassin: 8, cleric: 4, fighter: 10, thief: 8 },
     abilities: ['Infravision 60′.'],
     listen: 1, secretDoors: 1, roomTraps: 1,
   },
   {
-    id: 'svirfneblin', name: 'Svirfneblin', minimums: { CON: 9 }, mods: {}, dmPermission: true,
+    id: 'svirfneblin', name: 'Svirfneblin', minimums: { CON: 9 }, mods: {}, gmPermission: true,
     languages: ['Alignment', COMMON, 'Deepcommon', 'Gnomish', 'Dwarvish', 'Kobold', 'The language of earth elementals'],
     classes: { assassin: 8, cleric: 7, fighter: 6, illusionist: 7, thief: 8 }, npcOption: ['cleric'], size: 'small',
     abilities: ['Blend into stone: 4-in-6 in gloom, 2-in-6 in good light, while still and silent.',

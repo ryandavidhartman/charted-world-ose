@@ -27,7 +27,7 @@ export const REGIONS_PG = [
    {
     "name": "Valdren: the Larrani",
     "id": "valdren-the-larrani",
-    "intro": "Your clan has ridden the March's middle forests for a thousand years, and you have horses, boats and opinions to match. Humans you treat as delightful, brief, slightly alarming friends. Use the homeland *Sylvaine: the elves* in the Charted World *Player's Guide*, but your clan is the Larrani, and your town is Larrandel. For your family's story, roll 1d4: on 1–2, use that roll on the Sylvaine row; on 3, Clann Mara's revolt (970 AC); on 4, the Iron Crow's war on the Five Hollows (989 AC). The Ithiel of the Gloamwood are rarely seen outside it; ask your DM before playing one.",
+    "intro": "Your clan has ridden the March's middle forests for a thousand years, and you have horses, boats and opinions to match. Humans you treat as delightful, brief, slightly alarming friends. Use the homeland *Sylvaine: the elves* in the Charted World *Player's Guide*, but your clan is the Larrani, and your town is Larrandel. For your family's story, roll 1d4: on 1–2, use that roll on the Sylvaine row; on 3, Clann Mara's revolt (970 AC); on 4, the Iron Crow's war on the Five Hollows (989 AC). The Ithiel of the Gloamwood are rarely seen outside it; ask your GM before playing one.",
     "story": {
      "rows": [
       {
@@ -50,8 +50,8 @@ export const REGIONS_PG = [
    {
     "name": "Valdren: the gnomes of Brasshollow",
     "id": "valdren-the-gnomes-of-brasshollow",
-    "intro": "You grew up underground in the Fennick Hills among forges, clockwork and long tunnels, and you have ridden the Caravan since you could hold a crossbow. Gnomes are Advanced characters, from the advanced rules, where race and class are chosen apart: ask your DM. You think humans are well-meaning and badly made.",
-    "commonClasses": "gnome (with your DM's leave), or fighter, thief or cleric of Garl Glittergold if your DM lets gnomes take human classes.",
+    "intro": "You grew up underground in the Fennick Hills among forges, clockwork and long tunnels, and you have ridden the Caravan since you could hold a crossbow. Gnomes are Advanced characters, from the advanced rules, where race and class are chosen apart: ask your GM. You think humans are well-meaning and badly made.",
+    "commonClasses": "gnome (with your GM's leave), or fighter, thief or cleric of Garl Glittergold if your GM lets gnomes take human classes.",
     "othersAssume": "that you're joking, even when you aren't.",
     "whyAdventure": "To find a gem, a secret or a mechanism nobody has seen before, and take it apart.",
     "fromHome": "a clockwork trinket that does one small thing very well.",
@@ -115,7 +115,7 @@ export const REGIONS_PG = [
   },
   "family": {
    "intro": [
-    "If you don't know enough about Valdren to choose, roll. These rolls are for humans; elves, gnomes and halflings choose with their DM.",
+    "If you don't know enough about Valdren to choose, roll. These rolls are for humans; elves, gnomes and halflings choose with their GM.",
     "Roll your family's standing before you choose your homeland (step 2 of the Charted World *Player's Guide*), and your home town after you choose your alignment (step 4)."
    ],
    "standingRule": "**Your family's standing.** Roll 1d100 and note the roll; 00 counts as 100.",
@@ -181,7 +181,7 @@ export const REGIONS_PG = [
       100,
       100
      ],
-     "family": "**The Duke's own kin**, a cousin or nephew or something nearer; your DM decides",
+     "family": "**The Duke's own kin**, a cousin or nephew or something nearer; your GM decides",
      "purse": "a test, and a bodyguard you are not supposed to notice"
     }
    ],
@@ -217,21 +217,21 @@ export const REGIONS_PG = [
       1,
       3
      ],
-     "home": "**The Iron Crow Barony.** You fled across the border the night you went out unsung, and your family is still there; or you served the baron, and left him. Either way, tell your DM"
+     "home": "**The Iron Crow Barony.** You fled across the border the night you went out unsung, and your family is still there; or you served the baron, and left him. Either way, tell your GM"
     },
     {
      "span": [
       4,
       10
      ],
-     "home": "**A homestead** in the woods or hills; choose where with your DM"
+     "home": "**A homestead** in the woods or hills; choose where with your GM"
     },
     {
      "span": [
       11,
       13
      ],
-     "home": "**A village or town**; choose one from [Towns and baronies](#towns-and-baronies) with your DM"
+     "home": "**A village or town**; choose one from [Towns and baronies](#towns-and-baronies) with your GM"
     },
     {
      "span": [
@@ -269,7 +269,7 @@ export const REGIONS_PG = [
   },
   "verse": {
    "title": "Earning your verse",
-   "intro": "Before the first game, decide what you want your verse to say when you are sung back in. It is a hope, not a quest: your DM won't hold you to it, and you can change it whenever your character does. Roll 1d6 or choose, and put your own name in front.",
+   "intro": "Before the first game, decide what you want your verse to say when you are sung back in. It is a hope, not a quest: your GM won't hold you to it, and you can change it whenever your character does. Roll 1d6 or choose, and put your own name in front.",
    "rows": [
     "\"…who killed the thing in the Gloamwood.\" Something the valley fears, dead, and someone who saw it die.",
     "\"…who bought back the high field.\" Gold enough to pay what your family owes, or to buy back what it lost.",

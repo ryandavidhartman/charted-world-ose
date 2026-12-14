@@ -7,15 +7,15 @@ entirely new GAZ00**, covering what's common to the whole campaign rather than
 converting any single original gazetteer. That's 17 units in total. GAZ00 is
 the only one finished so far.
 
-Each regional gazetteer (GAZ01–16) becomes a **Player's Guide + DM's Book
+Each regional gazetteer (GAZ01–16) becomes a **Player's Guide + GM's Book
 pair** — no separate Gods book per region; `Gods of the Known World` (part of
 GAZ00) already covers every land's pantheon. GAZ00 itself is the exception,
-with three books instead of two (DM's Book, Player's Guide, and the Gods book).
+with three books instead of two (GM's Book, Player's Guide, and the Gods book).
 
 **Gods: who reads what** (decided 2026-10-27). `Gods of the Known World` is
 **referee-only**: every god's stats, powers and clerics, followed by its
 campaign write-up (nature, realm, worship, relationships, secrets, hooks),
-plus the Lords of Death and the Dragon Powers. The GAZ00 DM's Book keeps
+plus the Lords of Death and the Dragon Powers. The GAZ00 GM's Book keeps
 only the cosmology's principles and the gods-by-region table, and points
 there. **Each regional Player's Guide gets its own player-facing gods
 section**: what a native of that land knows and believes about its gods,
@@ -46,10 +46,10 @@ with no secrets, since players aren't meant to read the Gods book.
 Per `planning/setting-decisions.md`'s 2026-10-13 decision log entry, the
 agreed order is **Karameikos, then Darokin**, and only after GAZ00's own
 `NEXT_STEPS.md` items 1–11 are finished. **All eleven are done as of
-2026-11-23**: 1–7 by 2026-10-29 (the Shaman class, the DM's Book usability
-review, the rules/consistency pass, smoothing the god entries, the DM's
+2026-11-23**: 1–7 by 2026-10-29 (the Shaman class, the GM's Book usability
+review, the rules/consistency pass, smoothing the god entries, the GM's
 Book's deferred items, the name changeover and the consistency check
-across the three GAZ00 books), then 8 the DM's Book rework (2026-11-12),
+across the three GAZ00 books), then 8 the GM's Book rework (2026-11-12),
 9 the Gods book's art and layout (2026-11-22), 10 the Player's Guide
 polish and 11 the deep proofread of all three books (both 2026-11-23).
 GAZ00 is complete; Karameikos (March of Valdren) is next.
