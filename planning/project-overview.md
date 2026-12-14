@@ -2,7 +2,7 @@
 
 > **2026-10-26 note:** this file is kept as-written from the session that
 > produced it (2026-10-17), as a record. Since then the project moved from
-> Google Drive + Claude Docs to this git repo (`~/dev/source/charted-world-ose`,
+> Google Drive + Claude Docs to this git repo (`~/dev/source/charted-world-osr`,
 > pushed to `github.com/ryandavidhartman/charted-world-osr`, renamed from `known-world-ose` on 2026-11-29 and from `charted-world-ose` on 2026-12-13). That means the
 > **"Where things live"** and **"Practical notes"** sections below — the Drive
 > paths, the Claude Doc links, the doc-export/asset-upload workflow, the
