@@ -60,8 +60,8 @@ SPOTS = {  # non-statted ### title -> spot
   'Elenoin': '32_spot_elenoin_grahluk', 'Deep Ones': '36_spot_deep_ones'}
 PORTRAIT_ALIASES = {  # older spots that already show the being
   'Thor': '13_spot_thor', 'Pele': '14_spot_pele', 'Quetzalcoatl': '16_spot_quetzalcoatl',
-  'The Eyeless Witch of the Marsh': '20_spot_eyeless_witch', 'Allat': '21_spot_allat', 'Thrunvald': '23_spot_moradin',
-  'Vashnak': '24_spot_gruumsh', 'Athena': '25_spot_athena', 'Raven': '27_spot_raven', 'Māui': '28_spot_maui',
+  'The Eyeless Witch of the Marsh': '20_spot_eyeless_witch', 'Allat': '21_spot_allat', 'Thrunvald': '23_spot_thrunvald',
+  'Vashnak': '24_spot_vashnak', 'Athena': '25_spot_athena', 'Raven': '27_spot_raven', 'Māui': '28_spot_maui',
   'Dagda': '29_spot_dagda', 'Erlik Khan': '30_spot_erlik_khan', 'Mictlantecuhtli': '31_spot_mictlantecuhtli',
   'Ra': '38_spot_ra', 'Anubis': '39_spot_anubis', 'Set': '40_spot_set', 'Scáthach': '41_spot_scathach',
   'Aelvorn': '42_spot_aelvorn', 'Grokhar': '43_spot_grokhar', 'Cthulhu': '34_spot_cthulhu',

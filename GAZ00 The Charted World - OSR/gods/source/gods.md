@@ -1619,17 +1619,17 @@ AC −4 \[23\], HD 30 (350 hp), Att 2 × longbow (2d10) or 2 × sword (3d10 +9),
 
 **S** 21 **I** 25 **W** 25 **D** 25 **C** 21 **Ch** 25
 
-**Casts as:** cleric 13, druid 13, magic-user 20, illusionist 20; fights as ranger 20; bard 15. **Spheres:** elves, magic, art, music, poetry, war. **Symbol:** a silver star. **Worshippers:** elves. **Spell immunity:** 90%.
+**Casts as:** cleric 13, druid 13, magic-user 20, illusionist 20; fights as ranger 20; bard 15. **Spheres:** elves, magic, art, music, poetry, war. **Symbol:** a crescent moon. **Worshippers:** elves. **Spell immunity:** 90%.
 
 Laevenar is the ideal of the elves: a master of every art and craft, of music and magic, and of war. The god is male, female, both, or neither as it pleases. Elven legend says the elves sprang from the first song, sung against the silence of Ixmorra, then a queen of demons, whom the god drove from the sunlit world. In Sylvaine, Laevenar is the patron of the elven king.
 
 **Powers.** Laevenar's arrows never miss. The god's +5 sword, drawn from the light of a fallen star, always knows which opponent is most dangerous; any other creature that picks it up takes 10d10 damage.
 
-**Clerics.** Any non-Chaotic alignment. Favored weapon: sword. Laevenar's elven clerics rise no higher than 7th level and wear a silver star talisman. The elves build no temples to Laevenar. They worship in natural amphitheaters and forest glades.
+**Clerics.** Any non-Chaotic alignment. Favored weapon: sword. Laevenar's elven clerics rise no higher than 7th level and wear a blue crescent-moon talisman. The elves build no temples to Laevenar. They worship in natural amphitheaters and forest glades.
 
 **Nature.** The creator and protector of the elves, embodying the highest ideals of elvenkind: art, music, magic, beauty and the defense of the world against the Unmade.
 
-**Appearance.** A slender, ageless elf of shifting form, bearing a bow whose arrows never miss, a silver star at the brow.
+**Appearance.** A slender, ageless elf of shifting form, bearing a bow whose arrows never miss and a crescent-moon emblem.
 
 **Realm.** A forest realm beyond the world, where the souls of the elves go.
 
@@ -1637,11 +1637,11 @@ Laevenar is the ideal of the elves: a master of every art and craft, of music an
 
 **In the Charted World.** Elven lore says the elves sprang from the song Laevenar sang while driving the Weaver, Ixmorra, from the sunlit world. The elves of Sylvaine believe that Thalorien and Sorrindel passed beyond the world to Laevenar's side; whether their prayers truly raised them, even their priests cannot say. The shadow elves turned from Ixmorra to a god of their own, Aelvorn, and Laevenar has never reached them in the dark.
 
-**Worship and cults.** Every elven clan; Laevenar's clerics wear a silver star talisman. Elven wizards honor the god as the source of their art.
+**Worship and cults.** Every elven clan; Laevenar's clerics wear a blue crescent-moon talisman. Elven wizards honor the god as the source of their art.
 
 **Relationships.** Chief of the elven gods. Ixmorra is Laevenar's ancient enemy.
 
-**Hooks.** An elven bard's song, unsung for a thousand years, names the place where Laevenar's blood first fell. A shadow elf priest and a Sylvaine cleric receive the same vision on the same night. A silver star talisman found on a dead human makes an elf clan very uneasy.
+**Hooks.** An elven bard's song, unsung for a thousand years, names the place where Laevenar's blood first fell. A shadow elf priest and a Sylvaine cleric receive the same vision on the same night. A blue crescent-moon talisman found on a dead human makes an elf clan very uneasy.
 
 ### Yrranel, Lord of the Green
 
@@ -1651,9 +1651,9 @@ AC −2 \[21\], HD 24 (317 hp), Att 2 × longbow (slaying arrows), THAC0 4 \[+15
 
 **S** 19 **I** 23 **W** 19 **D** 25 **C** 21 **Ch** 24
 
-**Casts as:** cleric 14, druid 14, magic-user 12, illusionist 12; fights as ranger 15; bard 10. **Spheres:** forests, nature, the balance of life. **Symbol:** a yew. **Worshippers:** wood elves. **Spell immunity:** 75%.
+**Casts as:** cleric 14, druid 14, magic-user 12, illusionist 12; fights as ranger 15; bard 10. **Spheres:** forests, nature, the balance of life. **Symbol:** an oak. **Worshippers:** wood elves. **Spell immunity:** 75%.
 
-Yrranel's clerics describe him as a vast, ghostly yew whose roots touch the roots of every plant in the world. On the mortal plane he appears as a lean elf with moss-gray skin in bark armor, carrying a bow. He wants every creature to live out its place in nature without abuse, and his followers are deadly enemies of those who hunt for sport or harm trees for no reason. Elderwold, Sylvaine's great forest, is his greatest work in the Charted World, and its elves are his chosen people.
+Yrranel's clerics describe him as a vast, ghostly oak whose roots touch the roots of every plant in the world. On the mortal plane he appears as a green-skinned elf in armor of overlapping bark, carrying a bow. He wants every creature to live out its place in nature without abuse, and his followers are deadly enemies of those who hunt for sport or harm trees for no reason. Elderwold, Sylvaine's great forest, is his greatest work in the Charted World, and its elves are his chosen people.
 
 **Powers.** Any creature hit by one of Yrranel's arrows dies, with no saving throw.
 
@@ -1661,11 +1661,11 @@ Yrranel's clerics describe him as a vast, ghostly yew whose roots touch the root
 
 **Nature.** The god of the living forest, patient and protective, who keeps every creature in its place in nature.
 
-**Appearance.** In elf form, new yew shoots grow from his hair and shoulders.
+**Appearance.** In elf form, leaves grow in his hair.
 
 **Realm.** The great forest beyond the world, whose roots reach every wood on it.
 
-**Associations.** Yew-berries, deer, leaves and the green of spring.
+**Associations.** Acorns, deer, leaves and the green of spring.
 
 **In the Charted World.** Yrranel blessed the first Tree of Life, which Thalorien planted in 1800 BC, and every clan's Tree of Life since is under his care. With Laevenar he is the greatest god of Sylvaine. Saltmere's wood elves honor him through the Sylwenna.
 
@@ -1683,15 +1683,15 @@ AC −3 \[22\], HD 24 (300 hp), Att 1 × weapon (3d10; double damage under water
 
 **S** 25 **I** 20 **W** 18 **D** 21 **C** 21 **Ch** 23
 
-**Casts as:** cleric 19, magic-user 12, illusionist 12; fights as fighter 15; bard 10. **Spheres:** the sea elves, whales, the knowledge of the sea. **Symbol:** a silver conch. **Worshippers:** aquatic elves and human sailors. **Spell immunity:** 90% under water; none out of water.
+**Casts as:** cleric 19, magic-user 12, illusionist 12; fights as fighter 15; bard 10. **Spheres:** the sea elves, dolphins, the knowledge of the sea. **Symbol:** a dolphin. **Worshippers:** aquatic elves and human sailors. **Spell immunity:** 90% under water; none out of water.
 
-Nerisael always knows where food or enemies can be found beneath the waves. A pod of twenty great whales follows him everywhere. Mortal sailors on any of the Charted World's coasts make offerings to him for safe passage, and his sea-elf clerics trade with them for the good of their people. His followers hunt sharks, and so they are the bitter enemies of Sekolah's sahuagin.
+Nerisael always knows where food or enemies can be found beneath the waves. Twenty great dolphins follow him everywhere. Mortal sailors on any of the Charted World's coasts make offerings to him for safe passage, and his sea-elf clerics trade with them for the good of their people. His followers hunt sharks, and so they are the bitter enemies of Sekolah's sahuagin.
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: trident. Clerics of Nerisael rise no higher than 7th level. They time their ceremonies to the highest and lowest tides.
 
 **Nature.** The elven god of the sea, wise in its currents, creatures and moods. He is curious, kindly and fiercely protective of those who sail or swim under his care.
 
-**Appearance.** A sea elf with blue-green skin and dark flowing hair, riding a great whale and singing.
+**Appearance.** A sea elf with blue-green skin and dark flowing hair, riding a great dolphin.
 
 **Realm.** A palace of coral and pearl in the depths of the sea.
 
@@ -1703,7 +1703,7 @@ Nerisael always knows where food or enemies can be found beneath the waves. A po
 
 **Relationships.** Laevenar's ally among the elven gods.
 
-**Hooks.** A Saltmere ship's sea elf navigator refuses to sail past a certain reef, and won't say why. A whale follows the adventurers' ship for three days, then leads it off course. A pearl from Nerisael's palace is offered for sale in a Glasshaven market.
+**Hooks.** A Saltmere ship's sea elf navigator refuses to sail past a certain reef, and won't say why. A dolphin follows the adventurers' ship for three days, then leads it off course. A pearl from Nerisael's palace is offered for sale in a Glasshaven market.
 
 ### Aelvorn
 
@@ -1769,7 +1769,7 @@ AC 2 \[17\], HD 30 (350 hp), Att 3 attacks every 2 rounds × weapon, THAC0 2 \[+
 
 **S** 19 **I** 25 **W** 25 **D** 25 **C** 23 **Ch** 22
 
-**Casts as:** cleric 12, druid 12, illusionist 25; fights as fighter 10; thief 15. **Spheres:** halflings, harvest, hearth, protection. **Symbol:** a lit hearth. **Worshippers:** halflings. **Spell immunity:** 75%.
+**Casts as:** cleric 12, druid 12, illusionist 25; fights as fighter 10; thief 15. **Spheres:** halflings, harvest, hearth, protection. **Symbol:** a shield. **Worshippers:** halflings. **Spell immunity:** 75%.
 
 Odalie is known by two faces. By harvest-time she is the giver of plenty, and the fields and herds are fat; when strangers come she is the keeper of the door, and her people are given the strength to defend what is theirs, with illusions to turn the wicked aside. Halflings keep one day a week as **hearthday**, a day of rest in her honor. In the Five Hollows, the sheriffs' four great feasts each year are also her holy days.
 
@@ -1779,11 +1779,11 @@ Odalie is known by two faces. By harvest-time she is the giver of plenty, and th
 
 **Nature.** The mother of the halflings, warm at the table and fierce at the door.
 
-**Appearance.** A broad, weathered halfling woman in a green apron, one hand on a ladle and the other on a sword hilt.
+**Appearance.** A strong, motherly halfling woman in green and gold, holding a shield and a horn of plenty.
 
 **Realm.** Green hills and kitchen gardens beyond the world, where halfling souls go.
 
-**Associations.** Hearths, harvests, bread, doorways and the home.
+**Associations.** A horn of plenty on her shield, gardens, hearths, harvests and the home.
 
 **In the Charted World.** The chief goddess of the Hollowfolk of the Five Hollows, and of the halfling settlers of Corallis and of Saltmere's Bramble Isle. Hollowfolk tradition credits her guardian face with every Rising that freed the Hollows, and her giving face with every good harvest since. Halfling souls go to her rather than to the Lords of Death.
 
@@ -1791,7 +1791,7 @@ Odalie is known by two faces. By harvest-time she is the giver of plenty, and th
 
 **Relationships.** A friend to Ormund Brightvein and the gnomes.
 
-**Hooks.** A Hollow's harvest fails for the first time in living memory, and the clan masters fear Odalie has turned away. The ladle carried in the Second Rising has been stolen from a Hollow's Moothall. A Hollowfolk village's harvest loaf, the centerpiece of its festival, is stolen a week before the feast.
+**Hooks.** A Hollow's harvest fails for the first time in living memory, and the clan masters fear Odalie has turned away. A Protector's shield, carried in the Second Rising, has been stolen from a Hollow's Moothall. A Hollowfolk village's horn of plenty, the centerpiece of its harvest festival, is stolen a week before the feast.
 
 ### Humanoid gods
 
@@ -1837,7 +1837,7 @@ AC −2 \[21\], HD 30 (350 hp), Att 2 × axe (2d10), THAC0 2 \[+17\], MV 120' (4
 
 **Casts as:** cleric 10, illusionist 6; assassin 10. **Spheres:** goblins, hobgoblins, war, rulership. **Symbol:** a bloody axe. **Worshippers:** goblins and hobgoblins. **Spell immunity:** 50%.
 
-Skreggoth is a huge, scarred goblin in a dented iron helm, with embers for eyes, a mouth of broken fangs and clawed hands. He is a war god and a great general, and he rules the other goblin gods with an iron hand. He commands the goblin spirit armies in their endless war against Vashnak's orcs, and his shamans insist he wins every battle. Some referees may prefer to keep him Lawful, as a tyrant of order.
+Skreggoth is a huge, gaunt goblin in a spiked iron crown, with embers for eyes, a mouth of broken fangs, a necklace of goblin skulls and clawed hands. He is a war god and a great general, and he rules the other goblin gods with an iron hand. He commands the goblin spirit armies in their endless war against Vashnak's orcs, and his shamans insist he wins every battle. Some referees may prefer to keep him Lawful, as a tyrant of order.
 
 **Clerics.** Must be Chaotic. Favored weapon: battle axe. Skreggoth demands the sacrifice of creatures with souls, offered on nights of the new moon. Goblin and hobgoblin shamans rise no higher than 7th level.
 
@@ -1861,7 +1861,7 @@ AC 0 \[19\], HD 24 (219 hp), Att 1 × spear (2d12 +10) and 1 × tail sting (1d6 
 
 **Casts as:** cleric 10; assassin 12. **Spheres:** kobolds, mining, ambush, war. **Symbol:** a snare-loop of cord. **Worshippers:** kobolds. **Spell immunity:** 55%.
 
-Tikkazul is a giant kobold with scales of rust-red iron and a poisonous tail. He taught the first kobolds to mine, to lay ambushes, and to loot, and he hates all life except his own people. Above all he hates gnomes, since Ormund Brightvein buried him under his own cavern, and he can smell a gnome a mile away.
+Tikkazul is a giant, dog-faced kobold with a hide of hard scales and a barbed, poisonous tail. He taught the first kobolds to mine, to lay ambushes, and to loot, and he hates all life except his own people. Above all he hates gnomes, since Ormund Brightvein buried him under his own cavern, and he can smell a gnome a mile away.
 
 **Powers.** Tikkazul's spear is +4. His tail sting forces a save vs. poison or death. He gives off an aura of fear: enemies within 10' must save vs. spells or flee (gnomes save at −4). The scent of a gnome drives him into a killing frenzy.
 
@@ -6029,7 +6029,7 @@ Every god, demigod, and titan in this book, by region. Tiers are G (greater god)
 | Yrranel, Lord of the Green | L | Neutral | Forests, nature | Sylvaine |
 | Odalie | G | Lawful | Halflings, fertility, protection | Five Hollows |
 | Ormund Brightvein | G | Lawful | Gnomes, humor, gemcutting | Gnome communities |
-| Nerisael | L | Neutral | Sea elves, whales | Coasts |
+| Nerisael | L | Neutral | Sea elves, dolphins | Coasts |
 | Vashnak | G | Chaotic | Orcs, war, conquest | Shattered Reach |
 | Skreggoth | G | Chaotic | Goblins, hobgoblins, war | Shattered Reach |
 | Tikkazul | L | Chaotic | Kobolds, mining, ambush | Shattered Reach |

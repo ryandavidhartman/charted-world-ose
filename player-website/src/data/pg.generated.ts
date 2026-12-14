@@ -1131,7 +1131,7 @@ export const PG = {
     "Tikkazul": "spear"
    },
    "forClerics": [
-    "**For clerics of the elven gods.** *Asks:* protect the forests and your kin. *Forbids:* harming the Tree of Life. *Holy symbol:* a silver leaf, or a silver star. *Enemies:* orcs; Ixmorra, the Weaver. *Rules:* Under the Advanced rules, elven clerics rise no higher than 7th level (the shadow elves' shamans excepted).",
+    "**For clerics of the elven gods.** *Asks:* protect the forests and your kin. *Forbids:* harming the Tree of Life. *Holy symbol:* a silver leaf, or a crescent moon. *Enemies:* orcs; Ixmorra, the Weaver. *Rules:* Under the Advanced rules, elven clerics rise no higher than 7th level (the shadow elves' shamans excepted).",
     "**For clerics of the dwarven gods.** *Asks:* craft, clan and honest work. *Forbids:* shoddy work; betraying the clan. *Holy symbol:* a hammer and anvil. *Enemies:* orcs and goblins; Gorvenn's greedy followers. *Rules:* Under the Advanced rules, dwarven clerics rise no higher than 5th to 7th level, as their god allows (Gorvenn's stop at 5th).",
     "**For clerics of Odalie.** *Asks:* protect the Hollowfolk and their homes; share the harvest. *Forbids:* leaving a hungry guest unfed. *Holy symbol:* a cornucopia, or a shield. *Enemies:* those who would conquer the Hollows again. *Rules:* Under the Advanced rules, halfling clerics rise no higher than 5th level."
    ],

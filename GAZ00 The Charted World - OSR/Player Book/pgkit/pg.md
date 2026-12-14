@@ -461,7 +461,7 @@ Amaret's priests have a quarrel no one expected: last year their own pharaoh reo
 
 **Favored weapons.** Laevenar, the First Song sword; Yrranel, Lord of the Green bow; Nerisael spear; Aelvorn staff; Thrunvald war hammer; Clanggedin battle axe; Orrunhal war hammer; Gorvenn dagger; Odalie short sword; Ormund Brightvein battle axe; Vashnak spear; Skreggoth battle axe; Tikkazul spear.
 
-**For clerics of the elven gods.** *Asks:* protect the forests and your kin. *Forbids:* harming the Tree of Life. *Holy symbol:* a silver leaf, or a silver star. *Enemies:* orcs; Ixmorra, the Weaver. *Rules:* Under the Advanced rules, elven clerics rise no higher than 7th level (the shadow elves' shamans excepted).
+**For clerics of the elven gods.** *Asks:* protect the forests and your kin. *Forbids:* harming the Tree of Life. *Holy symbol:* a silver leaf, or a crescent moon. *Enemies:* orcs; Ixmorra, the Weaver. *Rules:* Under the Advanced rules, elven clerics rise no higher than 7th level (the shadow elves' shamans excepted).
 
 **For clerics of the dwarven gods.** *Asks:* craft, clan and honest work. *Forbids:* shoddy work; betraying the clan. *Holy symbol:* a hammer and anvil. *Enemies:* orcs and goblins; Gorvenn's greedy followers. *Rules:* Under the Advanced rules, dwarven clerics rise no higher than 5th to 7th level, as their god allows (Gorvenn's stop at 5th).
 
