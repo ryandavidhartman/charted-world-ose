@@ -90,8 +90,8 @@ function KV({ k, v }: { k: string; v: string }) {
 }
 function Foot({ what }: { what: string }) {
   const st = useSt();
-  if (useContext(Th) === 'ose') return <View style={st.foot} fixed><Text>The Charted World · {what} · for use with Old-School Essentials</Text></View>;
-  return <View style={st.foot} fixed><Text>The Charted World · {what}</Text><Text>For use with Old-School Essentials</Text></View>;
+  if (useContext(Th) === 'ose') return <View style={st.foot} fixed><Text>The Charted World · {what} · Old School Renaissance compatible</Text></View>;
+  return <View style={st.foot} fixed><Text>The Charted World · {what}</Text><Text>Old School Renaissance compatible</Text></View>;
 }
 
 /** The whole house-style sheet, or (extrasOnly) just the spell and background pages, to append to the official OSE sheet. */

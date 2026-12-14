@@ -147,7 +147,7 @@ export default function Site() {
             <a href="#/">Home</a>
             {SECTIONS.map((s) => <a key={s.key} href={s.href}>{s.label}</a>)}
           </div>
-          <p className="credit">For Old-School Essentials, by Necrotic Gnome.</p>
+          <p className="credit">Rules: Old School Renaissance compatible.</p>
         </footer>
       </div>
       <MapViewer />
@@ -273,7 +273,7 @@ function Home() {
       <section className="hero">
         <Img a={art(WORLD.art.welcome)} eager className="hero-img" sizes="(max-width: 1200px) 100vw, 1140px" />
         <div className="hero-text">
-          <p className="eyebrow">Old-School Essentials · the year 1000 AC</p>
+          <p className="eyebrow">Old School Renaissance · the year 1000 AC</p>
           <h1>The Charted World</h1>
           <Html className="hero-quote" html={WORLD.welcome.epigraph} />
           <div className="cta">

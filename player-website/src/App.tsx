@@ -50,7 +50,7 @@ export default function Generator() {
   return (
     <div className="generator">
       <div className="header-row">
-        <div className="subtitle">Character generator for Old-School Essentials, following the Player’s Guide</div>
+        <div className="subtitle">Character generator for OSR games, following the Player’s Guide</div>
         <button className="new" onClick={newCharacter}>New character</button>
       </div>
       <nav className="steps">
@@ -76,7 +76,7 @@ export default function Generator() {
 type ExportChoice = 'standard' | 'item-encumbrance' | 'charted';
 const EXPORTS: { id: ExportChoice; label: string; note: string }[] = [
   { id: 'standard', label: 'Official OSE character sheet', note: 'Necrotic Gnome’s fillable record sheet, filled in (you can keep editing it), followed by the Charted World spell and background pages.' },
-  { id: 'item-encumbrance', label: 'Official OSE sheet, item encumbrance', note: 'The same, with equipped and packed item slots for OSE’s optional item-based encumbrance.' },
+  { id: 'item-encumbrance', label: 'Official OSE sheet, item encumbrance', note: 'The same, with equipped and packed item slots for the optional item-based encumbrance rule.' },
   { id: 'charted', label: 'Charted World sheet', note: 'Our own sheet in the Player’s Guide’s style (not a fillable form).' },
 ];
 

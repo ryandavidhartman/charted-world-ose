@@ -647,7 +647,7 @@ These add to the homelands of the Charted World *Player's Guide*. For background
 
 **Valdren: the Larrani.** Your clan has ridden the March's middle forests for a thousand years, and you have horses, boats and opinions to match. Humans you treat as delightful, brief, slightly alarming friends. Use the homeland *Sylvaine: the elves* in the Charted World *Player's Guide*, but your clan is the Larrani, and your town is Larrandel. For your family's story, roll 1d4: on 1–2, use that roll on the Sylvaine row; on 3, Clann Mara's revolt (970 AC); on 4, the Iron Crow's war on the Five Hollows (989 AC). The Ithiel of the Gloamwood are rarely seen outside it; ask your DM before playing one.
 
-**Valdren: the gnomes of Brasshollow.** You grew up underground in the Fennick Hills among forges, clockwork and long tunnels, and you have ridden the Caravan since you could hold a crossbow. Gnomes are Advanced characters, from the *Advanced Fantasy* rules: ask your DM. You think humans are well-meaning and badly made.
+**Valdren: the gnomes of Brasshollow.** You grew up underground in the Fennick Hills among forges, clockwork and long tunnels, and you have ridden the Caravan since you could hold a crossbow. Gnomes are Advanced characters, from the advanced rules, where race and class are chosen apart: ask your DM. You think humans are well-meaning and badly made.
 
 - **Common classes:** gnome (with your DM's leave), or fighter, thief or cleric of Garl Glittergold if your DM lets gnomes take human classes.
 - **Others assume** that you're joking, even when you aren't.

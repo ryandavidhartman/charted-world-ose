@@ -262,10 +262,10 @@ export function ClassStep({ c, set }: StepProps) {
         ))}
       </div>
       <p className="note">{advanced
-        ? 'OSE Advanced Fantasy: choose a race, then a class open to it. Demihumans have a maximum level in each class. Ask your DM before playing the races marked “DM’s permission”.'
-        : 'OSE Classic Fantasy, the Player’s Guide’s default: dwarves, elves and halflings are classes of their own. Your DM may use the Advanced rules instead.'}</p>
+        ? 'Advanced rules: choose a race, then a class open to it. Demihumans have a maximum level in each class. Ask your DM before playing the races marked “DM’s permission”.'
+        : 'Classic rules, the Player’s Guide’s default: dwarves, elves and halflings are classes of their own. Your DM may use the Advanced rules instead.'}</p>
       <label className="check"><input type="checkbox" checked={c.advancedHitDice} onChange={(e) => set({ advancedHitDice: e.target.checked, hpRolls: [] })} />
-        Optional rule, Advanced hit dice: the larger dice of OSE p13 (fighters d10, clerics d8, thieves d6…)</label>
+        Optional rule, Advanced hit dice: the larger advanced dice (fighters d10, clerics d8, thieves d6…)</label>
 
       {advanced && (
         <>
@@ -621,7 +621,7 @@ function SpellCard({ sp, on, onClick, disabled }: { sp: SpellInfo; on: boolean; 
   return (
     <button className={`card spell ${on ? 'on' : ''}`} onClick={onClick} disabled={disabled}>
       <strong>{sp.name}</strong>
-      <small>{sp.duration} · range {sp.range} · OSE p{sp.page}</small>
+      <small>{sp.duration} · range {sp.range}</small>
       {sp.swapFor && <small className="swap">Your homeland’s swap for {sp.swapFor}</small>}
       {sp.summary && <span className="summary">{sp.summary}</span>}
     </button>

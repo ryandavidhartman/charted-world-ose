@@ -56,7 +56,7 @@ function H({ children, note, w }: { children: string; note?: string; w?: number 
   );
 }
 function Foot({ page }: { page: string }) {
-  return <View style={s.foot} fixed><Text>The Charted World · character record sheet · {page}</Text><Text>For use with Old-School Essentials</Text></View>;
+  return <View style={s.foot} fixed><Text>The Charted World · character record sheet · {page}</Text><Text>Old School Renaissance compatible</Text></View>;
 }
 const ABBR: Record<string, string> = { STR: 'STR', INT: 'INT', WIS: 'WIS', DEX: 'DEX', CON: 'CON', CHA: 'CHA' };
 const SAVE_TABS = ['D', 'W', 'P', 'B', 'S'];
