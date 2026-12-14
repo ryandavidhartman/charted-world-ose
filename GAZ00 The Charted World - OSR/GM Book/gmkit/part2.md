@@ -1036,6 +1036,10 @@ It was during one of the dwarf-hunts, of all things, that a war hero of Aurelian
 
 Every people but one. The year Lord Veyre took Irzhaldan, the last dwarves were expelled. Some went to Callowmere. The rest sailed for the Saltmere isles on Guild ships, and settled on **Anvil Isle**, where their great-grandchildren still live. I looked up the passage in the Guild's ledgers for 828. We charged them full fare.
 
+<div class="hand" markdown="1">
+I have given the Anvil Isle dwarves a discount ever since. They have never asked why, and I have never told them.
+</div>
+
 <div class="letter" markdown="1">
 Edrenne, Bloommoon 994
 {: .dateline }
