@@ -1,4 +1,4 @@
-# The Charted World (GAZ00, OSE)
+# The Charted World (GAZ00, OSR)
 
 GAZ00 is one of 17 units in the full project (see `../CLAUDE.md` at the repo
 root for the whole scope and status of the other sixteen) — the only one that
@@ -57,9 +57,9 @@ own folder (the paths in the table above) — that's the one treated as "shipped
 
 ## One source of truth
 
-Each book's `.md` file is the real source; edit that, then rebuild. Each kit's
-`README.txt` still names the old Claude Doc it was exported from — those docs are
-now archive-only. Don't edit them expecting it to reach the PDF; re-export over
+Each book's `.md` file is the real source; edit that, then rebuild. The Player's Guide
+kit's `README.txt` still names the old Claude Doc it was exported from — those
+docs are now archive-only. Don't edit them expecting it to reach the PDF; re-export over
 the `.md` file instead if a doc ever needs to be the source again.
 
 ## Publishing a finished PDF to Drive

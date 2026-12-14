@@ -1,4 +1,4 @@
-# The March of Valdren (GAZ01, OSE)
+# The March of Valdren (GAZ01, OSR)
 
 The regional books for Valdren (TSR's Karameikos): a Player's Guide (~32 pp.)
 and a DM's Book (~64 pp.), written fresh in GAZ00's style and canon. The plan,

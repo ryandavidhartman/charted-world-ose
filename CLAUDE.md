@@ -1,4 +1,4 @@
-# Known World OSE — project scope
+# Known World OSR — project scope
 
 The full project: convert **every one of the fourteen original TSR Gazetteers**
 (GAZ1–14), plus Thyatis and Alphatia from the *Dawn of the Emperors* boxed set

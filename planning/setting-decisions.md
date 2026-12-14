@@ -1,4 +1,4 @@
-# Setting Decisions — Custom OSE Known World
+# Setting Decisions — Custom OSR Known World
 
 2026-10-08 · @Ryan Hartman
 
