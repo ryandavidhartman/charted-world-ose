@@ -119,10 +119,6 @@ I did not ask him where home was. I have chosen, since, not to work it out.
 **The adept is right.** Every soul the blade takes, and at last its bearer's own, goes to Cthuga, as Ys-Morath's pact always promised.
 </div>
 
-<div class="curtain" markdown="1">
-The hungry sword nods to Elric's Stormbringer, but it is not a copy: it does not speak or choose its wielder, and what it feeds is a fire.
-</div>
-
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
 **Who knows.** The oldest Morathine houses know what it does, and that it is real.
@@ -251,10 +247,6 @@ On the morning of the tenth, the watch found what was left of him in the street 
 **The book was a true translation.** It was one of the few copies of the Necronomicon to survive the burnings, and it vanished the night Osric Pell died. Where it is now, you decide. Its contents and what reading it does are in *Gods of the Charted World*.
 </div>
 
-<div class="curtain" markdown="1">
-The Necronomicon and Alhazred come from H. P. Lovecraft, by way of the Cthulhu Mythos in *Deities & Demigods*. Here Alhazred has no nation.
-</div>
-
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
 **Who knows.** Callowmere's sages know it was real, and say nothing.
@@ -343,10 +335,6 @@ I wrote back that I had no more boots to spare. It was meant as a joke. I do not
 **The Sabuti wrote down the forgetting.** They were never Nekharans, so the forgetting of 500 BC did not take their memory, and their priests recorded Nekhara's fall as it happened. Their temple-city keeps the only eyewitness account of it, and of the faceless pharaoh. Hesper's tablet was a page of that record, and the queen now has it. Who the pharaoh was is the question of *The Black Weaver's Master*.
 </div>
 
-<div class="curtain" markdown="1">
-The Sabuti are the Hutaakans of GAZ1, *The Grand Duchy of Karameikos*, and their valley and its long war come from adventure B10, *Night's Dark Terror*. Their god Pflarr is here Anubis, whom they call Inpu.
-</div>
-
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
 **Who knows.** The Sabuti priests know what their record holds. The queen of Amaret has one page of it. Everyone else knows only that the valley is there.
@@ -422,10 +410,6 @@ I have not been home since.
 **Some fishing villages trade with the Deep Ones.** From Corallis to the poorer isles of Saltmere, a few villages give brides to the fish-folk of the drowned one in return for gold and good catches. Their children look human until about the age of twenty-one; then they begin to change, and at last go down to the sea. These villages, quiet and prosperous, are the heart of the drowned one's cult. The Deep Ones are in *Gods of the Charted World*.
 </div>
 
-<div class="curtain" markdown="1">
-The changing villagers come from H. P. Lovecraft's *The Shadow over Innsmouth*, by way of the Deep Ones in *Deities & Demigods*. Kanaloa and the kahuna come from Hawaiian religion, recast for Corallis.
-</div>
-
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
 **Who knows.** The kahuna of Kanaloa; the trading villages themselves, who say nothing.
@@ -488,10 +472,6 @@ Tariq spent the rest of his life looking for it. Every spring he went into the d
 
 <div class="truth" markdown="1">
 **The city was real, and so was the sleeper.** The Great Race were the masters of the world in the godless age, before the gods were born. When their civilization fell, some of them froze themselves in time, and their buried cities lie beneath Qasirah's deep desert, where the moving sands hide and uncover them. A mortal who frees one may be rewarded with knowledge no living sage has. Whether they have any bond with the Unmade is unknown. They are in *Gods of the Charted World*.
-</div>
-
-<div class="curtain" markdown="1">
-The Great Race come from H. P. Lovecraft's *The Shadow out of Time*, by way of *Deities & Demigods*. Lovecraft's version swaps minds across time; ours simply froze themselves in it.
 </div>
 
 <div class="ledger" markdown="1">
@@ -558,9 +538,8 @@ We sailed on the ebb, at midnight, without the cacao. When I gave Tam the feathe
 </div>
 
 <div class="curtain" markdown="1">
-The Xocani are GAZ14's Azcans. The pampered year comes from the Aztec festival of Toxcatl, and the green feather is the Law-Giver's sign. The Xocani are invented, not a portrait of any real people, and should be played with respect.
+The Xocani are invented, not a portrait of any real people, and should be played with respect.
 </div>
-
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
 **Who knows.** The river folk at the jungle's edge; the Tavoruk clans, who remember the empire's fall. Few others believe the priests survive.

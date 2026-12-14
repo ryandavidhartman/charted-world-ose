@@ -4,7 +4,6 @@
 <!-- where: - 6000 BC -->
 <!-- spot: a-proof-for-sale gm08_spot_secrets.jpg -->
 
-
 <div class="epigraph" markdown="1">
 Every temple in this city will tell you who made the world. Walk to the next temple and ask again.
 
@@ -75,10 +74,6 @@ A priest of Zeus once told me, after more wine than his temple would approve of,
 The priest was right. The gods won the world rather than making it, and they know it. Most fear two things above all: that the Unmade will wake, and that the Maker will return.
 </div>
 
-<div class="curtain" markdown="1">
-The Maker stands where TSR's Known World put its Immortals and their source of power. Whether it is the one true god or a lesser maker of matter is left open on purpose. Referees who prefer the official Immortals will find a way to keep them in *Gods of the Charted World*.
-</div>
-
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
 **Who knows.** Sages suspect; the Path of the Lamp claims it as its own; the gods know, and do not speak of it. Most folk have never heard the name.
@@ -102,7 +97,6 @@ The Maker stands where TSR's Known World put its Immortals and their source of p
 <!-- opener: gm04_opener_cosmology.jpg -->
 <!-- where: - before the gods -->
 <!-- spot: a-name-in-wax gm10_spot_wax.jpg -->
-
 
 <div class="epigraph" markdown="1">
 Mend what the sea tears. Keep what the sea gives. Name nothing the nets bring up.
@@ -170,10 +164,6 @@ The names Hesper will not write, for the referee:
 Their statistics, cults and servant races are in *Gods of the Charted World*, under *The Unmade*.
 </div>
 
-<div class="curtain" markdown="1">
-The Unmade are H. P. Lovecraft's Cthulhu Mythos, recast: not visitors from beyond the stars, but powers older than the world's gods. The rule against naming them and Hastur's keen ear are borrowed from the same tradition.
-</div>
-
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
 **Who knows.** Most folk have never heard the names. Sages and wardens know some; the cults know the names of what they serve.
@@ -198,7 +188,6 @@ The Unmade are H. P. Lovecraft's Cthulhu Mythos, recast: not visitors from beyon
 <!-- where: - since 3000 BC -->
 <!-- spot: the-guest-no-one-wants gm12_spot_lamp.jpg -->
 <!-- spot: foot gm151_spot_forest_vigil.jpg -->
-
 
 <div class="epigraph" markdown="1">
 Keep the fire lit and the deep place watched, and do not ask the deep place why.
@@ -271,7 +260,6 @@ The watches are real wardenships. When the gods bound the Unmade, most temples t
 <!-- plate: gm144_plate_shape_of_the_world.png -->
 <!-- plate: gm147_plate_first_prayers.jpg -->
 
-
 <div class="epigraph" markdown="1">
 We did not choose the gods. We screamed, and they were the ones who came.
 
@@ -341,10 +329,6 @@ But I will grant you this, since you are far away and the queen does not read my
 
 <div class="truth" markdown="1">
 **The gods were born in that war.** No god existed before 3000 BC. The terror of the waking was the first true prayer, and each people's prayers gave birth to its own gods, shaped by its own fears and hopes. Each pantheon then fought the Unmade for its own people's corner of the world. Every creation myth is one witness's account of the same war, and none is wrong.
-</div>
-
-<div class="curtain" markdown="1">
-The War of the Gods takes the place of the old Great Rain of Fire, 3000 BC. The myths are those the world's cultures already tell; we have only noticed that they rhyme.
 </div>
 
 ### The prisons

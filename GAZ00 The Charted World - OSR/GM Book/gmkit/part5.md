@@ -70,10 +70,6 @@ Canon leaves the stolen Sign's fate open. Choose one; the evidence above fits bo
 Whether a recovered Sign could be set back over the prison, and who could do it, is for the referee. No living priest knows how the Signs were made.
 </div>
 
-<div class="curtain" markdown="1">
-The Elder Sign comes from August Derleth's additions to Lovecraft's Mythos, by way of *Deities & Demigods*.
-</div>
-
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
 **Who knows.** Ulzhai-Khan, perhaps; one family of Veyrecourt, perhaps; whoever bought lot forty-one.
@@ -166,10 +162,6 @@ Canon leaves the power behind the Black Weaver open; the evidence fits all three
 3. **Both.** Set sold himself to the Messenger long ago, and is now the mask it wears by consent. Prayers to Set feed him, and through him it; neither would say which is master.
 </div>
 
-<div class="curtain" markdown="1">
-In the original setting, Thothia's Night Spider is an Immortal of its own; here the hidden cult's god, renamed the Black Weaver, is Set, the Egyptian god of storms and disorder. The question of Nyarlathotep wearing a god's face is ours.
-</div>
-
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
 **Who knows.** The pharaoh and the queen know whom they serve, if they know it at all. A few of the cult. Bast's cats, perhaps.
@@ -258,10 +250,6 @@ Canon says only that in 1000 AC the Binding is weakening, as cult rites fray it 
 3. **Slowly, everywhere.** No prison breaks in this generation. The Binding frays a little more each year, aspects and servants slip through more often, and every warden's count keeps rising. The Unmade can wait; they were here first.
 </div>
 
-<div class="curtain" markdown="1">
-"When the stars are right" comes from H. P. Lovecraft's *The Call of Cthulhu*. The loss book, the tremor-walls and the silent hollows are ours.
-</div>
-
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
 **Who knows.** The cults' inner circles; a few wardens, each about their own door; the underwriters of Brinehold, without knowing what they know.
@@ -345,10 +333,6 @@ Khaemthot writes that he is very close to something. I have not let myself hope.
 
 <div class="truth" markdown="1">
 **The god with no name is Ptah,** the Opener of the Ways, Nekhara's god of craft and of new roads and new lands. Maldred was his agent. In 500 BC the edict reached the colony, and its priests cut Ptah's name from every stone as ordered, but kept his teaching. Maldredist clerics count as his clerics, and their prayers are much of what keeps him alive. Maldred is dead, entombed in the Nekharan rite beneath the mountain of Cinderholm, his soul with Osiris; he will not return. Hesper never learns the name.
-</div>
-
-<div class="curtain" markdown="1">
-The Maldredists are GAZ9's Minrothists, and Maldred is its prophet Minroth. Ptah's look in Amaret's temples follows the Egyptian tradition.
 </div>
 
 <div class="ledger" markdown="1">

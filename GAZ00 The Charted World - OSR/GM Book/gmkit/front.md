@@ -34,11 +34,7 @@ My friend of the sea: you write that Nekhara fell because it grew proud. Every e
 The lights are real. What keeps them lit is told in *What the Ice Kept*.
 </div>
 
-**Behind the curtain** is the designers speaking: sources, inspirations, and choices made. It is never canon and can always be skipped.
-
-<div class="curtain" markdown="1">
-Ys-Morath's last emperor is a deliberate nod to Michael Moorcock's Elric. Notes like this one say where an idea came from.
-</div>
+**Behind the curtain** is the designers speaking to the referee directly. It is never canon and can always be skipped.
 
 **Rules** are plain text with no narrator, as in any game book: Parts VI and VII and the appendices.
 
@@ -54,6 +50,12 @@ Most spreads end with a **ledger strip** for the referee (the regional spreads o
 - **Seeds**: a few ways to bring it to the table.
 
 Dates are given as AC (after the crowning of Aurelion's first emperor) or BC (before it). The full timeline is in the appendices.
+
+### Acknowledgments
+
+The Charted World was inspired by the classic Gazetteer series for the Dungeons & Dragons game, by the weird tales of H. P. Lovecraft and the writers who followed him, by Michael Moorcock's stories of Elric, and by the myths and religions of the world's peoples. Its places, peoples and histories are its own.
+
+This book is not affiliated with, endorsed by or sponsored by Wizards of the Coast. Dungeons & Dragons is a trademark of Wizards of the Coast.
 
 <!-- letterpage -->
 <div class="letterpage" markdown="1">

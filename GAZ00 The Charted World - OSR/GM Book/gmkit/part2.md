@@ -83,10 +83,6 @@ Elder-blooded. Elder than whom? A word that means nothing does not make a man ra
 The Pale Lords called themselves the **Ysari**, and they were elves once: the same elder race, remade over centuries by their own sorcery, in their hunt for a way never to end, into something colder that elves no longer count as kin. The two peoples parted so long ago that neither remembers it willingly. *Ilvarethi* admits the common blood, which is why elves rarely say it before outsiders. Most elves know; none will say so.
 </div>
 
-<div class="curtain" markdown="1">
-Ys-Morath takes the place of TSR's Blackmoor, and the Ysari owe their cold beauty and cruelty to Moorcock's Melnibonéans. The bound-dragon ships are ours.
-</div>
-
 ## The Working of the Unending Crown
 
 <!-- opener: gm02_opener_ysmorath.jpg -->
@@ -149,10 +145,6 @@ They say Aelrhyn sits enthroned in his frozen city still, with his crown on his 
 The story is true. Aelrhyn sits under the ice in frozen Ys, wearing the Unending Crown: the greatest artifact in the world, and still on its owner's head.
 </div>
 
-<div class="curtain" markdown="1">
-Aelrhyn is a deliberate nod to Michael Moorcock's Elric: the last emperor of a cruel, decadent elder race, who destroys his empire by trying to save it. Cthuga, Ithaqua and Yog-Sothoth come from *Deities & Demigods*' Cthulhu Mythos; the loophole is ours.
-</div>
-
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
 **Who knows.** The oldest Morathine houses know whose fire they keep. Most elves know their kinship with the Ysari, and never admit it to outsiders.
@@ -170,7 +162,6 @@ Aelrhyn is a deliberate nod to Michael Moorcock's Elric: the last emperor of a c
 - A fourth adventurer recruits the party to go north for the crown. He has a map, and it is genuine.
 </div>
 </div>
-
 
 ## The Kin Who Never Speak of It
 
@@ -241,10 +232,6 @@ Be gentle with your shipwright. A man who has told a secret four thousand years 
 Thalorien's road ended in a forest far to the west, and there, the elves say, he planted the first **Tree of Life**, with the blessing of their god of the green, **Yrranel**, and then passed out of the world. The elves believe he went to the gods; whether he did is a question I leave to them, and the sages argue it in *Raised by Prayer*.
 
 Every elven clan has kept a Tree since. I have seen the one on my own isles, from a respectful distance: vast, silver-barked, and guarded more carefully than any treasury in Brinehold. Outsiders call it the elves' great wonder. I have come to think it is something else as well. It is what a people plants when it means to stay where it is, and keep its hands clean, and never borrow from the cold again.
-
-<div class="curtain" markdown="1">
-Thalorien and the Homeward stand where TSR's Ilsundal led the elves north from Vulcania (Pyrrhenna here); the original split between magic and technology becomes a split over Ysari sorcery.
-</div>
 
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
@@ -330,10 +317,6 @@ The same teller, 992 AC. The ending, thrown in.
 
 What came after is told in *The Day the Ground Opened*. I will say only this here. The elves walked away from the Pale Lords, and the beastmen ran, and both peoples have made their own gods and their own songs about it since. Neither would thank me for saying they have anything in common. I have never said it to either, and I am saying it now only because I have been paid in advance.
 
-<div class="curtain" markdown="1">
-The Running follows GAZ10's humanoid history (Hyborea, Urzud), here the Rimewastes and Grakmur. He-Who-Watches is the orcs' own name for Vashnak in *Gods of the Charted World*; the reading of it as a sentry is ours.
-</div>
-
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
 **Who knows.** Every orc and goblin knows some of the Running; the tellers know it all. Outsiders rarely ask.
@@ -413,10 +396,6 @@ An orc of the Reach, a guard on our caravan, 990 AC. Free; he said it to frighte
 
 <div class="truth" markdown="1">
 **Ulzhai-Khan is not dead.** In his fortress he gave himself to the King, the Unmade cast out beyond the stars (**Hastur**), and rose as its lich. He has never left the Reach, above the Black Goat's prison, nursing his grudges. No one knows but him.
-</div>
-
-<div class="curtain" markdown="1">
-The day the ground opened replaces GAZ10's and GAZ13's Blackmoor device and the demon Ooyxblix with the Binding's broken seal; Ulzhai-Khan is TSR's Akkila-Khan, whose patron was a demon lord and is now Hastur.
 </div>
 
 <div class="ledger" markdown="1">
@@ -505,10 +484,6 @@ I have put her two accounts side by side, as I have learned to: two hundred year
 **Aelvorn was born of the shadow elves' prayers** in Starhollow, in 1104 BC, as every people's gods are born. He is no older than that. Only his eldest shamans know it, and they guard the secret closely; the rest of his people believe the hymn.
 </div>
 
-<div class="curtain" markdown="1">
-The shadow elves' history follows GAZ13, with Ixmorra in place of the original's betrayer and Aelvorn, new to this setting, in place of Rafiel and the Refuge of Stone.
-</div>
-
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
 **Who knows.** Aelvorn's eldest shamans know his birth. Surface elves know little of the shadow elves, and want to know less.
@@ -594,10 +569,6 @@ Edrenne, Embermoon 984
 My friend of the sea: yes, it is true. We have the priests' own records, and I have read them; I wish I had not. You ask why Amaret keeps such things. Because a people that remembers only its glories is not remembering. It is advertising. If we keep the names of our gods, we must keep the names of what was done in their temples, too. That is the price of memory, and we pay it.
 </div>
 
-<div class="curtain" markdown="1">
-Nekhara is built on the old Nithia of the Gazetteers, with Egyptian gods from the historical pantheon; the Sabuti are the Hutaakans of GAZ1, and the gnolls' making follows GAZ10.
-</div>
-
 ## The Song of the Hound
 
 <!-- opener: gm43_opener_ford.jpg -->
@@ -660,10 +631,6 @@ I have since bought a written copy, made by Aurelian clerics some four hundred y
 In the Aurelian copy the Sabuti are "the Tuath's allies", who are "forced to withdraw". The gods of the hills are given Aurelian titles. And the raven is a figure of speech. I have read the two side by side, the way I would compare two copies of a contract, and I know which one I believe: the one sung by people whose grandmothers' grandmothers crossed that ford. A copy made by the winners always tidies up the losers' gods.
 
 The rest of the Hound's story, after the raven, is told in *Raised by Prayer*; what answers in his name today, in *When a Prayer Reaches the Wrong Ear*.
-
-<div class="curtain" markdown="1">
-*The Song of the Hound* replaces GAZ1's *Song of King Halav*: Cú Chulainn, Scáthach and the Master of the Hunt stand where Halav, Petra and Zirchev stood, and Cú Chulainn's death bound to a standing stone, with the Morrigan as a raven on his shoulder, comes from the Ulster Cycle.
-</div>
 
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
@@ -752,9 +719,8 @@ Pale, long-eared, from the north, running from a fire. Two hundred years before 
 </div>
 
 <div class="curtain" markdown="1">
-Tavoruk is GAZ14's Atruaghin, and Itzaran stands in for Atziann, who became the Immortal Atzanteotl; the Hollow World is cut. The Xocani and their gods draw on Mesoamerican myth, and should be played with respect.
+The Xocani and their gods draw on Mesoamerican myth, and should be played with respect.
 </div>
-
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
 **Who knows.** Every clan knows Tavoruk's story. A few clan priests know of the pale stranger; no one outside the clans does, and only Tezcatlipoca's priests know his name.
@@ -828,10 +794,6 @@ I wrote back that I was glad for him. I was.
 **Amaret**, on the Isle of Daybreak, kept the gods alive, though poor and small, and it was soon a province of Caelanthe and is a subject kingdom still. The Sabuti, who were never Nekharans, kept their own god. Everyone else forgot. The Sahruni took up the gods of the desert's oases, and live beside the ruins of a faith that destroyed their ancestors. The Tuath had already turned to gods of their own.
 
 And on my own islands, Maldred's people kept his teachings and lost his god's name. But I said I would not speak of that again.
-
-<div class="curtain" markdown="1">
-The Forgetting replaces Nithia's erasure by the Immortals. Nyarlathotep's pharaoh echoes Lovecraft's, who "came out of Egypt" and "looked like a Pharaoh".
-</div>
 
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
@@ -913,10 +875,6 @@ I thought so for years. I like Aurelion: its ports are honest, its coin is good,
 Andrion was crowned the first Emperor of Aurelion, conquered the two kingdoms whose kings he had killed, and had a dwarf of Deepcairn design his palace, which is still standing and still magnificent. Both empires came out of the war ruined, and both recovered. A thousand years later they are still each other's oldest enemy, and still trading, because no one has ever found a way to make war pay as well as commerce.
 
 So the year this ledger is written, the year Aurelion's millennium is being celebrated in every port I know, counts a thousand years from a murder. I find I do not mind as much as I should. Most ledgers, if you go back far enough, begin with something no one wants to look at.
-
-<div class="curtain" markdown="1">
-Aurelion is TSR's Thyatis and Caelanthe its Alphatia; Andrion I and Cassian are Zendrolion I and Lucinius Trenzantenbium of *Dawn of the Emperors*, whose crowning murder is the original's.
-</div>
 
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
@@ -1006,10 +964,6 @@ My friend of the sea: can any fire be kept alight for thirty-four centuries? The
 The queen, who reads your letters now as a matter of course, asks me to tell you that you spell *Morathine* three different ways.
 </div>
 
-<div class="curtain" markdown="1">
-The Morathine replace GAZ3's Flaems, who were an Alphatian faction from another world; their discovery of the Radiance is cut. Haalendoorn and Brael are GAZ3's Vlaardoen and Braejr. Kakatal, the Fire Lord, comes from the Melnibonéan pantheon of *Deities & Demigods*.
-</div>
-
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
 **Who knows.** Every Morathine knows whose servants their ancestors were, and boasts of it. Only a few adepts wonder whose fire they keep, and Caelanthe has always suspected all of them.
@@ -1087,10 +1041,6 @@ Edrenne, Bloommoon 994
 {: .dateline }
 
 My friend of the sea: Caelanthe tolerates our gods and went to war over a fire, and you find that strange. Our gods are small, and they are grateful. The Caelanthines have read the same old books as I have, and they know whose fire it was that the Pale Lords kept. They are not tolerant, my friend. They are frightened, and they are frightened of the right thing.
-</div>
-
-<div class="curtain" markdown="1">
-Irzhaldan is GAZ3's Halzunthram, whose Alphatian protectorate was colonial; here it is a war on Ysari heresy. Lord Veyre is Lord Alexander Glantri, and Braestan is Braastar. The plague is no longer Yagrai's; it is Hastur's.
 </div>
 
 <div class="ledger" markdown="1">
@@ -1175,9 +1125,8 @@ My friend of the sea: can a people pray a man into a god? My temple teaches that
 </div>
 
 <div class="curtain" markdown="1">
-Al-Sahir is GAZ2's Al-Kalim, and the Nashid is its Nahmeh. His pilgrimage to the Old Man of the Sea and his artifact of time travel are cut: here the oasis gods are the whole of his faith, and his road to eternity runs through his people's prayers. Like the Gazetteer, we keep the Emirates' faith our own invention and move it no closer to any real one.
+We keep the Emirates' faith our own invention and move it no closer to any real one.
 </div>
-
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
 **Who knows.** Al-Sahir himself, and no one in Qasirah. Manat, the goddess who keeps Qasirah's dead, knows only that his soul has been overdue since 900 AC.
@@ -1255,10 +1204,6 @@ My friend of the sea: my temple holds that a man who gives up his name gives up 
 The queen, to whom I read your account, says she has seen a great many empires saved by men like him, and that their grandsons never keep them. I did not ask how many she meant. She was smiling.
 </div>
 
-<div class="curtain" markdown="1">
-Galerius is Thincol the Brave of *Dawn of the Emperors*, Severina is Gabriela, and his northern birthplace is Oceansend. His hard heart and her sorrow come from the boxed set's DM's Sourcebook, which says of his rescue of the empire that his motives were hardly noble but his deeds were real.
-</div>
-
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
 **Who knows.** Severina, her children, and the palace servants who have watched her for forty years. The city still sings the love story.
@@ -1334,10 +1279,6 @@ I have found, in the lower archive, a shelf that I think will interest you more 
 
 <div class="truth" markdown="1">
 **What may come.** Hesper's peace is less safe than she thinks. Some futures are already in motion: war between humans and orcs in the Shattered Reach around 1020 AC; the Nasab rising in Qasirah around 1050 AC; Vesthavn's crown fought over around 1150 AC; and in 1200 AC the war of the Veiled Master, Nyarlathotep's high priest, against Callowmere. None of it is fixed.
-</div>
-
-<div class="curtain" markdown="1">
-1000 AC is the year the original Gazetteers share as their present. The futures in the truth box come from GAZ2, GAZ7 and GAZ10, and from modules X4, X5 and X10; the Master of the Desert Nomads is theirs; calling him the Veiled Master and making him Nyarlathotep's priest are ours.
 </div>
 
 <div class="ledger" markdown="1">
