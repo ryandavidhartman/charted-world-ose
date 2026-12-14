@@ -418,6 +418,7 @@ def document(index_body):
     <div class="bottom">
       <div class="tagline">A Ledger of the Charted World</div>
       <div class="blurb">The world beyond the world, its ages, lands, relics, mysteries and secrets, in the year 1000 AC.</div>
+      <div class="rules">Rules: Old School Renaissance compatible</div>
     </div>
   </div>
 </section>

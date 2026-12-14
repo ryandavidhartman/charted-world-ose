@@ -9,7 +9,7 @@ Hesper Cadwell, *A Ledger of the Charted World*
 
 This is the referee's book for the March of Valdren. Your players have the *Player's Guide*, which is the March as its people believe it to be. This book is the March as it is: who wants what and what they will do to get it, which of the rumors are true, where the dead walk and why, and what will happen this year if nobody interferes. Keep it from the players. Finding out is most of the fun.
 
-**What you need.** The Old-School Essentials rules; the Charted World *Player's Guide* and the Valdren *Player's Guide*, which this book never repeats; and *Gods of the Charted World*, for the powers of any god and their clerics. The Charted World *DM's Book* is not needed, though it tells what lies under the whole world, and this book points to it where it matters.
+**What you need.** A set of OSR rules; the Charted World *Player's Guide* and the Valdren *Player's Guide*, which this book never repeats; and *Gods of the Charted World*, for the powers of any god and their clerics. The Charted World *DM's Book* is not needed, though it tells what lies under the whole world, and this book points to it where it matters.
 
 ### The March in 1000 AC
 
@@ -63,4 +63,4 @@ The clock starts at step 1 when play begins on 1 Dawnmoon 1000. *The Year Withou
 
 ### The usual things
 
-Dates are AC, after the crowning of Aurelion's first emperor, in the setting's calendar of twelve moons, Dawnmoon to Frostmoon. Titles in italics, like *The Wild Places*, are chapters of this book; titles in the players' book say so. Stat blocks use OSE's format. A **special service** is a dangerous job a judge offers a convict instead of punishment (see the players' book); Ruadhán's are in *More Adventures*.
+Dates are AC, after the crowning of Aurelion's first emperor, in the setting's calendar of twelve moons, Dawnmoon to Frostmoon. Titles in italics, like *The Wild Places*, are chapters of this book; titles in the players' book say so. Stat blocks use the standard OSR format. A **special service** is a dangerous job a judge offers a convict instead of punishment (see the players' book); Ruadhán's are in *More Adventures*.

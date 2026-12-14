@@ -6,7 +6,7 @@ Oct 14, 2026 · @Ryan Hartman
 
 *Every road in the Charted World passes a shrine. A Northman pours ale for Thor before his longship leaves the fjord. An Aurelian senator burns incense to Zeus before he rises to speak. A Torghul herder flicks drops of mare's milk to the sky at every dawn, and in the canyons of the Shattered Reach, orc shamans paint the unwinking eye of Gruumsh in blood. The gods are everywhere, and they are not the same gods.*
 
-This book gathers them all. It gives every land of the Charted World its pantheon: the greater gods, lesser gods, and demigods its people honor, the heroes who walk in their stories, and the beasts and spirits that serve them. Every one of them has stats for Old-School Essentials, and the powers each land honors most are described in full, for play.
+This book gathers them all. It gives every land of the Charted World its pantheon: the greater gods, lesser gods, and demigods its people honor, the heroes who walk in their stories, and the beasts and spirits that serve them. Every one of them has stats for OSR games, and the powers each land honors most are described in full, for play.
 
 ### In the Beginning
 
@@ -35,7 +35,7 @@ The gods were born from mortal prayer, and they live on it still. Much of what t
 - **Mortals can become gods.** When a great hero is honored widely enough, the prayers can raise them up. Tavoruk is the best-known example; Cú Chulainn and Grokhar are others.
 - **The gods did not make the world.** They won it, and they know it. Most of them fear two things above all: that the Unmade will wake, and that the Maker will return.
 
-The gods' dependence on worship is a game rule as well as lore; see **Where the gods are strong** in Using Deities in OSE.
+The gods' dependence on worship is a game rule as well as lore; see **Where the gods are strong** in Using Deities in Play.
 
 ### Faith in the Charted World
 
@@ -45,7 +45,7 @@ The gods in this book are not monsters to be slain. Their stats exist so the ref
 
 ### How to use this book
 
-- **Using Deities in OSE** gives the rules every divine being follows: the four tiers of divine power, the powers all gods share, and how to read a stat block.
+- **Using Deities in Play** gives the rules every divine being follows: the four tiers of divine power, the powers all gods share, and how to read a stat block.
 - **Pantheons of the Charted World** shows which gods each land honors.
 - **The pantheon chapters**, one for each land or people, give every god a stat block, a description, its powers, and notes for its clerics, along with the heroes, holy beasts, and magic items of its myths. Many chapters add rules and adventure hooks of their own, such as mana and kapu in Corallis or the Mandate of Heaven on the steppe.
 - **The Lords of Death** describes the council that rules the Land of the Dead, and **The Dragon Powers** the two great dragons, Tiamat and Bahamut.
@@ -55,7 +55,7 @@ The gods in this book are not monsters to be slain. Their stats exist so the ref
 
 ### Sources
 
-Most of these gods began in *Deities & Demigods* (TSR, 1980). They are converted here to OSE and rewritten for the Charted World. Three pantheons are new to this book: the Hawaiian akua of Corallis, the Tengri sky faith of the Torghul, and the oasis gods of Qasirah, together with the Path of the Lamp, an original reform faith. The thirteen lesser lords of Chaos are also new; only their names come from the original book. The story of the Maker, the Unmade, and gods born of prayer is new as well; the Unmade are the book's Cthulhu Mythos, recast for the Charted World. The heroes of Michael Moorcock's and Fritz Leiber's stories have been left out, and the two wizards of Leiber's tales appear under new names.
+Most of these gods began in *Deities & Demigods* (TSR, 1980). They are converted here to OSR rules and rewritten for the Charted World. Three pantheons are new to this book: the Hawaiian akua of Corallis, the Tengri sky faith of the Torghul, and the oasis gods of Qasirah, together with the Path of the Lamp, an original reform faith. The thirteen lesser lords of Chaos are also new; only their names come from the original book. The story of the Maker, the Unmade, and gods born of prayer is new as well; the Unmade are the book's Cthulhu Mythos, recast for the Charted World. The heroes of Michael Moorcock's and Fritz Leiber's stories have been left out, and the two wizards of Leiber's tales appear under new names.
 
 ### A word on real faiths
 
@@ -67,7 +67,7 @@ In TSR's official Known World, divine power belongs to the Immortals, mortals wh
 
 <!-- plate: 260_plate_shape_of_the_world.png -->
 
-## Using Deities in OSE
+## Using Deities in Play
 
 Nearly every divine being in this book belongs to one of four tiers, and the tier sets its baseline numbers. The few that do not (the titans, the two wizards the Seven-Eyed Gossip and the Eyeless Witch, and the two Dragon Powers) give every number in their own blocks. Individual gods vary within the ranges below, except Armor Class: each god keeps the AC its myth gives it, so the AC column shows only what is typical.
 
@@ -78,7 +78,7 @@ Nearly every divine being in this book belongs to one of four tiers, and the tie
 | Demigod | 0 to −2 \[19 to 21\] | 15–19 | 6 \[+13\] | 4 / 4 / 4 / 4 / 5 | 25% | +1 or better weapons | 1 hp per round |
 | Hero | By class | By class level | By class | By class | None, unless noted | Any weapon | None |
 
-These THAC0 values are a house rule and run past the standard OSE attack tables on purpose. Morale is 12 for all gods and demigods, and none of them is worth experience points.
+These THAC0 values are a house rule and run past the standard attack tables on purpose. Morale is 12 for all gods and demigods, and none of them is worth experience points.
 
 ### Powers common to all gods and demigods
 
@@ -105,7 +105,7 @@ This is why the temples of foreign gods in Callowmere and other trading cities m
 
 ### Ability scores above 18
 
-OSE's modifiers stop at 18. Gods use this extension.
+The standard modifiers stop at 18. Gods use this extension.
 
 | Score | Modifier |
 | --- | --- |
@@ -116,7 +116,7 @@ OSE's modifiers stop at 18. Gods use this extension.
 
 ### Reading a divine stat block
 
-Each god uses the OSE monster format with a few extra lines:
+Each god uses the standard OSR monster format with a few extra lines:
 
 **Name** (Title) · *Tier* · Alignment
 
@@ -124,23 +124,23 @@ AC −4 \[23\], HD 28 (224 hp), Att 1 × weapon (damage), THAC0 2 \[+17\], MV 12
 
 **S** 22 **I** 20 **W** 21 **D** 18 **C** 22 **Ch** 23
 
-**Casts as:** the class and level whose spell table the god uses. Gods above OSE's level caps cast from the top row of the table, plus the spell-like powers listed.
+**Casts as:** the class and level whose spell table the god uses. Gods above the standard level caps cast from the top row of the table, plus the spell-like powers listed.
 
 **Spheres:** what the god governs. **Symbol:** the holy symbol. **Worshippers:** who prays to them.
 
-A description, special powers, and **Clerics** notes (requirements, favored weapon, taboos, and granted powers) follow each block. Spell references assume the *OSE Player's Book*. A god's own powers sometimes name a spell from older editions that OSE lacks (*power word stun*, *meteor swarm* and the like); the referee adjudicates these by their names, and treats magic items from older editions (a *staff of withering*, a *luckstone*, a *vorpal sword*, a *rod of rulership*) the same way, as the nearest OSE item.
+A description, special powers, and **Clerics** notes (requirements, favored weapon, taboos, and granted powers) follow each block. Spell references assume the standard OSR spell lists. A god's own powers sometimes name a spell from older editions that the core rules lack (*power word stun*, *meteor swarm* and the like); the referee adjudicates these by their names, and treats magic items from older editions (a *staff of withering*, a *luckstone*, a *vorpal sword*, a *rod of rulership*) the same way, as the nearest standard item.
 
 **Rules for every stat block.**
 
 - **Hit points are the god's own.** A god's hp come from its myth, and its HD only sets its tier and saves; the two need not agree (Ra has 300 hp at HD 24). Use the hp.
 - **"Fights as"** names a class whose abilities the god has (a ranger's tracking, a thief's backstab). Its attack roll is always the THAC0 in its block.
 - **"3 attacks every 2 rounds"** means two attacks in odd rounds and one in even rounds.
-- **A weapon with no damage given** deals its OSE damage, plus the god's Strength bonus and any magic bonus.
+- **A weapon with no damage given** deals its standard damage, plus the god's Strength bonus and any magic bonus.
 - **Spell immunity, regeneration and the weapons that can harm a god** are the tier's, unless the god's block or powers say otherwise. An entry mentions them only when they differ.
 
 ### Favored weapons
 
-This is a house rule new to this book. A cleric or druid may use their god's favored weapon as well as the weapons their class allows. Where a god's weapon is one OSE does not list, use the nearest OSE weapon: a flail or sickle as a mace, a mattock as a war hammer, a trident as a spear.
+This is a house rule new to this book. A cleric or druid may use their god's favored weapon as well as the weapons their class allows. Where a god's weapon is one the core rules do not list, use the nearest standard weapon: a flail or sickle as a mace, a mattock as a war hammer, a trident as a spear.
 
 ## Pantheons of the Charted World
 
@@ -179,7 +179,7 @@ No land honors the Unmade. They are served only by hidden cults, which can be fo
 
 Corallis's gods are the akua of Hawaiian belief: four great gods (Kāne, Kanaloa, Kū, and Lono), the fire goddess Pele and her kin, and a host of heroes and spirits. Most are Neutral. This is not a pantheon at war between good and evil. It is a living web of powers that must be kept in balance through offerings, chants, and sacred law.
 
-Corallis's priests are called **kahuna**, meaning masters of a sacred craft. In OSE they use the cleric class. A kahuna serves one god, but every Wailani honors all four great gods and their own family's guardian spirit.
+Corallis's priests are called **kahuna**, meaning masters of a sacred craft. In play they use the cleric class. A kahuna serves one god, but every Wailani honors all four great gods and their own family's guardian spirit.
 
 ### Mana and kapu
 
@@ -473,7 +473,7 @@ The Torghul build no temples. They worship under the open sky, at **ovoo** (ston
 
 ### Shamans
 
-Torghul priests are shamans: **böö** if men, **udgan** if women. They use the **Shaman** class, a variant of the OSE druid that also serves the Tavoruk clans. The class and both playable versions are in the Player's Guide, *Appendix: The Shaman*: alignment as the god allows, the drum as holy symbol, turning spirits instead of undead, the spirit journey to Ülgen or Erlik Khan at 7th level (once a month), and the druid's spell list with a few spells swapped. The shadow-elf and humanoid shamans are NPC versions, in the DM's Book, *Appendix D: NPC Shaman Classes*.
+Torghul priests are shamans: **böö** if men, **udgan** if women. They use the **Shaman** class, a variant of the standard druid that also serves the Tavoruk clans. The class and both playable versions are in the Player's Guide, *Appendix: The Shaman*: alignment as the god allows, the drum as holy symbol, turning spirits instead of undead, the spirit journey to Ülgen or Erlik Khan at 7th level (once a month), and the druid's spell list with a few spells swapped. The shadow-elf and humanoid shamans are NPC versions, in the DM's Book, *Appendix D: NPC Shaman Classes*.
 
 ### The ninety-nine tenggeri
 
@@ -707,7 +707,7 @@ Qasirah's old faith is the **Pantheon of the Oasis Cities**, drawn from the pre-
 
 The gods of the Oasis Cities are city and caravan gods. Each great temple holds a **betyl**, a sacred standing stone in which its god dwells, and the temples grow rich on caravan offerings and on the water of the sacred springs. Al-Qasir's oasis spring is sacred to Yarhibol, and his priests collect a toll from every caravan that drinks there.
 
-Priests of the old faith use the OSE cleric class. Every temple is also a market, a bank, and a court, so a high priest is as much a merchant prince as a holy figure.
+Priests of the old faith use the cleric class. Every temple is also a market, a bank, and a court, so a high priest is as much a merchant prince as a holy figure.
 
 ### Bel
 
@@ -941,7 +941,7 @@ Arsu and Azizu are twin riders who guard the caravan roads, one at dusk and one 
 
 ### Spirits of the sands
 
-**Djinn.** The desert is full of djinn, some kindly, most proud and dangerous. Use the OSE djinni for the noble kind and the efreeti for the cruel. Djinn honor oaths sworn by Bel, and an old priest may know the binding words for a particular djinni.
+**Djinn.** The desert is full of djinn, some kindly, most proud and dangerous. Use the standard djinni for the noble kind and the efreeti for the cruel. Djinn honor oaths sworn by Bel, and an old priest may know the binding words for a particular djinni.
 
 **Ghul.** AC 6 \[13\], HD 3, Att 2 × claw (1d4 + paralysis) and 1 × bite (1d6), THAC0 17 \[+2\], MV 90' (30'), SV D12 W13 P14 B15 S16, ML 9, AL Chaotic, XP 65. Shapeshifting desert ghouls that lure travelers away from the road in the form of a lost companion or a stray animal, then feed on them. Unlike ghouls, they are living spirits, and only lampkeepers can turn them. They fear iron and the name of Allat.
 
@@ -960,7 +960,7 @@ The Path does not deny the old gods exist. It teaches that they are powers, not 
 3. **The Open Door.** Every guest is owed three days of shelter and bread, asked no questions.
 4. **The Truth Spoken.** No oath is needed from someone who never lies, and no temple is needed by someone who keeps the first three flames.
 
-**Lampkeepers.** The Path's teachers are called lampkeepers. They use the OSE cleric class, with these changes:
+**Lampkeepers.** The Path's teachers are called lampkeepers. They use the cleric class, with these changes:
 
 - Lampkeepers draw their power from the Lamp itself, not from a god. Its followers say the Lamp is the Maker's own light; whether that is true, no one knows. In the cosmology of TSR's official Known World, an Immortal of light may stand behind the movement, unknown to its followers.
 - A lampkeeper's holy symbol is their lamp. If its flame is ever used to light something stolen, they lose their spells until they atone.
@@ -1489,7 +1489,7 @@ The phoenix watched the making of the world, and it stands for an everlasting li
 
 The gods of the elves, dwarves, halflings, gnomes, and humanoids are converted from *Deities & Demigods* with this book's rules. Each keeps the book's hit points, damage, spell immunity, and class levels, with HD clamped to its tier. Where the book prints a Charisma below 3, it is listed here as 3. These gods rarely have human worshippers, and their shamans and clerics advance only to the low levels noted for each.
 
-A demihuman played as a race-class cannot be a cleric. Referees who want demihuman clergy can allow it using the *OSE Player's Book*'s separate race and class rules, capped at the level given for each god.
+A demihuman played as a race-class cannot be a cleric. Referees who want demihuman clergy can allow it using the optional rules for choosing race and class separately, capped at the level given for each god.
 
 ### Demihuman gods
 
@@ -1801,7 +1801,7 @@ Yondalla has two aspects. As the **Provider**, she makes barren things fertile, 
 
 These gods rule the outcasts and monsters of the Shattered Reach. They hate each other almost as much as they hate the demihumans, and the endless spirit war between Gruumsh's orcs and Maglubiyet's goblins is a mirror of the tribal raids in the badlands.
 
-Humanoid shamans use the Shaman class (see the DM's Book, *Humanoid shamans*) or the cleric class. They gain hit points and fighting ability as they rise in level, as *Deities & Demigods* describes; in OSE, use the creature's own HD and add 1 HD per 2 shaman levels. Their gods answer them; the Unmade sometimes answer instead, when a shaman reaches too deep.
+Humanoid shamans use the Shaman class (see the DM's Book, *Humanoid shamans*) or the cleric class. They gain hit points and fighting ability as they rise in level, as *Deities & Demigods* describes; in play, use the creature's own HD and add 1 HD per 2 shaman levels. Their gods answer them; the Unmade sometimes answer instead, when a shaman reaches too deep.
 
 ### Gruumsh
 
@@ -2659,7 +2659,7 @@ Thrym is the leader and god of the frost giants. Like Surtur, he waits for the d
 
 ### Heroes and servants of the gods
 
-Heroes use their class stats rather than the divine tiers. Where *Deities & Demigods*' class level is above the OSE cap, the hero uses the cap's attack and save values.
+Heroes use their class stats rather than the divine tiers. Where *Deities & Demigods*' class level is above the standard level cap, the hero uses the cap's attack and save values.
 
 ### The Valkyries
 
@@ -3479,7 +3479,7 @@ Circe caught Odysseus and his crew, turned the crew into pigs, and fell in love 
 
 ### Creatures of the Greek world
 
-Unique creatures have no XP value. Greater and lesser cyclopes use the OSE XP table for their HD and special abilities.
+Unique creatures have no XP value. Greater and lesser cyclopes use the standard XP table for their HD and special abilities.
 
 ### The White Eagle of Zeus
 
@@ -3539,7 +3539,7 @@ These 100' giants have a hundred arms and fifty heads each, and are bitter enemi
 
 ### Greater cyclops
 
-AC −4 \[23\], HD 15\*\*, Att 1 × weapon (7d6), THAC0 9 \[+10\], MV 150' (50') / swim 150' (50'), SV D4 W5 P6 B5 S8, ML 10, AL Neutral, XP by the OSE table, NA 1d4
+AC −4 \[23\], HD 15\*\*, Att 1 × weapon (7d6), THAC0 9 \[+10\], MV 150' (50') / swim 150' (50'), SV D4 W5 P6 B5 S8, ML 10, AL Neutral, XP by the standard table, NA 1d4
 
 Greater cyclopes were a gift to Hephaestus from his mother Hera. They are far more intelligent than lesser cyclopes and serve the smith god in his mountain and in undersea caves near the shores of great cities. They spend most of their time making magical arms and armor, such as *javelins of lightning*. Each wears a personal suit of magical scale mail.
 
@@ -3547,7 +3547,7 @@ Greater cyclopes were a gift to Hephaestus from his mother Hera. They are far mo
 
 ### Lesser cyclops
 
-AC 2 \[17\], HD 13\*, Att 1 × club (6d6) or boulder (4d10), THAC0 10 \[+9\], MV 150' (50'), SV D4 W5 P6 B5 S8, ML 9, AL Chaotic, XP by the OSE table, NA 1d2
+AC 2 \[17\], HD 13\*, Att 1 × club (6d6) or boulder (4d10), THAC0 10 \[+9\], MV 150' (50'), SV D4 W5 P6 B5 S8, ML 9, AL Chaotic, XP by the standard table, NA 1d2
 
 Lesser cyclopes are extremely ugly hill giants with a single eye under a heavy brow, created by Poseidon. They usually live alone on islands and react violently to any mortal who disturbs them. The Mistveil Isles or the outer isles of Corallis are natural homes for them.
 
@@ -3567,7 +3567,7 @@ Aurelian officials call the Old Faith the Church of Tuathia. The **Birth-Mothers
 
 ### The druids
 
-Most Celtic clergy are druids. In OSE they use the druid class from the *OSE Player's Book*. They are an elite, set apart from other people, and marry only within their order.
+Most Celtic clergy are druids. In play they use the standard druid class. They are an elite, set apart from other people, and marry only within their order.
 
 **Groves.** Druids hold their rites in woods made holy by planting mistletoe and holly, often around deep wells or pits for offerings. Only in a grove can a druid use *commune with nature*. Each grove is guarded by wild boars under the druids' control; the greater the grove, the larger the pack.
 
@@ -4339,7 +4339,7 @@ Like every pantheon, these gods were born of their peoples' prayers in the War o
 
 ### The faith in play
 
-**The priesthood.** Mistveil clerics use the OSE cleric class. They are the elite of the islands: even the lowest cleric has absolute authority over the common people, and a cleric of higher level may give orders to any lower cleric of the same god. The different sects must usually work together, but there is a great deal of secret infighting among them.
+**The priesthood.** Mistveil clerics use the cleric class. They are the elite of the islands: even the lowest cleric has absolute authority over the common people, and a cleric of higher level may give orders to any lower cleric of the same god. The different sects must usually work together, but there is a great deal of secret infighting among them.
 
 **Pyramids and rites.** Every temple is a stepped pyramid with entrances at the base on all four sides and an altar at its top. Rites are held every 20 days, and the people are forced to attend. Sacrifices take many forms: food in spring and autumn, and captives before and after battles and during the rainy season.
 
@@ -5090,7 +5090,7 @@ Every immigrant people brings its gods to Veyrecourt, and they survive behind th
 
 ### Creatures of Law and Chaos
 
-Unique creatures have no XP value. The others use the OSE XP table for their HD and special abilities. Many come from other planes and are summoned by sorcerers, which makes them natural servants and guardians for Veyrecourt's princes.
+Unique creatures have no XP value. The others use the standard XP table for their HD and special abilities. Many come from other planes and are summoned by sorcerers, which makes them natural servants and guardians for Veyrecourt's princes.
 
 ### Assassinator of the Gods
 
@@ -5100,13 +5100,13 @@ This terrible humanoid has 50' wings covered with peacock-like feathers. The god
 
 ### Clakar
 
-AC 4 \[15\], HD 8, Att 2 × claw (1d12), THAC0 12 \[+7\], MV 60' (20') / fly 180' (60'), SV D8 W9 P10 B10 S12, ML 12, AL Chaotic, XP by the OSE table, NA 1d4
+AC 4 \[15\], HD 8, Att 2 × claw (1d12), THAC0 12 \[+7\], MV 60' (20') / fly 180' (60'), SV D8 W9 P10 B10 S12, ML 12, AL Chaotic, XP by the standard table, NA 1d4
 
 Clakars look like winged apes, 8' tall, and make perfect guards. Magical fear cannot affect them, and they are never surprised. If both claws hit one opponent, they rend for an extra 1d8 damage. Spell immunity 25%.
 
 ### Dharzi hunting dog
 
-AC 4 \[15\], HD 5, Att 2 × claw (1d4) and 1 × bite (2d6), THAC0 15 \[+4\], MV 150' (50'), SV D10 W11 P12 B13 S14, ML 9, AL Neutral, XP by the OSE table, NA 3d4
+AC 4 \[15\], HD 5, Att 2 × claw (1d4) and 1 × bite (2d6), THAC0 15 \[+4\], MV 150' (50'), SV D10 W11 P12 B13 S14, ML 9, AL Neutral, XP by the standard table, NA 3d4
 
 Created by a long-dead race of wizards, these beasts are half bird and half dog, with the legs and body of a wolfhound and the talons and head of a giant hawk. They are flawless trackers, able to follow a scent up to a week old, and hunt in packs.
 
@@ -5116,19 +5116,19 @@ These dragons come in many colors, but in nearly every way they are like red dra
 
 ### Elenoin
 
-AC 6 \[13\], HD 10 (55 hp), Att 3 attacks every 2 rounds × two-handed sword (1d10), THAC0 11 \[+8\], MV 120' (40'), SV D6 W7 P8 B8 S10, ML 11, AL Neutral, XP by the OSE table, NA 20d10
+AC 6 \[13\], HD 10 (55 hp), Att 3 attacks every 2 rounds × two-handed sword (1d10), THAC0 11 \[+8\], MV 120' (40'), SV D6 W7 P8 B8 S10, ML 11, AL Neutral, XP by the standard table, NA 20d10
 
 When summoned, the Elenoin appear as tall women with flaming red hair and shark-like teeth, who whirl two-handed swords to deadly effect. They fight as 10th-level fighters and fear no enemy except the Grahluks, who come from the same plane. Whenever Elenoin are summoned to the mortal world, there is a 5% chance Grahluks appear at the same time to fight them, even if no one called them. If they do, the Elenoin abandon whatever they were doing to fight their hereditary enemies. Spell immunity 25%.
 
 ### Grahluk
 
-AC −2 \[21\], HD 15 (70 hp), Att 1 × weapon or fist (3d6), THAC0 9 \[+10\], MV 150' (50'), SV D4 W5 P6 B5 S8, ML 12, AL Neutral, XP by the OSE table, NA 20d10
+AC −2 \[21\], HD 15 (70 hp), Att 1 × weapon or fist (3d6), THAC0 9 \[+10\], MV 150' (50'), SV D4 W5 P6 B5 S8, ML 12, AL Neutral, XP by the standard table, NA 20d10
 
 Grahluks are the mortal enemies of the Elenoin, and travel from their home plane only to fight them. They look like giant, very broad, ape-like humanoids, 10' tall, with Strength 22. In battle they use nets, shields, and ropes of tremendous strength, as well as their fists. Their only goal in life is the death of the Elenoin, and after defeating them in any battle, the Grahluks kill themselves. Spell immunity 90%.
 
 ### Kelmain
 
-AC 2 \[17\], HD by level (see below), Att 1 × broadsword, MV 120' (40'), SV as fighters of their level, ML 12, AL Neutral, XP by the OSE table
+AC 2 \[17\], HD by level (see below), Att 1 × broadsword, MV 120' (40'), SV as fighters of their level, ML 12, AL Neutral, XP by the standard table
 
 The Kelmain are a savage race from another dimension. They have golden skin that seems carved from rock, square eyes, and golden armor, and usually wield golden broadswords. They are immune to petrification and paralysis. When summoned, they fight in the summoner's world until the battle is won, then keep the land they fought for.
 
@@ -5148,7 +5148,7 @@ So 10,000 Kelmain troops are led by one 8th-level leader, two 7th, ten 6th, fort
 
 ### Mist giant
 
-AC −6 \[25\], HD 12, Att 4 × talon (3d6), THAC0 10 \[+9\], MV 90' (30'), SV D6 W7 P8 B8 S10, ML 10, AL Chaotic, XP by the OSE table, NA 1
+AC −6 \[25\], HD 12, Att 4 × talon (3d6), THAC0 10 \[+9\], MV 90' (30'), SV D6 W7 P8 B8 S10, ML 10, AL Chaotic, XP by the standard table, NA 1
 
 Mist giants are strange, evil swamp-dwellers with white, fog-like bodies. They have a shapeless head with yellow eyes on top, and four arms ending in long talons, while their lower body forms a giant snaky mass that slithers over bogs and water. They are rarely seen in fog or mist (90% invisible) and make no sound there, and they surprise their prey on 1–5 on 1d6 in fog. Only +2 or better weapons can hit them. The Mirefen would suit them well.
 
@@ -5160,19 +5160,19 @@ Mordagz was once a lord of Chaos, but he defied the more powerful lords and was 
 
 ### Myyrrhn
 
-AC 8 \[11\], HD 4, Att 1 × sword, THAC0 16 \[+3\], MV 120' (40') / fly 240' (80'), SV D10 W11 P12 B13 S14, ML 8, AL Lawful, XP by the OSE table, NA 3d10
+AC 8 \[11\], HD 4, Att 1 × sword, THAC0 16 \[+3\], MV 120' (40') / fly 240' (80'), SV D10 W11 P12 B13 S14, ML 8, AL Lawful, XP by the standard table, NA 3d10
 
 The Myyrrhn are winged humanoids with hawk-like faces and a 10' wingspan. They love fighting in the air and try to avoid fighting on the ground. When reduced to less than 5 hp, they fly away and leave their comrades to finish the battle. Their hereditary enemies are giant owls. Spell immunity 5%.
 
 ### Nihrain horse
 
-AC −2 \[21\], HD 10, Att 2 × hoof (1d10) and 1 × bite (2d4), THAC0 11 \[+8\], MV 240' (80'), SV D6 W7 P8 B8 S10, ML 10, AL Neutral, XP by the OSE table, NA 1
+AC −2 \[21\], HD 10, Att 2 × hoof (1d10) and 1 × bite (2d4), THAC0 11 \[+8\], MV 240' (80'), SV D6 W7 P8 B8 S10, ML 10, AL Neutral, XP by the standard table, NA 1
 
 These great black stallions shift into the Ethereal Plane at random moments, so any successful hit on one has a 25% chance of doing no damage. They can gallop for up to 48 hours without rest, crossing water and land alike and flying over chasms and other obstacles. They are lent only to mortals in the direct service of the great forces of Neutrality. Spell immunity 25%.
 
 ### Oonai
 
-AC −2 \[21\], HD 10, Att by form, THAC0 11 \[+8\], MV 120' (40'), SV D6 W7 P8 B8 S10, ML 10, AL Neutral, XP by the OSE table, NA 1d4
+AC −2 \[21\], HD 10, Att by form, THAC0 11 \[+8\], MV 120' (40'), SV D6 W7 P8 B8 S10, ML 10, AL Neutral, XP by the standard table, NA 1d4
 
 Oonai are natural shapechangers, fully able to use the non-magical powers of whatever monster or beast they turn into. They attack one at a time, the most powerful first. Although they cannot become monsters of more than 10 HD, they always keep their own AC and hit points, whatever their form. No one knows what their true form looks like.
 
@@ -5184,13 +5184,13 @@ Quaolnargn is a giant toad-shaped demon from the Abyss. It is immune to petrific
 
 ### Vampire tree
 
-AC 0 \[19\], HD 12, Att up to 10 leaves (2d4 each), THAC0 10 \[+9\], MV leaves only, 120' (40'), SV D6 W7 P8 B8 S10, ML 12, AL Chaotic, XP by the OSE table, NA 1d20
+AC 0 \[19\], HD 12, Att up to 10 leaves (2d4 each), THAC0 10 \[+9\], MV leaves only, 120' (40'), SV D6 W7 P8 B8 S10, ML 12, AL Chaotic, XP by the standard table, NA 1d20
 
 Vampire trees attack with their leaves, releasing them to float down and attach themselves to a victim (attacking as a 12 HD monster). Once attached, a leaf sucks blood, dealing 2d4 damage on its first hit and 2d4 more each round after. Each leaf has AC 9 \[10\] and 2 hp, and any blood it has drained is added to its hit points. The leaves return to the tree if a victim travels more than 360' from it, or when the victim has no blood left. A tree can control only 10 leaves at a time. Vampire trees are never surprised. They save vs. fire at −2, take 1 extra point of damage per die of fire, fear fire, and will never send their leaves near flame.
 
 ### Vulture lion
 
-AC 2 \[17\], HD 15, Att 2 × claw (4d6) and 1 × beak (3d6), THAC0 9 \[+10\], MV 150' (50'), SV D4 W5 P6 B5 S8, ML 12, AL Neutral, XP by the OSE table, NA 3d4
+AC 2 \[17\], HD 15, Att 2 × claw (4d6) and 1 × beak (3d6), THAC0 9 \[+10\], MV 150' (50'), SV D4 W5 P6 B5 S8, ML 12, AL Neutral, XP by the standard table, NA 3d4
 
 Created by an ancient race of sorcerers from the stuff of Chaos, these beasts have the body of a lion and the head and talons of a vulture. When summoned from their home plane by someone with the power to command them, they fight fiercely and never check morale. If summoned improperly, they try to kill the summoner and then return home. They are immune to fear. Spell immunity 25%.
 
@@ -5534,23 +5534,23 @@ She advises adventurers, and charges for it: usually the theft of some object, s
 
 ### Creatures
 
-The Cold Woman is unique and has no XP value. The others use the OSE XP table for their HD and special abilities.
+The Cold Woman is unique and has no XP value. The others use the standard XP table for their HD and special abilities.
 
 ### Astral wolf
 
-AC 3 \[16\] (on the Astral Plane), HD 3, Att 1 × bite (2d4), THAC0 17 \[+2\], MV 180' (60'), SV D12 W13 P14 B15 S16, ML 9, AL Chaotic, XP by the OSE table, NA 3d4
+AC 3 \[16\] (on the Astral Plane), HD 3, Att 1 × bite (2d4), THAC0 17 \[+2\], MV 180' (60'), SV D12 W13 P14 B15 S16, ML 9, AL Chaotic, XP by the standard table, NA 3d4
 
 Astral wolves are wolves that died hungry and now roam the wastelands of the Astral Plane, trying to fill their ever-empty bellies. When five or more of them concentrate on a sleeping human in a lonely place, they can drag that human's spirit onto the Astral Plane (save vs. spells to resist). Humans attacked there wake with the wolves' bite marks on their bodies.
 
 ### Behemoth
 
-AC 4 \[15\], HD 15, Att 1 × bite (4d10), THAC0 9 \[+10\], MV 120' (40') / swim 180' (60'), SV D4 W5 P6 B5 S8, ML 10, AL Neutral, XP by the OSE table, NA 1
+AC 4 \[15\], HD 15, Att 1 × bite (4d10), THAC0 9 \[+10\], MV 120' (40') / swim 180' (60'), SV D4 W5 P6 B5 S8, ML 10, AL Neutral, XP by the standard table, NA 1
 
 Picture a killer whale 40' long with four stubby legs instead of fins, and you have a swamp behemoth. These fearsome beasts easily cross water, marsh grass, and quicksand, and always attack the largest creature in a group. A white cousin with thick fur and short claws hunts the snowy north in the worst blizzards, and a jet-black species with much longer legs lives on the plains and in the hills. The Mirefen on Callowmere's southern border is a natural home for them.
 
 ### Bird of Tyaa
 
-AC 7 \[12\], HD 1d4 hp, Att 1 × claw (1d6, 20% poisoned), THAC0 19 \[0\], MV 10' (3') / fly 180' (60'), SV D14 W15 P16 B17 S18, ML 8, AL Chaotic, XP by the OSE table, NA 3d10
+AC 7 \[12\], HD 1d4 hp, Att 1 × claw (1d6, 20% poisoned), THAC0 19 \[0\], MV 10' (3') / fly 180' (60'), SV D14 W15 P16 B17 S18, ML 8, AL Chaotic, XP by the standard table, NA 3d10
 
 These birds are close relatives of the raven, but far more intelligent. They live in mountains and hills. One in five has poisoned claws, from crushing certain deadly berries. They know to strike at exposed parts of the body and attack in dives. They follow the goddess Tyaa.
 
@@ -5566,7 +5566,7 @@ She lures victims into her lair with gems and jewelry scattered around her cave,
 
 ### Devourers
 
-AC 7 \[12\], Magic-user 13 (50 hp), Att 1 × weapon, THAC0 14 \[+5\], MV 150' (50'), SV D8 W9 P8 B11 S8, ML 9, AL Chaotic, XP by the OSE table
+AC 7 \[12\], Magic-user 13 (50 hp), Att 1 × weapon, THAC0 14 \[+5\], MV 150' (50'), SV D8 W9 P8 B11 S8, ML 9, AL Chaotic, XP by the standard table
 
 **S** 15 **I** 19 **W** 5 **D** 17 **C** 19 **Ch** 20
 
@@ -5576,31 +5576,31 @@ The Devourers are aliens of great magical skill from another world, totally preo
 
 ### Ghoul of Nehwon
 
-AC 10 \[9\], HD 3, Att 1 × weapon, THAC0 17 \[+2\], MV 120' (40'), SV D12 W13 P14 B15 S16, ML 9, AL Chaotic, XP by the OSE table, NA 1d100
+AC 10 \[9\], HD 3, Att 1 × weapon, THAC0 17 \[+2\], MV 120' (40'), SV D12 W13 P14 B15 S16, ML 9, AL Chaotic, XP by the standard table, NA 1d100
 
 These ghouls are not undead but a race of living humanoids who are almost entirely transparent, except for their gray bones; they are often mistaken for skeletons. They are 80% invisible in the dark, though once spotted they are easy to keep track of. They enjoy the taste of human flesh and sometimes raid human settlements for loot and food. Some are said to ride ghoulish horses, as transparent as their masters.
 
 ### Leviathan
 
-AC −1 \[20\], HD 40, Att 8 × tentacle (4d10) or crush ship (see below), THAC0 5 \[+14\], MV 90' (30') / swim 150' (50'), SV D4 W5 P6 B5 S8, ML 9, AL Neutral, XP by the OSE table, NA 1
+AC −1 \[20\], HD 40, Att 8 × tentacle (4d10) or crush ship (see below), THAC0 5 \[+14\], MV 90' (30') / swim 150' (50'), SV D4 W5 P6 B5 S8, ML 9, AL Neutral, XP by the standard table, NA 1
 
 This 300' squid-like creature lives on the ocean floor and rises once a year to feed on ships passing over its territory. It cracks a ship open and eats its softer contents. When it grabs a ship or anything else in the water with all eight tentacles, it deals 30 points of hull damage per round. Once it has taken more than half its hit points in damage, it retreats miles under the water.
 
 ### Salt spider
 
-AC 6 \[13\], HD 3, Att 1 × bite (1d8 + poison), THAC0 17 \[+2\], MV 150' (50'), or 180' (60') on webs, SV D12 W13 P14 B15 S16, ML 8, AL Neutral, XP by the OSE table, NA 1d6
+AC 6 \[13\], HD 3, Att 1 × bite (1d8 + poison), THAC0 17 \[+2\], MV 150' (50'), or 180' (60') on webs, SV D12 W13 P14 B15 S16, ML 8, AL Neutral, XP by the standard table, NA 1d6
 
 This huge, ugly spider, about the size of a large pig, has large suction pads on its feet that let it walk over any non-slippery surface. It lives in great salt swamps, where it builds complicated sticky web traps. Its bite is deadly poisonous.
 
 ### Snow serpent
 
-AC 6 \[13\], HD 10, Att 1 × bite (1d10) and constriction (3d10), THAC0 11 \[+8\], MV 90' (30'), SV D6 W7 P8 B8 S10, ML 9, AL Neutral, XP by the OSE table, NA 1
+AC 6 \[13\], HD 10, Att 1 × bite (1d10) and constriction (3d10), THAC0 11 \[+8\], MV 90' (30'), SV D6 W7 P8 B8 S10, ML 9, AL Neutral, XP by the standard table, NA 1
 
 This enormous furred snake, 100' long, often lies in wait near snow-covered mountain trails.
 
 ### Water cobra
 
-AC 8 \[11\], HD 3+3, Att 1 × bite (1d4 + poison), THAC0 16 \[+3\], MV 120' (40'), SV D12 W13 P14 B15 S16, ML 8, AL Neutral, XP by the OSE table, NA 1d8
+AC 8 \[11\], HD 3+3, Att 1 × bite (1d4 + poison), THAC0 16 \[+3\], MV 120' (40'), SV D12 W13 P14 B15 S16, ML 8, AL Neutral, XP by the standard table, NA 1d8
 
 The water cobra is invisible in water, because it can change color to match whatever is beneath it. It lives only in freshwater rivers and creeks. Its bite is poisonous.
 
@@ -5682,7 +5682,7 @@ AC −1 \[20\], HD 19 (229 hp), Att 2 × mace (2d6 +9) or 1 × noose (see below)
 
 Two great dragons stand apart from the other gods, born of the prayers of dragonkind itself, and every dragon in the world owes something to one or the other. **Tiamat** is Chaotic and **Bahamut** is Lawful; their enmity is as old as the War of the Gods. Both remember what the Ysari did to dragonkind.
 
-**Dragon powers in play.** Tiamat and Bahamut are not ranked like the gods. They have the powers common to all gods and demigods (see *Using Deities in OSE*), except that they send no aspects; they can be harmed only by +1 or better weapons, and they do not regenerate.
+**Dragon powers in play.** Tiamat and Bahamut are not ranked like the gods. They have the powers common to all gods and demigods (see *Using Deities in Play*), except that they send no aspects; they can be harmed only by +1 or better weapons, and they do not regenerate.
 
 ### Tiamat
 
@@ -5760,7 +5760,7 @@ No land honors the Unmade. They are served by hidden cults, by the inhuman races
 
 ### Madness (house rule)
 
-OSE has no rules for madness, and the Unmade need them. When an effect in this chapter drives a character mad, the character is **insane** for the time given. An insane character behaves as if under a *confusion* spell in any combat or other moment of stress, and otherwise acts strangely and unreliably; they cannot cast spells, read magic, or use magic items that need concentration. Insanity ends when its time runs out, or sooner with *remove curse* cast by a cleric of 9th level or higher. Permanent madness can be cured only by a *wish* or by the direct intervention of a god.
+The core rules say nothing of madness, and the Unmade need it. When an effect in this chapter drives a character mad, the character is **insane** for the time given. An insane character behaves as if under a *confusion* spell in any combat or other moment of stress, and otherwise acts strangely and unreliably; they cannot cast spells, read magic, or use magic items that need concentration. Insanity ends when its time runs out, or sooner with *remove curse* cast by a cleric of 9th level or higher. Permanent madness can be cured only by a *wish* or by the direct intervention of a god.
 
 ### Cults of the Unmade
 
@@ -5959,7 +5959,7 @@ Sages tell of a great empire whose name is lost, whose gods died when its people
 
 ### Servants and races of the Unmade
 
-These creatures served the Unmade before the gods were born, or were made by them, or crawled up from the deep in their wake. They use the OSE XP table for their HD and special abilities.
+These creatures served the Unmade before the gods were born, or were made by them, or crawled up from the deep in their wake. They use the standard XP table for their HD and special abilities.
 
 **In the Charted World.** The Great Race's frozen cities lie beneath Qasirah's sands, and the Primordial Ones sleep beneath the southern ice.
 
@@ -6319,11 +6319,11 @@ Surtur and Thrym, listed with the Norse gods, are the fire and frost giants' fac
 
 The Babylonian, Sumerian, Chinese, Japanese, Finnish, and Arthurian sections of *Deities & Demigods* are not converted, and the Indian section only in part (the Judge of the Dead and Kesaria's other gods). They could serve lands beyond this map.
 
-## Appendix: Converting AD&D to OSE
+## Appendix: Converting AD&D to OSR Rules
 
-The AD&D stats in *Deities & Demigods* convert to OSE line by line with the rules below. When a converted number feels wrong, the tier table in Using Deities in OSE wins.
+The AD&D stats in *Deities & Demigods* convert to OSR rules line by line with the rules below. When a converted number feels wrong, the tier table in Using Deities in Play wins.
 
-| AD&D entry | OSE conversion |
+| AD&D entry | OSR conversion |
 | --- | --- |
 | Armor Class | Keep the descending number. Add ascending AC in brackets: 19 − AC (AC −4 becomes −4 \[23\]). |
 | Move | Multiply inches by 10 for feet per turn, then divide by 3 for the encounter rate (12" becomes 120' (40')). |
@@ -6333,7 +6333,7 @@ The AD&D stats in *Deities & Demigods* convert to OSE line by line with the rule
 | Saving throws | Use the tier saves. A god whose book entry names a special save weakness keeps it. |
 | Magic resistance | Becomes spell immunity at the same percentage, capped at 90%. |
 | Psionics | Drop the psionic ability points. Keep any psionic disciplines that matter to the god's myth as spell-like powers usable at will or 3 times a day. |
-| Class levels | Map each class to its OSE Advanced equivalent (cleric, druid, fighter, illusionist, magic-user, paladin, ranger, thief, and so on). Levels above the OSE cap cast from the cap's spell table. |
+| Class levels | Map each class to its standard advanced-class equivalent (cleric, druid, fighter, illusionist, magic-user, paladin, ranger, thief, and so on). Levels above the standard cap cast from the cap's spell table. |
 | Alignment | Lawful Good, Lawful Neutral, and most Neutral Good gods become **Lawful**. True Neutral, Chaotic Neutral, and Chaotic Good gods become **Neutral**. Every evil god becomes **Chaotic**, unless it is a tyrant of order, which the referee may keep Lawful; this book keeps Hades Lawful. |
 | Ability scores | Keep them. Use the extended modifier table. |
 | Plane | The book's outer planes become a short line on where the god dwells. Use the Charted World's own cosmology if preferred. |

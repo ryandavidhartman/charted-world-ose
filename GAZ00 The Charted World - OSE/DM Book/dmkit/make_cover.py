@@ -245,9 +245,10 @@ def main():
     gilt_rect(d, lb, 5)
     gilt_rect(d, (lb[0] + 16, lb[1] + 16, lb[2] - 16, lb[3] - 16), 2)
     gilt_text(img, (W / 2, (lb[1] + lb[3]) / 2 + 4), 'Dungeon Master’s Book', lf)
-    gilt_text(img, (W / 2, 2930), 'A Ledger of the Charted World', font('UncialAntiqua-Regular.ttf', 68))
-    gilt_text(img, (W / 2, 3020), 'The world beyond the world, its ages, lands, relics, mysteries and secrets, in the year 1000 AC.',
+    gilt_text(img, (W / 2, 2900), 'A Ledger of the Charted World', font('UncialAntiqua-Regular.ttf', 68))
+    gilt_text(img, (W / 2, 2982), 'The world beyond the world, its ages, lands, relics, mysteries and secrets, in the year 1000 AC.',
               font('EBGaramond-Italic.ttf', 44))
+    gilt_text(img, (W / 2, 3054), 'Rules: Old School Renaissance compatible', font('EBGaramond-Italic.ttf', 36))
     for c in ('tl', 'tr', 'bl', 'br'):
         brass_corner(img, c)
     strap(img, strap_y)

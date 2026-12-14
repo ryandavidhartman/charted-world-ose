@@ -372,7 +372,8 @@ def document(index_body):
     <div class="subtitle">Gods of the Charted World</div>
     <div class="bottom">
       <div class="tagline">A Pantheon of the Charted World</div>
-      <div class="blurb">The gods, demigods, heroes and holy beasts of every land, with stats for Old-School Essentials.</div>
+      <div class="blurb">The gods, demigods, heroes and holy beasts of every land, with stats for OSR games.</div>
+      <div class="rules">Rules: Old School Renaissance compatible</div>
     </div>
   </div>
 </section>

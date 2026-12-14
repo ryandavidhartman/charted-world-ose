@@ -975,7 +975,7 @@ Cheating someone counts as theft, and so does cheating the Duke of his taxes. Tr
 
 ## Appendix: Prices in the March
 
-Everything on the equipment lists in *Old-School Essentials* can be had in Glasshaven at the listed price, and in the other towns most of the time; in a village, ask, and expect to pay more. This appendix prices what those lists leave out: the March's food and beds, its roads and rivers, its hired help, its faiths' services and its own goods. Prices are in the rules' gold, silver and copper pieces. In the March, a gold piece is a **hound**, a silver piece a **tower** and a copper piece a **cub**.
+Everything on the standard OSR equipment lists can be had in Glasshaven at the listed price, and in the other towns most of the time; in a village, ask, and expect to pay more. This appendix prices what those lists leave out: the March's food and beds, its roads and rivers, its hired help, its faiths' services and its own goods. Prices are in the rules' gold, silver and copper pieces. In the March, a gold piece is a **hound**, a silver piece a **tower** and a copper piece a **cub**.
 
 ### Bed and board
 

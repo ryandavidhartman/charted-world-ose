@@ -216,6 +216,7 @@ def document(index_body):
     <div class="bottom">
       <div class="tagline">{BOOK['cover_tagline']}</div>
       <div class="blurb">{BOOK['cover_blurb']}</div>
+      <div class="rules">Rules: Old School Renaissance compatible</div>
     </div>
   </div>
 </section>

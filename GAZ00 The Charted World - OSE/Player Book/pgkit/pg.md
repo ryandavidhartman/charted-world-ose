@@ -27,11 +27,11 @@ The map of the Charted World follows this page. Caelanthe, and Amaret on the Isl
 
 ## Making a character of the Charted World
 
-This chapter tells you about yourself: where you were born, what your class means there, and which god you serve. Use it alongside the Old-School Essentials rules; nothing here replaces them.
+This chapter tells you about yourself: where you were born, what your class means there, and which god you serve. Use it alongside your OSR rules; nothing here replaces them.
 
 ### Making a character at a glance
 
-**Core steps.** These are the steps of the Old-School Essentials rules, with notes for the Charted World.
+**Core steps.** These are the standard steps of OSR character creation, with notes for the Charted World.
 
 1. **Roll your ability scores:** 3d6 for each, in order, as the rules describe.
 2. **Choose your homeland** from the entries below, and find it on [The map](#the-map).
@@ -297,7 +297,7 @@ A few sages go further. They argue that beneath all the myths there was a single
 
 ### The gods of each land
 
-Every people honors its own gods, and a cleric serves one faith. Alignments are given as Lawful (L), Neutral (N) or Chaotic (C). A Lawful or Chaotic god usually takes only clerics of its own alignment, and a Neutral god clerics of any, but many gods make exceptions, and some take only druids or no priests at all: the table below lists the gods each land's clerics most often serve, who may serve them and their favored weapon. A few lesser gods also take clerics; ask your DM. A cleric or druid may fight with their god's favored weapon even if their class does not otherwise allow it (weapons are given as the nearest OSE weapon). Your DM has the full story of every god in *Gods of the Charted World*, a book for the referee alone; what your character knows is what the summaries below give, and what your temple has taught you. Each land's regional Player's Guide tells more of its own gods.
+Every people honors its own gods, and a cleric serves one faith. Alignments are given as Lawful (L), Neutral (N) or Chaotic (C). A Lawful or Chaotic god usually takes only clerics of its own alignment, and a Neutral god clerics of any, but many gods make exceptions, and some take only druids or no priests at all: the table below lists the gods each land's clerics most often serve, who may serve them and their favored weapon. A few lesser gods also take clerics; ask your DM. A cleric or druid may fight with their god's favored weapon even if their class does not otherwise allow it (weapons are given as the nearest standard weapon). Your DM has the full story of every god in *Gods of the Charted World*, a book for the referee alone; what your character knows is what the summaries below give, and what your temple has taught you. Each land's regional Player's Guide tells more of its own gods.
 
 **Choosing a god.** Find your land, then a god your alignment may serve. *Any* means any alignment.
 
@@ -492,7 +492,7 @@ Hesper Cadwell
 
 > **For your character.** What is your favorite oath? Which tongue do you wish you spoke?
 
-**Coins.** Every nation mints its own coins, but across the Charted World they are struck to the same three weights, matching Old-School Essentials' gold, silver and copper pieces: 1 gold piece (gp) = 10 silver pieces (sp) = 100 copper pieces (cp). Platinum and electrum coins exist but are rare. Foreign coins are accepted in every port, and money-changers will swap them for a small fee.
+**Coins.** Every nation mints its own coins, but across the Charted World they are struck to the same three weights, matching the standard gold, silver and copper pieces: 1 gold piece (gp) = 10 silver pieces (sp) = 100 copper pieces (cp). Platinum and electrum coins exist but are rare. Foreign coins are accepted in every port, and money-changers will swap them for a small fee.
 
 **Tongues.** **Aurelian** is the common tongue of trade and travel across the Charted World; nearly every merchant, sailor and official speaks it, and it is the "Common" of the rules. Each people also keeps its own tongue:
 
@@ -929,7 +929,7 @@ Copy this onto your character sheet, or photocopy it. The second column tells yo
 
 ## Appendix: The Shaman
 
-On the Torghul steppe and among the Clans of Tavoruk, the priests are shamans. A shaman serves a god, and speaks to the spirits of the sky, the land, the animals and the ancestors. The Shaman class is a variant of the druid in the *Old-School Essentials Player's Book* (p. 52). Use the druid's level progression table, with the changes below.
+On the Torghul steppe and among the Clans of Tavoruk, the priests are shamans. A shaman serves a god, and speaks to the spirits of the sky, the land, the animals and the ancestors. The Shaman class is a variant of the standard druid class. Use the druid's level progression table, with the changes below.
 
 **Ability minimums:** none. **Prime requisite:** Wisdom. **Hit die type:** 1d6 (1d8 with the Advanced option), as the druid. **Combat aptitude:** semi-martial. **Maximum level:** 14. **Armor:** leather, wooden shields. **Weapons:** club, dagger, sling, spear and staff, as the druid, and your god's favored weapon. **Languages:** as for any character of your homeland. **Alignment:** any your god allows.
 

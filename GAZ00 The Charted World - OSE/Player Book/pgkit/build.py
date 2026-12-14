@@ -198,6 +198,7 @@ def document(index_body):
     <div class="bottom">
       <div class="tagline">A Gazetteer of the Charted World</div>
       <div class="blurb">The nations, gods, tongues and history every traveler knows, in the year 1000 AC.</div>
+      <div class="rules">Rules: Old School Renaissance compatible</div>
     </div>
   </div>
 </section>

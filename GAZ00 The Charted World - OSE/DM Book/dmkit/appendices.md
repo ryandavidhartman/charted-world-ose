@@ -536,7 +536,7 @@ The Shaman class itself is in the Player's Guide, *Appendix: The Shaman*. These 
 
 *The Light Below's priests, who choose the kings.*
 
-The shadow elves' priests are shamans of **Aelvorn**. They are NPCs; a player may run one only with the referee's permission, using the rules for choosing race and class separately (*OSE Player's Book*, *Character Races*, p. 29). Use the Shaman class (Player's Guide, *Appendix: The Shaman*) with these changes:
+The shadow elves' priests are shamans of **Aelvorn**. They are NPCs; a player may run one only with the referee's permission, using the optional rules for choosing race and class separately. Use the Shaman class (Player's Guide, *Appendix: The Shaman*) with these changes:
 
 - **Alignment:** must be Neutral. **Maximum level:** 9th, higher than any surface elf's clergy, because Aelvorn lives so close to his people.
 - **Holy symbol:** a white star of living crystal set on black, not a drum. A shaman who loses it cannot cast spells until they find living crystal and cut a new one, which takes 1 week once the crystal is found.
