@@ -6,7 +6,7 @@ Sources, in order: front.md, part1.md ... part7.md, appendices.md. Each ## headi
 is a spread and starts a new page. The voice boxes are <div class="..." markdown="1">
 blocks (md_in_html), attribution lines {: .attr }. Markers, right after a ##:
 <!-- opener: dm02_opener_ysmorath.jpg -->  under the title (add top/bottom/30% to move the crop)
-<!-- spot: a-journal-from-brinehold dm05_spot_sleeper.jpg -->  before that ### id ('end': after the last text)
+<!-- spot: a-journal-from-brinehold dm05_spot_sleeper.jpg -->  before that ### id ('end': after the last text; 'foot': large, centred below the ledger strip, to fill a spread's thin last page)
 <!-- where: 840,520 500 BC -->  after the opener: the "where and when" cartouche (x,y on the map, see make_locators.py; "-" for a date only)
 <!-- wide -->        anywhere in a spread: no columns (a rules-text page or a wide table)
 <!-- blank-page -->  anywhere in a spread: after it, a page left blank but for one ruled line
@@ -163,7 +163,11 @@ def spread(h2, rest, facing=True, timeline=False):
         where = f'<div class="where{" right" if wm.group(1) else ""}{"" if loc else " dateonly"}">{loc}<span>{wm.group(3)}</span></div>'
     rib = ribbon(wm.group(3)) if timeline and wm and re.search(r'\d+(?:\u2013\d+)? (BC|AC)', wm.group(3)) else ''
     opener = f'<figure class="opener{" ribboned" if rib else ""}"><img src="img/{m.group(1)}"{pos}>{where}{rib}</figure>' if m else ''
+    foot = ''.join(f'<figure class="spot foot"><img src="img/{img}"></figure>'
+                   for img in re.findall(r'<!-- spot: foot (\S+) -->', rest))
     for h3, img in re.findall(r'<!-- spot: (\S+) (\S+) -->', rest):
+        if h3 == 'foot':
+            continue
         if h3 == 'end':
             rest = re.sub(r'(\s*(<div class="ledger">.*?</div>\s*)?)$', f'<figure class="spot"><img src="img/{img}"></figure>\\1', rest, count=1, flags=re.S)
         else:
@@ -184,7 +188,7 @@ def spread(h2, rest, facing=True, timeline=False):
     rest = rest.replace('<!-- map-spread -->', '')
     rest = rest.replace('<!-- wide -->', '').replace('<!-- blank-page -->', '')
     inner = rest if wide else f'<div class="cols">{rest}</div>'
-    out = f'<section class="chapter newpage spread{" facing" if facing else ""}">{h2}{opener}{inner}{strip}</section>'
+    out = f'<section class="chapter newpage spread{" facing" if facing else ""}">{h2}{opener}{inner}{strip}{foot}</section>'
     for plate in plates:  # each a page of its own, in the order given
         if os.path.exists(f'img/{plate}'):
             out += f'<section class="plate"><img src="img/{plate}"></section>'

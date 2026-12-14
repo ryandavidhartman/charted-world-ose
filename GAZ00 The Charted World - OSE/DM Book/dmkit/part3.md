@@ -2,6 +2,7 @@
 
 <!-- wide -->
 <!-- map-spread -->
+<!-- spot: foot dm152_spot_chart_desk.jpg -->
 
 The nations of the Charted World in 1000 AC, for quick reference. The spreads that follow give each of them half a page in Hesper's hand; the regional books give each a book of its own. The full map faces the title page of this Part: see [the map](#part-iii).
 
@@ -384,6 +385,7 @@ My friend of the sea: you ask after our pharaoh. He is the most devout in a cent
 <!-- opener: dm67_opener_beyond.jpg -->
 <!-- where: - 1000 AC -->
 <!-- spot: the-mistveil-isles dm68_spot_pyramid.jpg -->
+<!-- spot: foot dm153_spot_kharesh_trader.jpg -->
 
 <div class="epigraph" markdown="1">
 Here the chart ends. Beyond, ask a priest.

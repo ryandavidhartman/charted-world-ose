@@ -3,6 +3,7 @@
 <!-- opener: dm69_opener_ice.jpg -->
 <!-- where: 330,-400 993 AC -->
 <!-- spot: a-journal-from-brinehold dm05_spot_sleeper.jpg -->
+<!-- spot: foot dm154_spot_dragon_ship.jpg -->
 
 <div class="epigraph" markdown="1">
 Fire in the keel, the sea beneath it, and the gods between the two.
@@ -72,6 +73,7 @@ A merchant asks one question of any shipyard: who is paying for the ships? A fle
 <!-- opener: dm70_opener_blade.jpg -->
 <!-- where: - 3000 BC -->
 <!-- spot: the-third-sword dm71_spot_sailcloth.jpg -->
+<!-- spot: foot dm155_spot_appraiser.jpg -->
 
 <div class="epigraph" markdown="1">
 It flew burning out of Ys, and it has not stopped burning.
@@ -144,6 +146,7 @@ The hungry sword nods to Elric's Stormbringer, but it is not a copy: it does not
 <!-- opener: dm72_opener_vellodrin.jpg -->
 <!-- where: - 400–987 AC -->
 <!-- spot: the-third-fragment dm73_spot_page.jpg -->
+<!-- spot: foot dm156_spot_ship_hold.jpg -->
 
 <div class="epigraph" markdown="1">
 Forever is only a matter of method.
@@ -206,6 +209,7 @@ I did not sell. I had seen what the first two fragments made. The page is in my 
 <!-- opener: dm74_opener_book.jpg 15% -->
 <!-- where: 140,426 990 AC -->
 <!-- spot: the-man-who-bought-it dm75_spot_lantern_street.jpg -->
+<!-- spot: foot dm157_spot_star_charts.jpg -->
 
 <div class="epigraph" markdown="1">
 What sleeps is not gone. What is bound is not broken. What is forgotten is waiting.
@@ -513,6 +517,7 @@ The Great Race come from H. P. Lovecraft's *The Shadow out of Time*, by way of *
 <!-- opener: dm82_opener_river_town.jpg -->
 <!-- where: 90,650 982 AC -->
 <!-- spot: the-green-feather dm83_spot_feather.jpg -->
+<!-- spot: foot dm158_spot_feather_cloak.jpg -->
 
 <div class="epigraph" markdown="1">
 There is a city of gold in the southern jungles, ruled by a god who eats hearts.

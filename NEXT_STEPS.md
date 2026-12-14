@@ -2067,8 +2067,12 @@ are. Done one item at a time, in this order.
   *When a Player Asks*: 21 approved questions, each with its spread and
   page, on the second contents page, which held only the Index line
   (`FINDER` in `build.py`). No page moved.
-- [ ] 12. **Fill or close up the underfilled pages.** Near the end of Part V,
-  possibly near the index. Last, after everything has reflowed.
+- [x] 12. **Fill or close up the underfilled pages.** (Done 2026-12-13.)
+  Four plates (dm147-150) fill the blank pages that the new map and
+  diagram plates had forced in Parts I and II; nine spots (dm151-159) sit
+  large below the ledger strip of each spread whose last page was two
+  thirds empty (`<!-- spot: foot ... -->`). No page moved (171). The only
+  blank page left is the ruled leaf after *The Letter That Never Came*.
 
 ## Reference
 

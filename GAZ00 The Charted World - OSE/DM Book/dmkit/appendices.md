@@ -528,6 +528,7 @@ Seasons begin on the first of Thawmoon (spring), Brightmoon (summer), Harvestmoo
 ## Appendix D: NPC Shaman Classes
 
 <!-- opener: dm103_opener_shamans.jpg 0% -->
+<!-- spot: foot dm159_spot_goblin_shaman.jpg -->
 
 The Shaman class itself is in the Player's Guide, *Appendix: The Shaman*. These two versions are for the referee's characters: the priests of the shadow elves and of the humanoids.
 

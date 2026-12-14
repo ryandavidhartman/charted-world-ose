@@ -197,6 +197,7 @@ The Unmade are the Cthulhu Mythos of *Deities & Demigods*, recast: not visitors 
 <!-- opener: dm11_opener_headland.jpg -->
 <!-- where: - since 3000 BC -->
 <!-- spot: the-guest-no-one-wants dm12_spot_lamp.jpg -->
+<!-- spot: foot dm151_spot_forest_vigil.jpg -->
 
 
 <div class="epigraph" markdown="1">
@@ -268,6 +269,7 @@ The watches are real wardenships. When the gods bound the Unmade, most temples t
 <!-- spot: the-elder-signs dm13_spot_elder_sign.jpg -->
 <!-- plate: dm110_plate_war_of_gods.jpg -->
 <!-- plate: dm144_plate_shape_of_the_world.png -->
+<!-- plate: dm147_plate_first_prayers.jpg -->
 
 
 <div class="epigraph" markdown="1">

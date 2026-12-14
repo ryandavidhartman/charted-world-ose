@@ -284,3 +284,6 @@ h3.era { string-set: chap "The Full Timeline: " content(); margin: 7pt 0 2pt; pa
 .finder-q .fq { display: block; }
 .finder-q em { color: var(--red); }
 .finder-q a::after { content: leader(". ") target-counter(attr(href), page); }
+figure.spot.foot { width: 4.3in; margin: 14pt auto 0; break-inside: avoid; }
+figure.spot.foot img { width: 100%; }
+section.spread figure.spot.foot img { max-height: 4.3in; }

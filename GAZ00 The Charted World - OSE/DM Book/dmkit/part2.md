@@ -178,6 +178,7 @@ Aelrhyn is a deliberate nod to Michael Moorcock's Elric: the last emperor of a c
 <!-- where: 470,650 3000–2100 BC -->
 <!-- spot: what-the-song-leaves-out dm30_spot_shipwright.jpg -->
 <!-- plate: dm142_plate_map_long_walk.jpg -->
+<!-- plate: dm148_plate_first_tree.jpg -->
 
 <div class="epigraph" markdown="1">
 Out of the south we came, walking; and we do not look behind.
@@ -269,6 +270,7 @@ Thalorien and the Homeward stand where TSR's Ilsundal led the elves north from V
 <!-- where: 330,-400 3500–2400 BC -->
 <!-- spot: the-running dm32_spot_teller.jpg -->
 <!-- plate: dm146_plate_pale_lords_kin.png -->
+<!-- plate: dm149_plate_grakmur.jpg -->
 
 <div class="epigraph" markdown="1">
 Sleep with one eye open. He-Who-Watches keeps the other.
@@ -534,6 +536,7 @@ The shadow elves' history follows GAZ13, with Lolth in place of the original's b
 <!-- spot: the-jackal-folk dm40_spot_cartouche.jpg -->
 <!-- spot: trolls-into-dogs dm42_spot_maldred.jpg -->
 <!-- plate: dm141_plate_map_nekhara.jpg -->
+<!-- plate: dm150_plate_river_barge.jpg -->
 
 <div class="epigraph" markdown="1">
 I am the river's son. My name is cut in stone, that it may live forever.
