@@ -5,7 +5,7 @@ and the secrets register common to every land. Since 2026-10-27 its Cosmology
 chapter keeps only the principles and the gods-by-region table, with short
 pointers for the Unmade, the Lords of Death and the dragon powers; every
 god's full write-up lives in *Gods of the Charted World*. See the series-wide
-`CLAUDE.md` one level up (`GAZ00 The Charted World - OSE/CLAUDE.md`) for shared
+`CLAUDE.md` one level up (`GAZ00 The Charted World - OSR/CLAUDE.md`) for shared
 house style and conventions; this file covers what's specific to this book.
 
 ## Files in this folder

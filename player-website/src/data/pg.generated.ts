@@ -1188,7 +1188,7 @@ export const PG = {
    ]
   }
  ],
- "faithRule": "Every people honors its own gods, and a cleric serves one faith. Alignments are given as Lawful (L), Neutral (N) or Chaotic (C). A Lawful or Chaotic god usually takes only clerics of its own alignment, and a Neutral god clerics of any, but many gods make exceptions, and some take only druids or no priests at all. The gods offered here are the ones your alignment may serve. A cleric or druid may fight with their god's favored weapon even if their class does not otherwise allow it (weapons are given as the nearest OSE weapon). Your DM has the full story of every god in *Gods of the Charted World*, a book for the referee alone; what your character knows is what the summaries below give, and what your temple has taught you. Each land's regional Player's Guide tells more of its own gods.",
+ "faithRule": "Every people honors its own gods, and a cleric serves one faith. Alignments are given as Lawful (L), Neutral (N) or Chaotic (C). A Lawful or Chaotic god usually takes only clerics of its own alignment, and a Neutral god clerics of any, but many gods make exceptions, and some take only druids or no priests at all. The gods offered here are the ones your alignment may serve. A cleric or druid may fight with their god's favored weapon even if their class does not otherwise allow it (weapons are given as the nearest standard weapon). Your DM has the full story of every god in *Gods of the Charted World*, a book for the referee alone; what your character knows is what the summaries below give, and what your temple has taught you. Each land's regional Player's Guide tells more of its own gods.",
  "names": [
   {
    "people": "The Tuath",

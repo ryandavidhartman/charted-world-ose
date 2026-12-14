@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Extract the Player's Guide's character-creation data into TypeScript.
 
-Reads ../GAZ00 The Charted World - OSE/Player Book/pgkit/pg.md and writes
+Reads ../GAZ00 The Charted World - OSR/Player Book/pgkit/pg.md and writes
 src/data/pg.generated.ts. Run it again whenever the Player's Guide changes:
 
     python3 scripts/extract_pg.py
@@ -14,7 +14,7 @@ import re
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-PG = HERE.parent.parent / "GAZ00 The Charted World - OSE" / "Player Book" / "pgkit" / "pg.md"
+PG = HERE.parent.parent / "GAZ00 The Charted World - OSR" / "Player Book" / "pgkit" / "pg.md"
 OUT = HERE.parent / "src" / "data" / "pg.generated.ts"
 
 md = PG.read_text(encoding="utf-8")

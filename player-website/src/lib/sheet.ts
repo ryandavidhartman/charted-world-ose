@@ -1,7 +1,7 @@
 import {
   ABILITIES, ABILITY_NAMES, ALIGNMENT_NAMES, SAVE_NAMES, chaReactions, chaRetainers, classById, initiativeMod, openDoors, stdMod,
   type Ability,
-} from '../data/ose';
+} from '../data/osr';
 import { classSkills, nextLevelXp, ordinal, rowAt, spellList, spellsPerDay, thiefSkills, turning, type SpellInfo } from '../data/levels';
 import { resilienceBonus, type RaceDef } from '../data/races';
 import { PG } from '../data/pg.generated';

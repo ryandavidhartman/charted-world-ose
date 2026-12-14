@@ -8,7 +8,7 @@ import { resolve } from 'node:path';
 (globalThis as { __FONT_BASE__?: string }).__FONT_BASE__ = resolve(import.meta.dirname, '../public') + '/';
 const { blankCharacter } = await import('../src/lib/character');
 const { buildSheet } = await import('../src/lib/sheet');
-const { CLASSES } = await import('../src/data/ose');
+const { CLASSES } = await import('../src/data/osr');
 const { RACES, raceAllowed } = await import('../src/data/races');
 const { HOMELANDS, classAllowed, faithsFor, familyStoryFor, godsOf } = await import('../src/data/setting');
 const { REGIONS, regionalNames, rollPeople, homeModifier, homeRowIndex } = await import('../src/data/regions');

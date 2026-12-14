@@ -24,7 +24,7 @@ REGIONS = [
         "id": "valdren",
         "name": "The March of Valdren",
         "book": "The March of Valdren Player's Guide",
-        "pg": ROOT / "GAZ01 The March of Valdren - OSE" / "Player Book" / "pgkit" / "pg.md",
+        "pg": ROOT / "GAZ01 The March of Valdren - OSR" / "Player Book" / "pgkit" / "pg.md",
         "chapter": "## Making a Valdrenese character",
         "sizes": {"homelands": 4, "standing": 8, "people": 3, "home": 5, "growing": 12, "verse": 6},
         "expect": [

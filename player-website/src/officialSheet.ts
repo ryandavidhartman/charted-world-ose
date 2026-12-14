@@ -1,9 +1,9 @@
 // Fill the official Old-School Essentials character sheet (a fillable PDF, © Necrotic Gnome, free from
 // ose-rpg.com) with a character, and append the Charted World spell and background pages.
-// The sheet itself is not part of this repository: copy it into public/ose-sheet/ (see README).
+// The sheet itself is not part of this repository: copy it into public/osr-sheet/ (see README).
 import { PDFDocument, PDFTextField, PDFCheckBox } from 'pdf-lib';
 import fontkit from '@pdf-lib/fontkit';
-import { classById, initiativeMod, openDoors, stdMod, chaReactions } from './data/ose';
+import { classById, initiativeMod, openDoors, stdMod, chaReactions } from './data/osr';
 import { rowAt } from './data/levels';
 import { homelandById } from './data/setting';
 import { encumbrance, raceOf, finalScores, freeItems, itemByName, movement, type Character } from './lib/character';

@@ -123,7 +123,7 @@ is © Necrotic Gnome and is **not in this repository**. To use it:
 
 1. Download it free from <https://necroticgnome.com/products/old-school-essentials-character-sheet>
    (a zip of two PDFs).
-2. Copy them into `public/ose-sheet/` as `standard.pdf` and
+2. Copy them into `public/osr-sheet/` as `standard.pdf` and
    `item-encumbrance.pdf`. The folder is gitignored.
 
 The pages appended after the official sheet (spell sheet, background) are drawn
@@ -144,7 +144,7 @@ in EB Garamond, the books' font.
 ## Where the data comes from
 
 - `src/data/pg.generated.ts` is **generated** from the *Player's Guide* source,
-  `../GAZ00 The Charted World - OSE/Player Book/pgkit/pg.md`, by
+  `../GAZ00 The Charted World - OSR/Player Book/pgkit/pg.md`, by
   `scripts/extract_pg.py`: the homelands, the homeland lookup, how strangers are
   treated, the gods of each land with their favored weapons and *For clerics*
   lines, names, oaths and sayings, and every background table. Don't edit it by
@@ -162,9 +162,9 @@ in EB Garamond, the books' font.
   extractor's `REGIONS` and one in `regions.ts`'s `RULES`;
   `npm run smoke` (`scripts/smoke-regions.tsx`) then checks every regional
   homeland has classes, gods, a full family story and names.
-- `src/data/ose.ts` holds the OSE class rules, ability modifiers, equipment and
+- `src/data/osr.ts` holds the OSE class rules, ability modifiers, equipment and
   short summaries of the 1st-level spells, from the OSE Player's Book.
-- `src/data/ose-tables.generated.ts` holds the OSE level progression tables and
+- `src/data/osr-tables.generated.ts` holds the OSE level progression tables and
   every cleric, druid, illusionist and magic-user spell (duration, range,
   page). It was extracted once from the OSE Player's Book PDF (in
   `../reference/`, not tracked) and checked against the book: 34 cleric, 34

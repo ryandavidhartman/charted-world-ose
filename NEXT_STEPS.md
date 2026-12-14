@@ -356,7 +356,7 @@ part, reviewing each; (4) art list and prompts; (5) index and final
 layout.
 
 **Step 1, narrator profile: approved 2026-10-29.** See
-`GAZ00 The Charted World - OSE/DM Book/narrator-profile.md`: Hesper Cadwell,
+`GAZ00 The Charted World - OSR/DM Book/narrator-profile.md`: Hesper Cadwell,
 a Saltmere merchant-prince, narrates *A Ledger of the Known World*; her
 correspondent is Khaemthot, a scribe of Thoth in Edrenne (Amaret's capital,
 newly named). Their story ends as a Part V Mystery, the letter that never
@@ -395,7 +395,7 @@ belongs on the Ysari spread.
    `narrator-profile.md`. The art list (step 4) must allow an opener and a
    spot for every spread.
 3. ~~Step 3's spread list~~ (drafted 2026-10-30):
-   `GAZ00 The Charted World - OSE/DM Book/spread-list.md` lists every
+   `GAZ00 The Charted World - OSR/DM Book/spread-list.md` lists every
    spread of Parts I–V (title, its one story, pages; about 95 pages) and
    maps each section of the current book to its new home. Decided with
    it: Part III is four nations to a spread; *The god with no name* is a
@@ -1233,7 +1233,7 @@ October drafts and GAZ1 as a quarry (keep draft passages that still fit,
 renamed); about **32 pages** for the Player's Guide and **64** for the DM's
 Book, like GAZ1's own split; the DM's Book has **a new local narrator**
 (Hesper Cadwell may appear in epigraphs as the link to GAZ00); the Player's
-Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
+Guide comes first. Folder: `GAZ01 The March of Valdren - OSR/`.
 
 **Steps** (one at a time, each reported before the next):
 1. **Plan and names** (done 2026-11-29; names approved 2026-11-29). The draft
@@ -1724,7 +1724,7 @@ Guide comes first. Folder: `GAZ01 The March of Valdren - OSE/`.
 
 **DM's Book outline (~72 pp.)** (revised 2026-12-06): the campaign book for
 the region, told by four narrators with no frame around them (profile:
-`GAZ01 The March of Valdren - OSE/DM Book/narrator-profile.md`). **Ilias
+`GAZ01 The March of Valdren - OSR/DM Book/narrator-profile.md`). **Ilias
 Sarantos**, Keeper of the Duke's Letters (the spymaster, who reports to the
 Duchess); **Gormlaith ní Mhara**, last ollamh of Clann Mara (the druid-bard);
 **Ruadhán Valerius**, a ford-child circuit judge; **Dame Sorcha** of the Grey

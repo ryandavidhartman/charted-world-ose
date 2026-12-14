@@ -1,6 +1,6 @@
 // How the Player's Guide's setting data fits together for character creation.
 import { PG } from './pg.generated';
-import type { Alignment, ClassDef, ClassId } from './ose';
+import type { Alignment, ClassDef, ClassId } from './osr';
 import { REGIONS, baseHome, regionalClassic, regionalFaiths, regionalPeople, regionalRaces, regionalStory } from './regions';
 
 export interface Homeland {

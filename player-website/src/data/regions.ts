@@ -3,7 +3,7 @@
 // them to the Charted World Player's Guide's data are here. Adding a region = a REGIONS_PG entry
 // from the extractor, and a RULES entry below.
 import { REGIONS_PG } from './regions.generated';
-import type { ClassId } from './ose';
+import type { ClassId } from './osr';
 import type { RaceId } from './races';
 
 export type RegionPG = (typeof REGIONS_PG)[number];

@@ -28,11 +28,11 @@ HERE = Path(__file__).resolve().parent
 SITE = HERE.parent
 REPO = SITE.parent
 OUT = SITE / "src" / "data" / "world.generated.ts"
-CORE_KIT = REPO / "GAZ00 The Charted World - OSE" / "Player Book" / "pgkit"
+CORE_KIT = REPO / "GAZ00 The Charted World - OSR" / "Player Book" / "pgkit"
 
 # The regional Player's Guides on the site: id, kit folder, the nation it belongs to.
 GUIDES = [
-    ("valdren", REPO / "GAZ01 The March of Valdren - OSE" / "Player Book" / "pgkit", "valdren"),
+    ("valdren", REPO / "GAZ01 The March of Valdren - OSR" / "Player Book" / "pgkit", "valdren"),
 ]
 
 # The eighteen realms of "The nations at a glance", in the book's order:

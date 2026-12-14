@@ -2,7 +2,7 @@
 
 The referee's regional book for Valdren (~64 pp.): the truth behind the Player's Guide, told by four
 narrators (`../narrator-profile.md`). Plan and outline: `../../../NEXT_STEPS.md` item 12. Names:
-`../../../planning/name-mapping.md`. House style: `../../../GAZ00 The Charted World - OSE/CLAUDE.md`.
+`../../../planning/name-mapping.md`. House style: `../../../GAZ00 The Charted World - OSR/CLAUDE.md`.
 
 ## Files
 

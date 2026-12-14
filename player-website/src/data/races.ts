@@ -1,6 +1,6 @@
 // OSE Advanced Fantasy races (OSE Player's Book pp. 30-39), and where each fits in the Charted World
 // (the Player's Guide, Classes in the Charted World: Advanced classes).
-import type { Ability, ClassId } from './ose';
+import type { Ability, ClassId } from './osr';
 import { baseHome, regionalRaces } from './regions';
 
 export type RaceId = 'human' | 'dwarf' | 'elf' | 'gnome' | 'half-elf' | 'halfling' | 'drow' | 'duergar' | 'half-orc' | 'svirfneblin';

@@ -1,7 +1,7 @@
 import {
   ABILITIES, ARMOUR, AMMO, GEAR, WEAPONS, advancedBookSize, canUseWeapon, classById, sizeAllows, encumberedMove, intLanguages, stdMod, xpModifier,
   type Ability, type Alignment, type ClassId, type Item,
-} from '../data/ose';
+} from '../data/osr';
 import { maxLevel, spellsPerDay, totalHp, fullSpellName } from '../data/levels';
 import { raceById, raceMaxLevel, type RaceDef, type RaceId } from '../data/races';
 import { ALIGNMENT_LANGUAGE, favoredToOse, homelandById, nativeTongue, godsOf, type God } from '../data/setting';

@@ -1,11 +1,11 @@
-// Fill the official OSE sheet (if installed in public/ose-sheet/) for sample characters.
+// Fill the official OSE sheet (if installed in public/osr-sheet/) for sample characters.
 //   npx tsx scripts/smoke-official.tsx <out dir>
 import React from 'react';
 import { resolve } from 'node:path';
 import { existsSync, writeFileSync } from 'node:fs';
 (globalThis as { React?: unknown }).React = React;
 (globalThis as { __FONT_BASE__?: string }).__FONT_BASE__ = resolve(import.meta.dirname, '../public') + '/';
-const pub = resolve(import.meta.dirname, '../public/ose-sheet/standard.pdf');
+const pub = resolve(import.meta.dirname, '../public/osr-sheet/standard.pdf');
 if (!existsSync(pub)) { console.log('official sheet not installed; skipping'); process.exit(0); }
 const { blankCharacter } = await import('../src/lib/character');
 const { buildSheet } = await import('../src/lib/sheet');

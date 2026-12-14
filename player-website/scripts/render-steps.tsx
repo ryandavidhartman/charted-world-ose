@@ -8,7 +8,7 @@ const S = await import('../src/steps');
 const { blankCharacter, rollAbilities } = await import('../src/lib/character');
 const { buildSheet } = await import('../src/lib/sheet');
 const { HOMELANDS } = await import('../src/data/setting');
-const { CLASSES } = await import('../src/data/ose');
+const { CLASSES } = await import('../src/data/osr');
 const { classAllowed } = await import('../src/data/setting');
 
 const steps = [S.AbilitiesStep, S.HomelandStep, S.ClassStep, S.FaithStep, S.SpellsStep, S.LanguagesStep, S.EquipmentStep, S.NameStep, S.BackgroundStep];

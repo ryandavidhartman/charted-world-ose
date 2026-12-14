@@ -2,7 +2,7 @@ import { useState } from 'react';
 import {
   ABILITIES, ABILITY_NAMES, ALIGNMENT_NAMES, ARMOUR, AMMO, CLASSES, GEAR, WEAPONS,
   advancedBookSize, classById, stdMod, type Ability, type Alignment, type ClassDef, type Item,
-} from './data/ose';
+} from './data/osr';
 import { PG } from './data/pg.generated';
 import {
   CORE_HOMELANDS, LANGUAGE_GROUPS, MAP_PINS, languageKey, allowedAlignments, classAllowed, faithById, faithsFor, familyStoryFor, godsOf, homelandById,

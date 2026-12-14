@@ -84,10 +84,10 @@
  "tower_radius": 13,
  "smooth": 7,
  "fonts": {
-  "uncial": "GAZ01 The March of Valdren - OSE/Player Book/pgkit/fonts/UncialAntiqua-Regular.ttf",
-  "serif": "GAZ01 The March of Valdren - OSE/Player Book/pgkit/fonts/EBGaramond-Regular.ttf",
-  "serif_bold": "GAZ01 The March of Valdren - OSE/Player Book/pgkit/fonts/EBGaramond-Bold.ttf",
-  "serif_italic": "GAZ01 The March of Valdren - OSE/Player Book/pgkit/fonts/EBGaramond-Italic.ttf"
+  "uncial": "GAZ01 The March of Valdren - OSR/Player Book/pgkit/fonts/UncialAntiqua-Regular.ttf",
+  "serif": "GAZ01 The March of Valdren - OSR/Player Book/pgkit/fonts/EBGaramond-Regular.ttf",
+  "serif_bold": "GAZ01 The March of Valdren - OSR/Player Book/pgkit/fonts/EBGaramond-Bold.ttf",
+  "serif_italic": "GAZ01 The March of Valdren - OSR/Player Book/pgkit/fonts/EBGaramond-Italic.ttf"
  },
  "title": "Kestrel",
  "source_note": "GAZ1's plan of Kelvin: bottom-left panel of GAZ1-9193-MAP.jpg, crop (3270, 2150, 4900, 4330), turned 90 degrees clockwise so north is up",

@@ -25,8 +25,8 @@ with no secrets, since players aren't meant to read the Gods book.
 
 | # | Gazetteer (TSR) | New name | Status |
 |---|---|---|---|
-| 00 | The Known World (new, campaign-wide) | — | ✅ Done — three books, in this repo (`GAZ00 The Charted World - OSE/`) |
-| 01 | Karameikos | March of Valdren | 🟡 In progress (begun 2026-11-29): plan and names done (`NEXT_STEPS.md` item 12); folder `GAZ01 The March of Valdren - OSE/`. The October drafts are reference only (`reference/gaz01/`) |
+| 00 | The Known World (new, campaign-wide) | — | ✅ Done — three books, in this repo (`GAZ00 The Charted World - OSR/`) |
+| 01 | Karameikos | March of Valdren | 🟡 In progress (begun 2026-11-29): plan and names done (`NEXT_STEPS.md` item 12); folder `GAZ01 The March of Valdren - OSR/`. The October drafts are reference only (`reference/gaz01/`) |
 | 02 | Ylaruam | Emirates of Qasirah | ⬜ Not started |
 | 03 | Glantri | Principalities of Veyrecourt | ⬜ Not started |
 | 04 | Ierendi | Kingdom of Corallis | ⬜ Not started |
@@ -72,9 +72,11 @@ to two folders:
 - **`GAZxx ... - OSE`** — **this project's own converted content**: your
   prose, your prepared art, eventually a build kit. This is what gets
   migrated into this repo, the same way GAZ00 was (see
-  `GAZ00 The Charted World - OSE/CLAUDE.md` for exactly how that migration and
+  `GAZ00 The Charted World - OSR/CLAUDE.md` for exactly how that migration and
   its build pipeline work — every future gazetteer should follow the same
-  pattern: its own top-level folder here, its own kit subfolder with
+  pattern: its own top-level folder here, named `GAZxx <new name> - OSR`
+  (the repo uses the generic OSR label; the Drive folders keep `- OSE`),
+  its own kit subfolder with
   `<name>.md`/`build.py`/`style.css`/`fonts/`/`img/`, its own `CLAUDE.md`).
 
 When a `- OSE` folder's `images/` mixes your own prepared art with scans from

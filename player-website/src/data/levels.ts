@@ -1,6 +1,6 @@
 // Everything that changes with level: the OSE progression tables, thief skills, turning, and spell lists.
-import { PROGRESSION, SPELL_LISTS } from './ose-tables.generated';
-import { SPELLS, classById, stdMod, type ClassId, type SpellList } from './ose';
+import { PROGRESSION, SPELL_LISTS } from './osr-tables.generated';
+import { SPELLS, classById, stdMod, type ClassId, type SpellList } from './osr';
 
 export interface LevelRow { level: number; xp: number; hd: string; thac0: number; attackBonus: number; saves: readonly number[]; spells: readonly number[] }
 

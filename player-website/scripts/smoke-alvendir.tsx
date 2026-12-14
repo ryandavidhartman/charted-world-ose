@@ -23,7 +23,7 @@ console.log('warnings:', equipmentWarnings(c));
 console.log('faith:', d.faith, '| thac0:', d.thac0, '| spells:', d.spellsPerDay);
 console.log('movement:', d.movement, '| enc:', d.encumbrance, '| skills:', d.skills.map((x) => x.value).join(','));
 await renderToFile(<SheetDocument d={d} />, resolve(outDir, 'alv-charted.pdf'));
-if (existsSync(resolve(import.meta.dirname, '../public/ose-sheet/standard.pdf'))) {
+if (existsSync(resolve(import.meta.dirname, '../public/osr-sheet/standard.pdf'))) {
   const { officialSheetBlob } = await import('../src/officialSheet');
   for (const v of ['standard', 'item-encumbrance'] as const)
     writeFileSync(resolve(outDir, `alv-${v}.pdf`), new Uint8Array(await (await officialSheetBlob(c, d, v)).arrayBuffer()));

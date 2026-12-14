@@ -8,7 +8,7 @@ import { resolve } from 'node:path';
 const { blankCharacter, rollAbilities } = await import('../src/lib/character');
 const { buildSheet } = await import('../src/lib/sheet');
 const { godsOf, allowedAlignments, HOMELAND_FAITHS, classAllowed } = await import('../src/data/setting');
-const { CLASSES, canUseWeapon, classById } = await import('../src/data/ose');
+const { CLASSES, canUseWeapon, classById } = await import('../src/data/osr');
 const { favoredWeapons } = await import('../src/lib/character');
 const { renderToFile } = await import('@react-pdf/renderer');
 const { SheetDocument } = await import('../src/pdf');

@@ -12,7 +12,7 @@ const { rowAt, spellList, spellsPerDay } = await import('../src/data/levels');
 const { renderToFile } = await import('@react-pdf/renderer');
 const { SheetDocument } = await import('../src/pdf');
 const outDir = process.argv[2] ?? (await import('node:os')).tmpdir();
-const official = existsSync(resolve(import.meta.dirname, '../public/ose-sheet/standard.pdf'));
+const official = existsSync(resolve(import.meta.dirname, '../public/osr-sheet/standard.pdf'));
 
 const cases = [
   { race: 'gnome', classId: 'illusionist', homeland: 'deepcairn', level: 3, align: 'N', buy: { Dagger: 1, Backpack: 1 } },

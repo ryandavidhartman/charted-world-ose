@@ -3,7 +3,7 @@
 Player-facing book in the *Charted World* series: character creation, the nations
 at a glance, the gods, coinage and tongues, the calendar, history, and
 background tables. See the series-wide `CLAUDE.md` one level up
-(`GAZ00 The Charted World - OSE/CLAUDE.md`) for shared house style and
+(`GAZ00 The Charted World - OSR/CLAUDE.md`) for shared house style and
 conventions; this file covers what's specific to this book.
 
 ## Files in this folder

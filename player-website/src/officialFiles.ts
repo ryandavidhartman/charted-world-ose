@@ -2,8 +2,8 @@
 // Kept apart from officialSheet.ts so this check doesn't load the PDF libraries.
 export type OfficialVariant = 'standard' | 'item-encumbrance';
 export const OFFICIAL_FILES: Record<OfficialVariant, string> = {
-  standard: 'ose-sheet/standard.pdf',
-  'item-encumbrance': 'ose-sheet/item-encumbrance.pdf',
+  standard: 'osr-sheet/standard.pdf',
+  'item-encumbrance': 'osr-sheet/item-encumbrance.pdf',
 };
 export const base = (globalThis as { __FONT_BASE__?: string }).__FONT_BASE__ ?? import.meta.env?.BASE_URL ?? '/';
 

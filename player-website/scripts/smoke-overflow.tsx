@@ -8,7 +8,7 @@ import { resolve } from 'node:path';
 (globalThis as { crypto?: Crypto }).crypto ??= (await import('node:crypto')).webcrypto as Crypto;
 const { blankCharacter, levelCap } = await import('../src/lib/character');
 const { buildSheet } = await import('../src/lib/sheet');
-const { CLASSES } = await import('../src/data/ose');
+const { CLASSES } = await import('../src/data/osr');
 const { RACES, raceMaxLevel } = await import('../src/data/races');
 const { maxLevel } = await import('../src/data/levels');
 const { pdf } = await import('@react-pdf/renderer');

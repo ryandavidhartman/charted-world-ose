@@ -143,7 +143,7 @@ COVER (written 2026-12-10, rewritten twice the same day; rendered and placed 202
 true pair to the Player's Guide's: the same picture at night, with the two figures meeting in secret
 instead of facing each other down. The players' book shows the March by day; the referee's book shows what
 goes on after dark. It needs no knowledge of the book to read.
-ATTACH THE REFERENCE IMAGE: GAZ01 The March of Valdren - OSE/images/valdren_cover.jpg (the Player's Guide
+ATTACH THE REFERENCE IMAGE: GAZ01 The March of Valdren - OSR/images/valdren_cover.jpg (the Player's Guide
 cover). The prompt is an edit of that picture, not a new scene: without the image the generator invents its
 own river, stone and castle, and the two covers will not line up.
 (Earlier versions: one coded with chapter secrets, rendered as images/dm00_cover.png and set aside as too
