@@ -1903,7 +1903,7 @@ rounds.** The Gods book is now 268 pages.
 ## 14. Character generator site: ideas (backlog, added 2026-11-29)
 
 The site (`player-website/`, live at
-<https://ryandavidhartman.github.io/charted-world-ose/>) covers Classic and
+<https://ryandavidhartman.github.io/charted-world-osr/>) covers Classic and
 Advanced OSE, the official sheet and the house record sheet. Ideas for later,
 in the order recommended on 2026-11-29 (not scheduled; pick up when the user
 asks):

@@ -59,7 +59,7 @@ npm run extract    # re-read the Player's Guide after it changes (see below)
 
 Every push to `main` that touches `player-website/` builds the site and
 publishes it to GitHub Pages (`.github/workflows/pages.yml`), at
-<https://ryandavidhartman.github.io/charted-world-ose/>. The build sets
+<https://ryandavidhartman.github.io/charted-world-osr/>. The build sets
 `PAGES_BASE` to the repository's path; locally the base is `/`. The official
 OSE sheet isn't in the repository; on the published site, players load their
 own free copy of it in the browser (see below).
