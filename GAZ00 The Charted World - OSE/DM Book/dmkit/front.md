@@ -74,7 +74,7 @@ I know the names of forty-one gods, my friend. This hymn is to none of them.
 Where did you buy it? I enclose four silver more. That makes it the dearest forgery in Amaret, and you the only Saltmerer I have ever overpaid.
 </div>
 
-The first of his letters. I bought the scroll in Brinehold, from a man who would not say where he had it. I have been asking ever since.
+The first of his letters. I bought the scroll in Brinehold, from a man who would not say where he got it. I have been asking ever since.
 {: .attr }
 </div>
 <!-- /letterpage -->
