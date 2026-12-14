@@ -1059,7 +1059,7 @@ export const PG = {
    "id": "the-demihumans-and-humanoids",
    "gods": [
     {
-     "name": "Laevenar Larethian",
+     "name": "Laevenar, the First Song",
      "alignment": "N"
     },
     {
@@ -1116,7 +1116,7 @@ export const PG = {
     }
    ],
    "favoredWeapons": {
-    "Laevenar Larethian": "sword",
+    "Laevenar, the First Song": "sword",
     "Yrranel, Lord of the Green": "bow",
     "Nerisael": "spear",
     "Aelvorn": "staff",
@@ -1131,15 +1131,15 @@ export const PG = {
     "Tikkazul": "spear"
    },
    "forClerics": [
-    "**For clerics of the elven gods.** *Asks:* protect the forests and your kin. *Forbids:* harming the Tree of Life. *Holy symbol:* a silver leaf, or a crescent moon. *Enemies:* orcs; Ixmorra, the Weaver. *Rules:* Under the Advanced rules, elven clerics rise no higher than 7th level (the shadow elves' shamans excepted).",
+    "**For clerics of the elven gods.** *Asks:* protect the forests and your kin. *Forbids:* harming the Tree of Life. *Holy symbol:* a silver leaf, or a silver star. *Enemies:* orcs; Ixmorra, the Weaver. *Rules:* Under the Advanced rules, elven clerics rise no higher than 7th level (the shadow elves' shamans excepted).",
     "**For clerics of the dwarven gods.** *Asks:* craft, clan and honest work. *Forbids:* shoddy work; betraying the clan. *Holy symbol:* a hammer and anvil. *Enemies:* orcs and goblins; Gorvenn's greedy followers. *Rules:* Under the Advanced rules, dwarven clerics rise no higher than 5th to 7th level, as their god allows (Gorvenn's stop at 5th).",
     "**For clerics of Odalie.** *Asks:* protect the Hollowfolk and their homes; share the harvest. *Forbids:* leaving a hungry guest unfed. *Holy symbol:* a cornucopia, or a shield. *Enemies:* those who would conquer the Hollows again. *Rules:* Under the Advanced rules, halfling clerics rise no higher than 5th level."
    ],
    "text": [
-    "- Elves: **Laevenar Larethian** (N), creator of the elves; **Yrranel, Lord of the Green** (N), the forest and the Tree of Life; **Nerisael** (N), the sea. Beside them the elves honor **Thalorien**, who led them north and planted the first Tree of Life with Yrranel's blessing; they hold that he rose to join the gods, though he takes no clerics. The shadow elves honor **Aelvorn, the Light Below** (N), their own god.",
+    "- Elves: **Laevenar, the First Song** (N), creator of the elves; **Yrranel, Lord of the Green** (N), the forest and the Tree of Life; **Nerisael** (N), the sea. Beside them the elves honor **Thalorien**, who led them north and planted the first Tree of Life with Yrranel's blessing; they hold that he rose to join the gods, though he takes no clerics. The shadow elves honor **Aelvorn, the Light Below** (N), their own god.",
     "- Dwarves: **Thrunvald, the Anvilfather** (L), maker of the dwarves; **Clanggedin** (L), battle; **Orrunhal** (N), the secrets beneath the mountains; **Gorvenn** (C), greed.",
     "- Halflings: **Odalie** (L), the Provider and Protector.",
-    "- Gnomes: **Ormund Brightvein** (L), humor and gemcutting.",
+    "- Gnomes: **Ormund Brightvein** (L), gems and careful craft.",
     "- Humanoids: **Vashnak** (C), the one-eyed god of the orcs; **Skreggoth** (C) of the goblins; **Tikkazul** (C) of the kobolds; **Grokhar** (C), the Painted Orcs' king, whom his orcs prayed into a god."
    ]
   },

@@ -1505,13 +1505,11 @@ AC −9 \[28\], HD 30 (400 hp), Att 2 × hammer (4d10 +14), THAC0 2 \[+17\], MV 
 
 **Casts as:** cleric 15, druid 14, magic-user 19; fights as fighter 20. **Spheres:** dwarves, creation, smithing, protection. **Symbol:** a hammer and anvil. **Worshippers:** dwarves. **Spell immunity:** 60%.
 
-Thrunvald forged the first dwarves from iron and mithril in the fire at the heart of the world, and their souls woke when he blew on them to cool them. He leads a large dwarven pantheon whose other members vary from clan to clan. Deepcairn's great forges are his shrines, and every one holds an ever-burning hearth where offerings of metal are melted and recast into tools for his clergy.
+Thrunvald forged the first dwarves from iron and ore in the fire at the heart of the world, and their souls woke when he blew on them to cool them. He leads a large dwarven pantheon whose other members vary from clan to clan. Deepcairn's great forges are his shrines, and every one holds an ever-burning hearth where offerings of metal are melted and recast into tools for his clergy.
 
 **Powers.** No forged weapon of any kind can harm Thrunvald. His glowing hammer is a +5 weapon that no one else can wield; it vanishes from any other hand and returns to him. His armor and shield, which give him his AC, cannot be taken from him.
 
 **Clerics.** Must be Lawful. Favored weapon: war hammer. Dwarven clerics of Thrunvald rise no higher than 7th level, and that only after centuries of service.
-
-**Other dwarven gods.** *Deities & Demigods* names three more dwarven gods without stats: **Clanggedin**, **Orrunhal** and **Gorvenn**. They are given stats here for the first time.
 
 **Nature.** He still keeps the souls he forged. He is stern, steadfast and just, values craft, loyalty and endurance, and despises waste, sloth and sorcery that corrupts.
 
@@ -1559,7 +1557,7 @@ Clanggedin is a broad, silver-bearded dwarf in battered plate, always armed, alw
 
 ### Orrunhal
 
-**Orrunhal** (the Keeper of Secrets under the Mountain) · *Lesser god* · Neutral
+**Orrunhal** (Keeper Under the Mountain) · *Lesser god* · Neutral
 
 AC −4 \[23\], HD 24 (320 hp), Att 1 × mattock (4d10 +14), THAC0 4 \[+15\], MV 90' (30') / burrow 90' (30'), SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
 
@@ -1587,7 +1585,7 @@ Orrunhal is silent and patient: a huge dwarf with a beard of stone and eyes like
 
 ### Gorvenn
 
-**Gorvenn** (the Great Master of Greed) · *Demigod* · Chaotic
+**Gorvenn** (the Gilded) · *Demigod* · Chaotic
 
 AC −1 \[20\], HD 19 (200 hp), Att 1 × jeweled dagger (2d10 +8), THAC0 6 \[+13\], MV 120' (40'), SV D4 W4 P4 B4 S5, ML 12, AL Chaotic, XP —
 
@@ -1621,31 +1619,29 @@ AC −4 \[23\], HD 30 (350 hp), Att 2 × longbow (2d10) or 2 × sword (3d10 +9),
 
 **S** 21 **I** 25 **W** 25 **D** 25 **C** 21 **Ch** 25
 
-**Casts as:** cleric 13, druid 13, magic-user 20, illusionist 20; fights as ranger 20; bard 15. **Spheres:** elves, magic, art, music, poetry, war. **Symbol:** a crescent moon. **Worshippers:** elves. **Spell immunity:** 90%.
+**Casts as:** cleric 13, druid 13, magic-user 20, illusionist 20; fights as ranger 20; bard 15. **Spheres:** elves, magic, art, music, poetry, war. **Symbol:** a silver star. **Worshippers:** elves. **Spell immunity:** 90%.
 
-Laevenar is the ideal of the elves: a master of every art and craft, of music and magic, and of war. The god is male, female, both, or neither as it pleases. Elven legend says the elves sprang from drops of Laevenar's blood shed in battle against Ixmorra, then a queen of demons, whom the god drove from the sunlit world. In Sylvaine, Laevenar is the patron of the elven king.
+Laevenar is the ideal of the elves: a master of every art and craft, of music and magic, and of war. The god is male, female, both, or neither as it pleases. Elven legend says the elves sprang from the first song, sung against the silence of Ixmorra, then a queen of demons, whom the god drove from the sunlit world. In Sylvaine, Laevenar is the patron of the elven king.
 
-**Powers.** Laevenar's arrows never miss. The god's +5 sword, forged from a fallen star, always knows which opponent is most dangerous; any other creature that picks it up takes 10d10 damage.
+**Powers.** Laevenar's arrows never miss. The god's +5 sword, drawn from the light of a fallen star, always knows which opponent is most dangerous; any other creature that picks it up takes 10d10 damage.
 
-**Clerics.** Any non-Chaotic alignment. Favored weapon: sword. Laevenar's elven clerics rise no higher than 7th level and wear a blue crescent-moon talisman. The elves build no temples to Laevenar. They worship in natural amphitheaters and forest glades.
-
-**Other elven gods.** *Deities & Demigods* names **Yrranel, Lord of the Green** (below), **Labelas Enoreth**, god of long life, and **Hanali Celanil**, goddess of romantic love.
+**Clerics.** Any non-Chaotic alignment. Favored weapon: sword. Laevenar's elven clerics rise no higher than 7th level and wear a silver star talisman. The elves build no temples to Laevenar. They worship in natural amphitheaters and forest glades.
 
 **Nature.** The creator and protector of the elves, embodying the highest ideals of elvenkind: art, music, magic, beauty and the defense of the world against the Unmade.
 
-**Appearance.** A slender, ageless elf of shifting form, bearing a bow whose arrows never miss and a crescent-moon emblem.
+**Appearance.** A slender, ageless elf of shifting form, bearing a bow whose arrows never miss, a silver star at the brow.
 
 **Realm.** A forest realm beyond the world, where the souls of the elves go.
 
 **Associations.** Starlight, the bow, music and the high magic of the elves.
 
-**In the Charted World.** Elven lore says the elves sprang from the blood Laevenar shed driving the Weaver, Ixmorra, from the sunlit world. The elves of Sylvaine believe that Thalorien and Sorrindel passed beyond the world to Laevenar's side; whether their prayers truly raised them, even their priests cannot say. The shadow elves turned from Ixmorra to a god of their own, Aelvorn, and Laevenar has never reached them in the dark.
+**In the Charted World.** Elven lore says the elves sprang from the song Laevenar sang while driving the Weaver, Ixmorra, from the sunlit world. The elves of Sylvaine believe that Thalorien and Sorrindel passed beyond the world to Laevenar's side; whether their prayers truly raised them, even their priests cannot say. The shadow elves turned from Ixmorra to a god of their own, Aelvorn, and Laevenar has never reached them in the dark.
 
-**Worship and cults.** Every elven clan; Laevenar's clerics wear a blue crescent-moon talisman. Elven wizards honor the god as the source of their art.
+**Worship and cults.** Every elven clan; Laevenar's clerics wear a silver star talisman. Elven wizards honor the god as the source of their art.
 
 **Relationships.** Chief of the elven gods. Ixmorra is Laevenar's ancient enemy.
 
-**Hooks.** An elven bard's song, unsung for a thousand years, names the place where Laevenar's blood first fell. A shadow elf priest and a Sylvaine cleric receive the same vision on the same night. A blue crescent-moon talisman found on a dead human makes an elf clan very uneasy.
+**Hooks.** An elven bard's song, unsung for a thousand years, names the place where Laevenar's blood first fell. A shadow elf priest and a Sylvaine cleric receive the same vision on the same night. A silver star talisman found on a dead human makes an elf clan very uneasy.
 
 ### Yrranel, Lord of the Green
 
@@ -1655,9 +1651,9 @@ AC −2 \[21\], HD 24 (317 hp), Att 2 × longbow (slaying arrows), THAC0 4 \[+15
 
 **S** 19 **I** 23 **W** 19 **D** 25 **C** 21 **Ch** 24
 
-**Casts as:** cleric 14, druid 14, magic-user 12, illusionist 12; fights as ranger 15; bard 10. **Spheres:** forests, nature, the balance of life. **Symbol:** an oak. **Worshippers:** wood elves. **Spell immunity:** 75%.
+**Casts as:** cleric 14, druid 14, magic-user 12, illusionist 12; fights as ranger 15; bard 10. **Spheres:** forests, nature, the balance of life. **Symbol:** a yew. **Worshippers:** wood elves. **Spell immunity:** 75%.
 
-Yrranel's clerics describe him as a vast, ghostly oak whose roots touch the roots of every plant in the world. On the mortal plane he appears as a green-skinned elf in bark armor carrying a bow. He wants every creature to live out its place in nature without abuse, and his followers are deadly enemies of those who hunt for sport or harm trees for no reason. Elderwold, Sylvaine's great forest, is his greatest work in the Charted World, and its elves are his chosen people.
+Yrranel's clerics describe him as a vast, ghostly yew whose roots touch the roots of every plant in the world. On the mortal plane he appears as a lean elf with moss-gray skin in bark armor, carrying a bow. He wants every creature to live out its place in nature without abuse, and his followers are deadly enemies of those who hunt for sport or harm trees for no reason. Elderwold, Sylvaine's great forest, is his greatest work in the Charted World, and its elves are his chosen people.
 
 **Powers.** Any creature hit by one of Yrranel's arrows dies, with no saving throw.
 
@@ -1665,11 +1661,11 @@ Yrranel's clerics describe him as a vast, ghostly oak whose roots touch the root
 
 **Nature.** The god of the living forest, patient and protective, who keeps every creature in its place in nature.
 
-**Appearance.** In elf form, leaves grow in his hair.
+**Appearance.** In elf form, new yew shoots grow from his hair and shoulders.
 
 **Realm.** The great forest beyond the world, whose roots reach every wood on it.
 
-**Associations.** Acorns, deer, leaves and the green of spring.
+**Associations.** Yew-berries, deer, leaves and the green of spring.
 
 **In the Charted World.** Yrranel blessed the first Tree of Life, which Thalorien planted in 1800 BC, and every clan's Tree of Life since is under his care. With Laevenar he is the greatest god of Sylvaine. Saltmere's wood elves honor him through the Sylwenna.
 
@@ -1681,21 +1677,21 @@ Yrranel's clerics describe him as a vast, ghostly oak whose roots touch the root
 
 ### Nerisael
 
-**Nerisael** (the Knowledgeable One) · *Lesser god* · Neutral
+**Nerisael** (the Tide-Singer) · *Lesser god* · Neutral
 
 AC −3 \[22\], HD 24 (300 hp), Att 1 × weapon (3d10; double damage under water), THAC0 4 \[+15\], MV 120' (40') / swim 240' (80'), SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
 
 **S** 25 **I** 20 **W** 18 **D** 21 **C** 21 **Ch** 23
 
-**Casts as:** cleric 19, magic-user 12, illusionist 12; fights as fighter 15; bard 10. **Spheres:** the sea elves, dolphins, the knowledge of the sea. **Symbol:** a dolphin. **Worshippers:** aquatic elves and human sailors. **Spell immunity:** 90% under water; none out of water.
+**Casts as:** cleric 19, magic-user 12, illusionist 12; fights as fighter 15; bard 10. **Spheres:** the sea elves, whales, the knowledge of the sea. **Symbol:** a silver conch. **Worshippers:** aquatic elves and human sailors. **Spell immunity:** 90% under water; none out of water.
 
-Nerisael always knows where food or enemies can be found beneath the waves. Twenty great dolphins follow him everywhere. Mortal sailors on any of the Charted World's coasts make offerings to him for safe passage, and his sea-elf clerics trade with them for the good of their people. His followers hunt sharks, and so they are the bitter enemies of Sekolah's sahuagin.
+Nerisael always knows where food or enemies can be found beneath the waves. A pod of twenty great whales follows him everywhere. Mortal sailors on any of the Charted World's coasts make offerings to him for safe passage, and his sea-elf clerics trade with them for the good of their people. His followers hunt sharks, and so they are the bitter enemies of Sekolah's sahuagin.
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: trident. Clerics of Nerisael rise no higher than 7th level. They time their ceremonies to the highest and lowest tides.
 
 **Nature.** The elven god of the sea, wise in its currents, creatures and moods. He is curious, kindly and fiercely protective of those who sail or swim under his care.
 
-**Appearance.** A sea elf with blue-green skin and dark flowing hair, riding a great dolphin.
+**Appearance.** A sea elf with blue-green skin and dark flowing hair, riding a great whale and singing.
 
 **Realm.** A palace of coral and pearl in the depths of the sea.
 
@@ -1707,7 +1703,7 @@ Nerisael always knows where food or enemies can be found beneath the waves. Twen
 
 **Relationships.** Laevenar's ally among the elven gods.
 
-**Hooks.** A Saltmere ship's sea elf navigator refuses to sail past a certain reef, and won't say why. A dolphin follows the adventurers' ship for three days, then leads it off course. A pearl from Nerisael's palace is offered for sale in a Glasshaven market.
+**Hooks.** A Saltmere ship's sea elf navigator refuses to sail past a certain reef, and won't say why. A whale follows the adventurers' ship for three days, then leads it off course. A pearl from Nerisael's palace is offered for sale in a Glasshaven market.
 
 ### Aelvorn
 
@@ -1737,75 +1733,75 @@ Aelvorn is the god of the shadow elves, and they made him. When Ixmorra drowned 
 
 ### Ormund Brightvein
 
-**Ormund Brightvein** (the Joker) · *Greater god* · Lawful
+**Ormund Brightvein** (the Gem-Warden) · *Greater god* · Lawful
 
-AC −2 \[21\], HD 30 (350 hp), Att 3 attacks every 2 rounds × Arumdina (3d10 +8), THAC0 2 \[+17\], MV 120' (40'), SV D2 W2 P2 B2 S2, ML 12, AL Lawful, XP —
+AC −2 \[21\], HD 30 (350 hp), Att 3 attacks every 2 rounds × Veinsplitter (3d10 +8), THAC0 2 \[+17\], MV 120' (40'), SV D2 W2 P2 B2 S2, ML 12, AL Lawful, XP —
 
 **S** 20 **I** 23 **W** 22 **D** 24 **C** 22 **Ch** 24
 
-**Casts as:** cleric 15, illusionist 16; fights as fighter 10; thief 20; bard 8. **Spheres:** gnomes, humor, gemcutting, protection. **Symbol:** a gold nugget. **Worshippers:** gnomes. **Spell immunity:** 25%.
+**Casts as:** cleric 15, illusionist 16; fights as fighter 10; thief 20. **Spheres:** gnomes, gems, craft, protection. **Symbol:** a faceted gem inside an open hand. **Worshippers:** gnomes. **Spell immunity:** 25%.
 
-Garl appears as a handsome, golden-skinned gnome whose eyes are always-changing gems. Gnomes tell endless stories of his pranks, most famously how he brought down the Kobold King's cavern on its owner's head. When his people are threatened, though, Garl becomes a grim and clever war leader. He leads a small pantheon of five or six gnomish gods.
+Ormund appears as a stooped, golden-skinned gnome whose eyes are cut gems, each facet showing a different thing. He looks at a stone for a year before he strikes it, and gnomes say a flaw can always be found by looking longer. His people keep what they know to themselves and share it only when asked correctly. When they are threatened, he sets the patience aside and becomes a grim and exact war leader. He leads a small pantheon of five or six lesser gnomish gods.
 
-**Powers.** Garl's axe, **Arumdina**, is an intelligent +5 mithril battle axe that cuts stone as easily as flesh. Once per day it can heal Garl completely.
+**Powers.** Ormund's pick, **Veinsplitter**, is an intelligent +5 mithril battle axe that cuts stone as easily as flesh and finds the weakest seam in anything it strikes. Once per day it can heal Ormund completely.
 
-**Clerics.** Must be Lawful. Favored weapon: battle axe. Gnome clerics of Garl rise no higher than 7th level. They require offerings of gold, or other precious metals where gold is scarce.
+**Clerics.** Must be Lawful. Favored weapon: battle axe. Gnome clerics of Ormund rise no higher than 7th level. They require offerings of gold, or other precious metals where gold is scarce.
 
-**Nature.** The protector of the gnomes and the god of their humor and their craft. He loves a joke, a gem and a well-made device, and his mischievous exploits fill a whole cycle of gnomish tales. Behind the jokes, he is a fierce guardian of his people.
+**Nature.** The protector of the gnomes and the god of their craft. He loves a true gem, a hidden mechanism and a well-made device, and he values exactness and discretion above all. Behind the quiet, he is a fierce guardian of his people.
 
-**Realm.** Glittering caverns beyond the world, full of gems and laughter.
+**Realm.** Glittering caverns beyond the world, full of uncut stone that has not yet been judged.
 
-**Associations.** Gems, clever traps, practical jokes and fine metalwork.
+**Associations.** Gems, locks and traps, hidden marks and fine metalwork.
 
 **In the Charted World.** The patron of Valdren's Brasshollow gnomes. He was also the god of the Fjordlands gnomes whom the kobolds wiped out in 490 BC, and gnomish tales say he still mourns them.
 
-**Worship and cults.** Every gnome community. Gnomish craftsmen hide a tiny joke somewhere in every piece they make, for him.
+**Worship and cults.** Every gnome community. Gnomish craftsmen hide a small private mark somewhere in every piece they make, for him, and never say where.
 
 **Relationships.** Odalie's friend. Tikkazul, the kobolds' god, is his enemy.
 
-**Hooks.** A Brasshollow prank goes badly wrong and an Aurelian noble demands satisfaction. A gnome claims the kobold warrens of the Fjordlands still hold his ancestors' lost treasures. A gem with a gnome's laugh trapped inside is found in a dragon's hoard.
+**Hooks.** A Brasshollow lock fails for the first time in two centuries and an Aurelian noble demands an accounting. A gnome claims the kobold warrens of the Fjordlands still hold his ancestors' lost treasures. A gem with a gnome's name cut into its heart is found in a dragon's hoard.
 
 ### Odalie
 
-**Odalie** (the Provider and Protector) · *Greater god* · Lawful
+**Odalie** (the Hearth-Mother) · *Greater god* · Lawful
 
 AC 2 \[17\], HD 30 (350 hp), Att 3 attacks every 2 rounds × weapon, THAC0 2 \[+17\], MV 120' (40'), SV D2 W2 P2 B2 S2, ML 12, AL Lawful, XP —
 
 **S** 19 **I** 25 **W** 25 **D** 25 **C** 23 **Ch** 22
 
-**Casts as:** cleric 12, druid 12, illusionist 25; fights as fighter 10; thief 15. **Spheres:** halflings, fertility, growth, protection. **Symbol:** a shield. **Worshippers:** halflings. **Spell immunity:** 75%.
+**Casts as:** cleric 12, druid 12, illusionist 25; fights as fighter 10; thief 15. **Spheres:** halflings, harvest, hearth, protection. **Symbol:** a lit hearth. **Worshippers:** halflings. **Spell immunity:** 75%.
 
-Odalie has two aspects. As the **Provider**, she makes barren things fertile, and she can make plants and animals grow as fast as she pleases. As the **Protector**, she wards off evil and gives halflings the strength to defend their homes, using her illusions to shield her people. Halflings keep one day a week as **safeday**, a day of rest and play in her honor. In the Five Hollows, the sheriffs' four great feasts each year are also holy days of Odalie.
+Odalie is known by two faces. By harvest-time she is the giver of plenty, and the fields and herds are fat; when strangers come she is the keeper of the door, and her people are given the strength to defend what is theirs, with illusions to turn the wicked aside. Halflings keep one day a week as **hearthday**, a day of rest in her honor. In the Five Hollows, the sheriffs' four great feasts each year are also her holy days.
 
-**Powers.** Once per round, with a wave of her hand, Odalie can wither a creature as if struck by three charges from a staff of withering: 1d4+1 damage, 10 years of aging, and one limb shriveled and useless. There is no saving throw.
+**Powers.** Once per round, with a wave of her hand, Odalie can wither a creature: 1d4+1 damage, 10 years of aging, and one limb shriveled and useless. There is no saving throw.
 
 **Clerics.** Must be Lawful. Favored weapon: short sword. Halfling clerics of Odalie rise no higher than 5th level.
 
-**Nature.** The mother of the halflings, warm as the Provider and fierce as the Protector.
+**Nature.** The mother of the halflings, warm at the table and fierce at the door.
 
-**Appearance.** A strong, motherly halfling woman in green and gold, holding a shield and a horn of plenty.
+**Appearance.** A broad, weathered halfling woman in a green apron, one hand on a ladle and the other on a sword hilt.
 
-**Realm.** Green hills and gardens beyond the world, where halfling souls go.
+**Realm.** Green hills and kitchen gardens beyond the world, where halfling souls go.
 
-**Associations.** A horn of plenty on her shield, gardens, hearths, harvests and the home.
+**Associations.** Hearths, harvests, bread, doorways and the home.
 
-**In the Charted World.** The chief goddess of the Hollowfolk of the Five Hollows, and of the halfling settlers of Corallis and of Saltmere's Bramble Isle. Hollowfolk tradition credits the Protector with every Rising that freed the Hollows, and the Provider with every good harvest since. Halfling souls go to her rather than to the Lords of Death.
+**In the Charted World.** The chief goddess of the Hollowfolk of the Five Hollows, and of the halfling settlers of Corallis and of Saltmere's Bramble Isle. Hollowfolk tradition credits her guardian face with every Rising that freed the Hollows, and her giving face with every good harvest since. Halfling souls go to her rather than to the Lords of Death.
 
-**Worship and cults.** Every Hollowfolk household keeps a small shrine to her by the hearth. Sheriffs and clan masters honor the Protector; farmers and families, the Provider.
+**Worship and cults.** Every Hollowfolk household keeps a small shrine to her by the hearth. Sheriffs and clan masters honor the keeper of the door; farmers and families, the giver of plenty.
 
 **Relationships.** A friend to Ormund Brightvein and the gnomes.
 
-**Hooks.** A Hollow's harvest fails for the first time in living memory, and the clan masters fear the Provider has turned away. A Protector's shield, carried in the Second Rising, has been stolen from a Hollow's Moothall. A Hollowfolk village's horn of plenty, the centerpiece of its harvest festival, is stolen a week before the feast.
+**Hooks.** A Hollow's harvest fails for the first time in living memory, and the clan masters fear Odalie has turned away. The ladle carried in the Second Rising has been stolen from a Hollow's Moothall. A Hollowfolk village's harvest loaf, the centerpiece of its festival, is stolen a week before the feast.
 
 ### Humanoid gods
 
 These gods rule the outcasts and monsters of the Shattered Reach. They hate each other almost as much as they hate the demihumans, and the endless spirit war between Vashnak's orcs and Skreggoth's goblins is a mirror of the tribal raids in the badlands.
 
-Humanoid shamans use the Shaman class (see the GM's Book, *Humanoid shamans*) or the cleric class. They gain hit points and fighting ability as they rise in level, as *Deities & Demigods* describes; in play, use the creature's own HD and add 1 HD per 2 shaman levels. Their gods answer them; the Unmade sometimes answer instead, when a shaman reaches too deep.
+Humanoid shamans use the Shaman class (see the GM's Book, *Humanoid shamans*) or the cleric class. They gain hit points and fighting ability as they rise in level; in play, use the creature's own HD and add 1 HD per 2 shaman levels. Their gods answer them; the Unmade sometimes answer instead, when a shaman reaches too deep.
 
 ### Vashnak
 
-**Vashnak** (He-Who-Never-Sleeps) · *Greater god* · Chaotic
+**Vashnak** (He-Who-Watches) · *Greater god* · Chaotic
 
 AC −1 \[20\], HD 30 (350 hp), Att 1 × spear (3d10 +10 + paralysis), THAC0 2 \[+17\], MV 120' (40'), SV D2 W2 P2 B2 S2, ML 12, AL Chaotic, XP —
 
@@ -1813,7 +1809,7 @@ AC −1 \[20\], HD 30 (350 hp), Att 1 × spear (3d10 +10 + paralysis), THAC0 2 \
 
 **Casts as:** cleric 15 (destructive spells only), magic-user 6; assassin 8. **Spheres:** orcs, war, conquest, survival. **Symbol:** an unwinking eye. **Worshippers:** orcs. **Spell immunity:** 75%.
 
-Vashnak is the chief of the orc gods, a huge one-eyed orc in black plate who carries a flaming torch in one hand and a great iron spear in the other. Ordinary orcs never speak his name and call him He-Who-Watches instead, believing his single eye judges every one of them. In the afterlife, his spirit army of orcs wars forever against Skreggoth's goblins, and the orcs always win, though the goblin spirits always re-form.
+Vashnak is the chief of the orc gods, a huge one-eyed orc in soot-black mail who carries a smoking brand in one hand and a great iron spear in the other. Ordinary orcs never speak his name and call him He-Who-Watches instead, believing his single eye judges every one of them. In the afterlife, his spirit army of orcs wars forever against Skreggoth's goblins, and the orcs always win, though the goblin spirits always re-form.
 
 **Powers.** Vashnak's spear is a +5 weapon; anyone it hits must save vs. paralysis at −4 or be paralyzed.
 
@@ -1827,13 +1823,13 @@ Vashnak is the chief of the orc gods, a huge one-eyed orc in black plate who car
 
 **Worship and cults.** Every orc tribe has its one-eyed shamans, and every horde has marched under his banner. In Durgash's Legion his shamans are powerful and jealous of their power.
 
-**Relationships.** Laevenar's ancient enemy, who put out his eye in the tales. Skreggoth's rival, Grokhar's scorner, and Clanggedin's foe at every gate.
+**Relationships.** Laevenar's ancient enemy; elven tales say an elven arrow took his eye. Skreggoth's rival, Grokhar's scorner, and Clanggedin's foe at every gate.
 
 **Hooks.** An orc who has just put out his eye to become Vashnak's shaman claims a vision of the Legion marching on Callowmere. Vashnak's shamans and Grokhar's are close to open war inside the Legion, and Durgash wants it stopped quietly.
 
 ### Skreggoth
 
-**Skreggoth** (the Mighty One, Lord of the Depths and Darkness) · *Greater god* · Chaotic
+**Skreggoth** (the Marshal) · *Greater god* · Chaotic
 
 AC −2 \[21\], HD 30 (350 hp), Att 2 × axe (2d10), THAC0 2 \[+17\], MV 120' (40'), SV D2 W2 P2 B2 S2, ML 12, AL Chaotic, XP —
 
@@ -1841,7 +1837,7 @@ AC −2 \[21\], HD 30 (350 hp), Att 2 × axe (2d10), THAC0 2 \[+17\], MV 120' (4
 
 **Casts as:** cleric 10, illusionist 6; assassin 10. **Spheres:** goblins, hobgoblins, war, rulership. **Symbol:** a bloody axe. **Worshippers:** goblins and hobgoblins. **Spell immunity:** 50%.
 
-Skreggoth is a huge black goblin with red flames for eyes, sharp fangs, and clawed hands. He is a war god and a great general, and he rules the other goblin gods with an iron hand. He commands the goblin spirit armies in their endless war against Vashnak's orcs, and his shamans insist he wins every battle. Some referees may prefer to keep him Lawful, as a tyrant of order.
+Skreggoth is a huge, scarred goblin in a dented iron helm, with embers for eyes, a mouth of broken fangs and clawed hands. He is a war god and a great general, and he rules the other goblin gods with an iron hand. He commands the goblin spirit armies in their endless war against Vashnak's orcs, and his shamans insist he wins every battle. Some referees may prefer to keep him Lawful, as a tyrant of order.
 
 **Clerics.** Must be Chaotic. Favored weapon: battle axe. Skreggoth demands the sacrifice of creatures with souls, offered on nights of the new moon. Goblin and hobgoblin shamans rise no higher than 7th level.
 
@@ -1857,29 +1853,29 @@ Skreggoth is a huge black goblin with red flames for eyes, sharp fangs, and claw
 
 ### Tikkazul
 
-**Tikkazul** (the Kobold King) · *Lesser god* · Chaotic
+**Tikkazul** (the Trapmaker) · *Lesser god* · Chaotic
 
 AC 0 \[19\], HD 24 (219 hp), Att 1 × spear (2d12 +10) and 1 × tail sting (1d6 + poison), THAC0 4 \[+15\], MV 120' (40'), SV D3 W3 P3 B3 S3, ML 12, AL Chaotic, XP —
 
 **S** 22 **I** 19 **W** 9 **D** 19 **C** 19 **Ch** 19
 
-**Casts as:** cleric 10; assassin 12. **Spheres:** kobolds, mining, ambush, war. **Symbol:** a gnome's skull. **Worshippers:** kobolds. **Spell immunity:** 55%.
+**Casts as:** cleric 10; assassin 12. **Spheres:** kobolds, mining, ambush, war. **Symbol:** a snare-loop of cord. **Worshippers:** kobolds. **Spell immunity:** 55%.
 
-Tikkazul is a giant kobold with steel scales and a poisonous tail. He taught the first kobolds to mine, to lay ambushes, and to loot, and he hates all life except his own people. Above all he hates gnomes, since Ormund Brightvein buried him under his own cavern, and he can smell a gnome a mile away.
+Tikkazul is a giant kobold with scales of rust-red iron and a poisonous tail. He taught the first kobolds to mine, to lay ambushes, and to loot, and he hates all life except his own people. Above all he hates gnomes, since Ormund Brightvein buried him under his own cavern, and he can smell a gnome a mile away.
 
 **Powers.** Tikkazul's spear is +4. His tail sting forces a save vs. poison or death. He gives off an aura of fear: enemies within 10' must save vs. spells or flee (gnomes save at −4). The scent of a gnome drives him into a killing frenzy.
 
-**Clerics.** Must be Chaotic. Favored weapon: spear. Kobold shamans wear orange robes with a white skull on the chest. They rise no higher than 5th level.
+**Clerics.** Must be Chaotic. Favored weapon: spear. Kobold shamans wear rust-colored robes knotted with cord snares. They rise no higher than 5th level.
 
 **Realm.** Deep warrens beneath the earth, full of traps.
 
 **In the Charted World.** The kobolds of the Fennick Hills worship him, and the Fennick Hills are where the gnomes of Brasshollow dig. Every gnome in Brasshollow knows the kobolds are there, and every kobold shaman knows to the yard where Brasshollow's deepest gallery ends.
 
-**Worship and cults.** Every kobold warren, with orange-robed shamans and offerings of stolen goods. Kobolds also creep into Ashkarra's cults, and some say Tikkazul serves her.
+**Worship and cults.** Every kobold warren, with rust-robed shamans and offerings of stolen goods. Kobolds also creep into Ashkarra's cults, and some say Tikkazul serves her.
 
 **Relationships.** Ormund Brightvein's enemy, who buried him in his own cavern, and every gnome's. He fawns on Ashkarra.
 
-**Hooks.** A gnome mine has gone quiet, and the tunnels are full of new traps. A kobold shaman in orange offers the party a map to a gnome vault, at half shares.
+**Hooks.** A gnome mine has gone quiet, and the tunnels are full of new traps. A kobold shaman in rust-colored robes offers the party a map to a gnome vault, at half shares.
 
 ### Hruggek
 
@@ -1959,7 +1955,7 @@ Laogzed looks like a cross between a toad and a lizard, covered in loose patches
 
 **Hooks.** A troglodyte, alone and shedding, has come up into a Deepcairn mine and begs for help in a language of clicks.
 
-**Gnolls.** Gnolls have no god of their own in *Deities & Demigods*. They serve **Hargosh**, a demon prince from the *Monster Manual*, out of fear. His symbol is a triple flail, and every gnoll shaman carries one. Gnoll shamans rise no higher than 5th level.
+**Gnolls.** Gnolls have no god of their own. They serve **Hargosh the Howling**, a demon lord, out of fear. His symbol is a triple flail, and every gnoll shaman carries one. Gnoll shamans rise no higher than 5th level.
 
 ### Grokhar
 
@@ -2119,9 +2115,9 @@ Humanoid form: AC −2 \[21\], Att 1 × weapon, MV 150' (50'); otherwise as abov
 
 **S** 21 **I** 21 **W** 16 **D** 21 **C** 21 **Ch** 3 as a spider (23 as an elf)
 
-**Casts as:** cleric 16 and magic-user 14, in humanoid form only. **Spheres:** the drow, spiders, darkness, intrigue. **Symbol:** a spider. **Worshippers:** the dark elves. **Spell immunity:** 70%.
+**Casts as:** cleric 16 and magic-user 14, in humanoid form only. **Spheres:** shadow-elf outcasts, spiders, darkness, intrigue. **Symbol:** a spider on a broken web. **Worshippers:** shadow-elf outcasts. **Spell immunity:** 70%.
 
-Ixmorra was once a demon princess, until the prayers of elves lost in the dark made her a goddess. She appears as a giant black widow spider in the mortal world, or as a beautiful dark elf. In the Charted World she was a demon princess with one forgotten temple beneath the Shattered Reach, until the elves who fled Veyrecourt's cataclysm into the darkness found it. They had no other god to pray to, and their prayers made her one. They built the city of Umbreth around her temple beneath the Shattered Reach (1420 BC), and she betrayed them, as she always does, drowning Umbreth in lava (1290 BC). The survivors became the shadow elves and turned from her, but some of their outcasts still hear her whispering in the dark. This history is new to this book.
+Ixmorra was once a demon queen, until the prayers of elves lost in the dark made her a goddess. She appears as a giant, pale-banded spider in the mortal world, or as a beautiful, gray-skinned elf. In the Charted World she was a demon queen with one forgotten temple beneath the Shattered Reach, until the elves who fled Veyrecourt's cataclysm into the darkness found it. They had no other god to pray to, and their prayers made her one. They built the city of Umbreth around her temple beneath the Shattered Reach (1420 BC), and she betrayed them, as she always does, drowning Umbreth in lava (1290 BC). The survivors became the shadow elves and turned from her, but some of their outcasts still hear her whispering in the dark. This history is new to this book.
 
 **Powers.** In spider form, Ixmorra spins webs 30' long that work like *web* and deal 1d4 damage per round from their poison. Her bite forces a save vs. poison at −4 or death. At will, one per round, she can use *comprehend languages*, *confusion* (on a creature she looks at), *darkness* (10' radius), *dispel magic*, *teleport* (without error), *tongues*, and *true seeing*; twice per day she can use *phase door* (treat as *dimension door*), *read magic*, and change shape. Once per day she can open a gate to bring a demon (66% chance of success), and she can summon spiders: roll 1d10 for 1d8+8 large spiders (1–2), 1d6+6 huge spiders (3–5), 2d4 giant spiders (6–9), or 1d4 phase spiders (10). She can converse with all spiders, and they obey her. She can heal herself fully three times per day.
 
@@ -2133,7 +2129,7 @@ Only silver or +1 or better weapons can harm her. Cold, lightning, and gas attac
 
 **Hooks.** A shadow elf exile hires the party to escort her to the surface. On the way she sings in her sleep, in a language no living elf speaks. A spider the size of a dog has spun a web across the door of a Sylvaine treehouse, and the elves inside will not cut it, because the web spells out a name.
 
-**Demon princes.** The book lists several *Monster Manual* and *Fiend Folio* beings as lesser gods with rare worshippers, including Ommerath (worshipped by ixitxachitl), Juiblex, Sepulgaar, and Hargosh. The fire giants follow Surtur and the frost giants Thrym, both found in the Norse pantheon.
+**Demon lords.** A few demon lords have rare worshippers and appear as lesser powers: **Hargosh the Howling** (slaughter and gnolls), **Ommerath, the Twinned Prince** (madness) and **Sepulgaar, the Grave-Prince** (undeath). They are not given full entries here. The fire giants follow Surtur and the frost giants Thrym, both found in the Norse pantheon.
 
 <!-- plate: 253_plate_nonhuman_faiths.jpg -->
 
@@ -6033,7 +6029,7 @@ Every god, demigod, and titan in this book, by region. Tiers are G (greater god)
 | Yrranel, Lord of the Green | L | Neutral | Forests, nature | Sylvaine |
 | Odalie | G | Lawful | Halflings, fertility, protection | Five Hollows |
 | Ormund Brightvein | G | Lawful | Gnomes, humor, gemcutting | Gnome communities |
-| Nerisael | L | Neutral | Sea elves, dolphins | Coasts |
+| Nerisael | L | Neutral | Sea elves, whales | Coasts |
 | Vashnak | G | Chaotic | Orcs, war, conquest | Shattered Reach |
 | Skreggoth | G | Chaotic | Goblins, hobgoblins, war | Shattered Reach |
 | Tikkazul | L | Chaotic | Kobolds, mining, ambush | Shattered Reach |
@@ -6048,7 +6044,7 @@ Every god, demigod, and titan in this book, by region. Tiers are G (greater god)
 | Eadro | L | Neutral | Locathah, mermen | Seas |
 | Blibdoolpoolp | L | Chaotic | Kuo-toa, madness | Deep seas |
 | Sekolah | L | Chaotic | Sahuagin, predators | Seas |
-| Ixmorra | L | Chaotic | Drow, spiders | Underworld |
+| Ixmorra | L | Chaotic | Shadow-elf outcasts, spiders | Underworld |
 | Aelvorn | L | Neutral | Shadow elves, hidden light, memory | Shadow elves' caverns |
 
 ### Clans of Tavoruk

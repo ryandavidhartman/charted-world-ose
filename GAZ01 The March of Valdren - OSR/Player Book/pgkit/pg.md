@@ -263,7 +263,7 @@ A Larrani who makes a friend of a human knows how it will end, and makes the fri
 
 ### The gnomes of Brasshollow
 
-In the Fennick Hills between Tairsey and Kestrel, five clans of gnomes and one of dwarves, the **Deepdelve**, have dug themselves a town called **Brasshollow**, and they are very nearly self-sufficient, and mean to stay that way. Their king is **Dorvin Knobbelthorn**. Their god is Ormund Brightvein, the Joker, whose priests teach that a gnome who can't laugh at a cave-in won't live through the next one, and every Brasshollow craftsman hides a small mark for him somewhere in his work. A Brasshollow lock is the best in the March.
+In the Fennick Hills between Tairsey and Kestrel, five clans of gnomes and one of dwarves, the **Deepdelve**, have dug themselves a town called **Brasshollow**, and they are very nearly self-sufficient, and mean to stay that way. Their king is **Dorvin Knobbelthorn**. Their god is Ormund Brightvein, whose priests teach that a flaw is found by looking longer, and every Brasshollow craftsman hides a small mark for him somewhere in his work. A Brasshollow lock is the best in the March.
 
 Brasshollow has three worries this year, and any gnome you meet will raise at least one. Last autumn the Caravan lost eleven wagons and nine gnomes in the hills to raiders no one has put a name to, and the clans blame each other's scouts. The Deepdelve dwarves have dug deeper than the gnomes think wise, and won't say what they found. And Brasshollow governs itself only because Duke Aurek's charter says so; the gnomes have read the charter, and know how easily the next duke could rewrite it.
 
@@ -346,7 +346,7 @@ Most Tuath think the Cult a joke: an Aurelian with red hair and a tax office, th
 
 ### Other gods, spirits and the dead
 
-**The other peoples' gods.** The Larrani and Ithiel honor the elf gods, **Laevenar Larethian** and **Yrranel, Lord of the Green** above all. Brasshollow's gnomes honor **Ormund Brightvein**, whose mark is hidden in everything they make, and its dwarves **Thrunvald**; the halflings keep **Odalie**'s blessing over every kitchen. Glasshaven has a shrine or two for nearly every faith in the Charted World, mostly near the docks, where sailors thank whatever god got them home.
+**The other peoples' gods.** The Larrani and Ithiel honor the elf gods, **Laevenar, the First Song** and **Yrranel, Lord of the Green** above all. Brasshollow's gnomes honor **Ormund Brightvein**, whose mark is hidden in everything they make, and its dwarves **Thrunvald**; the halflings keep **Odalie**'s blessing over every kitchen. Glasshaven has a shrine or two for nearly every faith in the Charted World, mostly near the docks, where sailors thank whatever god got them home.
 
 **The good neighbors.** The Tuath share their land with spirits: the spirit of every hearth, the women in the rivers, and the old ones in the hills, whom the Tuath call **the good neighbors** in case they're listening. All Tuath also know, the way they know the sea is wet, that vampires and werewolves are real, and keep a charm against them. In Valdren, the dead are everyone's business.
 
@@ -653,7 +653,7 @@ These add to the homelands of the Charted World *Player's Guide*. For background
 - **Others assume** that you're joking, even when you aren't.
 - **Why adventure?** To find a gem, a secret or a mechanism nobody has seen before, and take it apart.
 - **From home:** a clockwork trinket that does one small thing very well.
-- **Native tongue and faith:** Gnomish; Ormund Brightvein. Your favorite oath is "Garl's grin!"
+- **Native tongue and faith:** Gnomish; Ormund Brightvein. Your favorite oath is "Ormund's eye!"
 - **Your family's story:** roll 1d4: 1, the gnomes settle the northern hills as the ice retreats (c. 2500 BC); 2, the clans come down to dig Brasshollow (c. 0 AC); 3, Clann Mara's revolt (970 AC); 4, the Iron Crow's war on the Five Hollows (989 AC).
 
 **Valdren: halflings.** Your family came over from the Five Hollows, a generation or three ago, for the trade, and stayed for the land. Use the halfling homeland of the Charted World *Player's Guide*; you probably grew up in Glasshaven, Kestrel or Brannock, in or above a kitchen. For your family's story, use the Five Hollows row.

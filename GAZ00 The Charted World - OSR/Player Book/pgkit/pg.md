@@ -315,7 +315,7 @@ Every people honors its own gods, and a cleric serves one faith. Alignments are 
 | Saltmere | Maldredism (L; war hammer), and the Aurelian gods |
 | The Tavoruk clans (shamans) | Raven (any; club), Snake-Man (L or N; staff), Coyote (N or C; dagger), Hastseltsi (any; hand axe), Heng (L; bow), Hotoru (L or N; spear), Hastsezini (C; hand axe), Tobadzistsini (N or C; spear), Tavoruk (L or N; spear), Quetzalcoatl (L or N; club) |
 | Amaret | Ra (N; mace), Thoth (any; staff), Ptah (L; war hammer), Osiris (L; mace), Isis (L or N; staff), Horus (L; spear), Anubis (L; staff), Bast (N or C; dagger), Bes (any; sword), Nephthys (L or N; mace), Seker (L or N; mace), Geb (N; club), Set (C; spear) |
-| Elves, dwarves, halflings, gnomes | Laevenar Larethian (L or N; sword), Yrranel, Lord of the Green (L or N; bow), Nerisael (L or N; spear), Aelvorn (N; staff), Thrunvald (L; war hammer), Clanggedin (L; battle axe), Orrunhal (N; war hammer), Gorvenn (C; dagger), Odalie (L; short sword), Ormund Brightvein (L; battle axe) |
+| Elves, dwarves, halflings, gnomes | Laevenar, the First Song (L or N; sword), Yrranel, Lord of the Green (L or N; bow), Nerisael (L or N; spear), Aelvorn (N; staff), Thrunvald (L; war hammer), Clanggedin (L; battle axe), Orrunhal (N; war hammer), Gorvenn (C; dagger), Odalie (L; short sword), Ormund Brightvein (L; battle axe) |
 | The south | Quetzalcoatl (L or N; club), Mictlantecuhtli (C; club), Tezcatlipoca (C; club), Huitzilopochtli (any; battle axe) |
 
 The lands are listed in the same order as the homelands. Under each, **For clerics** tells you what that faith asks of its priests.
@@ -453,15 +453,15 @@ Amaret's priests have a quarrel no one expected: last year their own pharaoh reo
 
 ### The demihumans and humanoids
 
-- Elves: **Laevenar Larethian** (N), creator of the elves; **Yrranel, Lord of the Green** (N), the forest and the Tree of Life; **Nerisael** (N), the sea. Beside them the elves honor **Thalorien**, who led them north and planted the first Tree of Life with Yrranel's blessing; they hold that he rose to join the gods, though he takes no clerics. The shadow elves honor **Aelvorn, the Light Below** (N), their own god.
+- Elves: **Laevenar, the First Song** (N), creator of the elves; **Yrranel, Lord of the Green** (N), the forest and the Tree of Life; **Nerisael** (N), the sea. Beside them the elves honor **Thalorien**, who led them north and planted the first Tree of Life with Yrranel's blessing; they hold that he rose to join the gods, though he takes no clerics. The shadow elves honor **Aelvorn, the Light Below** (N), their own god.
 - Dwarves: **Thrunvald, the Anvilfather** (L), maker of the dwarves; **Clanggedin** (L), battle; **Orrunhal** (N), the secrets beneath the mountains; **Gorvenn** (C), greed.
 - Halflings: **Odalie** (L), the Provider and Protector.
-- Gnomes: **Ormund Brightvein** (L), humor and gemcutting.
+- Gnomes: **Ormund Brightvein** (L), gems and careful craft.
 - Humanoids: **Vashnak** (C), the one-eyed god of the orcs; **Skreggoth** (C) of the goblins; **Tikkazul** (C) of the kobolds; **Grokhar** (C), the Painted Orcs' king, whom his orcs prayed into a god.
 
-**Favored weapons.** Laevenar Larethian sword; Yrranel, Lord of the Green bow; Nerisael spear; Aelvorn staff; Thrunvald war hammer; Clanggedin battle axe; Orrunhal war hammer; Gorvenn dagger; Odalie short sword; Ormund Brightvein battle axe; Vashnak spear; Skreggoth battle axe; Tikkazul spear.
+**Favored weapons.** Laevenar, the First Song sword; Yrranel, Lord of the Green bow; Nerisael spear; Aelvorn staff; Thrunvald war hammer; Clanggedin battle axe; Orrunhal war hammer; Gorvenn dagger; Odalie short sword; Ormund Brightvein battle axe; Vashnak spear; Skreggoth battle axe; Tikkazul spear.
 
-**For clerics of the elven gods.** *Asks:* protect the forests and your kin. *Forbids:* harming the Tree of Life. *Holy symbol:* a silver leaf, or a crescent moon. *Enemies:* orcs; Ixmorra, the Weaver. *Rules:* Under the Advanced rules, elven clerics rise no higher than 7th level (the shadow elves' shamans excepted).
+**For clerics of the elven gods.** *Asks:* protect the forests and your kin. *Forbids:* harming the Tree of Life. *Holy symbol:* a silver leaf, or a silver star. *Enemies:* orcs; Ixmorra, the Weaver. *Rules:* Under the Advanced rules, elven clerics rise no higher than 7th level (the shadow elves' shamans excepted).
 
 **For clerics of the dwarven gods.** *Asks:* craft, clan and honest work. *Forbids:* shoddy work; betraying the clan. *Holy symbol:* a hammer and anvil. *Enemies:* orcs and goblins; Gorvenn's greedy followers. *Rules:* Under the Advanced rules, dwarven clerics rise no higher than 5th to 7th level, as their god allows (Gorvenn's stop at 5th).
 

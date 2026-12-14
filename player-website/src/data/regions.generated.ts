@@ -55,7 +55,7 @@ export const REGIONS_PG = [
     "othersAssume": "that you're joking, even when you aren't.",
     "whyAdventure": "To find a gem, a secret or a mechanism nobody has seen before, and take it apart.",
     "fromHome": "a clockwork trinket that does one small thing very well.",
-    "tongueFaith": "Gnomish; Ormund Brightvein. Your favorite oath is \"Garl's grin!\"",
+    "tongueFaith": "Gnomish; Ormund Brightvein. Your favorite oath is \"Ormund's eye!\"",
     "storyText": "roll 1d4: 1, the gnomes settle the northern hills as the ice retreats (c. 2500 BC); 2, the clans come down to dig Brasshollow (c. 0 AC); 3, Clann Mara's revolt (970 AC); 4, the Iron Crow's war on the Five Hollows (989 AC).",
     "story": {
      "rows": [
@@ -74,7 +74,7 @@ export const REGIONS_PG = [
      ]
     },
     "oaths": [
-     "Garl's grin!"
+     "Ormund's eye!"
     ]
    },
    {
