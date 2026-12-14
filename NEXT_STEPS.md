@@ -2074,6 +2074,54 @@ are. Done one item at a time, in this order.
   thirds empty (`<!-- spot: foot ... -->`). No page moved (171). The only
   blank page left is the ruled leaf after *The Letter That Never Came*.
 
+## 17. Rework the D&D/TSR/WotC-originated material in all five books (added 2026-12-13)
+
+Scope: D&D/TSR/WotC only (not Mystara, Chaosium or Moorcock). Found by a scan of
+the GAZ00 GM's Book on 2026-12-13; the same names recur in the Gods book (about
+190 mentions), GAZ00 GM's Book (about 170), GAZ00 Player's Guide (about 60) and
+GAZ01 Player's Guide (11); the GAZ01 GM's Book has none.
+
+**Approach (decided 2026-12-13):** a legally defensible nod. Each god keeps its
+role and feel in the pantheon, gets a new original name (no sound-alikes) and a
+rewritten look, signature details and story. A real lawyer should confirm
+before anything is sold.
+
+**The 17 gods in the GM's Book:** Tiamat, Bahamut, Corellon, Rillifane
+Rallathil, Deep Sashelas, Moradin, Dumathoin, Abbathor, Yondalla, Garl
+Glittergold, Gruumsh, Maglubiyet, Kurtulmak, Lolth, and the demon lords
+Yeenoghu, Demogorgon and Orcus. Also: the D&D-specific details (Tiamat's five
+heads of five colors, Bahamut's old man with seven golden canaries, the
+platinum-dragon knightly orders); the source notes that say a thing is taken
+from *Deities & Demigods* (GM's Book `part1.md:347`, `part2.md:598`,
+`part5.md:170` and `351`, `part7.md:12`, and others, 15 in all); "BECMI" and
+"Basic/Expert" (`part7.md:50`); the word "Gazetteer" as a TSR product term.
+
+**Order:**
+1. Draft a new name, role and one-line portrayal for each of the 17; the user
+   approves them name by name. Record the approved table in
+   `planning/name-mapping.md`.
+2. Apply it to the GAZ00 GM's Book, and in the same pass to the Gods book
+   entries for those 17, the GAZ00 Player's Guide and the GAZ01 Player's Guide,
+   so the books never disagree. Reword the source notes and the BECMI and
+   Gazetteer lines. Update the generated and secondary files: the website's
+   data (`npm run extract`, `setting.ts`), the art prompts, `make_diagrams.py`,
+   both `index.md` files, the Gods book's `build.py`. Check which portraits show
+   the old versions (the platinum dragon, the five-headed dragon). Rebuild all
+   five books, check the GM's Book first, search source and PDFs for leftover
+   old names, update the Drive copies.
+3. Later: the Gods book's deeper rework. It also holds 11 more D&D deities not
+   in the GM's Book (Clanggedin, Hruggek, Grolantor, Vaprak, Laogzed, Skerrit,
+   Skoraeus Stonebones, Semuanya, Eadro, Blibdoolpoolp, Sekolah), the source
+   notes (31) and the appendix titled "Converting AD&D to OSR Rules". The goal
+   is no D&D gods left in the Gods book. Open: the Callowmere chapter is
+   *Deities & Demigods*' Nehwon pantheon (Fritz Leiber, not TSR's own): ask the
+   user whether it belongs in this pass.
+
+The internal notes in `planning/` and this file still use the old names; leave
+them unless the user says otherwise.
+
+**Pick up here:** step 1, draft the 17 names.
+
 ## Reference
 
 **Which source to trust, when two disagree:**
