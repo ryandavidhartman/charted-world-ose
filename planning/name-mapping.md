@@ -806,3 +806,19 @@ name is original (no sound-alikes), and look, details and story are rewritten.
 | Yeenoghu | Hargosh the Howling | Demon lord of gnolls and slaughter |
 | Demogorgon | Ommerath, the Twinned Prince | Two-faced demon prince of madness |
 | Orcus | Sepulgaar, the Grave-Prince | Demon lord of undeath |
+
+### G2. The 11 further D&D deities (approved 2026-12-14)
+
+| Original | New |
+|---|---|
+| Clanggedin | Hardrek, First Through the Breach |
+| Hruggek | Gholmaw |
+| Grolantor | Dunrok |
+| Vaprak | Maggoroth, Who Is Never Fed |
+| Laogzed | Slothrak, Lord of the Shed Skin |
+| Skerrit | Ardwen |
+| Skoraeus Stonebones | Korrastone |
+| Semuanya | Velkessa |
+| Eadro | Ulmaran |
+| Blibdoolpoolp | Graamuul, Mother of the Drowned Caves |
+| Sekolah | Kharvex, the Blood in the Water |

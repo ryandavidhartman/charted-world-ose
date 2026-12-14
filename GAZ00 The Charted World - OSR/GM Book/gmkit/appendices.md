@@ -556,7 +556,7 @@ Orcs, goblins, gnolls and the other humanoids are served by shamans, who use the
 - **Maximum level** depends on the god:
     - **3rd:** ogre, troll, troglodyte and ettin shamans.
     - **5th:** orc shamans of Vashnak, Painted Orc shamans of Grokhar, kobold, bugbear and gnoll shamans.
-    - **7th:** goblin and hobgoblin shamans of Skreggoth, hill giant shamans of Grolantor.
+    - **7th:** goblin and hobgoblin shamans of Skreggoth, hill giant shamans of Dunrok.
 - **Holy symbol:** a drum of stretched hide, or the god's own sign: a Painted Orc's gri-gri, a gnoll's triple flail. Vashnak's shamans put out their own left eye when they take up the drum.
 - **Spells.** Replace *warp wood* (2nd) with *bless* and *tree shape* (3rd) with *remove curse*; a Chaotic shaman usually casts both reversed, as *blight* and *curse*.
 - **As monsters.** A humanoid shaman keeps their race's HD and gains 1 HD for every 2 shaman levels.

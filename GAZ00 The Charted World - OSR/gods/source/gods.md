@@ -1527,9 +1527,9 @@ Thrunvald forged the first dwarves from iron and ore in the fire at the heart of
 
 **Hooks.** A dwarven masterwork made in Thrunvald's name has been sold to a Veyrean wizard, and the clan wants it back. A forge in a ruined dwarven hall has lit itself. A dwarf who swore by the Anvilfather has broken his word, and his clan has cast him out until he makes it right.
 
-### Clanggedin
+### Hardrek
 
-**Clanggedin** (the Father of Battle) · *Lesser god* · Lawful
+**Hardrek** (First Through the Breach) · *Lesser god* · Lawful
 
 AC −3 \[22\], HD 24 (300 hp), Att 2 × battle axe (3d10 +12), THAC0 4 \[+15\], MV 90' (30'), SV D3 W3 P3 B3 S3, ML 12, AL Lawful, XP —
 
@@ -1537,11 +1537,11 @@ AC −3 \[22\], HD 24 (300 hp), Att 2 × battle axe (3d10 +12), THAC0 4 \[+15\],
 
 **Casts as:** cleric 12; fights as fighter 20. **Spheres:** battle, war, the defense of the clan. **Symbol:** two crossed battle axes. **Worshippers:** dwarven warriors, Deepcairn's border garrisons. **Spell immunity:** 50%.
 
-Clanggedin is a broad, silver-bearded dwarf in battered plate, always armed, always watching the passes. He is Thrunvald's war-leader, and dwarves say he stood in the front rank at Stonegate Pass, unseen, beside the dwarves who held it. Every Deepcairn fortress keeps a shrine to him by its gate, where soldiers leave a notched blade after their first battle.
+Hardrek is a broad, silver-bearded dwarf in battered plate, always armed, always watching the passes. He is Thrunvald's war-leader, and dwarves say he stood in the front rank at Stonegate Pass, unseen, beside the dwarves who held it. Every Deepcairn fortress keeps a shrine to him by its gate, where soldiers leave a notched blade after their first battle.
 
-**Powers.** Clanggedin's two axes return to his hands after each throw and strike giants and orcs for double damage. Any dwarf fighting within sight of him is immune to fear.
+**Powers.** Hardrek's two axes return to his hands after each throw and strike giants and orcs for double damage. Any dwarf fighting within sight of him is immune to fear.
 
-**Clerics.** Must be Lawful. Favored weapon: battle axe. Dwarven clerics of Clanggedin rise no higher than 6th level and must have fought in a battle in defense of a dwarf-hold.
+**Clerics.** Must be Lawful. Favored weapon: battle axe. Dwarven clerics of Hardrek rise no higher than 6th level and must have fought in a battle in defense of a dwarf-hold.
 
 **Nature.** The dwarves' war-god: steady, grim and unbreakable. He fights to defend, never to conquer, and he honors every dwarf who has held a line.
 
@@ -1657,7 +1657,7 @@ Yrranel's clerics describe him as a vast, ghostly oak whose roots touch the root
 
 **Powers.** Any creature hit by one of Yrranel's arrows dies, with no saving throw.
 
-**Clerics.** Any non-Chaotic alignment. Favored weapon: bow. Clerics of Yrranel rise no higher than 7th level. Many neutral wood elves honor Skerrit the Forester alongside him, and the two faiths work together without friction.
+**Clerics.** Any non-Chaotic alignment. Favored weapon: bow. Clerics of Yrranel rise no higher than 7th level. Many neutral wood elves honor Ardwen the Forester alongside him, and the two faiths work together without friction.
 
 **Nature.** The god of the living forest, patient and protective, who keeps every creature in its place in nature.
 
@@ -1685,7 +1685,7 @@ AC −3 \[22\], HD 24 (300 hp), Att 1 × weapon (3d10; double damage under water
 
 **Casts as:** cleric 19, magic-user 12, illusionist 12; fights as fighter 15; bard 10. **Spheres:** the sea elves, dolphins, the knowledge of the sea. **Symbol:** a dolphin. **Worshippers:** aquatic elves and human sailors. **Spell immunity:** 90% under water; none out of water.
 
-Nerisael always knows where food or enemies can be found beneath the waves. Twenty great dolphins follow him everywhere. Mortal sailors on any of the Charted World's coasts make offerings to him for safe passage, and his sea-elf clerics trade with them for the good of their people. His followers hunt sharks, and so they are the bitter enemies of Sekolah's sahuagin.
+Nerisael always knows where food or enemies can be found beneath the waves. Twenty great dolphins follow him everywhere. Mortal sailors on any of the Charted World's coasts make offerings to him for safe passage, and his sea-elf clerics trade with them for the good of their people. His followers hunt sharks, and so they are the bitter enemies of Kharvex's sahuagin.
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: trident. Clerics of Nerisael rise no higher than 7th level. They time their ceremonies to the highest and lowest tides.
 
@@ -1823,7 +1823,7 @@ Vashnak is the chief of the orc gods, a huge one-eyed orc in soot-black mail who
 
 **Worship and cults.** Every orc tribe has its one-eyed shamans, and every horde has marched under his banner. In Durgash's Legion his shamans are powerful and jealous of their power.
 
-**Relationships.** Laevenar's ancient enemy; elven tales say an elven arrow took his eye. Skreggoth's rival, Grokhar's scorner, and Clanggedin's foe at every gate.
+**Relationships.** Laevenar's ancient enemy; elven tales say an elven arrow took his eye. Skreggoth's rival, Grokhar's scorner, and Hardrek's foe at every gate.
 
 **Hooks.** An orc who has just put out his eye to become Vashnak's shaman claims a vision of the Legion marching on Callowmere. Vashnak's shamans and Grokhar's are close to open war inside the Legion, and Durgash wants it stopped quietly.
 
@@ -1877,9 +1877,9 @@ Tikkazul is a giant, dog-faced kobold with a hide of hard scales and a barbed, p
 
 **Hooks.** A gnome mine has gone quiet, and the tunnels are full of new traps. A kobold shaman in rust-colored robes offers the party a map to a gnome vault, at half shares.
 
-### Hruggek
+### Gholmaw
 
-**Hruggek** (Lord of Battle) · *Lesser god* · Chaotic
+**Gholmaw** · *Lesser god* · Chaotic
 
 AC 0 \[19\], HD 24 (221 hp), Att 1 × morningstar (3d10 +11) or 2 × claw (2d8/2d8), THAC0 4 \[+15\], MV 120' (40'), SV D3 W3 P3 B3 S3, ML 12, AL Chaotic, XP —
 
@@ -1887,19 +1887,19 @@ AC 0 \[19\], HD 24 (221 hp), Att 1 × morningstar (3d10 +11) or 2 × claw (2d8/2
 
 **Casts as:** cleric 15, druid 15. **Spheres:** bugbears, battle, violence. **Symbol:** a morningstar. **Worshippers:** bugbears. **Spell immunity:** 25%.
 
-Hruggek is the battle god of the bugbears and the strongest of their six gods, though he does not rule the others. He appears as a huge bugbear with great fangs and clawed hands and feet, and he dwells in a cave decorated with the heads of his defeated foes.
+Gholmaw is the battle god of the bugbears, the one they pray to before a night raid. He appears as a huge, shaggy bugbear with tusks and clawed hands and feet, a spiked morningstar in his fists, and he dwells in a cave decorated with the heads of his defeated foes.
 
-**Powers.** Hruggek wields a ten-foot +3 morningstar.
+**Powers.** Gholmaw wields a ten-foot +3 morningstar.
 
-**Clerics.** Must be Chaotic. Favored weapon: mace (his morningstar). Bugbear shamans offer Hruggek the blood of their enemies, and a shaman's rank depends on how many foes they have killed. They rise no higher than 5th level.
+**Clerics.** Must be Chaotic. Favored weapon: mace (his morningstar). Bugbear shamans offer Gholmaw the blood of their enemies, and a shaman's rank depends on how many foes they have killed. They rise no higher than 5th level.
 
 **In the Charted World.** The god of the bugbears in Durgash's Legion, who make up its night patrols, and of the bugbears who have refused to join it. His shamans rank themselves by kills, and Durgash's law forbids killing a tribesman, so ambitious bugbear shamans are looking for foes outside the Legion.
 
 **Hooks.** A bugbear shaman of high rank offers to guide the party safely through the Reach, and they discover too late that he means to count them.
 
-### Grolantor
+### Dunrok
 
-**Grolantor** (the Dwarf-Crusher) · *Lesser god* · Chaotic
+**Dunrok** · *Lesser god* · Chaotic
 
 AC 0 \[19\], HD 24 (259 hp), Att 2 × club (4d10 +14), THAC0 4 \[+15\], MV 210' (70'), SV D3 W3 P3 B3 S3, ML 12, AL Chaotic, XP —
 
@@ -1907,17 +1907,17 @@ AC 0 \[19\], HD 24 (259 hp), Att 2 × club (4d10 +14), THAC0 4 \[+15\], MV 210' 
 
 **Casts as:** cleric 10. **Spheres:** hill giants, ettins, brute strength. **Symbol:** a wooden club. **Worshippers:** hill giants and ettins. **Spell immunity:** 45%.
 
-Grolantor is a huge hill giant who swings a club called **Dwarfcrusher** and wears belts woven from dwarves' beards. His creed is the persecution of everything smaller than a hill giant. His shamans refuse to admit that other giants are larger than they are. Ettins worship a two-headed version of him, which does not make them any friendlier to hill giants. Deepcairn's dwarves count his followers among their worst enemies.
+Dunrok is a huge hill giant who swings a club called **Hallbreaker** and wears belts braided from the beards of dwarves he has killed. His creed is the persecution of everything smaller than a hill giant. His shamans refuse to admit that other giants are larger than they are. Deepcairn's dwarves count his followers among their worst enemies.
 
 **Clerics.** Must be Chaotic. Favored weapon: club. Hill giant shamans rise no higher than 7th level; ettin shamans no higher than 3rd.
 
-**In the Charted World.** The hill giants of the Fennick Hills and the mountains west of Deepcairn honor him, and every dwarf in Deepcairn knows his name. Grolantor's shamans have been seen talking with Durgash's officers, who want giants for the Legion.
+**In the Charted World.** The hill giants of the Fennick Hills and the mountains west of Deepcairn honor him, and every dwarf in Deepcairn knows his name. Dunrok's shamans have been seen talking with Durgash's officers, who want giants for the Legion.
 
 **Hooks.** A hill giant wearing a belt of dwarves' beards has come down to a Valdrenese village, and he wants the village's dwarf smith.
 
-### Vaprak
+### Maggoroth
 
-**Vaprak** (the Destroyer) · *Demigod* · Chaotic
+**Maggoroth** (Who Is Never Fed) · *Demigod* · Chaotic
 
 AC 0 \[19\], HD 19 (198 hp), Att 2 × claw (2d10/2d10) and 1 × bite (1d12), THAC0 6 \[+13\], MV 150' (50'), SV D4 W4 P4 B4 S5, ML 12, AL Chaotic, XP —
 
@@ -1925,9 +1925,9 @@ AC 0 \[19\], HD 19 (198 hp), Att 2 × claw (2d10/2d10) and 1 × bite (1d12), THA
 
 **Casts as:** cleric 10. **Spheres:** ogres, trolls, destruction, hunger. **Symbol:** a taloned hand. **Worshippers:** ogres and trolls. **Spell immunity:** 50%.
 
-Vaprak is a hideous mottled brown and green humanoid who prefers to tear his prey apart with his claws rather than use weapons. He is always hungry. When times are troubled, he walks the mortal world robbing, killing, and eating whatever he finds.
+Maggoroth is a towering, long-armed brute with a wart-spotted hide and a slavering jaw, and he prefers to tear his prey apart with his claws rather than use weapons. He is always hungry. When times are troubled, he walks the mortal world robbing, killing, and eating whatever he finds.
 
-**Powers.** Vaprak regenerates 7 hp per round. When an ogre or troll prays to him before battle, there is a 2% chance he sends them into a berserk rage: +2 to hit and damage, −2 to AC.
+**Powers.** Maggoroth regenerates 7 hp per round. When an ogre or troll prays to him before battle, there is a 2% chance he sends them into a berserk rage: +2 to hit and damage, −2 to AC.
 
 **Clerics.** Must be Chaotic. Favored weapon: none; his shamans fight with their hands, as he does. Ogre and troll shamans rise no higher than 3rd level.
 
@@ -1935,9 +1935,9 @@ Vaprak is a hideous mottled brown and green humanoid who prefers to tear his pre
 
 **Hooks.** An ogre clan has come down out of the Reach in a body, fleeing something, and it begs the first village it reaches for shelter.
 
-### Laogzed
+### Slothrak
 
-**Laogzed** (the Devourer) · *Demigod* · Chaotic
+**Slothrak** (Lord of the Shed Skin) · *Demigod* · Chaotic
 
 AC 0 \[19\], HD 19 (187 hp), Att 1 × bite (6d10), THAC0 6 \[+13\], MV 150' (50'), SV D4 W4 P4 B4 S5, ML 12, AL Chaotic, XP —
 
@@ -1945,9 +1945,9 @@ AC 0 \[19\], HD 19 (187 hp), Att 1 × bite (6d10), THAC0 6 \[+13\], MV 150' (50'
 
 **Casts as:** cleric 15 (harmful spells only). **Spheres:** troglodytes, filth, gluttony. **Symbol:** an image of the god. **Worshippers:** troglodytes. **Spell immunity:** 29%.
 
-Laogzed looks like a cross between a toad and a lizard, covered in loose patches of dead flesh, with a mouth full of needle teeth. Troglodytes hold their most important rite deep underground at midwinter: the Shedding of Skins, in which they cast off their old skins and sacrifice them to him.
+Slothrak is a bloated, pallid lizard-thing forever half out of an old skin, with a mouth full of needle teeth. Troglodytes hold their most important rite deep underground at midwinter: the Shedding of Skins, in which they cast off their old skins and sacrifice them to him.
 
-**Powers.** Laogzed can exhale a *stinking cloud* at will. His skin oozes acid poison: any creature touching him takes 3d6 damage and must save vs. poison at −4. Weapons that touch him must save vs. acid or be destroyed.
+**Powers.** Slothrak can exhale a *stinking cloud* at will. His skin oozes acid poison: any creature touching him takes 3d6 damage and must save vs. poison at −4. Weapons that touch him must save vs. acid or be destroyed.
 
 **Clerics.** Must be Chaotic. Favored weapon: club. Troglodyte shamans rise no higher than 3rd level.
 
@@ -1985,79 +1985,79 @@ Grokhar was a mortal orc king, and he is the only humanoid god known to have bee
 
 These gods have no home region on the map, but their worshippers turn up across the Charted World: centaurs in the forests, stone giants in the mountains, lizard men in the Mirefen, and sea peoples off every coast.
 
-### Skerrit
+### Ardwen
 
-**Skerrit** (the Forester) · *Lesser god* · Neutral
+**Ardwen** · *Lesser god* · Neutral
 
 AC 2 \[17\] or better, HD 24 (290 hp), Att varies by form; as a centaur, 1 × bow or 1 × spear (2d10), THAC0 4 \[+15\], MV varies; 210' (70') as a centaur, SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
 
 **S** 25 **I** 19 **W** 17 **D** 23 **C** 24 **Ch** 21
 
-**Casts as:** cleric 14, druid 14, illusionist 10; bard 9. **Spheres:** the balance of nature, forests, the hunt. **Symbol:** an oak growing from an acorn. **Worshippers:** centaurs, satyrs, and some neutral wood elves. **Spell immunity:** 35%.
+**Casts as:** cleric 14, druid 14, illusionist 10; bard 9. **Spheres:** the balance of nature, forests, the hunt. **Symbol:** a stag's antler. **Worshippers:** centaurs, satyrs, and some neutral wood elves. **Spell immunity:** 35%.
 
-Skerrit is the guiding hand of nature that keeps everything in balance, providing prey for hunters and food for the hunted. He can take the form of any forest creature and can briefly possess plants and animals to carry out his will. Centaurs picture him as the perfect centaur, and they worship him with dances and mock hunts on every night of the full moon. In Sylvaine, the more neutral elves honor him alongside Yrranel.
+Ardwen is the guiding hand of nature that keeps everything in balance, providing prey for hunters and food for the hunted. He can take the form of any forest creature and can briefly possess plants and animals to carry out his will. Centaurs picture him as the perfect centaur, and they worship him with dances and mock hunts on every night of the full moon. In Sylvaine, the more neutral elves honor him alongside Yrranel.
 
-**Powers.** In a forest, everyone attacking Skerrit takes −4 to hit as branches move to block their blows. His spear is +3.
+**Powers.** In a forest, everyone attacking Ardwen takes −4 to hit as branches move to block their blows. His spear is +3.
 
-**Clerics.** Must be Neutral. Favored weapon: spear. Centaur shamans rise no higher than 3rd level. Satyrs revere Skerrit but have no clergy.
+**Clerics.** Must be Neutral. Favored weapon: spear. Centaur shamans rise no higher than 3rd level. Satyrs revere Ardwen but have no clergy.
 
-**In the Charted World.** The centaurs of Sylvaine's open glades dance for him each full moon, and they are watching the sapling growing on the beast-men's scar more closely than the elves are. Skerrit's balance means the scar should heal, and the centaurs are not sure this is healing.
+**In the Charted World.** The centaurs of Sylvaine's open glades dance for him each full moon, and they are watching the sapling growing on the beast-men's scar more closely than the elves are. Ardwen's balance means the scar should heal, and the centaurs are not sure this is healing.
 
-**Hooks.** A centaur shaman asks the party to take a cutting from the sapling on the scar and bring it to the full-moon dance, where Skerrit will judge it.
+**Hooks.** A centaur shaman asks the party to take a cutting from the sapling on the scar and bring it to the full-moon dance, where Ardwen will judge it.
 
-### Skoraeus Stonebones
+### Korrastone
 
-**Skoraeus Stonebones** (King of the Rock) · *Lesser god* · Neutral
+**Korrastone** · *Lesser god* · Neutral
 
 AC 0 \[19\], HD 24 (380 hp), Att 2 × fist (6d10), THAC0 4 \[+15\], MV 150' (50'), SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
 
 **S** 25 **I** 19 **W** 20 **D** 19 **C** 25 **Ch** 17
 
-**Casts as:** cleric 15, magic-user 12. **Spheres:** stone giants, the living rock, knowledge of the underground. **Symbol:** a stalactite. **Worshippers:** stone giants. **Spell immunity:** 50%.
+**Casts as:** cleric 15, magic-user 12. **Spheres:** stone giants, the living rock, knowledge of the underground. **Symbol:** a cracked standing stone. **Worshippers:** stone giants. **Spell immunity:** 50%.
 
-Skoraeus is the Living Rock, a huge granite figure who lies at the heart of the world. He hears everything that happens in places touching rock through the vibrations carried to him. He never goes above ground. His stone giant shamans are aloof and indifferent, suspicious of both Law and Chaos, and they turn away the advances of either.
+Korrastone is the Mountain's Heart, a huge granite figure who lies asleep at the root of the world. He hears everything that happens in places touching rock through the vibrations carried to him. He never goes above ground. His stone giant shamans are aloof and indifferent, suspicious of both Law and Chaos, and they turn away the advances of either.
 
-**Powers.** Skoraeus can cast *earthquake* once per round, as a 30th-level caster. He regenerates 5 hp per round while touching raw stone, and he can summon 2d10 stone giants instantly.
+**Powers.** Korrastone can cast *earthquake* once per round, as a 30th-level caster. He regenerates 5 hp per round while touching raw stone, and he can summon 2d10 stone giants instantly.
 
 **Clerics.** Must be Neutral. Favored weapon: club. Stone giant shamans rise no higher than 7th level.
 
-**In the Charted World.** Skoraeus hears every vibration that passes through rock, which means he has heard every tremor Deepcairn's watch-priests have counted, and he knows what they mean. His stone giant shamans have stopped coming to the surface. The dwarves of Deepcairn have begun to ask whether they could ask him.
+**In the Charted World.** Korrastone hears every vibration that passes through rock, which means he has heard every tremor Deepcairn's watch-priests have counted, and he knows what they mean. His stone giant shamans have stopped coming to the surface. The dwarves of Deepcairn have begun to ask whether they could ask him.
 
 **Hooks.** Deepcairn's king offers the party a fortune to carry a question down to a stone giant shaman in the deep. The shaman has a question of its own, and it wants the answer first.
 
-### Semuanya
+### Velkessa
 
-**Semuanya** (the Survivor) · *Lesser god* · Neutral
+**Velkessa** · *Lesser god* · Neutral
 
 AC −4 \[23\], HD 24 (211 hp), Att 1 × shell-edged club (2d10 +11), THAC0 4 \[+15\], MV 120' (40') / swim 240' (80'), SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
 
 **S** 23 **I** 20 **W** 19 **D** 20 **C** 22 **Ch** 7 (25 to lizard men)
 
-**Casts as:** cleric 13, druid 13, magic-user 15. **Spheres:** lizard men, survival, reproduction. **Symbol:** an egg. **Worshippers:** lizard men. **Spell immunity:** 78%.
+**Casts as:** cleric 13, druid 13, magic-user 15. **Spheres:** lizard men, survival, reproduction. **Symbol:** a coiled tail. **Worshippers:** lizard men. **Spell immunity:** 78%.
 
-Semuanya is the reptilian ideal: neither good nor evil, lawful nor chaotic, concerned only with survival. Live long, reproduce, and keep yourself and your kind safe; nothing else matters. He looks like an ordinary lizard man, but stronger and quicker in body and mind. He is the god of the lizard men of the Mirefen, on Callowmere's southern border.
+Velkessa is the reptilian ideal: neither good nor evil, lawful nor chaotic, concerned only with survival. Live long, reproduce, and keep yourself and your kind safe; nothing else matters. He looks like an ordinary lizard man, but stronger and quicker in body and mind. He is the god of the lizard men of the Mirefen, on Callowmere's southern border.
 
 **Powers.** He commands all lizards and can summon 3d6 minotaur lizards at will.
 
-**Clerics.** Must be Neutral. Favored weapon: spear. Lizard man shamans copy Semuanya's silence and usually advise avoiding humans, humanoids, and demihumans. They rise no higher than 7th level.
+**Clerics.** Must be Neutral. Favored weapon: spear. Lizard man shamans copy Velkessa's silence and usually advise avoiding humans, humanoids, and demihumans. They rise no higher than 7th level.
 
-**In the Charted World.** The god of the lizard men of the Mirefen, on Callowmere's southern border. Callowmere's drainers want the marsh for farmland, and Semuanya's shamans, who usually advise staying hidden, are beginning to advise something else.
+**In the Charted World.** The god of the lizard men of the Mirefen, on Callowmere's southern border. Callowmere's drainers want the marsh for farmland, and Velkessa's shamans, who usually advise staying hidden, are beginning to advise something else.
 
 **Hooks.** A Callowmere surveyor has gone into the Mirefen and come out with a lizard man's peace offer, written in his own blood.
 
-### Eadro
+### Ulmaran
 
-**Eadro** (the Shaper of the Waters) · *Lesser god* · Neutral
+**Ulmaran** · *Lesser god* · Neutral
 
 AC 0 \[19\], or −6 \[25\] in amorphous form, HD 24 (227 hp), Att 1 × weapon, or 8 × water-whip (1d10) in amorphous form, THAC0 4 \[+15\], MV 120' (40') / swim 240' (80'), SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
 
 **S** 21 **I** 22 **W** 18 **D** 22 **C** 21 **Ch** 19
 
-**Casts as:** cleric 20; fights as fighter 15. **Spheres:** locathah, mermen, the sea's life. **Symbol:** a spiral. **Worshippers:** locathah and mermen. **Spell immunity:** 72%.
+**Casts as:** cleric 20; fights as fighter 15. **Spheres:** locathah, mermen, the sea's life. **Symbol:** a cresting wave. **Worshippers:** locathah and mermen. **Spell immunity:** 72%.
 
-Eadro is a being of living water who can take any shape, but usually appears as a locathah or a merman. In battle he often becomes a shapeless mass that lashes out with eight whips of water. His worshippers believe he bathes their gills in the Water of Life before they are born, and watches over their spirits after death.
+Ulmaran is a being of living water who can take any shape, but usually appears as a locathah or a merman. In battle his body rises out of the sea and lashes out with long whips of water. His worshippers believe he bathes their gills in the Water of Life before they are born, and watches over their spirits after death.
 
-**Powers.** Eadro can summon 2d4 water elementals of 16 HD at will.
+**Powers.** Ulmaran can summon 2d4 water elementals of 16 HD at will.
 
 **Clerics.** Must be Neutral. Favored weapon: spear (a trident). Locathah shamans rise no higher than 3rd level; merman clerics, no higher than 5th. The two peoples share a god but often compete for the same waters.
 
@@ -2065,19 +2065,19 @@ Eadro is a being of living water who can take any shape, but usually appears as 
 
 **Hooks.** A merman comes up beside a Saltmere ship with a warning in a language only the ship's oldest sailor speaks, and the sailor will not translate it.
 
-### Blibdoolpoolp
+### Graamuul
 
-**Blibdoolpoolp** (the Sea Mother) · *Lesser god* · Chaotic
+**Graamuul** (Mother of the Drowned Caves) · *Lesser god* · Chaotic
 
 AC −1 \[20\], HD 24 (310 hp), Att 2 × claw (4d6/4d6), THAC0 4 \[+15\], MV 120' (40') / swim 480' (160'), SV D3 W3 P3 B3 S3, ML 12, AL Chaotic, XP —
 
 **S** 21 **I** 20 **W** 10 **D** 21 **C** 23 **Ch** 11
 
-**Casts as:** cleric 15, magic-user 20; fights as fighter 15; assassin 15. **Spheres:** the kuo-toa, the deep sea, madness. **Symbol:** a lobster's head or a black pearl. **Worshippers:** kuo-toa. **Spell immunity:** 55%.
+**Casts as:** cleric 15, magic-user 20; fights as fighter 15; assassin 15. **Spheres:** the kuo-toa, the deep sea, madness. **Symbol:** a black pearl. **Worshippers:** kuo-toa. **Spell immunity:** 55%.
 
-The Sea Mother appears as a huge woman with a lobster's head and clawed forearms. She hates humans, demihumans, and humanoids for driving the kuo-toa into the underworld. She demands sacrifices of lobsters, gems, and above all pearls, and on the greatest occasions her clerics drown captured humans in her honor.
+Graamuul appears as a vast, pallid woman with a fish's gaping mouth, drowned white eyes, webbed and clawed hands, and hair of trailing weed. She hates humans, demihumans, and humanoids for driving the kuo-toa into the underworld. She demands sacrifices of gems and above all pearls, and on the greatest occasions her clerics drown captured humans in her honor.
 
-**Powers.** A creature hit by both of her claws in one round is drawn to her face and must meet her gaze: save vs. spells at −4 or go insane. Once per day she can summon 3d10 giant lobsters (use giant crab stats) and 1d10 water elementals of 16 HD.
+**Powers.** A creature hit by both of her claws in one round is drawn to her face and must meet her gaze: save vs. spells at −4 or go insane. Once per day she can summon 3d10 giant crabs and 1d10 water elementals of 16 HD.
 
 **Clerics.** Must be Chaotic. Favored weapon: spear. For every 1,000 gp of gems sacrificed, there is a 1% chance she grants a worshipper's request; pearls count double. Kuo-toa clerics rise no higher than 12th level.
 
@@ -2085,9 +2085,9 @@ The Sea Mother appears as a huge woman with a lobster's head and clawed forearms
 
 **Hooks.** A pearl-diver has vanished from a Saltmere village, and the shrine in the cave where she was last seen is new, and wet.
 
-### Sekolah
+### Kharvex
 
-**Sekolah** (the Great Shark) · *Lesser god* · Chaotic
+**Kharvex** (the Blood in the Water) · *Lesser god* · Chaotic
 
 AC 0 \[19\], HD 24 (329 hp), Att 2 × bite (6d10), THAC0 4 \[+15\], MV swim 360' (120'), SV D3 W3 P3 B3 S3, ML 12, AL Chaotic, XP —
 
@@ -2095,13 +2095,13 @@ AC 0 \[19\], HD 24 (329 hp), Att 2 × bite (6d10), THAC0 4 \[+15\], MV swim 360'
 
 **Casts as:** cleric 15. **Spheres:** sahuagin, the hunt, predators. **Symbol:** a shark. **Worshippers:** sahuagin. **Spell immunity:** 47%.
 
-Sekolah always appears as a giant white shark. Sahuagin say he swims in the deepest seas of the underworld, hunting only the largest and fiercest prey. When the tides are right, the sahuagin feed their weak, crippled, and old to the holy sharks that accompany their clerics.
+Kharvex always appears as a giant white shark. Sahuagin say he swims in the deepest seas of the underworld, hunting only the largest and fiercest prey. When the tides are right, the sahuagin feed their weak, crippled, and old to the holy sharks that accompany their clerics.
 
-**Powers.** On an unmodified attack roll of 16 or better, Sekolah swallows a man-sized or smaller creature whole.
+**Powers.** On an unmodified attack roll of 16 or better, Kharvex swallows a man-sized or smaller creature whole.
 
 **Clerics.** Must be Chaotic. Favored weapon: spear (a trident). Sahuagin clerics rise no higher than 5th level.
 
-**In the Charted World.** The sahuagin of the outer reefs beyond Corallis serve him, and they test every new dragon ship of Starwatch Isle by attacking it. Sekolah respects only the largest and fiercest prey. Lately the dragon ships have been sinking sahuagin.
+**In the Charted World.** The sahuagin of the outer reefs beyond Corallis serve him, and they test every new dragon ship of Starwatch Isle by attacking it. Kharvex respects only the largest and fiercest prey. Lately the dragon ships have been sinking sahuagin.
 
 **Hooks.** A Corallis fishing village wants the party to guard the reef during the sahuagin's holy tide, when the weak and old are fed to the sharks, and some of this year's weak are human captives.
 
@@ -6022,7 +6022,7 @@ Every god, demigod, and titan in this book, by region. Tiers are G (greater god)
 | God | Tier | Alignment | Spheres | Home |
 | --- | --- | --- | --- | --- |
 | Thrunvald | G | Lawful | Dwarves, smithing, creation | Deepcairn |
-| Clanggedin | L | Lawful | Battle, defense of the clan | Deepcairn |
+| Hardrek | L | Lawful | Battle, defense of the clan | Deepcairn |
 | Orrunhal | L | Neutral | Mining, gems, secrets of the deep earth | Deepcairn |
 | Gorvenn | D | Chaotic | Greed, theft | Deepcairn |
 | Laevenar, the First Song | G | Neutral | Elves, magic, art, war | Sylvaine |
@@ -6033,17 +6033,17 @@ Every god, demigod, and titan in this book, by region. Tiers are G (greater god)
 | Vashnak | G | Chaotic | Orcs, war, conquest | Shattered Reach |
 | Skreggoth | G | Chaotic | Goblins, hobgoblins, war | Shattered Reach |
 | Tikkazul | L | Chaotic | Kobolds, mining, ambush | Shattered Reach |
-| Hruggek | L | Chaotic | Bugbears, battle | Shattered Reach |
-| Grolantor | L | Chaotic | Hill giants, ettins | Shattered Reach |
-| Vaprak | D | Chaotic | Ogres, trolls, hunger | Shattered Reach |
-| Laogzed | D | Chaotic | Troglodytes, filth | Shattered Reach |
+| Gholmaw | L | Chaotic | Bugbears, battle | Shattered Reach |
+| Dunrok | L | Chaotic | Hill giants, ettins | Shattered Reach |
+| Maggoroth | D | Chaotic | Ogres, trolls, hunger | Shattered Reach |
+| Slothrak | D | Chaotic | Troglodytes, filth | Shattered Reach |
 | Grokhar | D | Chaotic | Painted Orcs, war, the long march | Shattered Reach |
-| Skerrit | L | Neutral | Nature's balance, forests, the hunt | Forests |
-| Skoraeus Stonebones | L | Neutral | Stone giants, living rock | Mountains |
-| Semuanya | L | Neutral | Lizard men, survival | Mirefen |
-| Eadro | L | Neutral | Locathah, mermen | Seas |
-| Blibdoolpoolp | L | Chaotic | Kuo-toa, madness | Deep seas |
-| Sekolah | L | Chaotic | Sahuagin, predators | Seas |
+| Ardwen | L | Neutral | Nature's balance, forests, the hunt | Forests |
+| Korrastone | L | Neutral | Stone giants, living rock | Mountains |
+| Velkessa | L | Neutral | Lizard men, survival | Mirefen |
+| Ulmaran | L | Neutral | Locathah, mermen | Seas |
+| Graamuul | L | Chaotic | Kuo-toa, madness | Deep seas |
+| Kharvex | L | Chaotic | Sahuagin, predators | Seas |
 | Ixmorra | L | Chaotic | Shadow-elf outcasts, spiders | Underworld |
 | Aelvorn | L | Neutral | Shadow elves, hidden light, memory | Shadow elves' caverns |
 

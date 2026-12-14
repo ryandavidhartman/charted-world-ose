@@ -133,7 +133,7 @@ A black ink illustration on a plain white background in the style of 1980s fanta
 87_divider_nonhumans.jpg
 A classic fantasy oil painting in the style of 1980s fantasy role-playing book art, rich saturated colors, painterly brushwork, tall portrait composition (3:4) for a full book page. A view of the world above and below, cut through like a cross-section. In the upper half, an ancient elven forest at moonlit twilight: at its heart a colossal silver-barked tree of life glows softly, and slender elves in green and silver gather among its roots singing, with lanterns hung in the branches. Below the forest floor, the tree's great roots reach down through layers of rock into a vast crystal cavern, where a band of thin, pale elves in dark cloaks raise a staff blazing with cold white light. Deeper still, at the very bottom of the picture, the darkness is thick with giant spider webs and the faint red glow of old lava, and pale spiders shrink from the light above. Wondrous, layered, haunting mood. No text, no lettering, no logos, no frame or border.
 
-88_portrait_clanggedin.jpg
+88_portrait_hardrek.jpg
 A black ink illustration on a plain white background in the style of 1980s fantasy role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color, no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background. Square (1:1). A broad, silver-bearded dwarf war god in battered plate armor, a throwing axe in each hand, standing guard at the narrow mouth of a mountain pass. Behind him, a shield wall of dwarf warriors holds firm, and at his feet lie broken orc spears. On a rock beside the pass, a small shrine is hung with notched blades. Steadfast, grim, unbreakable mood.
 
 89_portrait_orrunhal.jpg
@@ -163,34 +163,34 @@ A black ink illustration on a plain white background in the style of 1980s fanta
 97_portrait_tikkazul.jpg
 A black ink illustration on a plain white background in the style of 1980s fantasy role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color, no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background. Square (1:1). A giant kobold god in the classic old-school style: a hulking, dog-headed humanoid with a jackal-like snout, bared fangs, small horns and a hide of rough, steel-hard scales, a long rat-like tail tipped with a barbed stinger raised to strike, and a spear in his clawed hands, sniffing the air at the mouth of a mine tunnel. Little dog-faced kobolds with picks and loot sacks crowd around his feet, and a trap lies set in the tunnel. Not dragon-like, no wings, no reptilian snout. Spiteful, cunning, menacing mood.
 
-98_portrait_hruggek.jpg
+98_portrait_gholmaw.jpg
 A black ink illustration on a plain white background in the style of 1980s fantasy role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color, no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background. Square (1:1). A huge, hairy bugbear god with great fangs and clawed hands and feet, swinging a long spiked morningstar, crouched in the mouth of a cave whose walls are hung with trophies of shields and helmets of defeated foes. Savage, ambushing, brutal mood, but not grotesque.
 
-99_portrait_grolantor.jpg
+99_portrait_dunrok.jpg
 A black ink illustration on a plain white background in the style of 1980s fantasy role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color, no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background. Square (1:1). A hulking, brutish hill giant god in hides and belts woven from braided beards, raising a huge club to smash down on a band of tiny dwarf warriors who brace their shields beneath him. Rocky hills rise behind. Brutal, bullying, menacing mood, but not grotesque.
 
-100_portrait_vaprak.jpg
+100_portrait_maggoroth.jpg
 A black ink illustration on a plain white background in the style of 1980s fantasy role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color, no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background. Square (1:1). A hideous, hulking troll-like god with mottled skin, long arms and huge claws, prowling through a burning village at night, hungry, while ogres and trolls kneel and roar to him from the shadows. Savage, ravenous, frightening mood, but not grotesque.
 
-101_portrait_laogzed.jpg
+101_portrait_slothrak.jpg
 A black ink illustration on a plain white background in the style of 1980s fantasy role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color, no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background. Square (1:1). A bloated monster god like a cross between a toad and a lizard, covered with loose patches of peeling skin, with a wide mouth full of needle teeth, squatting in a deep underground cavern. Before him, troglodytes cast off their old skins onto a heap as an offering, while a cloud of foul vapor drifts from his mouth. Loathsome, eerie, menacing mood, but not grotesque.
 
-102_portrait_skerrit.jpg
+102_portrait_ardwen.jpg
 A black ink illustration on a plain white background in the style of 1980s fantasy role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color, no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background. Square (1:1). A perfect, noble centaur god with a spear, standing in a forest glade under a full moon, his body half-dappled with leaf shadows. Around him centaurs dance and stage a mock hunt, while a deer and a wolf stand calmly side by side at the edge of the glade. Balanced, wild, solemn mood.
 
-103_portrait_skoraeus_stonebones.jpg
+103_portrait_korrastone.jpg
 A black ink illustration on a plain white background in the style of 1980s fantasy role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color, no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background. Square (1:1). A gigantic granite figure lying at the heart of the world in a vast dark cavern, his body of rock half-merged with the stone around him, one great ear pressed to the ground as if listening. Cracks run up from him through layers of rock toward the surface far above, and stone giants kneel silently around him. Aloof, immense, ancient mood.
 
-104_portrait_semuanya.jpg
+104_portrait_velkessa.jpg
 A black ink illustration on a plain white background in the style of 1980s fantasy role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color, no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background. Square (1:1). A powerful lizard man god, strong and quick, with a spear and a shield of turtle shell, standing on a mudbank in a misty swamp, watching with cold, calm eyes. Lizard men and their young shelter behind him, and huge lizards crawl from the reeds at his call. Cold, patient, survival-minded mood.
 
-105_portrait_eadro.jpg
+105_portrait_ulmaran.jpg
 A black ink illustration on a plain white background in the style of 1980s fantasy role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color, no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background. Square (1:1). A god of living water rising from the sea in the rough shape of a merman, his body made of flowing water, with eight long whips of water lashing out from him. Fish-like locathah warriors and mermen with tridents swim around him, and water elementals rise in the waves behind. Fluid, mysterious, powerful mood.
 
-106_portrait_blibdoolpoolp.jpg
-A black ink illustration on a plain white background in the style of 1980s fantasy role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color, no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background. Square (1:1). A huge, monstrous sea goddess with a woman's body, a lobster's head and great clawed forearms, seated on a throne of shells in a dark underwater grotto. Fish-headed kuo-toa priests kneel before her, offering pearls and gems, and giant lobsters crawl at her feet. Alien, menacing, unsettling mood, but not grotesque.
+106_portrait_graamuul.jpg
+A black ink illustration on a plain white background in the style of 1980s fantasy role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color, no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background. Square (1:1). A vast, pallid sea-goddess seated on a throne of coral and shell in a flooded sea cave, wrapped in a heavy robe of dark kelp. She has a human body, a wide fish's gaping mouth, drowned white eyes without pupils, webbed and clawed hands, and long hair of trailing weed. Strands of pearls hang from her throne. Robed, fish-headed worshippers kneel at her feet offering bowls of pearls and gems, and giant crabs crouch in the shadows. No lobsters, no lobster head, no antennae, no nudity. Cold, alien, menacing mood.
 
-107_portrait_sekolah.jpg
+107_portrait_kharvex.jpg
 A black ink illustration on a plain white background in the style of 1980s fantasy role-playing book art: bold, confident linework, with crosshatching and stippling for shading. No color, no grey wash, no text, no border. The subject is a vignette whose edges fade into the white background. Square (1:1). A gigantic white shark god swimming through the deep, dark sea, jaws open. Fierce fish-men sahuagin with tridents and nets ride smaller sharks in his wake, and the dim ruins of an underwater city lie far below. Relentless, predatory, cold mood.
 
 108_portrait_ixmorra.jpg

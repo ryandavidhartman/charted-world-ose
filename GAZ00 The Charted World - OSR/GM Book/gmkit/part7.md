@@ -35,7 +35,7 @@ Which powers each people honors, for quick reference. *Gods of the Charted World
 | Kesaria | The gods of the southwest | The Judge of the Dead; other gods known only by their titles | The Lords of Death |
 | Elves (Sylvaine) | The elven gods | Laevenar, Yrranel, Nerisael | Nonhumans' Deities |
 | Shadow elves (under the Shattered Reach) | Their own god | Aelvorn, the Light Below | Nonhumans' Deities |
-| Dwarves (Deepcairn) | The dwarven gods | Thrunvald, Clanggedin, Orrunhal, Gorvenn | Nonhumans' Deities |
+| Dwarves (Deepcairn) | The dwarven gods | Thrunvald, Hardrek, Orrunhal, Gorvenn | Nonhumans' Deities |
 | Halflings (the Five Hollows), gnomes | The Hollowfolk and gnomish gods | Odalie; Ormund Brightvein | Nonhumans' Deities |
 | Humanoids (the Shattered Reach) | The humanoid gods | Vashnak, Skreggoth, Tikkazul; Grokhar | Nonhumans' Deities |
 

@@ -237,7 +237,7 @@ Arioch | Arioch | A Lord of Chaos: swords and pacts; Veyrecourt's wizard-princes
 Athena | Athena | Greek goddess of wisdom and strategy.
 Bel | Bel | Chief of the Oasis gods: cosmic order, stars and fate (Qasirah).
 Brigit | Brigit | Celtic goddess of fire, poetry and the hearth.
-Clanggedin | Clanggedin | Dwarven god of battle and the clan's defense.
+Hardrek | Hardrek | Dwarven god of battle and the clan's defense.
 Nerisael | Nerisael | Elven god of the sea elves and dolphins.
 Donblas | Donblas | The Justice Maker, first of the Lords of Law and Caelanthe's highest god.
 Orrunhal | Orrunhal | Dwarven god of mining, gems and the deep earth's secrets.

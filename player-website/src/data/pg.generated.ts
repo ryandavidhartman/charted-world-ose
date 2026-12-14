@@ -1079,7 +1079,7 @@ export const PG = {
      "alignment": "L"
     },
     {
-     "name": "Clanggedin",
+     "name": "Hardrek",
      "alignment": "L"
     },
     {
@@ -1121,7 +1121,7 @@ export const PG = {
     "Nerisael": "spear",
     "Aelvorn": "staff",
     "Thrunvald": "war hammer",
-    "Clanggedin": "battle axe",
+    "Hardrek": "battle axe",
     "Orrunhal": "war hammer",
     "Gorvenn": "dagger",
     "Odalie": "short sword",
@@ -1137,7 +1137,7 @@ export const PG = {
    ],
    "text": [
     "- Elves: **Laevenar, the First Song** (N), creator of the elves; **Yrranel, Lord of the Green** (N), the forest and the Tree of Life; **Nerisael** (N), the sea. Beside them the elves honor **Thalorien**, who led them north and planted the first Tree of Life with Yrranel's blessing; they hold that he rose to join the gods, though he takes no clerics. The shadow elves honor **Aelvorn, the Light Below** (N), their own god.",
-    "- Dwarves: **Thrunvald, the Anvilfather** (L), maker of the dwarves; **Clanggedin** (L), battle; **Orrunhal** (N), the secrets beneath the mountains; **Gorvenn** (C), greed.",
+    "- Dwarves: **Thrunvald, the Anvilfather** (L), maker of the dwarves; **Hardrek** (L), battle; **Orrunhal** (N), the secrets beneath the mountains; **Gorvenn** (C), greed.",
     "- Halflings: **Odalie** (L), the Provider and Protector.",
     "- Gnomes: **Ormund Brightvein** (L), gems and careful craft.",
     "- Humanoids: **Vashnak** (C), the one-eyed god of the orcs; **Skreggoth** (C) of the goblins; **Tikkazul** (C) of the kobolds; **Grokhar** (C), the Painted Orcs' king, whom his orcs prayed into a god."
