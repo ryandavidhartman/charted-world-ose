@@ -6,14 +6,13 @@ Full plan and phases: `fix-plan.md`.
 
 ## Open (in order)
 
-1. Replace the old Moorcock god names (Arioch, Xiombarg, Donblas, Kakatal,
-   Misha, Straasha, Darnizhaan, Grome, Pyaray, the Master Types, the
-   thirteen lesser lords) with the new ones (Ilvane, Maradun, Corvessa,
-   Qoreth, Yeshkaru, Ulmeth, the Four Courts, the First Herds) in the
-   GAZ00 GM's Book, GAZ00 Player's Guide, GAZ01 Player's Guide, and
-   `planning/` files.
-2. Redo the Gods book's art for the new chapter: plate 255 (old creatures)
-   and the art prompts file `Art_Prompts_4.txt`.
+1. (Done 2026-12-15) Replace the old Moorcock god names with the new ones in
+   the GM's Book, Player's Guide, GAZ01 books (none found), the Gods book
+   build files, the player website and `cosmology-decisions.md`.
+2. (OPEN until the user closes it) Gods book art and layout for the new
+   chapter. Done: 19 images + 6 spots placed, old art deleted, "In play"
+   sections and "Pacts at a glance" table added. Still open: page 219 (the
+   chapter intro's second page) has too much blank space.
 3. Rework Aelrhyn, the soul-eating blade and the Pale Lords (Ys-Morath
    material) in the Unmade entries, the GM's Book and the timeline.
 4. Rename the 17 D&D/WotC-originated gods (Tiamat, Bahamut, Corellon,

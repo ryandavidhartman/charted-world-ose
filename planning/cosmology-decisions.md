@@ -46,7 +46,7 @@ Design decisions, 2026-10-16/17. All are now applied in the Gods book, the Campa
 
 ## Other hero and god swaps (Gods book wins, including alignments)
 - Tavoruk: Mahmatti → **Yanauluha**, Hattani → **Stoneribs**, Tahkati → **Qagwaaz**; patron Quetzalcoatl.
-- Caelanthe: Vaelor/Sylphar/Pyrraxes → **Donblas/Misha/Kakatal**. Caelanthines are native.
+- Caelanthe: Vaelor/Sylphar/Pyrraxes → **Ilvane/Anemar/Ashkarun** (reworked 2026-12-15: the Lords of Order and the Four Courts). Caelanthines are native.
 - Corallis: Fire Mother → **Pele** (the akua, kahuna).
 - Torghul: Ordai → **Tengri**; Uzhar → **Erlik Khan**.
 - South: Tzoncal → **Mictlantecuhtli**.
@@ -57,7 +57,7 @@ Design decisions, 2026-10-16/17. All are now applied in the Gods book, the Campa
 ## Player's Guide knowledge rule (2026-10-17)
 - The Maker is not common knowledge. Each faith keeps its own creation myth; the shared memory is fire falling, the War of the Gods and the "things beneath" chained by the gods. The Maker appears only as a sages' theory, claimed by the Path of the Lamp.
 - Kesaria's creator figure is called **the Artificer** (not "the Maker") to avoid confusion.
-- Ardhrim, Vaszhur and Morvane are gone; Veyrecourt rumours use Arioch and Xiombarg.
+- Ardhrim, Vaszhur and Morvane are gone; Veyrecourt rumours use Qoreth, Yeshkaru and Ulmeth (the Chaos Lords).
 
 ## Still to do
 - Art for the GM's Book and Player's Guide.
