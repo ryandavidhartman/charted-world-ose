@@ -9,12 +9,20 @@ Full plan and phases: `fix-plan.md`.
 1. (Done 2026-12-15) Replace the old Moorcock god names with the new ones in
    the GM's Book, Player's Guide, GAZ01 books (none found), the Gods book
    build files, the player website and `cosmology-decisions.md`.
-2. (OPEN until the user closes it) Gods book art and layout for the new
-   chapter. Done: 19 images + 6 spots placed, old art deleted, "In play"
-   sections and "Pacts at a glance" table added. Still open: page 219 (the
-   chapter intro's second page) has too much blank space.
-3. Rework Aelrhyn, the soul-eating blade and the Pale Lords (Ys-Morath
-   material) in the Unmade entries, the GM's Book and the timeline.
+2. (Done 2026-12-15, closed by the user) Gods book art and layout for the
+   new chapter: 20 images + 6 spots placed, old art deleted, "In play"
+   sections, "Pacts at a glance" table and "Choosing a patron" added.
+3. Rework the Pale Lords, Aelrhyn and the blade. DESIGN APPROVED
+   2026-12-15: see `ys-morath-rework.md` (Emperor Thalmorin, the Rod of
+   Eons). Sub-steps, in order:
+   a. GM's Book Part 2, chapter "The Pale Lords" (appearance, taxes in years).
+   b. GM's Book Part 2, chapter "The Working of the Unending Crown".
+   c. GM's Book Part 4, "Aelrhyn's Blade" becomes "The Rod of Eons".
+   d. Every other mention: GM's Book (gm, appendices, parts 1, 3, 6, 7,
+      index, spread-list, narrator-profile), Player's Guides, the Gods book
+      (3 mentions), `cosmology-decisions.md`, the website data.
+   e. Art that shows the old design (bone-white lords, black sword: Ys opener
+      and plate, blade opener and spots).
 4. Rename the 17 D&D/WotC-originated gods (Tiamat, Bahamut, Corellon,
    Rillifane, Deep Sashelas, Moradin, Dumathoin, Abbathor, Yondalla, Garl
    Glittergold, Gruumsh, Maglubiyet, Kurtulmak, Lolth, Yeenoghu, Demogorgon,
