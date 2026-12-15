@@ -4,7 +4,7 @@ Design decisions, 2026-10-16/17. All are now applied in the Gods book, the Campa
 
 ## Names
 - **Ys-Morath** replaces TSR's **Blackmoor** everywhere in our setting. Its people are the Ysari (the Pale Lords; elves call them the Ilvarethi). Blackmoor appears only when citing TSR sources.
-- **Every TSR name is replaced** (decided 2026-10-27): regions, cities, geography, peoples, characters, clans and houses, and the calendar. `planning/name-mapping.md` is the authority for every old → new name, and the maps are `planning/experimental/New World Stylized.jpg` (Player's Guide) and `New World Hex.png` (GM's Book). Mystara becomes the Charted World (see `name-mapping.md`, section G); the Traldar become the old Tuath. TSR names survive only where a note cites a source (the timeline's "Replaces …" notes and Change column, "GAZn has …" comparisons).
+- **Every TSR name is replaced** (decided 2026-10-27): regions, cities, geography, peoples, characters, clans and houses, and the calendar. `planning/archive/name-mapping.md` is the authority for every old → new name, and the maps are `planning/archive/experimental/New World Stylized.jpg` (Player's Guide) and `New World Hex.png` (GM's Book). Mystara becomes the Charted World (see `name-mapping.md`, section G); the Traldar become the old Tuath. TSR names survive only where a note cites a source (the timeline's "Replaces …" notes and Change column, "GAZn has …" comparisons).
 
 ## Core cosmology
 - **The Maker** made the world and its peoples (c. 6000 BC), then fell silent. Its nature (ultimate god vs demiurge) is deliberately left open.
