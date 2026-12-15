@@ -43,7 +43,7 @@ NATIONS = [
     ("aurelion", "Empire of Aurelion", "Aurelion", ["The Empire of Aurelion"],
      ["Aurelion and Valdren's Aurelians: the Aurelian gods"], (78.3, 76.5)),
     ("caelanthe", "Empire of Caelanthe", "Caelanthe", ["The Empire of Caelanthe"],
-     ["Caelanthe: the Lords of Law and the elemental lords"], None),
+     ["Caelanthe: the Lords of Order and the Four Courts"], None),
     ("veyrecourt", "Principalities of Veyrecourt", "Veyrecourt", ["The Principalities of Veyrecourt"], ["Veyrecourt"], (15.5, 21)),
     ("callowmere", "Republic of Callowmere", "Callowmere", ["The Republic of Callowmere"], ["Callowmere"], (38.8, 51)),
     ("qasirah", "Emirates of Qasirah", "Qasirah", ["The Emirates of Qasirah"], ["Qasirah: the gods of the Oasis Cities"], (85, 34)),

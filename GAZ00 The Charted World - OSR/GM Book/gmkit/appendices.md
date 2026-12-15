@@ -491,7 +491,7 @@ The last century brings Aurelion's conquest of Tuathia, Callowmere's merchant re
 | 1000 AC | Trouble is beginning to stir again in the Five Hollows, a time ripe for adventurers. |
 | 1000 AC | Orghai Khan begins modernizing the Torghul. Foreign travelers are welcome at the Sky Court, while he turns Torghul aggression outward, probing the defenses of neighboring states. |
 | 1000 AC | In Veyrecourt, the Morathine hold only a single principality under the old Haalendoorn family, but still believe they are the land's rightful rulers. |
-| 1000 AC | **Beneath the surface.** The Binding is weakening. Ulzhai-Khan, Hastur's lich, still nurses his grudge in the Shattered Reach, above the caverns where Shub-Niggurath seethes. Cthulhu's cult works quietly along the southern coasts. Starwatch Isle's dragon ships sail for Corallis, their designs fed by the dreams of the Ysari sleeping in Ithaqua's frozen library. Veyrecourt's wizard-princes bargain with the Lords of Law and Chaos and walk the road that Ys-Morath and Nekhara walked before them. Nyarlathotep walks free. |
+| 1000 AC | **Beneath the surface.** The Binding is weakening. Ulzhai-Khan, Hastur's lich, still nurses his grudge in the Shattered Reach, above the caverns where Shub-Niggurath seethes. Cthulhu's cult works quietly along the southern coasts. Starwatch Isle's dragon ships sail for Corallis, their designs fed by the dreams of the Ysari sleeping in Ithaqua's frozen library. Veyrecourt's wizard-princes bargain with the Chaos Lords and walk the road that Ys-Morath and Nekhara walked before them. Nyarlathotep walks free. |
 
 ## Appendix C: The Calendar
 

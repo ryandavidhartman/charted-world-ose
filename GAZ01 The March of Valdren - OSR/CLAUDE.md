@@ -3,7 +3,7 @@
 The regional books for Valdren (TSR's Karameikos): a Player's Guide (~32 pp.)
 and a GM's Book (~64 pp.), written fresh in GAZ00's style and canon. The plan,
 outlines and steps are in `../NEXT_STEPS.md` item 12; the names are in
-`../planning/name-mapping.md` ("Valdren (GAZ1 regional books)").
+`../planning/archive/name-mapping.md` ("Valdren (GAZ1 regional books)").
 
 - `images/`: the user's own art for these books: `valdren_cover.jpg` (the
   cover, the ford, 2026-12-05), `valdren_cover_old.jpg` (the earlier cover,
@@ -28,5 +28,5 @@ chapter *Making a Valdrenese character*: after changing that chapter, run
 `npm run extract` and `npm run smoke` there (its README says how).
 
 Canon comes from GAZ00 first: `../planning/cosmology-decisions.md`,
-`../planning/unified-timeline.md`, and the three GAZ00 books. Where GAZ1 and
+`../planning/archive/unified-timeline.md`, and the three GAZ00 books. Where GAZ1 and
 GAZ00 disagree, GAZ00 wins; ask the user when it's a new call.

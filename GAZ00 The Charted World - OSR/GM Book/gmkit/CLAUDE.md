@@ -31,7 +31,7 @@ house style and conventions; this file covers what's specific to this book.
   no-names hex map, with the 1000 AC borders, cities and roads taken out.
   Rerun either after changing it; their output goes straight to `img/`.
 - `make_cover.py`: draws `cover.jpg` (2026-12-12): Hesper's ledger in
-  leather, gilt and brass, the painted map (`planning/experimental/New
+  leather, gilt and brass, the painted map (`planning/archive/experimental/New
   World Stylized 4x.jpg`) burned into a tan leather panel, and the 21
   sigils round it, each on its land's side. `--color` sets the painted map
   in as it is. The old painted cover is `../images/World Book Cover.jpg`.
@@ -85,7 +85,7 @@ How the build works (the docstring at the top of `build.py` has the markers):
   full-page painting on the left (`gmNNN_divider_*.jpg`; until it exists, a
   dark page with the title in a band) and a title page listing the Part's
   spreads on the right. Part III's painting is the map (`img/map.jpg`, the
-  labeled hex map, `planning/experimental/New World Hex (Charted).png`,
+  labeled hex map, `planning/archive/experimental/New World Hex (Charted).png`,
   as a 2400px JPEG).
 - **Thumb tabs:** each Part (and the appendices and the index) has a colored
   tab on the outer page edge, one slot lower per Part (`TABS` in `build.py`).

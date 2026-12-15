@@ -215,7 +215,7 @@ const ADVANCED_FITS: Partial<Record<string, string>> = {
   acrobat: 'Any great city; Aurelion’s arena and Veyrecourt’s court are full of both.', assassin: 'Any great city; Aurelion’s arena and Veyrecourt’s court are full of both.',
   barbarian: 'The Fjordlands, the Torghul steppe, the far north.', bard: 'The Tuath (the bards of the Old Faith), the Northern skalds, Aurelion, Callowmere.',
   druid: 'The Tuath groves of Valdren, the elves (the Tavoruk clans’ priests use the shaman class).', illusionist: 'Caelanthe, Veyrecourt.',
-  knight: 'Aurelion, Valdren’s Aurelian lords, Caelanthe, Callowmere.', paladin: 'Aurelion (Athena), the Fjordlands (Tyr), Caelanthe (Donblas), Qasirah (Allat).',
+  knight: 'Aurelion, Valdren’s Aurelian lords, Caelanthe, Callowmere.', paladin: 'Aurelion (Athena), the Fjordlands (Tyr), Caelanthe (Ilvane), Qasirah (Allat).',
   ranger: 'Valdren’s forests, Sylvaine, the Five Hollows, the Tavoruk clans.', gnome: 'The hills of Valdren and Deepcairn.',
   'half-elf': 'Valdren, Callowmere, Veyrecourt, the Saltmere Compact.',
 };

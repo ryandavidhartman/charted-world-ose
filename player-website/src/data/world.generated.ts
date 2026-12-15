@@ -102,18 +102,18 @@ export const WORLD = {
    "homelands": [
     {
      "title": "The Empire of Caelanthe",
-     "html": "<p>You come from the great sorcerous empire across the sea, where magic is the measure of a person. Those born with the gift rule; those without it, the &ldquo;mundanes,&rdquo; serve them. Even a mundane Caelanthine carries an easy assumption that the world is ordered and Caelanthe is at its center.</p>\n<ul>\n<li><strong>Common classes:</strong> magic-users and illusionists above all, clerics of the Lords of Law, fighters (often mundanes in a spellcaster&rsquo;s service).</li>\n<li><strong>Others assume</strong> that you are a spy, that you look down on everyone without magic, or both.</li>\n<li><strong>Why adventure?</strong> To prove a minor gift worthy of a great family. To escape a master who owns you in all but name. To find magic no Caelanthine has yet cataloged.</li>\n<li><strong>From home:</strong> a small, plainly made magical curio: a stone that glows faintly, or a quill that never needs ink (no use in a fight).</li>\n</ul>"
+     "html": "<p>You come from the great sorcerous empire across the sea, where magic is the measure of a person. Those born with the gift rule; those without it, the &ldquo;mundanes,&rdquo; serve them. Even a mundane Caelanthine carries an easy assumption that the world is ordered and Caelanthe is at its center.</p>\n<ul>\n<li><strong>Common classes:</strong> magic-users and illusionists above all, clerics of the Lords of Order, fighters (often mundanes in a spellcaster&rsquo;s service).</li>\n<li><strong>Others assume</strong> that you are a spy, that you look down on everyone without magic, or both.</li>\n<li><strong>Why adventure?</strong> To prove a minor gift worthy of a great family. To escape a master who owns you in all but name. To find magic no Caelanthine has yet cataloged.</li>\n<li><strong>From home:</strong> a small, plainly made magical curio: a stone that glows faintly, or a quill that never needs ink (no use in a fight).</li>\n</ul>"
     }
    ],
    "lookup": [
     {
      "homeland": "Caelanthe",
      "tongue": "Caelanthine",
-     "faith": "The Lords of Law"
+     "faith": "The Lords of Order"
     }
    ],
    "gods": [
-    "caelanthe-the-lords-of-law-and-the-elemental-lords"
+    "caelanthe-the-lords-of-order-and-the-four-courts"
    ],
    "pin": {
     "x": 98,
@@ -609,8 +609,8 @@ export const WORLD = {
    },
    {
     "land": "Caelanthe",
-    "gods": "Donblas (L; mace), Misha (L or N; staff), Kakatal (any; mace), a heresy",
-    "id": "caelanthe-the-lords-of-law-and-the-elemental-lords"
+    "gods": "Ilvane (L; mace or staff), Anemar (N; sling or bow), Ashkarun (any; mace), a heresy",
+    "id": "caelanthe-the-lords-of-order-and-the-four-courts"
    },
    {
     "land": "Veyrecourt",
@@ -698,10 +698,10 @@ export const WORLD = {
     ]
    },
    {
-    "id": "caelanthe-the-lords-of-law-and-the-elemental-lords",
-    "title": "Caelanthe: the Lords of Law and the elemental lords",
-    "name": "Caelanthe: the Lords of Law and the elemental lords",
-    "html": "<p>The Lords of Law are the empire&rsquo;s faith, and its quarrel is with fire: Kakatal&rsquo;s cults call him the equal of the Lords of Law, and Caelanthe calls that heresy.</p>\n<ul>\n<li><strong>Donblas, the Justice Maker</strong> (L): law and justice; chief of the Lords of Law.</li>\n<li><strong>Misha</strong> (N): the winds and sorcery. <strong>Grome</strong> (N): the earth. <strong>Straasha</strong> (N): the waters. <strong>Kakatal</strong> (N): fire, whose worship Caelanthe counts as heresy.</li>\n<li><strong>The beast lords</strong> (N): Fileet, Lady of the Birds; Meerclar, Mistress of Catkind; Roofdrak, Master of All Dogs; and others.</li>\n</ul>\n<p><strong>Favored weapons.</strong> Donblas mace; Misha staff; Kakatal mace.</p>\n<p><strong>For clerics.</strong> <em>Asks:</em> uphold law and order; serve the Empire. <em>Forbids:</em> lawlessness; the heresy of Kakatal&rsquo;s fire-cults. <em>Holy symbol:</em> an amber arrow pointing upward, or the sign of your element. <em>Enemies:</em> Chaos in every form. <em>Rules:</em> Grome and Straasha take no clerics; their rites are led by wizards.</p>",
+    "id": "caelanthe-the-lords-of-order-and-the-four-courts",
+    "title": "Caelanthe: the Lords of Order and the Four Courts",
+    "name": "Caelanthe: the Lords of Order and the Four Courts",
+    "html": "<p>The Lords of Order are the empire&rsquo;s faith, and its quarrel is with fire: Ashkarun&rsquo;s cults call her the equal of the Lords of Order, and Caelanthe calls that heresy.</p>\n<ul>\n<li><strong>Ilvane, the Even Hand</strong> (L): law and judgment; chief of the Lords of Order. <strong>Maradun, the Oath-Keeper</strong> (L): oaths and contracts. <strong>Corvessa, the Threshold</strong> (L): sanctuary and guest-right.</li>\n<li><strong>The Four Courts</strong> (N): <strong>Anemar</strong>, the Quiet Wind. <strong>Zemlyar</strong>, Old Man of the Roots (the earth). <strong>Moanaru</strong>, the Tide Mother (the waters). <strong>Ashkarun</strong>, Queen of the Ember Court (fire), whose worship Caelanthe counts as heresy.</li>\n<li><strong>The First Herds</strong> (N): the Grey Mother (wolves), the Antler King (deer), the Sleeper Under the Hill (bears), and others.</li>\n</ul>\n<p><strong>Favored weapons.</strong> Ilvane mace or staff; Maradun dagger; Corvessa staff; Anemar sling or bow; Ashkarun mace; Moanaru trident or net; Zemlyar hammer or pick.</p>\n<p><strong>For clerics.</strong> <em>Asks:</em> uphold law and order; serve the Empire. <em>Forbids:</em> lawlessness; the heresy of Ashkarun&rsquo;s fire-cults. <em>Holy symbol:</em> a pair of scales held in an open palm, or the sign of your Court. <em>Enemies:</em> the Chaos Lords.</p>",
     "art": null,
     "nations": [
      "caelanthe"
@@ -711,7 +711,7 @@ export const WORLD = {
     "id": "veyrecourt",
     "title": "Veyrecourt",
     "name": "Veyrecourt",
-    "html": "<p>Clerics, druids and shamans are outlawed and executed if found. A Veyrean who serves a god anyway keeps no holy symbol where it can be found, prays behind shutters, and trusts no one who has not prayed beside them; the princes&rsquo; agents pay well for names, and some of those agents pray too. The <strong>Halls of the Founders</strong> honor the wizards who founded the realm, said to sleep beneath Veyre, and grant no spells. Secret faiths of every kind survive behind closed shutters, and Veyre, the capital, whispers that some wizard-princes bargain with dark powers such as <strong>Arioch</strong> and <strong>Xiombarg</strong>, the Lords of Chaos, or with the elemental lords, for power.</p>\n<p><strong>Favored weapons</strong> (for their few clerics beyond Veyrecourt)<strong>.</strong> Arioch sword; Xiombarg battle axe.</p>",
+    "html": "<p>Clerics, druids and shamans are outlawed and executed if found. A Veyrean who serves a god anyway keeps no holy symbol where it can be found, prays behind shutters, and trusts no one who has not prayed beside them; the princes&rsquo; agents pay well for names, and some of those agents pray too. The <strong>Halls of the Founders</strong> honor the wizards who founded the realm, said to sleep beneath Veyre, and grant no spells. Secret faiths of every kind survive behind closed shutters, and Veyre, the capital, whispers that some wizard-princes bargain with dark powers such as <strong>Qoreth</strong>, <strong>Yeshkaru</strong> and <strong>Ulmeth</strong>, the Chaos Lords, or with the Four Courts, for power.</p>\n<p><strong>Favored weapons</strong> (for their few clerics beyond Veyrecourt)<strong>.</strong> Qoreth none; Yeshkaru dagger; Ulmeth scythe.</p>",
     "art": null,
     "nations": [
      "veyrecourt"
@@ -1469,7 +1469,7 @@ export const WORLD = {
    "nations": [
     "caelanthe"
    ],
-   "oaths": "&ldquo;Donblas judge it.&rdquo; &ldquo;Winds take it!&rdquo; (Misha). &ldquo;Fire-born!&rdquo; (an insult: heretic).",
+   "oaths": "&ldquo;Ilvane judge it.&rdquo; &ldquo;Winds take it!&rdquo; (Anemar). &ldquo;Fire-born!&rdquo; (an insult: heretic).",
    "sayings": "&ldquo;Law first, magic second, all else after.&rdquo;",
    "how": "A single given name for most; the great add a title or place",
    "given": [

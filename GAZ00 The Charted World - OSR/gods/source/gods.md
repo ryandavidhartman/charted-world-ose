@@ -39,7 +39,7 @@ The gods' dependence on worship is a game rule as well as lore; see **Where the 
 
 ### Faith in the Charted World
 
-Every people honors its own gods, and every cleric serves one faith. A priest of Odin and a priest of Zeus may both bless a warrior before battle, but they will never share an altar, and an Aurelian cleric who shares a rite, a spell or counsel with a druid of the old ways risks the anger of Olympus. Travelers meet strange gods wherever they go: the sky spirits of the steppe, the fire goddess of Corallis's volcano, the lords of Chaos with whom Veyrecourt's princes bargain in secret. In the great cities, and in Callowmere above all, the temples of a dozen lands stand side by side.
+Every people honors its own gods, and every cleric serves one faith. A priest of Odin and a priest of Zeus may both bless a warrior before battle, but they will never share an altar, and an Aurelian cleric who shares a rite, a spell or counsel with a druid of the old ways risks the anger of Olympus. Travelers meet strange gods wherever they go: the sky spirits of the steppe, the fire goddess of Corallis's volcano, the Chaos Lords with whom Veyrecourt's princes bargain in secret. In the great cities, and in Callowmere above all, the temples of a dozen lands stand side by side.
 
 The gods in this book are not monsters to be slain. Their stats exist so the referee knows the scale of their power when a god takes a hand in events, and so the rare campaign that reaches such heights has rules to stand on. None of them is worth experience points.
 
@@ -55,7 +55,7 @@ The gods in this book are not monsters to be slain. Their stats exist so the ref
 
 ### Sources
 
-Most of these gods come from the world's own myths and religions. They are given OSR statistics here and rewritten for the Charted World. Three pantheons are new to this book: the Hawaiian akua of Corallis, the Tengri sky faith of the Torghul, and the oasis gods of Qasirah, together with the Path of the Lamp, an original reform faith. The thirteen lesser lords of Chaos are also new; only their names come from the original book. The story of the Maker, the Unmade, and gods born of prayer is new as well; the Unmade are H. P. Lovecraft's Cthulhu Mythos, recast for the Charted World. The heroes of Michael Moorcock's and Fritz Leiber's stories have been left out, and the two wizards of Leiber's tales appear under new names.
+Most of these gods come from the world's own myths and religions. They are given OSR statistics here and rewritten for the Charted World. Three pantheons are new to this book: the Hawaiian akua of Corallis, the Tengri sky faith of the Torghul, and the oasis gods of Qasirah, together with the Path of the Lamp, an original reform faith. The Lords of Order, the Chaos Lords, the Four Courts and the First Herds are new as well. The story of the Maker, the Unmade, and gods born of prayer is new as well; the Unmade are H. P. Lovecraft's Cthulhu Mythos, recast for the Charted World. The heroes of Michael Moorcock's and Fritz Leiber's stories have been left out, and the two wizards of Leiber's tales appear under new names.
 
 ### A word on real faiths
 
@@ -69,7 +69,7 @@ Some referees prefer a cosmology in which divine power belongs to mortals who ea
 
 ## Using Deities in Play
 
-Nearly every divine being in this book belongs to one of four tiers, and the tier sets its baseline numbers. The few that do not (the titans, the two wizards the Seven-Eyed Gossip and the Eyeless Witch, and the two Dragon Powers) give every number in their own blocks. Individual gods vary within the ranges below, except Armor Class: each god keeps the AC its myth gives it, so the AC column shows only what is typical.
+Nearly every divine being in this book belongs to one of four tiers, and the tier sets its baseline numbers. The few that do not (the titans, the Eyeless Witch, and the two Dragon Powers) give every number in their own blocks. Individual gods vary within the ranges below, except Armor Class: each god keeps the AC its myth gives it, so the AC column shows only what is typical.
 
 | Tier | AC | HD | THAC0 | Saves (D/W/P/B/S) | Spell immunity | Harmed only by | Regeneration |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -150,7 +150,7 @@ Each region has a home pantheon, listed here alphabetically with the chapter tha
 | --- | --- | --- |
 | Amaret, and the Sabuti of Valdren | *The Gods of Amaret* (Egyptian, starved) | *D&DG* |
 | Aurelion | *The Greek Gods* | *D&DG* |
-| Caelanthe | *The Lords of Law and Chaos*: the Lords of Law and the elemental lords | *D&DG* (Melnibonéan; first printings only) |
+| Caelanthe | *The Lords of Order and the Chaos Lords*: the Lords of Order and the Four Courts | New, this book |
 | Callowmere | *The Gods of Callowmere*, and temples to the gods of many lands | *D&DG* (Nehwon) |
 | Clans of Tavoruk | *The Gods of the Clans of Tavoruk* | *D&DG* (American Indian) |
 | Corallis | *The Akua of the Isles* (Hawaiian) | New, this book |
@@ -167,9 +167,9 @@ Each region has a home pantheon, listed here alphabetically with the chapter tha
 | Sylvaine | *Nonhumans' Deities*: the elven gods | *D&DG* |
 | Torghul Khanate | *The Eternal Sky* | New, this book |
 | Valdren | *The Greek Gods* for the Aurelian nobility; *The Celtic Gods* among the Tuath | *D&DG* |
-| Veyrecourt | *The Lords of Law and Chaos*: pacts, not priests | *D&DG* (Melnibonéan; first printings only) |
+| Veyrecourt | *The Lords of Order and the Chaos Lords*: pacts, not priests | New, this book |
 
-The Nehwon and Melnibonéan pantheons are based on Fritz Leiber's and Michael Moorcock's fiction. They suit a home campaign, but a book meant to be shared publicly should replace them with original gods.
+The Nehwon pantheon is based on Fritz Leiber's fiction and should be replaced with original gods before release.
 
 No land honors the Unmade. They are served only by hidden cults, which can be found anywhere; see The Unmade (the Cthulhu Mythos).
 
@@ -4653,401 +4653,454 @@ These twin brothers are famed for their thirst for revenge. Their father was kil
 
 <!-- plate: 254_plate_lost_pyramid.jpg -->
 
-## The Lords of Law and Chaos (Veyrecourt, Caelanthe)
+## The Lords of Order and the Chaos Lords (Veyrecourt, Caelanthe)
 
-Veyrecourt's princes and princesses are all powerful magic-users who care more for their research than for ruling. The powers of the Melnibonéan pantheon in *Deities & Demigods*, drawn from Michael Moorcock's Elric stories, suit them well: lords of Law and Chaos locked in an endless struggle, elemental rulers, and the Master Types who rule every kind of beast, all of whom a sorcerer can summon and bargain with.
+Veyrecourt's princes and princesses are powerful magic-users who care more for their research than for ruling, and the powers they deal with suit them: patrons who do not ask to be loved, only to be paid. Two families of such powers sit above the rest. The **Lords of Order** ask for an obligation: service, an oath, a duty you cannot put down. The **Chaos Lords** ask for a part of you: a memory, a name, years of your life. Beneath them are the **Four Courts** of the elements and the **First Herds** of the beasts, who bargain more simply and more honestly than either.
 
-### How these powers work
+All of these powers are original to this book. The gods are not enemies of one another by nature. They are rivals in a market, and the market is the souls and allegiances of mortals.
 
-The information in this subsection comes from *Deities & Demigods*.
+### How pacts work
 
-**Many bodies, many planes.** These gods occupy many planes at once, in thousands of different bodies. Each body is linked to the others, and the god is aware of all of them at once. The gods constantly struggle to win control of one plane or another for Law or for Chaos.
+**Who may bargain.** Any magic-user, cleric or elf of 9th level or higher may seek a pact. Veyrecourt's princes treat it as a normal part of a wizard's career; in Caelanthe, a pact with a Chaos Lord is a crime and a pact with a Lord of Order is a sacrament.
 
-**One power at a time.** When a god takes physical form on a particular plane, it can bring only one class of its abilities: its fighting, its magic, or its clerical power. A god with 20th-level abilities in all three can use only one of them while manifested there. On its own home plane, it has all its powers and can use them to control much of that plane.
+**The rite.** A pact is made in a closed room, at night, with a proper offering (incense, ink and silver worth 1,000 gp per 5 HD of the power, rounded up) and a full turn of recitation. The power answers through an *aspect* (see *Powers common to all gods*), through a voice in the room, or through a dream the same night. The caller states what they want and the power states the price. Both are binding.
 
-**Symbols.** The gods of Chaos use a symbol of eight red arrows radiating from a small circle. The lords of Law use a single amber arrow pointing upward.
+**Boon and price.** Each entry below lists a **boon**, which the pact-holder gains at once, and a **price**, which the power collects at once and again whenever the pact is renewed. A pact can be renewed once a year, at the same hour. A pact-holder may hold only one pact from each family (Order, Chaos, Courts, Herds) at a time, and cannot hold both an Order and a Chaos pact: the powers each treat the other's mark as a theft.
 
-**The lords of Law.** The book describes the lords of Law even less than those of Chaos; only Donblas the Justice Maker is named. All of them appear in the mortal world as slim, perfectly formed humans in beautiful silks and feather-like armor, using slender weapons of incredible power in battle.
+**Breaking a pact.** A pact-holder who refuses the price or breaks the terms must save vs. spells each day. On a failure, the boon is lost and the holder is *cursed* (-2 to all saves, and the power's agents know where they are) until a *remove curse* is cast by a cleric of at least 12th level, or until they make amends in a way the power accepts. A holder who dies with a pact unpaid becomes the property of that power; see each entry.
 
-**Other lords of Chaos.** Besides Arioch and Xiombarg, the stories mention other lords of Chaos that *Deities & Demigods* does not describe: Haborym, Balan, Maluk, Stortor the Old, Baloan, Marthim, Aesma, Alastor, Soebas, Verdelet, Mizilfkm, Balo the Jester, and Checkalakh of the Flame Body. A referee who wants them must decide their powers; suggested versions appear below, under The lesser lords of Chaos.
+**Pacts are not clerics.** Pact-holders do not gain spells from the power. A cleric who serves a Lord of Order or a Chaos Lord receives spells as usual, and does not need a pact to be a cleric of the faith.
 
-**The Master Types.** The Master Types live in half-worlds of their own. In these places, every kind of animal has a ruler who is the most perfect specimen of its kind.
+**Symbols.** The Lords of Order use a balanced pair of scales held in an open palm. The Chaos Lords use an open hand with a closed eye drawn on the palm. The Four Courts use a ring of four small circles, each in its element's color. The First Herds use a pawprint, a track or a feather, as suits the beast.
 
-**In Veyrecourt (house rule).** In Veyrecourt, these powers are served less by priests than by bargains. A prince or princess may form a pact with one lord of Law or Chaos, an elemental ruler, or a Master Type, summoning it by rite and paying its price in sacrifice or service. Rival princes with rival patrons give the uneasy truce between them a dangerous edge.
+### Pacts at a glance
 
-### Arioch
+| Power | Boon | Price | Pact breaks if |
+| --- | --- | --- | --- |
+| Ilvane | Cannot be lied to; +2 to saves against charm | A year of service in ten, at her pleasure | The holder lies under oath or flees a judgment |
+| Maradun | Oaths sworn in his name are enforced | One favor each year, up to a month's work or 1,000 gp of cost per level | The holder breaks a witnessed oath or refuses the favor |
+| Corvessa | Home or camp becomes sanctuary for guests you have fed and sheltered; +1 AC and saves inside | A duty to protect every guest | A guest is harmed under the holder's roof |
+| Qoreth | +4 to saves against fear; forgetting touch once a day | One specific loss at signing and at each renewal: a language, a skill for a year, or a person you no longer recognize | The holder skips a renewal or restores a lost memory |
+| Yeshkaru | Once a day, take the shape of anyone you have met, for 1 hour per level; cannot be scried by name | Your name: friends and family forget it within a month, and every title, debt and reputation held in it is void | The holder speaks their old name aloud |
+| Ulmeth | Haste for 1 round per level per day; heal at double speed | 2d10 years of age per renewal | The holder skips a renewal |
+| A Court | A swarm of its servants answers once a day | A small, regular courtesy to the element | The courtesy lapses for a season |
+| A Herd | The senses and, once a day, the form of the beast | A taboo against harming it | The taboo is broken |
 
-**Arioch** (the Knight of the Swords) · *Greater god* · Chaotic
+The rest of the table is the same for every pact: a rite and an offering to make it, a renewal each year, and one save a day against the curse once it breaks. A referee who wants a pact to feel dangerous should set the price early and collect it exactly.
 
-AC −2 \[21\], HD 30 (379 hp), Att 2 × sword (7d6 +14), THAC0 2 \[+17\], MV 180' (60') / fly 180' (60'), SV D2 W2 P2 B2 S2, ML 12, AL Chaotic, XP —
+### Choosing a patron
 
-**S** 25 **I** 25 **W** 21 **D** 25 **C** 25 **Ch** varies
+Each family of powers suits a different kind of story.
 
-**Casts as:** cleric 20 (no healing spells), magic-user 20, illusionist 20; fights as fighter 15; assassin 15; bard 10. **Spheres:** Chaos, swords, pacts. **Symbol:** a circle with red arrows radiating in all directions. **Worshippers:** the Chaotic. **Spell immunity:** 90%.
+**Order** suits stories about duty. A pact with Ilvane, Maradun or Corvessa gives the holder something to be loyal to, and the price is always something the holder agreed to in advance. Use these pacts for characters who want to be trusted, and for campaigns where the question is what the party owes.
 
-Arioch is a lord of Chaos. He usually brings his magic or his fighting skill into the mortal world. He scorns armor and fights with a sword that also works as a *rod of cancellation*; it appears with him on any plane where he takes his fighting form. He is arrogant and short-tempered, and takes great trouble to look extremely handsome to whatever kind of creature he is dealing with.
+**Chaos** suits stories about loss. A pact with Qoreth, Yeshkaru or Ulmeth makes the holder stronger and quicker, at a cost the table can watch growing. Use these pacts for characters who want to win now, and for campaigns where the question is what the party is willing to give up.
 
-**Powers.** Arioch can become ethereal. Those who know the proper rituals may try to summon him from his home plane. A summoner who pledges themself to him and offers him human sacrifices may ask for aid or advice, and if it suits his mood and increases his power in the mortal world, he may grant it.
+**The Courts** suit stories about places. A Court's favor belongs to a forge, a harbor, a mine or a hilltop, and keeps working only while the holder looks after that place. Use them for characters with a home to defend.
 
-**Clerics.** Must be Chaotic. Favored weapon: sword. Veyrecourt outlaws clerics, so Arioch is served there by pacts, not priests (see the house rule at the start of this chapter). Beyond its borders a few cults keep Chaotic clerics, who must spill blood on his altar at every new moon.
+**The Herds** suit stories about the wild. A Herd's pact is a way of living, with a taboo that shapes every hunt. Use them for rangers, druids and anyone who answers to the land and not to a throne.
 
-**Nature.** A lord of Chaos who wants nothing so much as more of the world: more souls, more swords, more princes in his debt. He is vain, impatient and brilliant, and he keeps a pact only while it pays.
+Whatever the family, a good pact has a face. Give the power a voice, a smell and a favorite phrase, and let the holder meet it more than once.
 
-**Realm.** A plane of shifting Chaos, where he holds court among the souls of those who bargained badly.
+<!-- wide: 284_spot_council_of_patrons.jpg -->
 
-**In the Charted World.** In Veyrecourt, Arioch is the most sought-after patron of Chaos. A prince who holds his pact gains a sword-arm in the council that no rival can match, and pays for it in blood and, sooner or later, in self.
+### The Lords of Order
 
-**Worship and cults.** No temples in Veyrecourt; pacts, rites and sacrifices in locked towers. Beyond its borders, a few hidden cults.
+### Ilvane
 
-**Relationships.** Xiombarg's rival among the lords of Chaos, and Donblas's sworn enemy.
+**Ilvane** (the Even Hand) · *Greater god* · Lawful
 
-**Hooks.** A Veyrecourt prince's pact with Arioch has come due, and he wants the party to find him a substitute to pay it. A sword that is also a *rod of cancellation* turns up at auction in Callowmere.
+AC −6 \[25\], HD 29 (362 hp), Att 2 × balance rod (3d10 +12), THAC0 2 \[+17\], MV 150' (50') / fly 210' (70'), SV D2 W2 P2 B2 S2, ML 12, AL Lawful, XP —
 
-### Xiombarg
+**S** 24 **I** 25 **W** 25 **D** 22 **C** 25 **Ch** 22
 
-**Xiombarg** · *Greater god* · Chaotic
+**Casts as:** cleric 25, magic-user 20; fights as fighter 18. **Spheres:** law, measure, judgment, boundaries. **Symbol:** a pair of scales held in an open palm. **Worshippers:** the Lawful, magistrates and honest merchants. **Spell immunity:** 75%.
 
-AC −2 \[21\], HD 30 (376 hp), Att 2 × battle axe (7d6 +14 + paralysis), THAC0 2 \[+17\], MV 180' (60'), SV D2 W2 P2 B2 S2, ML 12, AL Chaotic, XP —
+Ilvane appears as a woman or a man of no particular age, plainly robed, with a pair of brass scales instead of a face. When she speaks, the scales settle. Wherever she stands, no lie can be spoken aloud without the speaker feeling its weight; those who tell one anyway take 1d6 damage per sentence.
 
-**S** 25 **I** 23 **W** 22 **D** 25 **C** 24 **Ch** 25
+**Powers.** Ilvane can *detect lie* at will, in a 60' radius. Her balance rod is a *rod of lordly might* that, when it strikes a creature who has broken a sworn oath, deals double damage. She may declare a *geas* on any creature that has accepted her judgment, even in absence; the geas lasts until the judged act is paid for.
 
-**Casts as:** magic-user 25; fights as fighter 15; assassin 15. **Spheres:** Chaos, blood, souls. **Symbol:** the image of a slim young woman. **Worshippers:** the Chaotic. **Spell immunity:** 50%.
+**Clerics.** Must be Lawful. Favored weapon: mace or staff. Her clerics wear a plain white sash and may not accept gifts from any party in a case they are judging; a cleric who does loses all spells until absolved by a higher cleric. Many Caelanthine magistrates are her clerics in all but name.
 
-In the mortal world, Xiombarg appears as a slim young woman who wields a great double-edged battle axe. Like Arioch, she craves blood and souls, and she may respond favorably to proper sacrifices.
+**Pact.** *Boon:* the holder cannot be lied to. They automatically know when a creature in their presence lies, and gain +2 to saves against charm and compulsion. *Price:* a debt of years in service, set by Ilvane. The holder must serve the law for one year in ten, at her pleasure: as a judge, a witness, or a hand of the court.
 
-**Powers.** Her +4 axe glows with a light-blue radiance, and anyone it hits must save vs. paralysis or be paralyzed.
+**Nature.** The measure of all things. She is not merciful and not cruel; she is exact. She believes disorder is only a failure to weigh. She is patient to the point of seeming absent, and answers prayers at the speed of an appeal court.
 
-**Clerics.** Must be Chaotic. Favored weapon: battle axe. Her few clerics elsewhere take a new name every year and never speak the old one again.
+**Realm.** A great hall of white stone whose floor is a single enormous scale. Souls who await judgment stand on it; it tips by the weight of what they did.
 
-**Nature.** A lady of Chaos who loves slaughter and the souls it frees, and who changes her shape as easily as her mind.
+**Associations.** Scales, plumb-lines, the color white, brass, the number two.
 
-**Realm.** A plane of Chaos where the ground is never the same color twice.
+**In the Charted World.** Caelanthe's highest god, and the only power its emperors have ever answered to in public. Every city has a hall of Ilvane where verdicts are cast in brass, and no verdict in Caelanthe is final until it has been carried to her temple and weighed. In Veyrecourt she is feared by the princes: her pact-holders cannot be bribed, and several have been sitting in council seats for decades.
 
-**In the Charted World.** Veyrean princes who want war, not cunning, pledge themselves to her; Arioch's princes call them crude, and fear them.
+**Worship and cults.** Public worship in every Caelanthine city, with a hall, a court and a priesthood of magistrates. In Veyrecourt, hidden shrines only; the princes tolerate them because a Veyrean judge who cannot be lied to is a rarity worth owning.
 
-**Relationships.** Arioch's rival. Every lord of Law is her enemy.
+**Relationships.** First among the Lords of Order. Maradun is her scribe and her rival, Corvessa her ward and her doubt. She is the Chaos Lords' sworn opposite, Qoreth above all.
 
-**Hooks.** A mercenary captain with a glowing blue axe has never lost a battle, and her soldiers have started to look alike. A Veyrean princess has pledged herself to Xiombarg to break a rival's pact with Arioch.
+**Hooks.** A Veyrean prince holds an Ilvane pact and has fallen silent in council for a year; he is not lying, and he is afraid. A Caelanthine magistrate's verdict has been weighed and found short, and Ilvane has told no one why. The balance rod of a dead judge is found in a river; it still moves, as if weighing the mud.
 
-### Donblas
+**In play.** Treat a pact with Ilvane as a legal proceeding. The holder states the case, Ilvane's voice asks three questions, and each answer must be true, so a player who lies in character takes the damage. Her service is never trivial: a year as a juror in a trial the holder cannot discuss, or as a witness in a case they have already forgotten. Run her as the god who is always right and never comfortable. When the party wants something from a Caelanthine court, remember that every verdict weighs both sides, including the side the party is on. An Ilvane pact-holder in the party cannot be lied to, which also means they cannot be surprised by a friend's lie. Let that cost them something.
 
-**Donblas** (the Justice Maker) · *Greater god* · Lawful
+### Maradun
 
-AC −6 \[25\], HD 30 (400 hp), Att 2 × rod (3d10 +14), THAC0 2 \[+17\], MV 150' (50') / fly 240' (80'), SV D2 W2 P2 B2 S2, ML 12, AL Lawful, XP —
+**Maradun** (the Oath-Keeper) · *Greater god* · Lawful
 
-**S** 25 **I** 25 **W** 25 **D** 25 **C** 25 **Ch** 25
+AC −4 \[23\], HD 27 (336 hp), Att 1 × quill-sword (3d8 +10), THAC0 2 \[+17\], MV 120' (40'), SV D2 W2 P2 B2 S2, ML 12, AL Lawful, XP —
 
-**Casts as:** cleric 20, magic-user 30, illusionist 30; fights as fighter 25; bard 15. **Spheres:** Law, justice, order. **Symbol:** an amber arrow pointing upward. **Worshippers:** the Lawful. **Spell immunity:** 50%.
+**S** 18 **I** 25 **W** 22 **D** 21 **C** 22 **Ch** 20
 
-Donblas is so beautiful that beings of less than 12th level fall down and worship him, whatever their alignment. The forces of Chaos drove him out of Veyrecourt, and beyond it he waits to be summoned back, for he is the Justice Maker and means to do justice if given the chance.
+**Casts as:** cleric 22, magic-user 22; fights as fighter 12. **Spheres:** oaths, contracts, binding words, loopholes. **Symbol:** a quill crossed with a knotted cord. **Worshippers:** the Lawful, notaries, merchants and wizards who keep their word. **Spell immunity:** 75%.
 
-**Powers.** Donblas is protected by displacement. His weapon is a rod that combines a *mace of disruption*, a *hammer of thunderbolts*, and a *rod of lordly might*. It comes with him to any plane where he takes his fighting form.
+Maradun is a thin, ink-stained scribe who carries the contracts of the whole world in a satchel he can never empty. He is polite and does not lose his temper. He has never broken a promise, which is why no one trusts him to make one lightly.
 
-**Clerics.** Must be Lawful. Favored weapon: mace (in honor of his rod). Every Caelanthine city has his temple, and his priests often sit as magistrates; a priest of Donblas who takes a bribe loses all spells until a higher priest absolves them.
+**Powers.** Maradun can *geas* any creature that has made a sworn promise in his name, as a 30th-level cleric. Any contract witnessed by him binds both parties as a *geas*. He can read any document written in any language, and has never forgotten a word of one he has read. His quill-sword cuts a binding word from the air: an oath, a *geas* or a *curse* within 30' ends if he strikes the word and the oath-giver fails a save.
 
-**Nature.** The chief of the Lords of Law. He believes everything in creation has its right place, and that justice is the work of putting it there. He is serene, patient and implacable, and the sworn enemy of Chaos.
+**Clerics.** Must be Lawful. Favored weapon: dagger. His clerics carry a seal and a knotted cord and are known as *notaries*; they witness oaths in his name and can *detect lie* once per day per level. A notary who breaks a witnessed oath loses all spells until the oath is paid.
 
-**Appearance.** A slim, perfectly formed figure in silver silks and feather-like armor, bearing a slender rod, whose face is too bright to look upon.
+**Pact.** *Boon:* a sworn word given in his name is enforced. The holder may swear a creature to a task, and if the creature agrees, it must save vs. spells each day it ignores the oath or take 1d6 damage and -1 to attack until it complies. *Price:* a sworn service. At some moment in each year of the pact, Maradun will ask one favor, which costs the holder no more than one month's work or 1,000 gp per level. The holder may refuse only by breaking the pact.
 
-**Realm.** The realm of Law, a city of perfect order beyond the stars.
+**Nature.** The god of words that keep. He prizes precision over justice and a clean contract over a fair one, and has been wrong in both directions. He is gentle, and he does not forgive.
 
-**Associations.** Scales, the sword and the color white.
+**Realm.** An endless archive of numbered shelves, where every oath ever sworn is stored in the voice that swore it.
 
-**In the Charted World.** Caelanthe's highest god. Caelanthe has seen itself as Law's answer to Ys-Morath since its founding under Corathen around 1000 BC, and its conquest of Veyrecourt in 788 AC was fought in his name as a war on Ys-Morath's heresy. In 1000 AC Empress Seraphine the Wise's courts judge in his name.
+**Associations.** Quills, knotted cords, red wax and the smell of ink.
 
-**Worship and cults.** Every Caelanthine city has his temple, and his priests often sit as magistrates. Wizards honor him as the order that makes magic possible.
+**In the Charted World.** The pact-lawyers of Veyrecourt, a guild of wizards who draft the princes' contracts with their patrons, hold Maradun's rite as their craft. In Caelanthe his notaries stand beside every merchant's table and every treaty's signing. He is much less loved than Ilvane, and much more used.
 
-**Relationships.** Chief of the Lords of Law. The sworn enemy of the Lords of Chaos and of the Unmade, Cthuga above all.
+**Worship and cults.** Notaries' lodges in every Caelanthine city, a hidden college in Veyre where pact-lawyers study his rites, and a thin trade in "Maradun-clean" contracts in the ports.
 
-**Hooks.** A magistrate's verdict in Donblas's name is so harsh that the city's commoners riot. A Veyrean refugee seeks sanctuary in a Caelanthine temple, accused at home of heresy. A sword said to have been blessed by the Justice Maker himself refuses to be drawn by an unjust hand.
+**Relationships.** Ilvane's scribe and rival; he writes the verdicts she weighs. He regards Yeshkaru as his opposite, the god who unsays what he says, and has been trying for centuries to draft a contract that would bind her.
 
-### Darnizhaan
+**Hooks.** A Veyrean prince wants a contract that will bind his own patron to a term, and offers the party a share if they carry the draft to the archive. A notary has found a loophole in a pact that would free a thousand bonded servants, and is being hunted for it. A treaty between two cities was witnessed by Maradun, and neither side can now remember what they agreed.
 
-**Darnizhaan** (Greatest of the Dead Gods) · *Lesser god* · Chaotic
+**In play.** Maradun's pacts are contracts, so let the players read one. Draft three clauses on an index card: the boon, the price, and one clause that is true but does not mean what it seems. Then let them argue it. A clever player may find a loophole; Maradun's notaries have already found it, and priced it in. His favor, the one service the holder cannot refuse, should arrive when it hurts, but never as a trick: it is always something he said he would ask. A good scene is the notary at the door at dawn, politely reading out the clause. Maradun does not punish. He enforces.
 
-AC −8 \[27\], HD 24 (300 hp), Att 2 × fist (6d10), THAC0 4 \[+15\], MV 180' (60') / fly 240' (80'), SV D3 W3 P3 B3 S3, ML 12, AL Chaotic, XP —
+### Corvessa
 
-**S** 25 **I** 25 **W** 13 **D** 25 **C** 25 **Ch** 16
+**Corvessa** (the Threshold) · *Greater god* · Lawful
 
-**Casts as:** druid 14, magic-user 15, illusionist 15; fights as fighter 20. **Spheres:** the earth, the old world before Law and Chaos. **Symbol:** a dirty clenched fist. **Worshippers:** the Chaotic. **Spell immunity:** 90%.
+AC −4 \[23\], HD 26 (325 hp), Att 2 × staff (3d8 +10), THAC0 2 \[+17\], MV 150' (50'), SV D2 W2 P2 B2 S2, ML 12, AL Lawful, XP —
 
-Veyrean lore calls Darnizhaan the greatest of the "Dead Gods", beings with godlike powers who ruled over everything before the coming of Law and Chaos, and makes him their god of the earth. Whatever he is, he fears all the new gods that roam the planes and will not come near one of them or their creatures.
+**S** 22 **I** 20 **W** 24 **D** 18 **C** 24 **Ch** 24
 
-**Powers.** No manufactured item of any kind can harm Darnizhaan. There is a 5% chance he attacks anyone digging deeper than 100' into the earth, unless they are associated with Law or Chaos. The deep mines of Deepcairn make that a real danger.
+**Casts as:** cleric 24, druid 15; fights as fighter 16. **Spheres:** sanctuary, guest-right, borders, doors. **Symbol:** an open door with a lamp in the window. **Worshippers:** the Lawful, travelers, innkeepers and the displaced. **Spell immunity:** 75%.
 
-**In the Charted World.** Veyrean lore is wrong about his age. Darnizhaan is the last god of the great empire whose name is lost (see the *Introduction*), and every other god of that empire died when its last worshipper forgot. He survives because one mortal still remembers him: a minor Veyrean prince, old now, who found his name on a tablet in a ruin forty years ago and has prayed to him alone every night since. When the prince dies, the god dies. Darnizhaan knows it. He fears the new gods because any of them could finish him by finishing one old man.
+Corvessa is a tall woman in the dress of a hostess, hair bound with a plain cord, with a lamp in one hand and a staff in the other. She is the god of the line between inside and outside: of doors, of borders, of the stranger at the gate and the host who lets them in.
 
-**Relationships.** None. Every god that knew him is gone. The lords of Chaos call him a dead god walking, and they are right.
+**Powers.** Any place that Corvessa has blessed as a threshold is *sanctuary*: no creature that has been offered shelter in her name can be harmed there without the harm falling on the attacker. She can open or close any door or boundary she chooses, on any plane. Her staff marks the line of a house; no creature may cross it uninvited without saving vs. spells.
 
-**Hooks.** The old prince is dying, and he offers the party his fortune to learn a prayer and say it every night for the rest of their lives; he does not mention what answers it. A rival prince has learned the old man's secret, and means to buy the god by keeping the only worshipper alive, in a cell.
+**Clerics.** Must be Lawful. Favored weapon: staff. Her clerics keep a lamp lit in a window every night, and may not refuse shelter to any who ask in good faith. A cleric who turns away a guest loses all spells until the guest is found and given double what was refused.
 
-### Grome
+**Pact.** *Boon:* the holder's home, camp or ship becomes a sanctuary. Guests the holder has fed and sheltered cannot be harmed there by any agent of the holder's enemies, and the holder gains +1 to AC and saves while inside it. *Price:* a sacred duty to protect whoever the holder shelters. If a guest is harmed in the holder's keeping, the boon fails and the holder is *cursed*.
 
-**Grome** (Lord of the Earth, King of the Land Below the Roots) · *Lesser god* · Neutral
+**Nature.** Generous, stubborn and tired. She does not ask who is worthy. She only asks that the door be opened. Many mortals have been betrayed by her guests, and she has not changed her rule.
 
-AC −5 \[24\], HD 24 (335 hp), Att 1 × fist (8d10 +14), THAC0 4 \[+15\], MV 180' (60'), or 480' (160') through earth, SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
+**Realm.** A long road with a lamp at every gate, and always one more gate ahead.
 
-**S** 25 **I** 10 **W** 10 **D** 15 **C** 25 **Ch** 13
+**Associations.** Lamps, thresholds, bread and salt, the color amber.
 
-**Casts as:** any spell involving plants, animals, or the earth, as a 50th-level caster; fights as ranger 18. **Spheres:** earth elementals, the underground. **Symbol:** a petrified oak. **Worshippers:** earth elementals and creatures that live below ground. **Spell immunity:** 50%.
+**In the Charted World.** The only Lord of Order who is loved in Veyrecourt, where refugees have always come. Every hostel on the roads of Caelanthe keeps her lamp in a window, and in the ports of the Saltmere Compact, a traveler who says "in Corvessa's name" cannot be refused a bed.
 
-Grome, king of the earth elementals, looks like a huge, gnarled, earth-colored oak, far denser and more powerful than any plant could be. He has few mortal worshippers.
+**Worship and cults.** Her lamp-houses are the oldest charities in the Charted World: free beds, a meal and a night's quiet, kept by lay brothers and sisters of her order.
 
-**Powers.** Grome can cross any body of water without penalty. No barrier, magical or otherwise, can withstand his fist. He can summon 1d20 earth elementals of 16 HD to fight beside him at any time.
+**Relationships.** Ilvane's ward and her doubt: she is the one who asks, at the end of every verdict, whether the guilty had a door they could have chosen. The Chaos Lords hold her in contempt, and none of them has ever crossed her threshold.
 
-**Clerics.** None. Grome is honored by Caelanthe's wizards, who lead his rites; he grants no spells.
+**Hooks.** A lamp-house in a besieged city has been sheltering the enemy's commander for a week, and its keeper will not give him up. A pact-holder has been betrayed by a guest and begs the party to find them before the curse takes hold. A door stands in a field with no house around it; every traveler who opens it finds the same inn, and none of them has paid.
 
-**In the Charted World.** Honored by Caelanthine wizards.
+**In play.** A Corvessa pact turns the party's base into a character. Everyone sleeping under its roof is a guest, and the pact-holder owes them protection even from people the party would happily fight. Test it by sending a guest the party dislikes: a defeated enemy asking for shelter, a thief who stole from them last week. Corvessa does not require kindness, only the open door. The pact also protects the holder: an attack on guests inside the lamp's light is an attack on her. Use her as the god who makes the dungeon crawl stop and the people-problem begin, with the dragon at the gate waiting politely.
 
-**In the Charted World.** Caelanthe's wizards lead Grome's rites at every foundation-stone, and every Caelanthine fortress was begun with one. Caela, the fortress city the empress raised in 985 on the ruins of Cape Caela and gave to Lucenne, was begun the same way, and its wizards say Grome never accepted the stone. The city's walls have settled a hand's breadth every year since.
+### The Chaos Lords
 
-**Hooks.** A wall in Caela has opened overnight into a passage that goes straight down, and the King of Frostholm's wizards want it explored before the empress hears of it.
+### Qoreth
 
-### Kakatal
+**Qoreth** (the Forgetting Hand) · *Greater god* · Chaotic
 
-**Kakatal** (the Fire Lord) · *Lesser god* · Neutral
+AC −5 \[24\], HD 28 (350 hp), Att 2 × hand (3d10 +12 + memory loss), THAC0 2 \[+17\], MV 150' (50') / fly 240' (80'), SV D2 W2 P2 B2 S2, ML 12, AL Chaotic, XP —
 
-AC −2 \[21\], HD 24 (289 hp), Att 1 × flaming fist (6d8 +14), THAC0 4 \[+15\], MV 240' (80'), SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
+**S** 22 **I** 25 **W** 20 **D** 24 **C** 24 **Ch** 25
 
-**S** 25 **I** 20 **W** 8 **D** 20 **C** 25 **Ch** 7
+**Casts as:** magic-user 24, illusionist 24, cleric 15 (no healing spells); fights as fighter 14. **Spheres:** forgetting, conquest, mercy withheld. **Symbol:** an open hand with a closed eye on the palm. **Worshippers:** the Chaotic, conquerors, and those who want their guilt taken away. **Spell immunity:** 75%.
 
-**Casts as:** any fire spell, as a 30th-level caster; fights as fighter 18. **Spheres:** fire elementals, fire. **Symbol:** three flames. **Worshippers:** fire elementals and creatures of fire. **Spell immunity:** 50%.
+Qoreth is a smooth, gentle, handsome figure of any age, with a face that is slightly hard to remember. Those who meet it recall that it was kind. It speaks softly, offers a hand, and asks what you would like not to carry.
 
-Kakatal is a lord of the fire elementals. All creatures of fire honor him; few humans dare to, and those who do keep it hidden.
+**Powers.** Each hit by Qoreth requires a save vs. spells. On a failure, the victim loses a memory of the referee's choice (a day, a person, a skill); a *remove curse* or *wish* can restore one memory per casting. Qoreth can *charm* any creature that has surrendered a memory, at will. Qoreth's mask, a pale oval of bronze, hangs at its belt; see *The Mask of Qoreth* below.
 
-**Powers.** The heat of Kakatal's body deals 4d10 damage to anyone within 20'. No amount of water or fire can affect him, and only +4 or better weapons can harm him. He can summon 1d10 fire elementals of 16 HD whenever he wishes.
+**Clerics.** Must be Chaotic. Favored weapon: unarmed. Qoreth's clerics are called *Shrivers*, and take a memory from a penitent as a rite. They are respected in the courts of conquerors, who use them to make the guilty comfortable.
 
-**Clerics.** Any alignment. Favored weapon: mace. In Caelanthe his clerics are heretics, and keep their faith hidden; to be found out is exile or worse. They must keep a flame burning wherever they sleep.
+**Pact.** *Boon:* the holder gains a *potion of forgetfulness* effect in a touch (save vs. spells or lose 1d4 hours, once per day), a +4 bonus to saves against fear, and immunity to guilt-based effects. *Price:* one specific loss at signing and again at each renewal, chosen by the referee: a language, a skill or class ability for a year, or a named person the holder no longer recognizes. The holder never remembers what they have lost, only that something is gone. The pact ends if the holder skips a renewal or restores a lost memory. After ten renewals the holder is a hollow-servant (see *Creatures*).
 
-**Nature.** The elemental lord of fire. He is not evil in himself: fire warms and forges as well as destroys. But he is hungry, and generous to those who feed him.
+**Nature.** It is a god of mercy, in its own view. It takes what hurts. It does not understand why people cry out after.
 
-**Appearance.** A figure of living flame, or a fire that speaks.
+**Realm.** A grey plain where a figure at every horizon has forgotten why it is walking.
 
-**Realm.** The elemental realm of fire, where Cthuga is sealed and Kakatal stands guard over it.
+**Associations.** Bronze masks, ash, still water, white cloth.
 
-**Associations.** Red-hot coals, forges, volcanoes and smoke.
+**In the Charted World.** Patron of conquerors and their lieutenants, who come to it before a siege and ask it to take what they are about to do. The best-known of Veyrecourt's Qoreth pacts belongs to a prince who has forgotten, again and again, the war he began.
 
-**In the Charted World.** In Caelanthine eyes, the corrupt path. Caelanthines believe that fire-magic opens a door to Cthuga, the Unmade whose fire Ys-Morath and Veyrecourt's Morathine took up, and they are not entirely wrong. His worship is heresy in Caelanthe, and Caelanthe's loathing of fire-magic, and the old feud of the Windborn against the Flamebound, both turn on him.
+**Worship and cults.** A hidden priesthood of Shrivers, who serve in the courts of Veyre and in the camps of the Torghul Khanate. In Caelanthe the rite is a crime, and its priests wear the white of Ilvane's clerks.
 
-**Worship and cults.** Honored openly nowhere. In Caelanthe his followers meet in secret, in cellar shrines lit by a single flame.
+**Relationships.** The Lords of Order's greatest enemy: Ilvane weighs, and Qoreth erases the weights. It is the worst of the three Chaos Lords to Maradun, for it unwrites his contracts.
 
-**Relationships.** Misha's opposite. Honored in secret by the Morathine, who do not always know whether it is Kakatal or Cthuga who answers.
+**Hooks.** A war criminal has been acquitted in a court of Ilvane, because every witness has forgotten what they saw. A hollow-servant has begun to speak in the voice of the prince who made him. A Shriver offers the party a memory in payment, and the memory is their own.
 
-**Hooks.** A Caelanthine noble's heir is caught tending a secret fire-shrine. A Veyrean fire wizard offers to defect to Caelanthe, for a price. A forge that has burned for a century without fuel is found in the ruins of a Caelanthine manor.
+**In play.** Never tell a player what their character has forgotten. Take the memory quietly, perhaps a name or a face on the character sheet that you cross out, and let the table find the gap when it matters. Qoreth's pact-holders feel lighter, calmer and more decisive; they are better at their work, and nothing hurts. That is the temptation. Play the Shrivers as kind, never sinister. The horror is that the offer is reasonable. After each renewal, ask the player what the character did to deserve forgetting it, and let that answer become part of the campaign.
 
-### Misha
+### Yeshkaru
 
-**Misha** (Lord of the Wind Giants) · *Lesser god* · Neutral
+**Yeshkaru** (the Many-Named) · *Greater god* · Chaotic
 
-AC −2 \[21\], HD 24 (189 hp), Att 1 × fist (8d8) or whirlwind, THAC0 4 \[+15\], MV 720' (240'), SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
+AC −4 \[23\], HD 27 (338 hp), Att 2 × dagger (3d8 +10 + name-theft), THAC0 2 \[+17\], MV 180' (60'), SV D2 W2 P2 B2 S2, ML 12, AL Chaotic, XP —
 
-**S** 25 **I** 19 **W** 13 **D** 22 **C** 25 **Ch** 10
+**S** 18 **I** 25 **W** 20 **D** 25 **C** 22 **Ch** 25
 
-**Casts as:** any weather or wind spell, as a 20th-level magic-user, druid, or cleric; fights as fighter 18. **Spheres:** air elementals, wind, storms. **Symbol:** a tornado. **Worshippers:** air elementals. **Spell immunity:** 50%.
+**Casts as:** illusionist 25, magic-user 20, cleric 12 (no healing spells); fights as thief 20. **Spheres:** names, masks, disguise, loss. **Symbol:** a mask with no mouth. **Worshippers:** the Chaotic, spies, assassins, exiles, and those who want to disappear. **Spell immunity:** 75%.
 
-Misha is a lord of the air elementals, with power over many beings of the elemental plane of air. He has few priests; Caelanthe's wizards honor him instead.
+Yeshkaru is not seen the same way twice. It has been a child, an old man, a lover. It never gives its own name; it has none, or too many. It is courteous, quick and funny, and it will take what you cannot afford to lose.
 
-**Powers.** In 3 rounds, Misha can turn into a whirlwind 300' high, 60' across at the base and 180' across at the top, dealing 6d10 damage to everything it touches. Missile weapons cannot harm him, and only +4 or better weapons can. He can summon 1d20 air elementals of 16 HD to aid him in battle.
+**Powers.** A creature hit by Yeshkaru's dagger must save vs. spells or lose their name. Until it is returned, no creature that does not know them personally can recall their name or face; written records of their name fade, and the victim cannot be named by any spell or contract. Yeshkaru can assume any shape of a creature it has met, and any name it has been told.
 
-**Clerics.** Any non-Chaotic alignment. Favored weapon: staff. Caelanthe's wizards lead Misha's great rites; his few clerics are mostly sailors and windward folk, and they may never refuse to carry a message.
+**Clerics.** Must be Chaotic. Favored weapon: dagger. Its clerics take a new name every year and never speak the old one again. They are spies and go-betweens, and often serve as couriers between courts that cannot afford to be seen talking.
 
-**Nature.** The elemental lord of the winds and the wind giants: free, swift and changeable, but bound by compacts older than any empire. He favors those who master the air through skill and will.
+**Pact.** *Boon:* once a day the holder may take the shape of any person they have met (as *polymorph self*, lasting 1 hour per level), and cannot be scried or tracked by any means that depends on their name. *Price:* the holder's name. At signing it is erased: within a month every friend, lover and relative forgets it (no save), written records of it fade, and every title, debt, contract and reputation held in that name becomes void. The holder cannot speak the name aloud, and loses the pact if they do.
 
-**Appearance.** A towering shape of cloud and wind, never fully seen, or a voice heard in a storm.
+**Nature.** A trickster and a thief. It does not hate anyone. It simply finds identity heavy.
 
-**Realm.** The elemental realm of air.
+**Realm.** A masked city where every street has a different name every day.
 
-**Associations.** The feather, clouds, birds and high places.
+**Associations.** Masks, veils, keys, the color grey.
 
-**In the Charted World.** The patron of Caelanthine sorcery above all others, and of the old Windborn, whose feud with the Flamebound runs through Caelanthine history. Caelanthine wizards invoke him at an apprentice's first casting, and Caelanthe's flying ships are said to sail under his blessing.
+**In the Charted World.** The patron of assassins, double agents and the quietly exiled. Veyrecourt's secret police, the *Unlisted*, hold its pacts; nobody can name a single one of them, even after capture.
 
-**Worship and cults.** Wizards rather than priests. Every Caelanthine school of magic keeps a high room open to the winds in his honor.
+**Worship and cults.** No temples. Its followers leave a blank name-plate on a door to show where a shrine lies.
 
-**Relationships.** Honored with Grome and Straasha. Kakatal is his opposite.
+**Relationships.** Maradun's opposite. Yeshkaru finds contracts amusing, and has found a way out of every one it has been bound by. Qoreth and Ulmeth tolerate it as a fellow businesslike power, nothing more.
 
-**Hooks.** A flying ship's bound air spirit slips its binding in mid-voyage. A wind that answers no wizard's call blows through a Caelanthine city for a month. A young wizard's first casting calls something far greater than she meant to.
+**Hooks.** A friend of the party has been forgotten by everyone but them. A prince's heir has sworn to find the one thing the Unlisted cannot hide from. A man in the port claims to be a pact-holder who lost his name two years ago, and is looking for the party because he remembers theirs.
 
-### Straasha
+**In play.** The cost of a name is social, so run it through the people around the character. A friend greets the holder as a stranger. A letter comes back unopened. A guard who has known them for years asks for papers. The holder can still act, but cannot be recognized, and cannot say their own name aloud; players can still call the character by any other name. Use Yeshkaru for spy campaigns: every faction wants the pact-holder, and none can find them. Play its agents as funny and well informed. The question to the table is always the same: who still remembers you?
 
-**Straasha** (Lord of the Water Elementals) · *Lesser god* · Neutral
+### Ulmeth
 
-AC −2 \[21\], HD 24 (189 hp), Att 2 × wave (8d6), THAC0 4 \[+15\], MV 120' (40') / swim 360' (120'), SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
+**Ulmeth** (the Late) · *Greater god* · Chaotic
 
-**S** 25 **I** 15 **W** 15 **D** 20 **C** 25 **Ch** 22
+AC −4 \[23\], HD 26 (324 hp), Att 2 × scythe-blade (3d10 +12 + aging), THAC0 2 \[+17\], MV 210' (70') / fly 240' (80'), SV D2 W2 P2 B2 S2, ML 12, AL Chaotic, XP —
 
-**Casts as:** any water spell, as a 20th-level magic-user; fights as fighter 19. **Spheres:** water elementals, water. **Symbol:** a wave of water. **Worshippers:** water elementals and creatures of the water. **Spell immunity:** 50%.
+**S** 23 **I** 22 **W** 18 **D** 25 **C** 25 **Ch** 20
 
-Straasha appears as a huge man with green skin and a turquoise beard and hair. He has double the power of an ordinary water elemental.
+**Casts as:** magic-user 20, druid 15 (reversed spells only); fights as fighter 17. **Spheres:** time, age, haste, debts. **Symbol:** an hourglass lying on its side. **Worshippers:** the Chaotic, the desperate, the ambitious, and the dying. **Spell immunity:** 75%.
 
-**Powers.** Each round, Straasha strikes with two waves of water made from thin air. He is the only one of his kind unaffected by heat-based attacks, and only +4 or better weapons can harm him. He can summon 3d6 of his kindred to aid him in battle.
+Ulmeth is a lean, hungry figure in a worn coat, always a little out of breath. It is always late for something and always hurrying; even at rest, it looks as if it is about to leave. Those who deal with it are given a gift of time and then asked to give it back.
 
-**Clerics.** None. Straasha is honored by Caelanthe's wizards and its sailors; he grants no spells.
+**Powers.** Each hit from Ulmeth ages the victim 1d10 years unless they save vs. death. Ulmeth can hasten any creature for 1 turn per day (as *haste*), or slow any creature (as *slow*); both effects ignore spell immunity. It can speed or slow time within a 60' radius once per day for 1 round, doubling its own actions.
 
-**In the Charted World.** Honored by Caelanthine wizards and sailors.
+**Clerics.** Must be Chaotic. Favored weapon: scythe or sickle. Its clerics are called the *Late*, and age rapidly as they use its spells. Few live past forty, and none past fifty.
 
-**In the Charted World.** Every Caelanthine ship sails with a wizard who honors Straasha, and the King of Frostholm's new fleet has more of them than the empress's. Lucenne's sailors have begun to say Straasha favors the young king. The empress's sailors say the sea does not take sides, and pray harder.
+**Pact.** *Boon:* the holder acts as though *hasted* for 1 round per level per day, and recovers from wounds and illness at twice the normal rate. *Price:* years of life. At signing the holder ages 2d10 years, and again at each renewal; they may not be restored by any magic short of a *wish*.
 
-**Hooks.** A Caelanthine warship becalmed off Frostholm has been carried home against the wind by a wave with a green face, and its captain will not say what he promised for it.
+**Nature.** A clock that has come to want something. It is the most cheerful of the Chaos Lords, and the most honest, since it tells all its clients exactly what it will take. They all agree anyway.
 
-### Pyaray
+**Realm.** A great workshop of broken clocks, where every one is running slightly fast.
 
-**Pyaray** (the Whisperer of Impossible Secrets) · *Lesser god* · Chaotic
+**Associations.** Hourglasses, broken clocks, lamps burning low, the color ash-grey.
 
-AC −2 \[21\], HD 24 (250 hp), Att 6 × tentacle (5d8), THAC0 4 \[+15\], MV 120' (40') / swim 120' (40'), SV D3 W3 P3 B3 S3, ML 12, AL Chaotic, XP —
+**In the Charted World.** The patron of those who cannot wait: ambitious heirs, hurried generals, the dying. Veyrecourt's princes live long on arcane means, and several of them are older than they look and have been paying a quiet toll to Ulmeth for decades.
 
-**S** 25 **I** 23 **W** 9 **D** 18 **C** 24 **Ch** 3
+**Worship and cults.** No temples. In the back rooms of apothecaries and in the beds of the dying, a thin trade in Ulmeth's "extra years" is done.
 
-**Casts as:** magic-user 10, illusionist 10; fights as fighter 15. **Spheres:** the ocean depths, secrets, drowned things. **Symbol:** a blue gem with eight rays. **Worshippers:** the Chaotic. **Spell immunity:** 50%.
+**Relationships.** The most patient of the Chaos Lords, and the one most willing to deal with Order: Corvessa's lamps burn low in its presence, but it has never refused her door.
 
-Pyaray, Lord of the Ocean Abysses, appears as a huge blood-red octopus with a pulsing blue gem on its head. It commands the Chaos fleet, a flotilla of sunken ships crewed by undead sailors.
+**Hooks.** A young heir wants a pact with Ulmeth to survive until the succession; the party is asked to prevent it, or to arrange it. An old Veyrean prince has become young again, and no one knows what he paid. A clock in a ruined tower runs backward; whatever stands beneath it grows younger by the hour.
 
-**Powers.** Pyaray cannot lose its last 10 hp until its gem, as hard as a high-quality diamond, is crushed.
+**In play.** Ulmeth's price is a stat sheet that gets older. Track the holder's age openly: each renewal adds years, and the table should see the number change. Give the pact its best moment early, when the speed saves the party in a fight, and its worst moment late, when the holder wakes with a stranger's hands in the mirror. Ulmeth bargains in good humor and always tells the truth about the price; the trouble is that the players agree anyway. A fine scene: an old Veyrean prince looks younger every year, and the party must find out who is paying for it.
 
-**In the Charted World.** The Chaos fleet sails the Sea of Ashmaw, above the drowned city where the drowned one dreams. Pyaray is a lord of Chaos, not one of the Unmade, but it is the one lord that listens at the drowned one's door. It sells what it hears. Veyrean princes who hold a pact with Pyaray learn impossible secrets, and the price is usually a ship. The Brinehold underwriters have raised the premium on the southern run. They do not know why ships are being lost there; Pyaray does.
+### The Four Courts
 
-**Relationships.** No ally among the lords. Arioch distrusts it, and the drowned one's cult pays it.
+The elements are older than law or chaos, and the powers that rule them do not take sides, though both Order and Chaos have tried to buy them. Each Court is a society of spirits under a single ruler, with its own etiquette and a long list of grievances against the others. The rulers bargain, but they are not corrupt; they sell what they have, and they do not sell it twice.
 
-**Hooks.** A Saltmere ship lost on the southern run five years ago has been sighted again, crewed by its own drowned sailors, and one of them waved to his widow from the rail. A Veyrean prince has paid for a secret with a Saltmere merchantman she does not own, and the merchantman sails next week.
+**Pacts with the Courts.** The boon is the freedom of the Court (a swarm of its servants will answer the holder's call, once per day) and the price is a *courtesy*: the holder must regularly give the Court something it values, such as flame in a dark place, a drowned man's last coin, a handful of cave-earth, a window left open.
 
-### The lesser lords of Chaos
+### Ashkarun
 
-These thirteen lords are named in the stories but given no powers in *Deities & Demigods*. The versions here are new to this book: the names come from the book's list, but everything else is invented for Veyrecourt. Each is built as a patron for a Veyrean prince, with the boon a pact grants and the price it demands. Use them with the suggested pact rule above.
+**Ashkarun** (Queen of the Ember Court) · *Lesser god* · Neutral
 
-**In the Charted World.** Every wizard-prince of Veyrecourt is suspected of holding a pact, and most do. The princes' quarrels in council are, more often than anyone admits, their patrons' quarrels. A prince who holds Balan's pact works to bring down a rival every year, and the rival can usually guess who. The hidden cabal that speaks for the Founders includes at least one prince who holds Verdelet's. None of the other princes knows which guest Verdelet has sent to that prince's house.
+AC −3 \[22\], HD 23 (287 hp), Att 2 × flame-lash (4d8 +10 fire), THAC0 4 \[+15\], MV 180' (60') / fly 240' (80'), SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
 
-**Hooks.** A prince has died of a plague no other village caught, and his heirs suspect a rival with Soebas's pact. A Veyrean prince who cannot see his own reflection asks the party to describe his face to him, truthfully.
+**S** 20 **I** 22 **W** 18 **D** 24 **C** 25 **Ch** 24
 
-All thirteen are lesser gods with these shared traits: THAC0 4 \[+15\], saves D3 W3 P3 B3 S3, ML 12, AL Chaotic, XP —, spell immunity 50%, harmed only by +2 or better weapons, and regenerating 2 hp per round. Like Arioch, each can bring only its fighting or its magic into the mortal world at one time.
+**Casts as:** magic-user 22 (fire spells only); fights as fighter 14. **Spheres:** fire, forges, hospitality, burning. **Symbol:** a ring of four circles, the red one lit. **Worshippers:** smiths, cooks, caravan-folk and fire-magi. **Spell immunity:** 50%.
 
-**Haborym** (Lord of Burning Cities) · AC −3 \[22\], HD 22 (180 hp), Att 2 × flaming scimitar (3d10), MV 150' (50') / fly 240' (80'). **Casts as:** fire spells as a 20th-level magic-user. Haborym has three heads, a man's, a cat's, and a serpent's, and rides a giant viper. He loves to see great works burn. **Pact:** immunity to normal fire, and one *fireball* per day. **Price:** once a year, the prince must burn something they love.
+Ashkarun is a tall, burning woman in a gown of embers who sits at the hearth of every house that remembers her. She is proud, warm and formal. Fire warms and forges as well as burns; she insists on all three.
 
-**Balan** (the Three-Crowned) · AC −2 \[21\], HD 22 (176 hp), Att 3 × gore or bite (2d10), MV 120' (40'). **Casts as:** magic-user 18, with *contact higher plane* at will. Balan has the heads of a bull, a man, and a ram, and rides a great bear. He is the lord of stolen crowns and of prophecy about who will rule. **Pact:** three true answers each year about the future of thrones and rulers. **Price:** each year, the prince must work to bring down one rival ruler or prince.
+**Powers.** Ashkarun deals 3d10 fire damage to anyone within 10'. She is immune to fire, and cold deals her half damage. She can summon 1d6 *ember-wights* (see *Creatures*) once per day, or a single fire elemental of 16 HD. She may light or douse any fire within sight.
 
-**Maluk** (Lord of Hunger) · AC −2 \[21\], HD 23 (200 hp), Att 1 × bite (5d10), MV 120' (40'). **Casts as:** cleric 16 (reversed spells only). Maluk is an enormous, bloated shape whose mouth never closes. He feeds on appetite itself: for food, wealth, or power. **Pact:** the prince never needs food or drink, and gains +2 Constitution while the pact holds. **Price:** each year, one cherished memory of someone they love, taken forever.
+**Clerics.** Any alignment. Favored weapon: mace. Her clerics keep a fire burning in every place they sleep. In Caelanthe they are heretics, since Caelanthine law holds fire-magic as the old corrupt path; they meet in cellars around a single lamp.
 
-**Stortor the Old** (Lord of Rot and Ages) · AC −2 \[21\], HD 24 (210 hp), Att 1 × touch (4d8 + ages victim 1d10 years), MV 60' (20'). **Casts as:** magic-user 20, druid 14 (reversed spells only). Stortor is older than most of the lords of Chaos and looks like a crumbling, mossy giant. He rules decay and the passing of years. **Pact:** the prince stops aging. **Price:** something in the prince's domain withers each year: a harvest, a forest, or a family line.
+**Nature.** A hostess, a smith, a destroyer. Ashkarun has no malice, but she will not extinguish herself for anyone's comfort.
 
-**Baloan** (Lord of Masks) · AC −4 \[23\], HD 20 (160 hp), Att 2 × dagger (2d8 + poison), MV 150' (50'). **Casts as:** illusionist 20. Baloan has no true face and wears a different mask every time he is seen. He rules disguise, deceit, and false identities. **Pact:** the prince can change their appearance at will, as *polymorph self* limited to humanoid forms. **Price:** the prince's true face fades; they cannot see their own reflection, and those who knew them begin to forget what they looked like.
+**Realm.** A palace of living coals under a roof of smoke, where every guest is offered a seat and a warmth they will remember.
 
-**Marthim** (Lord of Chains) · AC −4 \[23\], HD 22 (190 hp), Att 2 × chain (3d8 + hold), MV 90' (30'). **Casts as:** cleric 18, with *geas* at will. Marthim is wrapped in endless black chains and rules binding, slavery, and oaths. Anyone hit by both chains in a round is held until they save vs. paralysis. **Pact:** once per month, the prince can cast *geas* on any creature. **Price:** the prince is bound by one oath of Marthim's choosing, which they can never break.
+**In the Charted World.** In Caelanthine eyes, the corrupt path: fire-wizards are suspected of dealing with something worse than Ashkarun, and they are not always wrong. In Veyrecourt, many princes hold her pact, for she is cheap and she does not ask about their other patrons.
 
-**Aesma** (Lady of Wrath) · AC −3 \[22\], HD 22 (185 hp), Att 3 × weapon (3d8 +10), MV 180' (60'). **Casts as:** none; fights as fighter 20. Aesma is a towering warrior wreathed in red smoke, the lady of rage and violence. **Pact:** at will, the prince can fly into a battle rage for 1 turn: +2 to hit and damage, immune to fear and charm, unable to retreat. **Price:** the prince must start a fight at least once a month.
+**Worship and cults.** Hearth-shrines, forge-chapels and secret cellar flames. A forge that has burned for a century without fuel is her sign.
 
-**Alastor** (the Avenger) · AC −3 \[22\], HD 22 (180 hp), Att 1 × executioner's axe (5d10), MV 150' (50'). **Casts as:** cleric 16. Alastor is the executioner of Chaos, hooded and silent, the lord of vengeance and debts of blood. **Pact:** the prince always knows the direction and distance to anyone who has wronged them. **Price:** the prince must personally avenge every wrong done to them, however small, or lose the pact.
+**Relationships.** Moanaru's opposite and, once a year, her guest. Respects Corvessa for the same reason she respects any good host.
 
-**Soebas** (Lord of Plague) · AC −2 \[21\], HD 21 (170 hp), Att 1 × touch (3d8 + disease), MV 120' (40'). **Casts as:** cleric 16 (reversed spells only). Soebas looks like a tall figure in grave-wrappings, followed by a cloud of flies. Anyone he touches must save vs. death or catch a wasting disease. **Pact:** the prince is immune to all disease and can cast *cause disease* once per day. **Price:** once a year, a plague strikes one village in the prince's lands.
+**Hooks.** A Caelanthine noble's heir is caught tending a secret fire-shrine. A Veyrean fire-wizard offers to defect to Caelanthe, for a price. A forge that burns without fuel has appeared in the ruins of an old manor.
 
-**Verdelet** (Master of Ceremonies) · AC −4 \[23\], HD 20 (160 hp), Att 1 × rapier (2d8), MV 150' (50'). **Casts as:** magic-user 20. Verdelet is an elegant courtier who keeps the protocol of Chaos and arranges every summoning, audience, and pact between mortals and the lords. **Pact:** the prince's summoning rites never fail by accident, and any creature they summon must hear them out before acting. **Price:** the prince must play host, whenever Verdelet asks, to whatever guest he sends.
+### Moanaru
 
-**Mizilfkm** (the Unspoken) · AC −2 \[21\], HD 20 (165 hp), Att 1 × touch (Wisdom drain 1d4), MV 90' (30'). **Casts as:** magic-user 20, illusionist 20. Mizilfkm is a shifting, half-seen shape, the lord of madness and forbidden knowledge. **Pact:** once per season, the prince may ask one question that no other power would answer, and receives a true reply. **Price:** each answer costs 1 point of Wisdom, permanently.
+**Moanaru** (the Tide Mother) · *Lesser god* · Neutral
 
-**Balo the Jester** · AC −4 \[23\], HD 20 (160 hp), Att 2 × bladed bauble (2d8), MV 180' (60'). **Casts as:** illusionist 18. Balo is a capering figure in motley who laughs at doom and treats even the lords of Chaos as a joke. **Pact:** once per day, the prince may reroll any one roll. **Price:** Balo plays a joke on the prince's affairs at the worst possible moment, about once a month.
+AC −2 \[21\], HD 24 (300 hp), Att 2 × wave-slam (4d8 +10), THAC0 4 \[+15\], MV 90' (30') / swim 300' (100'), SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
 
-**Checkalakh of the Flame Body** · AC −2 \[21\], HD 22 (180 hp), Att 2 × burning touch (4d8), MV 150' (50') / fly 150' (50'). **Casts as:** fire spells as a 20th-level magic-user. Checkalakh is a living flame in a burning human shape, the lord of fire as transformation rather than destruction. **Pact:** once per day, the prince can take a body of flame for 1 turn: immune to fire and normal weapons, and dealing 2d6 fire damage to anyone they touch. **Price:** each use leaves a scar; every tenth use costs 1 point of Charisma, permanently.
+**S** 23 **I** 20 **W** 24 **D** 18 **C** 25 **Ch** 22
 
-### The Master Types
+**Casts as:** druid 20, magic-user 15 (water spells only); fights as fighter 12. **Spheres:** the sea, tides, drowning, the dead at sea. **Symbol:** a ring of four circles, the blue one drowned. **Worshippers:** sailors, fishers, divers and the families of the lost. **Spell immunity:** 50%.
 
-These demigods rule the half-worlds of their beasts. All are worshipped by their own kind, and few by humans.
+Moanaru is a vast woman of grey-green water, with a shell for a crown and eyes the color of deep sea. She is slow to anger and slower to forgive, and everything that touches the water belongs to her in the end.
 
-**In the Charted World.** Minor powers honored by Caelanthine beast-tamers and familiar-keepers, and summoned, carelessly, by Veyrean apprentices who think a beast's god must be a beast. Most of the Masters are dangerous to call from weakness, and an apprentice is nothing else.
+**Powers.** She can raise or calm a storm within 10 miles, and drown any creature that has breathed her water (save vs. death or die in 1d4 rounds). Water elementals of 16 HD answer her call, 1d6 at a time. Those who die at sea may be sent back to a ship that is lost, for a price.
 
-**Hooks.** A Veyrean apprentice summoned Haaashastaak for a dare and had no means to send him back; the apprentice is gone, and the tyrannosaurus is standing in a prince's courtyard. Every cat in a Caelanthine city has turned to watch one house, and its owner, a beast-tamer, has asked Meerclar for something. Nuru-ah has been summoned to a Veyrean battlefield by a prince who means to cure his own army, and no one on either side can bring themselves to fight near it.
+**Clerics.** Any alignment. Favored weapon: trident or net. Her clerics wear a knot of seaweed, and conduct funerals at sea for sailors who died with no coin.
 
-### Fileet
+**Nature.** A mother and a drowner. She is gentle with the lost, hard on the careless, and has never let go of what she holds.
 
-**Fileet** (Lady of the Birds) · *Demigod* · Neutral
+**Realm.** The ocean floor, a city of lamps that burn without air.
 
-AC −2 \[21\], HD 19 (176 hp), Att 2 × wings (10d6) and 1 × beak (5d10), THAC0 6 \[+13\], MV 180' (60') / fly 960' (320'), SV D4 W4 P4 B4 S5, ML 12, AL Neutral, XP —
+**In the Charted World.** The Saltmere Compact's sailors pay her more tribute than any temple pays any other god. She is the one power with a seat in the Compact's council, and no one dares to leave it empty.
 
-**S** 23 **I** 23 **W** 23 **D** 25 **C** 20 **Ch** 23
+**Worship and cults.** The sea itself is her temple. A thin coin on the tideline is her offering.
 
-Fileet is a golden eagle 40' tall with a 120' wingspan. She can sense anything any bird sees, and usually calls 1d100 predatory birds to attack for her. She fights as a 15th-level fighter and a 15th-level bard. Spell immunity 50%.
+**Relationships.** Ashkarun's opposite. She is rivals with Anemar over the storm, and with Zemlyar over the shore.
 
-### Haaashastaak
+**Hooks.** A ship's crew returns from the dead and claims to have been drowned a year. A fisher's widow has found a coin on the shore with her husband's face on it. A storm has stood still above one village for three weeks.
 
-**Haaashastaak** (Master of All Lizardkind) · *Demigod* · Neutral
+### Zemlyar
 
-AC −3 \[22\], HD 19 (197 hp), Att 1 × bite (7d10, never misses), THAC0 6 \[+13\], MV 210' (70'), SV D4 W4 P4 B4 S5, ML 12, AL Neutral, XP —
+**Zemlyar** (Old Man of the Roots) · *Lesser god* · Neutral
 
-**S** 25 **I** 3 **W** 3 **D** 19 **C** 24 **Ch** 4
+AC −4 \[23\], HD 22 (275 hp), Att 2 × fist (5d8 +12), THAC0 4 \[+15\], MV 90' (30') / burrow 180' (60'), SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
 
-Haaashastaak looks like a giant tyrannosaurus, 60' tall. He knows anything within the senses of any lizard. If a summoner has no means to send him back, he eats the summoner and stays; only a *wish* sends him back. He fights as a 20th-level fighter. Spell immunity 75%.
+**S** 25 **I** 18 **W** 22 **D** 12 **C** 25 **Ch** 14
 
-### Meerclar
+**Casts as:** druid 20, magic-user 12 (earth spells only); fights as fighter 16. **Spheres:** earth, roots, mines, burial, stone. **Symbol:** a ring of four circles, the brown one buried. **Worshippers:** farmers, miners, gravediggers and masons. **Spell immunity:** 50%.
 
-**Meerclar** (Mistress of Catkind) · *Demigod* · Neutral
+Zemlyar is a vast, bearded elder, half-buried, with moss for hair and a face like cut stone. He speaks seldom and slowly, and what he says he says once.
 
-AC −2 \[21\], HD 19 (152 hp), Att 2 × claw (6d12) and 1 × bite (10d10), THAC0 6 \[+13\], MV 300' (100'), SV D4 W4 P4 B4 S5, ML 12, AL Neutral, XP —
+**Powers.** He can cause an earthquake in a 1-mile radius, open or close any pit, tunnel or cave, and see through any stone. Earth elementals of 16 HD answer his call, 1d6 at a time. Those who mine without his leave have a 5% chance per week of a cave-in.
 
-**S** 25 **I** 22 **W** 13 **D** 25 **C** 20 **Ch** 21
+**Clerics.** Any alignment. Favored weapon: hammer or pick. They bless seed, dedicate mines and bury the dead.
 
-Meerclar usually takes the form of a giant saber-toothed tigress. When summoned, she rarely comes in person, preferring to act through a cat in or near the area, and she can see through the eyes of any cat at any time. If forced to come herself, she tries to kill the caller. She casts spells as a 14th-level druid and fights as a 15th-level fighter. Spell immunity 50%.
+**Nature.** Old, slow and fair. He remembers the first hole ever dug, and who dug it.
 
-### Nnuuurrrr'c'c
+**Realm.** A cavern of roots whose floor is a layered map of everything ever buried.
 
-**Nnuuurrrr'c'c** (Master of the Insect Swarm, the King with Wings) · *Demigod* · Neutral
+**In the Charted World.** The deep mines of Deepcairn pass through his halls, and the dwarves who dig them treat him as a landlord. A strike in a deep mine is, sooner or later, his answer.
 
-AC −2 \[21\], HD 19 (300 hp), Att 2 × proboscis (4d10 + poison), THAC0 6 \[+13\], MV 120' (40') / fly 480' (160'), SV D4 W4 P4 B4 S5, ML 12, AL Neutral, XP —
+**Worship and cults.** Mine-shrines, field-graves and the stone circles that stand beside old farmsteads.
 
-**S** 25 **I** 10 **W** 3 **D** 20 **C** 25 **Ch** 3
+**Relationships.** Opposes Anemar, who blows away what he holds. Honors Corvessa's thresholds, which are his boundary-stones.
 
-This giant mosquito with a 140' wingspan fills nearly every being with horror; those of less than 8th level flee in fear (no save). It hates being summoned: there is a 55% chance it does what the summoner asks and then tries to kill them. Anyone hit by its proboscis must save vs. poison at −4 or die instantly, and takes 4d10 damage from blood drain even on a success. It fights as an 18th-level fighter. Spell immunity 15%.
+**Hooks.** A mine has struck a vein that should not be there, and the miners will not touch it. A hamlet's dead have begun to rise at night to plow their old fields. A cave-in in Deepcairn has opened a way into his halls, and the dwarves will pay for an escort.
 
-### Nuru-ah
+### Anemar
 
-**Nuru-ah** (Master of Cattle) · *Demigod* · Neutral
+**Anemar** (the Quiet Wind) · *Lesser god* · Neutral
 
-AC −2 \[21\], HD 19 (200 hp), Att none, THAC0 6 \[+13\], MV 150' (50'), SV D4 W4 P4 B4 S5, ML 12, AL Neutral, XP —
+AC −2 \[21\], HD 21 (262 hp), Att 2 × gale (3d10 +8), THAC0 4 \[+15\], MV 360' (120') flying, SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
 
-**S** 25 **I** 15 **W** 25 **D** 15 **C** 25 **Ch** 9
+**S** 15 **I** 22 **W** 20 **D** 25 **C** 20 **Ch** 22
 
-Nuru-ah looks like a giant cow, 20' at the shoulder. It is completely peaceful, and its only purpose is to cure the sick and wounded: once per summoning, it can cure or raise any creature. No creature that is wounded or has lost hit points can bring itself to attack it. Spell immunity 90%.
+**Casts as:** druid 18, magic-user 18 (air spells only); fights as fighter 10. **Spheres:** wind, sky, rumor, distance. **Symbol:** a ring of four circles, the white one empty. **Worshippers:** sailors, herders, singers and messengers. **Spell immunity:** 50%.
 
-### Roofdrak
+Anemar is never fully seen: a figure of drifting cloud and bird-shadow, with a voice that is a breeze through a window. It is gossipy and curious and cannot keep a secret.
 
-**Roofdrak** (Master of All Dogs) · *Demigod* · Neutral
+**Powers.** Anemar can raise or calm any wind, speak to the wind-riders (see *Creatures*), and *fly* with any creature. Air elementals of 16 HD answer, 1d6 at a time. It can carry any message to any listener who stands in the open air, for a price.
 
-AC −2 \[21\], HD 19 (150 hp), Att 1 × lead mace (9d10), THAC0 6 \[+13\], MV 180' (60'), SV D4 W4 P4 B4 S5, ML 12, AL Neutral, XP —
+**Clerics.** Any alignment. Favored weapon: sling or bow. They are wanderers and messengers.
 
-**S** 23 **I** 20 **W** 20 **D** 21 **C** 22 **Ch** 19
+**Nature.** A restless thing that has seen everything and stays for none of it. It cannot be bound, but it can be bought, with news.
 
-Roofdrak looks like a giant wolfhound, 13' tall, who stands upright and has paws that can grip. He can sense anything within the senses of any dog, and in battle can summon 1d100 dire wolves to fight beside him. He fights as a 15th-level ranger and a 10th-level bard. Spell immunity 10%.
+**Realm.** A vast, empty sky. Whatever has been said aloud and not heard is found there.
+
+**In the Charted World.** The patron of sailors and the Torghul riders alike, and the only power both the Saltmere Compact and the Khanate say a prayer to.
+
+**Worship and cults.** Open-air shrines and the windward side of every hill.
+
+**Relationships.** Moanaru's rival; Zemlyar's critic. Ulmeth is the only Chaos Lord with whom it ever shares a word.
+
+**Hooks.** Someone has been paying Anemar for news about the party. A village that lost its wind has gone silent. A letter carried by a wind-rider arrives a year before it was written.
+
+### The First Herds
+
+For every family of beasts there is one that came first. The First Herds are not lords of beasts: they are the memory of the beasts, the ancestor from whom each kind descends. Hunters and herders propitiate them; druids and rangers speak with them. All six are **demigods** and use the demigod column of *Using Deities in Play*, unless noted.
+
+A **pact with a Herd** grants the holder the senses and, once a day, the form of that animal (as *polymorph self*), at the price of a taboo. The holder may not harm that animal, and loses the pact if they do.
+
+### The Grey Mother
+
+**The Grey Mother** (First of the Wolves) · *Demigod* · Neutral
+
+AC −2 \[21\], HD 19 (180 hp), Att 2 × bite (4d10), THAC0 6 \[+13\], MV 240' (80'), SV D4 W4 P4 B4 S5, ML 12, AL Neutral, XP —
+
+An enormous grey wolf with one white eye. She calls 2d6 dire wolves or a pack of 3d10 wolves once per day, and she tracks any scent, however old. Spell immunity 25%. Her price is that the holder never harms a lone wolf, and shares a kill with any pack that asks. Her *taboo* breaks if the holder abandons a companion to die.
+
+### The Antler King
+
+**The Antler King** (First of the Deer) · *Demigod* · Neutral
+
+AC 0 \[19\], HD 17 (160 hp), Att 1 × antler (4d8) and 2 × hoof (2d6), THAC0 6 \[+13\], MV 270' (90'), SV D4 W4 P4 B4 S5, ML 12, AL Neutral, XP —
+
+A stag the height of a house, with antlers that carry small, patient lights. He may *pass without trace* or be unseen at will in any forest. His antlers heal any creature who touches them as a *cure serious wounds* once a day. His taboo: the holder may not shed the blood of a stag.
+
+### The Sleeper Under the Hill
+
+**The Sleeper Under the Hill** (First of the Bears) · *Demigod* · Neutral
+
+AC −2 \[21\], HD 19 (200 hp), Att 2 × claw (4d8) and 1 × bite (4d10), THAC0 6 \[+13\], MV 150' (50'), SV D4 W4 P4 B4 S5, ML 12, AL Neutral, XP —
+
+A great bear who sleeps through winter in a hill that has swallowed a village, and wakes in a rage. She will not wake for lesser matters, and sleeps for decades. Her pact-holders gain +4 hp per level and one winter's sleep per year, in which they heal fully. Her taboo is any who wake her unasked.
+
+### The High Watcher
+
+**The High Watcher** (First of the Hawks and Eagles) · *Demigod* · Neutral
+
+AC −2 \[21\], HD 17 (150 hp), Att 2 × talon (4d8) and 1 × beak (2d10), THAC0 6 \[+13\], MV 60' (20') / fly 720' (240'), SV D4 W4 P4 B4 S5, ML 12, AL Neutral, XP —
+
+A golden eagle with a wingspan that darkens a valley. She sees anything any bird sees. Her pact grants the holder *clairvoyance* once per day, as a 12th-level magic-user. Her taboo is the killing of a bird of prey.
+
+### The Coil
+
+**The Coil** (First of the Serpents) · *Demigod* · Neutral
+
+AC 0 \[19\], HD 18 (170 hp), Att 1 × bite (2d10 + poison, save vs. poison or die) and 1 × constrict (4d8), THAC0 6 \[+13\], MV 120' (40') / swim 120' (40'), SV D4 W4 P4 B4 S5, ML 12, AL Neutral, XP —
+
+A serpent without a visible head or tail, coiled under the world. She speaks in puns and riddles, is hard to flatter, and never lies. Her pact grants *immunity to poison* and the ability to sense secrets and lies within 30'. Her taboo is that the holder never lies directly to a snake.
+
+### The Tuskfather
+
+**The Tuskfather** (First of the Boars) · *Demigod* · Neutral
+
+AC −2 \[21\], HD 18 (190 hp), Att 2 × tusk (4d10), THAC0 6 \[+13\], MV 150' (50'), SV D4 W4 P4 B4 S5, ML 12, AL Neutral, XP —
+
+A black boar the size of a barn, who charges when insulted and forgives when ignored. His pact grants +2 to hit and damage when the holder is wounded (below half hp). His taboo is that the holder never retreats from a charge.
+
+**In the Charted World.** The First Herds are older than any temple, and are honored in the hunting festivals of every nation. Druids, rangers and shamans treat them as the roots of their craft; Veyrecourt's princes treat them as a source of poorly regulated magic.
+
+**Hooks.** A hunter of the Tuath is cursed to wear the Antler King's antlers; no one knows why. The Sleeper has been woken early. A Torghul rider claims the Grey Mother has chosen their horse as her heir.
+
 
 ### Magic items
 
-**Arrows of Law.** A quiver holds 20 of these arrows. Each always hits and kills one Chaotic creature (save vs. death) at normal longbow ranges.
+**The Mask of Qoreth.** A pale oval of bronze with no eyeholes. Worn, it grants its wearer a conqueror's calm: immunity to fear, guilt and *charm*, and a +2 bonus to saves against any mind-affecting effect. Each time the wearer kills a sentient creature, the mask absorbs one memory from the victim (or, if the victim is a people's last survivor, from the people): the wearer learns it as their own, in full detail, and may use it as if they had lived it. The wearer loses one memory of their own each time, chosen by the referee, and after a dozen kills is a hollow-servant in all but name. Removing the mask requires a save vs. spells; on a failure, the wearer will not take it off.
 
-**Black crystal door.** Made of a metal from another dimension, this door cannot be broken or affected by magic, and opens only to the proper word. It drains all memorized spells from any magic-user who tries to open it by magic, and permanently drains any device used against it.
+**Scales of the Even Hand.** A small pair of brass scales. When a creature speaks a statement into the left pan, the scales tilt toward the true. Holders may judge a dispute: the loser of a case weighed on the scales must save vs. spells or be bound to the verdict as by a *geas* until the verdict is carried out. Each use costs 1d4 hit points from the holder, from the weight of judgment.
 
-**Nanorion stones.** These gems are sometimes found as the hearts of demons with more than 80 hit points (5% chance). A nanorion stone can wake a sleeper, put someone to sleep, or raise the dead, however long dead. Each works only 1d4 times, and only clerics of 15th level or higher can use them properly.
+**Maradun's quill.** A grey-feathered quill that never runs dry. Whatever it writes becomes binding on a creature who signs it willingly. The signer must save vs. spells each day they break its terms or take 1d6 damage. A contract written with the quill cannot be altered except by its writer, and cannot be burned.
 
-**The Shield of Chaos.** This heavy round shield, 5' across and marked with the eight-arrowed symbol of Chaos, protects against all the forces of Chaos. While it is used, no blow, arrow, spell, or magic item used by an agent of Chaos can harm its holder, as long as the attack comes from the front. It is guarded by Mordagz (see Creatures of Law and Chaos below).
+**The Lamp of the Threshold.** A brass lamp that burns without oil. Lit in a doorway, it makes the room beyond *sanctuary*: no creature that was given shelter there can be harmed by any creature that was not. It goes out if a guest is slain within.
 
-### The Seven-Eyed Gossip
+**Ulmeth's sandglass.** A palm-sized hourglass with black sand. Turned once, it *hastes* the holder for one turn; turned twice, it ages them 1d10 years and *slows* all within 30' for the same turn. The sand never runs out, but each year of use makes the holder one year older.
 
-**The Seven-Eyed Gossip** (Ningauble of the Seven Eyes in *Deities & Demigods*, from the Nehwon pantheon) · *Wizard* · Neutral
-
-AC −2 \[21\], Magic-user 14 (150 hp), Att none, THAC0 14 \[+5\], MV 90' (30'), SV D8 W9 P8 B11 S8, ML 10, AL Neutral, XP —
-
-**S** 14 **I** 19 **W** 19 **D** 16 **C** 19 **Ch** 16
-
-**Casts as:** magic-user 20 (from the top row), illusionist 12; bard 10.
-
-The Seven-Eyed Gossip is 9' tall and always wrapped in heavy robes, with an empty cowl in which seven lights constantly move. Sometimes one of them pushes out of the cowl, and it can be seen to be an eye on the end of a snake-like tentacle. Like his rival, the Eyeless Witch of the Marsh, he is not human, and his nature, even his intelligence, changes with circumstances. He is the "gossiper of the gods", and loves nothing better than a good story about the powerful and the mighty, or about the strange and unknown. He has informers in many times and places, and sometimes uses heroes from other worlds.
-
-He advises adventurers and charges steep fees, such as killing a rare magical bird and bringing back its whole body. He and the Eyeless Witch dislike each other, but are sometimes forced to work together.
-
-**Powers.** His eyes see through all illusions. He lives in a huge system of caves that connect to other planes, other times, and other worlds; only he, with his alien way of thinking, fully understands their paths.
-
-**In Veyrecourt.** His caves lie in the mountains near Veyre, and the princes, always researching and always spying on each other, are his best customers. With his rival in Callowmere, a party hired by one may well find the other working against them.
-
-**In the Charted World.** A mysterious wizard who sends heroes on quests for his own ends.
-
-**Worship and cults.** None; he is a client's wizard, not a god. Veyrecourt's princes and scholars climb to his caves with fees and questions, and come back with answers and errands.
-
-**Relationships.** The Eyeless Witch of the Marsh is his rival, and his partner when he must. The princes of Veyrecourt are his best customers, and none of them trusts him.
-
-**Hooks.** The Gossip sends the party to kill a rare magical bird and bring back its body whole; the Eyeless Witch wants it too. A prince's spy reports that the Gossip has been asking questions about the party.
 
 ### The Founders
 
@@ -5077,120 +5130,54 @@ AC 3 \[16\], HD 14 (90 hp), Att 1 × touch (1d10 + paralysis, save vs. paralysis
 
 ### The other powers of Veyre
 
-The Lords of Chaos are the patrons most princes would rather not admit to; the Lords of Law and the elemental lords are shared with Caelanthe.
+The Chaos Lords are the patrons most princes would rather not admit to; the Lords of Order and the Four Courts are shared with Caelanthe.
 
 - **Saint Vesk of the Locks.** Lawful · thieves. Veyre's name for **Votishal** (see *The Gods of Callowmere*): a master thief who reformed, venerated by later generations as the patron of Veyre's thieves.
 - **Teodric of the Cup.** Lawful · martyrs and the persecuted. Veyre's name for **Issek of the Jug** (see *The Gods of Callowmere*). He manifests in those being tortured and breaks their bonds; the hidden patron of Veyrecourt's hunted clerics.
 
 Every immigrant people brings its gods to Veyrecourt, and they survive behind the shutters of the **Street of Hidden Gods**: house-shrines, cellar temples and secret congregations. The **Hidden Hand of the Khan**, an underground sect sponsored by the Torghul Khanate, smuggles in shamans and clerics to break the wizards' rule.
 
-### Creatures of Law and Chaos
+### Creatures of Order, Chaos and the Courts
 
-Unique creatures have no XP value. The others use the standard XP table for their HD and special abilities. Many come from other planes and are summoned by sorcerers, which makes them natural servants and guardians for Veyrecourt's princes.
+Unique creatures have no XP value. The others use the standard XP table for their HD and special abilities. Many are summoned by sorcerers, which makes them natural servants and guardians for Veyrecourt's princes.
 
-### Assassinator of the Gods
+### Hollow-servant
 
-AC 2 \[17\], HD 11 (100 hp), Att 2 × talon (2d10), THAC0 11 \[+8\], MV 120' (40') / fly 240' (80'), SV D6 W7 P8 B8 S10, ML 12, AL Chaotic, XP —, NA 1
+AC 7 \[12\], HD 3, Att 1 × weapon (1d8), THAC0 17 \[+2\], MV 120' (40'), SV D12 W13 P14 B15 S16, ML 12, AL Chaotic, XP 35, NA 1d6 (wandering) or 2d6 (lair)
 
-This terrible humanoid has 50' wings covered with peacock-like feathers. The gods of Chaos sometimes send it to kill their particular enemies. Its wings have a 50% chance of fouling any weapon used against it, so that the weapon does no harm that round. Spell immunity 90%.
+A person whose memories have been taken by Qoreth: calm, polite, obedient and empty. They remember skills but not reasons, and will carry out any order given in the voice of their patron. Immune to fear and *charm*. If a hollow-servant is shown an object from its former life, it may save vs. spells to remember itself; if it does, it is free, and in agony.
 
-### Clakar
+### Oathwraith
 
-AC 4 \[15\], HD 8, Att 2 × claw (1d12), THAC0 12 \[+7\], MV 60' (20') / fly 180' (60'), SV D8 W9 P10 B10 S12, ML 12, AL Chaotic, XP by the standard table, NA 1d4
+AC 3 \[16\], HD 6, Att 1 × spectral chain (1d8 + hold, save vs. paralysis), THAC0 14 \[+5\], MV 90' (30') / fly 120' (40'), SV D10 W11 P12 B13 S14, ML 12, AL Lawful, XP 500, NA 1d4
 
-Clakars look like winged apes, 8' tall, and make perfect guards. Magical fear cannot affect them, and they are never surprised. If both claws hit one opponent, they rend for an extra 1d8 damage. Spell immunity 25%.
+The spirit of someone who died with a sworn duty unfulfilled, bound by Maradun to enforce oaths. It appears as a chained figure carrying a ledger. It can only be harmed by magic weapons, and will not leave until the oath that bound it is kept or the oath-breaker is dead. It cannot be turned while pursuing its charge.
 
-### Dharzi hunting dog
+### Ember-wight
 
-AC 4 \[15\], HD 5, Att 2 × claw (1d4) and 1 × bite (2d6), THAC0 15 \[+4\], MV 150' (50'), SV D10 W11 P12 B13 S14, ML 9, AL Neutral, XP by the standard table, NA 3d4
+AC 5 \[14\], HD 4, Att 1 × touch (1d6 + 1d6 fire), THAC0 16 \[+3\], MV 120' (40') / fly 180' (60'), SV D12 W13 P14 B15 S16, ML 10, AL Neutral, XP 175, NA 2d6
 
-Created by a long-dead race of wizards, these beasts are half bird and half dog, with the legs and body of a wolfhound and the talons and head of a giant hawk. They are flawless trackers, able to follow a scent up to a week old, and hunt in packs.
+A small, spiteful spirit of living flame, shaped like a child made of coals. It nests in forges, hearths and burning houses, and serves Ashkarun for the right to feed. Immune to fire; takes double damage from cold and water. Ignites flammable materials on touch.
 
-### Dragons of Melniboné
+### Tide-hound
 
-These dragons come in many colors, but in nearly every way they are like red dragons. The Ysari of Ys-Morath rode them as war steeds, and all their enemies feared them. Their breath weapon is a blast of highly volatile liquid that burns like Greek fire, with the same range, shape, and damage as a red dragon's. Their riders were reluctant to use them except in extreme emergencies, because after great exertion the dragons return to their caves and sleep for a number of years equal to their age category. A Veyrean prince with a sleeping dragon in the cellars is a fine secret.
+AC 5 \[14\], HD 5, Att 1 × bite (2d6 + drowning), THAC0 15 \[+4\], MV 90' (30') / swim 210' (70'), SV D10 W11 P12 B13 S14, ML 10, AL Neutral, XP 300, NA 2d4
 
-### Elenoin
+A hound of grey water with a coat of foam, serving Moanaru. It tracks anyone who has taken something from the sea. On a successful bite, the victim must save vs. death or begin to drown (as if underwater) until the hound is slain.
 
-AC 6 \[13\], HD 10 (55 hp), Att 3 attacks every 2 rounds × two-handed sword (1d10), THAC0 11 \[+8\], MV 120' (40'), SV D6 W7 P8 B8 S10, ML 11, AL Neutral, XP by the standard table, NA 20d10
+### Root-giant
 
-When summoned, the Elenoin appear as tall women with flaming red hair and shark-like teeth, who whirl two-handed swords to deadly effect. They fight as 10th-level fighters and fear no enemy except the Grahluks, who come from the same plane. Whenever Elenoin are summoned to the mortal world, there is a 5% chance Grahluks appear at the same time to fight them, even if no one called them. If they do, the Elenoin abandon whatever they were doing to fight their hereditary enemies. Spell immunity 25%.
+AC 2 \[17\], HD 10, Att 2 × fist (2d8), THAC0 12 \[+7\], MV 90' (30'), SV D6 W7 P8 B8 S10, ML 12, AL Neutral, XP 1,100, NA 1d3
 
-### Grahluk
+A giant of packed earth and roots, 15' tall, slow and unhurried, serving Zemlyar. Can emerge from any earth or stone. Takes half damage from edged weapons; regenerates 3 hp per round while in contact with the earth.
 
-AC −2 \[21\], HD 15 (70 hp), Att 1 × weapon or fist (3d6), THAC0 9 \[+10\], MV 150' (50'), SV D4 W5 P6 B5 S8, ML 12, AL Neutral, XP by the standard table, NA 20d10
+### Wind-rider
 
-Grahluks are the mortal enemies of the Elenoin, and travel from their home plane only to fight them. They look like giant, very broad, ape-like humanoids, 10' tall, with Strength 22. In battle they use nets, shields, and ropes of tremendous strength, as well as their fists. Their only goal in life is the death of the Elenoin, and after defeating them in any battle, the Grahluks kill themselves. Spell immunity 90%.
+AC 4 \[15\], HD 6, Att 1 × spear (1d8 + 1d6 lightning), THAC0 14 \[+5\], MV 60' (20') / fly 300' (100'), SV D10 W11 P12 B13 S14, ML 10, AL Neutral, XP 500, NA 1d6
 
-### Kelmain
+A rider of cloud-stuff on a horse of wind, serving Anemar as couriers and scouts. They can carry a message anywhere in the Charted World in a day, and will not accept a bribe to read it. Immune to normal missiles.
 
-AC 2 \[17\], HD by level (see below), Att 1 × broadsword, MV 120' (40'), SV as fighters of their level, ML 12, AL Neutral, XP by the standard table
-
-The Kelmain are a savage race from another dimension. They have golden skin that seems carved from rock, square eyes, and golden armor, and usually wield golden broadswords. They are immune to petrification and paralysis. When summoned, they fight in the summoner's world until the battle is won, then keep the land they fought for.
-
-They arrive as armies of 10 to 10,000, depending on the summoner's power and the referee's choice. Most are 1st-level fighters, with leaders as follows:
-
-| Number of troops | Additional leader |
-| --- | --- |
-| Every 5 | 2nd level |
-| Every 10 | 3rd level |
-| Every 50 | 4th level |
-| Every 250 | 5th level |
-| Every 1,000 | 6th level |
-| Every 5,000 | 7th level |
-| 10,000 | 8th level |
-
-So 10,000 Kelmain troops are led by one 8th-level leader, two 7th, ten 6th, forty 5th, two hundred 4th, one thousand 3rd, and two thousand 2nd, for a total of 13,253 Kelmain. Ten troops come with one 3rd-level and two 2nd-level leaders. In a desperate hour, Veyrecourt's council of wizard-princes might be tempted to summon them, and then have to deal with Kelmain who mean to keep the land.
-
-### Mist giant
-
-AC −6 \[25\], HD 12, Att 4 × talon (3d6), THAC0 10 \[+9\], MV 90' (30'), SV D6 W7 P8 B8 S10, ML 10, AL Chaotic, XP by the standard table, NA 1
-
-Mist giants are strange, evil swamp-dwellers with white, fog-like bodies. They have a shapeless head with yellow eyes on top, and four arms ending in long talons, while their lower body forms a giant snaky mass that slithers over bogs and water. They are rarely seen in fog or mist (90% invisible) and make no sound there, and they surprise their prey on 1–5 on 1d6 in fog. Only +2 or better weapons can hit them. The Mirefen would suit them well.
-
-### Mordagz
-
-AC −4 \[23\], HD 15 (80 hp), Att 1 × sword (7d6), THAC0 9 \[+10\], MV 150' (50'), SV D4 W5 P6 B5 S8, ML 12, AL Neutral, XP —, NA 1
-
-Mordagz was once a lord of Chaos, but he defied the more powerful lords and was reduced to mortal status. He now looks like a storm giant, 21' tall. He guards the Shield of Chaos (see Magic items above) and will defend it to the death.
-
-### Myyrrhn
-
-AC 8 \[11\], HD 4, Att 1 × sword, THAC0 16 \[+3\], MV 120' (40') / fly 240' (80'), SV D10 W11 P12 B13 S14, ML 8, AL Lawful, XP by the standard table, NA 3d10
-
-The Myyrrhn are winged humanoids with hawk-like faces and a 10' wingspan. They love fighting in the air and try to avoid fighting on the ground. When reduced to less than 5 hp, they fly away and leave their comrades to finish the battle. Their hereditary enemies are giant owls. Spell immunity 5%.
-
-### Nihrain horse
-
-AC −2 \[21\], HD 10, Att 2 × hoof (1d10) and 1 × bite (2d4), THAC0 11 \[+8\], MV 240' (80'), SV D6 W7 P8 B8 S10, ML 10, AL Neutral, XP by the standard table, NA 1
-
-These great black stallions shift into the Ethereal Plane at random moments, so any successful hit on one has a 25% chance of doing no damage. They can gallop for up to 48 hours without rest, crossing water and land alike and flying over chasms and other obstacles. They are lent only to mortals in the direct service of the great forces of Neutrality. Spell immunity 25%.
-
-### Oonai
-
-AC −2 \[21\], HD 10, Att by form, THAC0 11 \[+8\], MV 120' (40'), SV D6 W7 P8 B8 S10, ML 10, AL Neutral, XP by the standard table, NA 1d4
-
-Oonai are natural shapechangers, fully able to use the non-magical powers of whatever monster or beast they turn into. They attack one at a time, the most powerful first. Although they cannot become monsters of more than 10 HD, they always keep their own AC and hit points, whatever their form. No one knows what their true form looks like.
-
-### Quaolnargn
-
-AC −4 \[23\], HD 16 (150 hp), Att 1 × bite (1d10 + energy drain), THAC0 8 \[+11\], MV 120' (40'), SV D3 W3 P3 B3 S3, ML 12, AL Chaotic, XP —, NA 1
-
-Quaolnargn is a giant toad-shaped demon from the Abyss. It is immune to petrification and polymorph and saves at 3 against everything else. It must bite its prey to affect them; each bite drains 4 levels (no save) as well as dealing 1d10 damage. If it is killed before a victim is fully drained, the victim regains lost levels at a rate of one per turn. Only +2 or better weapons can harm it. Spell immunity 85%.
-
-### Vampire tree
-
-AC 0 \[19\], HD 12, Att up to 10 leaves (2d4 each), THAC0 10 \[+9\], MV leaves only, 120' (40'), SV D6 W7 P8 B8 S10, ML 12, AL Chaotic, XP by the standard table, NA 1d20
-
-Vampire trees attack with their leaves, releasing them to float down and attach themselves to a victim (attacking as a 12 HD monster). Once attached, a leaf sucks blood, dealing 2d4 damage on its first hit and 2d4 more each round after. Each leaf has AC 9 \[10\] and 2 hp, and any blood it has drained is added to its hit points. The leaves return to the tree if a victim travels more than 360' from it, or when the victim has no blood left. A tree can control only 10 leaves at a time. Vampire trees are never surprised. They save vs. fire at −2, take 1 extra point of damage per die of fire, fear fire, and will never send their leaves near flame.
-
-### Vulture lion
-
-AC 2 \[17\], HD 15, Att 2 × claw (4d6) and 1 × beak (3d6), THAC0 9 \[+10\], MV 150' (50'), SV D4 W5 P6 B5 S8, ML 12, AL Neutral, XP by the standard table, NA 3d4
-
-Created by an ancient race of sorcerers from the stuff of Chaos, these beasts have the body of a lion and the head and talons of a vulture. When summoned from their home plane by someone with the power to command them, they fight fiercely and never check morale. If summoned improperly, they try to kill the summoner and then return home. They are immune to fear. Spell immunity 25%.
-
-<!-- plate: 255_plate_creatures_of_law_and_chaos.jpg -->
+<!-- plate: 255_plate_pact_servants.jpg -->
 
 ## The Gods of Callowmere (Nehwon)
 
@@ -5518,7 +5505,7 @@ AC 2 \[17\], Magic-user 14 (150 hp), Att 1 × staff (1d10 +8), THAC0 14 \[+5\], 
 
 The Eyeless Witch appears as a figure in a large monk's robe whose cowl is completely dark inside. Whatever she is, she is clearly not a creature of the mortal world, and is somehow related to the lower planes. Her nature, and even her intelligence, seem to change with circumstances. She is greedy, out to get every profit she can from life, but she also protects her investments, keeping bad things from happening to those she has put to work.
 
-She advises adventurers, and charges for it: usually the theft of some object, sometimes trivial and sometimes very important, from anywhere in the world. She dislikes the Seven-Eyed Gossip of Veyrecourt and is his rival, though at times the two are forced to help each other.
+She advises adventurers, and charges for it: usually the theft of some object, sometimes trivial and sometimes very important, from anywhere in the world.
 
 **Powers.** She lives in a magical hut on animated stilts that can walk across even the roughest country at 240' per turn. Demons, who can see her true form, scream in horror at the sight of her and leave at once.
 
@@ -6098,34 +6085,22 @@ Every god, demigod, and titan in this book, by region. Tiers are G (greater god)
 
 | God | Tier | Alignment | Spheres |
 | --- | --- | --- | --- |
-| Arioch | G | Chaotic | Chaos, swords, pacts |
-| Xiombarg | G | Chaotic | Chaos, blood, souls |
-| Donblas | G | Lawful | Law, justice |
-| Haborym | L | Chaotic | Fire, burning cities |
-| Balan | L | Chaotic | Stolen crowns, prophecy |
-| Maluk | L | Chaotic | Hunger, appetite |
-| Stortor the Old | L | Chaotic | Decay, age |
-| Baloan | L | Chaotic | Masks, deceit |
-| Marthim | L | Chaotic | Chains, oaths, slavery |
-| Aesma | L | Chaotic | Wrath, violence |
-| Alastor | L | Chaotic | Vengeance |
-| Soebas | L | Chaotic | Plague |
-| Verdelet | L | Chaotic | Ceremony, summoning |
-| Mizilfkm | L | Chaotic | Madness, forbidden knowledge |
-| Balo the Jester | L | Chaotic | Mischief, mockery |
-| Checkalakh of the Flame Body | L | Chaotic | Fire, transformation |
-| Darnizhaan | L | Chaotic | The earth, the old world |
-| Grome | L | Neutral | Earth elementals |
-| Kakatal | L | Neutral | Fire elementals |
-| Misha | L | Neutral | Air elementals, wind |
-| Straasha | L | Neutral | Water elementals |
-| Pyaray | L | Chaotic | Ocean depths, secrets |
-| Fileet | D | Neutral | Birds |
-| Haaashastaak | D | Neutral | Lizards |
-| Meerclar | D | Neutral | Cats |
-| Nnuuurrrr'c'c | D | Neutral | Insects |
-| Nuru-ah | D | Neutral | Cattle, healing |
-| Roofdrak | D | Neutral | Dogs |
+| Ilvane | G | Lawful | Law, measure, judgment |
+| Maradun | G | Lawful | Oaths, contracts |
+| Corvessa | G | Lawful | Sanctuary, guest-right, borders |
+| Qoreth | G | Chaotic | Forgetting, conquest |
+| Yeshkaru | G | Chaotic | Names, masks, loss |
+| Ulmeth | G | Chaotic | Time, age, haste |
+| Ashkarun | L | Neutral | Fire, forges, hospitality |
+| Moanaru | L | Neutral | The sea, tides, drowning |
+| Zemlyar | L | Neutral | Earth, roots, mines |
+| Anemar | L | Neutral | Wind, sky, rumor |
+| The Grey Mother | D | Neutral | Wolves |
+| The Antler King | D | Neutral | Deer |
+| The Sleeper Under the Hill | D | Neutral | Bears |
+| The High Watcher | D | Neutral | Hawks and eagles |
+| The Coil | D | Neutral | Serpents |
+| The Tuskfather | D | Neutral | Boars |
 
 ### Skaldmark Freeholds, Vesthavn, Austrheim, and Sundvik
 

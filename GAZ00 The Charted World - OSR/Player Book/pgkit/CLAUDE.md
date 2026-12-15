@@ -60,7 +60,7 @@ How the build works (more involved than the other two books' builds):
   page moves). An entry's home is any `##` or `###` heading's text; the page
   it starts on prints in bold. The build stops if a home names no heading,
   and prints any entry that matched no page. Takes about 40 seconds.
-- `img/map.jpg` (`planning/experimental/New World Stylized 4x.jpg`, resized to 3000px wide)
+- `img/map.jpg` (`planning/archive/experimental/New World Stylized 4x.jpg`, resized to 3000px wide)
   is inserted as a full-bleed page right after "Welcome to the
   Charted World", and is the target of the in-book "the map" cross-reference.
 

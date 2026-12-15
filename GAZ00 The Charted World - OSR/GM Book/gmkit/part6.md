@@ -231,7 +231,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 ### Principalities of Veyrecourt
 
-**The Morathine's fire is Cthuga's.** The Morathine descend from Ys-Morath's sorcerer caste. Their pacts are made with Kakatal, who guards Cthuga's realm, but when a Morathine calls fire, no one can be sure which of the two answers.
+**The Morathine's fire is Cthuga's.** The Morathine descend from Ys-Morath's sorcerer caste. Their pacts are made with Ashkarun, who guards Cthuga's realm, but when a Morathine calls fire, no one can be sure which of the two answers.
 
 **Who knows:** the Morathine's oldest houses. **Might come out:** a fire-adept's flame burns on after he has let it go. **Told in:** *The Fire-keepers Come South*.
 {: .meta }
@@ -288,10 +288,10 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 **Caelanthe's priests are not entirely wrong:** fire-magic can open a door to Cthuga.
 
-**Who knows:** no one for certain. **Might come out:** a fire-working goes wrong, and the flame speaks. **Told in:** the Caelanthe GM's Book; *Gods of the Charted World*, under Kakatal.
+**Who knows:** no one for certain. **Might come out:** a fire-working goes wrong, and the flame speaks. **Told in:** the Caelanthe GM's Book; *Gods of the Charted World*, under Ashkarun.
 {: .meta }
 
-**Kakatal's worship survives in cellars,** in secret shrines, even in noble houses.
+**Ashkarun's worship survives in cellars,** in secret shrines, even in noble houses.
 
 **Who knows:** his hidden followers. **Might come out:** a noble's cellar is warm in midwinter. **Told in:** *The Empires of the East*.
 {: .meta }
@@ -457,7 +457,7 @@ The Player's Guide gives every character one rumor, from its d20 table *What you
 | 1 | War within the year | ? | Everyone says a war is due; Lucenne of Frostholm wants one (*The Empires of the East*). Whether he gets it is the referee's. |
 | 2 | Pale Lords' towers under the northern ice | P | The cities are there, and lamps still burn in them, but no one sees them from the shore. Whalers see them in thin-ice summers (*What the Ice Kept*). |
 | 3 | A dragon under Deepcairn, paid in tribute | F | No dragon. What lies under the mountain is a seal, and the dwarves keep a lamp burning beside it for a guest no one wants (*The Watch No One Remembers*). |
-| 4 | Veyrecourt's princes trade in souls | P | Some bargain with the Lords of Chaos, and a pact always costs something (*The Fire-keepers Come South*; *The Broken Middle*). |
+| 4 | Veyrecourt's princes trade in souls | P | Some bargain with the Chaos Lords, and a pact always costs something (*The Fire-keepers Come South*; *The Broken Middle*). |
 | 5 | The Hound will return at the darkest hour | P | Cú Chulainn is a demigod now, and answers the Tuath's prayers; he does not walk. A stranger with his brooch has been seen holding a ford (*Raised by Prayer*). |
 | 6 | The Iron Crow's baron keeps a vampire at table | T | Lord Ciarán of Dubhros, a vampire, is his guest at every dark of the moon; each wants the Grey Lantern gone. The baron himself is mortal (the March of Valdren's GM's Book). |
 | 7 | The Great Khan will ride west, Veyrecourt first | P | Orghai is probing every border, and the Torghul have not forgotten 585; but he means to choose his war, not ride into one (*The Broken Middle*). |

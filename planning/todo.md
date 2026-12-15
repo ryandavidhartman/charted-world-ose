@@ -15,7 +15,7 @@ Full plan and phases: `fix-plan.md`.
 3. Rework the Pale Lords, Aelrhyn and the blade. DESIGN APPROVED
    2026-12-15: see `ys-morath-rework.md` (Emperor Thalmorin, the Rod of
    Eons). Sub-steps, in order:
-   a. GM's Book Part 2, chapter "The Pale Lords" (appearance, taxes in years).
+   a. (DONE 2026-12-15) GM's Book Part 2, chapter "The Pale Lords".
    b. GM's Book Part 2, chapter "The Working of the Unending Crown".
    c. GM's Book Part 4, "Aelrhyn's Blade" becomes "The Rod of Eons".
    d. Every other mention: GM's Book (gm, appendices, parts 1, 3, 6, 7,

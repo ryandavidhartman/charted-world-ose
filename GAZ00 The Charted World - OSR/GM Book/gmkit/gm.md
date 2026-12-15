@@ -25,7 +25,7 @@ The nations of the Known World in 1000 AC.
 | --- | --- | --- | --- |
 | **March of Valdren** | Duke Aurek Valdren III | The Old Faith of the Tuath (the Celtic gods); the Aurelians' Greek gods and the Mysteries of Hades | A Celtic land being remade by the empire, its two peoples uneasy; vampire-haunted woods and the Black Eagle Barony. |
 | **Emirates of Qasirah** | Sultan Nasir al-Hakim, of the Preceptors faction, over the emirates | The gods of the Oasis Cities, challenged by the Path of the Lamp | Desert realm of Al-Sahir's emirates and the Dream of the Desert Garden; Nekhara's forgotten heirs. |
-| **Principalities of Veyrecourt** | Council of wizard-princes | Clerics outlawed; pacts with the Lords of Law and Chaos; the Halls of the Founders | A decadent magocracy walking Ys-Morath's road; home of the Morathine. |
+| **Principalities of Veyrecourt** | Council of wizard-princes | Clerics outlawed; pacts with the Lords of Order and the Chaos Lords; the Halls of the Founders | A decadent magocracy walking Ys-Morath's road; home of the Morathine. |
 | **Kingdom of Corallis** | Fire-King and Fire-Queen, chosen yearly by the Trial of the Fire Mountain, with the Tribunal | The akua of the isles; settlers' imported gods | A free island realm of convicts' heirs and privateers; Honor Island's dragon ships. |
 | **Elves of Sylvaine** | King Iriel | The elven gods, Rillifane and Corellon above all | The elven forest kingdom of the Tree of Life, with a guilty kinship to the Ysari. |
 | **Dwarves of Deepcairn** | King Thorvast XV | Moradin and the dwarven gods | The dwarven kingdom, 1492 years since Stonegate Pass. |
@@ -39,7 +39,7 @@ The nations of the Known World in 1000 AC.
 | **The Shadow Elves** | King Ilthenor | Aelvorn, the Light Below, their own god | Elves of the deep caverns beneath the Shattered Reach, survivors of Lolth's betrayal. |
 | **The Clans of Tavoruk** | Clan chiefs on the Tavoruk Plateau | The gods of the clans; Tavoruk; Quetzalcoatl's old laws | The Children of Tavoruk, descendants of the southern Xocani and Tolmani. |
 | **Empire of Aurelion** | Emperor Galerius I, with the Senate | The Greek gods, carried from Thessara | The old empire to the east, celebrating its millennium. |
-| **Empire of Caelanthe** | Empress Seraphine the Wise, with the Grand Council | The Lords of Law and the elemental lords | A native sorcerous empire of Law, Ys-Morath's opposite and Aurelion's rival. |
+| **Empire of Caelanthe** | Empress Seraphine the Wise, with the Grand Council | The Lords of Order and the Four Courts | A native sorcerous empire of Law, Ys-Morath's opposite and Aurelion's rival. |
 | **Amaret** | Pharaoh Nebkharu XXIII, under Caelanthine rule | Nekhara's Egyptian gods, kept alive by Amaret's memory | The one Nekharan colony spared, now a Caelanthine subject kingdom on the Isle of Daybreak; keeper of a faith the world forgot. |
 | **Kesaria** | — | Gods of the south-west (Indian-based) | A minor neighbor beyond Callowmere. |
 | **The Mistveil Isles** | — | The southern gods | Islands a thousand miles out to sea, known to the mainland mostly through myth. |
@@ -190,8 +190,8 @@ This chapter sets out the principles of the world beyond the world and shows whi
 | Northern Reaches, Skaldmark | The Norse gods | Odin, Thor, Tyr, Loki, Hel | The Norse Gods |
 | Amaret, the Sabuti (and fallen Nekhara) | The Egyptian gods | Ra, Osiris, Thoth, Ptah, Anubis (Inpu) | The Gods of Amaret |
 | Qasirah | The gods of the Oasis Cities; the Path of the Lamp | Bel, Yarhibol, Allat, Manat | The Oasis Cities and the Path of the Lamp |
-| Caelanthe | The Lords of Law and the elemental lords | Donblas the Justice Maker; Misha of the winds; Kakatal of fire, a heresy | The Lords of Law and Chaos |
-| Veyrecourt | Pacts with the Lords of Law and Chaos; clerics outlawed | Arioch, Xiombarg, the lesser lords of Chaos; the Seven-Eyed Gossip; the Founders | The Lords of Law and Chaos |
+| Caelanthe | The Lords of Order and the Four Courts | Ilvane the Even Hand; Anemar of the winds; Ashkarun of fire, a heresy | The Lords of Order and the Chaos Lords |
+| Veyrecourt | Pacts with the Lords of Order and the Chaos Lords; clerics outlawed | Qoreth, Yeshkaru, Ulmeth; the Founders | The Lords of Order and the Chaos Lords |
 | Callowmere | The Nehwon gods, and every faith besides | Death, Kos, the Old Gods of the City; Hermes, Tyche and Manannan among merchants | The Gods of Callowmere; The Greek Gods; The Celtic Gods |
 | Corallis | The akua of the isles; settlers' gods | Pele, Kanaloa, Kāne, Lono | The Akua of the Isles |
 | Saltmere | The Greek gods; the elven and dwarven beliefs; Maldredism | Poseidon, Hermes; Deep Sashelas, Rillifane, Moradin, Ptah | The Greek Gods; Nonhumans' Deities; The Gods of Amaret |
@@ -295,7 +295,7 @@ Orcs, goblins, gnolls and the other humanoids are served by shamans, who use the
 - **Every cleric serves a faith** and receives spells from its gods. A cleric of the Old Faith who prays to the Hound is answered by Cú Chulainn; a Maldredist is answered by Ptah without knowing it.
 - **Where the gods are strong.** A god's power, and its clerics' spells, depend on how many people honor it in the land (house rule in *Gods of the Known World*, *Using Deities in OSE*). In short: where most people honor the god, its clerics regain spells normally. Where it has only a temple or a community, they regain spells normally within 1 mile of a temple and only 1st–3rd-level spells elsewhere. Where no one honors it, they regain only 1st- and 2nd-level spells.
 - **Cults of the Unmade** use the cleric class and draw spells from the cracks in the Binding, not from a god.
-- **Veyrecourt outlaws clerics**, and with them druids and shamans; discovered divine casters are executed. Its wizard-princes bargain with the Lords of Law and Chaos instead. Some clerics still slip in, smuggled by the Ten Thousand Fists: see Torghul in [the secrets register](#the-secrets-register).
+- **Veyrecourt outlaws clerics**, and with them druids and shamans; discovered divine casters are executed. Its wizard-princes bargain with the Lords of Order and the Chaos Lords instead. Some clerics still slip in, smuggled by the Ten Thousand Fists: see Torghul in [the secrets register](#the-secrets-register).
 - **Folk magic,** such as the Tuath's charms, works unreliably at the referee's discretion, through the favor of the spirits and gods.
 - **Alignment.** A cleric's alignment should match their god's OSE alignment, as *Gods of the Known World* gives it, or at least not oppose it.
 
@@ -351,7 +351,7 @@ The world's great hidden truths, region by region. Each regional GM's Book expan
 | Aurelion | The titans of the pit (Kronos, Coeus, Crius, Oceanus) and Atlas are Unmade; Prometheus and Epimetheus are gods born in the War of the Gods, called titans only for their age. | No one living; the gods |
 | Aurelion | The Hollenfelder creed of racial purity and enslavement, and the Storm Soldiers who spread it, are fed by Nyarlathotep, wearing the faces of Hollenfelder preachers. | No one |
 | Caelanthe | Fire-magic can open a door to Cthuga, as Caelanthe's priests claim. | No one for certain |
-| Caelanthe | Kakatal's forbidden fire-worship survives in secret cellar shrines, even in noble houses. | Kakatal's hidden followers |
+| Caelanthe | Ashkarun's forbidden fire-worship survives in secret cellar shrines, even in noble houses. | Ashkarun's hidden followers |
 | Amaret, the Sabuti | What Nekhara was, and why it was erased: Nyarlathotep taught it to forget. | Amaret's priests; the Sabuti |
 | Amaret, the Sabuti | The Sabuti, whom the forgetting never touched, recorded Nekhara's fall as it happened; their temple-city in the Lost Valley keeps the only eyewitness account of it and of the faceless pharaoh. Queen Aketheti has one page of it (bought by Hesper Cadwell, 998 AC). | The Sabuti priests; the queen |
 | Amaret | Pharaoh Nebkharu XXIII secretly serves Set, whom his hidden cult calls "the Night Spider"; Queen Aketheti, who speaks for him, is Set's centuries-old daughter, a vampire and giant spider in human form; the cult's name comes from her, not from Set. | The pharaoh, the queen and a few of the cult |
@@ -674,7 +674,7 @@ The last century brings Aurelion's conquest of Tuathia, Callowmere's merchant re
 | 1000 AC | Trouble is beginning to stir again in the Five Hollows, a time ripe for adventurers. |
 | 1000 AC | Orghai Khan begins modernizing the Torghul. Foreign travelers are welcome at the Golden Court, while he turns Torghul aggression outward, probing the defenses of neighboring states. |
 | 1000 AC | In Veyrecourt, the Morathine hold only a single principality under the old Haalendoorn family, but still believe they are the land's rightful rulers. |
-| 1000 AC | **Beneath the surface.** The Binding is weakening. Ulzhai-Khan, Hastur's lich, still nurses his grudge in the Shattered Reach, above the caverns where Shub-Niggurath seethes. Cthulhu's cult works quietly along the southern coasts. Honor Island's dragon ships sail for Corallis, their designs fed by the dreams of the Ysari sleeping in Ithaqua's frozen library. Veyrecourt's wizard-princes bargain with the Lords of Law and Chaos and walk the road that Ys-Morath and Nekhara walked before them. Nyarlathotep walks free. |
+| 1000 AC | **Beneath the surface.** The Binding is weakening. Ulzhai-Khan, Hastur's lich, still nurses his grudge in the Shattered Reach, above the caverns where Shub-Niggurath seethes. Cthulhu's cult works quietly along the southern coasts. Honor Island's dragon ships sail for Corallis, their designs fed by the dreams of the Ysari sleeping in Ithaqua's frozen library. Veyrecourt's wizard-princes bargain with the Chaos Lords and walk the road that Ys-Morath and Nekhara walked before them. Nyarlathotep walks free. |
 
 ## Appendix B: The calendar
 

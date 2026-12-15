@@ -13,13 +13,13 @@ A mother of Vesthavn, to a child who would not sleep, aboard my own ship, 982 AC
 {: .attr }
 </div>
 
-Most nurseries frighten their children with wolves. The north frightens them with its own history. Every northern child knows the Pale Lords before it knows the names of its gods: a cold and beautiful people, older than humankind, who ruled the north with sorcery and dragons, and kept the children's ancestors as slaves.
+Most nurseries frighten their children with wolves. The north frightens them with its own history. Every northern child knows the Pale Lords before it knows the names of its gods: a cold, waxen people, older than humankind, who ruled the north with sorcery and ships, and kept the children's ancestors to pay their taxes.
 
 I have spent more on the Pale Lords than on any other subject in this ledger, and I have less to show for it. No one has ever found one of their cities. No one has ever shown me a coin of theirs, a tomb, a single line in their own hand. What I have is what their slaves remembered, what their heirs let slip, and one piece of ivory. Here it is, all of it.
 
 ### The masters of the north
 
-The skalds say the Pale Lords were tall and pale as frost, beautiful the way a winter morning is beautiful, and about as kind. They ruled from a city called **Ys**, white towers on a cold shore, and their empire was **Ys-Morath**. They did not hate the humans they ruled. That, the skalds say, was the worst of it: they did not think about them enough to hate them.
+The skalds say the Pale Lords were tall and hairless, pale as candle wax, and so fine in the skin that you could see the silver threads of their preservation running beneath it, like frost in glass. Their eyes had no color at all; you looked into them and saw yourself. They ruled from a city called **Ys**, white towers on a cold shore, and their empire was **Ys-Morath**. They did not hate the humans they ruled. That, the skalds say, was the worst of it: they did not think about them enough to hate them. They counted them.
 
 <div class="voice" markdown="1">
 We were the Lords' cattle before we were anyone's people. That is why a Northman bows to no one, not to a king, and not to a god if he can help it.
@@ -30,6 +30,23 @@ A skald of Vesthavn, after the wedding, 984 AC. He had sobered up, which made it
 
 It is the proudest thing I have ever heard a Northman say, and the saddest. My own people bought and sold men once; I will come to that in its place, and I will not enjoy it any more than I enjoyed hearing this.
 
+### What they collected
+
+I asked a skald of Vesthavn what the Pale Lords took from his ancestors. I expected gold, or grain, or sons. He looked at me as though I had asked what the sea takes from a ship.
+
+<div class="voice" markdown="1">
+Years. They taxed us in years, and in memories when a man had none to spare. An official came at the turn of each season with a rod and a ledger, and the sum was written by your name. A man of forty paid his fortieth. A woman paid the year she knew her mother's face. You went home and did not know what was missing, only that you owed nothing more. That is why we have so few old songs. We were taxed out of them.
+
+A skald of Vesthavn, 984 AC. He would not say it sober, and paid for the second jug himself.
+{: .attr }
+</div>
+
+I did the sum as I do any bill. A tax paid in years can never be paid off, only put off; and an empire that lives on such a tax must never let a taxpayer die before the season of collection. I have heard three people call the Pale Lords cruel. None could name me one cruel act. What they said, every time, was that everything was counted.
+
+<div class="truth" markdown="1">
+The Pale Lords' officials were the **Reckoners**. Each carried a rod of office, and the tax was levied with it: a year of life or a memory, drawn out of the person and held in the rod. The rods were lesser copies of the emperor's own, the Rod of Eons (see *The Rod of Eons*). The years went to feed the Lords' preservation; the memories went to the empire's archive, so that no people it conquered was ever wholly lost. The Lords did not think of themselves as cruel. They thought of themselves as the world's only archivists, and their one crime, by their own law, was to end.
+</div>
+
 ### Ships that ate
 
 In 986 AC a trapper came down out of the northern ice-fields to the coast with a carving of walrus ivory, no longer than my hand, and sold it to me on the quay. It is the only thing in this ledger that I believe the Pale Lords touched.
@@ -38,7 +55,7 @@ In 986 AC a trapper came down out of the northern ice-fields to the coast with a
 It is on my desk as I write this. I have turned it to face the wall.
 </div>
 
-It shows a ship. Her prow is a dragon's head, and not a carved one: the jaws are open and the eyes are alive. Behind it, where a hold should be, the ribs of the hull are cut like the bars of a cage, and inside them, coiled tight, sleeps a second dragon. The work is finer than any carver I know could manage, and I have shown it to the best of them.
+It shows a ship. Her prow is a woman's face, and not a carved one: the eyes are polished stone that follows you around the desk. Behind it, where a hold should be, the ribs of the hull are cut like the bars of a cage, and inside them, in rows as fine as grain, lie hundreds of tiny sleeping figures, each with a thread running from its chest into the keel. The work is finer than any carver I know could manage, and I have shown it to the best of them.
 
 <div class="voice" markdown="1">
 Found it where the ice went back, that summer. There was more under it. I did not dig.
@@ -47,7 +64,7 @@ The trapper, on the quay, 986 AC. Forty gold pieces, which he drank in front of 
 {: .attr }
 </div>
 
-The skalds have the rest. Some of the Pale Lords' ships, they say, were drawn by sea dragons in harness; others had a dragon bound into the hull itself, half vessel and half captive beast, and those were the ones that ate. Now you know what the Vesthavn mother meant. The ships ruled every sea of the north, and some sailors' charms against them are still nailed to Northern masts, by men who could not tell you what they are for.
+The skalds have the rest. Some of the Pale Lords' ships, they say, were rowed by the condemned; others carried a hold of sleepers, debtors and prisoners and the people who had not paid, and drew on their years to sail with neither wind nor oar, and those were the ones that ate. Now you know what the Vesthavn mother meant. The ships ruled every sea of the north, and some sailors' charms against them are still nailed to Northern masts, by men who could not tell you what they are for.
 
 ### The kennels
 
@@ -80,7 +97,7 @@ An elf vintner of Sylvaine, 985 AC. He raised his price after, and I had earned 
 Elder-blooded. Elder than whom? A word that means nothing does not make a man raise his price. I set the adept's sneer beside the vintner's word, as I would set two bills against each other, and I did not like the sum. I have never said it to an elf. I have noticed that they never say it to me.
 
 <div class="truth" markdown="1">
-The Pale Lords called themselves the **Ysari**, and they were elves once: the same elder race, remade over centuries by their own sorcery, in their hunt for a way never to end, into something colder that elves no longer count as kin. The two peoples parted so long ago that neither remembers it willingly. *Ilvarethi* admits the common blood, which is why elves rarely say it before outsiders. Most elves know; none will say so.
+The Pale Lords called themselves the **Ysari**, and they were elves once: the same elder race, remade over centuries by their own sorcery, in their hunt for a way never to end, into something colder, waxen and faintly translucent, that elves no longer count as kin. The two peoples parted so long ago that neither remembers it willingly. *Ilvarethi* admits the common blood, which is why elves rarely say it before outsiders. Most elves know; none will say so.
 </div>
 
 ## The Working of the Unending Crown
@@ -939,10 +956,10 @@ The fire-adept, Veyrecourt, 981 AC. Thrown in with a catechism I had paid for, w
 
 ### Whose fire
 
-I asked the adept, since I was paying, whose fire it is that they keep. He said it was theirs. The Lords' fire, he said, had a price, and the price fell due when the Lords fell, and was paid; what his people carried out of the north was their own. Today the Morathine make their pacts with the Fire Lord, as Veyrecourt's sorcerers make pacts with all the lords of Law and Chaos, and I have heard worse arrangements. A debt that dies with the debtor is the best kind.
+I asked the adept, since I was paying, whose fire it is that they keep. He said it was theirs. The Lords' fire, he said, had a price, and the price fell due when the Lords fell, and was paid; what his people carried out of the north was their own. Today the Morathine make their pacts with Ashkarun, the Ember Queen, as Veyrecourt's sorcerers make pacts with all the lords of Law and Chaos, and I have heard worse arrangements. A debt that dies with the debtor is the best kind.
 
 <div class="truth" markdown="1">
-**The fire is still Cthuga's.** The Morathine's fire-arts are the gift of the Living Flame, the Unmade that paid for the Pale Lords' sorcery, whether its keepers know it or not. Their pacts are made with **Kakatal**, the Fire Lord, who stands guard over the realm where Cthuga is sealed; when a Morathine calls on fire, no one can be sure which of the two answers. Decide for yourself whether any house still bargains with Cthuga knowingly.
+**The fire is still Cthuga's.** The Morathine's fire-arts are the gift of the Living Flame, the Unmade that paid for the Pale Lords' sorcery, whether its keepers know it or not. Their pacts are made with **Ashkarun**, the Ember Queen, who stands guard over the realm where Cthuga is sealed; when a Morathine calls on fire, no one can be sure which of the two answers. Decide for yourself whether any house still bargains with Cthuga knowingly.
 </div>
 
 ### The Pale Ones

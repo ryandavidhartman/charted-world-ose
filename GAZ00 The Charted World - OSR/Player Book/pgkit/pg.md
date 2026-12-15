@@ -78,7 +78,7 @@ Each entry tells you how your people see themselves, which classes are common am
 
 **The Empire of Caelanthe.** You come from the great sorcerous empire across the sea, where magic is the measure of a person. Those born with the gift rule; those without it, the "mundanes," serve them. Even a mundane Caelanthine carries an easy assumption that the world is ordered and Caelanthe is at its center.
 
-- **Common classes:** magic-users and illusionists above all, clerics of the Lords of Law, fighters (often mundanes in a spellcaster's service).
+- **Common classes:** magic-users and illusionists above all, clerics of the Lords of Order, fighters (often mundanes in a spellcaster's service).
 - **Others assume** that you are a spy, that you look down on everyone without magic, or both.
 - **Why adventure?** To prove a minor gift worthy of a great family. To escape a master who owns you in all but name. To find magic no Caelanthine has yet cataloged.
 - **From home:** a small, plainly made magical curio: a stone that glows faintly, or a quill that never needs ink (no use in a fight).
@@ -178,7 +178,7 @@ Your homeland's native tongue and its chief faith. Names and oaths for each peop
 | **Valdren: the Tuath** | Tuath (Tuathian) | The Old Faith |
 | **Valdren: the Aurelians** | None beyond Aurelian | The Mysteries of Hades, or the Temple of the Twelve |
 | **Aurelion** | None beyond Aurelian | The Aurelian gods |
-| **Caelanthe** | Caelanthine | The Lords of Law |
+| **Caelanthe** | Caelanthine | The Lords of Order |
 | **Veyrecourt** | Your principality's tongue, such as Averoignian or Morathine | None openly: clerics are outlawed |
 | **Callowmere** | None beyond Aurelian | The gods of the city, and every faith |
 | **Qasirah** | Qasiri | The gods of the Oasis Cities; the Path of the Lamp |
@@ -218,7 +218,7 @@ Your homeland's native tongue and its chief faith. Names and oaths for each peop
 | Druid | The Tuath groves of Valdren, the elves (the Tavoruk clans' priests use the shaman class) |
 | Illusionist | Caelanthe, Veyrecourt |
 | Knight | Aurelion, Valdren's Aurelian lords, Caelanthe, Callowmere |
-| Paladin | Aurelion (Athena), the Fjordlands (Tyr), Caelanthe (Donblas), Qasirah (Allat) |
+| Paladin | Aurelion (Athena), the Fjordlands (Tyr), Caelanthe (Ilvane), Qasirah (Allat) |
 | Ranger | Valdren's forests, Sylvaine, the Five Hollows, the Tavoruk clans |
 | Gnome | The hills of Valdren and Deepcairn |
 | Half-elf | Valdren, Callowmere, Veyrecourt, the Saltmere Compact |
@@ -305,7 +305,7 @@ Every people honors its own gods, and a cleric serves one faith. Alignments are 
 | --- | --- |
 | Valdren, the Old Faith | Diancecht (L; spear), Arawn (C; club), Cú Chulainn (L; spear). Druids serve the rest |
 | Aurelion and Valdren's Aurelians | Zeus (L or N; spear), Hera (any; club), Athena (L; spear), Nike (L; sword), Demeter (L or N; spear), Hades (L; sword), Poseidon (any; spear), Apollo (L or N; bow), Aphrodite (any; spells only), Dionysus (any; staff), Hephaestus (any; war hammer), Hermes (any; club or staff), Pan (any; club), Tyche (any; dagger), Hecate (C; dagger), Ares (C; spear) |
-| Caelanthe | Donblas (L; mace), Misha (L or N; staff), Kakatal (any; mace), a heresy |
+| Caelanthe | Ilvane (L; mace or staff), Anemar (N; sling or bow), Ashkarun (any; mace), a heresy |
 | Veyrecourt | None: clerics are outlawed |
 | Callowmere | Death (any; sword), Kos (L or N; sword or battle axe), and the gods of every temple in the city |
 | Qasirah | Bel (L; mace), Yarhibol (L; spear), Aglibol (L or N; sword), Baalshamin (any; spear), Dushara (L; mace), Allat (L; spear), Al-ʻUzza (any; bow), Manat (any; spells only); or the Path of the Lamp (L or N; lampkeepers) |
@@ -350,23 +350,23 @@ The empire's state faith is the **Temple of the Twelve**, the great gods of Olym
 
 **For clerics of the Mysteries of Hades** (in addition to the Aurelian rules above)**.** *Asks:* hunt the undead and give the dead their rest. *Forbids:* raising the dead against Hades' will. *Holy symbol:* a black key. *Enemies:* the undead, and those who make them.
 
-### Caelanthe: the Lords of Law and the elemental lords
+### Caelanthe: the Lords of Order and the Four Courts
 
-The Lords of Law are the empire's faith, and its quarrel is with fire: Kakatal's cults call him the equal of the Lords of Law, and Caelanthe calls that heresy.
+The Lords of Order are the empire's faith, and its quarrel is with fire: Ashkarun's cults call her the equal of the Lords of Order, and Caelanthe calls that heresy.
 
-- **Donblas, the Justice Maker** (L): law and justice; chief of the Lords of Law.
-- **Misha** (N): the winds and sorcery. **Grome** (N): the earth. **Straasha** (N): the waters. **Kakatal** (N): fire, whose worship Caelanthe counts as heresy.
-- **The beast lords** (N): Fileet, Lady of the Birds; Meerclar, Mistress of Catkind; Roofdrak, Master of All Dogs; and others.
+- **Ilvane, the Even Hand** (L): law and judgment; chief of the Lords of Order. **Maradun, the Oath-Keeper** (L): oaths and contracts. **Corvessa, the Threshold** (L): sanctuary and guest-right.
+- **The Four Courts** (N): **Anemar**, the Quiet Wind. **Zemlyar**, Old Man of the Roots (the earth). **Moanaru**, the Tide Mother (the waters). **Ashkarun**, Queen of the Ember Court (fire), whose worship Caelanthe counts as heresy.
+- **The First Herds** (N): the Grey Mother (wolves), the Antler King (deer), the Sleeper Under the Hill (bears), and others.
 
-**Favored weapons.** Donblas mace; Misha staff; Kakatal mace.
+**Favored weapons.** Ilvane mace or staff; Maradun dagger; Corvessa staff; Anemar sling or bow; Ashkarun mace; Moanaru trident or net; Zemlyar hammer or pick.
 
-**For clerics.** *Asks:* uphold law and order; serve the Empire. *Forbids:* lawlessness; the heresy of Kakatal's fire-cults. *Holy symbol:* an amber arrow pointing upward, or the sign of your element. *Enemies:* Chaos in every form. *Rules:* Grome and Straasha take no clerics; their rites are led by wizards.
+**For clerics.** *Asks:* uphold law and order; serve the Empire. *Forbids:* lawlessness; the heresy of Ashkarun's fire-cults. *Holy symbol:* a pair of scales held in an open palm, or the sign of your Court. *Enemies:* the Chaos Lords.
 
 ### Veyrecourt
 
-Clerics, druids and shamans are outlawed and executed if found. A Veyrean who serves a god anyway keeps no holy symbol where it can be found, prays behind shutters, and trusts no one who has not prayed beside them; the princes' agents pay well for names, and some of those agents pray too. The **Halls of the Founders** honor the wizards who founded the realm, said to sleep beneath Veyre, and grant no spells. Secret faiths of every kind survive behind closed shutters, and Veyre, the capital, whispers that some wizard-princes bargain with dark powers such as **Arioch** and **Xiombarg**, the Lords of Chaos, or with the elemental lords, for power.
+Clerics, druids and shamans are outlawed and executed if found. A Veyrean who serves a god anyway keeps no holy symbol where it can be found, prays behind shutters, and trusts no one who has not prayed beside them; the princes' agents pay well for names, and some of those agents pray too. The **Halls of the Founders** honor the wizards who founded the realm, said to sleep beneath Veyre, and grant no spells. Secret faiths of every kind survive behind closed shutters, and Veyre, the capital, whispers that some wizard-princes bargain with dark powers such as **Qoreth**, **Yeshkaru** and **Ulmeth**, the Chaos Lords, or with the Four Courts, for power.
 
-**Favored weapons** (for their few clerics beyond Veyrecourt)**.** Arioch sword; Xiombarg battle axe.
+**Favored weapons** (for their few clerics beyond Veyrecourt)**.** Qoreth none; Yeshkaru dagger; Ulmeth scythe.
 
 ### Callowmere
 
@@ -509,7 +509,7 @@ You can tell where a traveler comes from by how they swear.
 | --- | --- | --- |
 | **The Tuath** | "Dagda's club!" "The Hound keep us." "May Arawn count your cattle" (may you lose everything). | "Spill for the house before you drink." "The Aurelians own the land; the land doesn't know it." |
 | **Aurelians** | "By the Thunderer!" (Zeus). "Athena's owl!" "Go to Hades." | "Every road leads to Aurelion." "A citizen's word is a citizen's bond." |
-| **Caelanthines** | "Donblas judge it." "Winds take it!" (Misha). "Fire-born!" (an insult: heretic). | "Law first, magic second, all else after." |
+| **Caelanthines** | "Ilvane judge it." "Winds take it!" (Anemar). "Fire-born!" (an insult: heretic). | "Law first, magic second, all else after." |
 | **Veyreans** | "Founders' bones!" "Spellless dog" (the worst insult a wizard can give). | "No priest in Veyrecourt lives to see gray hair." "Magic is the only nobility." |
 | **Callowmerians** | "By Hermes' purse!" "Tyche smile on it." | "Everything has a price, and a better price." "Every god in Callowmere pays rent." |
 | **Qasiri** | "By Bel's stars!" "Yarhibol sees it." "May your well run dry." | "Water first, then talk." "Al-Sahir walked further than we will." |

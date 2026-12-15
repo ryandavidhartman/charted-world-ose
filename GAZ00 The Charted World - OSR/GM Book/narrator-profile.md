@@ -5,8 +5,8 @@ the framing narrator, their correspondent, the story the two of them tell
 across the book, and the fixed look of every voice. It is a writing guide,
 not book text; the samples at the end show the voices in use.
 
-Everything here must agree with canon (`planning/unified-timeline.md`,
-`planning/cosmology-decisions.md`, `planning/name-mapping.md`, and the three
+Everything here must agree with canon (`planning/archive/unified-timeline.md`,
+`planning/cosmology-decisions.md`, `planning/archive/name-mapping.md`, and the three
 GAZ00 books). The new names here (Hesper Cadwell, Khaemthot, Edrenne, the
 in-world title) are in `name-mapping.md`.
 

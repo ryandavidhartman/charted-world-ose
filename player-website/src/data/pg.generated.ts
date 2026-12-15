@@ -42,13 +42,13 @@ export const PG = {
    "name": "The Empire of Caelanthe",
    "id": "caelanthe",
    "intro": "You come from the great sorcerous empire across the sea, where magic is the measure of a person. Those born with the gift rule; those without it, the \"mundanes,\" serve them. Even a mundane Caelanthine carries an easy assumption that the world is ordered and Caelanthe is at its center.",
-   "commonClasses": "magic-users and illusionists above all, clerics of the Lords of Law, fighters (often mundanes in a spellcaster's service).",
+   "commonClasses": "magic-users and illusionists above all, clerics of the Lords of Order, fighters (often mundanes in a spellcaster's service).",
    "othersAssume": "that you are a spy, that you look down on everyone without magic, or both.",
    "whyAdventure": "To prove a minor gift worthy of a great family. To escape a master who owns you in all but name. To find magic no Caelanthine has yet cataloged.",
    "fromHome": "a small, plainly made magical curio: a stone that glows faintly, or a quill that never needs ink (no use in a fight).",
    "shortName": "Caelanthe",
    "tongue": "Caelanthine",
-   "faith": "The Lords of Law"
+   "faith": "The Lords of Order"
   },
   {
    "name": "The Principalities of Veyrecourt",
@@ -510,47 +510,47 @@ export const PG = {
    ]
   },
   {
-   "title": "Caelanthe: the Lords of Law and the elemental lords",
-   "id": "caelanthe-the-lords-of-law-and-the-elemental-lords",
+   "title": "Caelanthe: the Lords of Order and the Four Courts",
+   "id": "caelanthe-the-lords-of-order-and-the-four-courts",
    "gods": [
     {
-     "name": "Donblas, the Justice Maker",
+     "name": "Ilvane, the Even Hand",
      "alignment": "L"
     },
     {
-     "name": "Misha",
+     "name": "Maradun, the Oath-Keeper",
+     "alignment": "L"
+    },
+    {
+     "name": "Corvessa, the Threshold",
+     "alignment": "L"
+    },
+    {
+     "name": "The Four Courts",
      "alignment": "N"
     },
     {
-     "name": "Grome",
-     "alignment": "N"
-    },
-    {
-     "name": "Straasha",
-     "alignment": "N"
-    },
-    {
-     "name": "Kakatal",
-     "alignment": "N"
-    },
-    {
-     "name": "The beast lords",
+     "name": "The First Herds",
      "alignment": "N"
     }
    ],
    "favoredWeapons": {
-    "Donblas": "mace",
-    "Misha": "staff",
-    "Kakatal": "mace"
+    "Ilvane": "mace or staff",
+    "Maradun": "dagger",
+    "Corvessa": "staff",
+    "Anemar": "sling or bow",
+    "Ashkarun": "mace",
+    "Moanaru": "trident or net",
+    "Zemlyar": "hammer or pick"
    },
    "forClerics": [
-    "**For clerics.** *Asks:* uphold law and order; serve the Empire. *Forbids:* lawlessness; the heresy of Kakatal's fire-cults. *Holy symbol:* an amber arrow pointing upward, or the sign of your element. *Enemies:* Chaos in every form. *Rules:* Grome and Straasha take no clerics; their rites are led by wizards."
+    "**For clerics.** *Asks:* uphold law and order; serve the Empire. *Forbids:* lawlessness; the heresy of Ashkarun's fire-cults. *Holy symbol:* a pair of scales held in an open palm, or the sign of your Court. *Enemies:* the Chaos Lords."
    ],
    "text": [
-    "The Lords of Law are the empire's faith, and its quarrel is with fire: Kakatal's cults call him the equal of the Lords of Law, and Caelanthe calls that heresy.",
-    "- **Donblas, the Justice Maker** (L): law and justice; chief of the Lords of Law.",
-    "- **Misha** (N): the winds and sorcery. **Grome** (N): the earth. **Straasha** (N): the waters. **Kakatal** (N): fire, whose worship Caelanthe counts as heresy.",
-    "- **The beast lords** (N): Fileet, Lady of the Birds; Meerclar, Mistress of Catkind; Roofdrak, Master of All Dogs; and others."
+    "The Lords of Order are the empire's faith, and its quarrel is with fire: Ashkarun's cults call her the equal of the Lords of Order, and Caelanthe calls that heresy.",
+    "- **Ilvane, the Even Hand** (L): law and judgment; chief of the Lords of Order. **Maradun, the Oath-Keeper** (L): oaths and contracts. **Corvessa, the Threshold** (L): sanctuary and guest-right.",
+    "- **The Four Courts** (N): **Anemar**, the Quiet Wind. **Zemlyar**, Old Man of the Roots (the earth). **Moanaru**, the Tide Mother (the waters). **Ashkarun**, Queen of the Ember Court (fire), whose worship Caelanthe counts as heresy.",
+    "- **The First Herds** (N): the Grey Mother (wolves), the Antler King (deer), the Sleeper Under the Hill (bears), and others."
    ]
   },
   {
@@ -558,12 +558,13 @@ export const PG = {
    "id": "veyrecourt",
    "gods": [],
    "favoredWeapons": {
-    "Arioch": "sword",
-    "Xiombarg": "battle axe"
+    "Qoreth": "none",
+    "Yeshkaru": "dagger",
+    "Ulmeth": "scythe"
    },
    "forClerics": [],
    "text": [
-    "Clerics, druids and shamans are outlawed and executed if found. A Veyrean who serves a god anyway keeps no holy symbol where it can be found, prays behind shutters, and trusts no one who has not prayed beside them; the princes' agents pay well for names, and some of those agents pray too. The **Halls of the Founders** honor the wizards who founded the realm, said to sleep beneath Veyre, and grant no spells. Secret faiths of every kind survive behind closed shutters, and Veyre, the capital, whispers that some wizard-princes bargain with dark powers such as **Arioch** and **Xiombarg**, the Lords of Chaos, or with the elemental lords, for power."
+    "Clerics, druids and shamans are outlawed and executed if found. A Veyrean who serves a god anyway keeps no holy symbol where it can be found, prays behind shutters, and trusts no one who has not prayed beside them; the princes' agents pay well for names, and some of those agents pray too. The **Halls of the Founders** honor the wizards who founded the realm, said to sleep beneath Veyre, and grant no spells. Secret faiths of every kind survive behind closed shutters, and Veyre, the capital, whispers that some wizard-princes bargain with dark powers such as **Qoreth**, **Yeshkaru** and **Ulmeth**, the Chaos Lords, or with the Four Courts, for power."
    ]
   },
   {
@@ -1386,7 +1387,7 @@ export const PG = {
   },
   {
    "people": "Caelanthines",
-   "oaths": "\"Donblas judge it.\" \"Winds take it!\" (Misha). \"Fire-born!\" (an insult: heretic).",
+   "oaths": "\"Ilvane judge it.\" \"Winds take it!\" (Anemar). \"Fire-born!\" (an insult: heretic).",
    "sayings": "\"Law first, magic second, all else after.\""
   },
   {

@@ -9,7 +9,7 @@ with their page numbers. Drawn at 200 dpi and cut at the gutter into two page im
 """
 from PIL import Image, ImageDraw
 
-SRC = '../../../planning/experimental/New World Hex (Charted).png'
+SRC = '../../../planning/archive/experimental/New World Hex (Charted).png'
 INK, PAPER, RED = (28, 23, 18), (251, 246, 234), (139, 26, 26)
 DPI = 200
 W, H = 17 * DPI, 11 * DPI

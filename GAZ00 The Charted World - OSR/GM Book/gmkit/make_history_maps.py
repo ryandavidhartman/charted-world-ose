@@ -2,7 +2,7 @@
 
 Usage: python3 make_history_maps.py
 
-Reads planning/experimental/New World Hex No Names.png, takes out what
+Reads planning/archive/experimental/New World Hex No Names.png, takes out what
 belongs to 1000 AC (borders, cities, capitals, roads), tones the rest to
 ink on cream, and draws each history map's shading, arrows and labels on
 it. Writes img/gm14N_plate_map_<name>.jpg. Coordinates are on a
@@ -13,7 +13,7 @@ import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
-SRC = '../../../planning/experimental/New World Hex No Names.png'
+SRC = '../../../planning/archive/experimental/New World Hex No Names.png'
 K = 2  # work copy = 2 x thumbnail coordinates
 INK = (28, 23, 18)
 PAPER = (251, 246, 234)

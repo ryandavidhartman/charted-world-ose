@@ -24,8 +24,8 @@ Which powers each people honors, for quick reference. *Gods of the Charted World
 | The Fjordlands (Vesthavn, Austrheim, Sundvik) and the Skaldmark | The Norse gods | Odin, Thor, Tyr, Loki, Hel | The Norse Gods |
 | Amaret, the Sabuti (and fallen Nekhara) | The Egyptian gods | Ra, Osiris, Thoth, Ptah, Anubis (Inpu) | The Gods of Amaret |
 | Qasirah | The gods of the Oasis Cities; the Path of the Lamp | Bel, Yarhibol, Allat, Manat | The Oasis Cities and the Path of the Lamp |
-| Caelanthe | The Lords of Law and the elemental lords | Donblas the Justice Maker; Misha of the winds; Kakatal of fire, a heresy | The Lords of Law and Chaos |
-| Veyrecourt | Pacts with the Lords of Law and Chaos; clerics outlawed | Arioch, Xiombarg, the lesser lords of Chaos; the Seven-Eyed Gossip; the Founders | The Lords of Law and Chaos |
+| Caelanthe | The Lords of Order and the Four Courts | Ilvane the Even Hand; Anemar of the winds; Ashkarun of fire, a heresy | The Lords of Order and the Chaos Lords |
+| Veyrecourt | Pacts with the Lords of Order and the Chaos Lords; clerics outlawed | Qoreth, Yeshkaru, Ulmeth; the Founders | The Lords of Order and the Chaos Lords |
 | Callowmere | The Nehwon gods, and every faith besides | Death, Kos, the Old Gods of the City; Hermes, Tyche and Manannan among merchants | The Gods of Callowmere; The Greek Gods; The Celtic Gods |
 | Corallis | The akua of the isles; settlers' gods | Pele, Kanaloa, Kāne, Lono | The Akua of the Isles |
 | Saltmere | The Greek gods; the elven and dwarven beliefs; Maldredism | Poseidon, Hermes; Nerisael, Yrranel, Thrunvald, Ptah | The Greek Gods; Nonhumans' Deities; The Gods of Amaret |
@@ -75,7 +75,7 @@ The Charted World uses the core rules' own tools instead of the general skills s
 - **Every cleric serves a faith** and receives spells from its gods. A cleric of the Old Faith who prays to the Hound is answered by Cú Chulainn, and a cleric of the Cult of the Hound by the Dagda; a Maldredist is answered by Ptah without knowing it.
 - **Where the gods are strong.** A god's power, and its clerics' spells, depend on how many people honor it in the land (house rule in *Gods of the Charted World*, *Using Deities in Play*). In short: where most people honor the god, its clerics regain spells normally. Where it has only a temple or a community, they regain spells normally within 1 mile of a temple and only 1st–3rd-level spells elsewhere. Where no one honors it, they regain only 1st- and 2nd-level spells.
 - **Cults of the Unmade** use the cleric class and draw spells from the cracks in the Binding, not from a god.
-- **Veyrecourt outlaws clerics**, and with them druids and shamans; discovered divine casters are executed. Its wizard-princes bargain with the Lords of Law and Chaos instead. Some clerics still slip in, smuggled by the Hidden Hand: see the Torghul Khanate in [the secrets register](#torghul-khanate).
+- **Veyrecourt outlaws clerics**, and with them druids and shamans; discovered divine casters are executed. Its wizard-princes bargain with the Lords of Order and the Chaos Lords instead. Some clerics still slip in, smuggled by the Hidden Hand: see the Torghul Khanate in [the secrets register](#torghul-khanate).
 - **Folk magic,** such as the Tuath's charms, works unreliably at the referee's discretion, through the favor of the spirits and gods.
 - **Alignment.** A cleric must have an alignment their god accepts, as each god's **Clerics** line in *Gods of the Charted World* gives it, and as the Player's Guide's *Choosing a god* table shows by land. In short:
 
@@ -83,7 +83,7 @@ The Charted World uses the core rules' own tools instead of the general skills s
 | --- | --- | --- |
 | Lawful | Lawful only | Demeter, Tavoruk and Quetzalcoatl also take Neutral clerics |
 | Chaotic | Chaotic only | Hel and Tobadzistsini also take Neutral clerics |
-| Neutral | Any alignment | No Chaotic clerics: Zeus, Apollo, Idun, Isis, Nephthys, Seker, Aglibol, Etügen, Hotoru, the Snake-Man, Laevenar, Yrranel, Nerisael, Misha, Kos. No Lawful clerics: Bast, Coyote. Neutral clerics only: Ra, Geb, Orrunhal, Aelvorn |
+| Neutral | Any alignment | No Chaotic clerics: Zeus, Apollo, Idun, Isis, Nephthys, Seker, Aglibol, Etügen, Hotoru, the Snake-Man, Laevenar, Yrranel, Nerisael, Anemar, Kos. No Lawful clerics: Bast, Coyote. Neutral clerics only: Ra, Geb, Orrunhal, Aelvorn |
 
 ### Names and languages
 

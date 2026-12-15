@@ -2,7 +2,7 @@
 
 Usage: python3 make_region_maps.py
 
-Reads planning/experimental/New World Hex (Charted).png (the book's map)
+Reads planning/archive/experimental/New World Hex (Charted).png (the book's map)
 and writes one crop per Part III region spread to img/gm13N_map_<region>.jpg,
 1400px wide. Boxes are in the coordinates of a 1019px-wide copy of the map
 (1019 = 4392 / 4.31), so they can be read off a thumbnail. Places off the
@@ -10,7 +10,7 @@ map's edge get an arrow label at that edge (OFFMAP).
 """
 from PIL import Image, ImageDraw, ImageFont
 
-SRC = '../../../planning/experimental/New World Hex (Charted).png'
+SRC = '../../../planning/archive/experimental/New World Hex (Charted).png'
 SCALE = 4392 / 1019
 WIDTH = 1400
 

@@ -9,7 +9,7 @@ import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-MAP = '../../../planning/experimental/New World Stylized 4x.jpg'
+MAP = '../../../planning/archive/experimental/New World Stylized 4x.jpg'
 W, H = 2550, 3300                       # 8.5 x 11 in at 300 dpi
 GILT, GILT_HI, GILT_LO = (205, 163, 82), (245, 214, 140), (110, 78, 30)
 SIG = 225                                # sigil diameter, px
@@ -188,7 +188,7 @@ def main():
     for x in range(190, W - 180, 34):  # a dotted fillet inside
         for y in (178, H - 178):
             d.ellipse((x - 4, y - 4, x + 4, y + 4), fill=GILT)
-    # the map plate: the painted map of the lands (planning/experimental)
+    # the map plate: the painted map of the lands (planning/archive/experimental)
     mp = Image.open(MAP).convert('RGB')
     mw = 1640
     mh = round(mw * mp.height / mp.width)

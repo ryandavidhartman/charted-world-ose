@@ -16,7 +16,7 @@
 Amaret | Amaret | An old kingdom on the Isle of Daybreak, under Caelanthe's rule since about 500 BC, keeping a faith found nowhere else. | Amaret: its ancient gods
 Aurelion, Empire of | Aurelion | The old empire to the east, founded in 0 AC and celebrating its thousandth year. | The nations at a glance
 Austrheim | Austrheim | The Fjordland realm whose king still sends out the raiding ships.
-Caelanthe, Empire of | Caelanthe | The great sorcerous empire across the sea, where magic is the measure of a person; Aurelion's ancient rival. | Caelanthe: the Lords of Law and the elemental lords
+Caelanthe, Empire of | Caelanthe | The great sorcerous empire across the sea, where magic is the measure of a person; Aurelion's ancient rival. | Caelanthe: the Lords of Order and the Four Courts
 Callowmere, Republic of | Callowmere | The merchant republic, where everything has a price and every faith keeps a temple. | Callowmere
 Corallis, Kingdom of | Corallis | A free island kingdom of the Wailani and of convicts' and settlers' heirs, founded 600–602 AC. | Corallis: the akua of the isles
 Deepcairn | Deepcairn | The dwarves' mountain kingdom, which counts its years from the Battle of Stonegate Pass.
@@ -91,7 +91,7 @@ Aurelian gods | Aurelian gods; gods of Olympus | The gods of Olympus, honored in
 Laevenar Larethian | Laevenar | Creator of the elves (N).
 Dagda | Dagda | The Good God (N), chief of the Tuath's gods.
 Diancecht | Diancecht | Tuath god of healing (L), whose clerics must be Lawful.
-Donblas | Donblas | The Justice Maker (L), chief of Caelanthe's Lords of Law.
+Ilvane | Ilvane | The Even Hand (L), chief of Caelanthe's Lords of Order.
 Erlik Khan | Erlik Khan | The Judge Below (C): the Torghul lord of the dead and the debts of the soul.
 Eternal Sky | Eternal Sky; Eternal Blue Sky | The Torghul faith, led by Tengri, the Eternal Blue Sky. | Torghul: the Eternal Sky
 Gods of Amaret | gods of Amaret | Ra, Thoth, Osiris, Isis, Anubis and the rest, who Amaret's priests say came from a homeland across the sea. | Amaret: its ancient gods
@@ -103,8 +103,8 @@ Hermes | Hermes | Aurelian god of merchants and thieves (N), favored in Callowme
 Kahuna | kahuna | The priests of the akua in Corallis.
 Lampkeepers | lampkeepers; lampkeeper | The Path of the Lamp's clerics, who draw their power from the Lamp, not a god. | Qasirah: the gods of the Oasis Cities
 Ixmorra | Ixmorra | The Ixmorra, enemy of the elven gods.
-Lords of Chaos | Arioch; Xiombarg | Dark powers some wizard-princes of Veyrecourt are whispered to bargain with.
-Lords of Law | Lords of Law | Caelanthe's chief faith, led by Donblas. | Caelanthe: the Lords of Law and the elemental lords
+Chaos Lords | Qoreth; Yeshkaru; Ulmeth | Dark powers some wizard-princes of Veyrecourt are whispered to bargain with.
+Lords of Order | Lords of Order | Caelanthe's chief faith, led by Ilvane. | Caelanthe: the Lords of Order and the Four Courts
 Maldredism | Maldredism | A faith of Saltmere's poorer islands (L), awaiting Maldred's return.
 Thrunvald | Thrunvald | The Anvilfather (L), maker of the dwarves.
 Mysteries of Hades | Mysteries of Hades | Hades' initiates, who hunt the undead.
@@ -166,8 +166,8 @@ Lugh | Lugh | The Old Faith's god of skill, craft and kingship (N). | Valdren: t
 Irzhaldan | Irzhaldan | The Caelanthine wizard who made Veyrecourt a dominion (786–788 AC). | 500–900 AC
 Skaldmark Freeholds | Skaldmark | The northern freeholds the Torghul Horde attacked in 919–926 AC. | 900–1000 AC, the modern age
 Hjartar League | Hjartar League | The league of Sundvik's jarls. | The nations at a glance
-Kakatal | Kakatal | The elemental lord of fire (N), whose worship Caelanthe counts as heresy. | Caelanthe: the Lords of Law and the elemental lords
-Misha | Misha | The elemental lord of the winds and sorcery (N). | Caelanthe: the Lords of Law and the elemental lords
+Ashkarun | Ashkarun | The Queen of the Ember Court, ruler of fire (N), whose worship Caelanthe counts as heresy. | Caelanthe: the Lords of Order and the Four Courts
+Anemar | Anemar | The Quiet Wind, ruler of the air court (N). | Caelanthe: the Lords of Order and the Four Courts
 Hel | Hel | The Norse goddess of the dead who do not fall in battle (C). | The Fjordlands: the Norse gods
 Mictlantecuhtli | Mictlantecuhtli | The southern lord of the dead (C). | The south
 Southern Wilds | Southern Wilds | The lands of the southern continent Caelanthe began conquering in 990 AC. | 900–1000 AC, the modern age

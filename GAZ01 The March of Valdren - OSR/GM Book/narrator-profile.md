@@ -5,8 +5,8 @@ defines the book's four narrators, which chapters each one tells, the fixed
 look of every voice, and the outline with the outside review's checklist
 folded in. It is a writing guide, not book text.
 
-Everything here must agree with canon (`planning/unified-timeline.md`,
-`planning/cosmology-decisions.md`, `planning/name-mapping.md`, the GAZ00
+Everything here must agree with canon (`planning/archive/unified-timeline.md`,
+`planning/cosmology-decisions.md`, `planning/archive/name-mapping.md`, the GAZ00
 books and the Valdren Player's Guide). **Proposed new names are marked
 *(new)*** and need approval before they go into `name-mapping.md`.
 
@@ -32,7 +32,7 @@ books and the Valdren Player's Guide). **Proposed new names are marked
   insurance, through friends in the Senate, so the Duke cannot move against him, but adventurers acting
   on their own can, and he will reward it untraceably. Lord Ciarán of
   Dubhros, a vampire, dines at Gallowkeep; the baron is mortal. (Both in
-  `planning/setting-decisions.md`.)
+  `planning/archive/setting-decisions.md`.)
 - **Hesper Cadwell** appears only in epigraphs, as the link to GAZ00.
 
 ## Why four voices work

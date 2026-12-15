@@ -43,7 +43,7 @@ PARTS = [  # first chapter title starts with, number, title, subtitle, divider a
     ('The Celtic Gods', 'VIII', 'The Celtic Gods', 'The gods of the native people of Valdren', 'divider_celtic'),
     ('The Gods of the Clans of Tavoruk', 'IX', 'The Gods of the Clans of Tavoruk', 'Spirits, gods and heroes of the plateau', 'divider_tavoruk'),
     ('The Gods of the Mistveil Isles', 'X', 'The Gods of the Mistveil Isles', 'A world apart', 'divider_mistveil'),
-    ('The Lords of Law and Chaos', 'XI', 'The Lords of Law and Chaos', 'The powers of Veyrecourt and Caelanthe', 'divider_veyrecourt'),
+    ('The Lords of Order and the Chaos Lords', 'XI', 'The Lords of Order and the Chaos Lords', 'The powers of Veyrecourt and Caelanthe', 'divider_veyrecourt'),
     ('The Gods of Callowmere', 'XII', 'The Gods of Callowmere', 'The gods of the city that sells everything', 'divider_callowmere'),
     ('The Lords of Death', 'XIII', 'Powers Beyond the Lands', 'The Lords of Death, the Dragon Powers and the Unmade', 'divider_beyond'),
 ]
@@ -55,9 +55,11 @@ OPENERS = {'Corallis': '02_opener_corallis', 'Torghul': '03_opener_torghul', 'Qa
   'Unmade': '33_opener_unmade'}   # chapter title contains key; a new one may also be found as *_opener_<slug>
 SPOTS = {  # non-statted ### title -> spot
   'Tengri': '15_spot_eternal_sky',  # the sky horse, beside Tengri's portrait
-  'The lesser lords of Chaos': '17_spot_lord_of_chaos', 'The Wild Hunt': '18_spot_wild_hunt',
+  'The Wild Hunt': '18_spot_wild_hunt',
   'The Fenris Wolf': '19_spot_fenris', 'The Path of the Lamp': '22_spot_lampkeeper', 'Cerberus': '26_spot_cerberus',
-  'Elenoin': '32_spot_elenoin_grahluk', 'Deep Ones': '36_spot_deep_ones'}
+  'Deep Ones': '36_spot_deep_ones',
+  'Ilvane': '278_spot_ilvane', 'Maradun': '279_spot_maradun', 'Corvessa': '280_spot_corvessa',
+  'Qoreth': '281_spot_qoreth', 'Yeshkaru': '282_spot_yeshkaru', 'Ulmeth': '283_spot_ulmeth'}
 PORTRAIT_ALIASES = {  # older spots that already show the being
   'Thor': '13_spot_thor', 'Pele': '14_spot_pele', 'Quetzalcoatl': '16_spot_quetzalcoatl',
   'The Eyeless Witch of the Marsh': '20_spot_eyeless_witch', 'Allat': '21_spot_allat', 'Thrunvald': '23_spot_thrunvald',
@@ -240,6 +242,13 @@ for k, chunk in enumerate(chapters):
     plate = re.search(r'<!-- plate: (\S+) -->', rest)
     rest = re.sub(r'<!-- plate: \S+ -->', '', rest)
     inner = chapter_body(rest, num) if zone == 'part' else rest
+    # <!-- wide: file --> : a full-width (two-column) illustration, closing and reopening the columns
+    def wide_fig(m):
+        path = f'img/{m.group(1)}'
+        if os.path.exists(path):
+            return f'</div><figure class="wide"><img src="{path}"></figure><div class="cols">'
+        return f'</div><figure class="wide placeholder"><div>wide: {m.group(1)}</div></figure><div class="cols">' if DRAFT else ''
+    inner = re.sub(r'(?:<p>)?<!-- wide: (\S+) -->(?:</p>)?', wide_fig, inner)
     first = zone == 'part' and starts
     cls = 'chapter newpage' + (' facing' if zone == 'part' and not first else '') + (' part-chapter' if zone == 'part' else '')
     if zone == 'front' and title in ('Introduction', 'Pantheons of the Charted World'):
@@ -295,8 +304,7 @@ for term, names, gloss, home in [
         ('The Collector', ['Collector'], 'The Lords of Death\'s agent among the living, honored in Callowmere as Death.', 'the-collector'),
         ('Ashkarra', ['Ashkarra'], 'Mother of evil dragons; The Dragon Powers.', 'tiamat'),
         ('Orvathen', ['Orvathen'], 'King of the good dragons; The Dragon Powers.', 'bahamut'),
-        ('The Founders', ['Founders'], "Veyre's undead wizard-founders, honored in the Halls; The Lords of Law and Chaos.", 'the-founders'),
-        ('The Seven-Eyed Gossip', ['Seven-Eyed Gossip'], 'A wizard power near Veyre; The Lords of Law and Chaos.', 'the-seven-eyed-gossip'),
+        ('The Founders', ['Founders'], "Veyre's undead wizard-founders, honored in the Halls; The Lords of Order and the Chaos Lords.", 'the-founders'),
         ('The Eyeless Witch of the Marsh', ['Eyeless Witch'], "A wizard power of the Mirefen; The Gods of Callowmere.", 'the-eyeless-witch-of-the-marsh'),
         ('Inpu', [], 'See Anubis.', None)]:
     ENTRIES.append({'term': term, 'names': names, 'gloss': smarten(gloss), 'home': home})

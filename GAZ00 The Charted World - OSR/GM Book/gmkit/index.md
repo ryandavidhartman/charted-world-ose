@@ -101,7 +101,7 @@ Isle of Daybreak | Isle of Daybreak | Island contested by Aurelion and Caelanthe
 Ithaqua | Ithaqua; Wind Walker | The Wind Walker: the one Unmade that never slept. It keeps the frozen north and the Ysari who sleep there. | What the Ice Kept | ITH-uh-kwah
 Itzaran | Itzaran | Elf of Veyrecourt who sold himself to Tezcatlipoca and became his undying high priest (1500 BC). |  | eet-SAH-rahn
 Kahuna | kahuna | The priests of Corallis's akua. |  | kah-HOO-nah
-Kakatal | Kakatal; Fire Lord | The Fire Lord, with whom the Morathine make their pacts; he guards the realm where Cthuga is sealed.
+Ashkarun | Ashkarun; Ember Queen | The Ember Queen, with whom the Morathine make their pacts; she guards the realm where Cthuga is sealed.
 Kanaloa | Kanaloa | Corallis's god of the deep sea, who sits upon the door of the deep. |  | kah-nah-LOH-ah
 Kesaria | Kesaria; Kesari | A minor realm beyond Callowmere, with gods of its own. |  | keh-SAR-ee-uh
 Kestrel | Kestrel | Baron Rowan Kestrel's town in Valdren.
@@ -113,7 +113,7 @@ Lethandrel | Lethandrel | King of Sylvaine from 100 AC, who turned the shadow el
 Livia the Justiciar | Livia | Andrion's widow, who made every free subject an Aurelian citizen (20 AC); secretly a wizard.
 Ixmorra | Ixmorra; the Weaver | Ixmorra the Weaver, who drowned Umbreth in lava (1290 BC).
 Lords of Death | Lords of Death | The council of gods that rules the Land of the Dead together, one for each great people. | The Council of the Dead
-Lords of Law and Chaos | Lords of Law; lords of Chaos; Lords of Law and Chaos | The powers with whom Veyrecourt's wizard-princes make pacts; Caelanthe honors the Lords of Law.
+Lords of Order and Chaos Lords | Lords of Order; Chaos Lords | The powers with whom Veyrecourt's wizard-princes make pacts; Caelanthe honors the Lords of Order.
 Sealed Glen | Sealed Glen | Hidden valley of the Corrach Mountains, where the Tuath's descendants still war with the Sabuti. | The Sealed Glen
 Maker, the | Maker | Raised the world and its first peoples, then fell silent. | The Silence of the Maker
 Maldred | Maldred | Agent of Ptah, who led the Nekharans to Cinderholm (1100 BC) and lies entombed there. | The God with No Name | MAL-dred
@@ -233,13 +233,13 @@ Tavoruk, Clans of | Clans of Tavoruk; Tavoruk clans | The Children of Tavoruk, o
 Tengri |  | See Eternal Sky. |  | TENG-gree
 Allat | Allat | Oasis goddess of protection and sanctuary (Qasirah).
 Arawn | Arawn | Celtic god of the dead, the Tuath's Lord of Death.
-Arioch | Arioch | A Lord of Chaos: swords and pacts; Veyrecourt's wizard-princes bargain with him.
+Qoreth | Qoreth | A Chaos Lord: forgetting and conquest; Veyrecourt's wizard-princes bargain with it.
 Athena | Athena | Greek goddess of wisdom and strategy.
 Bel | Bel | Chief of the Oasis gods: cosmic order, stars and fate (Qasirah).
 Brigit | Brigit | Celtic goddess of fire, poetry and the hearth.
 Hardrek | Hardrek | Dwarven god of battle and the clan's defense.
 Nerisael | Nerisael | Elven god of the sea elves and dolphins.
-Donblas | Donblas | The Justice Maker, first of the Lords of Law and Caelanthe's highest god.
+Ilvane | Ilvane | The Even Hand, first of the Lords of Order and Caelanthe's highest god.
 Orrunhal | Orrunhal | Dwarven god of mining, gems and the deep earth's secrets.
 Etügen | Etügen | The Torghul's earth-mother: grass and herds. |  | EH-too-gen
 Ormund Brightvein | Ormund Brightvein | God of the gnomes: humor and gemcutting.
@@ -255,7 +255,7 @@ Skreggoth | Skreggoth | God of goblins and hobgoblins.
 Manannan | Manannan | Celtic god of the sea, honored by sailors.
 Manat | Manat | Oasis goddess of fate, time and death; Qasirah's Lord of Death.
 Mictlantecuhtli | Mictlantecuhtli | The southern peoples' lord of death and the underworld. |  | meekt-lahn-teh-KOOT-lee
-Misha | Misha | Lord of the air elementals and the winds (Caelanthe).
+Anemar | Anemar | The Quiet Wind, ruler of the air court (Caelanthe).
 Poseidon | Poseidon | Greek god of the sea; Saltmere's patron.
 Ra | Ra | Nekharan sun god and king of the gods, honored in Amaret.
 Raven | Raven | Clan god of creation, change and trickery (Tavoruk).
@@ -264,12 +264,11 @@ Thor | Thor | Norse god of thunder and strength.
 Tyche | Tyche | Greek goddess of luck, honored by merchants.
 Tyr | Tyr | Norse god of war, law and oaths.
 Ülgen | Ülgen | The Torghul's god of the upper world and healing. |  | OOL-gen
-Xiombarg | Xiombarg | A Lord of Chaos: blood and souls.
+Yeshkaru | Yeshkaru | A Chaos Lord: names, masks and loss.
 Yarhibol | Yarhibol | Oasis god of the sun, sacred springs and oracles (Qasirah). |  | yar-hee-BOL
 Zeus | Zeus | Chief of the Greek gods: sky, rule and law.
 Tikkazul | Tikkazul | God of the kobolds: mining and ambush.
 Goibhnie | Goibhnie | Celtic smith-god, who forged Cú Chulainn's arms. |  | GUV-nyeh
-Seven-Eyed Gossip | Seven-Eyed Gossip | A many-eyed wizard power in the caves near Veyre, who sends heroes on quests for his own ends; the princes are his best customers.
 Old Gods of the City | Old Gods of the City | Callowmere's mummified guardians, who rise only when the city faces grave danger; honored out of fear.
 Judge of the Dead | Judge of the Dead; judge of the dead | Kesaria's lord of the dead, who sits on the council and keeps a ledger of every soul's deeds; he can be argued with.
 # ---- added 2026-12-05 (second review) ----

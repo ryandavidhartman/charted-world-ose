@@ -2,7 +2,7 @@
 
 The player-facing regional book for Valdren (~32 pp.): what a native knows and
 believes, no secrets. Plan, outline and steps: `../../../NEXT_STEPS.md` item 12.
-Names: `../../../planning/name-mapping.md` ("Valdren (GAZ1 regional books)").
+Names: `../../../planning/archive/name-mapping.md` ("Valdren (GAZ1 regional books)").
 House style and conventions: `../../../GAZ00 The Charted World - OSR/CLAUDE.md`.
 
 ## Files

@@ -66,7 +66,7 @@ the `.md` file instead if a doc ever needs to be the source again.
 
 This repo is the working copy; Google Drive (`/mnt/c/Users/RyanD/Google
 Drive/The Known World/...`) is only used as a distribution/sharing copy now
-— see `planning/project-overview.md`'s note at its top. If you do copy a
+— see `planning/archive/project-overview.md`'s note at its top. If you do copy a
 freshly built PDF into a Drive-synced folder: **Drive sync can silently
 revert it to the previous version.** Wait a couple of minutes after copying,
 then check the file's size against the one you just built; if it reverted,
@@ -100,7 +100,7 @@ kit's own `CLAUDE.md`, with a `prepare_images.py` script in each kit folder):
   folder (e.g. `GM Book/images/`), one level up from `img/`.
 - The GM's Book and Player's Guide both place `img/map.jpg` as a full-bleed
   page early in the book, captioned "The Charted World, 1000 AC." Since
-  2026-10-27 these are the project's own maps from `planning/experimental/`:
+  2026-10-27 these are the project's own maps from `planning/archive/experimental/`:
   the Player's Guide uses `New World Stylized 4x.jpg` (a 4× Real-ESRGAN upscale of `New World Stylized.jpg`) resized to 3000px wide, and the GM's
   Book uses `New World Hex (Charted).png` (the labeled `New World Hex.png` with its legend title and "Broken Land" key repainted, 2026-11-13), converted to a 2400px JPEG.
   Don't recrop or reprocess them. (The GM's Book's Part III page shows
