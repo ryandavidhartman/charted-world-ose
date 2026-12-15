@@ -21,6 +21,40 @@ there. **Each regional Player's Guide gets its own player-facing gods
 section**: what a native of that land knows and believes about its gods,
 with no secrets, since players aren't meant to read the Gods book.
 
+## IP rules for a commercial release (decided 2026-12-14)
+
+The goal is a book that is enjoyable to read and can be sold. An IP review
+found the current design too close to TSR's Mystara (national structure,
+history, geography) and to Moorcock, Leiber and Derleth (names and
+portrayals). **Everything below, including the status table, is subject to
+the rebuild: a new continent with a new mix of nations. The count of 16
+regional units is no longer fixed, and the five finished books are to be
+revised.** Full rules and the audit are in `planning/ip-rules.md`. In short:
+
+1. Archetypes may repeat (elves, dwarves, Vikings, Romans); founding
+   stories, distinctive institutions and political relationships must be new.
+2. New map from scratch.
+3. No Mystara-specific inventions (see the review's redesign list).
+4. History starts from real historical models, not from the Gazetteers.
+5. Design first; compare against the Gazetteers only afterward, once.
+6. No Moorcock, Leiber or Derleth names or portrayals.
+7. Gods from real mythology, with stats and prose written by us, not
+   adapted from *Deities & Demigods*.
+8. An asset register for every image, map and font; a lawyer reviews
+   before release.
+
+Keep: the cosmology and theology, the ledger format and narrator, the
+referee-only truth boxes, the Secrets Register.
+
+**The new world** (decided 2026-12-14): wholly invented, Earth-sized, four
+inhabited continents (the Cold West, the Middle Lands, the Wide East, the
+Green South), two polar landmasses, 19 regions with approved names. Layout
+and names: `planning/new-world.md`; draft maps: `planning/world-draft/`;
+generator: `tools/worldgen/`. **The 15 unwritten books are written against
+this 19-region list, not the 16 Gazetteer units**: each nation's story is
+designed first (rule 5), then written. Order of work for the five finished
+books: `planning/fix-plan.md` (approved 2026-12-14).
+
 ## Status
 
 | # | Gazetteer (TSR) | New name | Status |
