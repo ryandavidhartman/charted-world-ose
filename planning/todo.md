@@ -12,12 +12,13 @@ Full plan and phases: `fix-plan.md`.
 2. (Done 2026-12-15, closed by the user) Gods book art and layout for the
    new chapter: 20 images + 6 spots placed, old art deleted, "In play"
    sections, "Pacts at a glance" table and "Choosing a patron" added.
-3. Rework the Pale Lords, Aelrhyn and the blade. DESIGN APPROVED
-   2026-12-15: see `ys-morath-rework.md` (Emperor Thalmorin, the Rod of
-   Eons). Sub-steps, in order:
-   a. (DONE 2026-12-15) GM's Book Part 2, chapter "The Pale Lords".
-   b. GM's Book Part 2, chapter "The Working of the Unending Crown".
-   c. GM's Book Part 4, "Aelrhyn's Blade" becomes "The Rod of Eons".
+3. Rework the Pale Lords, Aelrhyn and the blade. PRINCIPLE: less is
+   more (see `ys-morath-rework.md`). Sub-steps, in order:
+   a+b. (DONE 2026-12-15) GM's Book Part 2 chapters "The Pale Lords" and
+      "The Working of the Unending Crown": original text, with the waxen
+      look, Thalmorin, and the rod.
+   c. OPEN: the user chooses ONE power for the Rod of Eons; then rewrite
+      Part 4 "The Rod of Eons" (it still holds a rejected draft).
    d. Every other mention: GM's Book (gm, appendices, parts 1, 3, 6, 7,
       index, spread-list, narrator-profile), Player's Guides, the Gods book
       (3 mentions), `cosmology-decisions.md`, the website data.

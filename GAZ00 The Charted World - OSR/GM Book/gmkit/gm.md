@@ -57,7 +57,7 @@ The Maker raised the world, set its first peoples on it, and fell silent. For th
 
 ### The War of the Gods (3000 BC)
 
-Aelrhyn the White, last emperor of a dying Ys-Morath, attempted the **Working of the Unending Crown** to make his empire eternal, and it opened the gate that is **Yog-Sothoth**. Fire and ice ended Ys-Morath (see [The Working of the Unending Crown](#the-working-of-the-unending-crown)), and through the open gate the shock ran down into the roots of the world: **the Unmade woke**. Fire fell, the seas rose, the world tipped on its axis and the land began to come apart.
+Thalmorin the Last-Remembering, last emperor of a dying Ys-Morath, attempted the **Working of the Unending Crown** to make his empire eternal, and it opened the gate that is **Yog-Sothoth**. Fire and ice ended Ys-Morath (see [The Working of the Unending Crown](#the-working-of-the-unending-crown)), and through the open gate the shock ran down into the roots of the world: **the Unmade woke**. Fire fell, the seas rose, the world tipped on its axis and the land began to come apart.
 
 In their terror the surviving peoples cried out to anything that might save them, and something answered: **the gods were born** from those first prayers, each people's gods shaped by its own fears and hopes. Each pantheon fought the Unmade for its own people's corner of the world, and every creation myth remembers that war from where its people stood. The gods won, but could not destroy the Unmade, so they **bound** them with Elder Signs: Cthulhu drowned beneath the Sea of Ashmaw, Shub-Niggurath chained beneath the future Shattered Reach, Hastur cast out beyond the stars, Cthuga sealed in the realm of fire, and the gate of Yog-Sothoth shut. Ithaqua, which never slept, keeps the frozen north, and Nyarlathotep walks free. Ys-Morath's human sorcerer caste survived at the frozen edge.
 
@@ -104,7 +104,7 @@ The Ysari are an inhuman elder race, distantly related to the elves: ancient, be
 
 ### The Working of the Unending Crown
 
-- **Aelrhyn the White**, Four Hundred and Twelfth Emperor, bone-white, crimson-eyed and kept alive by sorcery, set out to make his dying empire eternal: a deliberate nod to Elric, including the irony that he destroyed his empire by trying to save it.
+- **Thalmorin the Last-Remembering**, Four Hundred and Twelfth Emperor, waxen, translucent and mirror-eyed like all his line, and kept alive by sorcery, set out to make his dying empire eternal, and destroyed it by trying to save it.
 - **The loophole.** Cthuga's pact granted fire while Ys-Morath endured, and every Ysari soul when it ended. If it never ended, the debt never came due, so the Ysari secretly bargained with Ithaqua for eternity.
 - **The gate.** To wall Ys-Morath off from time, the working opened the gate that is **Yog-Sothoth**.
 - **The failure.** Cthuga ruled the working a breach and took its due at once in fire. Ithaqua kept its bargain exactly: Ys-Morath would never end, so it froze it under the northern ice forever.
@@ -115,8 +115,8 @@ The Ysari are an inhuman elder race, distantly related to the elves: ancient, be
 
 - **The sleepers.** A few Ysari survive in Ithaqua's frozen library, the ice-locked halls of Ys, neither dead nor free. Cthuga claims every Ysari soul, but Ys-Morath never technically ended, so Ithaqua holds them: a stalemate between two Unmade.
 - **The sleepers' dreams** leak into the waking world. They want to finish the working properly, and they have been feeding the designs for dragon ships to Honor Island's Observatory in Corallis for generations, so a fleet will be ready when they wake.
-- **The Unending Crown** still rests on Aelrhyn's head, where he sits enthroned in frozen Ys: the ultimate artifact of the setting.
-- **Aelrhyn's blade**, bound with a fragment of Cthuga's fire, was flung across the world and is still hungry.
+- **The Unending Crown** still rests on Thalmorin's head, where he sits enthroned in frozen Ys: the ultimate artifact of the setting.
+- **The Rod of Eons**, Thalmorin's rod of office, was flung across the world. It will not let what it touches end, and keeps it as it was.
 - **The Binding.** The gods sealed each of the Unmade's prisons with Elder Signs. One, sealing Shub-Niggurath, was dug up by the Veyrecourt elves in 1700 BC, and the spawn that poured out carved the Shattered Reach. In 1000 AC the Binding is weakening.
 
 ### Ys-Morath's heirs
@@ -316,7 +316,7 @@ The world's great hidden truths, region by region. Each regional GM's Book expan
 | The world | Ys-Morath's working opened the gate of Yog-Sothoth and woke the Unmade; the gods were born of the war that followed. | The eldest priests of a few faiths; the Unmade |
 | The world | The Binding is weakening, and the cults of the Unmade know it. | The cults' inner circles |
 | The world | Vampirism began as a failed Ysari working for eternal life. | No one living |
-| The world | Aelrhyn's blade is real and loose in the world: in 995 AC a beggar offered it on Brinehold quay for three silver pieces. Every soul it takes, and at last its bearer's own, goes to Cthuga. Who carries it now is the referee's to decide. | No one; the oldest Morathine houses know what it does |
+| The world | The Rod of Eons is real and loose in the world: in 995 AC a beggar offered it on Brinehold quay for three silver pieces. What it saves stays as it was, wound and all, and its holder outlives everyone he loves. Who carries it now is the referee's to decide. | No one; the oldest Morathine houses know what it does |
 | The world | A true translation of the Necronomicon was sold in Callowmere in 990 AC to the moneylender Osric Pell, who died torn apart in the street in 991; the book vanished that night. Where it is now is the referee's to decide. | No one; Callowmere's sages know it was real |
 | The world | Ascension by worship is real but rare; Al-Sahir may be the next. | The gods |
 | Valdren | Before the Celtic gods, the Tuath worshipped Nekhara's gods in their Sabuti masters' temples. | The Sabuti |
@@ -412,11 +412,11 @@ Ys-Morath's final working wakes the Unmade, and the world begins to come apart. 
 
 | Date | Event |
 | --- | --- |
-| 3000 BC | **The Working of the Unending Crown.** Aelrhyn the White, Four Hundred and Twelfth Emperor of Ys-Morath, tries to make his dying empire eternal by walling it off from time. Ys-Morath's pact with Cthuga grants fire while the empire endures and every Ysari soul when it ends; the working is a loophole, sealed by a secret bargain with Ithaqua, so that it never ends. To reach outside time, it opens the gate that is Yog-Sothoth. |
+| 3000 BC | **The Working of the Unending Crown.** Thalmorin the Last-Remembering, Four Hundred and Twelfth Emperor of Ys-Morath, tries to make his dying empire eternal by walling it off from time. Ys-Morath's pact with Cthuga grants fire while the empire endures and every Ysari soul when it ends; the working is a loophole, sealed by a secret bargain with Ithaqua, so that it never ends. To reach outside time, it opens the gate that is Yog-Sothoth. |
 | 3000 BC | **Fire.** Cthuga rules the working a breach and takes its due at once: fire falls across the north and burns the empire's cities. The empire's bound dragons burn as the working's fire. |
-| 3000 BC | **Ice.** Ithaqua keeps its bargain exactly: it seals Ys-Morath, its capital Ys, its people and its bound horrors under the northern ice, preserved forever. Aelrhyn still sits enthroned there, wearing the Unending Crown. A few Ysari survive in Ithaqua's frozen library, not dead but sleeping and dreaming, their souls disputed between the two Unmade. |
+| 3000 BC | **Ice.** Ithaqua keeps its bargain exactly: it seals Ys-Morath, its capital Ys, its people and its bound horrors under the northern ice, preserved forever. Thalmorin still sits enthroned there, wearing the Unending Crown. A few Ysari survive in Ithaqua's frozen library, not dead but sleeping and dreaming, their souls disputed between the two Unmade. |
 | 3000 BC | Ithaqua also collects from the southern elves, who owed it for the Ysari arts they had dabbled in, and freezes their homeland into the southern icecap. |
-| 3000 BC | Aelrhyn's own blade, bound with a fragment of Cthuga's fire, is flung far across the world. |
+| 3000 BC | Thalmorin's rod of office, the Rod of Eons, is flung far across the world. |
 | 3000 BC | **The Unmade wake.** Through the open gate the shock runs down into the roots of the world, and the sleeping Unmade rise. Fire falls, the seas rise, the world tips on its axis and the land begins to come apart. |
 | 3000 BC | **The gods are born.** In their terror the surviving peoples cry out to anything that might save them, and something answers. Out of those first prayers the gods are born, each people's gods shaped by its own fears and hopes, its own sky and sea: the gods of the elves and dwarves, of the northern and southern humans, of the Xocani and Tolmani, of the beastmen. |
 | 3000 BC | **The War of the Gods.** Each pantheon fights the Unmade for its own people's corner of the world, and every creation myth remembers that war from where its people stood: the Northmen's gods slaying the frost giant Ymir, the Olympians casting the titans into the pit, the Celtic gods breaking the one-eyed Fomorians, the Eternal Sky driving Erlik Khan below, the akua rising out of Pō, the first night. The gods win. |

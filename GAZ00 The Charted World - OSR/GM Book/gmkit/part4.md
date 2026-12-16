@@ -68,55 +68,55 @@ A merchant asks one question of any shipyard: who is paying for the ships? A fle
 </div>
 </div>
 
-## Aelrhyn's Blade
+## The Rod of Eons
 
 <!-- opener: gm70_opener_blade.jpg -->
 <!-- where: - 3000 BC -->
-<!-- spot: the-third-sword gm71_spot_sailcloth.jpg -->
+<!-- spot: the-third-rod gm71_spot_sailcloth.jpg -->
 <!-- spot: foot gm155_spot_appraiser.jpg -->
 
 <div class="epigraph" markdown="1">
-It flew burning out of Ys, and it has not stopped burning.
+It flew out of Ys, and it has not stopped taking.
 
 A saying of the old Morathine houses of Veyrecourt. The fire-adept gave it to me free, which in his case meant he wanted to see my face.
 {: .attr }
 </div>
 
-When the Working broke and Ys went under the ice, they say, the last emperor's sword flew out of his hand and over the world, burning, and came down somewhere no one saw. The skalds put it in the sea. The Morathine put it in the south. The elves, as usual, will not say. All of them agree on one thing: there is a fire bound in the blade, and it is still hungry.
+When the Working broke and Ys went under the ice, they say, the last emperor's rod of office flew out of his hand and over the world, and came down somewhere no one saw. The skalds put it in the sea. The Morathine put it in the south. The elves, as usual, will not say. All of them agree on one thing: it is a rod of bronze and amber, and it was the Pale Lords' answer to the one thing they feared.
 
-I have been offered Aelrhyn's sword three times. I have kept the receipts.
+I have been offered the Emperor's rod three times. I have kept the receipts.
 
-### The first sword
+### The first rod
 
-In 982, in Vesthavn, a dealer in antiquities showed me a great black longsword in a whalebone case, cut with runes along its length, and asked four thousand gold pieces for it. It was very handsome. I had a dwarf of my acquaintance look at it before I said anything. She told me it was Deepcairn steel, about forty years old, and that the runes said, in her own tongue, *made for the northern trade*.
+In 982, in Vesthavn, a dealer in antiquities showed me a long bronze rod in a whalebone case, cut with glyphs along its length and set at the head with a lump of amber, and asked four thousand gold pieces for it. It was very handsome. I had a dwarf of my acquaintance look at it before I said anything. She told me it was Deepcairn bronze, about forty years old, that the amber was resin, and that the glyphs said, in her own tongue, *made for the northern trade*.
 
-### The second sword
+### The second rod
 
-In 989 an agent of a Veyrecourt prince offered me a second, which glowed red when it was drawn and was warm to the hand. He wanted ten thousand. I could not afford it, which was the best luck I had that year. I learned later that it was a perfectly good magic sword out of Caelanthe, with a spell of heat laid on it, worth perhaps a tenth of the price. The prince still owns it, and still shows it to guests.
+In 989 an agent of a Veyrecourt prince offered me a second, which glowed amber when it was raised and was warm to the hand. He wanted ten thousand. I could not afford it, which was the best luck I had that year. I learned later that it was a perfectly good magic rod out of Caelanthe, with a spell of light and warmth laid on it, worth perhaps a tenth of the price. The prince still owns it, and still shows it to guests.
 
-### The third sword
+### The third rod
 
-In the winter of 995, a beggar stopped me on Brinehold quay with a bundle of old sailcloth. Inside was a short blade, black and pitted as a cinder, without a mark on it. He wanted three silver pieces. It was warm, he said, in the middle of Frostmoon, and he held it out so I could feel it. I told him a sword that is warm in Frostmoon has been sleeping by somebody's fire, and I bought him a meal instead, and went home pleased with myself. I did not see him again.
+In the winter of 995, a beggar stopped me on Brinehold quay with a bundle of old sailcloth. Inside was a short rod of bronze, dull as an old coin, with a bead of dark amber at one end, and without a mark on it. He wanted three silver pieces. It was warm, he said, in the middle of Frostmoon, and he held it out so I could feel it. When I took the cloth from his hands it was the only warm thing in that street, and I put it down to the cold. I told him a rod that is warm in Frostmoon has been sleeping by somebody's fire, and I bought him a meal instead, and went home pleased with myself. I did not see him again.
 
 <div class="truth" markdown="1">
-**The third sword was real.** The blade the beggar offered Hesper for three silver pieces on Brinehold quay was Aelrhyn's own. Where it went after, and who carries it now, is the referee's to decide.
+**The third rod was real.** The rod the beggar offered Hesper for three silver pieces on Brinehold quay was the Rod of Eons itself. Where it went after, and who carries it now, is the referee's to decide.
 </div>
 
 ### What it costs
 
-I asked the Morathine adept, once, what the true blade would do to the man who carried it. He did not laugh, which was the only time.
+I asked the Morathine adept, once, what the true rod would do to the man who carried it. He did not laugh, which was the only time.
 
 <div class="voice" markdown="1">
-It is hungry, madam. It is always a little warm, and it grows hotter until it is fed, and the more it is fed the hotter it burns. What it kills does not go to the dead. It goes home. And when there is no one left to feed it, it eats the hand that holds it, and that goes home too.
+It will not let a thing end, madam. Point it at a man who is dying and he does not die. Point it at a hall that is burning and it does not fall. Every one of us has stood at a bedside and wanted exactly that, and the rod says yes. But what it keeps, it keeps as it was: the wound stays open and the fever stays high, and the keeping has no mercy in it. They beg, afterward. And the holder goes on, as the emperor did, while everyone he saved and everyone he loved is still there, and still asking.
 
 The Morathine fire-adept, Veyrecourt, 981 AC. Thrown in, unasked, with the rest of what I had paid for.
 {: .attr }
 </div>
 
-I did not ask him where home was. I have chosen, since, not to work it out.
+I did not ask him whether the emperor had begged. I have chosen, since, not to work it out.
 
 <div class="truth" markdown="1">
-**The adept is right.** Every soul the blade takes, and at last its bearer's own, goes to Cthuga, as Ys-Morath's pact always promised.
+**The adept is right.** Pointed at a creature, the Rod of Eons stops it from dying or ending: a creature reduced to 0 hit points or fewer stays alive at 1 hit point, and a fatal wound, disease or poison does not kill it, for as long as the holder wills it. But the creature is *kept*, exactly as it was. It cannot heal, rest or be cured by any means, and it feels everything the wound would have done. Only the holder's release, or the rod's destruction, lets it go, and then it dies as it should have. Pointed at an object or a place, it will not fall or burn. A holder does not age while carrying the rod. The emperor's long life was held in it; so, the old houses say, was the Working of the Unending Crown.
 </div>
 
 <div class="ledger" markdown="1">
@@ -131,9 +131,9 @@ I did not ask him where home was. I have chosen, since, not to work it out.
 <div class="lcol" markdown="1">
 **Seeds.**
 
-- In midwinter a beggar is found dead in a Brinehold alley, burned from the inside, with no fire anywhere near him.
-- A Morathine house offers the party a fortune to find "a warm sword" and bring it home unfed.
-- Someone has begun selling fakes of the fakes, in whalebone cases with painted runes. One buyer swears his is warm.
+- In midwinter a beggar is found in a Brinehold alley with a wound that should have killed him a week ago. He is still breathing, and he asks the watch, politely, to let him die.
+- A Morathine house offers the party a fortune to find "a warm rod" and bring it home, not used.
+- Someone has begun selling fakes of the fakes, in whalebone cases with painted glyphs. One buyer swears his is warm.
 </div>
 </div>
 

@@ -1,44 +1,32 @@
 # Ys-Morath rework: the Pale Lords, Thalmorin and the Rod of Eons
 
-Design approved by the user 2026-12-15 (todo item 3). Replaces the
-Moorcock-derived Aelrhyn / Elric material. Rule 4: start from real history.
+Todo item 3. Principle (user, 2026-12-15): **less is more**. Replace the
+Moorcock-derived names and looks; do not invent new social systems. Stormbringer
+was one powerful weapon, not the center of a society, and the rod is the same.
 
-## Historical model
-The First Emperor of Qin's quest for immortality, the Egyptian cult of
-preservation, and the Bronze Age collapse. The Pale Lords are bureaucrats of
-immortality, terrified of ending, who treat other peoples as raw material.
+## Decided
+- **Pale Lords:** keep the original story as written (sorcerer-rulers of the
+  north who kept humans as slaves and bred the beastmen, hunting a way never
+  to end). Only the look changes: tall, waxen-pale and translucent, silver
+  threads of preservation under the skin, eyes like mirrors with no color.
+- **Emperor:** **Thalmorin the Last-Remembering** (replaces Aelrhyn the White),
+  still the 412th of his line, still the one who walls the empire off from
+  time. Keeps the Unending Crown and the contractual loophole.
+- **Relic:** **the Rod of Eons**, a rod of bronze and amber (replaces the
+  sword). A scepter, NOT a mask (masks: Yeshkaru, the Mask of Qoreth,
+  Valdren's Shroud, Set, Aurelion's emperor, Nyarlathotep). Same story shape
+  as the old blade: flew from the emperor's hand when the Working broke; three
+  rods offered to Hesper, two fakes, the real one for three silver pieces on
+  Brinehold quay.
 
-## The Pale Lords
-- **Look:** tall, hairless, waxen-pale and faintly translucent, with fine
-  silver threads of preservation visible under the skin; eyes like mirrors,
-  no color. (Not bone-white skin and crimson eyes.)
-- **Practice, not cruelty for pleasure:** subject peoples paid taxes in years
-  of life and in memories, collected by officials. Ship-eating fleets, not
-  dragons. Their sin: they made ending the one crime.
-- Still elves who remade themselves (cosmology-decisions.md); the Ilvarethi.
+## Not allowed (already used by the Chaos Lords)
+Taking years (Ulmeth), memories (Qoreth) or names (Yeshkaru). No tax, tithe,
+Reckoners, Kept or Gallery: rejected 2026-12-15.
 
-## The emperor
-- **Thalmorin the Last-Remembering** (replaces Aelrhyn the White), 412th of
-  his line. An old, tidy administrator who has outlived his own court, not a
-  doomed pale youth.
-- Keeps: the Working of the Unending Crown (walling the empire off from
-  time), the contractual loophole (if the empire never ends the debt never
-  falls due), the Unending Crown still on his head in frozen Ys. The history
-  is retold through the tax-in-years practice.
-
-## The relic
-- **The Rod of Eons** (replaces Aelrhyn's Blade): a rod of bronze and amber,
-  the emperor's instrument of rule, with which every tax was levied. Pointed
-  at a person it draws a year of life or a memory out and stores it in the
-  amber. It flew from his hand when the Working broke and is loose in the
-  world.
-- "Three swords" becomes **three scepters**: two fakes, the real one a short
-  bronze rod offered for three silver pieces on Brinehold quay, warm in
-  midwinter, and whoever holds it feels briefly older.
-- Masks are NOT used (already in Yeshkaru, the Qoreth mask item, Valdren's
-  Shroud, Set, Aurelion's masked emperor, Nyarlathotep). Scepters appear
-  elsewhere only as Egyptian gods' weapons.
+## Open
+- **What the rod does** (one simple power). Not yet decided by the user.
+- Part 4 "The Rod of Eons" still holds a rejected draft of the power (time-
+  stilling) and must be rewritten once the power is chosen.
 
 ## Not changed by this item
 Cthuga, Ithaqua and Yog-Sothoth stay until the Unmade rework (todo item 7).
-The Ys-Morath tie to "fire, then ice" stays as is until then.
