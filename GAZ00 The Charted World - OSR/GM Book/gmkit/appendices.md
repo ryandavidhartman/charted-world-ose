@@ -26,7 +26,7 @@ The turning points of the Charted World's history, from the dawn of the sentient
 
 <div class="brief" markdown="1">
 
-<span class="d">3000 BC</span> **The Working of the Unending Crown.** Emperor Aelrhyn tries to make Ys-Morath eternal. Cthuga burns it, Ithaqua seals it under the northern ice, and the southern elves' homeland freezes with it.
+<span class="d">3000 BC</span> **The Working of the Unending Crown.** Emperor Thalmorin tries to make Ys-Morath eternal. Cthuga burns it, Ithaqua seals it under the northern ice, and the southern elves' homeland freezes with it.
 
 <span class="d">3000 BC</span> **The Unmade wake** and the world comes apart. From the survivors' prayers **the gods are born**, the Eternal Sky among them. They win the War of the Gods and bind the Unmade under Elder Signs; Nyarlathotep slips away.
 
@@ -228,11 +228,11 @@ Ys-Morath's final working wakes the Unmade, and the world begins to come apart. 
 
 | Date | Event |
 | --- | --- |
-| 3000 BC | **The Working of the Unending Crown.** Aelrhyn the White, Four Hundred and Twelfth Emperor of Ys-Morath, tries to make his dying empire eternal by walling it off from time. Ys-Morath's pact with Cthuga grants fire while the empire endures and every Ysari soul when it ends; the working is a loophole, sealed by a secret bargain with Ithaqua, so that it never ends. To reach outside time, it opens the gate that is Yog-Sothoth. |
+| 3000 BC | **The Working of the Unending Crown.** Thalmorin the Last-Remembering, Four Hundred and Twelfth Emperor of Ys-Morath, tries to make his dying empire eternal by walling it off from time. Ys-Morath's pact with Cthuga grants fire while the empire endures and every Ysari soul when it ends; the working is a loophole, sealed by a secret bargain with Ithaqua, so that it never ends. To reach outside time, it opens the gate that is Yog-Sothoth. |
 | 3000 BC | **Fire.** Cthuga rules the working a breach and takes its due at once: fire falls across the north and burns the empire's cities. The empire's bound dragons burn as the working's fire. |
-| 3000 BC | **Ice.** Ithaqua keeps its bargain exactly: it seals Ys-Morath, its capital Ys, its people and its bound horrors under the northern ice, preserved forever. Aelrhyn still sits enthroned there, wearing the Unending Crown. A few Ysari survive in Ithaqua's frozen library, not dead but sleeping and dreaming, their souls disputed between the two Unmade. |
+| 3000 BC | **Ice.** Ithaqua keeps its bargain exactly: it seals Ys-Morath, its capital Ys, its people and its bound horrors under the northern ice, preserved forever. Thalmorin still sits enthroned there, wearing the Unending Crown. A few Ysari survive in Ithaqua's frozen library, not dead but sleeping and dreaming, their souls disputed between the two Unmade. |
 | 3000 BC | Ithaqua also collects from the southern elves, who owed it for the Ysari arts they had dabbled in, and freezes their homeland into the southern icecap. |
-| 3000 BC | Aelrhyn's own blade, bound with a fragment of Cthuga's fire, is flung far across the world. |
+| 3000 BC | Thalmorin's rod of office, the Rod of Eons, is flung far across the world. |
 | 3000 BC | **The Unmade wake.** Through the open gate the shock runs down into the roots of the world, and the sleeping Unmade rise. Fire falls, the seas rise, the world tips on its axis and the land begins to come apart. |
 | 3000 BC | **The gods are born.** In their terror the surviving peoples cry out to anything that might save them, and something answers. Out of those first prayers the gods are born, each people's gods shaped by its own fears and hopes, its own sky and sea: the gods of the elves and dwarves, of the northern and southern humans, of the Xocani and Tolmani, of the beastmen. |
 | 3000 BC | **The War of the Gods.** Each pantheon fights the Unmade for its own people's corner of the world, and every creation myth remembers that war from where its people stood: the Northmen's gods slaying the frost giant Ymir, the Olympians casting the titans into the pit, the Celtic gods breaking the one-eyed Fomorians, the Eternal Sky driving Erlik Khan below, the akua rising out of Pō, the first night. The gods win. |

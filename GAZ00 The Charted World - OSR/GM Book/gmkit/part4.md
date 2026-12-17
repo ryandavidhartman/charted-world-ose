@@ -76,7 +76,7 @@ A merchant asks one question of any shipyard: who is paying for the ships? A fle
 <!-- spot: foot gm155_spot_appraiser.jpg -->
 
 <div class="epigraph" markdown="1">
-It flew out of Ys, and it has not stopped taking.
+It flew out of Ys, and what it touches does not end.
 
 A saying of the old Morathine houses of Veyrecourt. The fire-adept gave it to me free, which in his case meant he wanted to see my face.
 {: .attr }

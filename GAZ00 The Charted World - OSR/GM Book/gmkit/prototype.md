@@ -15,9 +15,9 @@ The Pale Lords did it. Every story agrees on that. They ruled the north before t
 
 ### The emperor who would not end
 
-His name was **Aelrhyn**, called the White, and he was the four hundred and twelfth of his line. I have that from a fire-adept of one of the old **Morathine** houses of Veyrecourt, who sold it to me for more than I paid for my first ship. The Morathine claim descent from the Pale Lords' human sorcerers, the ones who lived through the night, and for once a noble family's boast is true.
+His name was **Thalmorin**, called the Last-Remembering, and he was the four hundred and twelfth of his line. I have that from a fire-adept of one of the old **Morathine** houses of Veyrecourt, who sold it to me for more than I paid for my first ship. The Morathine claim descent from the Pale Lords' human sorcerers, the ones who lived through the night, and for once a noble family's boast is true.
 
-Aelrhyn was white as bone, with eyes like a fresh wound, and sorcery had kept him alive so long that no one remembered him young. His empire, **Ys-Morath**, was dying around him, as empires do. He set out to cure it of dying.
+Thalmorin was waxen and translucent like all his line, with eyes like mirrors, and sorcery had kept him alive so long that no one remembered him young. His empire, **Ys-Morath**, was dying around him, as empires do. He set out to cure it of dying.
 
 <div class="voice" markdown="1">
 Who kept the fire? We kept the fire, at the edge of the ice, when the Lords were gone. Whose fire was it? Not ours. Who will ask for it back? Do not say the name.
@@ -30,11 +30,11 @@ A catechism of an old Morathine house of Veyrecourt, copied in 981 AC. 340 gold 
 
 As a trader I admire the Working for its terms, if not for its results. The Pale Lords' sorcery was paid for by a power the Morathine call the Living Flame. Its contract was simple: fire for as long as Ys-Morath endured, and when Ys-Morath ended, every soul of the Pale Lords, owed in full.
 
-Read that clause twice. If the empire never ended, the debt never fell due. So Aelrhyn's sorcerers went quietly to a second party, the one northern sailors call the Wind that Walks, and bought eternity from it. Any Saltmere factor could have told them how that goes: cheat one creditor by borrowing from another, and you end up owing both.
+Read that clause twice. If the empire never ended, the debt never fell due. So Thalmorin's sorcerers went quietly to a second party, the one northern sailors call the Wind that Walks, and bought eternity from it. Any Saltmere factor could have told them how that goes: cheat one creditor by borrowing from another, and you end up owing both.
 
 ### Fire, then ice
 
-To wall his empire off from time, Aelrhyn opened a door. The Morathine word for it means "gate", and also "the one who is the gate", which I did not understand and was not encouraged to ask about.
+To wall his empire off from time, Thalmorin opened a door. The Morathine word for it means "gate", and also "the one who is the gate", which I did not understand and was not encouraged to ask about.
 
 The Living Flame called the Working a breach of contract and collected at once, in fire; the dragons the Pale Lords kept bound burned as its fuel. The Wind that Walks kept its bargain to the letter. Ys-Morath would never end, so it froze the empire, whole, under the northern ice, where it has not ended since.
 
@@ -48,19 +48,19 @@ The queen asked after you, by the way. I had not known she read my letters. She 
 </div>
 
 <div class="truth" markdown="1">
-The Pale Lords are the **Ysari**, an inhuman elder race kin to the elves. The Living Flame is **Cthuga**, the Wind that Walks is **Ithaqua**, and the gate Aelrhyn opened is **Yog-Sothoth**: all three are Unmade, powers older than the gods. Khaemthot's hymn is right; how the gods answered the fire is told in *The Binding*.
+The Pale Lords are the **Ysari**, an inhuman elder race kin to the elves. The Living Flame is **Cthuga**, the Wind that Walks is **Ithaqua**, and the gate Thalmorin opened is **Yog-Sothoth**: all three are Unmade, powers older than the gods. Khaemthot's hymn is right; how the gods answered the fire is told in *The Binding*.
 </div>
 
 ### The crown
 
-They say Aelrhyn sits enthroned in his frozen city still, with his crown on his head. That is the Unending Crown the Working is named for, and I have met three men who meant to go north and take it. I have met none who came back. As for his sword, which they say flew burning from the city, that is a story of its own, and I tell it in *Aelrhyn's blade*.
+They say Thalmorin sits enthroned in his frozen city still, with his crown on his head. That is the Unending Crown the Working is named for, and I have met three men who meant to go north and take it. I have met none who came back. As for his rod of office, which they say flew burning from the city, that is a story of its own, and I tell it in *The Rod of Eons*.
 
 <div class="truth" markdown="1">
-The story is true. Aelrhyn sits under the ice in frozen Ys, wearing the Unending Crown: the greatest artifact in the world, and still on its owner's head.
+The story is true. Thalmorin sits under the ice in frozen Ys, wearing the Unending Crown: the greatest artifact in the world, and still on its owner's head.
 </div>
 
 <div class="curtain" markdown="1">
-Aelrhyn is a deliberate nod to Michael Moorcock's Elric: the last emperor of a cruel, decadent elder race, who destroys his empire by trying to save it. Cthuga, Ithaqua and Yog-Sothoth come from *Deities & Demigods*' Cthulhu Mythos; the loophole is ours.
+Cthuga, Ithaqua and Yog-Sothoth come from *Deities & Demigods*' Cthulhu Mythos; the loophole is ours.
 </div>
 
 <div class="ledger" markdown="1">

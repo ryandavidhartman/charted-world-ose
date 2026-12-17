@@ -17,14 +17,14 @@ Design decisions, 2026-10-16/17. All are now applied in the Gods book, the Campa
 - **Other peoples' names for the Unmade** (decided 2026-11-21): the Greek titans of the pit (Kronos, Coeus, Crius, Oceanus) and Atlas, whose Binding is the sky he holds, are Unmade; Prometheus and Epimetheus are gods born in the War of the Gods, called titans only for their age. Surtur is the fire giants' face of **Cthuga** and Thrym the frost giants' face of **Ithaqua**; Ragnarok is the Binding failing. Giants themselves are a mortal race descended from the Ysari's beastmen, not Unmade.
 
 ## Demon lords replaced by the Mythos Unmade
-"No demon lords" means **only the demon lords of the OSE Demonic Grimoire** (the old GM's Book's fiends) and the Nine Hells. **Demons from Deities & Demigods are fine** and stay as written (Yeenoghu for the gnolls, Demogorgon, Orcus, Juiblex, Quaolnargn, demons in myths and spells). **Lolth** was one of them, but since 2026-12-05 she is a goddess, once a demon princess, raised by the prayers of the elves lost in the dark. Mapping of the Grimoire lords:
+"No demon lords" means **only the demon lords of the OSE Demonic Grimoire** (the old GM's Book's fiends) and the Nine Hells. **Demons from Deities & Demigods are renamed** (rule 7): Hargosh for the gnolls, Ommerath and Sepulgaar are done; **Juiblex and Quaolnargn still need new names**. Demons from real myths and spells stay. **Ixmorra** was one of them, but since 2026-12-05 she is a goddess, once a demon princess, raised by the prayers of the elves lost in the dark. Mapping of the Grimoire lords:
 - Infernus → **Cthuga** (the Morathine's fire-arts). Avaraz → **Ithaqua** (holds the Ysari sleepers).
 - Ghursag and Ooyxblix → **Shub-Niggurath**, chained beneath the Shattered Reach (seal cracked 1700 BC).
 - The working's breach → **Yog-Sothoth**.
 - Phranax (Ulzhai-Khan's lich patron) → **Hastur**.
 - Thanatos (Hollenfelder creed) and the corrupter of Nekhara → **Nyarlathotep**.
-- Bethgor (Maldred slave cult) → **Cthulhu's cult**. Drazoggoth → **Gruumsh** (a god).
-- **Sillith is split three ways:** **Tezcatlipoca** (a god: Xocani corruption, Itzaran, the Jaguar Clan, Gorzhul's Obsidian Fang); **Lolth** (a god: the underground elves and the Umbreth betrayal); **Nyarlathotep** (Nekhara, the Hollenfelders, the Veiled Master).
+- Bethgor (Maldred slave cult) → **Cthulhu's cult**. Drazoggoth → **Vashnak** (a god).
+- **Sillith is split three ways:** **Tezcatlipoca** (a god: Xocani corruption, Itzaran, the Jaguar Clan, Gorzhul's Obsidian Fang); **Ixmorra** (a god: the underground elves and the Umbreth betrayal); **Nyarlathotep** (Nekhara, the Hollenfelders, the Veiled Master).
 
 ## The Tuath: Valdren as Celts vs Rome (decided 2026-10-16)
 - The Traldar are fully Celtic. **Tuath** is their self-name; *Tuathia/Tuathians* are Aurelian exonyms. Valdren is the Celts-vs-Rome story.
@@ -35,7 +35,7 @@ Design decisions, 2026-10-16/17. All are now applied in the Gods book, the Campa
 
 ## New Gods book entries (2026-10-17)
 - **Aelvorn**, the Light Below: lesser god, Neutral, born 1104 BC of the shadow elves' prayers; his shamans (max 9th level) choose the kings and teach that he is older than the sun.
-- **Grokhar**, the Red King: demigod, Chaotic, the Painted Orcs' king (d. 1263 BC) raised by their worship; feuds with Gruumsh's cult.
+- **Grokhar**, the Red King: demigod, Chaotic, the Painted Orcs' king (d. 1263 BC) raised by their worship; feuds with Vashnak's cult.
 
 ## The Gods of Amaret (2026-10-17)
 - New Gods book chapter, placed after the Oasis Cities. Since the Gods book became referee-only (2026-10-27) it names Nekhara and Nyarlathotep outright; the *Player's Guide* keeps the veil (Amaret's gods came from "a lost homeland whose people forgot them").

@@ -62,7 +62,7 @@ SPOTS = {  # non-statted ### title -> spot
   'Qoreth': '281_spot_qoreth', 'Yeshkaru': '282_spot_yeshkaru', 'Ulmeth': '283_spot_ulmeth'}
 PORTRAIT_ALIASES = {  # older spots that already show the being
   'Thor': '13_spot_thor', 'Pele': '14_spot_pele', 'Quetzalcoatl': '16_spot_quetzalcoatl',
-  'The Eyeless Witch of the Marsh': '20_spot_eyeless_witch', 'Allat': '21_spot_allat', 'Thrunvald': '23_spot_thrunvald',
+  'Allat': '21_spot_allat', 'Thrunvald': '23_spot_thrunvald',
   'Vashnak': '24_spot_vashnak', 'Athena': '25_spot_athena', 'Raven': '27_spot_raven', 'Māui': '28_spot_maui',
   'Dagda': '29_spot_dagda', 'Erlik Khan': '30_spot_erlik_khan', 'Mictlantecuhtli': '31_spot_mictlantecuhtli',
   'Ra': '38_spot_ra', 'Anubis': '39_spot_anubis', 'Set': '40_spot_set', 'Scáthach': '41_spot_scathach',
@@ -70,7 +70,7 @@ PORTRAIT_ALIASES = {  # older spots that already show the being
   'Nyarlathotep': '35_spot_nyarlathotep'}
 MAJOR = {'Ra'}  # laid out like a greater god (half-page portrait) despite a lower tier: Amaret's king
 TIER = re.compile(r'· <em>(Greater god|Lesser gods?|Demigods?|Titans?|Heroe?s?)\b')
-NO_SEARCH = {'Set', 'Death', 'Hate', 'Pan', 'Heng', 'Math', 'Tyche', 'Nike'}  # index: common words, home page only
+NO_SEARCH = {'Set', 'Pan', 'Heng', 'Math', 'Tyche', 'Nike'}  # index: common words, home page only
 
 def slug(value, separator='-'):
     v = re.sub(r'[^\w\s-]', '', value.lower()).strip()
@@ -301,11 +301,10 @@ for name, sid, tier, title, num in beings:
 # powers described in full but not in the stat-block format, and other names a referee looks up
 for term, names, gloss, home in [
         ('The Judge of the Dead', ['Judge of the Dead'], "Kesaria's lord of the dead; demigod, The Lords of Death.", 'the-judge-of-the-dead'),
-        ('The Collector', ['Collector'], 'The Lords of Death\'s agent among the living, honored in Callowmere as Death.', 'the-collector'),
-        ('Ashkarra', ['Ashkarra'], 'Mother of evil dragons; The Dragon Powers.', 'tiamat'),
-        ('Orvathen', ['Orvathen'], 'King of the good dragons; The Dragon Powers.', 'bahamut'),
+        ('The Collector', ['Collector'], 'The Lords of Death\'s agent among the living, honored in Callowmere as Mot.', 'the-collector'),
+        ('Kethrazar', ['Kethrazar'], 'Mother of evil dragons; The Dragon Powers.', 'kethrazar'),
+        ('Orvathen', ['Orvathen'], 'King of the good dragons; The Dragon Powers.', 'orvathen'),
         ('The Founders', ['Founders'], "Veyre's undead wizard-founders, honored in the Halls; The Lords of Order and the Chaos Lords.", 'the-founders'),
-        ('The Eyeless Witch of the Marsh', ['Eyeless Witch'], "A wizard power of the Mirefen; The Gods of Callowmere.", 'the-eyeless-witch-of-the-marsh'),
         ('Inpu', [], 'See Anubis.', None)]:
     ENTRIES.append({'term': term, 'names': names, 'gloss': smarten(gloss), 'home': home})
 PATTERNS = [(k, re.compile(r'(?<![\w-])' + re.escape(plain(n)).replace(r'\ ', r'\s+') + r'(?![\w-])'))

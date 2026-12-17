@@ -60,9 +60,9 @@ Save the original with its numbered file name into `../images/`, then run `pytho
 
 ## Decisions already made
 
-- **Regions:** Ierendi (Hawaiian, new), Ethengar (Tengri, new), Ylaruam (Oasis Cities and the Path of the Lamp, new), Thothia (Egyptian), Alfheim, Rockhome, the Five Shires and the Broken Lands (Nonhumans' Deities), Heldann and the northern kingdoms (Norse), Thyatis, Minrothad and the Karameikan nobility (Greek), Karameikos natives (Celtic), Atruaghin Clans (American Indian), Thanegioth (Central American), Glantri (Melnibonéan: the Lords of Law and Chaos), Darokin (Nehwon, plus temples of many lands). The Unmade (the Cthulhu Mythos) is a cross-region chapter of bound, sleeping, or secretly-worshipped beings rather than a single land's pantheon.
+- **Regions:** Ierendi (Hawaiian, new), Ethengar (Tengri, new), Ylaruam (Oasis Cities and the Path of the Lamp, new), Thothia (Egyptian), Alfheim, Rockhome, the Five Shires and the Broken Lands (Nonhumans' Deities), Heldann and the northern kingdoms (Norse), Thyatis, Minrothad and the Karameikan nobility (Greek), Karameikos natives (Celtic), Atruaghin Clans (American Indian), Thanegioth (Central American), Glantri (Melnibonéan: the Lords of Law and Chaos), Callowmere (the Phoenician and Carthaginian gods, plus temples of many lands). The Unmade (the Cthulhu Mythos) is a cross-region chapter of bound, sleeping, or secretly-worshipped beings rather than a single land's pantheon.
 - Atruaghin replaces the book's Hiawatha, as a demigod.
-- Moorcock's and Leiber's named heroes are removed. Leiber's two wizards appear as the Seven-Eyed Gossip (Glantri) and the Eyeless Witch of the Marsh (Darokin). The Gods of Lankhmar are renamed the Old Gods of the City.
+- Moorcock's and Leiber's material has been removed. The Nehwon chapter was replaced on 2026-12-16 by the twelve Phoenician and Carthaginian gods of Callowmere.
 - The thirteen lesser lords of Chaos have invented stats and pacts.
 - **Label anything not from *Deities & Demigods*** as new, invented, or a suggested house rule.
 - Real faiths (Hawaiian, Tengri, Native, Aztec and Maya) are treated respectfully; the book's darkest details (such as Tlaloc's child sacrifices) are left out.

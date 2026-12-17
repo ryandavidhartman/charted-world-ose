@@ -185,7 +185,7 @@ Colors and fonts stay within the house style (cream `#fbf6ea`, dark red
 | **Quoted voices** | Everyone she collected | Indented, italic, a thin dark-red rule at the left; an attribution line beneath in small caps | Every quote is attributed: who, where, when, and, wherever it is fun, what it cost. Up to ~150 words. |
 | **Khaemthot's letters** | The scribe | A quoted voice with a small ibis mark and a dateline ("Edrenne, Windmoon 997") | Always dated, so the arc can be read in order. |
 | **The truth** | The book itself, for the referee | A boxed panel, dark-red border, slightly darker cream fill, heading *The truth* in Uncial | Always canon. Short, plain, no narrator voice. Follows any narrator or quote that is wrong in a way that matters; not needed for harmless color. |
-| **Behind the curtain** | Us, the designers | A small panel in smaller type with a thin gray rule, heading *Behind the curtain* | Sources and inspirations (Elric, the Mythos, the original Gazetteers). Optional reading; never canon. |
+| **Behind the curtain** | Us, the designers | A small panel in smaller type with a thin gray rule, heading *Behind the curtain* | Sources and inspirations (the Mythos, the original Gazetteers). Optional reading; never canon. |
 | **Rules** | The book itself | Plain body text, as now | No narrator, no quotes. Part VII, the appendices, and any rule that appears elsewhere. |
 
 **Writing conventions.**
@@ -275,9 +275,8 @@ These show the voices; they are not final book text.
 
 **Behind the curtain:**
 
-> **Behind the curtain.** Aelrhyn the White is a deliberate nod to Michael
-> Moorcock's Elric: the last emperor of a cruel, decadent elder race who
-> destroys his empire by trying to save it.
+> **Behind the curtain.** Cthuga, Ithaqua and Yog-Sothoth come from *Deities &
+> Demigods*' Cthulhu Mythos; the loophole is ours.
 
 ## Decided (2026-10-29)
 

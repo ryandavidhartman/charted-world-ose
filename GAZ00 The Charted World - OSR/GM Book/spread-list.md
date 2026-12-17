@@ -57,7 +57,7 @@ Cosmology first, so that every later spread can lean on it.
 8. **The council of the dead** (2 pp). *Where the dead go, and who comes for
    them:* the Lords of Death sit as one council, the Collector carries out
    its decrees, and every undead is a soul cheating the council.
-9. **The dragons' grudge** (2 pp). *Ashkarra and Orvathen,* born of
+9. **The dragons' grudge** (2 pp). *Kethrazar and Orvathen,* born of
    dragonkind's own prayers, and what both remember of Ys-Morath.
 10. **Small gods of springs and doorways** (2 pp). *Spirits:* born of every
    prayer too small to raise a god, bargained with rather than worshipped;
@@ -76,7 +76,7 @@ text, a sentence each, pointing to Appendix A), so nothing is lost.
      to the Working, whose ritual it shows.)
    - **The Working of the Unending Crown.** *The emperor who tried to cheat
      death* (the prototype, with its crown-and-sword section cut to the crown
-     only, since the blade gets its own spread in Part IV).
+     only, since the rod gets its own spread in Part IV).
 2. **The kin who never speak of it** (2 pp, 3000–1800 BC). *How the elves
    survived their kinship with the Ysari:* the southern homeland frozen as
    Ithaqua's debt, the split over Ysari arts, Thalorien leading the
@@ -158,7 +158,7 @@ opening's full-bleed map is added at the final layout (step 5), since
 
 1. **What the Ice Kept** (2 pp). *The sleepers and the dragon ships* (the
    prototype's second spread).
-2. **Aelrhyn's blade** (2 pp). *The hungry sword:* where it fell, the three
+2. **The Rod of Eons** (2 pp). *The rod that will not let things end:* where it fell, the three
    fakes Hesper was offered, and what carrying the real one costs.
 3. **Fragments of eternity** (2 pp). *The Ysari rituals that still tempt:*
    vampirism born of a failed working on slaves, Vellodrin's beast-men, and
@@ -230,8 +230,8 @@ NPC shaman classes go to Appendix D (`gmkit/appendices.md`).
    neighborhood, as above.
 2. **The god with no name** is a Part V mystery, the one the book solves
    in a truth box, just before *The letter that never came*.
-3. **The crown and the sword**: the Working keeps only the crown and
-   points to IV.2, *Aelrhyn's blade*, which owns the sword (done in
+3. **The crown and the rod**: the Working keeps only the crown and
+   points to IV.2, *The Rod of Eons*, which owns the rod (done in
    `gmkit/prototype.md`).
 
 ## Decided (2026-11-08)

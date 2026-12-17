@@ -8,8 +8,8 @@
 # build.py reads this file, finds every page each entry appears on, and sets the
 # index at the back of the book. Lines starting with # are ignored.
 
-Aelrhyn the White | Aelrhyn | The 412th and last Emperor of Ys-Morath, whose Working sealed his empire under the ice; he sits there still, crowned. | The Working of the Unending Crown | AYL-rin
-Aelrhyn's blade | Aelrhyn's blade; Aelrhyn's Blade | The emperor's own sword, bound with a fragment of Cthuga's fire and flung across the world in 3000 BC. It still burns. | Aelrhyn's Blade | AYL-rinz
+Thalmorin the Last-Remembering | Thalmorin | The 412th and last Emperor of Ys-Morath, whose Working sealed his empire under the ice; he sits there still, crowned. | The Working of the Unending Crown | thal-MOR-in
+Rod of Eons | Rod of Eons | The emperor's rod of office, flung across the world in 3000 BC. It will not let what it touches end, and keeps it as it was. | The Rod of Eons
 Aelvorn | Aelvorn; Light Below | The Light Below: the shadow elves' own god, born of their prayers in the dark (1104 BC). His shamans choose their kings. | A God Made in the Dark | AYL-vorn
 Tiyanet | Tiyanet | Young queen of Amaret: in truth Set's centuries-old daughter, part vampire and part giant spider. | The Black Weaver's Master | tee-YAH-net
 Akua | akua | The gods of Corallis's islands, served by the kahuna. |  | ah-KOO-ah
@@ -41,7 +41,7 @@ Callowmere, Republic of | Callowmere; Callowmerian | Merchant republic of every 
 Cassian Marcellan | Cassian | Aurelian wizard who led the revolt against Caelanthe (2 BC); murdered by Andrion, who blamed his madness. | The First Crown
 Cinderholm | Cinderholm | Volcanic isle of Saltmere where Maldred founded his landing and lies entombed.
 Coldbridge | Coldbridge | Callowmere town on the edge of the Shattered Reach, sacked by Slobbertusk in 523 AC.
-Collector, the | Collector | The power Callowmere honors as Death, said to keep a ledger of the hours. | The Council of the Dead
+Collector, the | Collector | The power Callowmere honors as Mot, said to keep a ledger of the hours. | The Council of the Dead
 Corallis, Kingdom of | Corallis; Corallian; Corallians | Free island realm of convicts' heirs and privateers, ruled by a Fire-King and Fire-Queen chosen by ordeal.
 Corathen | Corathen | The wizard who became the first Emperor of Caelanthe (c. 1000 BC).
 Laevenar | Laevenar | Chief of the elven gods.
@@ -193,7 +193,7 @@ Thessara | Thessara; Thessaran | Southern empire the Aurelians fled; it destroye
 Thirteen of Every Kind | Thirteen of Every Kind | Thirteen perfect specimens of every kind of animal, who come to its aid when it is gravely wronged.
 Thorvast XV | Thorvast | King of Deepcairn.
 Thoth | Thoth | Nekharan god of writing, whom Khaemthot serves.
-Ashkarra | Ashkarra | Queen of the evil dragons, who holds a grudge against the Ysari for enslaving her dragons. | The Dragons' Grudge
+Kethrazar | Kethrazar | Queen of the evil dragons, who holds a grudge against the Ysari for enslaving her dragons. | The Dragons' Grudge
 Tolmani | Tolmani | Southern people shattered by the Xocani (2800 BC); ancestors, in part, of the Tavoruk clans. |  | tol-MAH-nee
 Tolugai Khan | Tolugai | Torghul khan who died besieging Hjalvik (926 AC).
 Torghul Khanate | Torghul | Horse clans of the steppe, newly united under Orghai Khan. |  | TOR-gool
@@ -204,7 +204,7 @@ Tuath | Tuath | The Celtic native people of Valdren. | The Song of the Hound | T
 Tuathia | Tuathia | Outsiders' name for the Tuath's land: Aurelion's protectorate from 900 AC, the March of Valdren from 970 AC.
 Ulzhai-Khan | Ulzhai-Khan | Traitor-khan who rose as Hastur's lich (1688 BC) and broods in the Shattered Reach. |  | ool-ZHY KHAHN
 Umbreth | Umbreth | City of the underground elves, built around Ixmorra's temple and drowned in lava (1290 BC). |  | UM-breth
-Unending Crown | Unending Crown | Aelrhyn's crown, the greatest artifact in the world, still on his head under the ice. | The Working of the Unending Crown
+Unending Crown | Unending Crown | Thalmorin's crown, the greatest artifact in the world, still on his head under the ice. | The Working of the Unending Crown
 Unmade, the | Unmade | The powers beneath the world from before the gods: bound, but not destroyed. | The Things That Were Never Made
 Valdren, March of | Valdren | A Celtic land being remade by Aurelion, ruled by Duke Aurek.
 Vellodrin | Vellodrin | Renegade wizard whose beast-man army invaded Sylvaine for an Ysari ritual (550 AC). |  | veh-LOH-drin
@@ -213,11 +213,11 @@ Veyre, Lord | Lord Veyre | Founder of the Republic of Veyrecourt (829 AC).
 Veyrecourt | Veyrecourt; Veyrean; Veyreans | Principalities of wizard-princes, walking Ys-Morath's road. | The War on Heresy | VAIR-kort
 Voice of the Founders | Voice of the Founders | The hidden cabal of wizard-princes whose visions reach the Keepers.
 War of the Gods | War of the Gods | The newborn gods' war on the waking Unmade (3000 BC). | The Binding
-Working of the Unending Crown | Working of the Unending Crown | Aelrhyn's attempt to wall Ys-Morath off from time, which woke the Unmade (3000 BC). | The Working of the Unending Crown
+Working of the Unending Crown | Working of the Unending Crown | Thalmorin's attempt to wall Ys-Morath off from time, which woke the Unmade (3000 BC). | The Working of the Unending Crown
 Xocani | Xocani | The southern jungle empire, turned from within by Tezcatlipoca. | The Jungle Empire | shoh-KAH-nee
 Yog-Sothoth | Yog-Sothoth | The gate and the Key: the Unmade the Working opened to reach outside time. |  | yog-SOH-thoth
 Odalie | Odalie | Goddess of the halflings of the Five Hollows.
-Ys | Ys | Ys-Morath's capital, frozen under the northern ice, where Aelrhyn still sits enthroned. | What the Ice Kept | EESS
+Ys | Ys | Ys-Morath's capital, frozen under the northern ice, where Thalmorin still sits enthroned. | What the Ice Kept | EESS
 Ys-Morath | Ys-Morath | The empire of the Ysari sorcerers, sealed under the northern ice in 3000 BC. | The Pale Lords | eess-MOR-ath
 Ysari | Ysari; Pale Lords | The Pale Lords, sorcerers of Ys-Morath: elves who remade themselves by sorcery. | The Pale Lords | ee-SAR-ee
 Konrad von Raske | Konrad von Raske; von Raske | Baron of the Iron Crow Barony in Valdren, who lost three armies in the Five Hollows (989 AC).
@@ -247,7 +247,6 @@ Heng | Heng | Clan god of thunder, rain and luck (Tavoruk).
 Hermes | Hermes | Greek god of trade, thieves and messengers; Saltmere's and the merchants' patron.
 Hotoru | Hotoru | Clan god of wind, weather and crops (Tavoruk).
 Kāne | Kāne | Akua of creation, sky and fresh water (Corallis). |  | KAH-neh
-Kos | Kos | Nehwon god of doom, battle and courage (Callowmere).
 Loki | Loki | Norse god of mischief and strife.
 Lono | Lono | Akua of rain, farming and peace (Corallis).
 Lugh | Lugh | Celtic god of skill and kingship, who taught Cú Chulainn war. |  | LOO
@@ -269,7 +268,6 @@ Yarhibol | Yarhibol | Oasis god of the sun, sacred springs and oracles (Qasirah)
 Zeus | Zeus | Chief of the Greek gods: sky, rule and law.
 Tikkazul | Tikkazul | God of the kobolds: mining and ambush.
 Goibhnie | Goibhnie | Celtic smith-god, who forged Cú Chulainn's arms. |  | GUV-nyeh
-Old Gods of the City | Old Gods of the City | Callowmere's mummified guardians, who rise only when the city faces grave danger; honored out of fear.
 Judge of the Dead | Judge of the Dead; judge of the dead | Kesaria's lord of the dead, who sits on the council and keeps a ledger of every soul's deeds; he can be argued with.
 # ---- added 2026-12-05 (second review) ----
 Stallion Clan | Stallion Clan | The Tavoruk clan whose elder told Hesper the tale of the jaguar at a horse-fair (992 AC). | The King Who Became a God

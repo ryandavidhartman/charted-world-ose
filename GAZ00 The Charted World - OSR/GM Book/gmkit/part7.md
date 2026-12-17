@@ -26,7 +26,7 @@ Which powers each people honors, for quick reference. *Gods of the Charted World
 | Qasirah | The gods of the Oasis Cities; the Path of the Lamp | Bel, Yarhibol, Allat, Manat | The Oasis Cities and the Path of the Lamp |
 | Caelanthe | The Lords of Order and the Four Courts | Ilvane the Even Hand; Anemar of the winds; Ashkarun of fire, a heresy | The Lords of Order and the Chaos Lords |
 | Veyrecourt | Pacts with the Lords of Order and the Chaos Lords; clerics outlawed | Qoreth, Yeshkaru, Ulmeth; the Founders | The Lords of Order and the Chaos Lords |
-| Callowmere | The Nehwon gods, and every faith besides | Death, Kos, the Old Gods of the City; Hermes, Tyche and Manannan among merchants | The Gods of Callowmere; The Greek Gods; The Celtic Gods |
+| Callowmere | The Phoenician gods, and every faith besides | Baal Hammon, Tanit, Melqart, Mot; Hermes, Tyche and Manannan among merchants | The Gods of Callowmere; The Greek Gods; The Celtic Gods |
 | Corallis | The akua of the isles; settlers' gods | Pele, Kanaloa, Kāne, Lono | The Akua of the Isles |
 | Saltmere | The Greek gods; the elven and dwarven beliefs; Maldredism | Poseidon, Hermes; Nerisael, Yrranel, Thrunvald, Ptah | The Greek Gods; Nonhumans' Deities; The Gods of Amaret |
 | Torghul | The Eternal Sky | Tengri, Etügen, Ülgen, Erlik Khan | The Eternal Sky |
@@ -83,7 +83,7 @@ The Charted World uses the core rules' own tools instead of the general skills s
 | --- | --- | --- |
 | Lawful | Lawful only | Demeter, Tavoruk and Quetzalcoatl also take Neutral clerics |
 | Chaotic | Chaotic only | Hel and Tobadzistsini also take Neutral clerics |
-| Neutral | Any alignment | No Chaotic clerics: Zeus, Apollo, Idun, Isis, Nephthys, Seker, Aglibol, Etügen, Hotoru, the Snake-Man, Laevenar, Yrranel, Nerisael, Anemar, Kos. No Lawful clerics: Bast, Coyote. Neutral clerics only: Ra, Geb, Orrunhal, Aelvorn |
+| Neutral | Any alignment | No Chaotic clerics: Zeus, Apollo, Idun, Isis, Nephthys, Seker, Aglibol, Etügen, Hotoru, the Snake-Man, Laevenar, Yrranel, Nerisael, Anemar, Melqart, Kothar-wa-Khasis. No Lawful clerics: Bast, Coyote. Neutral clerics only: Ra, Geb, Orrunhal, Aelvorn |
 
 ### Names and languages
 

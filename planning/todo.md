@@ -17,25 +17,37 @@ Full plan and phases: `fix-plan.md`.
    a+b. (DONE 2026-12-15) GM's Book Part 2 chapters "The Pale Lords" and
       "The Working of the Unending Crown": original text, with the waxen
       look, Thalmorin, and the rod.
-   c. OPEN: the user chooses ONE power for the Rod of Eons; then rewrite
-      Part 4 "The Rod of Eons" (it still holds a rejected draft).
-   d. Every other mention: GM's Book (gm, appendices, parts 1, 3, 6, 7,
-      index, spread-list, narrator-profile), Player's Guides, the Gods book
-      (3 mentions), `cosmology-decisions.md`, the website data.
-   e. Art that shows the old design (bone-white lords, black sword: Ys opener
-      and plate, blade opener and spots).
-4. Rename the 17 D&D/WotC-originated gods (Tiamat, Bahamut, Corellon,
-   Rillifane, Deep Sashelas, Moradin, Dumathoin, Abbathor, Yondalla, Garl
-   Glittergold, Gruumsh, Maglubiyet, Kurtulmak, Lolth, Yeenoghu, Demogorgon,
-   Orcus) and the 11 extra D&D deities (Clanggedin, Hruggek, Grolantor,
-   Vaprak, Laogzed, Skerrit, Skoraeus Stonebones, Semuanya, Eadro,
-   Blibdoolpoolp, Sekolah): keep each role, give a new original name, new
-   look and story. Names approved one by one first. Old plan:
-   `archive/NEXT_STEPS.md` item 17.
-5. Decide whether to restore Darnizhaan's hook (last god of a lost empire,
-   kept alive by one worshipper) under a new name.
+   c. (DONE 2026-12-15) Rod of Eons: power A, "will not let a thing end";
+      what it saves stays as it was, wound and all. Part 4 rewritten.
+   d. (DONE 2026-12-15) Every other mention: GM's Book, Gods book, planning
+      docs, website (nothing to change), Player's Guides (nothing to
+      change). DECIDED: the Pale Lords' dragons are KEPT; change none.
+   e. (DONE 2026-12-15) Four images redone and processed into `img/`: gm27, gm70, gm71, gm155. User approved them as they are. Next: rebuild the GM's Book to check.
+4. Rename the D&D/WotC gods. DONE (names approved 2026-12-14, applied to the
+   live books; table in `archive/name-mapping.md` sections G and G2).
+   Tiamat's new name Ashkarra was changed to **Kethrazar** on 2026-12-15
+   (it clashed with Ashkarun). REMAINING: Juiblex and Quaolnargn (D&D
+   demons, now only in `cosmology-decisions.md` line 20) need new names;
+   approve each name first.
+5. Darnizhaan's hook: RESTORED 2026-12-15 as **Oshkhaleth** (Lesser god,
+   Veyrecourt chapter of the Gods book, p. 237; portrait 285 in place).
+   The old name and stats came from Deities & Demigods; the hook is ours.
 6. Phase A item 2: replace the Leiber material (Gods of Callowmere,
    including the Eyeless Witch).
+   DECIDED 2026-12-15: replace the Nehwon chapter with the Phoenician and
+   Carthaginian pantheon (real mythology; Callowmere is a merchant republic
+   like Tyre and Carthage). Next: choose the gods and map them to the old
+   slots, one at a time; drop the Eyeless Witch and all Leiber names.
+   APPROVED LIST (12): Baal Hammon (Greater), Tanit, Melqart, Astarte, Eshmun,
+   Reshef, Yam, Mot, Kothar-wa-Khasis, Baal Saphon (Lesser), Elissa and the
+   Pataikoi (Demigods). No Moloch. Tiers and alignments settled per entry.
+   PROGRESS 2026-12-15 (new chapter in `gods.md`, Callowmere): opening
+   (intro, merchant faith, Thieves' Guild, House of Shields) and entries
+   Baal Hammon, Tanit, Melqart, Astarte, Eshmun, Reshef, Yam, Mot, Kothar-wa-Khasis, Baal Saphon, Elissa, the Pataikoi are IN (all 12 written)
+   (Mot sits before the old Death entry, which is deleted with the other
+   Nehwon entries). The old Nehwon entries and creatures (14 + 10) were DELETED
+   2026-12-16 (backup: scratchpad only). TO DO: decide on Callowmere creatures; (Saint Vesk/Teodric lines DONE: now Melqart and Eshmun); (Death/Collector cross-ref DONE: now Mot); (line 172 note and line 72 DONE and line 58 DONE); (`build.py` edits DONE 2026-12-16, incl. stale Kethrazar/Orvathen anchors; old art 230-242 and 20_spot_eyeless_witch still in `img/`); GM's
+   Book and Player's Guide mentions of Kos and Nehwon (EDITED 2026-12-16 in part1/3/6/7, index, pg.md; website had none; books not yet rebuilt; `gm.md` is an archive and was left alone); (DONE 2026-12-16: portraits for all 12; Gods book rebuilt, 282 pp.; Quick Reference Callowmere table rewritten 2026-12-16, PDF not yet rebuilt) (prompts written 2026-12-16: `gods/source/Gods_of_the_Charted_World_Art_Prompts_6.txt`, files 286-297; rendered and processed into `img/` 2026-12-16; Pataikoi redone and approved); rebuild.
 7. Phase A item 3: rework the Unmade (Derleth and Lovecraft).
 8. Phase A item 4: rewrite the gods' stats and prose independent of
    *Deities & Demigods*.

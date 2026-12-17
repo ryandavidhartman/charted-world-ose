@@ -649,7 +649,7 @@ My father died in his bed in 974 AC, on the island where I was born. I was home 
 
 Late in the night I looked up and there was someone in it. A traveler, I thought, in a gray cloak, waiting out the rain. I remember that I nodded, and that the stranger nodded back. I do not remember the face, though I have tried for twenty-six years. When I looked again my father had gone, and so had the stranger, and the chair was empty, and the rain had stopped.
 
-I have since learned that this is a common story. In Callowmere, which honors it as a god, it is called Death. Elsewhere it has no name at all, only a chair by the door. The sages call it **the Collector**, and say it keeps a ledger of the hours: so many souls, at such a time, in such a place. I have kept ledgers all my life. I find I do not mind the thought of my father's name written in a careful hand, in a book that balances.
+I have since learned that this is a common story. In Callowmere, which honors it as a god, it is called Mot. Elsewhere it has no name at all, only a chair by the door. The sages call it **the Collector**, and say it keeps a ledger of the hours: so many souls, at such a time, in such a place. I have kept ledgers all my life. I find I do not mind the thought of my father's name written in a careful hand, in a book that balances.
 
 <div class="truth" markdown="1">
 **The Collector is the council's agent.** It carries out the dying the Lords of Death decree, neither cruel nor kind, patient with the dying and unyielding with cheats. It rarely fails. The god Callowmere honors as Death is the Collector. The sages have guessed as much, and the Mysteries of Hades' highest initiates know the council has an agent, but no mortal knows for certain that the two are one.
@@ -674,7 +674,7 @@ It is not for the dead, you understand. It is so that someone has said them. Osi
 
 **Who would kill to keep it.** Few; but every undead thing has reason to fear those who know, and the Mysteries of Hades guard their upper grades closely.
 
-**Echoes.** Valdren (the Mysteries of Hades); Callowmere (Death); Amaret (Osiris and the reading of the names); Kesaria (the Judge of the Dead).
+**Echoes.** Valdren (the Mysteries of Hades); Callowmere (Mot); Amaret (Osiris and the reading of the names); Kesaria (the Judge of the Dead).
 
 </div>
 <div class="lcol" markdown="1">
@@ -705,14 +705,14 @@ Dragons, the sages agree, have gods of their own. They were born, like every oth
 
 ### The mother of the hoard
 
-The first is **Ashkarra**, the mother of the evil dragons, many-headed, her scales the dull red of old coals, with a hoard no one has ever seen the end of. She forgets nothing, the stories say, and forgives less. And the thing she has least forgotten is the north.
+The first is **Kethrazar**, the mother of the evil dragons, many-headed, her scales the dull red of old coals, with a hoard no one has ever seen the end of. She forgets nothing, the stories say, and forgives less. And the thing she has least forgotten is the north.
 
 The Pale Lords of Ys-Morath kept dragons as other empires keep horses. They harnessed them to their ships, and bound some into the very hulls; I have written elsewhere of a journal that describes a beast "sung into the wood" of a keel, in *What the Ice Kept*. And when the last emperor's great Working came, the dragons were what it burned.
 
 <div class="voice" markdown="1">
 The Mother counts her children. She counts the ones who burned. She has counted them every day for three thousand years, and the count is never less.
 
-A kobold priest of Ashkarra, in a Callowmere gaol, 993 AC. The gaoler let me in for a silver piece; the kobold said nothing else, and bit him.
+A kobold priest of Kethrazar, in a Callowmere gaol, 993 AC. The gaoler let me in for a silver piece; the kobold said nothing else, and bit him.
 {: .attr }
 </div>
 
@@ -729,7 +729,7 @@ If you are reading this, sir: I have nearly stopped.
 I was offended for a week. I have thought about it every year since.
 
 <div class="truth" markdown="1">
-**It was Orvathen.** He remembers Ys-Morath as clearly as Ashkarra does; his good dragons were bound and burned beside her children. Unlike her, he does not blame every people for what the Ysari did, which is why good dragons sometimes help mortals at all.
+**It was Orvathen.** He remembers Ys-Morath as clearly as Kethrazar does; his good dragons were bound and burned beside her children. Unlike her, he does not blame every people for what the Ysari did, which is why good dragons sometimes help mortals at all.
 </div>
 
 ### What they watch
@@ -741,14 +741,14 @@ The Corallians have spent three centuries building dragon-prowed fire-ships from
 I will be honest, since this ledger is meant to be. I do not love Corallis, and for years I took a certain quiet satisfaction in the thought of its fleet being watched by dragons. I take less now. A dragon that is watching for the Pale Lords' ships is watching for the Pale Lords. And I have come to believe, as you will read in *What the Ice Kept*, that there is something under the northern ice for them to find.
 
 <div class="truth" markdown="1">
-**Ashkarra watches with fury, Orvathen warily.** Ashkarra's children have struck at the dragon ships before and will again. Orvathen holds back while nothing bound burns in them, but he wants to know everything that happens in Starwatch Isle's shipyards. And should the sleeping Ysari ever stir, Ashkarra means to be there.
+**Kethrazar watches with fury, Orvathen warily.** Kethrazar's children have struck at the dragon ships before and will again. Orvathen holds back while nothing bound burns in them, but he wants to know everything that happens in Starwatch Isle's shipyards. And should the sleeping Ysari ever stir, Kethrazar means to be there.
 </div>
 
 <div class="ledger" markdown="1">
 <div class="lcol" markdown="1">
-**Who knows.** Every dragon knows. Among mortals, a few sages, Ashkarra's cults, and the knightly orders that take the silver lantern as their badge.
+**Who knows.** Every dragon knows. Among mortals, a few sages, Kethrazar's cults, and the knightly orders that take the silver lantern as their badge.
 
-**Who would kill to keep it.** Ashkarra's cults, who want any fragment of Ysari shipcraft destroyed; Starwatch Isle, which wants its ships left alone.
+**Who would kill to keep it.** Kethrazar's cults, who want any fragment of Ysari shipcraft destroyed; Starwatch Isle, which wants its ships left alone.
 
 **Echoes.** Corallis (the dragon ships); the Fjordlands (the red dragon's question); Saltmere (the old man on the road).
 

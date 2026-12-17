@@ -30,3 +30,7 @@ Reckoners, Kept or Gallery: rejected 2026-12-15.
 
 ## Not changed by this item
 Cthuga, Ithaqua and Yog-Sothoth stay until the Unmade rework (todo item 7).
+
+## Decided 2026-12-15
+- Rod of Eons power: it will not let a thing end; what it saves stays as it was, wound and all. The holder outlives everyone he loves.
+- The Pale Lords' dragons (dragon ships, bound dragons) are kept. Change none.

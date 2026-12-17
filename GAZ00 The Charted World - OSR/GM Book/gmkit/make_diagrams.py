@@ -142,7 +142,7 @@ def shape_of_the_world():
     dx0 = R - 470
     box(d, (dx0, gy0 + 60, R, gy1 - 60), fill=PAPER, outline=RED, width=4, r=16)
     d.text(((dx0 + R) / 2, gy0 + 110), 'THE DRAGON GODS', font=UNC(38), fill=RED, anchor='mm')
-    d.text(((dx0 + R) / 2, gy0 + 180), 'Orvathen • Ashkarra', font=BOLD(42), fill=INK, anchor='mm')
+    d.text(((dx0 + R) / 2, gy0 + 180), 'Orvathen • Kethrazar', font=BOLD(42), fill=INK, anchor='mm')
     para(d, (dx0 + 34, gy0 + 240), 'Born of dragonkind’s own prayers, in no people’s pantheon. Enemies since the war; both remember Ys-Morath.',
          ITAL(34), 400, align='c')
 

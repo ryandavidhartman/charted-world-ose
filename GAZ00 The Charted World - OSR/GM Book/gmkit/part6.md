@@ -29,7 +29,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** the cults' inner circles; each warden, about their own door. **Might come out:** the Brinehold underwriters' loss book; a Deepcairn tremor-wall; a druid's silent hollows. **Told in:** *The Binding*; *How Long the Binding Holds*.
 {: .meta }
 
-**The Ysari sleep beneath Ys.** A few survive in Ithaqua's frozen library, neither dead nor free, their souls disputed between Cthuga and Ithaqua. Aelrhyn sits under the ice still wearing the Unending Crown, the greatest artifact in the world. They mean to finish the Working properly, and their dreams leak into the waking world.
+**The Ysari sleep beneath Ys.** A few survive in Ithaqua's frozen library, neither dead nor free, their souls disputed between Cthuga and Ithaqua. Thalmorin sits under the ice still wearing the Unending Crown, the greatest artifact in the world. They mean to finish the Working properly, and their dreams leak into the waking world.
 
 **Who knows:** no one living. **Might come out:** lamps under the northern ice; a dreamer who draws ships he has never seen. **Told in:** *The Working of the Unending Crown*; *What the Ice Kept*.
 {: .meta }
@@ -44,9 +44,9 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** no one living. **Might come out:** Ysari script in an old vampire's lair; Vellodrin's page. **Told in:** *Fragments of Eternity*.
 {: .meta }
 
-**Aelrhyn's blade is loose in the world.** In 995 AC a beggar offered it on Brinehold quay for three silver pieces. Every soul it takes, and at last its bearer's own, goes to Cthuga. Who carries it now is the referee's.
+**The Rod of Eons is loose in the world.** In 995 AC a beggar offered it on Brinehold quay for three silver pieces. What it saves stays as it was, wound and all, and its holder outlives everyone he loves. Who carries it now is the referee's.
 
-**Who knows:** no one; a few adepts whisper of it. **Might come out:** a sword that wins every fight and leaves no ghosts. **Told in:** *Aelrhyn's Blade*.
+**Who knows:** no one; a few adepts whisper of it. **Might come out:** a rod that will not let the dying die, and the saved who beg for release. **Told in:** *The Rod of Eons*.
 {: .meta }
 
 **A true Necronomicon is loose.** A true translation was sold in Callowmere in 990 AC to the moneylender Osric Pell, who was torn apart in the street in 991; the book vanished that night. Where it is now is the referee's.
@@ -130,7 +130,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** no one. **Might come out:** the Observatory's newest plans match an Ysari carving. **Told in:** *What the Ice Kept*.
 {: .meta }
 
-**Two dragon gods watch the shipyards.** Ashkarra's children have struck at the dragon ships before and will again; Orvathen holds back, but wants to know everything that happens there.
+**Two dragon gods watch the shipyards.** Kethrazar's children have struck at the dragon ships before and will again; Orvathen holds back, but wants to know everything that happens there.
 
 **Who knows:** the dragons. **Might come out:** a good dragon in human shape asks the party to take work in Starwatch Isle's yards. **Told in:** *The Dragons' Grudge*.
 {: .meta }
@@ -149,9 +149,9 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 ### Republic of Callowmere
 
-**Death is the council's agent.** The god Callowmere honors as Death is the Collector, the Lords of Death's agent among the living. Sages guess as much, and Hades' highest initiates know the council has an agent, but no mortal knows for certain that the two are one.
+**Death is the council's agent.** The god Callowmere honors as Mot is the Collector, the Lords of Death's agent among the living. Sages guess as much, and Hades' highest initiates know the council has an agent, but no mortal knows for certain that the two are one.
 
-**Who knows:** the Lords of Death; sages suspect. **Might come out:** a Callowmere priest of Death and an initiate of Hades describe the same gray visitor at the same deathbed. **Told in:** *The Council of the Dead*.
+**Who knows:** the Lords of Death; sages suspect. **Might come out:** a Callowmere priest of Mot and an initiate of Hades describe the same gray visitor at the same deathbed. **Told in:** *The Council of the Dead*.
 {: .meta }
 
 **The cults love Callowmere.** A city that asks no one's faith is the easiest place in the world for the Unmade's cults to hide, and many do.
@@ -411,8 +411,8 @@ When the characters ask around in a tavern, a temple or a harbor, roll d100 for 
 | 62 | No ship has ever come back from the Mistveil Isles. | F | *Beyond the Map's Edge* |
 | 63 | Lamps burn under the northern ice. | T | *What the Ice Kept* |
 | 64 | Corallis's dragon ships were designed by its wizards alone. | F | *What the Ice Kept* |
-| 65 | There are three swords of the Pale Emperor for sale in the world, and all of them are real. | P | *Aelrhyn's Blade* |
-| 66 | A beggar sold a cursed sword on Brinehold quay for three silver pieces. | T | *Aelrhyn's Blade* |
+| 65 | There are three rods of the Pale Emperor for sale in the world, and all of them are real. | P | *The Rod of Eons* |
+| 66 | A beggar sold a cursed rod on Brinehold quay for three silver pieces. | T | *The Rod of Eons* |
 | 67 | The vampires came south in Saltmere ships. | P | *Fragments of Eternity* |
 | 68 | Veyrecourt's princes pay any price for the Pale Lords' writing. | T | *Fragments of Eternity* |
 | 69 | There is a book that kills whoever buys it. | P | *A Book I Would Not Buy* |
@@ -538,13 +538,13 @@ The people a referee is most likely to need in 1000 AC, and where this book tell
 | --- | --- |
 | Valdren | *The Song of the Hound* 3, *The Sealed Glen* 3, *The Watch No One Remembers*, *When a Prayer Reaches the Wrong Ear*, *Small Gods of Springs and Doorways*, *Fragments of Eternity*, *The Drowned Dreamer* |
 | Corallis and the southern isles | *The Watch No One Remembers*, *The Dragons' Grudge*, *Small Gods of Springs and Doorways*, *What the Ice Kept*, *The Drowned Dreamer* |
-| Saltmere | *The God with No Name* 3, *The Things That Were Never Made*, *The Forgetting*, *The Year of the Thousand*, *What the Ice Kept*, *Aelrhyn's Blade*, *The Drowned Dreamer*, *How Long the Binding Holds*, *The Letter That Never Came* |
+| Saltmere | *The God with No Name* 3, *The Things That Were Never Made*, *The Forgetting*, *The Year of the Thousand*, *What the Ice Kept*, *The Rod of Eons*, *The Drowned Dreamer*, *How Long the Binding Holds*, *The Letter That Never Came* |
 | Callowmere | *A Book I Would Not Buy* 2, *The Silence of the Maker*, *How a God Is Made, and How One Dies*, *The Letter That Never Came* |
 | Sylvaine and the elves | *The Kin Who Never Speak of It*, *The Working of the Unending Crown*, *Fragments of Eternity* |
 | The Tavoruk clans and the southern jungle | *The King Who Became a God* 3, *The Jungle Empire* 3 |
 | Qasirah | *The Dream of the Green Sands* 3, *The Sleepers in the Sand* 3, *The Forgetting* 2, *The Silence of the Maker* |
 | The Shattered Reach and the shadow elves | *A God Made in the Dark* 3, *The Children of the Slave-Pens* 2, *Raised by Prayer*, *The Day the Ground Opened*, *The Missing Seal* |
-| Veyrecourt | *The War on Heresy* 3, *The Missing Seal* 2, *The Day the Ground Opened*, *The Working of the Unending Crown*, *The Fire-keepers Come South*, *Aelrhyn's Blade*, *Fragments of Eternity* |
+| Veyrecourt | *The War on Heresy* 3, *The Missing Seal* 2, *The Day the Ground Opened*, *The Working of the Unending Crown*, *The Fire-keepers Come South*, *The Rod of Eons*, *Fragments of Eternity* |
 | The Torghul | *The Day the Ground Opened*, *The Fire-keepers Come South*, *The Missing Seal* |
 | Deepcairn | *The Watch No One Remembers*, *The Binding*, *How Long the Binding Holds* |
 | The north and the ice | *The Working of the Unending Crown*, *The Kin Who Never Speak of It*, *The Children of the Slave-Pens*, *The Dragons' Grudge*, *The Fire-keepers Come South*, *What the Ice Kept* |

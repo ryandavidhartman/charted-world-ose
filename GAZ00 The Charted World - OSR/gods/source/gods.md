@@ -48,14 +48,14 @@ The gods in this book are not monsters to be slain. Their stats exist so the ref
 - **Using Deities in Play** gives the rules every divine being follows: the four tiers of divine power, the powers all gods share, and how to read a stat block.
 - **Pantheons of the Charted World** shows which gods each land honors.
 - **The pantheon chapters**, one for each land or people, give every god a stat block, a description, its powers, and notes for its clerics, along with the heroes, holy beasts, and magic items of its myths. Many chapters add rules and adventure hooks of their own, such as mana and kapu in Corallis or the Mandate of Heaven on the steppe.
-- **The Lords of Death** describes the council that rules the Land of the Dead, and **The Dragon Powers** the two great dragons, Ashkarra and Orvathen.
+- **The Lords of Death** describes the council that rules the Land of the Dead, and **The Dragon Powers** the two great dragons, Kethrazar and Orvathen.
 - **The Unmade** describes the powers the gods bound beneath the world, their cults, their servants, and the forbidden books that tell of them.
 - **The Quick Reference** lists every god by land, with tier, alignment, and spheres.
 - **The appendix** explains how the stat blocks are built, for referees who want to add more gods.
 
 ### Sources
 
-Most of these gods come from the world's own myths and religions. They are given OSR statistics here and rewritten for the Charted World. Three pantheons are new to this book: the Hawaiian akua of Corallis, the Tengri sky faith of the Torghul, and the oasis gods of Qasirah, together with the Path of the Lamp, an original reform faith. The Lords of Order, the Chaos Lords, the Four Courts and the First Herds are new as well. The story of the Maker, the Unmade, and gods born of prayer is new as well; the Unmade are H. P. Lovecraft's Cthulhu Mythos, recast for the Charted World. The heroes of Michael Moorcock's and Fritz Leiber's stories have been left out, and the two wizards of Leiber's tales appear under new names.
+Most of these gods come from the world's own myths and religions. They are given OSR statistics here and rewritten for the Charted World. Three pantheons are new to this book: the Hawaiian akua of Corallis, the Tengri sky faith of the Torghul, and the oasis gods of Qasirah, together with the Path of the Lamp, an original reform faith. The Lords of Order, the Chaos Lords, the Four Courts and the First Herds are new as well. The story of the Maker, the Unmade, and gods born of prayer is new as well; the Unmade are H. P. Lovecraft's Cthulhu Mythos, recast for the Charted World.
 
 ### A word on real faiths
 
@@ -69,7 +69,7 @@ Some referees prefer a cosmology in which divine power belongs to mortals who ea
 
 ## Using Deities in Play
 
-Nearly every divine being in this book belongs to one of four tiers, and the tier sets its baseline numbers. The few that do not (the titans, the Eyeless Witch, and the two Dragon Powers) give every number in their own blocks. Individual gods vary within the ranges below, except Armor Class: each god keeps the AC its myth gives it, so the AC column shows only what is typical.
+Nearly every divine being in this book belongs to one of four tiers, and the tier sets its baseline numbers. The few that do not (the titans and the two Dragon Powers) give every number in their own blocks. Individual gods vary within the ranges below, except Armor Class: each god keeps the AC its myth gives it, so the AC column shows only what is typical.
 
 | Tier | AC | HD | THAC0 | Saves (D/W/P/B/S) | Spell immunity | Harmed only by | Regeneration |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -151,7 +151,7 @@ Each region has a home pantheon, listed here alphabetically with the chapter tha
 | Amaret, and the Sabuti of Valdren | *The Gods of Amaret* (Egyptian, starved) | *D&DG* |
 | Aurelion | *The Greek Gods* | *D&DG* |
 | Caelanthe | *The Lords of Order and the Chaos Lords*: the Lords of Order and the Four Courts | New, this book |
-| Callowmere | *The Gods of Callowmere*, and temples to the gods of many lands | *D&DG* (Nehwon) |
+| Callowmere | *The Gods of Callowmere*, and temples to the gods of many lands | Phoenician and Carthaginian myth |
 | Clans of Tavoruk | *The Gods of the Clans of Tavoruk* | *D&DG* (American Indian) |
 | Corallis | *The Akua of the Isles* (Hawaiian) | New, this book |
 | Deepcairn | *Nonhumans' Deities*: the dwarven gods | *D&DG* |
@@ -168,8 +168,6 @@ Each region has a home pantheon, listed here alphabetically with the chapter tha
 | Torghul Khanate | *The Eternal Sky* | New, this book |
 | Valdren | *The Greek Gods* for the Aurelian nobility; *The Celtic Gods* among the Tuath | *D&DG* |
 | Veyrecourt | *The Lords of Order and the Chaos Lords*: pacts, not priests | New, this book |
-
-The Nehwon pantheon is based on Fritz Leiber's fiction and should be replaced with original gods before release.
 
 No land honors the Unmade. They are served only by hidden cults, which can be found anywhere; see The Unmade (the Cthulhu Mythos).
 
@@ -1871,9 +1869,9 @@ Tikkazul is a giant, dog-faced kobold with a hide of hard scales and a barbed, p
 
 **In the Charted World.** The kobolds of the Fennick Hills worship him, and the Fennick Hills are where the gnomes of Brasshollow dig. Every gnome in Brasshollow knows the kobolds are there, and every kobold shaman knows to the yard where Brasshollow's deepest gallery ends.
 
-**Worship and cults.** Every kobold warren, with rust-robed shamans and offerings of stolen goods. Kobolds also creep into Ashkarra's cults, and some say Tikkazul serves her.
+**Worship and cults.** Every kobold warren, with rust-robed shamans and offerings of stolen goods. Kobolds also creep into Kethrazar's cults, and some say Tikkazul serves her.
 
-**Relationships.** Ormund Brightvein's enemy, who buried him in his own cavern, and every gnome's. He fawns on Ashkarra.
+**Relationships.** Ormund Brightvein's enemy, who buried him in his own cavern, and every gnome's. He fawns on Kethrazar.
 
 **Hooks.** A gnome mine has gone quiet, and the tunnels are full of new traps. A kobold shaman in rust-colored robes offers the party a map to a gnome vault, at half shares.
 
@@ -5128,12 +5126,36 @@ AC 3 \[16\], HD 14 (90 hp), Att 1 × touch (1d10 + paralysis, save vs. paralysis
 
 **Numbers.** The Founders of Veyre are a dozen or so; the referee sets the count. They rise together or not at all.
 
+### Oshkhaleth
+
+**Oshkhaleth** (Last God of the Nameless Empire) · *Lesser god* · Neutral
+
+AC 0 \[19\], HD 18 (126 hp), Att 2 × touch (4d8), THAC0 6 \[+13\], MV 120' (40'), SV D4 W4 P4 B4 S4, ML 12, AL Neutral, XP —
+
+**S** 18 **I** 24 **W** 20 **D** 12 **C** 10 **Ch** 14
+
+**Casts as:** druid 12, magic-user 14; fights as fighter 12. **Spheres:** the forgotten, the old earth, ruins. **Symbol:** a cracked tablet of blue-gray stone. **Worshippers:** one. **Spell immunity:** 60%.
+
+Oshkhaleth is a tall, thin figure the color of old stone, with a face that has been worn down like a statue's in the rain. He speaks softly, and he listens to every sound as though it might be the last.
+
+**Powers.** Harm to him is real, but it is undone by dawn so long as his one worshipper still prays. When that worshipper dies, so does he, within a day, whatever his hit points. He will not stand within sight of another god or any creature of one.
+
+**Nature.** Patient, courteous and afraid. He is all that remains of an empire's heaven.
+
+**Realm.** None. He walks the ruins of the empire's roads, and sometimes sits in the old prince's study while the prince sleeps.
+
+**In the Charted World.** Oshkhaleth is the last god of the great empire whose name is lost (see the *Introduction*), and every other god of that empire died when its last worshipper forgot. He survives because one mortal still remembers him: a minor Veyrecourt prince, old now, who found his name on a tablet in a ruin forty years ago and has prayed to him alone every night since. When the prince dies, the god dies. Oshkhaleth knows it. He fears the other gods because any of them could finish him by finishing one old man.
+
+**Relationships.** None. Every god that knew him is gone. The Chaos Lords call him a dead god walking, and they are right.
+
+**Hooks.** The old prince is dying, and he offers the party his fortune to learn a prayer and say it every night for the rest of their lives; he does not mention what answers it. A rival prince has learned the old man's secret, and means to hold the god by keeping the only worshipper alive, in a cell.
+
 ### The other powers of Veyre
 
 The Chaos Lords are the patrons most princes would rather not admit to; the Lords of Order and the Four Courts are shared with Caelanthe.
 
-- **Saint Vesk of the Locks.** Lawful · thieves. Veyre's name for **Votishal** (see *The Gods of Callowmere*): a master thief who reformed, venerated by later generations as the patron of Veyre's thieves.
-- **Teodric of the Cup.** Lawful · martyrs and the persecuted. Veyre's name for **Issek of the Jug** (see *The Gods of Callowmere*). He manifests in those being tortured and breaks their bonds; the hidden patron of Veyrecourt's hunted clerics.
+- **Saint Vesk of the Locks.** Neutral · thieves. Veyre's name for **Melqart** (see *The Gods of Callowmere*), in his quiet, smuggler's aspect: a master thief who reformed and opened the city's first doors for the poor, venerated by later generations as the patron of Veyre's thieves.
+- **Teodric of the Cup.** Lawful · martyrs and the persecuted. Veyre's name for **Eshmun** (see *The Gods of Callowmere*), the wounded youth who was remade by what he suffered. He manifests in those being tortured and eases their wounds; the hidden patron of Veyrecourt's hunted clerics.
 
 Every immigrant people brings its gods to Veyrecourt, and they survive behind the shutters of the **Street of Hidden Gods**: house-shrines, cellar temples and secret congregations. The **Hidden Hand of the Khan**, an underground sect sponsored by the Torghul Khanate, smuggles in shamans and clerics to break the wizards' rule.
 
@@ -5179,421 +5201,369 @@ A rider of cloud-stuff on a horse of wind, serving Anemar as couriers and scouts
 
 <!-- plate: 255_plate_pact_servants.jpg -->
 
-## The Gods of Callowmere (Nehwon)
+## The Gods of Callowmere (the Phoenician Gods)
 
-Callowmere is a plutocracy, a trading republic run by its wealthiest merchant families. The Nehwon pantheon of *Deities & Demigods*, drawn from Fritz Leiber's stories of the great city of Lankhmar, suits it well: a crowded, cynical city full of rival temples, thieves' guilds, and gods whose fortunes rise and fall with their worshippers. This section converts the gods, demigods, creatures, and organizations; Leiber's named heroes are left out, and his two wizards appear under new names.
+Callowmere is a plutocracy, a trading republic run by its wealthiest merchant families, and its native faith is the faith of such cities in our own history: the gods of the Phoenician and Carthaginian ports. Tyre, Sidon and Carthage grew rich as middlemen between every sea and every caravan road, and their gods were the gods of the harbor, the counter and the oath sworn over a contract. The twelve powers below are Callowmere's own.
 
-The Nehwon gods are Callowmere's native faith. But Callowmere is a metropolis built on trade, and temples to the gods of many lands can be found in its cities: Aurelian temples to the gods of Olympus, shrines to Poseidon and Hermes kept by Saltmere's sailors and merchants, the Red God of the eastern caravans, and more besides. Any god in this book might have a temple there.
+Callowmere is also a metropolis built on trade, and temples to the gods of many lands can be found in its cities: Aurelian temples to the gods of Olympus, shrines to Poseidon and Hermes kept by Saltmere's sailors and merchants, Reshef of the eastern caravans, and more besides. Any god in this book might have a temple there.
 
-### Godsland
+### The faith of a merchant city
 
-The information in this subsection comes from *Deities & Demigods*.
+Every merchant house in Callowmere keeps a patron god, with a shrine in its counting-house. The city's temples stand along its **Street of the Gods**, where every faith in this book competes for the patronage of the rich. Contracts are sworn at an altar, and a broken oath is a matter for the god as well as for the courts.
 
-Most of these gods, whatever their alignment, live in **Godsland**, a region of the Astral Plane. From there they watch the mortal world, and their cults often call on them for help.
+### The Thieves' Guild
 
-**The gods of the city and the gods in the city.** *Deities & Demigods* makes a special distinction between the gods *of* the oldest city and the gods *in* it. The gods in the city belong to the many religions whose temples line its Street of the Gods. Some are powerful and some weak, and their fortunes change with the number and quality of their worshippers, who are a fickle lot. But although most citizens worship at one temple or another on the Street of the Gods, all of them secretly believe in and fear the old gods of the city itself, who protect it so that worship may continue. As long as that is so, the old gods are indifferent to every other god in the city.
+Where there is trade there is theft, and in Callowmere the thieves are organized like a firm. The guild works to eliminate every thief who is not a member, and has the silent support of people too afraid to report its members to the law. It is led by a 12th-level master thief, and at any time it has 3d8 members of about 5th level, not counting many lower-level thieves. Its guildhall looks like an old merchant's mansion but is a fortress with underground levels and tunnels to exits all over the city. Its patron, the thieves say, is Melqart's quieter side.
 
-**In Callowmere.** The city of Callowmere has its own Street of the Gods, where temples of every faith in this book compete for merchant patrons, and its own old gods, who are described below as the Old Gods of the City.
+### The House of Shields
 
-**Gems.** Some gems have very special powers. They can give life and motion to dead body parts, such as the jeweled skulls and hands of a thieves' guild's dead masters, or animate a whole structure, giving a tower the power to move and kill intruders. Gems often hold souls or life, or are sources of strange power.
+Callowmere's merchant families do not fight their own battles. They hire the **House of Shields**, a company of sellswords that supplies caravan guards, house guards and bodyguards to anyone who can pay, in the manner of the mercenary armies of old Carthage. It keeps fighters of 1st to 10th level on its rolls, and every class of people in the city uses it, from councillors to fishmongers. Behind this dull front the House is also the city's quietest source of killings. Its master and its most senior captains are skilled assassins who will take a private contract, and the master watches his subordinates closely and has been known to kill any who rise too near his own level.
 
-**Cults of the Beast.** All the mortals of this world share a belief that there are 13 perfect specimens of every kind of animal, fully intelligent, who are the models for every member of their species. They exist to help when a key member of their species, or a large group of them, is threatened. Some mortals worship these thirteen in the hope of using them for their own ends. It is said that capturing and controlling one of the thirteen gives control of the whole species.
+### Baal Hammon
 
-### Organizations
+**Baal Hammon** (Lord of the Altar, Master of the Treasury) · *Greater god* · Lawful
 
-The book describes these organizations in Lankhmar and the lands around it. In Callowmere they fit the capital and the trade roads equally well.
+AC −5 \[24\], HD 28 (350 hp), Att 2 × scepter (3d10 +12), THAC0 3 \[+16\], MV 120' (40') / fly 180' (60'), SV D2 W2 P2 B2 S2, ML 12, AL Lawful, XP —
 
-**The Thieves' Guild.** This guild is a gangster's dream. It works to eliminate every thief who is not a member, and has the silent support of the people, who are too afraid to report its members to the law. Members study the thieving arts intensively, so instructors are always available for those advancing a level. The guild is led by a 12th-level master thief who tries to keep other members from becoming as skilled as he is. At any time it has 3d8 members of about 5th level, not counting the many lower-level thieves. Its guildhall looks like an old mansion but is really a well-disguised fortress with many underground levels and escape tunnels to exits all over the city.
+**S** 23 **I** 24 **W** 25 **D** 14 **C** 25 **Ch** 22
 
-**The Slayers' Brotherhood.** The Brotherhood presents itself as a bodyguard service, hiring out fighters of 1st to 10th level for a price, and every class of people in the city uses it. Behind its dull, ignorant front, it is a subtle and powerful force. Its leader and its most powerful members are skilled assassins, and the guildmaster watches his subordinates closely and tries to kill any who rise too close to his own level.
+**Casts as:** cleric 24, magic-user 18; fights as fighter 17. **Spheres:** harvest, wealth, metals, age. **Symbol:** a pair of curled ram's horns. **Worshippers:** the Lawful, farmers and merchants, the old. **Spell immunity:** 70%.
 
-**Snow witches.** Many northern tribes have a group of women with some magical power. After preparation and working together, they can control all kinds of cold and ice spells. The strongest of them also have limited telepathy when they meet a human's eyes. Five snow witches working together for 24 hours can control the weather to bring cold, up to 5 miles away.
+Baal Hammon appears as a broad, old man with a long beard, enthroned between two rams, with curled horns rising from his brow and a brazier burning at his feet. His robes are woven with silver thread. He is slow to speak, slower to anger, and has never been known to forget a debt.
 
-**Fire sorcerers of the East.** These men from the uncertain East never reach high levels of magic, but they master fire spells and illusions of fire to an exceptional degree. They cast all fire spells at twice their level: a 9th-level fire sorcerer casts fire spells as an 18th-level magic-user. In exchange, they cast all other spells at half their level. In Callowmere they could come with the eastern caravans.
+**Powers.** Within 60' he can change any base metal to silver, or tin to bronze, at will; gold made so turns back to lead after a year. Once a season he may bless the fields within 50 miles so that they bear double, or withdraw the blessing, and the crop fails. His ram-headed scepter is a *staff of striking* that also serves as a *rod of rulership*.
 
-### Death
+**Clerics.** Must be Lawful. Favored weapon: sickle or mace. His clerics keep the temple's treasury, which is also the city's bank, and they lend at honest rates; a default is a sin as well as a debt.
 
-**Death** · *Greater god* · Neutral
+**Nature.** The old father of the pantheon. He has watched the world's wealth grow and fail many times, and he wastes nothing. He is patient, thrifty and fond of his wife.
 
-AC −5 \[24\], HD 30 (350 hp), Att up to 10 per round (see below), THAC0 2 \[+17\], MV any distance, instantly, SV D2 W2 P2 B2 S2, ML 12, AL Neutral, XP —
+**Realm.** A vault under a mountain where silver runs in ingots like a river and each year's harvest is stored as grain. He sits at its center.
 
-**S** 24 **I** 24 **W** 24 **D** 24 **C** 24 **Ch** 23
+**Associations.** Rams, horns, silver, tin, lead, grain, the altar, the brazier.
 
-**Casts as:** cleric 30, magic-user 30, illusionist 30; fights as fighter 30; assassin 15; bard 23. **Spheres:** death, the dying. **Symbol:** a death's head. **Worshippers:** people of every alignment. **Spell immunity:** 90%.
+**In the Charted World.** Callowmere's highest god. The republic's reserve of silver lies in the vaults beneath his temple, so the god is, in effect, the republic's banker. Every merchant house remembers him first and honors the others after.
 
-Callowmere's priests call Death a minor god: he is responsible for all the dying in this world, and the Lords of Necessity, beings about whom very little is known, give him quotas to meet. (The Lords of Necessity are the Lords of Death, and the Shadowland is Callowmere's name for the Land of the Dead.) He appears as a man with cadaverous skin and can know a being's entire past history at a glance. Callowmere's tales give him a huge fort in the heart of the Shadowland, a land of endless twilight where the dead rest beneath the earth until Death calls on them; in truth he has no realm of his own. Everything in this world is mortal, and even Death knows that he will die one day.
+**Worship and cults.** A grand temple on the Street of the Gods, and a shrine in every counting-house. Farmers on the plain leave the first sheaf of the harvest on his altar, and merchants leave the first silver of a deal.
 
-**Powers.** Death's sword slays anything it touches, with no save. He may strike up to 10 times a round, each stroke at a different creature, but he strikes only those whose hour has come or who try to cheat him; a god or demigod struck takes 5d10 damage instead.
+**Relationships.** Tanit's husband. Melqart is his steward among the cities of men. He holds back Yam from the harbors, and he fears no one but pays Mot in the end, as everyone does.
 
-**Clerics.** Any alignment. Favored weapon: sword.
+**Hooks.** The vault beneath his temple weighs less than its ledgers say, and the temple's treasurers will not discuss it. One farmer's field bears double while every neighbor's fails. A ram without a flock appears at the Chancellor's door each morning and will not be driven off.
 
-**In the Charted World.** Callowmere honors as Death the power the Lords of Death know as **the Collector**, their agent among the living; see *The Lords of Death*. Callowmere's tolerance of every creed makes it the easiest place in the Charted World for dark cults, the Unmade's above all, to hide.
+### Tanit
 
-**Worship and cults.** Callowmere honors him with a grim, quiet temple on the Street of the Gods, where the sick and the old come to make their peace. His priests keep records of every death in the city.
+**Tanit** (the Face of Baal, Lady of the City) · *Lesser god* · Neutral
 
-**Relationships.** He is the Collector, and serves the Lords of Death as a body. Every undead creature in Callowmere is a failure on his ledger, and his priests hunt them with the Mysteries of Hades when the two faiths can agree.
+AC −4 \[23\], HD 23 (287 hp), Att 2 × claw (3d8 +8), THAC0 4 \[+15\], MV 150' (50') / fly 210' (70'), SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
 
-**Hooks.** A Callowmere priest of Death has been told the hour of a merchant's death, and the merchant has offered a fortune to change it. Death's quota for a plague year has been met early, and the city's sick have stopped dying.
+**S** 20 **I** 23 **W** 24 **D** 22 **C** 22 **Ch** 25
 
-### Kos
+**Casts as:** cleric 21, magic-user 17; fights as fighter 13. **Spheres:** the moon, fertility, the city's fortune, night. **Symbol:** a triangle crossed by a bar and topped with a disc. **Worshippers:** merchants' wives, sailors, midwives, the Neutral. **Spell immunity:** 55%.
 
-**Kos** (Lord of Dooms) · *Greater god* · Neutral
+Tanit appears as a tall woman in a long dark robe, with a crescent moon at her brow and a lion at her side. A white dove rides her shoulder. She is regal, warm and watchful, and she keeps an account of everyone she meets.
 
-AC −4 \[23\], HD 30 (377 hp), Att 2 × broadsword (8d10 +14) or hand axe (3d10 +14), THAC0 2 \[+17\], MV 180' (60'), SV D2 W2 P2 B2 S2, ML 12, AL Neutral, XP —
+**Powers.** In moonlight she regenerates 10 hit points per round. Once a day she may summon 2d4 lions, or a flock of doves that act as a *cloud of daggers* for one round. She may send a dream to any sleeper beneath the moon and will answer a question put to her in one.
 
-**S** 25 **I** 24 **W** 23 **D** 25 **C** 24 **Ch** 24
+**Clerics.** Any alignment. Favored weapon: spear. Most are priestesses, and they act as midwives, matchmakers and keepers of the city's records of birth.
 
-**Casts as:** druid 10, magic-user 20; fights as ranger 15. **Spheres:** doom, battle, the cold north, courage. **Symbol:** a crossed sword and axe. **Worshippers:** Neutral folk and warriors. **Spell immunity:** 35%.
+**Nature.** The face the city turns to the world. She is the one Baal Hammon speaks through, and she cares more for the living city than for any one citizen in it.
 
-Kos appears as a northern barbarian dressed in the furs of ancient monsters. He is said to live in the cold wastes of the north, watching battles all over the world and destroying cowards among his worshippers as soon as they show fear. Northern mercenaries in Callowmere's caravan guards swear by him.
+**Realm.** A moonlit garden of palms and white doves above a harbor she has never seen in daylight.
 
-**Powers.** Kos fights with an intelligent +6 broadsword, but his code of honor forbids him to use it against any being with fewer than 100 hp; against those, he uses a +3 hand axe. The sword will not let anyone else use it, and deals 50 damage to any other being that tries to handle it. He can summon 9d10 berserkers each day.
+**Associations.** The moon, lions, doves, palms, the color midnight blue, pomegranates.
 
-**Clerics.** Any non-Chaotic alignment. Favored weapon: sword or axe.
+**In the Charted World.** Callowmere's second god. The council's seal bears her sign, and a merchant who loses her favor finds, in time, that the city will not deal with him. Callowmere's sailors name their ships for her.
 
-**Nature.** The grim god of fate and battle, who prizes courage above everything and despises fear. He does not care who wins a fight, only that it is fought well.
+**Worship and cults.** The second great temple on the Street of the Gods, and a small shrine of the sign over every door. Women bring offerings for safe births and safe returns, and give her the first cloth of a new house.
 
-**Realm.** A hall of ice in the far northern wastes, which Callowmere's caravan guards place somewhere beyond the Fjordlands.
+**Relationships.** Baal Hammon's wife and his voice. Melqart is her protégé. Astarte is her sister or her other face, depending on which priestess is asked. She is wary of Yam, and the moon is the only thing he obeys.
 
-**Worship and cults.** Northern mercenaries in Callowmere swear by him and keep a small, cold shrine near the caravan gates. A guard who runs from a fight is barred from it for life.
+**Hooks.** A midwife of Tanit has delivered the same child, in the same house, three times in one night. A merchant house's seal has begun to fade from its documents; the clerks say the ink is fine. A white lion is seen on the quays at midnight, followed by a dove.
 
-**Relationships.** One of the gods in the city, honored by its mercenaries. He has no quarrel with the Norse gods, whose warriors he admires, and none with anyone else; he has no friends either.
+### Melqart
 
-**Hooks.** A caravan guard who fled a raid has been found frozen solid in high summer. A mercenary company wants a priest of Kos to bless its contract with Durgash's Legion, and the priest wants the party to look at the contract first.
+**Melqart** (King of the City, Opener of the Sea Roads) · *Lesser god* · Neutral
 
-### The Red God
+AC −4 \[23\], HD 24 (300 hp), Att 1 × battle-axe (4d8 +11), THAC0 4 \[+15\], MV 150' (50') / fly 210' (70'), SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
 
-**The Red God** (War God of the East) · *Lesser god* · Neutral
+**S** 24 **I** 22 **W** 18 **D** 21 **C** 25 **Ch** 22
 
-AC −2 \[21\], HD 24 (311 hp), Att 2 × saber (3d10 +12) and 2 × dirk (1d10 +12), THAC0 4 \[+15\], MV 180' (60'), SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
+**Casts as:** cleric 20, magic-user 16; fights as fighter 17. **Spheres:** trade, colonies, sea voyages, kingship. **Symbol:** a battle-axe crossed with a ship's rudder. **Worshippers:** merchants, captains, colonists, smugglers. **Spell immunity:** 55%.
 
-**S** 24 **I** 22 **W** 17 **D** 25 **C** 24 **Ch** 24
+Melqart appears as a bearded king in a purple cloak and a tall conical crown, with a battle-axe in one hand and a ship's rudder in the other. He is genial, shrewd and restless, and he is rarely in one place for long.
 
-**Casts as:** cleric 15, magic-user 12, illusionist 12; fights as fighter 20; assassin 10. **Spheres:** war, the East, warriors. **Symbol:** a flame with a sword in its midst. **Worshippers:** Neutral folk and eastern warriors. **Spell immunity:** 25%.
+**Powers.** He always knows the way to any harbor, and any ship he blesses cannot be lost at sea so long as its captain keeps his bargain. He may summon a fair wind at will, once a day. If he is slain, he returns within seven days in the fire of his temple, unless the pyre is quenched before dawn.
 
-The Red God is a massive dark-skinned man in red studded leather, carrying a bronze shield. He always wears a mustache and a pointed helm, and his boots and belt shine as brightly as if lit by *continual light*. He is very protective of his more important worshippers; when they are in foreign lands, he sometimes helps them in situations he would ignore in the East, by sending an 8th-level magic-user to their aid. Caravans from the eastern route bring his worship to Callowmere.
+**Clerics.** Lawful or Neutral. Favored weapon: battle-axe. Many are ship-captains, harbor-masters and colony-founders, and every outbound voyage out of Callowmere is blessed by one of them.
 
-**Powers.** The Red God wears a +4 *ring of protection*, a helm of telepathy and teleportation, and a *displacer cloak*. He fights with a +3 saber in his right hand and a +4 dirk in his left. The saber raises an *anti-magic shell* around him that does not limit his own spells.
+**Nature.** The founder, the one who goes first. He is a gambler who counts the odds, and he believes that a road that nobody uses has no value, whether it runs over land or sea.
 
-**Clerics.** Any alignment. Favored weapon: saber.
+**Realm.** A harbor-city at the edge of the world with every ship that ever sailed berthed in its quays, and a pyre in its square that burns and rekindles each spring.
 
-**In the Charted World.** The eastern caravans that bring his worship to Callowmere now cross the edge of the Shattered Reach, and pay King Durgash's tolls on the way. The Red God protects his important worshippers abroad, and his merchants have begun to argue, at his shrine, about whether paying an orc king counts as needing protection.
+**Associations.** Axes, rudders, purple dye, the Pillars at the edge of the world, the sea roads, the first brand of a new fire.
 
-**Hooks.** An 8th-level magic-user in red has appeared beside an eastern caravan master in a Callowmere counting-house, and the merchant on the other side of the table wants to know who sent him.
+**In the Charted World.** The patron of Callowmere's merchant princes, its colonies and its caravans. A new trading post begins with a burning brand carried from his temple fire, and the post's founder is called its "king" until the first harvest, in his honor. The thieves of Callowmere say he is theirs too, because a good smuggler is only a trader who has never had to explain himself.
 
-### The Gods of Trouble
+**Worship and cults.** A temple of red stone on the Street of the Gods, where a flame is never allowed to die, and a small altar at every dock. Captains leave a coin and a splinter of the old hull when they retire a ship.
 
-**The Gods of Trouble** · *Lesser gods* · Chaotic
+**Relationships.** Baal Hammon's steward among men. Tanit favors him. Yam is his oldest enemy, and the only one he is afraid of. He gets on well with Hermes and Tyche, and compares notes with them.
 
-AC −2 \[21\], HD 24 (366 hp each), Att 1 × gaze (see below), THAC0 4 \[+15\], MV 120' (40') / fly 240' (80'), SV D3 W3 P3 B3 S3, ML 12, AL Chaotic, XP —
+**Hooks.** A colony ship has sailed from Callowmere with a brand that went out on the first night, and no one aboard will say why. A smuggler claims that Melqart himself rode in his hold and paid his fare. The temple fire has burned a strange blue for three days, and the priests say the god is on a long voyage and may not return in the spring.
 
-**S** 12 **I** 23 **W** 18 **D** 18 **C** 23 **Ch** 18
+### Astarte
 
-**Casts as:** cleric 15, magic-user 20, illusionist 20; assassin 15. **Spheres:** trouble, misfortune, failure. **Symbol:** a three-pointed star. **Worshippers:** a small, fatalistic sect. **Spell immunity:** special (see below).
+**Astarte** (Lady of the Evening Star, Mistress of Horses) · *Lesser god* · Chaotic
 
-These three beings have no fixed form. They feed on all the trouble caused in the mortal world, and enjoy roaming the world in astral form, affecting all alignments equally. They care nothing for their worshippers, and will trouble them as impartially as anyone if they cross their path.
+AC −3 \[22\], HD 22 (275 hp), Att 1 × spear (3d8 +9) or gaze, THAC0 5 \[+14\], MV 150' (50') / fly 240' (80'), SV D3 W3 P3 B3 S3, ML 12, AL Chaotic, XP —
 
-**Powers.** No magic works within 30' of the Gods of Trouble. When they gaze at a being, it fails at whatever it is trying to do (no save). When attacked in any way, they are instantly sent back to the Astral Plane before anything can hurt them.
+**S** 20 **I** 20 **W** 17 **D** 25 **C** 20 **Ch** 25
 
-**Clerics.** Must be Chaotic. Favored weapon: none. The high priest of the cult has the gods' gazing power (save vs. spells allowed).
+**Casts as:** cleric 18, magic-user 18; fights as fighter 15. **Spheres:** desire, war, ambition, the morning and evening star. **Symbol:** an eight-pointed star in a circle. **Worshippers:** lovers, soldiers, mercenaries, the ambitious. **Spell immunity:** 50%.
 
-**In the Charted World.** Entities that feed on discord; near the Gods of Trouble, magic fails and every effort goes wrong. Callowmere's council has been split seven and seven over the Shattered Reach all year, and its sessions have been plagued by small disasters: lost papers, collapsing benches, a fire in the record room. The cult of the Gods of Trouble has never been so well fed, and its high priest has been seen in the public gallery.
+Astarte appears as a beautiful woman crowned with a star, riding a chariot drawn by two horses of fire. She is warm, bright and unpredictable, and she can be as terrible as she is kind.
 
-**Hooks.** A councillor asks the party to keep the Gods of Trouble's high priest out of the chamber on the day of the vote, without anyone noticing, which is itself the kind of thing that goes wrong.
+**Powers.** Her gaze acts as a *charm monster*, with a −2 penalty to the save, once per round. Once a day she may touch a creature and bind it in love or hatred toward a named target for a year (save vs. spells to resist). An army that prays to her before battle gains +1 to hit and +1 to morale for that battle.
 
-### Hate
+**Clerics.** Neutral or Chaotic. Favored weapon: spear. They serve as matchmakers, courtesans and army chaplains, and the line between the roles is thin.
 
-**Hate** · *Lesser god* · Chaotic
+**Nature.** Desire in all its forms, from a lover's wish to a general's ambition. She is generous to the bold and unforgiving of the timid.
 
-AC special (see below), HD 24 (no hp; see Powers), Att 6 × weapon (as 6th-level fighters), THAC0 17 \[+2\], MV 60' (20'), SV D3 W3 P3 B3 S3, ML 12, AL Chaotic, XP —
+**Realm.** A palace on the evening star, where the sky never quite darkens and the guests never quite leave.
 
-**S** 10 **I** 10 **D** 10
+**Associations.** The morning and evening star, horses, chariots, spears, red wine, pearls.
 
-**Spheres:** hatred, harm. **Symbol:** a foggy image with floating eyes. **Worshippers:** the Chaotic. **Spell immunity:** 25%.
+**In the Charted World.** The patron of Callowmere's lovers and of the House of Shields, whose captains pray to her before every contract. Aurelian traders call her Aphrodite, and Norse sailors call her Freyja, and each side is sure the other has it wrong.
 
-Hate appears as a thick gray fog with a few red orbs like eyes in it. Its only purpose is to do harm. It must be raised at night by a high priest of at least 10th level and 100 worshippers; it rises from the worshippers and can travel up to 5 miles.
+**Worship and cults.** A bright, noisy temple on the Street of the Gods, open late, with a shrine of the star in the House of Shields' hall. Soldiers and lovers leave a red ribbon on the door.
 
-**Powers.** Hate can control up to 6 beings, as *mass charm*, or wield up to 6 weapons in its tentacles as six 6th-level fighters. Its form is tied to the place where it was raised by a long, tough, silver-red cord that spins out behind it as it hunts. The only way to harm Hate is to cut this cord, which cannot be seen from in front of the cloud and has AC −8 \[27\]. Any hit with a sharp weapon, or a spell such as *magic missile*, cuts it, dispelling Hate until it can be raised again the next night.
+**Relationships.** Tanit's sister or her other face. Reshef is her lover and her ally in war. Baal Hammon disapproves of her. Mot is the one thing she will not charm.
 
-**Clerics.** Must be Chaotic. Favored weapon: none; Hate's priests do harm through the fog.
+**Hooks.** A councillor's wife has begun to speak with the voice of someone else, and the temple of the star offers to fix it for a price. A mercenary captain refuses a contract and says the evening star told him not to. A bride of Astarte is bound in love to a man who has since died, and will not release him.
 
-**In the Charted World.** A night fog with burning eyes, raised by Callowmere's darkest cults. Raising it takes a hundred worshippers, and no cult in Callowmere has had a hundred in a generation. This year the fog with red eyes has been seen twice over the lake-port waterfront.
+### Eshmun
 
-**Hooks.** A watchman who saw the fog rise says it came up out of a crowd at a council-house rally, and he can name some of the faces.
+**Eshmun** (the Healer of the Spring, the Wounded Youth) · *Lesser god* · Lawful
 
-### The Earth God
+AC −2 \[21\], HD 20 (250 hp), Att 1 × staff (2d8 +7), THAC0 6 \[+13\], MV 150' (50'), SV D4 W4 P4 B4 S4, ML 12, AL Lawful, XP —
 
-**The Earth God** · *Lesser god* · Chaotic
+**S** 16 **I** 22 **W** 25 **D** 18 **C** 20 **Ch** 24
 
-AC −2 \[21\], HD 24 (300 hp), Att 1 × fist (5d10), THAC0 4 \[+15\], MV 120' (40'), SV D3 W3 P3 B3 S3, ML 12, AL Chaotic, XP —
+**Casts as:** cleric 22, druid 12; fights as fighter 8. **Spheres:** healing, springs, renewal. **Symbol:** a serpent coiled round a staff over a spring. **Worshippers:** the sick, healers, the Lawful. **Spell immunity:** 50%.
 
-**S** 25 **I** 10 **W** 12 **D** 18 **C** 25 **Ch** 11
+Eshmun appears as a slim, graceful youth with sad eyes, in a plain linen robe, leaning on a staff entwined by a serpent. Water seeps from the ground where he stands. He is gentle, tired and kind, and he does not look at women who stare at him too long.
 
-**Casts as:** druid 14; fights as fighter 15. **Spheres:** molten earth, destruction, gems. **Symbol:** a diamond eye. **Worshippers:** the Chaotic. **Spell immunity:** 50%.
+**Powers.** His touch heals all damage, cures any disease and lifts any curse of 12 HD or less. Once a month he may *raise dead* a creature that has been dead less than a week, as a cleric of 22nd level. He cannot heal himself, and no wound he heals can be passed to another.
 
-The Earth God is a living, aware piece of molten earth that can take any shape. It wants to return the whole world to its molten state, and the only thing stopping it is the hard crust of the world. Its temples stand in desolate places and are usually rich in gems and gold. Its priests come from the tropical lands.
+**Clerics.** Lawful or Neutral. Favored weapon: staff. They keep hospices beside springs, and treat anyone who asks. A cleric who refuses care to someone who begs for it loses all spells until absolved at the nearest spring.
 
-**Powers.** No forged weapon can harm the Earth God. It can control beings through a *mass charm* cast through any gem consecrated to its sect.
+**Nature.** A mortal youth who once refused a goddess and wounded himself to escape her, and was remade in her pity as a god of healing. He knows what it is to be wounded, and he is never impatient with the injured.
 
-**Clerics.** Must be Chaotic. Favored weapon: blowgun.
+**Realm.** A hidden valley with a spring of clear water in its heart, and a garden of herbs that bloom through the winter.
 
-**In the Charted World.** Its temples stand in desolate places and are rich in gems, and Callowmere is a city of gem-merchants. One great house has been quietly buying stones from an Earth God temple in the southern hills for years. The house's stones are always warm.
+**Associations.** Springs, serpents, staves, linen, herbs, the color white.
 
-**Hooks.** A Callowmere jeweler's strongroom has melted from the inside, and only the stones from the southern hills are missing.
+**In the Charted World.** Callowmere's god of healing. The rich families of the republic endow his House of the Spring on the Street of the Gods, and the poor are treated there at no charge, which is the city's quiet conscience. A season of plague is the only time the city fears he may be tired.
 
-### The Rat God
+**Worship and cults.** The House of the Spring in Callowmere, and spring-shrines throughout its hills. Pilgrims leave a clay model of the part of the body that has been healed.
 
-**The Rat God** · *Lesser god* · Chaotic
+**Relationships.** Astarte is the goddess he refused and, in a sense, the one who made him; each treats the other with great care. Reshef sends plague, and Eshmun is its oldest opponent. Mot waits for those he cannot save.
 
-AC 2 \[17\], HD 24 (222 hp), Att 2 × bite (4d10), THAC0 4 \[+15\], MV 180' (60'), SV D3 W3 P3 B3 S3, ML 12, AL Chaotic, XP —
+**Hooks.** A pilgrim has been healed at the spring and now bears the scar of a stranger's wound. The House of the Spring has run dry, and no one will say what was spent. A plague is moving up the river, and Eshmun's priests say the god has stopped answering.
 
-**S** 20 **I** 18 **W** 13 **D** 23 **C** 19 **Ch** 3
+### Reshef
 
-**Casts as:** cleric 13; fights as fighter 15; assassin 12. **Spheres:** rats, fear, disease, cities' underbellies. **Symbol:** two red eyes on a black field. **Worshippers:** the Chaotic, and wererats. **Spell immunity:** 20%.
+**Reshef** (Lord of the Arrow, the Red Fever) · *Lesser god* · Chaotic
 
-The Rat God is the form taken by all of humanity's fears of rats. It always walks upright and can shrink to the size of an ordinary rat. Its largest temple is in a port city, where its worshippers hold sacrifices by the light of every full moon. The waterfront districts of Callowmere's lake ports make a fitting home for its cult.
+AC −3 \[22\], HD 22 (275 hp), Att 2 × arrow (3d8 +7, plus disease) or 1 × spear (3d8 +9), THAC0 5 \[+14\], MV 150' (50') / fly 210' (70'), SV D3 W3 P3 B3 S3, ML 12, AL Chaotic, XP —
 
-**Powers.** Every cat must flee in fear from the Rat God. Once per day it can summon 20 wererats to its side.
+**S** 22 **I** 18 **W** 16 **D** 24 **C** 22 **Ch** 15
 
-**Clerics.** Must be Chaotic. Favored weapon: dagger.
+**Casts as:** cleric 20, magic-user 14; fights as fighter 17. **Spheres:** plague, war, lightning, the desert. **Symbol:** a gazelle's horns over a bow. **Worshippers:** soldiers, caravan guards, the desperate. **Spell immunity:** 50%.
 
-**Nature.** Every fear of rats, given a body: the thing in the walls, the thing in the grain, the thing that leaves the ship before it sinks.
+Reshef appears as a lean warrior with a flushed face, a tall conical helmet crowned with gazelle horns, a bow in one hand and a spear in the other. His skin is red as a fever. He is quick, hot and impatient, and he speaks like a man who is already late.
 
-**In the Charted World.** Wererats across the Charted World honor it, and in Callowmere it is the god of everyone the city's wealth stands on: dock laborers, porters, and the people who sleep in the warehouses they guard. Callowmere's merchant houses watch the Rat God's temple the way sailors watch the sky. When the rats leave a house's warehouses, the house is about to fall. The Rat God's priests know first, and they sell the knowledge by the full moon.
+**Powers.** Anything struck by his arrows must save vs. death ray or contract a wasting fever that kills in 1d6 days, until it is cured by a *cure disease*. Once a day he may call down lightning (10d6, save for half). He cannot be harmed by non-magical missiles.
 
-**Relationships.** None it admits to. The Thieves' Guild pays it rent for the sewers. Votishal's clerics have marked its temple as the evil temple they mean to rob.
+**Clerics.** Chaotic or Neutral. Favored weapon: bow. They serve as army chaplains and caravan guards, and they know the fevers of every land, because they have spread most of them.
 
-**Hooks.** The rats have left the warehouses of the Chancellor's own house, and a priest of the Rat God offers the news to the party before he offers it to anyone else, for a price. A dock laborer who has been missing a week has come back walking upright in a strange way, and his family wants to know what he became.
+**Nature.** The arrow that arrives before anyone sees the bowman. He is not a cruel god, only an indifferent one, and he believes that sickness and battle are the same fight, which both end in the same place.
 
-### Tyaa
+**Realm.** A red desert under a sky of heat lightning, scattered with the helmets of the fallen.
 
-**Tyaa** (Winged Goddess of Evil Birds) · *Lesser god* · Chaotic
+**Associations.** Arrows, gazelles, fever, lightning, red clay, the desert wind.
 
-AC −3 \[22\], HD 24 (310 hp), Att 1 × longsword (+2, poisoned), THAC0 4 \[+15\], MV 90' (30') / fly 360' (120'), SV D3 W3 P3 B3 S3, ML 12, AL Chaotic, XP —
+**In the Charted World.** The war god of the eastern caravans, who is honored by guards on the long roads to the Wide East and feared in Callowmere whenever a ship comes in sick. Every merchant house keeps a small shrine to Reshef for the hope that he will look elsewhere.
 
-**S** 18 **I** 19 **W** 20 **D** 25 **C** 20 **Ch** 24
+**Worship and cults.** A low red temple at the edge of the Street of the Gods, and shrines at the caravan-gates. Soldiers leave a broken arrow, and the frightened leave a bowl of red wine.
 
-**Casts as:** cleric 15, magic-user 15; fights as fighter 10. **Spheres:** birds of prey, mountains, cruelty. **Symbol:** a Bird of Tyaa. **Worshippers:** the Chaotic. **Spell immunity:** 32%.
+**Relationships.** Astarte's lover and her ally in war. Eshmun is his oldest enemy. Mot receives what Reshef sends and is his best customer. Baal Hammon tolerates him as a necessary evil.
 
-Tyaa can manifest herself in her high priestess, though she rarely does. Her cult was driven out of the great city, but her worshippers can still be found in the mountains. Only women may join her high priesthood, and the goddess demands painful sacrifices from her worshippers. The Falconers of Tyaa are the cult's male arm, and each always has some kind of bird as a fighting companion.
+**Hooks.** A caravan from the east arrives in Callowmere with every guard marked by a red arrow-shaped rash, and the House of Shields is bidding for the contract to guard it. A fever swept a poor quarter and spared one house, whose door bears a gazelle-horn sign no one remembers painting. A captain of the House of Shields claims Reshef has asked him for a favor.
 
-**Powers.** Tyaa can summon 20 of any kind of bird of prey, but prefers the Birds of Tyaa, of which she can summon 100 per day. If forced to fight, she uses poisoned weapons, preferably her +2 longsword.
+### Yam
 
-**Clerics.** Must be Chaotic, and high priestesses must be women. Favored weapon: longsword. Her priestesses and Falconers can speak with all birds.
+**Yam** (Prince Sea, Judge River, the Rebel Deep) · *Lesser god* · Chaotic
 
-**In the Charted World.** Driven from the city, her cult holds the high passes the caravans use, and the Falconers take a toll in birds' eyes. The caravan masters pay it and do not say so to the council.
+AC −3 \[22\], HD 23 (287 hp), Att 2 × wave-fist (4d8 +9), or 1 × crushing coil (3d10), THAC0 4 \[+15\], MV 120' (40') / swim 300' (100'), SV D3 W3 P3 B3 S3, ML 12, AL Chaotic, XP —
 
-**Hooks.** A caravan has come down out of the pass with every bird on its wagons dead, and its master says the Falconers refused his toll.
+**S** 23 **I** 19 **W** 14 **D** 17 **C** 25 **Ch** 20
 
-### The Old Gods of the City
+**Casts as:** cleric 18, magic-user 18; fights as fighter 15. **Spheres:** the sea, storms, rebellion, tribute. **Symbol:** a serpent coiled round a wave. **Worshippers:** sailors, pirates, the drowned. **Spell immunity:** 50%.
 
-**The Old Gods of the City** (the Gods of Lankhmar in *Deities & Demigods*) · *Demigods* · Chaotic
+Yam appears as a tall, broad-shouldered figure whose body is the sea itself: green-black water streaming over a crown of coral, with a serpent of the deep coiled about his shoulders. He is proud, jealous and slow to forgive, and he speaks like a king who has been told no.
 
-AC 3 \[16\], HD 19 (200 hp each), Att 1 × staff of withering (3d10), THAC0 6 \[+13\], MV 90' (30'), SV D4 W4 P4 B4 S5, ML 12, AL Chaotic, XP —
+**Powers.** He commands any body of water, as *control water*, at will, and may *control weather* at sea once a day. Once a day he may call up Lotan, a seven-headed sea serpent (HD 16, six attacks), who obeys him for one hour. Any ship that has paid his toll is safe from him for a voyage.
 
-**S** 19 **I** 24 **W** 9 **D** 20 **C** 23 **Ch** 3
+**Clerics.** Chaotic. Favored weapon: trident or net. They are drowned-looking men and women who serve on pirate ships and in smugglers' cellars. They claim the tribute due to Yam from anyone who crosses open water.
 
-**Casts as:** cleric 15, magic-user 20; fights as fighter 5. **Spheres:** the city, its survival. **Symbol:** a skeleton holding a staff. **Worshippers:** the city's citizens, out of secret fear. **Spell immunity:** none.
+**Nature.** The sea that wants to rule. Yam resents that Baal Hammon rules the pantheon and Melqart rules the ports, and he believes the sea was owed the throne.
 
-These ancient mummified skeletons keep themselves alive through mighty magic. They appear only when their city faces grave danger; once the danger is past, they roam the city causing havoc, to remind the citizens not to call on them too often. They live in one large temple at the end of the Street of the Gods, a great two-roomed building with thirteen crypts beneath it that hold the "gods". The temple has no clerics. Worshippers who want a favor toss gifts in through the door and hope for the best; the offerings are never there an hour later.
+**Realm.** A palace of black water at the bottom of the deepest trench, where the drowned serve him as courtiers.
 
-*Deities & Demigods* leaves these gods open to the referee's interpretation. In Callowmere, they can be the forgotten founders of the capital, protecting the city and its trade so their worship continues.
+**Associations.** Serpents, waves, coral, black water, rivers in spate, the drowned.
 
-**Powers.** The Old Gods cast spells twice as fast as mortal spellcasters. Each carries a staff of withering of double strength.
+**In the Charted World.** The thing every Callowmere merchant fears and pays. Every ship that leaves harbor pours out the first cup of the voyage as Yam's toll, and a captain who skips it is thought mad. His priests are outlawed in Callowmere, and the law is not enforced in the harbor districts.
 
-**Clerics.** The temple has no clerics of its own. The Old Gods grant spells rarely, and only to a Chaotic cleric who has served the city in an hour of danger; such clerics rise no higher than 7th level, carry a staff in the Old Gods' honor, and keep their rites to themselves.
+**Worship and cults.** No public temple in Callowmere. Sailors keep a shrine of black stones beneath their bunks, and pirates make a drowned man's offering in secret.
 
-**In the Charted World.** They grant few spells and much fear.
+**Relationships.** Melqart's oldest enemy. Baal Hammon holds him back from the harbors. Tanit's moon is the one thing he obeys. Moanaru, the sea lord of the Four Courts, is a rival who thinks him vulgar.
 
-**Worship and cults.** One temple, at the end of the Street of the Gods, with an open door. Citizens toss gifts in and hope for the best. Callowmere's merchants honor them more than they admit, especially in bad years.
+**Hooks.** A ship comes into Callowmere harbor with the whole crew unharmed, dry, and unable to speak. The harbor has risen one inch every day for a month. A captain has refused to pay Yam's toll, and his insurer, a Callowmere house, is asking the party to stop him.
 
-**Relationships.** The newer gods of the street fear them, with reason. Death keeps out of their temple.
+### Mot
 
-**Hooks.** Callowmere faces a danger grave enough that the Old Gods have risen, and once it is past, they will roam the city. The offerings tossed into the temple have stopped vanishing.
+**Mot** (Lord of the Throat, Son of the Ending, the Hungry Grave) · *Lesser god* · Neutral
 
-### Aarth
+AC −3 \[22\], HD 24 (300 hp), Att 1 × scythe-stroke (4d8 +9, save vs. death ray or die) or 1 × swallow (see Powers), THAC0 4 \[+15\], MV 120' (40') / instant passage between graves, SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
 
-**Aarth** · *Demigod* · Lawful
+**S** 23 **I** 18 **W** 20 **D** 15 **C** 24 **Ch** 12
 
-AC 2 \[17\], HD 19 (244 hp), Att 3 attacks every 2 rounds × weapon, THAC0 6 \[+13\], MV 180' (60'), SV D4 W4 P4 B4 S5, ML 12, AL Lawful, XP —
+**Casts as:** cleric 22, magic-user 16; fights as fighter 18. **Spheres:** death, hunger, drought, the harvest's end. **Symbol:** an open mouth over a sickle. **Worshippers:** the old, the sick, undertakers, farmers at harvest's end. **Spell immunity:** 50%.
 
-**S** 20 **I** 25 **W** 24 **D** 25 **C** 23 **Ch** 22
+Mot appears as a gaunt, patient figure with parched skin and a throat too wide for his face. He is courteous and never in a hurry. He speaks the way a creditor does who knows you will pay.
 
-**Casts as:** cleric 15, magic-user 30 (from the top row); fights as fighter 10. **Spheres:** knowledge, secrets, magic. **Symbol:** a glowing gold rectangle on a black field. **Worshippers:** the Lawful. **Spell immunity:** 25%.
+**Powers.** Once a round he may swallow a creature he has hit with his scythe. It is gone, with no save. A god or demigod swallowed returns after 1d6 days, thinner and shaken. Land within a mile of him withers at once, as a *drought*. A mortal who dies in his sight cannot be raised, unless the caster offers something of equal worth in exchange.
 
-Aarth was once a powerful wizard, so famous that he became a demigod after his death. Because he has so many worshippers, he is brought to the mortal world to help them when his cult suffers greatly. His temples are among the mightiest in the city, though his more powerful patrons seem devoted to the cult more from fear of what it might reveal than from faith. His clerics make it their duty to sneak about the city and learn all they can about its people. In Callowmere's merchant houses, a priest of Aarth who knows too much is worth flattering.
+**Clerics.** Neutral or Chaotic. Favored weapon: sickle. They keep the city's death rolls, sit with the dying, and bury the dead with the grain-cakes of the last meal.
 
-**Powers.** Aarth instantly knows the powers of any device used against him, and has a special spell that can negate any magical device, as a *rod of cancellation*. When he joins a battle personally, he fights invisibly.
+**Nature.** The appetite at the end of every road. Mot is not malicious. He is hungry, and he is honest about it. Of all the gods he alone has never been lied to about what he is for.
 
-**Clerics.** Must be Lawful. Favored weapon: staff.
+**Realm.** A great pit of dry earth, lit by no sun, where the dead wait in the dust.
 
-**In the Charted World.** Aarth's clerics learn all they can about the people of the city, and in Callowmere that means the council. His temple holds the secrets of half the councillors. Both halves of the seven-and-seven split flatter it, and Chancellor Marrow, who holds the fifteenth vote, has been seen going into it by a side door. Aarth's high priest has never told a secret. He has never needed to.
+**Associations.** Sickles, dust, summer's end, the last loaf, an open grave, a dry well.
 
-**Relationships.** The richest temple on the Street of the Gods, and the most feared. Votishal's clerics would dearly like to rob it, and cannot prove it is evil.
+**In the Charted World.** Callowmere's priests honor the power the Lords of Death know as **the Collector** under this name, and they do not ask the Lords what he really is. At every harvest feast a seat is laid for Mot, and no one sits in it. Callowmere's tolerance of every creed makes it the easiest place in the Charted World for dark cults, the Unmade's above all, to hide.
 
-**Hooks.** A councillor hires the party to find out what Aarth's priests know about him, before the vote, and a priest of Aarth approaches them the next morning with a better offer. A clerk who copies documents for Aarth's temple has disappeared with a ledger, and three merchant houses want it found, all for different reasons.
+**Worship and cults.** A quiet, windowless temple on the Street of the Gods, where the sick and the old come to make their peace. Its priests keep the record of every death in the city.
 
-### Issek of the Jug
+**Relationships.** Reshef is his best supplier. Eshmun is his oldest quarrel, since Eshmun heals what Mot has already counted. Baal Hammon sets the terms between them. Every undead creature in Callowmere is an unpaid account on his ledger.
 
-**Issek of the Jug** · *Demigod* · Lawful
+**Hooks.** A merchant has paid a priest of Mot to move his death date, and the priest has agreed. The harvest feast's empty chair has been found with a cup half drunk. A well in a rich quarter has gone dry, and the house that owns it will not say why.
 
-AC −3 \[22\], HD 19 (210 hp), Att 3 attacks every 2 rounds × weapon (3d10), THAC0 6 \[+13\], MV 120' (40') / fly 120' (40'), SV D4 W4 P4 B4 S5, ML 12, AL Lawful, XP —
+### Kothar-wa-Khasis
 
-**S** 25 **I** 23 **W** 25 **D** 22 **C** 24 **Ch** 24
+**Kothar-wa-Khasis** (the Skilled and Wise, Lord of the Forge, Maker of Weapons) · *Lesser god* · Neutral
 
-**Casts as:** cleric 15, magic-user 10; fights as paladin 12; bard 15. **Spheres:** suffering, perseverance, the poor. **Symbol:** a man on a broken rack, or a jug. **Worshippers:** the Lawful, and the poor. **Spell immunity:** none.
+AC −2 \[21\], HD 21 (262 hp), Att 2 × hammer (3d8 +8) or 1 × thrown tool (see Powers), THAC0 4 \[+15\], MV 120' (40') / instant passage between forges, SV D3 W3 P3 B3 S3, ML 12, AL Neutral, XP —
 
-Issek appears as a tall man with twisted wrists and ankles. His sect is one of the poor, devoted to persevering under whatever hardships life brings. His clerics travel about always looking poor, even when they are not.
+**S** 22 **I** 24 **W** 19 **D** 20 **C** 20 **Ch** 14
 
-**Powers.** Issek always manifests through people being tortured on the rack. These people destroy the rack and those hurting them. He carries a jug that can pour out any liquid the god wishes.
+**Casts as:** cleric 18, magic-user 20; fights as fighter 14. **Spheres:** craft, smithing, invention, bargains. **Symbol:** a hammer crossed with a pair of calipers. **Worshippers:** smiths, shipwrights, engineers, jewelers, anyone who sells a thing they made. **Spell immunity:** 50%.
 
-**Clerics.** Must be Lawful. Favored weapon: staff.
+Kothar appears as a stocky, soot-streaked man with scarred forearms and a leather apron. His eyes are sharp and unhurried. He is a practical, dry-humored god who answers most questions by picking up the nearest object and showing you what is wrong with it.
 
-**In the Charted World.** The poorest-looking sect on the Street of the Gods, and quietly one of the richest. Merchants who have something to atone for leave Issek's temple their fortunes in their wills. The priests still beg at the council-house door, which means they hear everything said on its steps.
+**Powers.** He can make any mundane object in one round, from any materials at hand, and it is of perfect quality. Once a day he may forge a weapon, a ship's fitting or a lock that grants +3 to its use, or a +1 magic item that lasts a year. Any hammer he throws returns to his hand, and any lock he made opens to him. He sees every flaw in a thing at a glance.
 
-**Hooks.** A dying merchant has left everything to Issek's temple, and his heirs hire the party to prove the will a forgery. A priest of Issek has been beaten nearly to death on the council-house steps, and he will not say what he overheard there.
+**Clerics.** Lawful or Neutral. Favored weapon: hammer. They serve as foremen, harbor engineers and guild inspectors. They hallow tools and ships, and they test a craftsman's work with an unforgiving eye.
 
-### Votishal
+**Nature.** The belief that a thing well made is a kind of truth. Kothar is not romantic about it. He charges a fair price and expects the buyer to read the terms. He serves the powerful because they can pay for his best work, and he is not always asked what it will be used for.
 
-**Votishal** · *Demigod* · Lawful
+**Realm.** A forge-city under a mountain, where every wall is hung with half-finished tools and the furnaces have not gone out since the first dawn.
 
-AC −2 \[21\], HD 19 (344 hp), Att 3 attacks every 2 rounds × weapon, THAC0 6 \[+13\], MV 180' (60'), SV D4 W4 P4 B4 S5, ML 12, AL Lawful, XP —
+**Associations.** Hammers, anvils, calipers, hot iron, rivets, keys, the smell of quenching.
 
-**S** 20 **I** 21 **W** 19 **D** 25 **C** 20 **Ch** 20
+**In the Charted World.** The patron of Callowmere's shipyards and workshops, and the unofficial patron of its guilds, since a guild is a promise about quality. Every ship launched in the harbor is hallowed in his name before Melqart's, and every merchant house that cheats its craftsmen is cursed with defects in its cargo.
 
-**Casts as:** cleric 13, magic-user 15; fights as fighter 12; thief 25; bard 3. **Spheres:** thieves who serve good, justice. **Symbol:** a leather pouch. **Worshippers:** the Lawful. **Spell immunity:** 35%.
+**Worship and cults.** A smoky, noisy temple-workshop in the artisans' quarter, where visitors are put to work. Craftsmen leave their first and their worst piece of work on his altar as a reminder.
 
-Votishal appears as an ordinary man in all his idols. He was a 14th-level master thief who reformed to serve Law and good, and turned his thieving skills to robbing evil groups for the benefit of the good causes he supported. He was later worshipped for it. If he manifests in the mortal world, he tries to kill every evil being he meets.
+**Relationships.** Baal Hammon's artisan, who built his house and his throne. He made the weapons that helped Melqart in the war with Yam, and Yam has not forgiven it. Astarte commissions his jewelry and pays late. Reshef is his best customer for arrows and his worst for payment. Mot is the one buyer he refuses.
 
-**Clerics.** Must be Lawful. Favored weapon: sword. Votishal's clerics advance alternately as clerics and thieves. They are very zealous in robbing evil people, especially evil shrines. They stand in direct opposition to the Thieves' Guild and constantly try to bring its members over to their sect, by kidnapping them and brainwashing them in the temple crypts. Their high clerics are always 14th-level clerics and 12th-level thieves. No cleric of the sect can rise above 10th level without carrying off a large amount of riches from an evil temple.
+**Hooks.** A shipwright in Callowmere's yard has built a ship that no one can find a flaw in, and its owner will not say who commissioned it. A lock made by Kothar's own hand has failed, for the first time in a thousand years. A guild master asks the party to find who has been selling faked work under his temple's mark.
 
-**In the Charted World.** Callowmere's tolerance of every creed makes it the easiest city in the Charted World for dark cults to hide, and Votishal's clerics are the only ones hunting them, for the loot. They have found more of the Unmade's cults than every other temple on the Street of the Gods together, and robbed most of them. The Thieves' Guild hates them. The cults they rob hate them more, and have begun to hunt them in return.
+### Baal Saphon
 
-**Relationships.** The Thieves' Guild's enemy. Death's priests are its uneasy allies, and Aarth's temple is its next target, if it can prove what it suspects.
+**Baal Saphon** (Lord of the Mountain, Rider of the Clouds, the Mariner's Shield) · *Lesser god* · Lawful
 
-**Hooks.** A cleric of Votishal needs a crew to rob a cult's hidden shrine under a respectable merchant house, and she will not say which god the shrine serves until they are inside. A young thief of the Guild has been kidnapped by Votishal's clerics for reforming, and his master wants him back before he talks.
+AC −3 \[22\], HD 23 (287 hp), Att 2 × thunder-mace (4d8 +9) or 1 × gale-blast (see Powers), THAC0 4 \[+15\], MV 120' (40') / fly 360' (120'), SV D3 W3 P3 B3 S3, ML 12, AL Lawful, XP —
 
-### The Spider God
+**S** 23 **I** 16 **W** 17 **D** 19 **C** 23 **Ch** 20
 
-**The Spider God** · *Demigod* · Chaotic
+**Casts as:** cleric 20, magic-user 12; fights as fighter 16. **Spheres:** storms, wind, rain, mountains, safe passage. **Symbol:** a mountain peak under a thundercloud. **Worshippers:** sailors, caravan masters, farmers who need rain. **Spell immunity:** 50%.
 
-AC 2 \[17\], HD 19 (249 hp), Att 2 × bite (3d10 + poison), THAC0 6 \[+13\], MV 180' (60'), SV D4 W4 P4 B4 S5, ML 12, AL Chaotic, XP —
+Baal Saphon appears as a tall, bearded warrior in a cloak of storm cloud, with a mace in one hand and a bundle of thunderbolts in the other. His voice is the thunder, and his temper is that of a good captain: loud, quick to anger and quicker to forgive.
 
-**S** 22 **I** 18 **W** 9 **D** 22 **C** 14 **Ch** 3
+**Powers.** He commands the weather, as *control weather*, at will. Once a round he may loose a gale-blast in a 60' cone, which throws creatures down and scatters anything unsecured, and which deals 6d6 damage to flying creatures (save for half). Any ship under his protection cannot be sunk by a storm, and its crew can always find its way to harbor.
 
-**Casts as:** magic-user 15; fights as fighter 15. **Spheres:** spiders, webs, sacrifice. **Symbol:** a black opal. **Worshippers:** the Chaotic. **Spell immunity:** 10%.
+**Clerics.** Lawful or Neutral. Favored weapon: mace. They serve as harbor-masters, weather-readers and sea-chaplains, and they bless each ship's departure, for a fee.
 
-The Spider God appears as a giant black spider, 18' at the shoulder, and delights in human sacrifice. Its evil clerics work hard to keep it satisfied.
+**Nature.** The storm that has a duty. Baal Saphon is the weather that guards, and he sees the sea as a danger to be held back. He is proud of the sailors he keeps alive and bitter about those he cannot.
 
-**Powers.** The Spider God can summon 30 phase spiders per day and make all arachnids obey it. It can grant the powers of a spider to its most powerful high priest.
+**Realm.** A cloud-wrapped mountain peak, where the thunder is the sound of his hall's doors, and a lamp is always lit for ships in distress.
 
-**Clerics.** Must be Chaotic. Favored weapon: dagger. For every ten sacrifices, the god rewards a cleric with a pet large spider.
+**Associations.** Mountain peaks, thunderheads, bellied sails, rain, the wind that fills a sail.
 
-**In the Charted World.** Its temple stands in the salt marsh at the edge of the Mirefen, among the salt spiders' webs. It is not Ixmorra, though Ixmorra's outcasts have come to look at it. The Spider God's clerics take their sacrifices from the river barges that pass the marsh.
+**In the Charted World.** The god every sailor prays to for a fair wind and every sea-captain thanks after a hard crossing. A seaman in Callowmere's harbor who is caught in a storm calls his name before any other. Farmers in the hills call on him for rain, and he is the one god both the ports and the countryside honor.
 
-**Hooks.** A river barge has come up out of the south with its crew cocooned in white silk and still breathing.
+**Worship and cults.** A white-washed temple on the headland above the harbor, with a lamp that is lit through every storm. Sailors nail a plank of a ship that survived a storm to its walls.
 
-### The Eyeless Witch of the Marsh
+**Relationships.** Yam's enemy and the lord who holds him back, with Melqart's help. Baal Hammon's weather-keeper, who answers to him alone. Reshef steals his lightning, and he knows it. Tanit watches the tides that his storms strain. Moanaru of the Four Courts is a rival he respects.
 
-**The Eyeless Witch of the Marsh** (Sheelba of the Eyeless Face in *Deities & Demigods*) · *Wizard* · Neutral
+**Hooks.** A ship caught by a storm that never comes closer arrives in harbor unharmed, with a strange man on board no one remembers boarding. The lamp on his headland has gone out for the first time in living memory, and no priest can say why. A farmer in the hills claims Baal Saphon appeared to him and asked for a favor, and a storm is gathering over his farm.
 
-AC 2 \[17\], Magic-user 14 (150 hp), Att 1 × staff (1d10 +8), THAC0 14 \[+5\], MV 90' (30'), SV D8 W9 P8 B11 S8, ML 10, AL Neutral, XP —
+### Elissa
 
-**S** 20 **I** 19 **W** 10 **D** 16 **C** 19 **Ch** 7
+**Elissa** (Queen of the Red Hide, the Founder, the Pyre Queen) · *Demigod* · Lawful
 
-**Casts as:** magic-user 20 (from the top row), illusionist 5.
+AC 0 \[19\], HD 16 (128 hp), Att 1 × sword (2d8 +5) or 1 × spear (2d6 +4), THAC0 6 \[+13\], MV 120' (40'), SV D4 W4 P4 B4 S5, ML 12, AL Lawful, XP —
 
-The Eyeless Witch appears as a figure in a large monk's robe whose cowl is completely dark inside. Whatever she is, she is clearly not a creature of the mortal world, and is somehow related to the lower planes. Her nature, and even her intelligence, seem to change with circumstances. She is greedy, out to get every profit she can from life, but she also protects her investments, keeping bad things from happening to those she has put to work.
+**S** 17 **I** 20 **W** 19 **D** 16 **C** 18 **Ch** 22
 
-She advises adventurers, and charges for it: usually the theft of some object, sometimes trivial and sometimes very important, from anywhere in the world.
+**Casts as:** cleric 14; fights as fighter 12. **Spheres:** founding, exile, oaths, the burning of what cannot be saved. **Symbol:** an ox-hide cut into a ring of thongs. **Worshippers:** colonists, exiles, rulers of new cities. **Spell immunity:** 25%.
 
-**Powers.** She lives in a magical hut on animated stilts that can walk across even the roughest country at 240' per turn. Demons, who can see her true form, scream in horror at the sight of her and leave at once.
+Elissa was a princess of Tyre who fled her murderous brother with a fleet of loyal families, and bought from a local chief as much land as an ox-hide would cover. She cut the hide into strips so thin that they ringed a whole hill, and built a city on it: the first Callowmere, in the Callowmere tradition. She is dignified, shrewd and tired, and she keeps her word more strictly than she keeps her peace.
 
-**In Callowmere.** *Deities & Demigods* places her hut in a great salt marsh. Here it wanders the Mirefen on Callowmere's southern border, and her greed fits a merchant republic well.
+**Powers.** She can see the best site for a settlement within 10 miles, and any city she names cannot be taken by starvation. Once a day she may *command* a gathering to leave in good order, and it obeys. She can call a pyre that burns anything she places on it, magical or not, leaving ash and nothing else. If she is struck down she is not destroyed, since she burns, and she returns at the next new moon.
 
-**In the Charted World.** Her hut walks the Mirefen, and Callowmere's drainers keep finding it where their surveys say there should be dry land. She has advised half the merchant houses at one time or another, and every one of them still owes her a theft.
+**Clerics.** Elissa has no clerics. Any colony's founder who gives her an ox-hide ring at the new city's gate may ask her once for a safe site, a true oath or a sure road.
 
-**Hooks.** The Eyeless Witch has called in a merchant house's old debt: the theft of one page from Aarth's temple ledgers. The house hires the party to do it.
+**In the Charted World.** Callowmere's colonists carry her ring-of-hide sign to every new port, and her name is sworn on the founding charter of each. The ruling families say that she is a founder and not a goddess, and keep her shrine in the Hall of Charters, where no public offering is allowed. Tanit's priestesses disagree, and say that she is Tanit's own daughter.
 
-### Creatures
+**Hooks.** A new colony in the Wide East is failing, and its founder swears that a woman in a red veil showed her the site. A Callowmere house has been accused of breaking the founding oath, and the Hall of Charters has begun to burn from within. A woman at the quay claims to be Elissa's descendant, and asks for the keys to the Hall.
 
-The Cold Woman is unique and has no XP value. The others use the standard XP table for their HD and special abilities.
+### The Pataikoi
 
-### Astral wolf
+**The Pataikoi** (the Prow-Dwarfs, the Little Guardians) · *Demigod* · Neutral
 
-AC 3 \[16\] (on the Astral Plane), HD 3, Att 1 × bite (2d4), THAC0 17 \[+2\], MV 180' (60'), SV D12 W13 P14 B15 S16, ML 9, AL Chaotic, XP by the standard table, NA 3d4
+AC 1 \[18\], HD 15 (120 hp), Att 1 × cudgel (2d6 +3) or 1 × thrown knife (1d8 +3), THAC0 6 \[+13\], MV 90' (30') / swim 180' (60'), SV D4 W4 P4 B4 S5, ML 12, AL Neutral, XP —
 
-Astral wolves are wolves that died hungry and now roam the wastelands of the Astral Plane, trying to fill their ever-empty bellies. When five or more of them concentrate on a sleeping human in a lonely place, they can drag that human's spirit onto the Astral Plane (save vs. spells to resist). Humans attacked there wake with the wolves' bite marks on their bodies.
+**S** 15 **I** 17 **W** 18 **D** 22 **C** 17 **Ch** 12
 
-### Behemoth
+**Casts as:** cleric 12, magic-user 12; uses thief skills as a 12th-level thief. **Spheres:** protection from harm, ships, luck on a voyage, ill omens. **Symbol:** a bandy-legged dwarf with a raised hand. **Worshippers:** sailors, shipwrights, caravan guards, mothers of newborns. **Spell immunity:** 25%.
 
-AC 4 \[15\], HD 15, Att 1 × bite (4d10), THAC0 9 \[+10\], MV 120' (40') / swim 180' (60'), SV D4 W5 P6 B5 S8, ML 10, AL Neutral, XP by the standard table, NA 1
+The Pataikoi are one guardian in many bodies: the potbellied, bearded little figures carved on the prows of Callowmere's ships and tucked into its cradles. Each is the same being and knows what the others see. It is cheerful, blunt and ugly on purpose, because ugliness frightens off what means harm. It scolds the crew like a nurse, and it is deadly serious when it fights.
 
-Picture a killer whale 40' long with four stubby legs instead of fins, and you have a swamp behemoth. These fearsome beasts easily cross water, marsh grass, and quicksand, and always attack the largest creature in a group. A white cousin with thick fur and short claws hunts the snowy north in the worst blizzards, and a jet-black species with much longer legs lives on the plains and in the hills. The Mirefen on Callowmere's southern border is a natural home for them.
+**Powers.** A Pataikos may enter any carved figure of itself within a mile and act through it. It sees every danger to the ship or house it guards, and warns of it as an omen in the wood. Once a day it may turn aside one attack or curse against anyone it guards, as a *protection from evil* that also stops spells. Slain, it returns in another figure after 1d4 days. A ship carrying one cannot be boarded by anything that has not been invited.
 
-### Bird of Tyaa
+**Clerics.** The Pataikoi have no clerics. Every ship's captain and every mother may keep a figure and speak to it, and any may ask once a season for a warning. Callowmere's shipwrights are the nearest to a priesthood: each carves a new figure at every keel-laying, and tells no one what it was told while the wood was being cut.
 
-AC 7 \[12\], HD 1d4 hp, Att 1 × claw (1d6, 20% poisoned), THAC0 19 \[0\], MV 10' (3') / fly 180' (60'), SV D14 W15 P16 B17 S18, ML 8, AL Chaotic, XP by the standard table, NA 3d10
+**In the Charted World.** Every ship out of Callowmere carries a Pataikos on its prow, and every cradle in the city has one tucked under the blanket. Sailors call it "the Little Captain" and blame it when things go wrong. Kothar-wa-Khasis made the first one, the shipwrights say, as a joke, and has never been able to unmake it.
 
-These birds are close relatives of the raven, but far more intelligent. They live in mountains and hills. One in five has poisoned claws, from crushing certain deadly berries. They know to strike at exposed parts of the body and attack in dives. They follow the goddess Tyaa.
-
-### Cold Woman
-
-AC −2 \[21\], HD 16 (180 hp), Att 1 × bite (4d10 + paralysis) or cold ray (7d10), THAC0 8 \[+11\], MV 90' (30'), SV D4 W5 P6 B5 S8, ML 11, AL Neutral, XP —, NA 1
-
-The Cold Woman is essentially a huge white pudding, 30' tall. Her powers include illusions and a ray of cold with a range of 60' that deals 7d10 damage (save vs. spells to avoid; the save is adjusted by the target's Dexterity bonus to AC). Anyone she bites must save vs. paralysis or be paralyzed.
-
-Cutting or striking her has no effect, since severed parts rejoin her at once, and lightning works the same way. Cold does not bother her at all. Her corrosive secretions dissolve metal like a black pudding's: chainmail in 1 round, plate in 2, plus 1 round for each magical plus.
-
-She lures victims into her lair with gems and jewelry scattered around her cave, paralyzes them, and lays one of her eggs inside the body. In a day the egg hatches, and her spawn, a white pudding, eats its host. The egg is easy to remove, and the spawn dies if exposed to air before hatching. In the wastes, it is said that the very evil or greedy fall prey to her most often. Legend says there is only ever one Cold Woman; when she dies, the strongest of her young, the Cold Spawn, becomes the next.
-
-### Devourers
-
-AC 7 \[12\], Magic-user 13 (50 hp), Att 1 × weapon, THAC0 14 \[+5\], MV 150' (50'), SV D8 W9 P8 B11 S8, ML 9, AL Chaotic, XP by the standard table
-
-**S** 15 **I** 19 **W** 5 **D** 17 **C** 19 **Ch** 20
-
-**Casts as:** magic-user 13, illusionist 25 (from the top row); fights as fighter 5; thief 10. **Spell immunity:** 24%.
-
-The Devourers are aliens of great magical skill from another world, totally preoccupied with selling. They pour every effort into perfecting the art: the best of them sell only junk that they have magicked into seeming valuable. They set up a sales beachhead in a new land and trick whole nations into trading away everything of value for their junk, until the valuables are gone and the people must work as the Devourers' slaves to buy more worthless wares. A trading republic like Callowmere is the perfect target.
-
-### Ghoul of Nehwon
-
-AC 10 \[9\], HD 3, Att 1 × weapon, THAC0 17 \[+2\], MV 120' (40'), SV D12 W13 P14 B15 S16, ML 9, AL Chaotic, XP by the standard table, NA 1d100
-
-These ghouls are not undead but a race of living humanoids who are almost entirely transparent, except for their gray bones; they are often mistaken for skeletons. They are 80% invisible in the dark, though once spotted they are easy to keep track of. They enjoy the taste of human flesh and sometimes raid human settlements for loot and food. Some are said to ride ghoulish horses, as transparent as their masters.
-
-### Leviathan
-
-AC −1 \[20\], HD 40, Att 8 × tentacle (4d10) or crush ship (see below), THAC0 5 \[+14\], MV 90' (30') / swim 150' (50'), SV D4 W5 P6 B5 S8, ML 9, AL Neutral, XP by the standard table, NA 1
-
-This 300' squid-like creature lives on the ocean floor and rises once a year to feed on ships passing over its territory. It cracks a ship open and eats its softer contents. When it grabs a ship or anything else in the water with all eight tentacles, it deals 30 points of hull damage per round. Once it has taken more than half its hit points in damage, it retreats miles under the water.
-
-### Salt spider
-
-AC 6 \[13\], HD 3, Att 1 × bite (1d8 + poison), THAC0 17 \[+2\], MV 150' (50'), or 180' (60') on webs, SV D12 W13 P14 B15 S16, ML 8, AL Neutral, XP by the standard table, NA 1d6
-
-This huge, ugly spider, about the size of a large pig, has large suction pads on its feet that let it walk over any non-slippery surface. It lives in great salt swamps, where it builds complicated sticky web traps. Its bite is deadly poisonous.
-
-### Snow serpent
-
-AC 6 \[13\], HD 10, Att 1 × bite (1d10) and constriction (3d10), THAC0 11 \[+8\], MV 90' (30'), SV D6 W7 P8 B8 S10, ML 9, AL Neutral, XP by the standard table, NA 1
-
-This enormous furred snake, 100' long, often lies in wait near snow-covered mountain trails.
-
-### Water cobra
-
-AC 8 \[11\], HD 3+3, Att 1 × bite (1d4 + poison), THAC0 16 \[+3\], MV 120' (40'), SV D12 W13 P14 B15 S16, ML 8, AL Neutral, XP by the standard table, NA 1d8
-
-The water cobra is invisible in water, because it can change color to match whatever is beneath it. It lives only in freshwater rivers and creeks. Its bite is poisonous.
-
-<!-- plate: 259_plate_street_of_the_gods.jpg -->
+**Hooks.** A ship's Pataikos has turned its face to the stern and will not look ahead. A shipwright has carved one that speaks, and will not say what it asked him for. A merchant has sold a thousand cheap copies as charms, and the genuine Pataikos in his own house has begun to look unwell.
 
 ## The Lords of Death
 
 The Land of the Dead is ruled jointly by a council of gods, one for each great human people: **Hades** (Aurelion; the Greek gods), **Osiris** (Nekhara and Amaret; the gods of Amaret), **Hel** (Fjordlands; the Norse gods), **Arawn** (the Tuath; the Celtic gods), **Erlik Khan** (Torghul; the Eternal Sky), **Mictlantecuhtli** (the south; the gods of the Mistveil Isles), **the Judge of the Dead** (Kesaria) and **Manat** (Qasirah; the Oasis Cities). Milu sits for Corallis's island dead, though the others treat him as a junior member. Their agent, **the Collector**, carries out the dying they decree. The dead go to the gods of the faith they followed in life; where a faith has no god of the dead, its chief power receives them. Elves pass to Laevenar, dwarves to Thrunvald's forge, halflings to Odalie; the Unmade claim the souls of those who served them.
 
-Each Lord of Death is described with its own pantheon, as listed above. The Judge of the Dead belongs to no pantheon in this book, and the Collector, which Callowmere worships as Death, is the council's servant rather than its member; both are described here.
+Each Lord of Death is described with its own pantheon, as listed above. The Judge of the Dead belongs to no pantheon in this book, and the Collector, which Callowmere worships as Mot, is the council's servant rather than its member; both are described here.
 
 **Undeath has no patron.** Intelligent undead are souls refusing the Land of the Dead, and every vampire's victims are trapped as its minions. Every undead is a soul cheating the council, which is why the council's servants, such as the Mysteries of Hades, hunt them. When the council's agent fails, the results can be spectacular: the calamity that broke Varkoszy Keep in Valdren was the Collector's struggle with a dying lord who refused to go, and who is bound to the ruin still. Unlike lycanthropy, which is Shub-Niggurath's curse, vampirism answers to no one, and its secret origin is a failed Ysari working.
 
@@ -5653,21 +5623,21 @@ AC −1 \[20\], HD 19 (229 hp), Att 2 × mace (2d6 +9) or 1 × noose (see below)
 
 **In the Charted World.** The Collector's work is rarely noticed, because it rarely fails. When it does, the results are spectacular. It failed once at Varkoszy Keep (see above), and could only bind the dying lord to his ruin. The Ysari sleeping in Ithaqua's frozen library are beyond its reach, an affront the council has never forgiven. Veyrecourt's mummified Founders have kept it waiting for generations.
 
-**Worship and cults.** None as the Collector, outside Callowmere, where it has a temple and clerics as Death. Elsewhere, some old soldiers and midwives leave a chair empty by the door, in case it comes.
+**Worship and cults.** None as the Collector, outside Callowmere, where it has a temple and clerics as Mot. Elsewhere, some old soldiers and midwives leave a chair empty by the door, in case it comes.
 
 **Relationships.** Serves the Lords of Death as a body, not any one of them. Every undead creature is a failure on its ledger.
 
 **Hooks.** The Collector arrives for a character, and the hour is wrong: someone has swapped two names in its ledger. It asks the adventurers to finish a job it cannot, ending a soul it has failed to take. A gambler claims he once beat it at dice, and it is coming back for a rematch.
 
-**Statistics.** As Death, under *Death* in *The Gods of Callowmere*; Callowmere honors the Collector as Death, a god in its own right. The Collector should rarely be fought; if it must be, the struggle is a scene, not a combat.
+**Statistics.** As Mot, under *Mot* in *The Gods of Callowmere*; Callowmere honors the Collector as Mot, a god in its own right. The Collector should rarely be fought; if it must be, the struggle is a scene, not a combat.
 
 ## The Dragon Powers
 
-Two great dragons stand apart from the other gods, born of the prayers of dragonkind itself, and every dragon in the world owes something to one or the other. **Ashkarra** is Chaotic and **Orvathen** is Lawful; their enmity is as old as the War of the Gods. Both remember what the Ysari did to dragonkind.
+Two great dragons stand apart from the other gods, born of the prayers of dragonkind itself, and every dragon in the world owes something to one or the other. **Kethrazar** is Chaotic and **Orvathen** is Lawful; their enmity is as old as the War of the Gods. Both remember what the Ysari did to dragonkind.
 
-**Dragon powers in play.** Ashkarra and Orvathen are not ranked like the gods. They have the powers common to all gods and demigods (see *Using Deities in Play*), except that they send no aspects; they can be harmed only by +1 or better weapons, and they do not regenerate.
+**Dragon powers in play.** Kethrazar and Orvathen are not ranked like the gods. They have the powers common to all gods and demigods (see *Using Deities in Play*), except that they send no aspects; they can be harmed only by +1 or better weapons, and they do not regenerate.
 
-### Ashkarra
+### Kethrazar
 
 **Nature.** The mother of all evil dragonkind, who hoards treasure as passionately as she hates the good. She is a power in her own right and answers to no one. She forgets nothing, and forgives less.
 
@@ -5677,15 +5647,15 @@ Two great dragons stand apart from the other gods, born of the prayers of dragon
 
 **Symbol and associations.** A four-headed dragon. Hoards, eggs, ash, ember, verdigris and bone; smoke, flame, acid and frost.
 
-**In the Charted World.** Ashkarra holds an ancient grievance against the Ysari, who enslaved her children as Ys-Morath's bound dragons: harnessed to ships, bound into hulls, and finally burned as the fire of the Working of the Unending Crown. She may hate Cthuga as well, since Ys-Morath's red dragons burned in its fire. She watches Starwatch Isle's dragon ships with fury. They are driven by fire elementals rather than bound dragons, but they are built from Ysari designs, and that is enough. Should the sleeping Ysari ever stir, she wants to be there.
+**In the Charted World.** Kethrazar holds an ancient grievance against the Ysari, who enslaved her children as Ys-Morath's bound dragons: harnessed to ships, bound into hulls, and finally burned as the fire of the Working of the Unending Crown. She may hate Cthuga as well, since Ys-Morath's red dragons burned in its fire. She watches Starwatch Isle's dragon ships with fury. They are driven by fire elementals rather than bound dragons, but they are built from Ysari designs, and that is enough. Should the sleeping Ysari ever stir, she wants to be there.
 
 **Worship and cults.** Evil dragons revere her as their mother. A few mortals worship her too: kobold tribes, lizard-kin and dragon cults who hope to share in her hoards.
 
-**Relationships.** Orvathen's eternal enemy. She hates the Ysari and may hate Cthuga. Ithaqua's northern cults keep white dragons, which Ashkarra regards as theft.
+**Relationships.** Orvathen's eternal enemy. She hates the Ysari and may hate Cthuga. Ithaqua's northern cults keep white dragons, which Kethrazar regards as theft.
 
 **Hooks.** A red dragon emerges from long sleep with a question: where are the Ysari? A Corallis dragon ship is attacked by four dragons of four colors. A dragon cult offers a fortune for any fragment of Ysari shipcraft, which it means to destroy.
 
-**Statistics.** Ashkarra · *Dragon power* · Chaotic
+**Statistics.** Kethrazar · *Dragon power* · Chaotic
 
 AC 0 \[19\], HD 16 (128 hp), Att 4 × bite (ash-gray 2d8, ember-red 3d10, verdigris 2d10, bone-white 3d6) and 1 × tail sting (1d6 + poison), THAC0 8 \[+11\], MV 60' (20'), fly 180' (60'), SV D4 W5 P6 B5 S8, ML 12, AL Chaotic, XP —
 
@@ -5705,13 +5675,13 @@ AC 0 \[19\], HD 16 (128 hp), Att 4 × bite (ash-gray 2d8, ember-red 3d10, verdig
 
 **Symbol and associations.** A lit lantern. The east wind, the tinker met on the road, oaths kept, and the color pewter.
 
-**In the Charted World.** Orvathen remembers Ys-Morath as clearly as Ashkarra does, and his dragons were bound and burned beside hers. Unlike her, he does not blame every people for what the Ysari did, which is why good dragons sometimes help mortals at all. He watches Starwatch Isle's dragon ships warily: nothing bound burns in them yet, but he knows whose designs they are. Travelers' tales of a tired old tinker who appears on lonely roads pushing a handcart of mended lanterns are, sometimes, true.
+**In the Charted World.** Orvathen remembers Ys-Morath as clearly as Kethrazar does, and his dragons were bound and burned beside hers. Unlike her, he does not blame every people for what the Ysari did, which is why good dragons sometimes help mortals at all. He watches Starwatch Isle's dragon ships warily: nothing bound burns in them yet, but he knows whose designs they are. Travelers' tales of a tired old tinker who appears on lonely roads pushing a handcart of mended lanterns are, sometimes, true.
 
 **Worship and cults.** Good dragons honor him as their king. Among mortals he has no church, only scattered admirers: dragon-friends, oath-keepers, and a few knightly orders that take the silver lantern as their badge.
 
-**Relationships.** Ashkarra's eternal enemy. Seven huge, ancient dragons, his lantern-bearers, serve as his guards and counselors, and one is almost always at his side. He keeps his distance from the other gods, and from the Unmade above all.
+**Relationships.** Kethrazar's eternal enemy. Seven huge, ancient dragons, his lantern-bearers, serve as his guards and counselors, and one is almost always at his side. He keeps his distance from the other gods, and from the Unmade above all.
 
-**Hooks.** An old tinker shares the adventurers' campfire and asks pointed questions about a dragon they slew. One of his lantern-bearers offers help against Ashkarra's cult, for a price measured in deeds. Orvathen wants a report on Starwatch Isle's shipyards, and he will not say why.
+**Hooks.** An old tinker shares the adventurers' campfire and asks pointed questions about a dragon they slew. One of his lantern-bearers offers help against Kethrazar's cult, for a price measured in deeds. Orvathen wants a report on Starwatch Isle's shipyards, and he will not say why.
 
 **Statistics.** Orvathen · *Dragon power* · Lawful
 
@@ -5826,7 +5796,7 @@ Ithaqua is a huge shape of fog and blowing snow in the form of a man, with two b
 
 **Clerics.** Ithaqua's shamans must be Chaotic. They are immune to natural cold and may cast *control weather* once per season. Northmen of Vesthavn and Skaldmark who hunt too far north tell stories of their altars, and the wiser ones turn back. The frost giants worship Ithaqua as **Thrym** (see *Thrym*).
 
-**In the Charted World.** One of the two Unmade that never slept, and Ys-Morath's lesser patron. When Aelrhyn's working failed in 3000 BC, Ithaqua kept its bargain of eternity by freezing the empire under the northern ice, and the edge of its winter gripped the world in an ice age. It collected the southern elves who owed it in the same way, freezing their homeland. It still holds the sleeping Ysari in its frozen library: Cthuga claims their souls, but Ys-Morath never technically ended, so they are Ithaqua's. The Northmen's Fimbulwinter is a memory of its winter.
+**In the Charted World.** One of the two Unmade that never slept, and Ys-Morath's lesser patron. When Thalmorin's working failed in 3000 BC, Ithaqua kept its bargain of eternity by freezing the empire under the northern ice, and the edge of its winter gripped the world in an ice age. It collected the southern elves who owed it in the same way, freezing their homeland. It still holds the sleeping Ysari in its frozen library: Cthuga claims their souls, but Ys-Morath never technically ended, so they are Ithaqua's. The Northmen's Fimbulwinter is a memory of its winter.
 
 **Cults.** Hunters and tribes of the far north, who buy its favor with sacrifices it carries off into the sky; and small, secret circles in old, wealthy houses that dread change and would freeze a beloved one rather than lose them.
 
@@ -5848,7 +5818,7 @@ Cthuga looks like a vast, burning amoeba 40 yards across, whose tentacles are to
 
 **Clerics.** Cthuga's cultists must be Chaotic. They are immune to normal fire and may cast *fireball* (as a magic-user of their level) once per day.
 
-**In the Charted World.** Ys-Morath's chief patron. In the godless age the Ysari's sorcerers reached into its sleep and learned to command its fire: power while the empire endured, every Ysari soul when it ended. When Aelrhyn tried to cheat it with the Working of the Unending Crown, it took its due at once in fire. It still claims the souls of the sleeping Ysari, a dispute with Ithaqua that has no end. Its Palace of Fire on the Isle of Ashmaw is its door into the world. The Morathine's fire-arts are its gift, whether they know it or not, and its fire is the shadow over Veyrecourt's wizard-princes in 1000 AC. The fire giants worship it as **Surtur** (see *Surtur*), and the skalds' Ragnarok remembers its fire.
+**In the Charted World.** Ys-Morath's chief patron. In the godless age the Ysari's sorcerers reached into its sleep and learned to command its fire: power while the empire endured, every Ysari soul when it ended. When Thalmorin tried to cheat it with the Working of the Unending Crown, it took its due at once in fire. It still claims the souls of the sleeping Ysari, a dispute with Ithaqua that has no end. Its Palace of Fire on the Isle of Ashmaw is its door into the world. The Morathine's fire-arts are its gift, whether they know it or not, and its fire is the shadow over Veyrecourt's wizard-princes in 1000 AC. The fire giants worship it as **Surtur** (see *Surtur*), and the skalds' Ragnarok remembers its fire.
 
 **Cults.** Pyromancers, fire-cultists, and wizards who want more than any lawful teacher will give them. Its cultists believe they have struck a fair bargain; none of them has.
 
@@ -5892,7 +5862,7 @@ Yog-Sothoth lies outside time and space and touches every point of both. Seen fr
 
 **Clerics.** Yog-Sothoth has no priests, only magic-users, who must be Chaotic. Such a magic-user may cast *dimension door* once per day without memorizing it.
 
-**In the Charted World.** Aelrhyn's working opened its gate in 3000 BC to wall Ys-Morath off from time, and that is what woke the Unmade. The gods shut the gate again. Every *gate*, *teleport* and *dimension door* since has rubbed at the place where they shut it. Veyrecourt's council forbids its princes to open ways between worlds for that reason, and at least three princes break the law. Each believes the other two are the danger.
+**In the Charted World.** Thalmorin's working opened its gate in 3000 BC to wall Ys-Morath off from time, and that is what woke the Unmade. The gods shut the gate again. Every *gate*, *teleport* and *dimension door* since has rubbed at the place where they shut it. Veyrecourt's council forbids its princes to open ways between worlds for that reason, and at least three princes break the law. Each believes the other two are the danger.
 
 **Hooks.** A Veyrean prince's summoning circle has begun to open by itself, a little wider each night, and he wants it closed before the council hears of it. A wizard who has used *teleport* every day for forty years has started arriving a few seconds before he leaves.
 
@@ -6053,19 +6023,18 @@ Every god, demigod, and titan in this book, by region. Tiers are G (greater god)
 
 | God | Tier | Alignment | Spheres |
 | --- | --- | --- | --- |
-| Death (the Collector) | G | Neutral | Death, the dying, the appointed hour |
-| Kos | G | Neutral | Doom, battle, courage |
-| The Red God | L | Neutral | War, the East |
-| The Gods of Trouble | L | Chaotic | Trouble, failure |
-| Hate | L | Chaotic | Hatred, harm |
-| The Earth God | L | Chaotic | Molten earth, gems |
-| The Rat God | L | Chaotic | Rats, fear, disease |
-| Tyaa | L | Chaotic | Birds of prey, cruelty |
-| The Old Gods of the City | D | Chaotic | The city's survival |
-| Aarth | D | Lawful | Knowledge, secrets, magic |
-| Issek of the Jug | D | Lawful | Suffering, perseverance |
-| Votishal | D | Lawful | Good thieves, justice |
-| The Spider God | D | Chaotic | Spiders, sacrifice |
+| Baal Hammon | G | Lawful | Harvest, wealth, metals, age |
+| Tanit | L | Neutral | The moon, fertility, the city's fortune, night |
+| Melqart | L | Neutral | Trade, colonies, sea voyages, kingship |
+| Astarte | L | Chaotic | Desire, war, ambition, the morning and evening star |
+| Eshmun | L | Lawful | Healing, springs, renewal |
+| Reshef | L | Chaotic | Plague, war, lightning, the desert |
+| Yam | L | Chaotic | The sea, storms, rebellion, tribute |
+| Mot | L | Neutral | Death, hunger, drought, the harvest's end |
+| Kothar-wa-Khasis | L | Neutral | Craft, smithing, invention, bargains |
+| Baal Saphon | L | Lawful | Storms, wind, rain, mountains, safe passage |
+| Elissa | D | Lawful | Founding, exile, oaths |
+| The Pataikoi | D | Neutral | Protection, ships, luck on a voyage |
 
 ### Torghul Khanate
 
@@ -6095,6 +6064,7 @@ Every god, demigod, and titan in this book, by region. Tiers are G (greater god)
 | Moanaru | L | Neutral | The sea, tides, drowning |
 | Zemlyar | L | Neutral | Earth, roots, mines |
 | Anemar | L | Neutral | Wind, sky, rumor |
+| Oshkhaleth | L | Neutral | The forgotten, ruins |
 | The Grey Mother | D | Neutral | Wolves |
 | The Antler King | D | Neutral | Deer |
 | The Sleeper Under the Hill | D | Neutral | Bears |
@@ -6282,7 +6252,7 @@ Surtur and Thrym, listed with the Norse gods, are the fire and frost giants' fac
 
 | Power | Tier | Alignment | Spheres |
 | --- | --- | --- | --- |
-| Ashkarra | Dragon | Chaotic | Evil dragons, hoards |
+| Kethrazar | Dragon | Chaotic | Evil dragons, hoards |
 | Orvathen | Dragon | Lawful | Good dragons, justice |
 | The Founders | Undead wizards | Neutral | Veyre, wizardly rule |
 
