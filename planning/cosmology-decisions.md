@@ -13,7 +13,7 @@ Design decisions, 2026-10-16/17. All are now applied in the Gods book, the Campa
 - **The godless age (6000–3000 BC):** no gods existed. The Ysari bargained with the only powers there were, the sleeping Unmade.
 - **Gods are born from mortal prayer** (3000 BC onward). Their power follows their worshippers; they travel with their peoples; a forgotten god dies; mortals can be raised by worship (Tavoruk and Cú Chulainn confirmed; Grokhar raised by the Painted Orcs; Al-Sahir might yet be).
 - **The War of the Gods (3000 BC)** replaces the Great Rain of Fire. Every creation myth is one people's memory of it.
-- **The Binding:** the gods sealed the Unmade with Elder Signs but could not destroy them. In 1000 AC the Binding is weakening.
+- **The Binding:** the gods sealed the Unmade with Vaelstones but could not destroy them. In 1000 AC the Binding is weakening.
 - **Other peoples' names for the Unmade** (decided 2026-11-21): the Greek titans of the pit (Kronos, Coeus, Crius, Oceanus) and Atlas, whose Binding is the sky he holds, are Unmade; Prometheus and Epimetheus are gods born in the War of the Gods, called titans only for their age. Surtur is the fire giants' face of **Cthuga** and Thrym the frost giants' face of **Ithaqua**; Ragnarok is the Binding failing. Giants themselves are a mortal race descended from the Ysari's beastmen, not Unmade.
 
 ## Demon lords replaced by the Mythos Unmade

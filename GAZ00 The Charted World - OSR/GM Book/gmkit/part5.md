@@ -9,7 +9,7 @@
 <div class="epigraph" markdown="1">
 You do not own one of those. You keep it, until something comes for it.
 
-The guard of a Deepcairn dwarf, speaking of an Elder Sign, 994 AC. I have quoted him before. I expect to quote him again.
+The guard of a Deepcairn dwarf, speaking of a Vaelstone, 994 AC. I have quoted him before. I expect to quote him again.
 {: .attr }
 </div>
 
@@ -17,7 +17,7 @@ Everything else in this ledger I can tell you where to find, or at least where I
 
 ### What was taken
 
-I told in *The Day the Ground Opened* how, some seventeen centuries before Aurelion's first crown, the elves of what is now Veyrecourt dug in the hills for treasure, and found some, and how in the same year the ground opened under the Shattered Reach and swallowed an army. No sage will say what the elves found. I will. I have come to believe it was an **Elder Sign**, one of the seals the gods set over the prisons of the Unmade, and that it was the seal over whatever lies under the Reach.
+I told in *The Day the Ground Opened* how, some seventeen centuries before Aurelion's first crown, the elves of what is now Veyrecourt dug in the hills for treasure, and found some, and how in the same year the ground opened under the Shattered Reach and swallowed an army. No sage will say what the elves found. I will. I have come to believe it was an **Vaelstone**, one of the seals the gods set over the prisons of the Unmade, and that it was the seal over whatever lies under the Reach.
 
 The elves vanished. The seal went with them. No one has seen it since, or no one will say so. I have spent ten years asking, and this is all I have.
 
@@ -38,7 +38,7 @@ A family that wrote it down, I thought, is a family that went looking.
 
 In 997 a prince of Veyrecourt died suddenly, and his heirs sold his collection at auction, as they do there, in a hall full of wizards bidding through servants. I went, because I go to everything. Lot forty-one was "a small gray star of stone, elven, from the hills". I held it at the viewing. It was the size of my palm and the right shape, and it was warm, as warm as a hand.
 
-The Elder Sign I held in Deepcairn was cold. I do not know which of the two should frighten me more.
+The Vaelstone I held in Deepcairn was cold. I do not know which of the two should frighten me more.
 
 I bid. So did a servant at the back of the hall, for a master he would not name, and he went to ten times my limit without blinking. Afterward, the heirs told me cheerfully that they had never found their father's body.
 
@@ -245,7 +245,7 @@ What I am sure of is this: all three of them are counting, and all three counts 
 <div class="answers" markdown="1">
 Canon says only that in 1000 AC the Binding is weakening, as cult rites fray it (*Gods of the Charted World*, The Unmade). How fast, and what fails first, is the referee's. Choose one.
 
-1. **The Black Goat's prison first.** Its Elder Sign is already gone (*The Missing Seal*), and the dwarves' tremors are its spawn testing the lesser seals. The rising comes with the orc war of the Shattered Reach, around 1020 AC, and Durgash, whose ambitions it already feeds in dreams (*The Broken Middle*), is its herald, whether he knows it or not.
+1. **The Black Goat's prison first.** Its Vaelstone is already gone (*The Missing Seal*), and the dwarves' tremors are its spawn testing the lesser seals. The rising comes with the orc war of the Shattered Reach, around 1020 AC, and Durgash, whose ambitions it already feeds in dreams (*The Broken Middle*), is its herald, whether he knows it or not.
 2. **The drowned city first.** The cult of the southern villages performs the great rites, and the loss book counts its practice. When the stars are right, at a time the referee chooses, the drowned one sends an aspect into the world, or the city itself rises from the Sea of Ashmaw.
 3. **Slowly, everywhere.** No prison breaks in this generation. The Binding frays a little more each year, aspects and servants slip through more often, and every warden's count keeps rising. The Unmade can wait; they were here first.
 </div>

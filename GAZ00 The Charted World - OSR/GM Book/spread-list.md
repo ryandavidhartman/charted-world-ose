@@ -40,7 +40,7 @@ Cosmology first, so that every later spread can lean on it.
 4. **The Binding** (feature, 4 pp). *The war that made the gods and how it
    ended:* the waking, the terror, the first prayers answered, every
    people's creation myth remembering the same war from where it stood; then
-   each Unmade sealed in its own prison with Elder Signs, Ithaqua left
+   each Unmade sealed in its own prison with Vaelstones, Ithaqua left
    keeping the north and Nyarlathotep left walking free. Opener:
    `gm01_opener_history`.
 5. **How a god is made, and how one dies** (2 pp). *Power follows worship:*
@@ -86,7 +86,7 @@ text, a sentence each, pointing to Appendix A), so nothing is lost.
    their own. Elsewhere: Tengri born on the steppe; dwarves and gnomes move
    into the northern hills; the Xocani crush the Tolmani.
 4. **The day the ground opened** (2 pp, 1700–1688 BC). *The Shattered
-   Reach:* Gorvak's horde, the Veyrecourt elves digging up an Elder Sign,
+   Reach:* Gorvak's horde, the Veyrecourt elves digging up a Vaelstone,
    the spawn carving the canyons, and Ulzhai-Khan giving himself to Hastur.
    Elsewhere: Thrunvald remakes the dwarves.
 5. **A god made in the dark** (2 pp, 1700–1104 BC). *The shadow elves:* the
@@ -180,7 +180,7 @@ opening's full-bleed map is added at the final layout (step 5), since
 Evidence, then two or three possible answers; the referee chooses. No truth
 box except where canon has already decided.
 
-1. **The missing seal** (2 pp). *Where is the Elder Sign the Veyrecourt
+1. **The missing seal** (2 pp). *Where is the Vaelstone the Veyrecourt
    elves dug up?*
 2. **The Black Weaver's master** (2 pp). *Is the power behind Amaret's
    hidden cult Set, or Nyarlathotep wearing his face?*

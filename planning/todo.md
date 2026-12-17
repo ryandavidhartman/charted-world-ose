@@ -49,6 +49,14 @@ Full plan and phases: `fix-plan.md`.
    2026-12-16 (backup: scratchpad only). TO DO: decide on Callowmere creatures; (Saint Vesk/Teodric lines DONE: now Melqart and Eshmun); (Death/Collector cross-ref DONE: now Mot); (line 172 note and line 72 DONE and line 58 DONE); (`build.py` edits DONE 2026-12-16, incl. stale Kethrazar/Orvathen anchors; old Nehwon art DELETED 2026-12-16, recoverable from git); GM's
    Book and Player's Guide mentions of Kos and Nehwon (EDITED 2026-12-16 in part1/3/6/7, index, pg.md; website DID have them (generated data and `setting.ts`), fixed 2026-12-16; books rebuilt and shipped 2026-12-16; `gm.md` is an archive and was left alone); (DONE 2026-12-16: portraits for all 12; Gods book rebuilt, 282 pp.; Quick Reference Callowmere table rewritten and built 2026-12-16) (prompts written 2026-12-16: `gods/source/Gods_of_the_Charted_World_Art_Prompts_6.txt`, files 286-297; rendered and processed into `img/` 2026-12-16; Pataikoi redone and approved); rebuild.
 7. Phase A item 3: rework the Unmade (Derleth and Lovecraft).
+   PROGRESS 2026-12-16: Derleth cuts and replacements, one at a time, each
+   designed with the user first. DONE: Elder Signs -> **Vaelstones** (gray-green
+   palm-sized stone with a thumb-sized hollow, made from stones the first
+   worshippers prayed over; text renamed in Gods book, GM's Book, notes; books
+   NOT rebuilt). PROMPTS for nine images written (`GAZ00 The Charted World - OSR/GM Book/GM_Book_Art_Prompts_Vaelstone.txt`; gm124 stays), TO RENDER; the old five-pointed
+   star (gm04, gm06, gm12, gm13, gm33, gm84, gm85, gm104, gm106, gm124?); then
+   Ithaqua, Cthuga and its flame creatures, Hastur's air-god role; then the
+   Lovecraft-origin names (verify sources first).
 8. Phase A item 4: rewrite the gods' stats and prose independent of
    *Deities & Demigods*.
 9. Phase A item 5: acknowledgments page and branding notes.

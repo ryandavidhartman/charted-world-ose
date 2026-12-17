@@ -191,7 +191,7 @@ def shape_of_the_world():
     for k in range(0, W, 40):   # strata
         d.line([(k, uy0 + 18 + (k * 7) % 23), (k + 30, uy0 + 18 + (k * 7) % 23)], fill=(70, 60, 50), width=3)
     d.text((L, uy0 + 50), 'THE UNMADE', font=UNC(62), fill=(230, 190, 120))
-    para(d, (L, uy0 + 140), 'Older than any god, and never made. Bound in 3000 BC under the Elder Signs; the Binding is weakening.',
+    para(d, (L, uy0 + 140), 'Older than any god, and never made. Bound in 3000 BC under the Vaelstones; the Binding is weakening.',
          ITAL(38), R - L, fill=(235, 222, 198))
     prisons = [('the drowned one', 'Cthulhu', 'beneath the Sea of Ashmaw', False),
                ('the Black Goat', 'Shub-Niggurath', 'beneath the Shattered Reach', True),
@@ -407,7 +407,7 @@ def pale_lords_kin():
 # --- 4. How the mysteries meet (Part V) ----------------------------------------
 
 MYSTERIES = {   # key: (title, question)
-    'seal': ('The Missing Seal', 'Where is the Elder Sign the elves took?'),
+    'seal': ('The Missing Seal', 'Where is the Vaelstone the elves took?'),
     'weaver': ('The Black Weaver’s Master', 'Whom do Amaret’s rulers serve?'),
     'binding': ('How Long the Binding Holds', 'What fails first, and when?'),
     'noname': ('The God with No Name', 'Whom do the Maldredists pray to?'),
@@ -492,7 +492,7 @@ def mysteries_choices():
     d = ImageDraw.Draw(im)
     heading(d, W, 'What Is Fixed, and What Is Yours', 'the five mysteries: what canon settles, and what the referee chooses')
     R = {
-        'seal': ('In 1700 BC the elves of Veyrecourt dug up the Elder Sign over the Black Goat’s prison, and the ground opened under the Shattered Reach.',
+        'seal': ('In 1700 BC the elves of Veyrecourt dug up the Vaelstone over the Black Goat’s prison, and the ground opened under the Shattered Reach.',
                  ['In a Veyrecourt vault. The warm stone was the true Sign, and a wizard-prince bought it in 997 knowing what it was.',
                   'In the lich’s tower. Ulzhai-Khan has kept it for centuries; the warm stone was a fake.'],
                  'Whether a recovered Sign can be set back, and by whom.'),

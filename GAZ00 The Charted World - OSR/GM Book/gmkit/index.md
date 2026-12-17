@@ -28,7 +28,7 @@ Orvathen | Orvathen | King of the good dragons, who is said to walk the world in
 Bayan | Bayan | First Khan of all the Torghul (1688 BC), poisoned in 1681 BC; the clans split apart after him.
 Bast | Bast | Nekharan cat-goddess, honored in Amaret.
 Benedict Marrow | Benedict Marrow | Chancellor of Callowmere since 988 AC.
-Binding, the | Binding | The gods' sealing of the Unmade under Elder Signs at the end of the War of the Gods (3000 BC). In 1000 AC it is weakening. | The Binding
+Binding, the | Binding | The gods' sealing of the Unmade under Vaelstones at the end of the War of the Gods (3000 BC). In 1000 AC it is weakening. | The Binding
 Iron Crow Barony | Iron Crow | Baron Konrad von Raske's barony in Valdren (970 AC). He seized Hallek, renamed it Gallowkeep, and lost three armies in the Five Hollows (989 AC).
 Black Goat of the Woods | | See Shub-Niggurath.
 Corrach Mountains | Corrach | Mountains north of Glasshaven, home of the Sabuti and the Sealed Glen.
@@ -57,7 +57,7 @@ Dún Laoch | Dún Laoch | Cú Chulainn's lost city, never found: it lies beneath
 Dún Mara | Dún Mara | The Tuath trade town that Aurelion took in 900 AC and renamed Glasshaven. |  | doon MAH-ruh
 Durgash | Durgash | King of the Shattered Reach since 975 AC, with his Legion and his Code of Conduct.
 Edrenne | Edrenne | Capital of Amaret, where Khaemthot keeps Thoth's library. |  | eh-DREN
-Elder Sign | Elder Sign; Elder Signs | Star-shaped seal with which the gods bound the Unmade; one was stolen in 1700 BC. | The Missing Seal
+Vaelstone | Vaelstone; Vaelstones | Thumb-hollowed gray-green seal-stone with which the gods bound the Unmade; one was stolen in 1700 BC. | The Missing Seal
 Eldwood | Eldwood | The forest Thalorien's elves reached in 2100 BC.
 Erlik Khan | Erlik Khan | Torghul lord below, driven into the underworld by the Eternal Sky; the Torghul's Lord of Death, with whom shamans bargain. |  | er-LIK KHAHN
 Eternal Sky | Eternal Sky; Eternal Blue Sky; Tengri | Tengri, the Torghul's great god, born of the herders' prayers in 3000 BC.

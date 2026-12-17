@@ -346,9 +346,9 @@ A sailmaker of Brinehold, mending my mainsail, 991 AC. He charged me for the sai
 {: .attr }
 </div>
 
-### The Elder Signs
+### The Vaelstones
 
-Every lock needs a seal. The gods sealed each prison with what the sages call **Elder Signs**: small stones, gray or greenish, cut in the shape of a five-pointed star. Every pantheon made them, during the Binding, and no living priest knows how.
+Every lock needs a seal. The gods sealed each prison with what the sages call **Vaelstones**: smooth gray-green stones, each worn with a single hollow the size of a thumb. Every pantheon made them, during the Binding, from stones its first worshippers had prayed over, and no living priest knows how.
 
 I have held one. A dwarf of Deepcairn showed it to me in 994 AC, in a velvet box, in a locked room, with two guards at the door; he wanted to know what Saltmere would pay for it. It was the size of my palm, cold, and heavier than stone should be. I did not buy it. I have never been sorry for a sale I did not make, except that one, and I do not know which way I am sorry.
 
@@ -377,7 +377,7 @@ The watches I wrote of in *The Watch No One Remembers* were set over these seals
 <div class="lcol" markdown="1">
 **Seeds.**
 
-- The dwarf with the Elder Sign has been robbed. The thieves left the gold and took the box.
+- The dwarf with the Vaelstone has been robbed. The thieves left the gold and took the box.
 - A scholar has collected nine creation myths and noticed what Hesper noticed. Three temples want the manuscript; one wants the scholar.
 - A temple's ancient altar-stone, cracked in an earthquake, turns out to have a small gray star set into its base.
 </div>

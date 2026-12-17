@@ -5705,7 +5705,7 @@ No land honors the Unmade. They are served by hidden cults, by the inhuman races
 
 **Worship loosens the chains.** The Unmade cannot be killed, but the Binding holds them, and a bound power can reach the world only through its servants, its cult, and the dreams of the sensitive. Worship is how they push back. Every rite their cults perform frays the Binding a little, and when a cult performs the great rites at the right place, at a time when the stars are right, the chains slip for a while. The Unmade can then send an aspect into the world, or, very rarely, rise in full.
 
-**The Binding has wardens.** The gods sealed each prison with **Elder Signs** (see Relics and forbidden books). Most temples of the Charted World keep the old charge to watch for the Unmade, even if their priests have forgotten what it means: Corallis's kahuna of Kanaloa watch the southern sea, the druids of Valdren watch the deep places of the forest, and the dwarves of Deepcairn watch the roots of the mountains.
+**The Binding has wardens.** The gods sealed each prison with **Vaelstones** (see Relics and forbidden books). Most temples of the Charted World keep the old charge to watch for the Unmade, even if their priests have forgotten what it means: Corallis's kahuna of Kanaloa watch the southern sea, the druids of Valdren watch the deep places of the forest, and the dwarves of Deepcairn watch the roots of the mountains.
 
 **Names have power.** Whenever one of the Unmade is named aloud, there is a 5% chance it hears. A thing that hears its name tries to kill whoever spoke it, usually by sending its servants. Hastur hears far more keenly (see its entry).
 
@@ -5744,7 +5744,7 @@ Cthulhu is a mountain of rubbery, scaled flesh a hundred feet tall, with a head 
 
 The sunken city is built on angles that are wrong. Sometimes, in great storms or earthquakes, part of it rises above the waves. Anyone who enters it must save vs. spells at +4 or be insane for 1d6 days.
 
-**Powers.** Cthulhu cannot be magically controlled and can be harmed only by +2 or better weapons. It regenerates 10 hp per round, can teleport up to half a mile at will, and is unharmed by water, cold, or the airless void. It attacks with its tentacles and with its mind at once, and can call 10d10 Deep Ones from the sea. It retreats to its tomb if faced with an intact Elder Sign, with another of the Unmade (it fears Hastur), or with a great natural catastrophe, such as the sinking of its city.
+**Powers.** Cthulhu cannot be magically controlled and can be harmed only by +2 or better weapons. It regenerates 10 hp per round, can teleport up to half a mile at will, and is unharmed by water, cold, or the airless void. It attacks with its tentacles and with its mind at once, and can call 10d10 Deep Ones from the sea. It retreats to its tomb if faced with an intact Vaelstone, with another of the Unmade (it fears Hastur), or with a great natural catastrophe, such as the sinking of its city.
 
 If the seal on its tomb is ever broken, every creature within 100 miles must save vs. death or be insane for a number of months equal to its Intelligence.
 
@@ -5840,7 +5840,7 @@ Shub-Niggurath is a pool of gray, seething matter a hundred feet across, deep in
 
 **Clerics.** Shub-Niggurath's priests must be Chaotic. They may cast *charm monster* once per day on a creature born of the pool.
 
-**In the Charted World.** The Ysari bred the first beastmen from its dreams (4500 BC), and it never meant them to serve Ys-Morath. In the Binding the gods chained it in caverns beneath what became the Shattered Reach, under an Elder Sign. In 1700 BC the elves of Veyrecourt dug up the Sign as treasure; its spawn poured up, dissolved the land into a maze of canyons, buried Gorvak's horde, scorched the steppes into the Glass Steppe and drove the elves underground. The spawn sank back into the deep, but the Shattered Reach has bred monsters ever since. Its curse of lycanthropy spread along the coasts with traders around 400 AC, prompting the Harrowing of Greyholm (443–445 AC), and resurfaced in Saltmere in 980 AC. In 1000 AC it whispers in King Durgash's dreams; he does not know who is helping him.
+**In the Charted World.** The Ysari bred the first beastmen from its dreams (4500 BC), and it never meant them to serve Ys-Morath. In the Binding the gods chained it in caverns beneath what became the Shattered Reach, under a Vaelstone. In 1700 BC the elves of Veyrecourt dug up the Sign as treasure; its spawn poured up, dissolved the land into a maze of canyons, buried Gorvak's horde, scorched the steppes into the Glass Steppe and drove the elves underground. The spawn sank back into the deep, but the Shattered Reach has bred monsters ever since. Its curse of lycanthropy spread along the coasts with traders around 400 AC, prompting the Harrowing of Greyholm (443–445 AC), and resurfaced in Saltmere in 980 AC. In 1000 AC it whispers in King Durgash's dreams; he does not know who is helping him.
 
 **Cults.** Lycanthrope packs, witches of the deep woods, and humanoid shamans in the canyon depths who have reached too deep.
 
@@ -5920,7 +5920,7 @@ These creatures served the Unmade before the gods were born, or were made by the
 
 AC 9 \[10\], HD 10, Att 2 × claw (1d10), THAC0 11 \[+8\], MV 60' (20') / fly 240' (80'), SV D6 W7 P8 B8 S10, ML 9, AL Chaotic, XP 2,300, NA 1d4
 
-Byakhee are huge furry things like bats, 20' tall, with legs like a man's that let them stand upright. They serve Hastur, and its priests call them with a *gate* rite. They can teleport anywhere in the world at will, carrying a rider on their backs or in their talons. They are intelligent and telepathic, and obey anyone who carries an Elder Sign or who calls on Hastur successfully. Spell immunity 20%.
+Byakhee are huge furry things like bats, 20' tall, with legs like a man's that let them stand upright. They serve Hastur, and its priests call them with a *gate* rite. They can teleport anywhere in the world at will, carrying a rider on their backs or in their talons. They are intelligent and telepathic, and obey anyone who carries a Vaelstone or who calls on Hastur successfully. Spell immunity 20%.
 
 ### Deep Ones
 
@@ -5960,7 +5960,7 @@ These are lesser copies of Cthuga, burning masses 30' across. Their heat deals 1
 
 ### Relics and forbidden books
 
-**The Elder Signs.** An Elder Sign is a small gray or greenish stone in the shape of a five-pointed star. The true signs are few and very old: every pantheon made them during the Binding, to seal the places where the Unmade were imprisoned or might break through, and no living priest knows how. A true Elder Sign gives complete protection against attacks of the mind. Held up boldly, it drives off shoggoths, byakhee, flame creatures, Deep Ones, and mi-go. It cannot stop the greater Unmade, but it acts as a *ring of protection* +1d6 against their attacks (roll when it is first used). The stone is AC −2 \[21\] and can be broken only by magic or tremendous force. Every Elder Sign is worth a fortune, and every temple that knows what one is will pay it.
+**The Vaelstones.** A Vaelstone is a smooth gray-green stone the size of a palm, with one shallow hollow worn into its face where a thumb would rest. The true stones are few and very old: every pantheon made one from a stone its first worshippers had prayed over, during the Binding, to seal the places where the Unmade were imprisoned or might break through, and no living priest knows how. A true Vaelstone gives complete protection against attacks of the mind. Held up boldly, it drives off shoggoths, byakhee, flame creatures, Deep Ones, and mi-go. It cannot stop the greater Unmade, but it acts as a *ring of protection* +1d6 against their attacks (roll when it is first used). The stone is AC −2 \[21\] and can be broken only by magic or tremendous force. Every Vaelstone is worth a fortune, and every temple that knows what one is will pay it.
 
 **The Necronomicon.** The worst of the forbidden books was written long ago by a sorcerer remembered only as Alhazred, in the tongue of the lost empire. He spent years alone in the desert listening to the night, and wrote down what he heard. He was torn apart in a city street by something no one could see. The book was banned and every known copy burned, but a few translations survive. It tells of the Unmade, their binding, and their coming return, and it holds spells to summon every one of the Unmade and their servants, with some to control and dismiss them that do not always work.
 

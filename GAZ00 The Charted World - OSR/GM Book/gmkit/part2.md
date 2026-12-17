@@ -378,10 +378,10 @@ The orcs' account is short: the earth split, something came up out of it, and th
 Nobody I have met knows what caused it. The sages offer a falling star, an earthquake, the anger of the orcs' gods or of the Torghul's. There is one more story, and I give it for what I paid for it, which was very little. In the same year, the elves who had lived in the frozen valleys of what is now Veyrecourt vanished, all of them, at once. A Veyrecourt wizard told me the elves had been digging in the hills for treasure, and found some.
 
 <div class="truth" markdown="1">
-**The elves broke a seal.** Elves of Veyrecourt dug up the Elder Sign over the Black Goat of the Woods' prison and carried it off as treasure. The seal failed, the Black Goat's spawn poured up out of the deep, and its flood dissolved the land into the canyons, burying the Horde. The spawn sank back, but the Reach has bred monsters for twenty-seven centuries. Where the stolen Sign is now, no one knows.
+**The elves broke a seal.** Elves of Veyrecourt dug up the Vaelstone over the Black Goat of the Woods' prison and carried it off as treasure. The seal failed, the Black Goat's spawn poured up out of the deep, and its flood dissolved the land into the canyons, burying the Horde. The spawn sank back, but the Reach has bred monsters for twenty-seven centuries. Where the stolen Sign is now, no one knows.
 </div>
 
-I wrote in *The Binding* that I once held an Elder Sign in a velvet box, and that the dwarf's guard told me, as I left, that no one owns one: you keep it, until something comes for it. I did not know, when I wrote that, what happens when you stop keeping one. I have stood at the edge of the Reach. I know now.
+I wrote in *The Binding* that I once held a Vaelstone in a velvet box, and that the dwarf's guard told me, as I left, that no one owns one: you keep it, until something comes for it. I did not know, when I wrote that, what happens when you stop keeping one. I have stood at the edge of the Reach. I know now.
 
 ### The khan who did not die
 
@@ -402,7 +402,7 @@ An orc of the Reach, a guard on our caravan, 990 AC. Free; he said it to frighte
 <div class="lcol" markdown="1">
 **Who knows.** No one outside knows what opened the ground; the elves' survivors may remember (see *A God Made in the Dark*). Ulzhai-Khan alone knows he lives.
 
-**Who would kill to keep it.** Ulzhai-Khan; whoever now holds the stolen Elder Sign.
+**Who would kill to keep it.** Ulzhai-Khan; whoever now holds the stolen Vaelstone.
 
 **Echoes.** The Shattered Reach (the canyons, the tribes, the lich); the Torghul Khanate (the Glass Steppe, the traitor-khan); Veyrecourt (its vanished elves); the shadow elves.
 
@@ -412,7 +412,7 @@ An orc of the Reach, a guard on our caravan, 990 AC. Free; he said it to frighte
 <div class="lcol" markdown="1">
 **Seeds.**
 
-- A Veyrecourt antiquary offers the party a small gray five-pointed stone, "elven work, from the hills". It is warm.
+- A Veyrecourt antiquary offers the party a small gray-green stone with a thumb-sized hollow, "elven work, from the hills". It is warm.
 - A Torghul herder pays the party to find his son, who went into the Glass Steppe after a glint of something and has not come back.
 - The light in the canyon tower has gone out, for the first time in anyone's memory.
 </div>

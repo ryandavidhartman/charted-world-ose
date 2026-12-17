@@ -24,7 +24,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** the wardens, dimly. **Might come out:** a rite no priest can explain; a warden asks the party to help keep a count. **Told in:** *The Watch No One Remembers*.
 {: .meta }
 
-**The Binding is weakening.** Every rite of the Unmade's cults frays it, and the seal over the Black Goat's prison is cracked, its Elder Sign stolen. How fast it fails, and where first, is the referee's: three answers are given in *How Long the Binding Holds*.
+**The Binding is weakening.** Every rite of the Unmade's cults frays it, and the seal over the Black Goat's prison is cracked, its Vaelstone stolen. How fast it fails, and where first, is the referee's: three answers are given in *How Long the Binding Holds*.
 
 **Who knows:** the cults' inner circles; each warden, about their own door. **Might come out:** the Brinehold underwriters' loss book; a Deepcairn tremor-wall; a druid's silent hollows. **Told in:** *The Binding*; *How Long the Binding Holds*.
 {: .meta }
@@ -197,9 +197,9 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 ### The Shattered Reach {: #secrets-shattered-reach }
 
-**The elves broke a seal.** In 1700 BC Veyrecourt elves dug up the Elder Sign over Shub-Niggurath's prison, and its spawn carved the canyons. It still seethes below. Where the stolen Sign is now is the referee's: in a Veyrecourt vault, or in Ulzhai-Khan's tower.
+**The elves broke a seal.** In 1700 BC Veyrecourt elves dug up the Vaelstone over Shub-Niggurath's prison, and its spawn carved the canyons. It still seethes below. Where the stolen Sign is now is the referee's: in a Veyrecourt vault, or in Ulzhai-Khan's tower.
 
-**Who knows:** Ulzhai-Khan, perhaps; one Veyrecourt family, perhaps; the buyer of lot forty-one. **Might come out:** a warm star-shaped stone at auction. **Told in:** *The Day the Ground Opened*; *The Missing Seal*.
+**Who knows:** Ulzhai-Khan, perhaps; one Veyrecourt family, perhaps; the buyer of lot forty-one. **Might come out:** a warm gray-green stone with a thumb-sized hollow at auction. **Told in:** *The Day the Ground Opened*; *The Missing Seal*.
 {: .meta }
 
 **Ulzhai-Khan lives.** The traitor-khan, dead to the Torghul since 1688 BC, is Hastur's lich, nursing his grudges in a tower above the Black Goat's prison.
@@ -354,7 +354,7 @@ When the characters ask around in a tavern, a temple or a harbor, roll d100 for 
 | 05 | When every bird goes quiet at once, something old is near. | T | *The Watch No One Remembers* |
 | 06 | The druids of Valdren guard a single door in the forest. | P | *The Watch No One Remembers* |
 | 07 | Every people's creation story is the same war, told from where they stood. | T | *The Binding* |
-| 08 | The dwarves made the star-shaped seals that hold the monsters down. | F | *The Binding* |
+| 08 | The dwarves made the thumb-marked seal-stones that hold the monsters down. | F | *The Binding* |
 | 09 | A god that is forgotten dies. | T | *How a God Is Made, and How One Dies* |
 | 10 | A priest who goes abroad loses all his spells. | P | *How a God Is Made, and How One Dies* |
 | 11 | A hero can become a god, if enough people pray to him for long enough. | T | *Raised by Prayer* |
