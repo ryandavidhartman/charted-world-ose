@@ -53,8 +53,10 @@ Full plan and phases: `fix-plan.md`.
    designed with the user first. DONE: Elder Signs -> **Vaelstones** (gray-green
    palm-sized stone with a thumb-sized hollow, made from stones the first
    worshippers prayed over; text renamed in Gods book, GM's Book, notes; books
-   NOT rebuilt). PROMPTS for nine images written (`GAZ00 The Charted World - OSR/GM Book/GM_Book_Art_Prompts_Vaelstone.txt`; gm124 stays), TO RENDER; the old five-pointed
-   star (gm04, gm06, gm12, gm13, gm33, gm84, gm85, gm104, gm106, gm124?); then
+   NOT rebuilt). Nine images (gm04, gm06, gm12, gm13, gm33, gm84, gm85, gm104,
+   gm106; prompts in `GAZ00 The Charted World - OSR/GM Book/GM_Book_Art_Prompts_Vaelstone.txt`; gm124 stays)
+   RENDERED and processed into `gmkit/img/` 2026-12-17; GM's Book rebuilt 2026-12-17. Next: Ithaqua, then
+   Cthuga and its flame creatures, Hastur's air-god role; then
    Ithaqua, Cthuga and its flame creatures, Hastur's air-god role; then the
    Lovecraft-origin names (verify sources first).
 8. Phase A item 4: rewrite the gods' stats and prose independent of

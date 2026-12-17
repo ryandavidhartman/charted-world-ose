@@ -255,7 +255,7 @@ The watches are real wardenships. When the gods bound the Unmade, most temples t
 <!-- where: - 3000 BC -->
 <!-- spot: five-witnesses gm14_spot_witnesses.jpg -->
 <!-- spot: the-prisons gm06_spot_seal.jpg -->
-<!-- spot: the-elder-signs gm13_spot_elder_sign.jpg -->
+<!-- spot: the-vaelstones gm13_spot_elder_sign.jpg -->
 <!-- plate: gm110_plate_war_of_gods.jpg -->
 <!-- plate: gm144_plate_shape_of_the_world.png -->
 <!-- plate: gm147_plate_first_prayers.jpg -->
