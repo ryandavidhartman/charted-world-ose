@@ -619,7 +619,7 @@ export const WORLD = {
    },
    {
     "land": "Callowmere",
-    "gods": "Death (any; sword), Kos (L or N; sword or battle axe), and the gods of every temple in the city",
+    "gods": "Baal Hammon (L; sickle or mace), Tanit (any; spear), Melqart (L or N; battle axe), Astarte (N or C; spear), Eshmun (L or N; staff), Reshef (C or N; bow), Yam (C; trident or net), Mot (N or C; sickle), Kothar-wa-Khasis (L or N; hammer), Baal Saphon (L or N; mace), and the gods of every temple in the city",
     "id": "callowmere"
    },
    {
@@ -721,7 +721,7 @@ export const WORLD = {
     "id": "callowmere",
     "title": "Callowmere",
     "name": "Callowmere",
-    "html": "<p><strong>Callowmere</strong> honors the strange old gods of its cities, such as <strong>Death</strong> (N), <strong>Kos</strong> (N) of doom and courage and the <strong>Old Gods of the City</strong> (C), but every faith keeps a temple there too, and merchants favor Hermes, Tyche and Manannan.</p>\n<p><strong>Favored weapons.</strong> Death sword; Kos sword or battle axe.</p>\n<p>Callowmerians say Death is a minor god with a quota of deaths to meet, and that a man who has cheated him once should stay out of the city. The Old Gods&rsquo; temple, at the end of the Street of the Gods, has no priests and an open door: citizens toss gifts through it in bad years and hope for the best, and the other gods&rsquo; priests do not walk past it after dark.</p>\n<p><strong>For clerics.</strong> Callowmere&rsquo;s temples train clerics of almost every faith in this chapter; serve whichever your family follows. The city&rsquo;s own gods have few priests, and they keep their rites to themselves.</p>",
+    "html": "<p><strong>Callowmere</strong> honors the gods of the old Phoenician and Carthaginian ports, such as <strong>Baal Hammon</strong> (L) of the altar and the treasury, <strong>Tanit</strong> (N) of the moon and the city&rsquo;s fortune, and <strong>Melqart</strong> (N) of trade and the sea roads, but every faith keeps a temple there too, and merchants favor Hermes, Tyche and Manannan.</p>\n<p><strong>Favored weapons.</strong> Baal Hammon sickle or mace; Tanit spear; Melqart battle axe; Astarte spear; Eshmun staff; Reshef bow; Yam trident or net; Mot sickle; Kothar-wa-Khasis hammer; Baal Saphon mace.</p>\n<p>Callowmerians say Death is a minor god with a quota of deaths to meet, and that a man who has cheated him once should stay out of the city. The Old Gods&rsquo; temple, at the end of the Street of the Gods, has no priests and an open door: citizens toss gifts through it in bad years and hope for the best, and the other gods&rsquo; priests do not walk past it after dark.</p>\n<p><strong>For clerics.</strong> Callowmere&rsquo;s temples train clerics of almost every faith in this chapter; serve whichever your family follows. The city&rsquo;s own gods have few priests, and they keep their rites to themselves.</p>",
     "art": null,
     "nations": [
      "callowmere"

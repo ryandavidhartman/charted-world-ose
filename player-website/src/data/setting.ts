@@ -123,7 +123,7 @@ export interface God { name: string; full: string; alignment: Alignment; favored
 const NO_CLERICS = new Set([
   'Dagda', 'Lugh', 'Brigit', 'Goibhnie', 'Manannan mac Lir', 'The Morrigan', 'Silvanus', 'Nuada', 'Oghma', 'Dunatis',
   'Scáthach', 'the Master of the Hunt', 'Artemis', 'Zemlyar', 'Moanaru', 'The First Herds', 'Arsu and Azizu', 'Māui',
-  'The Norns', 'Shakak', 'Geser', 'Vashnak', 'Skreggoth', 'Tikkazul', 'Grokhar', 'Old Gods of the City',
+  'The Norns', 'Shakak', 'Geser', 'Vashnak', 'Skreggoth', 'Tikkazul', 'Grokhar',
 ]);
 const WARNINGS: Record<string, string> = {
   'Erlik Khan': 'His few shamans are feared outcasts: play one only with your GM’s permission.',
@@ -137,7 +137,7 @@ const WARNINGS: Record<string, string> = {
 // The cleric alignment rule (Player's Guide, The gods of each land).
 const ALSO_NEUTRAL = new Set(['Demeter', 'Tavoruk', 'Quetzalcoatl', 'Hel', 'Tobadzistsini']);
 const NO_CHAOTIC = new Set(['Zeus', 'Apollo', 'Idun', 'Isis', 'Nephthys', 'Seker', 'Aglibol', 'Etügen', 'Hotoru', 'Snake-Man',
-  'Laevenar Larethian', 'Yrranel, Lord of the Green', 'Nerisael', 'Anemar', 'Kos']);
+  'Laevenar Larethian', 'Yrranel, Lord of the Green', 'Nerisael', 'Anemar', 'Melqart', 'Kothar-wa-Khasis']);
 const NO_LAWFUL = new Set(['Bast', 'Coyote']);
 const ONLY_NEUTRAL = new Set(['Ra', 'Geb', 'Orrunhal', 'Aelvorn']);
 

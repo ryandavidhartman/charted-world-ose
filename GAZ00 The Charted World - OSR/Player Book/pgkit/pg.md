@@ -307,7 +307,7 @@ Every people honors its own gods, and a cleric serves one faith. Alignments are 
 | Aurelion and Valdren's Aurelians | Zeus (L or N; spear), Hera (any; club), Athena (L; spear), Nike (L; sword), Demeter (L or N; spear), Hades (L; sword), Poseidon (any; spear), Apollo (L or N; bow), Aphrodite (any; spells only), Dionysus (any; staff), Hephaestus (any; war hammer), Hermes (any; club or staff), Pan (any; club), Tyche (any; dagger), Hecate (C; dagger), Ares (C; spear) |
 | Caelanthe | Ilvane (L; mace or staff), Anemar (N; sling or bow), Ashkarun (any; mace), a heresy |
 | Veyrecourt | None: clerics are outlawed |
-| Callowmere | Baal Hammon (L; sickle or mace), Tanit (any; spear), Melqart (L or N; battle-axe), Astarte (N or C; spear), Eshmun (L or N; staff), Reshef (C or N; bow), Yam (C; trident or net), Mot (N or C; sickle), Kothar-wa-Khasis (L or N; hammer), Baal Saphon (L or N; mace), and the gods of every temple in the city |
+| Callowmere | Baal Hammon (L; sickle or mace), Tanit (any; spear), Melqart (L or N; battle axe), Astarte (N or C; spear), Eshmun (L or N; staff), Reshef (C or N; bow), Yam (C; trident or net), Mot (N or C; sickle), Kothar-wa-Khasis (L or N; hammer), Baal Saphon (L or N; mace), and the gods of every temple in the city |
 | Qasirah | Bel (L; mace), Yarhibol (L; spear), Aglibol (L or N; sword), Baalshamin (any; spear), Dushara (L; mace), Allat (L; spear), Al-ʻUzza (any; bow), Manat (any; spells only); or the Path of the Lamp (L or N; lampkeepers) |
 | Torghul (shamans) | Tengri (L; bow), Etügen (L or N; staff), Ülgen (L; staff), Umay (L; bow), Kizagan (any; bow or lance), Kün Ana (L), Ay Ata (any), Erlik Khan (C; sword) |
 | The Fjordlands | Odin (L; spear), Frigga (L; staff), Thor (any; war hammer), Tyr (L; sword), Forseti (L; sword), Heimdall (L; sword), Balder (L; sword), Bragi (L; sword), Frey (L; sword), Freya (L; sword), Idun (L or N; staff), Sif (any; sword), Aegir (any; club), Uller (any; bow), Vidar (any; club), Magni (any; war hammer), Modi (any; sword), Hel (N or C; sword), Loki (C; dagger) |
@@ -372,7 +372,7 @@ Clerics, druids and shamans are outlawed and executed if found. A Veyrean who se
 
 **Callowmere** honors the gods of the old Phoenician and Carthaginian ports, such as **Baal Hammon** (L) of the altar and the treasury, **Tanit** (N) of the moon and the city's fortune, and **Melqart** (N) of trade and the sea roads, but every faith keeps a temple there too, and merchants favor Hermes, Tyche and Manannan.
 
-**Favored weapons.** Baal Hammon sickle or mace; Tanit spear; Melqart battle-axe; Astarte spear; Eshmun staff; Reshef bow; Yam trident or net; Mot sickle; Kothar-wa-Khasis hammer; Baal Saphon mace.
+**Favored weapons.** Baal Hammon sickle or mace; Tanit spear; Melqart battle axe; Astarte spear; Eshmun staff; Reshef bow; Yam trident or net; Mot sickle; Kothar-wa-Khasis hammer; Baal Saphon mace.
 
 Callowmerians say Death is a minor god with a quota of deaths to meet, and that a man who has cheated him once should stay out of the city. The Old Gods' temple, at the end of the Street of the Gods, has no priests and an open door: citizens toss gifts through it in bad years and hope for the best, and the other gods' priests do not walk past it after dark.
 

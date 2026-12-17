@@ -572,27 +572,35 @@ export const PG = {
    "id": "callowmere",
    "gods": [
     {
-     "name": "Death",
+     "name": "Baal Hammon",
+     "alignment": "L"
+    },
+    {
+     "name": "Tanit",
      "alignment": "N"
     },
     {
-     "name": "Kos",
+     "name": "Melqart",
      "alignment": "N"
-    },
-    {
-     "name": "Old Gods of the City",
-     "alignment": "C"
     }
    ],
    "favoredWeapons": {
-    "Death": "sword",
-    "Kos": "sword or battle axe"
+    "Baal Hammon": "sickle or mace",
+    "Tanit": "spear",
+    "Melqart": "battle axe",
+    "Astarte": "spear",
+    "Eshmun": "staff",
+    "Reshef": "bow",
+    "Yam": "trident or net",
+    "Mot": "sickle",
+    "Kothar-wa-Khasis": "hammer",
+    "Baal Saphon": "mace"
    },
    "forClerics": [
     "**For clerics.** Callowmere's temples train clerics of almost every faith in this chapter; serve whichever your family follows. The city's own gods have few priests, and they keep their rites to themselves."
    ],
    "text": [
-    "**Callowmere** honors the strange old gods of its cities, such as **Death** (N), **Kos** (N) of doom and courage and the **Old Gods of the City** (C), but every faith keeps a temple there too, and merchants favor Hermes, Tyche and Manannan.",
+    "**Callowmere** honors the gods of the old Phoenician and Carthaginian ports, such as **Baal Hammon** (L) of the altar and the treasury, **Tanit** (N) of the moon and the city's fortune, and **Melqart** (N) of trade and the sea roads, but every faith keeps a temple there too, and merchants favor Hermes, Tyche and Manannan.",
     "Callowmerians say Death is a minor god with a quota of deaths to meet, and that a man who has cheated him once should stay out of the city. The Old Gods' temple, at the end of the Street of the Gods, has no priests and an open door: citizens toss gifts through it in bad years and hope for the best, and the other gods' priests do not walk past it after dark."
    ]
   },
