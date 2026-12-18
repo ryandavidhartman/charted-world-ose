@@ -7,6 +7,23 @@ Every infringing item is part of the plan; none is optional.
 
 ## Open (in order)
 
+**Tomorrow first (added 2026-12-18):**
+- a) Rebuild the GM's Book and check pages 146, 160 and 161. `make_diagrams.py`
+  was re-run on 2026-12-18 and redrew all five diagrams (gm144, 145, 146, 160,
+  161) with the current names; the GM's Book PDF has not been rebuilt since.
+- b) Gods book page 6 ("The Shape of the World"): the Unmade box overflowed,
+  because "the Mother Beneath the Wood" is too wide for its card. I shortened
+  the label to "the Wood-Mother" in `make_diagrams.py`, re-ran it and re-copied
+  the PNG into `gods/source/img/`, but have NOT rebuilt or looked at the page.
+  Rebuild and check it, and check the other four cards for fit.
+- c) Gods book page 59: the Circe image shows three arms. Then do an anatomy
+  check (hands, arms, legs, eyes, fingers) of every image in the Gods book:
+  portraits, spots, plates, openers and dividers. Re-render any that fail.
+- Not yet shipped: the Gods book and GM's Book have not been copied to their
+  shipped folders since today's edits (D&DG prose pass, acknowledgments in all
+  three books, Khepri, Set, new diagrams). Rebuild the Player's Guide too, for
+  its new Acknowledgments section.
+
 1. Check the rebuilt GM's Book and Gods book page by page (the user does
    this): the nine Vaelstone images, the new Unmade portraits, the Hrimmara,
    Ozmaar and Veshkaal entries.

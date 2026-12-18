@@ -194,7 +194,7 @@ def shape_of_the_world():
     para(d, (L, uy0 + 140), 'Older than any god, and never made. Bound in 3000 BC under the Vaelstones; the Binding is weakening.',
          ITAL(38), R - L, fill=(235, 222, 198))
     prisons = [('the drowned one', 'Morrhuun', 'beneath the Sea of Ashmaw', False),
-               ('the Mother Beneath the Wood', 'Ishvarra', 'beneath the Shattered Reach', True),
+               ('the Wood-Mother', 'Ishvarra', 'beneath the Shattered Reach', True),
                ('the King', 'Veshkaal', 'cast out beyond the stars', False),
                ('the Living Flame', 'Ozmaar', 'sealed in elemental fire', False),
                ('the gate', 'Ennuvar', 'the gate shut', False)]
