@@ -168,7 +168,7 @@ def shape_of_the_world():
     box(d, (L, my0, R - 520, my0 + 130), fill=BAND, outline=INK, width=3, r=12)
     d.text((L + 40, my0 + 65), 'MORTALS', font=UNC(56), fill=INK, anchor='lm')
     d.text((L + 420, my0 + 42), 'every people of the world, and the priests among them;', font=ITAL(36), fill=INK, anchor='lm')
-    d.text((L + 420, my0 + 90), 'and walking free among them, the Messenger (Nyarlathotep)', font=BIT(34), fill=RED, anchor='lm')
+    d.text((L + 420, my0 + 90), 'and walking free among them, the Messenger (Sarhaith)', font=BIT(34), fill=RED, anchor='lm')
 
     # the land of the dead
     ly0 = my0 + 220
@@ -193,11 +193,11 @@ def shape_of_the_world():
     d.text((L, uy0 + 50), 'THE UNMADE', font=UNC(62), fill=(230, 190, 120))
     para(d, (L, uy0 + 140), 'Older than any god, and never made. Bound in 3000 BC under the Vaelstones; the Binding is weakening.',
          ITAL(38), R - L, fill=(235, 222, 198))
-    prisons = [('the drowned one', 'Cthulhu', 'beneath the Sea of Ashmaw', False),
-               ('the Black Goat', 'Shub-Niggurath', 'beneath the Shattered Reach', True),
-               ('the King', 'Hastur', 'cast out beyond the stars', False),
-               ('the Living Flame', 'Cthuga', 'sealed in elemental fire', False),
-               ('the gate', 'Yog-Sothoth', 'the gate shut', False)]
+    prisons = [('the drowned one', 'Morrhuun', 'beneath the Sea of Ashmaw', False),
+               ('the Mother Beneath the Wood', 'Ishvarra', 'beneath the Shattered Reach', True),
+               ('the King', 'Veshkaal', 'cast out beyond the stars', False),
+               ('the Living Flame', 'Ozmaar', 'sealed in elemental fire', False),
+               ('the gate', 'Ennuvar', 'the gate shut', False)]
     pw = (R - L - 4 * 30) / 5
     py = uy0 + 290
     for k, (folk, name, where, lost) in enumerate(prisons):
@@ -211,8 +211,8 @@ def shape_of_the_world():
             para(d, (x + 16, py + 262), 'its seal dug up and lost, 1700 BC', BIT(28), pw - 32, fill=(232, 90, 72), align='c')
     fy = py + 380
     d.text((L, fy), 'Never bound:', font=BOLD(36), fill=(230, 190, 120))
-    d.text((L + 230, fy), 'the wind that walks (Ithaqua), which never slept and keeps the frozen north;', font=ITAL(34), fill=(235, 222, 198))
-    d.text((L + 230, fy + 46), 'the Center of All Things (Azathoth), which never rises at all.', font=ITAL(34), fill=(235, 222, 198))
+    d.text((L + 230, fy), 'the long winter (Hrimmara), which never slept and keeps the frozen north;', font=ITAL(34), fill=(235, 222, 198))
+    d.text((L + 230, fy + 46), 'the Heart of Nothing (Hazruun), which never rises at all.', font=ITAL(34), fill=(235, 222, 198))
     return im
 
 
@@ -279,12 +279,12 @@ def pale_lords_kin():
         'root': (1065, 0, 'the elder race', 'the first elves, set on the world by the Maker, about 6000 BC', 'root'),
         'ysari': (560, 1, 'THE YSARI', 'elves who remade themselves by sorcery: the Pale Lords of Ys-Morath, 4000\u20133000 BC; asleep under the ice', 'red'),
         'elves': (1570, 1, 'THE ELVES', 'who stayed themselves; Ilvarethi, \u201cthe elder-blooded\u201d', 'red'),
-        'beast': (205, 2, 'the beastmen', 'bred by sorcery from the Black Goat\u2019s dreams, 4500 BC; they never breed\u00a0true', ''),
+        'beast': (205, 2, 'the beastmen', 'bred by sorcery from Ishvarra\u2019s dreams, 4500 BC; they never breed\u00a0true', ''),
         'thralls': (560, 2, 'human thralls', 'the empire\u2019s slaves', ''),
-        'caste': (915, 2, 'the sorcerer caste', 'human servants taught Cthuga\u2019s fire', ''),
+        'caste': (915, 2, 'the sorcerer caste', 'human servants taught Ozmaar\u2019s fire', ''),
         'running': (205, 3, 'the Running', 'fled to the Rimewastes, 3200 BC', ''),
         'grakmur': (205, 4, 'Grakmur', 'came down to the empty fringes, 2400 BC', ''),
-        'humanoids': (205, 5, 'orcs, goblins, ogres, giants, trolls', 'by 2000 BC: the Black Goat\u2019s taint, not time, made them many', 'today'),
+        'humanoids': (205, 5, 'orcs, goblins, ogres, giants, trolls', 'by 2000 BC: Ishvarra\u2019s taint, not time, made them many', 'today'),
         'gnolls': (205, 6, 'gnolls', 'Black Moon trolls remade in Nekhara, 1050 BC', 'today'),
         'north': (560, 3, 'the northern peoples', 'scattered when the empire fell, 3000 BC', 'today'),
         'farnorth': (915, 3, 'the far north', 'withdrew to the ice\u2019s edge, 3000 BC', ''),
@@ -439,8 +439,8 @@ def mysteries_web():
         t = min((x1 - cx) / abs(dx) if dx else 1e9, (y1 - cy) / abs(dy) if dy else 1e9)
         return (cx + dx * t, cy + dy * t)
     E = [  # a, b, the thread, solid (canon) or dashed (one of the referee's answers)
-        ('seal', 'binding', 'the Black Goat’s prison: its Sign is gone, and it may be the first to fail', False),
-        ('binding', 'weaver', 'if the master is Nyarlathotep, the Messenger, the one Unmade who walks free', True),
+        ('seal', 'binding', 'Ishvarra’s prison: its Sign is gone, and it may be the first to fail', False),
+        ('binding', 'weaver', 'if the master is Sarhaith, the Messenger, the one Unmade who walks free', True),
         ('binding', 'noname', 'the drowned one’s cult, in the same poor isles as the Maldredists', False),
         ('weaver', 'noname', 'the Forgetting: the Black Weaver wants Nekhara’s gods forgotten, and the nameless god is one', False),
         ('weaver', 'letter', 'Queen Tiyanet, reading Khaemthot’s letters for the faceless pharaohs and the Sabuti page', False),
@@ -492,16 +492,16 @@ def mysteries_choices():
     d = ImageDraw.Draw(im)
     heading(d, W, 'What Is Fixed, and What Is Yours', 'the five mysteries: what canon settles, and what the referee chooses')
     R = {
-        'seal': ('In 1700 BC the elves of Veyrecourt dug up the Vaelstone over the Black Goat’s prison, and the ground opened under the Shattered Reach.',
+        'seal': ('In 1700 BC the elves of Veyrecourt dug up the Vaelstone over Ishvarra’s prison, and the ground opened under the Shattered Reach.',
                  ['In a Veyrecourt vault. The warm stone was the true Sign, and a wizard-prince bought it in 997 knowing what it was.',
                   'In the lich’s tower. Ulzhai-Khan has kept it for centuries; the warm stone was a fake.'],
                  'Whether a recovered Sign can be set back, and by whom.'),
         'weaver': ('Amaret’s pharaoh serves it. Queen Tiyanet is Set’s centuries-old daughter, a vampire and giant spider in human form.',
-                   ['Set, truly, fed by a pharaoh.', 'Nyarlathotep, wearing Set’s face.',
+                   ['Set, truly, fed by a pharaoh.', 'Sarhaith, wearing Set’s face.',
                     'Both: Set is the mask the Messenger wears, by consent.'],
                    'Whether the queen knows whom she prays to.'),
         'binding': ('In 1000 AC the Binding is weakening, as the cults’ rites fray it.',
-                    ['The Black Goat’s prison first, with the orc war of the Reach, around 1020 AC.',
+                    ['Ishvarra’s prison first, with the orc war of the Reach, around 1020 AC.',
                      'The drowned city first, when the stars are right.',
                      'Slowly, everywhere: no prison breaks in this generation.'],
                     ''),

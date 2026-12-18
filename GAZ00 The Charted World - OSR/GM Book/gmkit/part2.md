@@ -63,7 +63,7 @@ A fire-adept of an old Morathine house, Veyrecourt, 981 AC. Thrown in with a dea
 I have ridden beside orcs on caravan roads, and eaten at their fires, and I did not repeat it to them. Nor did I believe it, at first. But I have never heard any people, orc or goblin, say where they came from before the slave-pens, and I have asked.
 
 <div class="truth" markdown="1">
-The adept is right. The Pale Lords bred the first **beastmen** as slave stock, from the dreams of the Black Goat of the Woods, which never meant them to serve. They are the ancestors of the orcs, goblins and most of their kin. How the runaways fared is told in *The Children of the Slave-Pens*.
+The adept is right. The Pale Lords bred the first **beastmen** as slave stock, from the dreams of the Mother Beneath the Wood, which never meant them to serve. They are the ancestors of the orcs, goblins and most of their kin. How the runaways fared is told in *The Children of the Slave-Pens*.
 </div>
 
 ### A word the elves do not use
@@ -116,13 +116,13 @@ A catechism of an old Morathine house of Veyrecourt, copied in 981 AC. 340 gold 
 
 As a trader I admire the Working for its terms, if not for its results. The Pale Lords' sorcery was paid for by a power the Morathine call the Living Flame. Its contract was simple: fire for as long as Ys-Morath endured, and when Ys-Morath ended, every soul of the Pale Lords, owed in full.
 
-Read that clause twice. If the empire never ended, the debt never fell due. So Thalmorin's sorcerers went quietly to a second party, the one northern sailors call the Wind that Walks, and bought eternity from it. Any Saltmere factor could have told them how that goes: cheat one creditor by borrowing from another, and you end up owing both.
+Read that clause twice. If the empire never ended, the debt never fell due. So Thalmorin's sorcerers went quietly to a second party, the one northern sailors call the Long Winter, and bought eternity from it. Any Saltmere factor could have told them how that goes: cheat one creditor by borrowing from another, and you end up owing both.
 
 ### Fire, then ice
 
 To wall his empire off from time, Thalmorin opened a door. The Morathine word for it means "gate", and also "the one who is the gate", which I did not understand and was not encouraged to ask about.
 
-The Living Flame called the Working a breach of contract and collected at once, in fire; the dragons the Pale Lords kept bound burned as its fuel. The Wind that Walks kept its bargain to the letter. Ys-Morath would never end, so it froze the empire, whole, under the northern ice, where it has not ended since.
+The Living Flame called the Working a breach of contract and collected at once, in fire; the dragons the Pale Lords kept bound burned as its fuel. The Long Winter kept its bargain to the letter. Ys-Morath would never end, so it froze the empire, whole, under the northern ice, where it has not ended since.
 
 <div class="letter" markdown="1">
 Edrenne, Thawmoon 996
@@ -134,7 +134,7 @@ The queen asked after you, by the way. I had not known she read my letters. She 
 </div>
 
 <div class="truth" markdown="1">
-The Living Flame is **Cthuga**, the Wind that Walks is **Ithaqua**, and the gate Thalmorin opened is **Yog-Sothoth**: all three are Unmade, powers older than the gods. Khaemthot's hymn is right; how the gods answered the fire is told in *The Binding*.
+The Living Flame is **Ozmaar**, the Long Winter is **Hrimmara**, and the gate Thalmorin opened is **Ennuvar**: all three are Unmade, powers older than the gods. Khaemthot's hymn is right; how the gods answered the fire is told in *The Binding*.
 </div>
 
 ### The crown
@@ -211,7 +211,7 @@ An elf shipwright of the Saltmere isles, 987 AC. He never built for me again, an
 *Their cousins in the north.* I sat on that slip until the tide turned.
 
 <div class="truth" markdown="1">
-**The elves' homeland was frozen as a debt.** Southern elves who used Ysari arts owed the Wind that Walks, **Ithaqua**; when the Working broke Ys-Morath, it collected, and froze their whole land with them. Most elves know this. Almost none will tell an outsider, and the shipwright was very drunk.
+**The elves' homeland was frozen as a debt.** Southern elves who used Ysari arts owed the Long Winter, **Hrimmara**; when the Working broke Ys-Morath, it collected, and froze their whole land with them. Most elves know this. Almost none will tell an outsider, and the shipwright was very drunk.
 </div>
 
 ### The ones who stayed
@@ -378,7 +378,7 @@ The orcs' account is short: the earth split, something came up out of it, and th
 Nobody I have met knows what caused it. The sages offer a falling star, an earthquake, the anger of the orcs' gods or of the Torghul's. There is one more story, and I give it for what I paid for it, which was very little. In the same year, the elves who had lived in the frozen valleys of what is now Veyrecourt vanished, all of them, at once. A Veyrecourt wizard told me the elves had been digging in the hills for treasure, and found some.
 
 <div class="truth" markdown="1">
-**The elves broke a seal.** Elves of Veyrecourt dug up the Vaelstone over the Black Goat of the Woods' prison and carried it off as treasure. The seal failed, the Black Goat's spawn poured up out of the deep, and its flood dissolved the land into the canyons, burying the Horde. The spawn sank back, but the Reach has bred monsters for twenty-seven centuries. Where the stolen Sign is now, no one knows.
+**The elves broke a seal.** Elves of Veyrecourt dug up the Vaelstone over the Mother Beneath the Wood' prison and carried it off as treasure. The seal failed, Ishvarra's spawn poured up out of the deep, and its flood dissolved the land into the canyons, burying the Horde. The spawn sank back, but the Reach has bred monsters for twenty-seven centuries. Where the stolen Sign is now, no one knows.
 </div>
 
 I wrote in *The Binding* that I once held a Vaelstone in a velvet box, and that the dwarf's guard told me, as I left, that no one owns one: you keep it, until something comes for it. I did not know, when I wrote that, what happens when you stop keeping one. I have stood at the edge of the Reach. I know now.
@@ -395,7 +395,7 @@ An orc of the Reach, a guard on our caravan, 990 AC. Free; he said it to frighte
 </div>
 
 <div class="truth" markdown="1">
-**Ulzhai-Khan is not dead.** In his fortress he gave himself to the King, the Unmade cast out beyond the stars (**Hastur**), and rose as its lich. He has never left the Reach, above the Black Goat's prison, nursing his grudges. No one knows but him.
+**Ulzhai-Khan is not dead.** In his fortress he gave himself to the King, the Unmade cast out beyond the stars (**Veshkaal**), and rose as its lich. He has never left the Reach, above Ishvarra's prison, nursing his grudges. No one knows but him.
 </div>
 
 <div class="ledger" markdown="1">
@@ -765,7 +765,7 @@ I did not believe that until I saw one. In 989 AC a Sahruni guide took me, for a
 Under that pharaoh and those after him, Nekhara's rulers began to look for power the slow road would not give them, and found the same kind of bargain the Pale Lords made, as I told in *The Working of the Unending Crown*. For two centuries the empire grew richer and stranger.
 
 <div class="truth" markdown="1">
-**The pharaoh with no face was the Messenger.** Nyarlathotep, the one of many faces who slipped the Binding, wore a pharaoh's face to corrupt Nekhara's rulers, and the sculptors truly could not see it.
+**The pharaoh with no face was the Messenger.** Sarhaith, the one of many faces who slipped the Binding, wore a pharaoh's face to corrupt Nekhara's rulers, and the sculptors truly could not see it.
 </div>
 
 ### The edict
@@ -942,7 +942,7 @@ The fire-adept, Veyrecourt, 981 AC. Thrown in with a catechism I had paid for, w
 I asked the adept, since I was paying, whose fire it is that they keep. He said it was theirs. The Lords' fire, he said, had a price, and the price fell due when the Lords fell, and was paid; what his people carried out of the north was their own. Today the Morathine make their pacts with Ashkarun, the Ember Queen, as Veyrecourt's sorcerers make pacts with all the lords of Law and Chaos, and I have heard worse arrangements. A debt that dies with the debtor is the best kind.
 
 <div class="truth" markdown="1">
-**The fire is still Cthuga's.** The Morathine's fire-arts are the gift of the Living Flame, the Unmade that paid for the Pale Lords' sorcery, whether its keepers know it or not. Their pacts are made with **Ashkarun**, the Ember Queen, who stands guard over the realm where Cthuga is sealed; when a Morathine calls on fire, no one can be sure which of the two answers. Decide for yourself whether any house still bargains with Cthuga knowingly.
+**The fire is still Ozmaar's.** The Morathine's fire-arts are the gift of the Living Flame, the Unmade that paid for the Pale Lords' sorcery, whether its keepers know it or not. Their pacts are made with **Ashkarun**, the Ember Queen, who stands guard over the realm where Ozmaar is sealed; when a Morathine calls on fire, no one can be sure which of the two answers. Decide for yourself whether any house still bargains with Ozmaar knowingly.
 </div>
 
 ### The Pale Ones
@@ -1027,7 +1027,7 @@ The elves declared themselves free at once. The Morathine rose, and the Aurelian
 Halfway through it, gold was found in the mountains, and dwarves came over the passes to dig for it in armed bands that answered to no one. The same year, 802, a plague struck. More than half of Veyrecourt fell sick, and the dwarves did not. The settlers drew the obvious conclusion, and hunted the dwarves down, for years, until most of them had fled. The dwarves call those years the **Years of Shame**, and have not forgiven Veyrecourt since.
 
 <div class="truth" markdown="1">
-**The plague was sent.** It came out of the Shattered Reach, as the sages now agree, but it was no sickness of the Reach: **Ulzhai-Khan**, Hastur's lich, loosed it in Hastur's name, and the gold rush only carried it. The dwarves resisted it because they are dwarves. In 1000 AC everyone knows where it came from and no one knows who sent it, and Ulzhai-Khan's agents are looking for another.
+**The plague was sent.** It came out of the Shattered Reach, as the sages now agree, but it was no sickness of the Reach: **Ulzhai-Khan**, Veshkaal's lich, loosed it in Veshkaal's name, and the gold rush only carried it. The dwarves resisted it because they are dwarves. In 1000 AC everyone knows where it came from and no one knows who sent it, and Ulzhai-Khan's agents are looking for another.
 </div>
 
 ### Lord Veyre
@@ -1282,7 +1282,7 @@ I have found, in the lower archive, a shelf that I think will interest you more 
 </div>
 
 <div class="truth" markdown="1">
-**What may come.** Hesper's peace is less safe than she thinks. Some futures are already in motion: war between humans and orcs in the Shattered Reach around 1020 AC; the Nasab rising in Qasirah around 1050 AC; Vesthavn's crown fought over around 1150 AC; and in 1200 AC the war of the Veiled Master, Nyarlathotep's high priest, against Callowmere. None of it is fixed.
+**What may come.** Hesper's peace is less safe than she thinks. Some futures are already in motion: war between humans and orcs in the Shattered Reach around 1020 AC; the Nasab rising in Qasirah around 1050 AC; Vesthavn's crown fought over around 1150 AC; and in 1200 AC the war of the Veiled Master, Sarhaith's high priest, against Callowmere. None of it is fixed.
 </div>
 
 <div class="ledger" markdown="1">

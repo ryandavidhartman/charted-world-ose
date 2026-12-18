@@ -18,7 +18,7 @@ The nations of the Charted World in 1000 AC, for quick reference. The spreads th
 | **Elves of Sylvaine** | King Iriel | The elven gods, Yrranel and Laevenar above all | The elven forest kingdom of the Tree of Life, with a guilty kinship to the Ysari. | [entry](#sylvaine)<br>[secrets](#elves-of-sylvaine) |
 | **The Clans of Tavoruk** | Clan chiefs on the Tavoruk Plateau | The gods of the clans; Tavoruk; Quetzalcoatl's old laws | The Children of Tavoruk, descendants of the southern Xocani and Tolmani. | [entry](#the-clans-of-tavoruk)<br>[secrets](#secrets-tavoruk) |
 | **Emirates of Qasirah** | Sultan Nasir al-Hakim, of the Ulema faction, over the emirates | The gods of the Oasis Cities, challenged by the Path of the Lamp | Desert realm of Al-Sahir's emirates and the Dream of the Green Sands; Nekhara's forgotten heirs. | [entry](#qasirah)<br>[secrets](#emirates-of-qasirah) |
-| **The Shattered Reach** | King Durgash and his Legion | The humanoid gods, Vashnak above all | A canyon maze carved when Shub-Niggurath's seal cracked, crowded with humanoid tribes; Ulzhai-Khan, Hastur's lich, lurks here. | [entry](#the-shattered-reach)<br>[secrets](#secrets-shattered-reach) |
+| **The Shattered Reach** | King Durgash and his Legion | The humanoid gods, Vashnak above all | A canyon maze carved when Ishvarra's seal cracked, crowded with humanoid tribes; Ulzhai-Khan, Veshkaal's lich, lurks here. | [entry](#the-shattered-reach)<br>[secrets](#secrets-shattered-reach) |
 | **The Shadow Elves** | King Ilthenor | Aelvorn, the Light Below, their own god | Elves of the deep caverns beneath the Shattered Reach, survivors of Ixmorra's betrayal. | [entry](#the-shadow-elves)<br>[secrets](#secrets-shadow-elves) |
 | **Principalities of Veyrecourt** | Council of wizard-princes | Clerics outlawed; pacts with the Lords of Order and the Chaos Lords; the Halls of the Founders | A decadent magocracy walking Ys-Morath's road; home of the Morathine. | [entry](#veyrecourt)<br>[secrets](#principalities-of-veyrecourt) |
 | **Torghul Khanate** | Orghai Khan, Khan of Khans | Tengri, the Eternal Blue Sky, and the spirits | Horse clans newly united, turning their aggression outward. | [entry](#the-torghul-khanate)<br>[secrets](#torghul-khanate) |
@@ -29,12 +29,12 @@ The nations of the Charted World in 1000 AC, for quick reference. The spreads th
 | **Empire of Caelanthe** | Empress Seraphine the Wise, with the Grand Council | The Lords of Order and the Four Courts | A native sorcerous empire of Law, Ys-Morath's opposite and Aurelion's rival. | [entry](#caelanthe)<br>[secrets](#empire-of-caelanthe) |
 | **Amaret** | Pharaoh Nebkharu XXIII, under Caelanthine rule | Nekhara's Egyptian gods, kept alive by Amaret's memory | The one Nekharan colony spared, now a Caelanthine subject kingdom on the Isle of Daybreak; keeper of a faith the world forgot. | [entry](#amaret)<br>[secrets](#secrets-amaret) |
 | **Kesaria** | — | Gods of the southwest | A minor neighbor beyond Callowmere. | [entry](#kesaria) |
-| **Kharesh** | Theocracy | — | Ruled by its priests. In time (c. 1200 AC), home of the Veiled Master, Nyarlathotep's high priest. | [entry](#kharesh) |
+| **Kharesh** | Theocracy | — | Ruled by its priests. In time (c. 1200 AC), home of the Veiled Master, Sarhaith's high priest. | [entry](#kharesh) |
 | **The Mistveil Isles** | — | The southern gods | Islands a thousand miles out to sea, known to the mainland mostly through myth. | [entry](#the-mistveil-isles)<br>[secrets](#beyond-the-map) |
 
 </div>
 
-**Beyond the map.** The ruins of Ys-Morath lie under the northern ice. The southern jungles hold what remains of the Xocani empire. Far beneath the Sea of Ashmaw, Cthulhu dreams.
+**Beyond the map.** The ruins of Ys-Morath lie under the northern ice. The southern jungles hold what remains of the Xocani empire. Far beneath the Sea of Ashmaw, Morrhuun dreams.
 
 ## The Southern Coast
 
@@ -94,7 +94,7 @@ The Compact is a federation of guilds and the merchant-princes who sail for them
 And for ninety years, from 360 AC, the Maldred trading houses carried slaves for Aurelion, and halfling slaves for our own isles. My family were fishermen, and never owned a house of any kind, but in those years the men of my family crewed the slave ships. We do not speak of it in Saltmere. I have put it in this book because a ledger that leaves out its debts is a forgery.
 
 <div class="truth" markdown="1">
-**Behind the slave trade stood a cult.** A hidden cult of the drowned one ran through the Maldred slaving houses, and sold their weakest cargo to the Deep Ones. Hesper does not know it. The drowned one's cult still works quietly along the southern coasts.
+**Behind the slave trade stood a cult.** A hidden cult of the drowned one ran through the Maldred slaving houses, and sold their weakest cargo to the Tidewrought. Hesper does not know it. The drowned one's cult still works quietly along the southern coasts.
 </div>
 
 <div class="ledger" markdown="1">
@@ -163,7 +163,7 @@ I have told the Emirates' story in *The Dream of the Green Sands*. Here is what 
 The sultan, **Nasir al-Hakim**, rules with the Ulema, Qasirah's council of the wise, and their courts are the strictest anywhere I trade. I approve. A contract made in Al-Qasir is kept, and a cheat is caught, and in recent years the judges have grown stricter still, under a new teacher at their college whom everyone praises. Meanwhile the temples charge for water at the springs, and in the markets the lampkeepers of the Path of the Lamp preach that water should be free, which is a very attractive doctrine to anyone who is not selling water. The sultan wants the emirates kept as Al-Sahir left them, and the lampkeepers' doctrine kept out of his markets; I am told he wants the second more.
 
 <div class="truth" markdown="1">
-**The new teacher is Nyarlathotep.** Behind a kind face, it is turning the Ulema's judges toward merciless zeal, one pupil at a time (see *When a Prayer Reaches the Wrong Ear*). No one in Qasirah suspects it.
+**The new teacher is Sarhaith.** Behind a kind face, it is turning the Ulema's judges toward merciless zeal, one pupil at a time (see *When a Prayer Reaches the Wrong Ear*). No one in Qasirah suspects it.
 </div>
 
 <div class="ledger" markdown="1">
@@ -202,7 +202,7 @@ From the rim, the Shattered Reach looks like a giant took a hammer to the land a
 For most of that time they fought each other, which suited everyone else. Then, in 975, a king named **Durgash** made them stop. He gave the tribes a written law, which is more than some human kingdoms have, and an army he calls the **Legion**, which drills. Callowmere's caravan masters, who used to fear raids, now fear something worse: tolls, paid on time to an orderly enemy. I have met one of Durgash's tax-collectors. He was polite, and he was thorough, and I have not been so frightened since the storming of Aurelion. What Durgash wants next, the tax-collector would not say. The caravan masters think it is Callowmere.
 
 <div class="truth" markdown="1">
-**Durgash has help he does not know about.** Shub-Niggurath, the Black Goat, sealed in the caverns beneath the Reach, whispers in his dreams and feeds his ambitions. He believes every idea is his own.
+**Durgash has help he does not know about.** Ishvarra, the Mother Beneath the Wood, sealed in the caverns beneath the Reach, whispers in his dreams and feeds his ambitions. He believes every idea is his own.
 </div>
 
 ### The shadow elves
@@ -326,7 +326,7 @@ Aurelion is the best port in the world, and I have never pretended otherwise. It
 It has its ugly side. There is a brotherhood, the **Thunder Guard**, that holds the creed the Hollenfelders rose for seven centuries ago: that the conquered should be slaves, not citizens, and that some peoples were born to serve. They are louder this year than I have known them. I find them frightening, and I am not the only captain who now keeps her halfling crew aboard in Aurelion.
 
 <div class="truth" markdown="1">
-**The creed has a teacher.** The Hollenfelder creed of purity and enslavement, and the Thunder Guard who spread it, have been fed for centuries by Nyarlathotep, wearing the faces of Hollenfelder preachers. No one suspects it.
+**The creed has a teacher.** The Hollenfelder creed of purity and enslavement, and the Thunder Guard who spread it, have been fed for centuries by Sarhaith, wearing the faces of Hollenfelder preachers. No one suspects it.
 </div>
 
 ### Caelanthe

@@ -8,23 +8,23 @@ Design decisions, 2026-10-16/17. All are now applied in the Gods book, the Campa
 
 ## Core cosmology
 - **The Maker** made the world and its peoples (c. 6000 BC), then fell silent. Its nature (ultimate god vs demiurge) is deliberately left open.
-- **The Unmade** slept beneath the world's foundations. **The Cthulhu Mythos beings are the Unmade.**
-- **The Ysari were elves** (decided 2026-12-12). The Maker's elder race is the first elves; the Ysari are the line that remade itself over centuries by sorcery, seeking never to end, into the cold, inhuman Pale Lords. That is why the split took under a thousand years, and why elves will not say *Ilvarethi* before outsiders. Likewise the beastmen changed so fast (into orcs, goblins, ogres, giants and trolls by 2000 BC) because they were bred from the Black Goat's dreams and never breed true: sorcery and taint, not time. Supersedes "an inhuman elder race distantly related to the elves" in `setting-decisions.md`.
+- **The Unmade** slept beneath the world's foundations. **The Morrhuun Mythos beings are the Unmade.**
+- **The Ysari were elves** (decided 2026-12-12). The Maker's elder race is the first elves; the Ysari are the line that remade itself over centuries by sorcery, seeking never to end, into the cold, inhuman Pale Lords. That is why the split took under a thousand years, and why elves will not say *Ilvarethi* before outsiders. Likewise the beastmen changed so fast (into orcs, goblins, ogres, giants and trolls by 2000 BC) because they were bred from Ishvarra's dreams and never breed true: sorcery and taint, not time. Supersedes "an inhuman elder race distantly related to the elves" in `setting-decisions.md`.
 - **The godless age (6000–3000 BC):** no gods existed. The Ysari bargained with the only powers there were, the sleeping Unmade.
 - **Gods are born from mortal prayer** (3000 BC onward). Their power follows their worshippers; they travel with their peoples; a forgotten god dies; mortals can be raised by worship (Tavoruk and Cú Chulainn confirmed; Grokhar raised by the Painted Orcs; Al-Sahir might yet be).
 - **The War of the Gods (3000 BC)** replaces the Great Rain of Fire. Every creation myth is one people's memory of it.
 - **The Binding:** the gods sealed the Unmade with Vaelstones but could not destroy them. In 1000 AC the Binding is weakening.
-- **Other peoples' names for the Unmade** (decided 2026-11-21): the Greek titans of the pit (Kronos, Coeus, Crius, Oceanus) and Atlas, whose Binding is the sky he holds, are Unmade; Prometheus and Epimetheus are gods born in the War of the Gods, called titans only for their age. Surtur is the fire giants' face of **Cthuga** and Thrym the frost giants' face of **Ithaqua**; Ragnarok is the Binding failing. Giants themselves are a mortal race descended from the Ysari's beastmen, not Unmade.
+- **Other peoples' names for the Unmade** (decided 2026-11-21): the Greek titans of the pit (Kronos, Coeus, Crius, Oceanus) and Atlas, whose Binding is the sky he holds, are Unmade; Prometheus and Epimetheus are gods born in the War of the Gods, called titans only for their age. Surtur is the fire giants' face of **Ozmaar** and Thrym the frost giants' face of **Hrimmara**; Ragnarok is the Binding failing. Giants themselves are a mortal race descended from the Ysari's beastmen, not Unmade.
 
 ## Demon lords replaced by the Mythos Unmade
 "No demon lords" means **only the demon lords of the OSE Demonic Grimoire** (the old GM's Book's fiends) and the Nine Hells. **Demons from Deities & Demigods are renamed** (rule 7): Hargosh for the gnolls, Ommerath and Sepulgaar are done; **Juiblex and Quaolnargn still need new names**. Demons from real myths and spells stay. **Ixmorra** was one of them, but since 2026-12-05 she is a goddess, once a demon princess, raised by the prayers of the elves lost in the dark. Mapping of the Grimoire lords:
-- Infernus → **Cthuga** (the Morathine's fire-arts). Avaraz → **Ithaqua** (holds the Ysari sleepers).
-- Ghursag and Ooyxblix → **Shub-Niggurath**, chained beneath the Shattered Reach (seal cracked 1700 BC).
-- The working's breach → **Yog-Sothoth**.
-- Phranax (Ulzhai-Khan's lich patron) → **Hastur**.
-- Thanatos (Hollenfelder creed) and the corrupter of Nekhara → **Nyarlathotep**.
-- Bethgor (Maldred slave cult) → **Cthulhu's cult**. Drazoggoth → **Vashnak** (a god).
-- **Sillith is split three ways:** **Tezcatlipoca** (a god: Xocani corruption, Itzaran, the Jaguar Clan, Gorzhul's Obsidian Fang); **Ixmorra** (a god: the underground elves and the Umbreth betrayal); **Nyarlathotep** (Nekhara, the Hollenfelders, the Veiled Master).
+- Infernus → **Ozmaar (was Cthuga)** (the Morathine's fire-arts). Avaraz → **Hrimmara** (was Ithaqua; renamed 2026-12-17) (holds the Ysari sleepers).
+- Ghursag and Ooyxblix → **Ishvarra**, chained beneath the Shattered Reach (seal cracked 1700 BC).
+- The working's breach → **Ennuvar**.
+- Phranax (Ulzhai-Khan's lich patron) → **Veshkaal (was Hastur)**.
+- Thanatos (Hollenfelder creed) and the corrupter of Nekhara → **Sarhaith**.
+- Bethgor (Maldred slave cult) → **Morrhuun's cult**. Drazoggoth → **Vashnak** (a god).
+- **Sillith is split three ways:** **Tezcatlipoca** (a god: Xocani corruption, Itzaran, the Jaguar Clan, Gorzhul's Obsidian Fang); **Ixmorra** (a god: the underground elves and the Umbreth betrayal); **Sarhaith** (Nekhara, the Hollenfelders, the Veiled Master).
 
 ## The Tuath: Valdren as Celts vs Rome (decided 2026-10-16)
 - The Traldar are fully Celtic. **Tuath** is their self-name; *Tuathia/Tuathians* are Aurelian exonyms. Valdren is the Celts-vs-Rome story.
@@ -38,7 +38,7 @@ Design decisions, 2026-10-16/17. All are now applied in the Gods book, the Campa
 - **Grokhar**, the Red King: demigod, Chaotic, the Painted Orcs' king (d. 1263 BC) raised by their worship; feuds with Vashnak's cult.
 
 ## The Gods of Amaret (2026-10-17)
-- New Gods book chapter, placed after the Oasis Cities. Since the Gods book became referee-only (2026-10-27) it names Nekhara and Nyarlathotep outright; the *Player's Guide* keeps the veil (Amaret's gods came from "a lost homeland whose people forgot them").
+- New Gods book chapter, placed after the Oasis Cities. Since the Gods book became referee-only (2026-10-27) it names Nekhara and Sarhaith outright; the *Player's Guide* keeps the veil (Amaret's gods came from "a lost homeland whose people forgot them").
 - All 17 D&DG Egyptian gods get full entries, plus Apep, Minions of Set, Flame Snakes, the Phoenix and the True Ankh.
 - **Starved gods rule:** each counts one tier below its D&DG rank (hp ×¾, spell immunity −25); Apshai stays a demigod at ¾ hp. **Anubis is at full strength** because the Sabuti never stopped worshipping him as Inpu. A god regains its tier if new temples flourish for a generation.
 - Alignments follow the GM's Book list (Ra, Isis, Thoth, Geb, Nephthys, Seker, Anhur, Bast, Bes, Apshai Neutral; Osiris, Horus, Ptah, Anubis, Shu, Tefnut Lawful; Set Chaotic).
@@ -64,5 +64,5 @@ Design decisions, 2026-10-16/17. All are now applied in the Gods book, the Campa
 - Valdren regional books: apply the Tuath names (family names such as Radu and Torenescu, Hallek, etc.).
 
 ## Open threads
-- The Radiance in Veyrecourt as the bleeding heart of an Unmade (Yog-Sothoth or Cthuga?) — not yet used.
+- The Radiance in Veyrecourt as the bleeding heart of an Unmade (Ennuvar or Cthuga?) — not yet used.
 - GAZ1 dates the Rain of Fire 2000 BC (ignored; 3000 BC used).

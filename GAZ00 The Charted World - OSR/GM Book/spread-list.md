@@ -40,8 +40,8 @@ Cosmology first, so that every later spread can lean on it.
 4. **The Binding** (feature, 4 pp). *The war that made the gods and how it
    ended:* the waking, the terror, the first prayers answered, every
    people's creation myth remembering the same war from where it stood; then
-   each Unmade sealed in its own prison with Vaelstones, Ithaqua left
-   keeping the north and Nyarlathotep left walking free. Opener:
+   each Unmade sealed in its own prison with Vaelstones, Hrimmara left
+   keeping the north and Sarhaith left walking free. Opener:
    `gm01_opener_history`.
 5. **How a god is made, and how one dies** (2 pp). *Power follows worship:*
    gods travel with their peoples, grow strong where honored and starve
@@ -52,7 +52,7 @@ Cosmology first, so that every later spread can lean on it.
    and Sorrindel as matters of faith.
 7. **When a prayer reaches the wrong ear** (2 pp). *Faces and masks:*
    powers that answer under other names: Tezcatlipoca's disguises,
-   Nyarlathotep's thousand faces, the Hound answered by Cú Chulainn
+   Sarhaith's thousand faces, the Hound answered by Cú Chulainn
    himself. (Ptah stays out of this one; see Part V.)
 8. **The council of the dead** (2 pp). *Where the dead go, and who comes for
    them:* the Lords of Death sit as one council, the Collector carries out
@@ -79,7 +79,7 @@ text, a sentence each, pointing to Appendix A), so nothing is lost.
      only, since the rod gets its own spread in Part IV).
 2. **The kin who never speak of it** (2 pp, 3000–1800 BC). *How the elves
    survived their kinship with the Ysari:* the southern homeland frozen as
-   Ithaqua's debt, the split over Ysari arts, Thalorien leading the
+   Hrimmara's debt, the split over Ysari arts, Thalorien leading the
    Homeward north, the first Tree of Life.
 3. **The children of the slave-pens** (2 pp, 3000–2000 BC). *The beastmen
    who ran:* Ys-Morath's escaped slaves gathering at Grakmur under gods of
@@ -87,7 +87,7 @@ text, a sentence each, pointing to Appendix A), so nothing is lost.
    into the northern hills; the Xocani crush the Tolmani.
 4. **The day the ground opened** (2 pp, 1700–1688 BC). *The Shattered
    Reach:* Gorvak's horde, the Veyrecourt elves digging up a Vaelstone,
-   the spawn carving the canyons, and Ulzhai-Khan giving himself to Hastur.
+   the spawn carving the canyons, and Ulzhai-Khan giving himself to Veshkaal.
    Elsewhere: Thrunvald remakes the dwarves.
 5. **A god made in the dark** (2 pp, 1700–1104 BC). *The shadow elves:* the
    elves who fled underground, Ixmorra's betrayal, and Aelvorn born of their
@@ -163,14 +163,14 @@ opening's full-bleed map is added at the final layout (step 5), since
 3. **Fragments of eternity** (2 pp). *The Ysari rituals that still tempt:*
    vampirism born of a failed working on slaves, Vellodrin's beast-men, and
    Veyrecourt's wizard-princes.
-4. **A book I would not buy** (2 pp). *The Necronomicon,* as Hesper met it:
+4. **A book I would not buy** (2 pp). *The Book of Unspeakable Names,* as Hesper met it:
    offered once, refused, and what happened to the man who did buy it. Rules
    stay in *Gods of the Charted World*.
 5. **The Sealed Glen** (2 pp). *The Sabuti temple-city,* which may hold
    Nekharan lore even Amaret lacks.
-6. **The drowned dreamer** (2 pp). *Cthulhu under the Sea of Ashmaw,* as the
+6. **The drowned dreamer** (2 pp). *Morrhuun under the Sea of Ashmaw,* as the
    kahuna of Corallis know it.
-7. **The sleepers in the sand** (2 pp). *The Great Race,* frozen in time in
+7. **The sleepers in the sand** (2 pp). *The Aeonwrights,* frozen in time in
    buried cities beneath Qasirah's deep desert.
 8. **The jungle empire** (2 pp). *What remains of the Xocani,* in the
    southern jungles.
@@ -183,7 +183,7 @@ box except where canon has already decided.
 1. **The missing seal** (2 pp). *Where is the Vaelstone the Veyrecourt
    elves dug up?*
 2. **The Black Weaver's master** (2 pp). *Is the power behind Amaret's
-   hidden cult Set, or Nyarlathotep wearing his face?*
+   hidden cult Set, or Sarhaith wearing his face?*
 3. **How long the Binding holds** (2 pp). *How weak is it, and what breaks
    first?*
 4. **The god with no name** (2 pp). *Hesper's own question:* whom do the

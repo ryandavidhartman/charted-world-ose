@@ -14,7 +14,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** the gods; the eldest priests of a few faiths. **Might come out:** a temple's oldest hymn thanks its god for *winning* the world; a priest who says so aloud is silenced by his own order. **Told in:** *The Silence of the Maker*.
 {: .meta }
 
-**The gods were born in the War of the Gods.** Ys-Morath's Working opened the gate of Yog-Sothoth and woke the Unmade (3000 BC). The terror of that waking was the first true prayer, and each people's prayers gave birth to its own gods. No god is older. Every creation myth is one witness's account of the same war.
+**The gods were born in the War of the Gods.** Ys-Morath's Working opened the gate of Ennuvar and woke the Unmade (3000 BC). The terror of that waking was the first true prayer, and each people's prayers gave birth to its own gods. No god is older. Every creation myth is one witness's account of the same war.
 
 **Who knows:** the eldest priests of a few faiths; the Unmade. **Might come out:** a scholar sets nine creation myths side by side; a hymn whose every copy keeps the first copyist's shaking hand. **Told in:** *The Binding*; *The Working of the Unending Crown*.
 {: .meta }
@@ -24,17 +24,17 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** the wardens, dimly. **Might come out:** a rite no priest can explain; a warden asks the party to help keep a count. **Told in:** *The Watch No One Remembers*.
 {: .meta }
 
-**The Binding is weakening.** Every rite of the Unmade's cults frays it, and the seal over the Black Goat's prison is cracked, its Vaelstone stolen. How fast it fails, and where first, is the referee's: three answers are given in *How Long the Binding Holds*.
+**The Binding is weakening.** Every rite of the Unmade's cults frays it, and the seal over Ishvarra's prison is cracked, its Vaelstone stolen. How fast it fails, and where first, is the referee's: three answers are given in *How Long the Binding Holds*.
 
 **Who knows:** the cults' inner circles; each warden, about their own door. **Might come out:** the Brinehold underwriters' loss book; a Deepcairn tremor-wall; a druid's silent hollows. **Told in:** *The Binding*; *How Long the Binding Holds*.
 {: .meta }
 
-**The Ysari sleep beneath Ys.** A few survive in Ithaqua's frozen library, neither dead nor free, their souls disputed between Cthuga and Ithaqua. Thalmorin sits under the ice still wearing the Unending Crown, the greatest artifact in the world. They mean to finish the Working properly, and their dreams leak into the waking world.
+**The Ysari sleep beneath Ys.** A few survive in Hrimmara's frozen library, neither dead nor free, their souls disputed between Ozmaar and Hrimmara. Thalmorin sits under the ice still wearing the Unending Crown, the greatest artifact in the world. They mean to finish the Working properly, and their dreams leak into the waking world.
 
 **Who knows:** no one living. **Might come out:** lamps under the northern ice; a dreamer who draws ships he has never seen. **Told in:** *The Working of the Unending Crown*; *What the Ice Kept*.
 {: .meta }
 
-**The beastmen were bred from the Black Goat's dreams.** The Pale Lords bred them as slaves from the dreams of Shub-Niggurath, which never meant them to serve. Every orc, goblin and kin descends from them. Their gods, though, are their own, born of the runaways' prayers.
+**The beastmen were bred from Ishvarra's dreams.** The Pale Lords bred them as slaves from the dreams of Ishvarra, which never meant them to serve. Every orc, goblin and kin descends from them. Their gods, though, are their own, born of the runaways' prayers.
 
 **Who knows:** a few Veyrecourt adepts who have read the wrong books. **Might come out:** an Ysari slave-brand on an ancient orc skull; an orc shaman who dreams of a goat. **Told in:** *The Pale Lords*; *The Children of the Slave-Pens*.
 {: .meta }
@@ -49,12 +49,12 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** no one; a few adepts whisper of it. **Might come out:** a rod that will not let the dying die, and the saved who beg for release. **Told in:** *The Rod of Eons*.
 {: .meta }
 
-**A true Necronomicon is loose.** A true translation was sold in Callowmere in 990 AC to the moneylender Osric Pell, who was torn apart in the street in 991; the book vanished that night. Where it is now is the referee's.
+**A true Book of Unspeakable Names is loose.** A true translation was sold in Callowmere in 990 AC to the moneylender Osric Pell, who was torn apart in the street in 991; the book vanished that night. Where it is now is the referee's.
 
 **Who knows:** no one; Callowmere's sages suspect. **Might come out:** a scholar who suddenly knows too much; a second death like Pell's. **Told in:** *A Book I Would Not Buy*.
 {: .meta }
 
-**Nyarlathotep walks among mortals.** The one of the Unmade that slipped the Binding wears many faces. It was Nekhara's faceless pharaoh, and in 1000 AC it is at work in Qasirah and Aurelion (see those regions), and perhaps in Amaret.
+**Sarhaith walks among mortals.** The one of the Unmade that slipped the Binding wears many faces. It was Nekhara's faceless pharaoh, and in 1000 AC it is at work in Qasirah and Aurelion (see those regions), and perhaps in Amaret.
 
 **Who knows:** no one. **Might come out:** a face no sculptor can carve and no witness can describe; a preacher whose shadow does not match him. **Told in:** *When a Prayer Reaches the Wrong Ear*; *The Forgetting*.
 {: .meta }
@@ -101,9 +101,9 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** Gormlaith ní Mhara, last ollamh of Clann Mara, who has worked it out; the eldest druids suspect. **Might come out:** Baron Rowan Kestrel's diggers break into its upper halls in Brightmoon 1000. **Told in:** the Valdren GM's Book; the city is first named in *The Song of the Hound*.
 {: .meta }
 
-**The Gilded Chain has a hidden master.** Valdren's slaving ring is ordinary greed and cruelty, its inner circle included. Only its master, whom no one in the Chain has seen, belongs to one of Hastur's circles.
+**The Gilded Chain has a hidden master.** Valdren's slaving ring is ordinary greed and cruelty, its inner circle included. Only its master, whom no one in the Chain has seen, belongs to one of Veshkaal's circles.
 
-**Who knows:** the master alone. **Might come out:** a shackled-hands amulet left at a raid bears a sign no one in Valdren can read. **Told in:** the Valdren GM's Book; *Gods of the Charted World*, under Hastur.
+**Who knows:** the master alone. **Might come out:** a shackled-hands amulet left at a raid bears a sign no one in Valdren can read. **Told in:** the Valdren GM's Book; *Gods of the Charted World*, under Veshkaal.
 {: .meta }
 
 ### The Five Hollows
@@ -115,12 +115,12 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 ### Kingdom of Corallis
 
-**The drowned one dreams beneath the Sea of Ashmaw.** Cthulhu lies in a sunken city south of the isles, and its dreams reach the sensitive along the southern coasts.
+**The drowned one dreams beneath the Sea of Ashmaw.** Morrhuun lies in a sunken city south of the isles, and its dreams reach the sensitive along the southern coasts.
 
 **Who knows:** the kahuna of Kanaloa. **Might come out:** every child in a village dreams the same dream on the same night. **Told in:** *The Things That Were Never Made*; *The Drowned Dreamer*.
 {: .meta }
 
-**Some fishing villages trade with the Deep Ones.** From Corallis to Saltmere's poorer isles, perhaps Hesper's own among them, a few villages give brides to the Deep Ones for gold and good catches. Their children change at about twenty-one and go down to the sea. These quiet, prosperous villages are the heart of the drowned one's cult.
+**Some fishing villages trade with the Tidewrought.** From Corallis to Saltmere's poorer isles, perhaps Hesper's own among them, a few villages give brides to the Tidewrought for gold and good catches. Their children change at about twenty-one and go down to the sea. These quiet, prosperous villages are the heart of the drowned one's cult.
 
 **Who knows:** the kahuna; the villages, who say nothing. **Might come out:** golden tiaras of strange work in a market; a young man who stops sleeping. **Told in:** *The Drowned Dreamer*.
 {: .meta }
@@ -137,7 +137,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 ### Saltmere Compact
 
-**A cult stood behind the slave trade.** From 360 AC a hidden cult of the drowned one ran through the Maldred slaving houses and sold their weakest cargo to the Deep Ones. It still works quietly along the southern coasts.
+**A cult stood behind the slave trade.** From 360 AC a hidden cult of the drowned one ran through the Maldred slaving houses and sold their weakest cargo to the Tidewrought. It still works quietly along the southern coasts.
 
 **Who knows:** the cult. **Might come out:** an old slaving house's ledger with a column no one can read. **Told in:** *The Southern Coast*.
 {: .meta }
@@ -161,7 +161,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 ### Elves of Sylvaine
 
-**The elves and the Ysari were one people.** The elves' old word for the Ysari, *Ilvarethi* ("the elder-blooded"), admits the common blood. The southern elves who used Ysari arts were Ithaqua's debt, and their homeland froze when it collected.
+**The elves and the Ysari were one people.** The elves' old word for the Ysari, *Ilvarethi* ("the elder-blooded"), admits the common blood. The southern elves who used Ysari arts were Hrimmara's debt, and their homeland froze when it collected.
 
 **Who knows:** most elves, who never admit it to outsiders. **Might come out:** a drunk elf shipwright; an elf who flinches at Ysari script because he can read it. **Told in:** *The Pale Lords*; *The Kin Who Never Speak of It*.
 {: .meta }
@@ -185,34 +185,34 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** no one in Qasirah. **Might come out:** a caravan sees a garden where there is no oasis. **Told in:** *The Dream of the Green Sands*.
 {: .meta }
 
-**The kind teacher is Nyarlathotep.** It is turning the Ulema's judges toward merciless zeal, one pupil at a time.
+**The kind teacher is Sarhaith.** It is turning the Ulema's judges toward merciless zeal, one pupil at a time.
 
 **Who knows:** no one. **Might come out:** three judges, trained by the same teacher, hand down the same cruel sentence in the same words. **Told in:** *The Heartlands*.
 {: .meta }
 
-**The Great Race sleep under the sand.** Their buried cities lie beneath the deep desert, where the sands hide and uncover them, and in them some of the Great Race stand frozen in time. Their bond with the Unmade, if any, is unknown.
+**The Aeonwrights sleep under the sand.** Their buried cities lie beneath the deep desert, where the sands hide and uncover them, and in them some of the Aeonwrights stand frozen in time. Their bond with the Unmade, if any, is unknown.
 
 **Who knows:** no one living. **Might come out:** a map of a city that the next storm has already moved. **Told in:** *The Sleepers in the Sand*.
 {: .meta }
 
 ### The Shattered Reach {: #secrets-shattered-reach }
 
-**The elves broke a seal.** In 1700 BC Veyrecourt elves dug up the Vaelstone over Shub-Niggurath's prison, and its spawn carved the canyons. It still seethes below. Where the stolen Sign is now is the referee's: in a Veyrecourt vault, or in Ulzhai-Khan's tower.
+**The elves broke a seal.** In 1700 BC Veyrecourt elves dug up the Vaelstone over Ishvarra's prison, and its spawn carved the canyons. It still seethes below. Where the stolen Sign is now is the referee's: in a Veyrecourt vault, or in Ulzhai-Khan's tower.
 
 **Who knows:** Ulzhai-Khan, perhaps; one Veyrecourt family, perhaps; the buyer of lot forty-one. **Might come out:** a warm gray-green stone with a thumb-sized hollow at auction. **Told in:** *The Day the Ground Opened*; *The Missing Seal*.
 {: .meta }
 
-**Ulzhai-Khan lives.** The traitor-khan, dead to the Torghul since 1688 BC, is Hastur's lich, nursing his grudges in a tower above the Black Goat's prison.
+**Ulzhai-Khan lives.** The traitor-khan, dead to the Torghul since 1688 BC, is Veshkaal's lich, nursing his grudges in a tower above Ishvarra's prison.
 
 **Who knows:** Ulzhai-Khan alone; his agents have never seen their master. **Might come out:** a light in a tower no one goes near. **Told in:** *The Day the Ground Opened*.
 {: .meta }
 
-**The plague was sent.** Everyone knows it came out of the Reach; no one but Ulzhai-Khan knows that he loosed it in Hastur's name, and the gold rush only carried it. His agents are looking for another.
+**The plague was sent.** Everyone knows it came out of the Reach; no one but Ulzhai-Khan knows that he loosed it in Veshkaal's name, and the gold rush only carried it. His agents are looking for another.
 
 **Who knows:** Ulzhai-Khan; his agents serve a master they have never seen. **Might come out:** a prospector's find that makes his whole camp sick. **Told in:** *The War on Heresy*.
 {: .meta }
 
-**Durgash has help he does not know about.** Shub-Niggurath whispers in his dreams and feeds his ambitions.
+**Durgash has help he does not know about.** Ishvarra whispers in his dreams and feeds his ambitions.
 
 **Who knows:** no one. **Might come out:** Durgash's battle plans match a dream his shaman had. **Told in:** *The Broken Middle*.
 {: .meta }
@@ -231,7 +231,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 ### Principalities of Veyrecourt
 
-**The Morathine's fire is Cthuga's.** The Morathine descend from Ys-Morath's sorcerer caste. Their pacts are made with Ashkarun, who guards Cthuga's realm, but when a Morathine calls fire, no one can be sure which of the two answers.
+**The Morathine's fire is Ozmaar's.** The Morathine descend from Ys-Morath's sorcerer caste. Their pacts are made with Ashkarun, who guards Ozmaar's realm, but when a Morathine calls fire, no one can be sure which of the two answers.
 
 **Who knows:** the Morathine's oldest houses. **Might come out:** a fire-adept's flame burns on after he has let it go. **Told in:** *The Fire-keepers Come South*.
 {: .meta }
@@ -279,14 +279,14 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** Severina, her children, the palace servants. **Might come out:** an old palace servant offers to sell the story of the empress's borrowed dress. **Told in:** *The Gladiator Emperor*.
 {: .meta }
 
-**The Hollenfelder creed has a teacher.** Nyarlathotep, wearing hate-preachers' faces, has fed it for centuries, and the Thunder Guard spread it.
+**The Hollenfelder creed has a teacher.** Sarhaith, wearing hate-preachers' faces, has fed it for centuries, and the Thunder Guard spread it.
 
 **Who knows:** no one. **Might come out:** two portraits of Thunder Guard preachers, painted a century apart, show the same face. **Told in:** *The Empires of the East*.
 {: .meta }
 
 ### Empire of Caelanthe
 
-**Caelanthe's priests are not entirely wrong:** fire-magic can open a door to Cthuga.
+**Caelanthe's priests are not entirely wrong:** fire-magic can open a door to Ozmaar.
 
 **Who knows:** no one for certain. **Might come out:** a fire-working goes wrong, and the flame speaks. **Told in:** the Caelanthe GM's Book; *Gods of the Charted World*, under Ashkarun.
 {: .meta }
@@ -298,7 +298,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 ### Amaret {: #secrets-amaret }
 
-**Nekhara was taught to forget.** Nyarlathotep, wearing a pharaoh's face, taught it in 500 BC, and its gods starved.
+**Nekhara was taught to forget.** Sarhaith, wearing a pharaoh's face, taught it in 500 BC, and its gods starved.
 
 **Who knows:** Amaret's priests; the Sabuti. **Might come out:** an Amareti priest recites, every morning, the names of gods no one else remembers. **Told in:** *The Forgetting*.
 {: .meta }
@@ -308,7 +308,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 **Who knows:** the Sabuti priests; the queen. **Might come out:** a Sabuti priest comes down from the Glen to ask for the queen's page back. **Told in:** *The Sealed Glen*.
 {: .meta }
 
-**The pharaoh serves the Black Weaver.** Nebkharu XXIII secretly serves Set, whose hidden cult calls him the Black Weaver. Queen Tiyanet, who speaks for him, is Set's centuries-old daughter, a vampire and giant spider in human form, and the god's cult-name is hers. Whether the power behind it is Set, Nyarlathotep wearing his face, or both, is the referee's.
+**The pharaoh serves the Black Weaver.** Nebkharu XXIII secretly serves Set, whose hidden cult calls him the Black Weaver. Queen Tiyanet, who speaks for him, is Set's centuries-old daughter, a vampire and giant spider in human form, and the god's cult-name is hers. Whether the power behind it is Set, Sarhaith wearing his face, or both, is the referee's.
 
 **Who knows:** the pharaoh, the queen, a few of the cult. **Might come out:** the palace cats leave; a Minion of Set on the palace stair. **Told in:** *The Empires of the East*; *The Black Weaver's Master*.
 {: .meta }
@@ -332,7 +332,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 ### The far future
 
-**What may come.** War between humans and orcs in the Shattered Reach around 1020 AC; the Nasab rising in Qasirah around 1050; Vesthavn's crown fought over around 1150; in 1200 the Veiled Master, Nyarlathotep's high priest, against Callowmere. None of it is fixed.
+**What may come.** War between humans and orcs in the Shattered Reach around 1020 AC; the Nasab rising in Qasirah around 1050; Vesthavn's crown fought over around 1150; in 1200 the Veiled Master, Sarhaith's high priest, against Callowmere. None of it is fixed.
 
 **Told in:** *The Year of the Thousand*.
 {: .meta }
@@ -416,7 +416,7 @@ When the characters ask around in a tavern, a temple or a harbor, roll d100 for 
 | 67 | The vampires came south in Saltmere ships. | P | *Fragments of Eternity* |
 | 68 | Veyrecourt's princes pay any price for the Pale Lords' writing. | T | *Fragments of Eternity* |
 | 69 | There is a book that kills whoever buys it. | P | *A Book I Would Not Buy* |
-| 70 | Every copy of the Necronomicon was burned. | F | *A Book I Would Not Buy* |
+| 70 | Every copy of the Book of Unspeakable Names was burned. | F | *A Book I Would Not Buy* |
 | 71 | The jackal-folk still live in a hidden valley north of Valdren. | T | *The Sealed Glen* |
 | 72 | The humans of the jackal valley have fought their masters for eleven hundred years. | T | *The Sealed Glen* |
 | 73 | The queen of Amaret collects old Nekharan writings, and pays well. | T | *The Sealed Glen* |

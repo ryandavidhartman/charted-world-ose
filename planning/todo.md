@@ -55,10 +55,21 @@ Full plan and phases: `fix-plan.md`.
    worshippers prayed over; text renamed in Gods book, GM's Book, notes; books
    NOT rebuilt). Nine images (gm04, gm06, gm12, gm13, gm33, gm84, gm85, gm104,
    gm106; prompts in `GAZ00 The Charted World - OSR/GM Book/GM_Book_Art_Prompts_Vaelstone.txt`; gm124 stays)
-   RENDERED and processed into `gmkit/img/` 2026-12-17; GM's Book rebuilt 2026-12-17. Next: Ithaqua, then
-   Cthuga and its flame creatures, Hastur's air-god role; then
-   Ithaqua, Cthuga and its flame creatures, Hastur's air-god role; then the
-   Lovecraft-origin names (verify sources first).
+   RENDERED and processed into `gmkit/img/` 2026-12-17; GM's Book rebuilt 2026-12-17. Ithaqua -> **Hrimmara, the Long Winter**
+   DONE 2026-12-17 (renamed everywhere live; Gods book entry rewritten; portrait 247 rendered and processed into
+   `gods/source/img/` 2026-12-17, old Ithaqua portrait deleted; books NOT rebuilt;
+   Hastur's line "servant Hrimmara" and the archive `gm.md`/`prototype.md`/`narrator-profile.md` still say Ithaqua).
+   Cthuga -> **Ozmaar** (flame creatures -> cinder-wights) and Hastur -> **Veshkaal, the King Unnamed**
+   (byakhee -> wind-rooks): DONE 2026-12-17 in text (Gods book entries rewritten with new stats; renamed in GM's Book,
+   GAZ01 index/ch4/ch13, cosmology-decisions); portrait prompts 246 and 248 in `Art_Prompts_4.txt` TO RENDER (old portraits deleted);
+   books NOT rebuilt; archive `gm.md`/`prototype.md`/`narrator-profile.md` unchanged. Lovecraft-origin NAMES renamed 2026-12-17 (text only, live files):
+   Cthulhu -> Morrhuun, Shub-Niggurath -> Ishvarra (Mother Beneath the Wood), Yog-Sothoth -> Ennuvar, Azathoth -> Hazruun,
+   Nyarlathotep -> Sarhaith, Deep Ones -> Tidewrought, Great Race -> Aeonwrights, Mi-go -> Skevrin, shoggoths -> the Unshaped,
+   Necronomicon -> Book of Unspeakable Names (Ishmeru the Listener), Pnakotic Manuscripts -> Seven Fragments of Ys.
+   Forms and stats of all five Unmade and the four creature races REWRITTEN 2026-12-17 (Gods book; Ishmeru's death changed in
+   Gods book and GM's Book part 4). ALL Gods book images for the new names rendered and processed 2026-12-17 (33 opener, 34 Morrhuun, 35 Sarhaith, 36 Tidewrought,
+   246 Veshkaal, 247 Hrimmara, 248 Ozmaar, 249 Ishvarra, 250 Ennuvar, 251 Hazruun); no art for Skevrin, Aeonwrights,
+   Unshaped, wind-rooks, cinder-wights, Primordial Ones (redesigned). Then rebuild.
 8. Phase A item 4: rewrite the gods' stats and prose independent of
    *Deities & Demigods*.
 9. Phase A item 5: acknowledgments page and branding notes.

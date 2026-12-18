@@ -22,7 +22,7 @@ For three thousand years after the Maker's silence, the peoples of the world liv
 
 Every creation myth in this book remembers that war, each from where its own people stood. The Northmen say Odin and his brothers slew the frost giant Ymir and built the world from his body. The Aurelians say the Olympians cast the titans down into the pit. The druids of Valdren sing of the gods breaking the one-eyed Fomorians, the Torghul tell how Ülgen drove his brother Erlik Khan down into the underworld, and the chants of Corallis tell of the akua rising out of Pō, the first night. None of these myths is wrong. Each is one witness's account of the same war.
 
-**The Binding.** The gods could not destroy the Unmade, so they bound them: chained beneath mountains, drowned under the sea, sealed in stone, or lulled into a dreaming sleep. The Shattered Reach is the ruin of one such prison. Not all the Unmade sleep soundly, and some never slept at all; a few learned the gods' secret and found mortals to worship them. They and their cults are described in **The Unmade (the Cthulhu Mythos)**.
+**The Binding.** The gods could not destroy the Unmade, so they bound them: chained beneath mountains, drowned under the sea, sealed in stone, or lulled into a dreaming sleep. The Shattered Reach is the ruin of one such prison. Not all the Unmade sleep soundly, and some never slept at all; a few learned the gods' secret and found mortals to worship them. They and their cults are described in **The Unmade (the Morrhuun Mythos)**.
 
 ### The Nature of the Gods
 
@@ -55,7 +55,7 @@ The gods in this book are not monsters to be slain. Their stats exist so the ref
 
 ### Sources
 
-Most of these gods come from the world's own myths and religions. They are given OSR statistics here and rewritten for the Charted World. Three pantheons are new to this book: the Hawaiian akua of Corallis, the Tengri sky faith of the Torghul, and the oasis gods of Qasirah, together with the Path of the Lamp, an original reform faith. The Lords of Order, the Chaos Lords, the Four Courts and the First Herds are new as well. The story of the Maker, the Unmade, and gods born of prayer is new as well; the Unmade are H. P. Lovecraft's Cthulhu Mythos, recast for the Charted World.
+Most of these gods come from the world's own myths and religions. They are given OSR statistics here and rewritten for the Charted World. Three pantheons are new to this book: the Hawaiian akua of Corallis, the Tengri sky faith of the Torghul, and the oasis gods of Qasirah, together with the Path of the Lamp, an original reform faith. The Lords of Order, the Chaos Lords, the Four Courts and the First Herds are new as well. The story of the Maker, the Unmade, and gods born of prayer is new as well; the Unmade are H. P. Lovecraft's Morrhuun Mythos, recast for the Charted World.
 
 ### A word on real faiths
 
@@ -169,7 +169,7 @@ Each region has a home pantheon, listed here alphabetically with the chapter tha
 | Valdren | *The Greek Gods* for the Aurelian nobility; *The Celtic Gods* among the Tuath | *D&DG* |
 | Veyrecourt | *The Lords of Order and the Chaos Lords*: pacts, not priests | New, this book |
 
-No land honors the Unmade. They are served only by hidden cults, which can be found anywhere; see The Unmade (the Cthulhu Mythos).
+No land honors the Unmade. They are served only by hidden cults, which can be found anywhere; see The Unmade (the Morrhuun Mythos).
 
 <!-- plate: 256_plate_first_prayer.jpg -->
 
@@ -239,11 +239,11 @@ Kanaloa rules the sea from the reef to the abyss and often appears as a vast oct
 
 **Realm.** The deep beneath the reef, where the light fails, and the great door at the bottom of the sea that he guards.
 
-**In the Charted World.** Honored by every Wailani fisher and sailor; his kahuna keep watch over the southern sea, beneath which Cthulhu dreams.
+**In the Charted World.** Honored by every Wailani fisher and sailor; his kahuna keep watch over the southern sea, beneath which Morrhuun dreams.
 
 **Worship and cults.** Fishers offer him the first fish of every catch, and navigators pray to him at dawn. His kahuna keep the fires on Corallis's headlands burning every night.
 
-**Relationships.** Kāne's companion and opposite, and Lono's friend. He watches the deep for the Drowned One, and Cthulhu's cultists are the only mortals he hates.
+**Relationships.** Kāne's companion and opposite, and Lono's friend. He watches the deep for the Drowned One, and Morrhuun's cultists are the only mortals he hates.
 
 **Hooks.** A headland fire has gone out, and its kahuna has vanished, leaving only a trail of wet footprints leading down to the sea. A navigator who prayed to Kanaloa every dawn for forty years has lost his course for the first time, and is terrified.
 
@@ -1085,7 +1085,7 @@ Osiris is the lord and protector of the dead and the god of the grain that dies 
 
 **Worship and cults.** Amaret's priests, who keep the old rites. The Sabuti honor him through Inpu. Elsewhere, no one, though Nekharan tomb inscriptions still bear his prayers.
 
-**Relationships.** A Lord of Death, and the council's eldest memory. Anubis serves him. His Nekharan kin, Ra, Thoth and Ptah, share his oblivion. He has an old grievance against Nyarlathotep, who taught Nekhara to forget.
+**Relationships.** A Lord of Death, and the council's eldest memory. Anubis serves him. His Nekharan kin, Ra, Thoth and Ptah, share his oblivion. He has an old grievance against Sarhaith, who taught Nekhara to forget.
 
 **Hooks.** A Nekharan mummy rises in a Valdrenese barrow, and a jackal-headed stranger comes to take it back. A scholar finds Osiris's name, and the old forgetting begins to work on her memory. A Sabuti priest asks the adventurers to carry an offering to a tomb no one else can find.
 
@@ -1247,7 +1247,7 @@ Set is the murderer of his brother Osiris and the enemy of Osiris and Horus for 
 
 **Clerics.** Must be Chaotic. Favored weapon: spear. They worship in secret, at night, and many are assassins as well as priests.
 
-**In the Charted World.** Pharaoh Nebkharu XXIII reopened Set's old temple in 999 AC, openly, for "night rites"; what no one outside it knows is that the pharaoh has given himself to Set, and that the cult inside calls its god the Black Weaver. Queen Tiyanet is Set's daughter. Whether the power behind the cult is truly Set, Nyarlathotep wearing his face, or both, is unknown (see *Nyarlathotep*).
+**In the Charted World.** Pharaoh Nebkharu XXIII reopened Set's old temple in 999 AC, openly, for "night rites"; what no one outside it knows is that the pharaoh has given himself to Set, and that the cult inside calls its god the Black Weaver. Queen Tiyanet is Set's daughter. Whether the power behind the cult is truly Set, Sarhaith wearing his face, or both, is unknown (see *Sarhaith*).
 
 **Relationships.** Osiris's murderer and Horus's enemy, and once Nephthys's husband. He is the only god of Amaret with more worshippers this year than last, and the starved others know it.
 
@@ -1521,7 +1521,7 @@ Thrunvald forged the first dwarves from iron and ore in the fire at the heart of
 
 **Worship and cults.** Every dwarven clan and every dwarven forge. Deepcairn's smiths offer the first piece of each new work to him, and no dwarf lets a forge fire die with a work unfinished.
 
-**Relationships.** Chief of the dwarven gods. Vashnak and Shub-Niggurath are his enemies.
+**Relationships.** Chief of the dwarven gods. Vashnak and Ishvarra are his enemies.
 
 **Hooks.** A dwarven masterwork made in Thrunvald's name has been sold to a Veyrean wizard, and the clan wants it back. A forge in a ruined dwarven hall has lit itself. A dwarf who swore by the Anvilfather has broken his word, and his clan has cast him out until he makes it right.
 
@@ -1669,7 +1669,7 @@ Yrranel's clerics describe him as a vast, ghostly oak whose roots touch the root
 
 **Worship and cults.** Wood elves above all, and every elven clan that keeps a Tree of Life. Elven rangers and foresters are his most devoted followers.
 
-**Relationships.** Laevenar's ally. Shub-Niggurath, the Unmade whose curse is lycanthropy, is his enemy.
+**Relationships.** Laevenar's ally. Ishvarra, the Unmade whose curse is lycanthropy, is his enemy.
 
 **Hooks.** A clan's Tree of Life sickens, and its keepers fear the blight is no accident. An Aurelian lumber company's camp keeps finding its axes buried in the trees. A beast hunted for sport turns out to be one of the Thirteen of its kind.
 
@@ -2627,7 +2627,7 @@ Surtur is an immense fire giant with crackling flames for hair, who waits in Jot
 
 **Clerics.** Must be Chaotic. Favored weapon: sword. Fire giant shamans rise no higher than 7th level. Their talisman is a severed head, usually human, cured and dipped in molten steel.
 
-**In the Charted World.** Worshipped by the fire giants. Surtur is the face the fire giants and the Northmen give to **Cthuga**, the Living Flame, one of the Unmade (see *Cthuga*), and these stats are the aspect it sends among the giants. This aspect breaks the usual rule (half the god's strength): the fire giants' worship feeds the face itself, and makes it nearly as strong as the Flame. His long wait in Muspelheim, the fire-realm where Cthuga is sealed, is its Binding; the last battle he waits for is the day the Binding fails. The skalds do not know this. (This identification is new to this book.)
+**In the Charted World.** Worshipped by the fire giants. Surtur is the face the fire giants and the Northmen give to **Ozmaar**, the Living Flame, one of the Unmade (see *Ozmaar*), and these stats are the aspect it sends among the giants. This aspect breaks the usual rule (half the god's strength): the fire giants' worship feeds the face itself, and makes it nearly as strong as the Flame. His long wait in Muspelheim, the fire-realm where Ozmaar is sealed, is its Binding; the last battle he waits for is the day the Binding fails. The skalds do not know this. (This identification is new to this book.)
 
 **Hooks.** A fire giant's talisman, a head dipped in molten steel, has been found on a Vesthavn beach, and the head is a Vesthavn coast-warden's. The Hearthcrown grows warmer whenever the fire giants of the far north hold a rite, and Vesthavn's treasurer has begun to keep a calendar.
 
@@ -2647,7 +2647,7 @@ Thrym is the leader and god of the frost giants. Like Surtur, he waits for the d
 
 **Clerics.** Must be Chaotic. Favored weapon: battle axe. Frost giant shamans rise no higher than 7th level. They often freeze living sacrifices in new ice to placate Thrym.
 
-**In the Charted World.** Worshipped by the frost giants who raid Sundvik. Thrym is the face the frost giants give to **Ithaqua**, the Wind Walker, the Unmade that never slept (see *Ithaqua*): a giant king in white furs is a shape they can bear to look on, and these stats are that aspect. It breaks the usual rules for aspects twice, since Ithaqua is only a demigod and the aspect is stronger than Ithaqua's own form: the frost giants' worship feeds the face, not the Wind Walker behind it. The Fimbulwinter the skalds dread before the last battle is its winter. (This identification is new to this book.)
+**In the Charted World.** Worshipped by the frost giants who raid Sundvik. Thrym is the face the frost giants give to **Hrimmara**, the Long Winter, the Unmade that never slept (see *Hrimmara*): a giant king in white furs is a shape they can bear to look on, and these stats are that aspect. It breaks the usual rules for aspects twice, since Hrimmara is only a demigod and the aspect is stronger than Hrimmara's own form: the frost giants' worship feeds the face, not the Long Winter behind it. The Fimbulwinter the skalds dread before the last battle is its winter. (This identification is new to this book.)
 
 **Hooks.** A Skaldmark freehold on the edge of the ice has found a frost giant frozen alive in its well, and the frozen giant's eyes follow anyone who looks down. The frost giants raiding Sundvik have begun to take prisoners instead of plunder, and they march them north.
 
@@ -5565,7 +5565,7 @@ The Land of the Dead is ruled jointly by a council of gods, one for each great h
 
 Each Lord of Death is described with its own pantheon, as listed above. The Judge of the Dead belongs to no pantheon in this book, and the Collector, which Callowmere worships as Mot, is the council's servant rather than its member; both are described here.
 
-**Undeath has no patron.** Intelligent undead are souls refusing the Land of the Dead, and every vampire's victims are trapped as its minions. Every undead is a soul cheating the council, which is why the council's servants, such as the Mysteries of Hades, hunt them. When the council's agent fails, the results can be spectacular: the calamity that broke Varkoszy Keep in Valdren was the Collector's struggle with a dying lord who refused to go, and who is bound to the ruin still. Unlike lycanthropy, which is Shub-Niggurath's curse, vampirism answers to no one, and its secret origin is a failed Ysari working.
+**Undeath has no patron.** Intelligent undead are souls refusing the Land of the Dead, and every vampire's victims are trapped as its minions. Every undead is a soul cheating the council, which is why the council's servants, such as the Mysteries of Hades, hunt them. When the council's agent fails, the results can be spectacular: the calamity that broke Varkoszy Keep in Valdren was the Collector's struggle with a dying lord who refused to go, and who is bound to the ruin still. Unlike lycanthropy, which is Ishvarra's curse, vampirism answers to no one, and its secret origin is a failed Ysari working.
 
 ### The Judge of the Dead
 
@@ -5621,7 +5621,7 @@ AC −1 \[20\], HD 19 (229 hp), Att 2 × mace (2d6 +9) or 1 × noose (see below)
 
 **Symbol and associations.** An hourglass. Gray cloaks, closed doors, a ledger, the last candle in a house.
 
-**In the Charted World.** The Collector's work is rarely noticed, because it rarely fails. When it does, the results are spectacular. It failed once at Varkoszy Keep (see above), and could only bind the dying lord to his ruin. The Ysari sleeping in Ithaqua's frozen library are beyond its reach, an affront the council has never forgiven. Veyrecourt's mummified Founders have kept it waiting for generations.
+**In the Charted World.** The Collector's work is rarely noticed, because it rarely fails. When it does, the results are spectacular. It failed once at Varkoszy Keep (see above), and could only bind the dying lord to his ruin. The Ysari sleeping in Hrimmara's frozen library are beyond its reach, an affront the council has never forgiven. Veyrecourt's mummified Founders have kept it waiting for generations.
 
 **Worship and cults.** None as the Collector, outside Callowmere, where it has a temple and clerics as Mot. Elsewhere, some old soldiers and midwives leave a chair empty by the door, in case it comes.
 
@@ -5647,11 +5647,11 @@ Two great dragons stand apart from the other gods, born of the prayers of dragon
 
 **Symbol and associations.** A four-headed dragon. Hoards, eggs, ash, ember, verdigris and bone; smoke, flame, acid and frost.
 
-**In the Charted World.** Kethrazar holds an ancient grievance against the Ysari, who enslaved her children as Ys-Morath's bound dragons: harnessed to ships, bound into hulls, and finally burned as the fire of the Working of the Unending Crown. She may hate Cthuga as well, since Ys-Morath's red dragons burned in its fire. She watches Starwatch Isle's dragon ships with fury. They are driven by fire elementals rather than bound dragons, but they are built from Ysari designs, and that is enough. Should the sleeping Ysari ever stir, she wants to be there.
+**In the Charted World.** Kethrazar holds an ancient grievance against the Ysari, who enslaved her children as Ys-Morath's bound dragons: harnessed to ships, bound into hulls, and finally burned as the fire of the Working of the Unending Crown. She may hate Ozmaar as well, since Ys-Morath's red dragons burned in its fire. She watches Starwatch Isle's dragon ships with fury. They are driven by fire elementals rather than bound dragons, but they are built from Ysari designs, and that is enough. Should the sleeping Ysari ever stir, she wants to be there.
 
 **Worship and cults.** Evil dragons revere her as their mother. A few mortals worship her too: kobold tribes, lizard-kin and dragon cults who hope to share in her hoards.
 
-**Relationships.** Orvathen's eternal enemy. She hates the Ysari and may hate Cthuga. Ithaqua's northern cults keep white dragons, which Kethrazar regards as theft.
+**Relationships.** Orvathen's eternal enemy. She hates the Ysari and may hate Ozmaar. Hrimmara's northern cults keep white dragons, which Kethrazar regards as theft.
 
 **Hooks.** A red dragon emerges from long sleep with a question: where are the Ysari? A Corallis dragon ship is attacked by four dragons of four colors. A dragon cult offers a fortune for any fragment of Ysari shipcraft, which it means to destroy.
 
@@ -5693,7 +5693,7 @@ AC −3 \[22\], HD 21 (168 hp), Att 2 × claw (2d6), 1 × bite (6d8), THAC0 6 \[
 
 **Clerics.** Must be Lawful. Favored weapon: sword. Orvathen has no church, but a few knightly orders keep chaplains in his name.
 
-## The Unmade (the Cthulhu Mythos)
+## The Unmade (the Morrhuun Mythos)
 
 The Unmade are the powers that lay beneath the world before the gods were born: things of the drowned deep, the endless night, the killing ice, and the fire under the mountains. In *Deities & Demigods* they are the Old Ones of H. P. Lovecraft's stories and those of his friends, beings from beyond the stars who were locked away by forgotten elder gods. This book makes them the Unmade of the Charted World's own creation story (see In the Beginning). That identification is new to this book; their stats and most of their powers are the book's. Some peoples know a few of the Unmade by other names: the Aurelians' titans of the pit, and the giants' Surtur and Thrym (see *Surtur* and *Thrym*, and The titans among the Greek gods).
 
@@ -5707,7 +5707,7 @@ No land honors the Unmade. They are served by hidden cults, by the inhuman races
 
 **The Binding has wardens.** The gods sealed each prison with **Vaelstones** (see Relics and forbidden books). Most temples of the Charted World keep the old charge to watch for the Unmade, even if their priests have forgotten what it means: Corallis's kahuna of Kanaloa watch the southern sea, the druids of Valdren watch the deep places of the forest, and the dwarves of Deepcairn watch the roots of the mountains.
 
-**Names have power.** Whenever one of the Unmade is named aloud, there is a 5% chance it hears. A thing that hears its name tries to kill whoever spoke it, usually by sending its servants. Hastur hears far more keenly (see its entry).
+**Names have power.** Whenever one of the Unmade is named aloud, there is a 5% chance it hears. A thing that hears its name tries to kill whoever spoke it, usually by sending its servants. Veshkaal hears far more keenly (see its entry).
 
 **Nature knows.** Every natural creature senses the Unmade and their servants. When any of them comes near, birds scream, dogs howl, horses bolt, and insects fall silent. A referee can give this warning a round or two before the thing itself appears.
 
@@ -5721,190 +5721,190 @@ Cult priests use the cleric class and must be Chaotic. They draw their spells no
 
 | Unmade | Where it lies | Its cult |
 | --- | --- | --- |
-| Cthulhu | A sunken city beneath the Sea of Ashmaw | Deep Ones and coastal villages from Corallis to Saltmere |
-| Hastur | A black lake beyond the stars | Sorcerers; Ithaqua's worshippers in the far north |
-| Ithaqua | Walks free in the frozen north | Hunters and tribes beyond the Fjordlands |
-| Cthuga | A palace of fire in a volcano of the Isle of Ashmaw | Fire-cultists and pyromancers |
-| Shub-Niggurath | Caverns deep beneath the Shattered Reach | Humanoid shamans and witches of the deep woods |
-| Yog-Sothoth | Outside time and space, at the gate | Veyrecourt's most reckless wizards |
-| Azathoth | At the center of all things | The insane |
-| Nyarlathotep | Walks free, wearing many faces | Anyone who will listen to it |
+| Morrhuun | A sunken city beneath the Sea of Ashmaw | Tidewrought and coastal villages from Corallis to Saltmere |
+| Veshkaal | A black lake beyond the stars | Sorcerers; Hrimmara's worshippers in the far north |
+| Hrimmara | Walks free in the frozen north | Hunters and tribes beyond the Fjordlands |
+| Ozmaar | A palace of fire in a volcano of the Isle of Ashmaw | Fire-cultists and pyromancers |
+| Ishvarra | Caverns deep beneath the Shattered Reach | Humanoid shamans and witches of the deep woods |
+| Ennuvar | Outside time and space, at the gate | Veyrecourt's most reckless wizards |
+| Hazruun | At the heart of nothing | The insane |
+| Sarhaith | Walks free, wearing many faces | Anyone who will listen to it |
 
-### Cthulhu
+### Morrhuun
 
-**Cthulhu** (the Dreamer in the Deep) · *Greater god* · Chaotic
+**Morrhuun** (the Dreamer Drowned) · *Greater god* · Chaotic
 
-AC 2 \[17\], HD 30 (400 hp), Att 30 × tentacle (1d10), THAC0 2 \[+17\], MV 180' (60') / swim 360' (120'), SV D2 W2 P2 B2 S2, ML 12, AL Chaotic, XP —
+AC 2 \[17\], HD 28 (320 hp), Att 2 × slam (4d10), THAC0 3 \[+16\], MV 90' (30') / swim 240' (80'), SV D2 W3 P2 B3 S3, ML 12, AL Chaotic, XP —
 
-**S** 25 **I** 20 **W** 23 **D** 20 **C** 25 **Ch** 3
+**S** 25 **I** 20 **W** 23 **D** 12 **C** 25 **Ch** 3
 
-**Casts as:** magic-user 20 (top row). **Spheres:** the drowned deep, dreams, madness, the end of the world. **Symbol:** an image of Cthulhu. **Worshippers:** Deep Ones and the coastal folk who trade and breed with them. **Spell immunity:** 80%.
+**Casts as:** magic-user 20 (top row). **Spheres:** the drowned deep, dreams, drowning, the end of the world. **Symbol:** a closed eye in a ring of coral. **Worshippers:** the Tidewrought and the coastal folk who trade and marry with them. **Spell immunity:** 80%.
 
-Cthulhu is a mountain of rubbery, scaled flesh a hundred feet tall, with a head like an octopus whose face is a mass of feeding tentacles, great taloned hands and feet, and narrow wings folded on its back. When the gods broke the Unmade, they could not hold Cthulhu down, so they drowned it. It lies in a sealed stone tomb at the heart of a sunken city somewhere beneath the Sea of Ashmaw, and it is not dead but dreaming. Its dreams leak into the sleep of sensitive people along the southern coasts, who wake with half-remembered words in a language no one speaks.
+Morrhuun is a sleeping colossus the size of a hill, made of black coral, barnacle and the stone of a drowned city, with a face like a drowned giant's and two closed eyes as wide as doors. When the gods broke the Unmade, they could not hold Morrhuun down, so they drowned it. It lies in a sealed stone tomb at the heart of a sunken city somewhere beneath the Sea of Ashmaw, and it is not dead but dreaming. Its dreams leak into the sleep of sensitive people along the southern coasts, who wake with their mouths full of salt water and half-remembered words in a language no one speaks.
 
-The sunken city is built on angles that are wrong. Sometimes, in great storms or earthquakes, part of it rises above the waves. Anyone who enters it must save vs. spells at +4 or be insane for 1d6 days.
+The streets of the sunken city all run downhill, whichever way you walk. Sometimes, in great storms or earthquakes, part of it rises above the waves. Anyone who enters it must save vs. spells at +4 or be insane for 1d6 days.
 
-**Powers.** Cthulhu cannot be magically controlled and can be harmed only by +2 or better weapons. It regenerates 10 hp per round, can teleport up to half a mile at will, and is unharmed by water, cold, or the airless void. It attacks with its tentacles and with its mind at once, and can call 10d10 Deep Ones from the sea. It retreats to its tomb if faced with an intact Vaelstone, with another of the Unmade (it fears Hastur), or with a great natural catastrophe, such as the sinking of its city.
+**Powers.** Morrhuun cannot be magically controlled and can be harmed only by +2 or better weapons. It regenerates 10 hp per round and is unharmed by water, cold, or the airless void. It attacks with its limbs and with its mind at once. Each round, every creature within 120' must save vs. spells or believe it is drowning, and take 1d6 damage as water fills its lungs on dry land. It can call 10d10 Tidewrought from the sea. It retreats to its tomb if faced with an intact Vaelstone, with another of the Unmade (it fears Veshkaal), or with a great natural catastrophe, such as the sinking of its city.
 
 If the seal on its tomb is ever broken, every creature within 100 miles must save vs. death or be insane for a number of months equal to its Intelligence.
 
-**Clerics.** Cthulhu's cult is old, secret, and widespread among fishing villages, smugglers, and those who have married into the Deep Ones' families. Its priests keep the sea's treasure flowing to the cult and wait for the night the stars come right. Favored weapon: a barbed spear. Cult priests may cast *water breathing* once per day.
+**Clerics.** Morrhuun's cult is old, secret, and widespread among fishing villages, smugglers, and those who have married into the Tidewrought families. Its priests keep the sea's treasure flowing to the cult and wait for the night the stars come right. Favored weapon: a barbed spear. Cult priests may cast *water breathing* once per day.
 
-**In the Charted World.** Drowned by the gods in a sunken city beneath the Sea of Ashmaw, Cthulhu is not dead but dreaming, and its dreams leak into the sleep of sensitive people along the southern coasts. The eruptions that split Corallis and the Saltmere isles from the mainland (c. 1750–1700 BC) are said by the kahuna to be its turning in its tomb. Its cult worked behind the Maldred slave trade from 360 AC, selling its weakest cargo to the Deep Ones, until Bram Quickfinger's revolt broke its hold in 450 AC. In 1000 AC it works quietly in fishing villages from Corallis to Saltmere.
+**In the Charted World.** Drowned by the gods in a sunken city beneath the Sea of Ashmaw, Morrhuun is not dead but dreaming, and its dreams leak into the sleep of sensitive people along the southern coasts. The eruptions that split Corallis and the Saltmere isles from the mainland (c. 1750–1700 BC) are said by the kahuna to be its turning in its tomb. Its cult worked behind the Maldred slave trade from 360 AC, selling its weakest cargo to the Tidewrought, until Bram Quickfinger's revolt broke its hold in 450 AC. In 1000 AC it works quietly in fishing villages from Corallis to Saltmere.
 
-**Cults.** Deep Ones, and the coastal villages that trade and marry with them.
+**Cults.** The Tidewrought, and the coastal villages that trade and marry with them.
 
-**Hooks.** A fishing village's children all have the same dream. A storm raises part of a city of wrong angles above the waves for a single night. Golden tiaras of strange workmanship appear in a Glasshaven market.
+**Hooks.** A fishing village's children all have the same dream. A storm raises part of a city of downhill streets above the waves for a single night. Gold coins crusted with coral turn up in a Glasshaven market, minted in no known kingdom.
 
-### Hastur
+### Veshkaal
 
-**Hastur** (the Unspeakable, He Who Must Not Be Named, Master of the Air) · *Greater god* · Chaotic
+**Veshkaal** (the King Unnamed, the Unspeakable, Master of the Air) · *Greater god* · Chaotic
 
-AC −1 \[20\], HD 30 (400 hp), Att 2 × claw (20d10), THAC0 2 \[+17\], MV 360' (120') / fly 360' (120'), SV D2 W2 P2 B2 S2, ML 12, AL Chaotic, XP —
+AC −1 \[20\], HD 28 (330 hp), Att 1 × rotting breath (see below), THAC0 3 \[+16\], MV fly 360' (120'), SV D2 W3 P2 B3 S3, ML 12, AL Chaotic, XP —
 
-**S** 25 **I** 22 **W** 23 **D** 21 **C** 23 **Ch** 3
+**S** 12 **I** 23 **W** 22 **D** 18 **C** 21 **Ch** 3
 
-**Casts as:** magic-user 23 and illusionist 23 (top row). **Spheres:** the air between the stars, secrets, decay, forbidden names. **Symbol:** an image of Hastur. **Worshippers:** sorcerers, and the worshippers of Ithaqua. **Spell immunity:** 50%.
+**Casts as:** magic-user 22 and illusionist 22. **Spheres:** still air, secrets, decay, forbidden names. **Symbol:** a closed mouth. **Worshippers:** sorcerers and secret circles. **Spell immunity:** 50%.
 
-Hastur is a vast, scaled, serpentine thing with a lizard's head and jaws, taloned claws, and two hundred tentacles that let it sense everything around it. It is half-brother to Cthulhu and its rival. The gods could not hold it within the world at all, so they cast it out: part of it lies chained in a crypt at the bottom of a black lake beneath an alien city on a world beyond the stars, and the rest of it drifts in the realm of elemental air. Because it is never wholly present, it is never wholly solid, which is why it seems so enormous: six hundred feet tall when it manifests.
+Veshkaal is a presence in still air. It shows as a dark curtain hanging in the sky, in a place where no bird will fly, and it speaks in the voices of everyone who ever kept a secret. The gods could not hold it within the world at all, so they cast it out: it is never wholly present and never wholly solid, and when it manifests the curtain hangs six hundred feet high. Wind stops where it stands. Candles burn straight up.
 
-**Powers.** Hastur can teleport anywhere in the world at will, regenerates 5 hp per round, cannot be magically controlled, and is unharmed by cold or the airless void. It can summon 2d10 byakhee to aid it. No flying creature will attack it, even under magical control, and any creature that tries to attack it must first save vs. spells or flee in fear.
+**Powers.** Veshkaal can appear anywhere in the world at will, regenerates 5 hp per round, cannot be magically controlled, and is unharmed by cold or the airless void. Its *rotting breath* ages and rots everything within 60': 6d6 damage each round (save vs. breath for half). Those it kills rot to bone within the hour. It knows every secret spoken or written within a mile of it. It can summon 2d10 wind-rooks. No flying creature will attack it, even under magical control, and any creature that tries to attack it must first save vs. spells or flee in fear.
 
-Hastur hears its name far more keenly than the other Unmade. Each time it is spoken, there is a 25% chance Hastur hears and sends 1d4 byakhee to kill the speaker. If the byakhee are destroyed, there is a 25% chance Hastur comes in person.
+Veshkaal hears its name far more keenly than the other Unmade. Each time it is spoken, there is a 25% chance Veshkaal hears and sends 1d4 wind-rooks to kill the speaker. If the wind-rooks are destroyed, there is a 25% chance Veshkaal comes in person.
 
-**Clerics.** Hastur has no temples, only sorcerers and secret circles who never speak its name, calling it the King or the Unspeakable instead. Its priests can call 1d4 byakhee with a *gate* rite.
+**Clerics.** Veshkaal has no temples, only sorcerers and secret circles who never speak its name, calling it the King or the Unspeakable instead. Its priests can call 1d4 wind-rooks with a *gate* rite.
 
-**In the Charted World.** Cast out beyond the stars in the Binding, Hastur reaches the world through sorcerers and its servant Ithaqua. In 1688 BC the warlord Ulzhai-Khan withdrew into his Shattered Reach fortress and gave himself to Hastur, rising as its lich, while the Torghul rejoiced at his supposed death. In 802 AC he loosed a plague in its name, which swept into Veyrecourt during its gold rush and left the dwarves hating Veyreans for generations. In 1000 AC Ulzhai-Khan still serves it, nursing his grudge against the Torghul. Valdren's Gilded Chain has a hidden master whom no one in the Chain has seen, and who belongs to one of Hastur's circles; the Chain itself is mortal greed and cruelty.
+**In the Charted World.** Cast out of the world in the Binding, Veshkaal reaches it through sorcerers who trade it secrets. In 1688 BC the warlord Ulzhai-Khan withdrew into his Shattered Reach fortress and gave himself to Veshkaal, rising as its lich, while the Torghul rejoiced at his supposed death. In 802 AC he loosed a plague in its name, which swept into Veyrecourt during its gold rush and left the dwarves hating Veyreans for generations. In 1000 AC Ulzhai-Khan still serves it, nursing his grudge against the Torghul. Valdren's Gilded Chain has a hidden master whom no one in the Chain has seen, and who belongs to one of Veshkaal's circles; the Chain itself is mortal greed and cruelty.
 
 **Cults.** Secret circles who never speak its name, calling it the King. Plague-doctors who have turned, and the Gilded Chain's hidden master.
 
-**Hooks.** A village where no one dies, but everyone rots. Ulzhai-Khan's agents seek a new plague. A shackled-hands amulet left at a Gilded Chain raid bears a sign no one in Valdren can read.
+**Hooks.** A village where no one dies, but everyone rots. A town where every secret is suddenly known, and the wind has stopped for a week. Ulzhai-Khan's agents seek a new plague. A shackled-hands amulet left at a Gilded Chain raid bears a sign no one in Valdren can read.
 
-### Ithaqua
+### Hrimmara
 
-**Ithaqua** (the Wind Walker) · *Demigod* · Chaotic
+**Hrimmara** (the Long Winter) · *Demigod* · Chaotic
 
-AC 2 \[17\], HD 19 (250 hp), Att 2 × claw (4d10), THAC0 6 \[+13\], MV 240' (80') / fly 240' (80'), SV D4 W4 P4 B4 S5, ML 12, AL Chaotic, XP —
+AC 2 \[17\], HD 18 (190 hp), Att 1 × touch (4d8 cold), THAC0 8 \[+11\], MV fly 180' (60'), SV D4 W5 P4 B5 S6, ML 12, AL Chaotic, XP —
 
-**S** 21 **I** 16 **W** 13 **D** 18 **C** 20 **Ch** 3
+**S** 18 **I** 16 **W** 15 **D** 12 **C** 20 **Ch** 3
 
-**Casts as:** cleric 13 and illusionist 12; fights as fighter 15. **Spheres:** the north wind, snow, cold, the hunt. **Symbol:** two burning eyes in a human-shaped cloud of snow. **Worshippers:** hunters and tribes of the frozen north. **Spell immunity:** 30%.
+**Casts as:** cleric 12 and illusionist 12; fights as fighter 14. **Spheres:** winter, cold, silence, sleep. **Symbol:** a ring of white frost. **Worshippers:** hunters and tribes of the frozen north. **Spell immunity:** 30%.
 
-Ithaqua is a huge shape of fog and blowing snow in the form of a man, with two blazing red eyes. Seen passing overhead at night, it looks like two bright stars close together. It is a minor power, the one Unmade that never slept, and it may have been the first of them to learn the gods' secret: in the frozen wastes beyond the Fjordlands, it found people afraid enough to worship it. It serves Hastur on missions of great importance.
+Hrimmara is a tall, pale, faceless figure of drifted snow that walks along the edge of a blizzard, with a ring of frost hanging where a face would be. It is a minor power, the one Unmade that never slept, and it may have been the first of them to learn the gods' secret: in the frozen wastes beyond the Fjordlands, it found people afraid enough to worship it. Travelers know it is near before they see it. The snow stops making sound, and lamplight no longer reaches the ground.
 
-**Powers.** Ithaqua controls the weather at three times the normal range and effect. Its worshippers buy its favor with human sacrifices, which it carries off into the sky; years later the frozen bodies are found buried in snowdrifts far away. It hunts down and carries off anyone who sees it, annoys it, or meddles with its worshippers or with the stone altars it keeps in the northern forests. Sometimes its victims come back to earth alive, but they never live long, dying of strange and unnatural causes.
+**Powers.** *The Hush.* Within 120' of Hrimmara no sound carries, and light sources shed only a tenth of their usual radius. Nothing can be cast that needs a spoken word. *The Calling.* On any night of its winter, everyone within a mile who can hear hears one voice they know and love, calling them out of doors. Each must save versus spells or walk out and lie down in the snow, and freezes to death within a turn, smiling. Those who saved hear it again the next night. *Touch.* Anyone struck by its touch must save versus death or be frozen solid. The frozen are not dead. Hrimmara keeps them, and only its death or a *wish* will thaw them. *Winter.* It controls the weather at three times the normal range and effect, and always toward snow.
 
-**Clerics.** Ithaqua's shamans must be Chaotic. They are immune to natural cold and may cast *control weather* once per season. Northmen of Vesthavn and Skaldmark who hunt too far north tell stories of their altars, and the wiser ones turn back. The frost giants worship Ithaqua as **Thrym** (see *Thrym*).
+**Clerics.** Hrimmara's shamans must be Chaotic. They are immune to natural cold and may cast *control weather* once per season. Northmen of Vesthavn and Skaldmark who hunt too far north tell stories of their altars, and the wiser ones turn back. The frost giants worship Hrimmara as **Thrym** (see *Thrym*).
 
-**In the Charted World.** One of the two Unmade that never slept, and Ys-Morath's lesser patron. When Thalmorin's working failed in 3000 BC, Ithaqua kept its bargain of eternity by freezing the empire under the northern ice, and the edge of its winter gripped the world in an ice age. It collected the southern elves who owed it in the same way, freezing their homeland. It still holds the sleeping Ysari in its frozen library: Cthuga claims their souls, but Ys-Morath never technically ended, so they are Ithaqua's. The Northmen's Fimbulwinter is a memory of its winter.
+**In the Charted World.** One of the two Unmade that never slept, and Ys-Morath's lesser patron. When Thalmorin's working failed in 3000 BC, Hrimmara kept its bargain of eternity by freezing the empire under the northern ice, and the edge of its winter gripped the world in an ice age. It collected the southern elves who owed it in the same way, freezing their homeland. It still holds the sleeping Ysari in its frozen library: Ozmaar claims their souls, but Ys-Morath never technically ended, so they are Hrimmara's. The Northmen's Fimbulwinter is a memory of its winter.
 
-**Cults.** Hunters and tribes of the far north, who buy its favor with sacrifices it carries off into the sky; and small, secret circles in old, wealthy houses that dread change and would freeze a beloved one rather than lose them.
+**Cults.** Hunters and tribes of the far north, who leave their old and sick out in the snow for it; and small, secret circles in old, wealthy houses that dread change and would freeze a beloved one rather than lose them.
 
-**Hooks.** A glacier calves to reveal a chamber of the frozen library, with an Ysari preserved inside. A northern valley's winter does not end. Two bright stars close together pass over a village at night, and in the morning a child is gone.
+**Hooks.** A glacier calves to reveal a chamber of the frozen library, with an Ysari preserved inside. A northern valley's winter does not end. A camp goes quiet in the night, and in the morning every tent is open and every footprint leads the same way, smiling faces turned up in the snow.
 
-### Cthuga
+### Ozmaar
 
-**Cthuga** (the Living Flame) · *Greater god* · Chaotic
+**Ozmaar** (the Living Flame) · *Greater god* · Chaotic
 
-AC −6 \[25\], HD 30 (400 hp), Att 2 × tentacle (3d10), THAC0 2 \[+17\], MV 360' (120'), SV D2 W2 P2 B2 S2, ML 12, AL Chaotic, XP —
+AC −6 \[25\], HD 28 (330 hp), Att 1 × scorching touch (4d10 + save vs. death or burned to ash), THAC0 3 \[+16\], MV 240' (80'), SV D2 W3 P2 B3 S3, ML 12, AL Chaotic, XP —
 
-**S** 25 **I** 12 **W** 18 **D** 25 **C** 25 **Ch** 3
+**S** 22 **I** 14 **W** 18 **D** 12 **C** 25 **Ch** 3
 
-**Casts as:** any fire spell, as a 30th-level caster, twice per round. **Spheres:** fire, burning, destruction. **Symbol:** a flame. **Worshippers:** fire-cultists and pyromancers. **Spell immunity:** 50%.
+**Casts as:** any fire spell, as a 28th-level caster, twice per round. **Spheres:** fire, burning, debts, destruction. **Symbol:** a burn in the shape of a signature. **Worshippers:** fire-cultists and pyromancers. **Spell immunity:** 50%.
 
-Cthuga looks like a vast, burning amoeba 40 yards across, whose tentacles are tongues of flame. It is the fire under the mountains, one of the oldest of the Unmade, and it hates everything that does not burn. The gods sealed it in the elemental realm of fire, but it keeps a door into the world: a Palace of Fire hollowed out of an active volcano, said to be the one at the heart of the Isle of Ashmaw in the Mistveil Isles. The palace is said to be full of treasure that fire cannot harm: gems, certain magic items, and the like.
+Ozmaar is a slow, silent standing wave of white-gold fire, hundreds of feet tall, with a crowned seated shadow at its heart. It is the fire under the mountains, one of the oldest of the Unmade, and it hates everything that does not burn. The gods sealed it in the elemental realm of fire, but it keeps a door into the world: a Palace of Fire hollowed out of an active volcano, said to be the one at the heart of the Isle of Ashmaw in the Mistveil Isles. The palace is said to be full of treasure that fire cannot harm: gems, certain magic items, and the like.
 
-**Powers.** Cthuga's heat deals 5d10 damage each round to every creature within 100 yards. While it casts fire spells, it also lashes out with two tentacles. It cannot be controlled, is unharmed by heat or cold, and can be harmed only by +3 or better weapons; lesser weapons melt when they touch it. It moves by blinking from place to place, and it tries to destroy everything in any area it is called to. Whenever it appears, its first act is to summon 1d20 flame creatures.
+**Powers.** Ozmaar's heat deals 5d10 damage each round to every creature within 100 yards. While it casts fire spells, it also strikes with its touch. It cannot be controlled, is unharmed by heat or cold, and can be harmed only by +3 or better weapons; lesser weapons melt when they touch it. It moves by stepping from fire to fire, and it tries to destroy everything in any area it is called to. Whenever it appears, its first act is to call 1d20 cinder-wights out of its flame.
 
-**Clerics.** Cthuga's cultists must be Chaotic. They are immune to normal fire and may cast *fireball* (as a magic-user of their level) once per day.
+**Clerics.** Ozmaar's cultists must be Chaotic. They are immune to normal fire and may cast *fireball* (as a magic-user of their level) once per day.
 
-**In the Charted World.** Ys-Morath's chief patron. In the godless age the Ysari's sorcerers reached into its sleep and learned to command its fire: power while the empire endured, every Ysari soul when it ended. When Thalmorin tried to cheat it with the Working of the Unending Crown, it took its due at once in fire. It still claims the souls of the sleeping Ysari, a dispute with Ithaqua that has no end. Its Palace of Fire on the Isle of Ashmaw is its door into the world. The Morathine's fire-arts are its gift, whether they know it or not, and its fire is the shadow over Veyrecourt's wizard-princes in 1000 AC. The fire giants worship it as **Surtur** (see *Surtur*), and the skalds' Ragnarok remembers its fire.
+**In the Charted World.** Ys-Morath's chief patron. In the godless age the Ysari's sorcerers reached into its sleep and learned to command its fire: power while the empire endured, every Ysari soul when it ended. When Thalmorin tried to cheat it with the Working of the Unending Crown, it took its due at once in fire. It still claims the souls of the sleeping Ysari, a dispute with Hrimmara that has no end. Its Palace of Fire on the Isle of Ashmaw is its door into the world. The Morathine's fire-arts are its gift, whether they know it or not, and its fire is the shadow over Veyrecourt's wizard-princes in 1000 AC. The fire giants worship it as **Surtur** (see *Surtur*), and the skalds' Ragnarok remembers its fire.
 
 **Cults.** Pyromancers, fire-cultists, and wizards who want more than any lawful teacher will give them. Its cultists believe they have struck a fair bargain; none of them has.
 
 **Hooks.** A Veyrean prince's pact surfaces in a dead wizard's library, and the signature on it is a burn. A sleeper's dream offers a renegotiation. A merchant house's sudden fortune comes with a fire that will not go out.
 
-### Shub-Niggurath
+### Ishvarra
 
-**Shub-Niggurath** (the Black Goat of the Woods with a Thousand Young) · *Lesser god* · Chaotic
+**Ishvarra** (the Mother Beneath the Wood) · *Lesser god* · Chaotic
 
-AC 4 \[15\], HD 24 (400 hp), Att 1 × tentacle (see below), THAC0 4 \[+15\], MV none, SV D3 W3 P3 B3 S3, ML 12, AL Chaotic, XP —
+AC 4 \[15\], HD 22 (300 hp), Att 1 × root (see below), THAC0 5 \[+14\], MV none, SV D3 W4 P3 B4 S4, ML 12, AL Chaotic, XP —
 
-**S** 24 **I** 25 **W** 20 **D** 19 **C** 25 **Ch** 3
+**S** 24 **I** 25 **W** 20 **D** 8 **C** 25 **Ch** 3
 
-**Casts as:** none; uses its mind as listed below. **Spheres:** spawning, monsters, corrupted fertility. **Symbol:** a black goat. **Worshippers:** humanoid shamans, witches of the deep woods. **Spell immunity:** 90%.
+**Casts as:** none; uses its mind as listed below. **Spheres:** spawning, monsters, corrupted fertility. **Symbol:** a split seed. **Worshippers:** humanoid shamans, witches of the deep woods. **Spell immunity:** 90%.
 
-Shub-Niggurath is a pool of gray, seething matter a hundred feet across, deep in caverns beneath the Shattered Reach. It never stops bubbling, and from its surface rise mouths, limbs, eyes, and whole living things. Each round, 1d100 small monsters crawl, flop, or flap out of it into the caverns above, and the pool grows mouths to eat those that fall back in. It is the prison the Introduction speaks of: the Shattered Reach is the scar of its binding, and some sages say the endless hordes of orcs and goblins that pour out of it are its distant children.
+Ishvarra is a vast tangle of living roots and pale, swollen flesh a hundred feet across, deep in caverns beneath the Shattered Reach. Among the roots lies the shape of an enormous sleeping woman, her face turned up and her eyes closed. It never stops growing, and from it hang pods like fruit, each splitting open to let out something small and wrong. Each round, 1d100 small monsters crawl or flop out of its pods into the caverns above, and its roots take back any that fall. It is the prison the Introduction speaks of: the Shattered Reach is the scar of its binding, and some sages say the endless hordes of orcs and goblins that pour out of it are its distant children.
 
-**Powers.** It is intelligent and senses thought, and it knows when enemies come within 1,000'. It then begins to make a defender each round, rolled on 1d6: 1 byakhee, 2 Deep One, 3 Great Race, 4 mi-go, 5 Primordial One, 6 shoggoth. Once per turn it lashes out with a huge tentacle at an enemy within 30'; a creature hit is dragged into the pool and becomes part of it unless it rolls d100 equal to or under its Strength score. It can strike this way and make monsters in the same round. Its body cannot leave the caverns, but its mind travels the world, working evil and aiding its worshippers.
+**Powers.** It is intelligent and senses thought, and it knows when enemies come within 1,000'. It then begins to bud a defender each round, rolled on 1d6: 1 wind-rook, 2 Tidewrought, 3 Aeonwright, 4 Skevrin, 5 Primordial One, 6 one of the Unshaped. Once per turn it lashes out with a thick root at an enemy within 30'; a creature hit is dragged into the tangle and becomes part of it unless it rolls d100 equal to or under its Strength score. It can strike this way and bud monsters in the same round. Its body cannot leave the caverns, but its mind travels the world, working evil and aiding its worshippers.
 
-**Clerics.** Shub-Niggurath's priests must be Chaotic. They may cast *charm monster* once per day on a creature born of the pool.
+**Clerics.** Ishvarra's priests must be Chaotic. They may cast *charm monster* once per day on a creature born of its pods.
 
 **In the Charted World.** The Ysari bred the first beastmen from its dreams (4500 BC), and it never meant them to serve Ys-Morath. In the Binding the gods chained it in caverns beneath what became the Shattered Reach, under a Vaelstone. In 1700 BC the elves of Veyrecourt dug up the Sign as treasure; its spawn poured up, dissolved the land into a maze of canyons, buried Gorvak's horde, scorched the steppes into the Glass Steppe and drove the elves underground. The spawn sank back into the deep, but the Shattered Reach has bred monsters ever since. Its curse of lycanthropy spread along the coasts with traders around 400 AC, prompting the Harrowing of Greyholm (443–445 AC), and resurfaced in Saltmere in 980 AC. In 1000 AC it whispers in King Durgash's dreams; he does not know who is helping him.
 
 **Cults.** Lycanthrope packs, witches of the deep woods, and humanoid shamans in the canyon depths who have reached too deep.
 
-**Hooks.** A blood moon rises over a village. A lycanthrope begs the party for a cure before the next full moon. Stone in a deep canyon has begun to seethe.
+**Hooks.** A blood moon rises over a village. A lycanthrope begs the party for a cure before the next full moon. Roots have begun to push up through the stone floor of a deep canyon.
 
-### Yog-Sothoth
+### Ennuvar
 
-**Yog-Sothoth** (the Key and the Guardian of the Gate) · *Greater god* · Chaotic
+**Ennuvar** (the Key and the Guardian of the Gate) · *Greater god* · Chaotic
 
-AC −2 \[21\], HD 30 (400 hp), Att 12 × feeler (1d8), THAC0 2 \[+17\], MV 180' (60'), SV D2 W2 P2 B2 S2, ML 12, AL Chaotic, XP —
+AC −2 \[21\], HD 28 (320 hp), Att 1 × reach-through (4d8 and save vs. spells or be sent elsewhere), THAC0 3 \[+16\], MV 180' (60'), SV D2 W3 P2 B3 S3, ML 12, AL Chaotic, XP —
 
-**S** 25 **I** 25 **W** 23 **D** 20 **C** 25 **Ch** 3
+**S** 20 **I** 25 **W** 23 **D** 20 **C** 25 **Ch** 3
 
-**Casts as:** magic-user 15. **Spheres:** gates, time, space, forbidden knowledge. **Symbol:** a Y-shaped rune. **Worshippers:** sorcerers who seek power beyond their reach. **Spell immunity:** 50%.
+**Casts as:** magic-user 20. **Spheres:** gates, time, space, forbidden knowledge. **Symbol:** an arch with nothing in it. **Worshippers:** sorcerers who seek power beyond their reach. **Spell immunity:** 50%.
 
-Yog-Sothoth lies outside time and space and touches every point of both. Seen from the astral plane, it looks like a heap of iridescent globes, like giant soap bubbles. When it takes shape in the world, it is half solid and half not: a gigantic mass of feelers, legs, and organs on stalks, fifty feet across. It is intelligent but utterly chaotic and impossible to predict. The gods could not chain a thing that is everywhere, so they shut the gate against it, and it is still the gate itself. Every sorcerer who opens a way between worlds is, whether they know it or not, borrowing from Yog-Sothoth, and Veyrecourt's most reckless wizards seek it out on purpose.
+Ennuvar lies outside time and space and touches every point of both. When it takes shape in the world it is a doorway with no wall: a tall arch of nothing, fifty feet high, through which a sky that is not this world's shows in changing colors. Things look out of it, and sometimes reach through. It is intelligent but utterly chaotic and impossible to predict. The gods could not chain a thing that is everywhere, so they shut the gate against it, and it is still the gate itself. Every sorcerer who opens a way between worlds is, whether they know it or not, borrowing from Ennuvar, and Veyrecourt's most reckless wizards seek it out on purpose.
 
-**Powers.** Yog-Sothoth cannot be charmed. It can enter the world at any place and any time, and can be in several places at once. It can bring any servant race of the Unmade into the world, or send one away, at the rate of one creature per round. It can father monstrous children on mortals, the Spawn of Yog-Sothoth.
+**Powers.** Ennuvar cannot be charmed. It can enter the world at any place and any time, and can be in several places at once. It can bring any servant race of the Unmade into the world, or send one away, at the rate of one creature per round. A creature that fails its save against its reach-through is sent to a random place in the world, 1d6 years into the past or future.
 
-**Clerics.** Yog-Sothoth has no priests, only magic-users, who must be Chaotic. Such a magic-user may cast *dimension door* once per day without memorizing it.
+**Clerics.** Ennuvar has no priests, only magic-users, who must be Chaotic. Such a magic-user may cast *dimension door* once per day without memorizing it.
 
 **In the Charted World.** Thalmorin's working opened its gate in 3000 BC to wall Ys-Morath off from time, and that is what woke the Unmade. The gods shut the gate again. Every *gate*, *teleport* and *dimension door* since has rubbed at the place where they shut it. Veyrecourt's council forbids its princes to open ways between worlds for that reason, and at least three princes break the law. Each believes the other two are the danger.
 
 **Hooks.** A Veyrean prince's summoning circle has begun to open by itself, a little wider each night, and he wants it closed before the council hears of it. A wizard who has used *teleport* every day for forty years has started arriving a few seconds before he leaves.
 
-### Azathoth
+### Hazruun
 
-**Azathoth** (the Center of All Things) · *Greater god* · Neutral
+**Hazruun** (the Heart of Nothing) · *Greater god* · Neutral
 
-AC −2 \[21\], HD 30 (400 hp), Att 20 × pseudopod (3d6), THAC0 2 \[+17\], MV none, SV D2 W2 P2 B2 S2, ML 12, AL Neutral, XP —
+AC −2 \[21\], HD 28 (320 hp), Att none (see below), THAC0 3 \[+16\], MV none, SV D2 W3 P2 B3 S3, ML 12, AL Neutral, XP —
 
-**S** 25 **I** — **W** — **D** 20 **C** 25 **Ch** 3
+**S** — **I** — **W** — **D** — **C** 25 **Ch** 3
 
-**Casts as:** none. **Spheres:** chaos, madness, the void. **Symbol:** a seven-pointed star. **Worshippers:** the insane. **Spell immunity:** 90%.
+**Casts as:** none. **Spheres:** chaos, madness, the void. **Symbol:** an empty circle. **Worshippers:** the insane. **Spell immunity:** 90%.
 
-Azathoth is a blind, mindless, shapeless mass the size of a star, floating at the center of everything in the astral void. It is attended by lesser things that play an endless, thin, idiot music on flutes. The gods never bound Azathoth, because it never rose; it does not know the world exists. That is the only mercy in its story.
+Hazruun is a blind, mindless point of absolute dark the size of a star, hanging at the center of everything in the astral void. Nothing near it moves. It is attended by lesser things that hold a single, thin note forever, each one taking up the note as another runs out of breath. The gods never bound Hazruun, because it never rose; it does not know the world exists. That is the only mercy in its story.
 
-**Powers.** Any creature that comes within 1,000 miles of Azathoth must save vs. spells at −6 or go permanently mad. Its body is solid enough to strike only near its center, and it defends itself there with its pseudopods.
+**Powers.** Any creature that comes within 1,000 miles of Hazruun must save vs. spells at −6 or go permanently mad. Within 100' of its center, every creature must save vs. death each round or fall into it and be gone.
 
-**Clerics.** Azathoth's priests are all mad. No one knows how it grants their spells, or whether it is aware of them at all.
+**Clerics.** Hazruun's priests are all mad. No one knows how it grants their spells, or whether it is aware of them at all.
 
-**In the Charted World.** It never stirred when the others woke, and the gods mean to keep it that way. Its only worshippers are the mad, and most of those were sane until they heard the flutes. Every few generations a madhouse somewhere in the Charted World fills with patients who hum the same thin tune. The gods' priests know what it means, and they burn the madhouse.
+**In the Charted World.** It never stirred when the others woke, and the gods mean to keep it that way. Its only worshippers are the mad, and most of those were sane until they heard the note. Every few generations a madhouse somewhere in the Charted World fills with patients who hum the same thin tone. The gods' priests know what it means, and they burn the madhouse.
 
-**Hooks.** A Callowmere madhouse's patients have begun humming the same tune, and Death's priests have bought the building next door and are waiting. A street piper in Aurelion plays a tune no one can remember afterward, and everyone who has heard it has stopped sleeping.
+**Hooks.** A Callowmere madhouse's patients have begun humming the same tone, and Death's priests have bought the building next door and are waiting. A street singer in Aurelion holds one note for an hour, and everyone who has heard it has stopped sleeping.
 
-### Nyarlathotep
+### Sarhaith
 
-**Nyarlathotep** (the Crawling Chaos, the Messenger) · *Lesser god* · Chaotic
+**Sarhaith** (the Thousand-Faced, the Messenger) · *Lesser god* · Chaotic
 
 AC 2 \[17\], HD 24 (200 hp), Att 2 × blow (3d10), THAC0 4 \[+15\], MV 150' (50'), SV D3 W3 P3 B3 S3, ML 12, AL Chaotic, XP —
 
 **S** 19 **I** 20 **W** 12 **D** 19 **C** 20 **Ch** 19
 
-**Casts as:** cleric 12, druid 12, magic-user 13, and illusionist 13; fights as fighter 15; assassin 15. **Spheres:** deceit, temptation, ruin, the return of the Unmade. **Symbol:** a faceless sphinx. **Worshippers:** anyone who will listen. **Spell immunity:** 25%.
+**Casts as:** cleric 12, druid 12, magic-user 13, and illusionist 13; fights as fighter 15; assassin 15. **Spheres:** deceit, temptation, ruin, the return of the Unmade. **Symbol:** a smiling mask. **Worshippers:** anyone who will listen. **Spell immunity:** 25%.
 
-Nyarlathotep is the one of the Unmade who walks among mortals. Most often it appears as a tall, dark, handsome man in the rich clothes of some faraway kingdom, but it has a thousand guises, among them a red, bat-winged shape with three burning eyes. It is the messenger of the Unmade and the herald of their return, and it is the only one of them that truly understands mortals. It enjoys them. Its coming to a land is said to foretell the return of the Unmade.
+Sarhaith is the one of the Unmade who walks among mortals. Most often it appears as a tall, dark, handsome man in the rich clothes of some faraway kingdom, but it has a thousand guises: a pilgrim, a magistrate, a child with an old voice, and always some face the listener trusts. It is the messenger of the Unmade and the herald of their return, and it is the only one of them that truly understands mortals. It enjoys them. Its coming to a land is said to foretell the return of the Unmade.
 
 Sages tell of a great empire whose name is lost, whose gods died when its people forgot them. A few of them whisper that the empire did not simply forget. Something taught it to, and it came wearing a pharaoh's face.
 
-**Powers.** Nyarlathotep charms every human, humanoid, and normal animal in its presence; Lawful creatures save vs. spells at +4, Chaotic ones at −4. The charmed either obey it or fall into chaos, and riot, war, murder, and madness follow wherever it walks. No creature without a mind can harm it, even under magical control. Within an hour it can raise an army of 1d100 wild beasts or mindless people. Each time it hits, it drains 3d10 hp from its enemy and adds them to its own total for one turn. A *continual light* spell has a 5% chance of driving it off into the astral plane.
+**Powers.** Sarhaith charms every human, humanoid, and normal animal in its presence; Lawful creatures save vs. spells at +4, Chaotic ones at −4. The charmed either obey it or fall into chaos, and riot, war, murder, and madness follow wherever it walks. No creature without a mind can harm it, even under magical control. Within an hour it can raise an army of 1d100 wild beasts or mindless people. Each time it hits, it drains 3d10 hp from its enemy and adds them to its own total for one turn. If its true name is spoken aloud three times in a row, it must leave the plane and cannot return for a year.
 
-**Clerics.** Nyarlathotep's priests must be Chaotic. They are found in every land, usually in positions of trust. They may cast *charm person* once per day.
+**Clerics.** Sarhaith's priests must be Chaotic. They are found in every land, usually in positions of trust. They may cast *charm person* once per day.
 
-**In the Charted World.** One of the two Unmade who walk free (Ithaqua is the other, in its frozen north), and the only one who truly understands mortals. It came to Nekhara wearing a pharaoh's face in 700 BC and in 500 BC taught Nekhara to forget, so that its gods starved; whether the power behind Amaret's Black Weaver cult is truly Set or Nyarlathotep wearing his face is unknown. For centuries it wore the faces of Hollenfelder hate-preachers, feeding the creed of racial purity and enslavement that broke out in the Hollenfelder revolt of 313 AC and lives on in the Thunder Guard. In Qasirah, a teacher with a kind face is turning the Ulema's judges toward merciless zeal. In 1200 AC the Veiled Master will be its high priest.
+**In the Charted World.** One of the two Unmade who walk free (Hrimmara is the other, in its frozen north), and the only one who truly understands mortals. It came to Nekhara wearing a pharaoh's face in 700 BC and in 500 BC taught Nekhara to forget, so that its gods starved; whether the power behind Amaret's Black Weaver cult is truly Set or Sarhaith wearing his face is unknown. For centuries it wore the faces of Hollenfelder hate-preachers, feeding the creed of racial purity and enslavement that broke out in the Hollenfelder revolt of 313 AC and lives on in the Thunder Guard. In Qasirah, a teacher with a kind face is turning the Ulema's judges toward merciless zeal. In 1200 AC the Veiled Master will be its high priest.
 
 **Cults.** Everyone who will listen. Its priests are found in every land, usually in positions of trust.
 
@@ -5914,61 +5914,61 @@ Sages tell of a great empire whose name is lost, whose gods died when its people
 
 These creatures served the Unmade before the gods were born, or were made by them, or crawled up from the deep in their wake. They use the standard XP table for their HD and special abilities.
 
-**In the Charted World.** The Great Race's frozen cities lie beneath Qasirah's sands, and the Primordial Ones sleep beneath the southern ice.
+**In the Charted World.** The Aeonwrights' frozen cities lie beneath Qasirah's sands, and the Primordial Ones sleep beneath the southern ice.
 
-### Byakhee
+### Wind-rooks
 
-AC 9 \[10\], HD 10, Att 2 × claw (1d10), THAC0 11 \[+8\], MV 60' (20') / fly 240' (80'), SV D6 W7 P8 B8 S10, ML 9, AL Chaotic, XP 2,300, NA 1d4
+AC 9 \[10\], HD 8, Att 2 × claw (1d8) or 1 × bite (1d6 + whispered secret), THAC0 12 \[+7\], MV 60' (20') / fly 240' (80'), SV D8 W9 P10 B10 S12, ML 9, AL Chaotic, XP 1,200, NA 1d4
 
-Byakhee are huge furry things like bats, 20' tall, with legs like a man's that let them stand upright. They serve Hastur, and its priests call them with a *gate* rite. They can teleport anywhere in the world at will, carrying a rider on their backs or in their talons. They are intelligent and telepathic, and obey anyone who carries a Vaelstone or who calls on Hastur successfully. Spell immunity 20%.
+Wind-rooks are crow-like birds the size of a man, black as soot, with a human face where a bird's would be. They serve Veshkaal, and its priests call them with a *gate* rite. They can appear anywhere in the world at will, carrying a rider in their talons. Each speaks in the voice of someone the listener knows, and repeats a secret that listener has told no one. They obey anyone who carries a Vaelstone or who calls on Veshkaal successfully. Spell immunity 20%.
 
-### Deep Ones
+### Tidewrought
 
 AC 3 \[16\], HD 4, Att 2 × claw (1d4 +2) or 1 × weapon (+2), THAC0 16 \[+3\], MV 120' (40') / swim 240' (80'), SV D10 W11 P12 B13 S14, ML 9, AL Chaotic, XP 75, NA 1d100
 
-Deep Ones are cold-blooded fish-folk, amphibious and as strong as an 18-Strength man, who live on the ocean shelves and can come ashore whenever they like. They see in the dark as well as by day. They serve Cthulhu, and they gather treasure from the sea to pay for the spread of its cult. They seem not to age and have no souls. In return for gold, fish, and favors, some coastal villages give them brides; the children look human until about age 21, when they slowly begin to change and at last go down to the sea.
+The Tidewrought look like drowned people: pale, blue-lipped, rimed with salt, with gill slits at the neck and webbed hands. They are cold-blooded, amphibious and as strong as an 18-Strength man, and they live on the ocean shelves and can come ashore whenever they like. They see in the dark as well as by day. They serve Morrhuun, and they gather treasure from the sea to pay for the spread of its cult. They seem not to age and have no souls. In return for gold, fish, and favors, some coastal villages give them brides; the children look human until about age 21, when they slowly begin to change and at last go down to the sea.
 
-### Great Race
+### Aeonwrights
 
 AC 5 \[14\], HD 8, Att 2 × claw (1d8), THAC0 12 \[+7\], MV 150' (50'), SV D8 W9 P10 B10 S12, ML 8, AL Lawful, XP 1,200, NA 1d10
 
-The Great Race were the masters of the world in the godless age. They are ridged cones 10' tall and 10' across at the base, with four long tentacles on top: two end in claws like a lobster's, one in trumpet-shaped ears, and one in a globe with three eyes and a fringe of small grasping tentacles. Their civilization ran on science and the powers of the mind, not magic. When it fell, some of them froze themselves in time, and their buried cities still lie beneath the deserts of Qasirah and beyond. They cannot be magically controlled. Mortals who find and free one are sometimes rewarded with knowledge no living sage possesses. Their bond with the Unmade, if any, is unknown.
+The Aeonwrights were the masters of the world in the godless age. Each is a thin, bone-pale figure 9' tall with six jointed arms, a smooth, mask-like face and a single vertical eye. Two of the arms end in blade-edged claws and the rest in fine tools. Their civilization ran on science and the powers of the mind, not magic. When it fell, some of them froze themselves in time, and their buried cities still lie beneath the deserts of Qasirah and beyond. They cannot be magically controlled. Mortals who find and free one are sometimes rewarded with knowledge no living sage possesses. Their bond with the Unmade, if any, is unknown.
 
-### Mi-go
+### Skevrin
 
 AC 4 \[15\], HD 5, Att 2 × pincer (1d8), THAC0 15 \[+4\], MV 150' (50') / fly 300' (100'), SV D10 W11 P12 B13 S14, ML 8, AL Chaotic, XP 300, NA 2d6
 
-The mi-go, the fungi from beyond the stars, look like red crustaceans with bat wings, many legs, feelers, eyestalks, and great pincers, but they are a kind of fungus. They can fly between the stars and are unharmed by cold, darkness, or the airless void. They cannot speak, and talk by clicking their pincers. Lonely mountain folk tell of them carrying off people and livestock.
+The Skevrin come from beyond the stars. They are long-limbed, eyeless, and gray as old mushroom, with moth-like wings, a ring of sensing pits where a face would be, and hooked pincers, and they are a kind of fungus. They can fly between the stars and are unharmed by cold, darkness, or the airless void. They cannot speak, and talk by rubbing their wings together. Lonely mountain folk tell of them carrying off people and livestock.
 
 ### Primordial Ones
 
-AC 6 \[13\], HD 8, Att 3 × tentacle (1d6), THAC0 12 \[+7\], MV 180' (60') / fly 120' (40'), SV D8 W9 P10 B10 S12, ML 9, AL Chaotic, XP 1,200, NA 1d8
+AC 6 \[13\], HD 8, Att 3 × limb (1d6), THAC0 12 \[+7\], MV 180' (60') / fly 120' (40'), SV D8 W9 P10 B10 S12, ML 9, AL Chaotic, XP 1,200, NA 1d8
 
-The Primordial Ones are barrel-shaped beings 9' tall with membranous wings, a head covered in wiry, many-colored cilia, five red-irised eyes on globes, five mouthed tentacles above, and five strong walking tentacles below. They were a people of the godless age with great intelligence and strange sciences, and their cities lie under the southern icecap that was once the elves' first homeland. They hate every other kind of mind and destroy it when they can, striking with three of their walking tentacles if they have no stranger weapon to hand. They are unharmed by heat or cold.
+Each Primordial One is a tall, narrow figure about 12' high, standing on three jointed legs. Its body is a translucent amber shell like a lantern, with a darker core showing through, and it has no head: a crown of seven thin grasping limbs rises from the top of the shell, each ending in a small pale eye. The shell splits along its seams to unfold two long, glassy blades that carry it in flight. They speak by ringing, a sound like a finger on a wineglass, and the ice sings back when they are near; travelers on the southern icecap say they hear it before they see anything. They were a people of the godless age with great intelligence and strange sciences, and their cities, built of the same amber, lie under the southern icecap that was once the elves' first homeland. They hate every other kind of mind and destroy it when they can, striking with three of their limbs if they have no stranger weapon to hand. They are unharmed by heat or cold.
 
-### Shoggoths
+### The Unshaped
 
 AC 1 \[18\], HD 20, Att 2 × pseudopod (3d10), THAC0 6 \[+13\], MV 90' (30'), SV D4 W5 P6 B5 S8, ML 10, AL Chaotic, XP 4,300, NA 1d4
 
-The Primordial Ones made shoggoths as servants, and the shoggoths rose and destroyed them. A shoggoth is a vast, intelligent, almost transparent mass 15' high that can shape itself into anything it needs: legs, eyes, mouths, or huge weapons. It cannot be weakened, paralyzed, or charmed. The few that remain lurk in lost and long-abandoned places, and sometimes aid the servants of Cthulhu or other Unmade. Spell immunity 30%.
+The Primordial Ones made the Unshaped as servants, and the Unshaped rose and destroyed them. An Unshaped is a vast, intelligent, almost transparent mass 15' high that can shape itself into anything it needs: legs, eyes, mouths, or huge weapons. It cannot be weakened, paralyzed, or charmed. The few that remain lurk in lost and long-abandoned places, and sometimes aid the servants of Morrhuun or other Unmade. Spell immunity 30%.
 
-### Cthuga's flame creatures
+### Ozmaar's cinder-wights
 
-AC −2 \[21\], HD 16, Att 1 × heat ray (2d10), THAC0 8 \[+11\], MV 240' (80'), SV D4 W5 P6 B5 S8, ML 10, AL Chaotic, XP 4,200, NA 1d4
+AC −2 \[21\], HD 8, Att 1 × burning touch (2d10), THAC0 12 \[+7\], MV 120' (40'), SV D8 W9 P10 B10 S12, ML 10, AL Chaotic, XP 1,200, NA 1d20
 
-These are lesser copies of Cthuga, burning masses 30' across. Their heat deals 10 damage each round to every creature within 20 yards, and each round they can fire a ray of heat. One of their duties is to appear when Cthuga is called but too busy or unwilling to come. Spell immunity 10%.
+These are burning human figures, each wearing what it died in: a merchant's chain, a soldier's dented helm, a child's nightshirt. Every one is a soul Ozmaar has collected, and the older ones are Ysari. Their heat deals 5 damage each round to every creature within 20'. They appear when Ozmaar is called but too busy or unwilling to come, and they know the names of everyone they meet. Spell immunity 10%.
 
 ### Relics and forbidden books
 
-**The Vaelstones.** A Vaelstone is a smooth gray-green stone the size of a palm, with one shallow hollow worn into its face where a thumb would rest. The true stones are few and very old: every pantheon made one from a stone its first worshippers had prayed over, during the Binding, to seal the places where the Unmade were imprisoned or might break through, and no living priest knows how. A true Vaelstone gives complete protection against attacks of the mind. Held up boldly, it drives off shoggoths, byakhee, flame creatures, Deep Ones, and mi-go. It cannot stop the greater Unmade, but it acts as a *ring of protection* +1d6 against their attacks (roll when it is first used). The stone is AC −2 \[21\] and can be broken only by magic or tremendous force. Every Vaelstone is worth a fortune, and every temple that knows what one is will pay it.
+**The Vaelstones.** A Vaelstone is a smooth gray-green stone the size of a palm, with one shallow hollow worn into its face where a thumb would rest. The true stones are few and very old: every pantheon made one from a stone its first worshippers had prayed over, during the Binding, to seal the places where the Unmade were imprisoned or might break through, and no living priest knows how. A true Vaelstone gives complete protection against attacks of the mind. Held up boldly, it drives off the Unshaped, wind-rooks, cinder-wights, Tidewrought, and Skevrin. It cannot stop the greater Unmade, but it acts as a *ring of protection* +1d6 against their attacks (roll when it is first used). The stone is AC −2 \[21\] and can be broken only by magic or tremendous force. Every Vaelstone is worth a fortune, and every temple that knows what one is will pay it.
 
-**The Necronomicon.** The worst of the forbidden books was written long ago by a sorcerer remembered only as Alhazred, in the tongue of the lost empire. He spent years alone in the desert listening to the night, and wrote down what he heard. He was torn apart in a city street by something no one could see. The book was banned and every known copy burned, but a few translations survive. It tells of the Unmade, their binding, and their coming return, and it holds spells to summon every one of the Unmade and their servants, with some to control and dismiss them that do not always work.
+**The Book of Unspeakable Names.** The worst of the forbidden books was written long ago by a sorcerer remembered only as Ishmeru the Listener, in the tongue of the lost empire. He spent years alone in the desert listening to the night, and wrote down every name he heard in it. He died the day a voice in the dark said his own name back to him. The book was banned and every known copy burned, but a few translations survive. It tells of the Unmade, their binding, and their coming return, and it holds spells to summon every one of the Unmade and their servants, with some to control and dismiss them that do not always work.
 
 - **Reading it.** A character below 5th level who reads the book has a 40% chance of being changed by it: on 1d6, 1–3 their alignment becomes Chaotic, 4–6 they go insane for 1d6 months. The chance drops by 5% for each level above 4th.
 - **Understanding the spells.** Only a magic-user with Intelligence 18 has any chance of understanding the spells: 5% per level, starting at 6th level.
 - **Casting them.** Many of the spells work only when the stars are right, at certain times of year or in certain places. Any attempt to cast one of the great summonings has a 30% chance of driving the caster insane for life. The spells of protection often fail, and those they fail are seldom seen again, though things that look like them sometimes are.
 
-**Lesser books.** Other forbidden works exist, such as the Pnakotic Manuscripts and the scattered writings of cults and mad sages. Most are histories, though some hold spells like those of the Necronomicon but weaker. They are less dangerous to their readers and to everything around them.
+**Lesser books.** Other forbidden works exist, such as the Seven Fragments of Ys and the scattered writings of cults and mad sages. Most are histories, though some hold spells like those of the Book of Unspeakable Names but weaker. They are less dangerous to their readers and to everything around them.
 
 ## Quick Reference
 
@@ -6226,16 +6226,16 @@ The Unmade are not gods and no land honors them, but they use the god tiers.
 
 | Unmade | Tier | Alignment | Spheres |
 | --- | --- | --- | --- |
-| Cthulhu | G | Chaotic | The drowned deep, dreams, madness |
-| Hastur | G | Chaotic | The air between the stars, secrets, decay |
-| Cthuga | G | Chaotic | Fire, burning, destruction |
-| Yog-Sothoth | G | Chaotic | Gates, time, space |
-| Azathoth | G | Neutral | Chaos, madness, the void |
-| Shub-Niggurath | L | Chaotic | Spawning, monsters |
-| Nyarlathotep | L | Chaotic | Deceit, temptation, ruin |
-| Ithaqua | D | Chaotic | The north wind, snow, the hunt |
+| Morrhuun | G | Chaotic | The drowned deep, dreams, madness |
+| Veshkaal | G | Chaotic | The air between the stars, secrets, decay |
+| Ozmaar | G | Chaotic | Fire, burning, destruction |
+| Ennuvar | G | Chaotic | Gates, time, space |
+| Hazruun | G | Neutral | Chaos, madness, the void |
+| Ishvarra | L | Chaotic | Spawning, monsters |
+| Sarhaith | L | Chaotic | Deceit, temptation, ruin |
+| Hrimmara | D | Chaotic | Winter, cold, silence, sleep |
 
-Surtur and Thrym, listed with the Norse gods, are the fire and frost giants' faces of Cthuga and Ithaqua.
+Surtur and Thrym, listed with the Norse gods, are the fire and frost giants' faces of Ozmaar and Hrimmara.
 
 ### Kesaria
 

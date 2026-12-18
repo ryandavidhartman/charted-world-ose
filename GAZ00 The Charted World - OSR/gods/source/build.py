@@ -57,7 +57,7 @@ SPOTS = {  # non-statted ### title -> spot
   'Tengri': '15_spot_eternal_sky',  # the sky horse, beside Tengri's portrait
   'The Wild Hunt': '18_spot_wild_hunt',
   'The Fenris Wolf': '19_spot_fenris', 'The Path of the Lamp': '22_spot_lampkeeper', 'Cerberus': '26_spot_cerberus',
-  'Deep Ones': '36_spot_deep_ones',
+  'Tidewrought': '36_spot_tidewrought',
   'Ilvane': '278_spot_ilvane', 'Maradun': '279_spot_maradun', 'Corvessa': '280_spot_corvessa',
   'Qoreth': '281_spot_qoreth', 'Yeshkaru': '282_spot_yeshkaru', 'Ulmeth': '283_spot_ulmeth'}
 PORTRAIT_ALIASES = {  # older spots that already show the being
@@ -66,8 +66,8 @@ PORTRAIT_ALIASES = {  # older spots that already show the being
   'Vashnak': '24_spot_vashnak', 'Athena': '25_spot_athena', 'Raven': '27_spot_raven', 'Māui': '28_spot_maui',
   'Dagda': '29_spot_dagda', 'Erlik Khan': '30_spot_erlik_khan', 'Mictlantecuhtli': '31_spot_mictlantecuhtli',
   'Ra': '38_spot_ra', 'Anubis': '39_spot_anubis', 'Set': '40_spot_set', 'Scáthach': '41_spot_scathach',
-  'Aelvorn': '42_spot_aelvorn', 'Grokhar': '43_spot_grokhar', 'Cthulhu': '34_spot_cthulhu',
-  'Nyarlathotep': '35_spot_nyarlathotep'}
+  'Aelvorn': '42_spot_aelvorn', 'Grokhar': '43_spot_grokhar', 'Morrhuun': '34_spot_morrhuun',
+  'Sarhaith': '35_spot_sarhaith'}
 MAJOR = {'Ra'}  # laid out like a greater god (half-page portrait) despite a lower tier: Amaret's king
 TIER = re.compile(r'· <em>(Greater god|Lesser gods?|Demigods?|Titans?|Heroe?s?)\b')
 NO_SEARCH = {'Set', 'Pan', 'Heng', 'Math', 'Tyche', 'Nike'}  # index: common words, home page only

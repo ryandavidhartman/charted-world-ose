@@ -390,7 +390,7 @@ The order is the Mysteries' answer to the dead, and Galanis would turn it on the
 Greed is the oldest trade in the March, and slavers are greed with rope. The Chain is a nuisance, not a power: kill a cell and another grows. Its master is, I assume, some merchant with a respectable house and a strong stomach, and one day he will be careless.
 
 <div class="truth" markdown="1">
-**The master is not a merchant.** He serves one of Hastur's circles, and the Chain's best captives go to the King, as Hastur's circles call it. Nobody in the Chain has seen his face. See *Gods of the Charted World*, under Hastur.
+**The master is not a merchant.** He serves one of Veshkaal's circles, and the Chain's best captives go to the King, as Veshkaal's circles call it. Nobody in the Chain has seen his face. See *Gods of the Charted World*, under Veshkaal.
 </div>
 
 ### The Sabuti

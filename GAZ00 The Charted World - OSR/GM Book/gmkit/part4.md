@@ -47,7 +47,7 @@ I have now read where their inventions come from. Whoever is dreaming those draw
 A merchant asks one question of any shipyard: who is paying for the ships? A fleet is built by someone who means to sail it. Ys-Morath's ships went under the ice with everything else, and something under the ice is teaching the Corallians to build them again.
 
 <div class="truth" markdown="1">
-**The sleepers are dreaming the ships.** A few Ysari survive under the ice in **Ithaqua's frozen library**, neither dead nor free, and their dreams leak into the waking world. For generations the Observatory has been catching those dreams, and the designs its wizards think are their own are being fed to them. The sleepers mean to finish the Working properly, and they need a fleet ready when they wake.
+**The sleepers are dreaming the ships.** A few Ysari survive under the ice in **Hrimmara's frozen library**, neither dead nor free, and their dreams leak into the waking world. For generations the Observatory has been catching those dreams, and the designs its wizards think are their own are being fed to them. The sleepers mean to finish the Working properly, and they need a fleet ready when they wake.
 </div>
 
 <div class="ledger" markdown="1">
@@ -228,7 +228,7 @@ I have handled cargo in a hurricane with steady hands. My hands were not steady.
 
 ### The man who wrote it
 
-Every sage in Callowmere knows the story, and none of them likes to tell it. The book was written long ago by a sorcerer remembered only as **Alhazred**, who spent years alone in the desert listening to the night, and wrote down what it told him: of the things beneath the world, how they were bound, and how they will come back. He was torn apart in a city street by something no one could see. The book was banned and every copy burned. Not every copy, it seems.
+Every sage in Callowmere knows the story, and none of them likes to tell it. The book was written long ago by a sorcerer remembered only as **Ishmeru the Listener**, who spent years alone in the desert listening to the night, and wrote down every name it told him, and with them: of the things beneath the world, how they were bound, and how they will come back. He died the day a voice in the dark said his own name back to him. The book was banned and every copy burned. Not every copy, it seems.
 
 ### The man who bought it
 
@@ -244,7 +244,7 @@ Osric Pell's clerk, Callowmere, 991 AC. I paid him a month's wages, which was wh
 On the morning of the tenth, the watch found what was left of him in the street outside his house. No one had heard a thing. The watch blamed dogs. His heirs searched the house from cellar to roof, and the book was not in it.
 
 <div class="truth" markdown="1">
-**The book was a true translation.** It was one of the few copies of the Necronomicon to survive the burnings, and it vanished the night Osric Pell died. Where it is now, you decide. Its contents and what reading it does are in *Gods of the Charted World*.
+**The book was a true translation.** It was one of the few copies of the Book of Unspeakable Names to survive the burnings, and it vanished the night Osric Pell died. Where it is now, you decide. Its contents and what reading it does are in *Gods of the Charted World*.
 </div>
 
 <div class="ledger" markdown="1">
@@ -407,7 +407,7 @@ I told her, when she had finished, that I was sorry for her village, and that th
 I have not been home since.
 
 <div class="truth" markdown="1">
-**Some fishing villages trade with the Deep Ones.** From Corallis to the poorer isles of Saltmere, a few villages give brides to the fish-folk of the drowned one in return for gold and good catches. Their children look human until about the age of twenty-one; then they begin to change, and at last go down to the sea. These villages, quiet and prosperous, are the heart of the drowned one's cult. The Deep Ones are in *Gods of the Charted World*.
+**Some fishing villages trade with the Tidewrought.** From Corallis to the poorer isles of Saltmere, a few villages give brides to the fish-folk of the drowned one in return for gold and good catches. Their children look human until about the age of twenty-one; then they begin to change, and at last go down to the sea. These villages, quiet and prosperous, are the heart of the drowned one's cult. The Tidewrought are in *Gods of the Charted World*.
 </div>
 
 <div class="ledger" markdown="1">
@@ -471,7 +471,7 @@ The next morning the wind rose again, and the caravan ran from it, and when it d
 Tariq spent the rest of his life looking for it. Every spring he went into the deep desert with two camels and came out in the autumn with nothing, and every winter he drew a map of where it had been. He drew thirty of them before he died in 985. No two put the city in the same place. His son sold me all thirty for the price of one good camel, and they hang in my counting-house now, side by side, and I have spent more evenings than I will admit trying to make them agree.
 
 <div class="truth" markdown="1">
-**The city was real, and so was the sleeper.** The Great Race were the masters of the world in the godless age, before the gods were born. When their civilization fell, some of them froze themselves in time, and their buried cities lie beneath Qasirah's deep desert, where the moving sands hide and uncover them. A mortal who frees one may be rewarded with knowledge no living sage has. Whether they have any bond with the Unmade is unknown. They are in *Gods of the Charted World*.
+**The city was real, and so was the sleeper.** The Aeonwrights were the masters of the world in the godless age, before the gods were born. When their civilization fell, some of them froze themselves in time, and their buried cities lie beneath Qasirah's deep desert, where the moving sands hide and uncover them. A mortal who frees one may be rewarded with knowledge no living sage has. Whether they have any bond with the Unmade is unknown. They are in *Gods of the Charted World*.
 </div>
 
 <div class="ledger" markdown="1">

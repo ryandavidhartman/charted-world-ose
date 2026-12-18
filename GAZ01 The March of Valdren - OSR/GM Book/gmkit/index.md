@@ -72,7 +72,7 @@ Donnchadh, Prince of Beggars | Donnchadh | Hears everything on the Broad Market 
 Iron Crow, the | Iron Crow; von Raske | Baron Konrad von Raske of Gallowkeep, the Duke's cousin. Mortal, whatever Brannock says. | Baron Konrad von Raske, the Iron Crow
 Talons, the | Talons | The Iron Crow's soldiers. | The Iron Crow
 Mordrecht the Black | Mordrecht | The Iron Crow's wizard, gone to Kestrel's Wagon Garth to answer the voice. | Mordrecht the Black
-Gilded Chain, the | Gilded Chain; the Chain | Slavers in cells along the coast; their master serves one of Hastur's circles. | The Gilded Chain
+Gilded Chain, the | Gilded Chain; the Chain | Slavers in cells along the coast; their master serves one of Veshkaal's circles. | The Gilded Chain
 Sabuti, the | Sabuti | The jackal-headed people of the Sealed Glen, priests and soldiers of Nekhara's gods; their watchers are on the passes. | The Sabuti
 Glen's Tuath, the | Glen's Tuath | Descendants of the Tuath the Sabuti took in 1000 BC, at war with them since 100 BC. | The Corrachs and the Sealed Glen
 Ghazrak | | Chief of the Gloamwood hobgoblins, building a forge. | The Gloamwood
@@ -149,7 +149,7 @@ Ford Day | | The festival of the Song, 1 Embermoon. This year the imperial envoy
 # ---- added in review round 1 ----
 Song of the Hound, the | Song of the Hound; the Song | The Tuath epic of the ford, and what it leaves out. | What the Song leaves out
 Binding, the | Binding | The gods' binding of the Unmade, weakening now: why the Master of the Hunt rides and Kestrel's wizards dream. | Kestrel
-Hastur | | The Unmade the Chain's master serves; the "King" who takes its tithe. | The Gilded Chain
+Veshkaal | | The Unmade the Chain's master serves; the "King" who takes its tithe. | The Gilded Chain
 Arawn | | Lord of the Tuath dead, who shares the dead with Hades. | The House of Keys
 House of Keys, the | House of Keys | The Mysteries' great church in Glasshaven. | Glasshaven, for the referee
 Lantern Hall, the | Lantern Hall | The Grey Lantern's chapter house in Glasshaven, a lantern hung for every knight dead. | Glasshaven, for the referee

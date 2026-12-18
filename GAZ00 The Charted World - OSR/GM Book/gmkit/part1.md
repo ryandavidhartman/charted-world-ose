@@ -107,7 +107,7 @@ The three rules of a Saltmere fishing crew, as my father taught them to me. Free
 
 I am not a superstitious woman. I am a careful one, which costs the same and pays better. So when I tell you that there are things under the world older than any god, understand that I have never seen one, that I half believe them to be sailors' terror, and that I follow every rule the sailors keep about them all the same.
 
-Every port has its own word for them. Fishermen speak of the drowned one, northern whalers of the wind that walks, miners of something in the roots that should not be dug for. The sages, who like one word where a dozen will do, call them all **the Unmade**: the things of the drowned deep and the endless night, the killing ice and the fire under the mountains, which were here before the Maker built on top of them.
+Every port has its own word for them. Fishermen speak of the drowned one, northern whalers of the long winter, miners of something in the roots that should not be dug for. The sages, who like one word where a dozen will do, call them all **the Unmade**: the things of the drowned deep and the endless night, the killing ice and the fire under the mountains, which were here before the Maker built on top of them.
 
 ### Not gods
 
@@ -144,7 +144,7 @@ A kahuna of Kanaloa, in Corallis, when I asked what the drowned one is called, 9
 The northern circles that serve the worst of them will not name it even among themselves. They call it the King, and I am told that even that is a risk.
 
 <div class="truth" markdown="1">
-**Names have power.** Whenever one of the Unmade is named aloud, there is a 5% chance it hears, and it sends its servants to kill the speaker. Hastur, the one called the King, hears far more keenly: 25%. Hesper's caution has kept her alive.
+**Names have power.** Whenever one of the Unmade is named aloud, there is a 5% chance it hears, and it sends its servants to kill the speaker. Veshkaal, the one called the King, hears far more keenly: 25%. Hesper's caution has kept her alive.
 </div>
 
 <div class="truth" markdown="1">
@@ -152,14 +152,14 @@ The names Hesper will not write, for the referee:
 
 | What folk call it | Its name |
 | --- | --- |
-| The drowned one, the Dreamer in the Deep | Cthulhu |
-| The King, the Unspeakable | Hastur |
-| The wind that walks | Ithaqua |
-| The Living Flame | Cthuga |
-| The Black Goat of the Woods | Shub-Niggurath |
-| The gate, the Key | Yog-Sothoth |
-| The Center of All Things | Azathoth |
-| The Messenger, the one of many faces | Nyarlathotep |
+| The drowned one, the Dreamer Drowned | Morrhuun |
+| The King, the Unspeakable | Veshkaal |
+| The long winter | Hrimmara |
+| The Living Flame | Ozmaar |
+| The Mother Beneath the Wood | Ishvarra |
+| The gate, the Key | Ennuvar |
+| The Heart of Nothing | Hazruun |
+| The Messenger, the one of many faces | Sarhaith |
 
 Their statistics, cults and servant races are in *Gods of the Charted World*, under *The Unmade*.
 </div>
@@ -335,9 +335,9 @@ But I will grant you this, since you are far away and the queen does not read my
 
 The gods won. That much every temple agrees on. But they could not kill what they fought, any more than you can kill the sea, so they did what every story says: they locked it away. The sages call it **the Binding**. Here is what I have been able to learn of where the locks are, and I give it to you without the names, for reasons I have already explained.
 
-The drowned one was drowned: sunk in a city under the Sea of Ashmaw, south of my own islands, where it is said to dream. The Black Goat of the Woods was chained in caverns under the earth, in the country we now call the Shattered Reach; how that country came to be shattered is told in *The Day the Ground Opened*. The King could not be held within the world at all, and was cast out beyond the stars. The Living Flame was sealed away in a realm of fire, though the Corallians say it keeps a door in a volcano on the Isle of Ashmaw, and I have never sailed close enough to find out. The gate was shut.
+The drowned one was drowned: sunk in a city under the Sea of Ashmaw, south of my own islands, where it is said to dream. The Mother Beneath the Wood was chained in caverns under the earth, in the country we now call the Shattered Reach; how that country came to be shattered is told in *The Day the Ground Opened*. The King could not be held within the world at all, and was cast out beyond the stars. The Living Flame was sealed away in a realm of fire, though the Corallians say it keeps a door in a volcano on the Isle of Ashmaw, and I have never sailed close enough to find out. The gate was shut.
 
-Not every lock caught. The wind that walks never slept in the first place, and could not be caught; it keeps the frozen north, and the northern whalers know better than to ask its leave. The Center of All Things never rose at all, which the sages say is the only reason any of us are here. And the Messenger, the one of many faces, slipped away in the confusion and walks free to this day. I mention that one last, because it is the one that keeps me awake.
+Not every lock caught. The long winter never slept in the first place, and could not be caught; it keeps the frozen north, and the northern whalers know better than to ask its leave. The Heart of Nothing never rose at all, which the sages say is the only reason any of us are here. And the Messenger, the one of many faces, slipped away in the confusion and walks free to this day. I mention that one last, because it is the one that keeps me awake.
 
 <div class="voice" markdown="1">
 Every story I know ends with the monster in the pit. My grandmother asked me once who keeps the key. I said the gods. She asked me who keeps the gods.
@@ -362,7 +362,7 @@ The dwarf's guard, as I left, 994 AC. Unasked, and so free.
 The watches I wrote of in *The Watch No One Remembers* were set over these seals, or so I believe. The gods won their war and locked the doors, and then they asked us to stand guard. Most of us have forgotten what we are guarding. The doors have not.
 
 <div class="truth" markdown="1">
-**The Binding is weakening.** It does not hold the Unmade by force alone: every rite their cults perform frays it a little, and one seal, over the Black Goat's prison, has already been dug up and lost. In 1000 AC the Binding is weaker than it has been since the war. Hesper does not know this; almost no one does.
+**The Binding is weakening.** It does not hold the Unmade by force alone: every rite their cults perform frays it a little, and one seal, over Ishvarra's prison, has already been dug up and lost. In 1000 AC the Binding is weaker than it has been since the war. Hesper does not know this; almost no one does.
 </div>
 
 <div class="ledger" markdown="1">
@@ -371,7 +371,7 @@ The watches I wrote of in *The Watch No One Remembers* were set over these seals
 
 **Who would kill to keep it.** The cults, who want the seals forgotten; temples that would rather not admit their gods are younger than the world.
 
-**Echoes.** The Shattered Reach (the broken prison); Corallis and Saltmere (the drowned one, the Isle of Ashmaw); the Fjordlands (the wind that walks); Veyrecourt (wizards who study the gate); every land's creation myth.
+**Echoes.** The Shattered Reach (the broken prison); Corallis and Saltmere (the drowned one, the Isle of Ashmaw); the Fjordlands (the long winter); Veyrecourt (wizards who study the gate); every land's creation myth.
 
 </div>
 <div class="lcol" markdown="1">
@@ -588,7 +588,7 @@ There is one more story, and I set it down only as a rumor. In more ports than I
 I do not know what to make of it. But I have noticed that the sailors' tales of the one of many faces, the Messenger, the one that slipped away from the war, begin to sound very like it.
 
 <div class="truth" markdown="1">
-**The rumor is true.** The Messenger is Nyarlathotep, the one of the Unmade that walks free, and it is at work in several lands in 1000 AC behind faces no one suspects. The secrets register gives them; *The Forgetting* tells what it did with one of them before.
+**The rumor is true.** The Messenger is Sarhaith, the one of the Unmade that walks free, and it is at work in several lands in 1000 AC behind faces no one suspects. The secrets register gives them; *The Forgetting* tells what it did with one of them before.
 </div>
 
 ### How would you know?

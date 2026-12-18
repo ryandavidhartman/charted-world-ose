@@ -64,8 +64,8 @@ I am less sure than I sound. I have learned, writing this ledger, that the guess
 <div class="answers" markdown="1">
 Canon leaves the stolen Sign's fate open. Choose one; the evidence above fits both.
 
-1. **In a Veyrecourt vault.** The elves got the Sign home before the ground opened. When they vanished it lay in the ruins of their valley until a human wizard's family dug it up, centuries later, and kept it as an elven curiosity. The warm stone was the true Sign, and in 997 a wizard-prince bought it knowing what it was. What he means to do with a seal that once held the Black Goat is yours to choose.
-2. **In the lich's tower.** Ulzhai-Khan found the Sign in the canyons where the elves fell, and has kept it ever since in his tower above the Black Goat's prison: as a hold over the thing below, and a gift his master Hastur might prize. The warm stone was a fake, and the prince who sold it and the servant who bought it were both his.
+1. **In a Veyrecourt vault.** The elves got the Sign home before the ground opened. When they vanished it lay in the ruins of their valley until a human wizard's family dug it up, centuries later, and kept it as an elven curiosity. The warm stone was the true Sign, and in 997 a wizard-prince bought it knowing what it was. What he means to do with a seal that once held Ishvarra is yours to choose.
+2. **In the lich's tower.** Ulzhai-Khan found the Sign in the canyons where the elves fell, and has kept it ever since in his tower above Ishvarra's prison: as a hold over the thing below, and a gift his master Veshkaal might prize. The warm stone was a fake, and the prince who sold it and the servant who bought it were both his.
 
 Whether a recovered Sign could be set back over the prison, and who could do it, is for the referee. No living priest knows how the Signs were made.
 </div>
@@ -158,7 +158,7 @@ I would rather it were Set. A god who bargains can be outbid. I have not yet wri
 Canon leaves the power behind the Black Weaver open; the evidence fits all three answers. Whichever is true, the pharaoh serves it, and Queen Tiyanet is Set's centuries-old daughter, a vampire and giant spider in human form; the god's cult-name is hers.
 
 1. **Set, truly.** The most willing of his starved pantheon to bargain, Set has found a pharaoh to feed him, and the Minions of Set on the quay are his. The queen studies Nekhara's fall to learn how a people is taught to forget, so that Amaret will forget Ra and the rest, and remember only her father.
-2. **Nyarlathotep, wearing his face.** The Messenger that wore the faceless pharaoh now wears a god; the queen's hymns are from its own reign. Set is a starved husk whose name and Minions it borrows. The queen gathers the Sabuti record, the only eyewitness account of that face, so that it will not survive. Whether she knows whom she prays to is the referee's choice.
+2. **Sarhaith, wearing his face.** The Messenger that wore the faceless pharaoh now wears a god; the queen's hymns are from its own reign. Set is a starved husk whose name and Minions it borrows. The queen gathers the Sabuti record, the only eyewitness account of that face, so that it will not survive. Whether she knows whom she prays to is the referee's choice.
 3. **Both.** Set sold himself to the Messenger long ago, and is now the mask it wears by consent. Prayers to Set feed him, and through him it; neither would say which is master.
 </div>
 
@@ -245,7 +245,7 @@ What I am sure of is this: all three of them are counting, and all three counts 
 <div class="answers" markdown="1">
 Canon says only that in 1000 AC the Binding is weakening, as cult rites fray it (*Gods of the Charted World*, The Unmade). How fast, and what fails first, is the referee's. Choose one.
 
-1. **The Black Goat's prison first.** Its Vaelstone is already gone (*The Missing Seal*), and the dwarves' tremors are its spawn testing the lesser seals. The rising comes with the orc war of the Shattered Reach, around 1020 AC, and Durgash, whose ambitions it already feeds in dreams (*The Broken Middle*), is its herald, whether he knows it or not.
+1. **Ishvarra's prison first.** Its Vaelstone is already gone (*The Missing Seal*), and the dwarves' tremors are its spawn testing the lesser seals. The rising comes with the orc war of the Shattered Reach, around 1020 AC, and Durgash, whose ambitions it already feeds in dreams (*The Broken Middle*), is its herald, whether he knows it or not.
 2. **The drowned city first.** The cult of the southern villages performs the great rites, and the loss book counts its practice. When the stars are right, at a time the referee chooses, the drowned one sends an aspect into the world, or the city itself rises from the Sea of Ashmaw.
 3. **Slowly, everywhere.** No prison breaks in this generation. The Binding frays a little more each year, aspects and servants slip through more often, and every warden's count keeps rising. The Unmade can wait; they were here first.
 </div>
