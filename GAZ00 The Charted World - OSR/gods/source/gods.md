@@ -63,9 +63,15 @@ Many of these gods were once worshipped by real peoples, and some still are. The
 
 ### Ascended Gods
 
-Some referees prefer a cosmology in which divine power belongs to mortals who earned their place through great quests. They can treat each god in this book as an Immortal wearing a mask that a particular people recognizes, and the Unmade as the servants of Entropy. The rest of the book assumes the cosmology above: the Maker, the Unmade, and gods born of prayer.
+Some referees prefer a cosmology in which divine power is something mortals earn, not something prayer makes. They can treat each god in this book as a hero or sorcerer of the first age who climbed to godhood through a great quest, and whom a particular people came to know under its own names and faces. The Unmade then become the opposite road: the powers of ruin and undoing, chaos and entropy, that were never made and never meant to be, and that the Maker's work was set against. The rest of the book assumes the cosmology above: the Maker, the Unmade, and gods born of prayer.
 
 <!-- plate: 260_plate_shape_of_the_world.png -->
+
+### Acknowledgments
+
+The Charted World draws on the myths and religions of the world's peoples, and on the adventure fiction of Robert E. Howard, Jack Vance, Fritz Leiber and H. P. Lovecraft. Its places, peoples and histories are its own. The Gods book retells real pantheons with statistics and prose written for this setting.
+
+This book is not affiliated with, endorsed by or sponsored by Wizards of the Coast. Dungeons & Dragons is a trademark of Wizards of the Coast.
 
 ## Using Deities in Play
 
@@ -146,28 +152,28 @@ This is a house rule new to this book. A cleric or druid may use their god's fav
 
 Each region has a home pantheon, listed here alphabetically with the chapter that describes it. Three pantheons are new to this book, and so is the shadow elves' god.
 
-| Region | Chapter | Source |
-| --- | --- | --- |
-| Amaret, and the Sabuti of Valdren | *The Gods of Amaret* (Egyptian, starved) | *D&DG* |
-| Aurelion | *The Gods of Aurelion* | *D&DG* |
-| Caelanthe | *The Gods of Veyrecourt and Caelanthe*: the Lords of Order and the Four Courts | New, this book |
-| Callowmere | *The Gods of Callowmere*, and temples to the gods of many lands | Phoenician and Carthaginian myth |
-| Clans of Tavoruk | *The Gods of the Tavoruk Clans* | *D&DG* (American Indian) |
-| Corallis | *The Gods of Corallis* (Hawaiian) | New, this book |
-| Deepcairn | *Nonhumans' Deities*: the dwarven gods | *D&DG* |
-| The Five Hollows | *Nonhumans' Deities*: the halfling gods | *D&DG* |
-| Gnome communities | *Nonhumans' Deities*: the gnome gods | *D&DG* |
-| Kesaria | *The Lords of Death*: the Judge of the Dead and Kesaria's other gods | *D&DG* (Indian) |
-| Mistveil Isles, the Xocani and the Tolmani | *The Gods of the Mistveil Isles* | *D&DG* (Central American) |
-| Qasirah | *The Gods of Qasirah* | New, this book |
-| Saltmere Compact | *The Gods of Aurelion*, favoring Poseidon and Hermes; the elven and dwarven gods; Maldredism (Ptah, in *The Gods of Amaret*) | *D&DG* |
-| The Shadow Elves | *Nonhumans' Deities*: Aelvorn | New, this book |
-| The Shattered Reach | *Nonhumans' Deities*: the humanoid gods | *D&DG* |
-| Skaldmark, Vesthavn, Austrheim, Sundvik | *The Gods of Skaldmark* | *D&DG* |
-| Sylvaine | *Nonhumans' Deities*: the elven gods | *D&DG* |
-| Torghul Khanate | *The Gods of the Torghul* | New, this book |
-| Valdren | *The Gods of Aurelion* for the Aurelian nobility; *The Gods of the Tuath* among the Tuath | *D&DG* |
-| Veyrecourt | *The Gods of Veyrecourt and Caelanthe*: pacts, not priests | New, this book |
+| Region | Chapter |
+| --- | --- |
+| Amaret, and the Sabuti of Valdren | *The Gods of Amaret* (Egyptian, starved) |
+| Aurelion | *The Gods of Aurelion* |
+| Caelanthe | *The Gods of Veyrecourt and Caelanthe*: the Lords of Order and the Four Courts |
+| Callowmere | *The Gods of Callowmere*, and temples to the gods of many lands |
+| Clans of Tavoruk | *The Gods of the Tavoruk Clans* |
+| Corallis | *The Gods of Corallis* (Hawaiian) |
+| Deepcairn | *Nonhumans' Deities*: the dwarven gods |
+| The Five Hollows | *Nonhumans' Deities*: the halfling gods |
+| Gnome communities | *Nonhumans' Deities*: the gnome gods |
+| Kesaria | *The Lords of Death*: the Judge of the Dead and Kesaria's other gods |
+| Mistveil Isles, the Xocani and the Tolmani | *The Gods of the Mistveil Isles* |
+| Qasirah | *The Gods of Qasirah* |
+| Saltmere Compact | *The Gods of Aurelion*, favoring Poseidon and Hermes; the elven and dwarven gods; Maldredism (Ptah, in *The Gods of Amaret*) |
+| The Shadow Elves | *Nonhumans' Deities*: Aelvorn |
+| The Shattered Reach | *Nonhumans' Deities*: the humanoid gods |
+| Skaldmark, Vesthavn, Austrheim, Sundvik | *The Gods of Skaldmark* |
+| Sylvaine | *Nonhumans' Deities*: the elven gods |
+| Torghul Khanate | *The Gods of the Torghul* |
+| Valdren | *The Gods of Aurelion* for the Aurelian nobility; *The Gods of the Tuath* among the Tuath |
+| Veyrecourt | *The Gods of Veyrecourt and Caelanthe*: pacts, not priests |
 
 No land honors the Unmade. They are served only by hidden cults, which can be found anywhere; see The Unmade.
 
@@ -181,21 +187,21 @@ Gods live on prayer, and these gods lost nearly all of theirs. They survive on w
 
 ### The faith in play
 
-**One city, one god.** Every Amareti city has a single patron god with a great temple. Other gods may be honored there, but only in lesser shrines. Ra's sun-temple in the capital stands above them all, and its high priest is the pharaoh.
+**One city, one god.** Every Amareti city is sworn to a single patron god, whose great temple dominates its skyline. Other gods are honored there in lesser shrines. Ra's sun-temple in the capital stands above them all, and its high priest is the pharaoh himself.
 
-**Temples.** Every temple follows the same plan: a long walled enclosure with one great gate between two pylons carved with the god's symbol, and a few hidden doors. Inside is a public hall whose walls tell the god's story in carved pictures; the god's image is never shown there. Behind the hall is the sanctuary, where the image stands, made of the finest material the temple can afford. A garden lies beside every temple, and the priests bathe in its pool every day. Only priests may enter the sanctuary. If a temple is desecrated, it loses all holiness until it is purified, and its priests regain no spells above 2nd level there.
+**Temples.** Amareti temples follow one plan: a walled enclosure entered through a single gate between two pylons carved with the god's sign, and a few hidden doors the priests use. Within lies a public hall whose walls tell the god's story in carved pictures; the god's image is never shown there. Behind it is the sanctuary, which holds the image in the finest material the temple can afford, and only priests may enter. A garden with a pool lies beside every temple, and the priests bathe in it daily. A desecrated temple loses its holiness until it is purified, and its priests regain no spells above 2nd level there.
 
 **Clerics.** Amareti clergy rise through the temple's ranks. Clerics of 1st to 3rd level serve the people with healing, knowledge, and counsel; clerics of 4th to 6th level serve the temple as messengers, guards, and keepers of the rites; higher clerics govern. Every cleric wears white somewhere in their dress, and to be stripped of white is a disgrace that only a quest of atonement can wash away. Clerics of 4th level and higher shave their heads or wear their hair long and braided, as their temple's custom dictates. Every high priest of 11th level or higher takes a consort-priest, who keeps the temple's records and rules it in the high priest's absence.
 
-**Offerings.** An Amareti cleric who wishes to rise a level must give the temple gold equal to the experience points needed, as a sign of devotion. The referee may waive this outside Amaret, where the faith is too poor to demand it.
+**Offerings.** An Amareti cleric who wishes to rise a level gives the temple gold equal to the experience points needed, as a token of devotion. The referee may waive this outside Amaret, where the faith is too poor to ask it.
 
-**Peace among the gods.** Ra keeps the peace of his pantheon. Its gods do not fight one another directly: when their faiths quarrel, their clerics settle it, and the gods take no hand unless Ra himself is laid low.
+**Peace among the gods.** Ra keeps the peace among his people. The gods do not fight one another directly: when their faiths quarrel, their clerics settle it, and the gods stay out of it unless Ra himself is laid low.
 
-**Holy symbols.** Amareti clerics carry a plain ankh as their holy symbol, along with their own god's sign.
+**Holy symbols.** Every Amareti cleric carries a plain ankh, together with the sign of their own god.
 
 ### The starved gods
 
-This is a house rule new to this book. The gods of Amaret are weaker than their old myths describe them, because so few mortals still pray to them. Each counts **one tier lower** than its rank in the book: Ra, Osiris, Isis, Thoth, Ptah, Set, and Geb are lesser gods, and the book's lesser gods are demigods. Their hit points are three-quarters of the book's, and their spell immunity is 25 points lower. Apshai, already a demigod, keeps his tier but has lost a quarter of his hit points. The stat blocks below already include these changes.
+This is a house rule new to this book. The gods of Amaret are weaker than their old myths describe them, because so few mortals still pray to them. Each counts **one tier lower** than its rank in the book: Ra, Osiris, Isis, Thoth, Ptah, Set, and Geb are lesser gods, and the book's lesser gods are demigods. Their hit points are three-quarters of the book's, and their spell immunity is 25 points lower. Khepri, already a demigod, keeps his tier but has lost a quarter of his hit points. The stat blocks below already include these changes.
 
 **Anubis is the exception.** The Sabuti of Valdren never stopped worshipping him, under the name Inpu, and so he alone stands at his full strength.
 
@@ -219,11 +225,11 @@ AC −3 \[22\], HD 24 (300 hp), Att none; see Powers, THAC0 4 \[+15\], MV 240' (
 
 **Casts as:** cleric 20, magic-user 19; fights as fighter 16. **Spheres:** the sun, kingship, order among the gods. **Symbol:** a sun disk encircled by a serpent. **Worshippers:** the pharaoh and the people of Amaret; every Amareti greets him at sunrise. **Spell immunity:** 55%.
 
-Ra is the king of the gods and the sun itself. By day he sails across the sky in his sun-barge; by night he sails through the land beneath the world, fighting the serpent Apep so that the sun may rise again. He appears as a man with a hawk's head crowned with the sun disk, or as a great hawk. Amaret's pharaohs rule as the Son of Ra, and his sun-temple is the greatest building on the Isle of Daybreak.
+Ra is the sun and the king of the gods. By day he crosses the sky in his barge; by night he sails the land beneath the world and fights the serpent Apep, so that the dawn may come. He walks as a hawk-headed man crowned with the sun disk, or flies as a great hawk. Amaret's pharaohs rule as the Son of Ra, and his sun-temple is the greatest building on the Isle of Daybreak.
 
-**Powers.** Ra is surrounded by a permanent *anti-magic shell* that stops other beings' spells but lets him cast his own. He can bring the light of full day to any place he wishes. In battle he shoots two rays of searing heat from his hands each round, each dealing 4d10 damage at a range of 1,500'; nothing can negate them. He can change shape at will. As a shrunken lesser god, he can be harmed only by +2 or better weapons.
+**Powers.** A permanent *anti-magic shell* surrounds Ra, stopping other beings' spells but not his own. He can bring the light of full day to any place he chooses. In battle he looses two rays of searing heat from his hands each round, each dealing 4d10 damage at a range of 1,500', and nothing can negate them. He changes shape at will. As a shrunken lesser god, he can be harmed only by +2 or better weapons.
 
-**The sun-barge.** Ra travels in a great war galley made from part of the sun, called the *Matet*; at night it becomes a simple barge, the *Semktet*. It moves at 240' (80') through air or water, is wreathed in flames that deal 40 damage to anything that touches it, and is never affected by magic.
+**The sun-barge.** Ra travels in a war galley hewn from a piece of the sun, the *Matet*, which becomes a plain barge, the *Semktet*, at night. It moves at 240' (80') through air or water, is wreathed in flames that deal 40 damage to anything touching it, and cannot be affected by magic.
 
 **Clerics.** Must be Neutral. Favored weapon: mace. Ra's high priest is always the pharaoh. Each dawn and dusk, his clerics greet and mourn the sun with chanted hymns, and they may never let a day pass without seeing the sunrise.
 
@@ -253,9 +259,9 @@ AC −2 \[21\], HD 24 (300 hp), Att 2 × scepter (3d10 +12), THAC0 4 \[+15\], MV
 
 **Casts as:** cleric 20, druid 14, magic-user 20; fights as ranger 16; bard 15. **Spheres:** the dead, rebirth, the harvest, the green earth. **Symbol:** the white crown. **Worshippers:** farmers, the dying, and every Amareti at their funeral. **Spell immunity:** 55%.
 
-Osiris is the lord and protector of the dead and the god of the grain that dies and grows again. He was murdered by his brother Set and brought back by Isis's magic, and since then he has ruled the land beneath the world, where the dead are judged. He appears as a muscular man with green skin, wearing the white crown and carrying the crook and the flail. He is second only to Ra and rules in Ra's absence. Osiris sits among the gods of the dead of many peoples; the souls of the dead who honored the gods of Amaret come to his hall to be judged.
+Osiris is lord of the dead and of the grain that dies and grows again. His brother Set murdered him and Isis's magic brought him back, and he has ruled the land beneath the world ever since, where the dead are judged. He appears as a broad, green-skinned man in the white crown, with the crook and the flail. He is second only to Ra and rules in his absence. He sits among the gods of the dead of many peoples, and the souls of those who honored the gods of Amaret come to his hall to be judged.
 
-**Powers.** Anyone who touches Osiris's body in battle must save vs. death or die. Plants and anything made from plants have no effect on him, and he can make any plant shrink or grow at will. He can change shape at will and can use any weapon, even one magically bound to its owner. He can raise the dead, no matter how long they have been dead. His crown shows him all invisible things and illusions for what they are, and cancels any spell of 4th level or lower cast at him (no save). His scepter works as a *rod of cancellation* with unlimited charges and strikes for 3d10 +12. As a shrunken lesser god, he can be harmed only by +2 or better weapons.
+**Powers.** Anyone who touches Osiris in battle must save vs. death or die. Plants, and anything made from plants, cannot affect him, and he can make any plant shrink or grow at will. He changes shape at will, can use any weapon, even one magically bound to its owner, and can raise the dead however long they have lain. His crown shows him every invisible thing and illusion as it truly is, and cancels without a save any spell of 4th level or lower cast at him. His scepter works as a *rod of cancellation* with unlimited charges and strikes for 3d10 +12. As a shrunken lesser god, he can be harmed only by +2 or better weapons.
 
 **Clerics.** Must be Lawful. Favored weapon: flail. Osiris watches his clerics closely: when one does a great deed for the faith, there is a 5% chance he grants them a *wish*.
 
@@ -285,9 +291,9 @@ AC −2 \[21\], HD 24 (225 hp), Att 3 attacks every 2 rounds × touch (1d10), TH
 
 **Casts as:** cleric 20, magic-user 20 (top row, unlimited; see Powers); fights as fighter 10. **Spheres:** magic, fertility, healing, motherhood. **Symbol:** an ankh and a star. **Worshippers:** mothers, healers, and all who work magic. **Spell immunity:** 65%.
 
-Isis is the great enchantress, the wife of Osiris and the mother of Horus. When Set murdered Osiris and scattered his body, she searched the world for the pieces and used her magic to bring him back to life. She appears as a beautiful woman in a close-fitting gown. In Amaret, women pray to her in childbirth and wizards honor her as the mistress of every spell.
+Isis is the great enchantress, wife of Osiris and mother of Horus. When Set killed Osiris and scattered his body, she searched the world for the pieces and sang him back to life. She appears as a beautiful woman in a close-fitting gown. In Amaret women pray to her in childbirth, and wizards honor her as the mistress of every spell.
 
-**Powers.** Isis can cast any spell as a 20th-level caster, as often as she wishes. Her headdress lets her speak with any god of her pantheon at any time. She makes charms as no other being can, each of which protects against the effects of one spell. She gives them on a whim to beings she favors, most often (5%) to a mortal who has just created a new spell or magic item. As a shrunken lesser god, she can be harmed only by +2 or better weapons.
+**Powers.** Isis can cast any spell as a 20th-level caster, as often as she likes. Her headdress lets her speak to any god of her pantheon at any time. She makes charms no other being can, each protecting against the effects of one spell, and gives them on a whim to those she favors, most often (5%) to a mortal who has just created a new spell or magic item. As a shrunken lesser god, she can be harmed only by +2 or better weapons.
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: staff. Amareti court wizards often take a priestess of Isis as an adviser.
 
@@ -309,11 +315,11 @@ AC −2 \[21\], HD 19 (270 hp), Att 2 × spear (3d12 +14) or sword (3d10 +14), T
 
 **Casts as:** magic-user 16; fights as paladin 19. **Spheres:** vengeance, rightful kingship, the sky, war. **Symbol:** a hawk. **Worshippers:** kings, soldiers, and anyone seeking just vengeance. **Spell immunity:** 50%.
 
-Horus is the son of Osiris and Isis, who avenged his father by defeating Set. He appears as a muscular man with a hawk's head. He is the patron of rightful kings, and Amaret's pharaohs claim him as their ancestor as well as Ra.
+Horus is the son of Osiris and Isis, who avenged his father by defeating Set. He appears as a muscular, hawk-headed man. He is the patron of rightful kings, and Amaret's pharaohs claim him as an ancestor as well as Ra.
 
-**Powers.** Horus triples the power of any weapon or magic item he uses. His *wand of fire* shoots fireballs of 18d6 in his hands. He can cast *monster summoning VI*, change shape, and use *project image* at will. His +3 sword strikes for 3d10 +14 and cancels any spell of 5th level or lower cast at him. His 30' spear strikes for 3d12 +14 and kills any shapechanged creature it hits (no save). In other hands, the sword is only +1 (1d10, canceling spells of 1st and 2nd level) and the spear only paralyzes shapechangers. The first blow of any weapon used against him has no effect. As a demigod, he can be harmed only by +1 or better weapons.
+**Powers.** Whatever weapon or magic item Horus wields has three times its normal power. In his hands his *wand of fire* shoots fireballs of 18d6. At will he casts *monster summoning VI*, changes shape and uses *project image*. His +3 sword strikes for 3d10 +14 and cancels any spell of 5th level or lower cast at him; his 30' spear strikes for 3d12 +14 and kills any shapechanged creature it hits (no save). In other hands the sword is only +1 (1d10, canceling spells of 1st and 2nd level) and the spear merely paralyzes shapechangers. The first blow of any weapon used against him has no effect. As a demigod, he can be harmed only by +1 or better weapons.
 
-When a Lawful mortal seeks righteous revenge, there is a 5% chance Horus helps by raising all their ability scores to 19 until the deed is done.
+When a Lawful mortal pursues righteous vengeance, there is a 5% chance Horus helps, raising all their ability scores to 19 until the deed is done.
 
 **Clerics.** Must be Lawful. Favored weapon: spear. They wear hawk feathers and may never let a wrong to their temple go unavenged.
 
@@ -333,9 +339,9 @@ AC −4 \[23\], HD 24 (290 hp), Att 1 × scepter (death at a touch), THAC0 4 \[+
 
 **Casts as:** magic-user 30 and illusionist 30 (top row); fights as fighter 5. **Spheres:** knowledge, writing, magic, records, wisdom. **Symbol:** an ibis. **Worshippers:** scribes, scholars, and seekers of knowledge. **Spell immunity:** 65%.
 
-Thoth was the teacher of the gods and knows everything that can be known, magic above all. He appears as a man with the head of an ibis, carrying a scribe's palette. He is Amaret's chief patron, and his temple libraries hold the kingdom's memory, including some of what the rest of the world forgot. Scholars from every land would give a great deal to read them.
+Thoth taught the other gods, and knows everything that can be known, magic above all. He appears as an ibis-headed man with a scribe's palette. He is Amaret's chief patron, and his temple libraries hold the kingdom's memory, including some of what the rest of the world forgot. Scholars from every land would give a great deal to read them.
 
-**Powers.** Thoth knows at once whenever new knowledge appears in the world: a new spell, a new device, a new discovery. His spells always deal the maximum possible damage (saves still apply). Once per round he can negate any magical or physical force he has met before, within 300'; since he has been attacked by a *fireball* in the past, fireballs simply fail near him. His scepter delivers a *death spell* at a touch. He owns three books that hold all clerical, magical, and divine knowledge. They have been stolen several times, and the thieves always regretted it. As a shrunken lesser god, he can be harmed only by +2 or better weapons.
+**Powers.** Thoth knows at once whenever new knowledge enters the world: a new spell, a new device, a new discovery. His spells always deal their maximum damage (saves still apply). Once per round he can negate any magical or physical force he has met before, within 300'; he was once struck by a *fireball*, so fireballs fail near him. His scepter delivers a *death spell* at a touch. He owns three books that hold all clerical, magical and divine knowledge. They have been stolen more than once, and the thieves always regretted it. As a shrunken lesser god, he can be harmed only by +2 or better weapons.
 
 **Clerics.** Any alignment. Favored weapon: staff. Every temple of Thoth keeps a library, and every one of his clerics must copy one book a year for it.
 
@@ -365,11 +371,11 @@ AC −4 \[23\], HD 24 (290 hp), Att 2 × Scepter of the Gods (1d100 +9), THAC0 4
 
 **Casts as:** cleric 20, magic-user 25; fights as fighter 14. **Spheres:** creation, craft, building, journeys between worlds. **Symbol:** a bull. **Worshippers:** builders, sculptors, and craftsmen. **Spell immunity:** 45%.
 
-Amareti legend says Ptah shaped the world and made the other gods, though he is not really one of them and goes his own way. He appears as a small, bald man whose eyes reflect the stars, and he exudes a feeling of great power. He loves new ideas and well-made things. In Amaret he is honored by name. In the Saltmere Compact, the Maldredists receive his spells without knowing his name, because their prophet Maldred was his agent and the name was lost.
+Amareti legend says Ptah shaped the world and made the other gods, though he is not truly one of them and goes his own way. He appears as a small, bald man whose eyes hold the stars, and he gives off a sense of great power. He loves new ideas and well-made things. In Amaret he is honored by name. In the Saltmere Compact the Maldredists receive his spells without knowing it, because their prophet Maldred was his agent and the name was lost.
 
-**Powers.** Ptah's gaze can force one being per round out of this world, to any plane he chooses (save vs. spells at −6). He can teleport anywhere without error, and nothing limits how fast he can travel. He never wears armor and fights with the **Scepter of the Gods**, which tells him his enemy's weaknesses, cancels one spell or magic item used against it each round, and strikes for 1d100 +9. As a shrunken lesser god, he can be harmed only by +2 or better weapons.
+**Powers.** Ptah's gaze can drive one being per round out of this world, to any plane he chooses (save vs. spells at −6). He teleports anywhere without error, as fast as he likes. He wears no armor and fights with the **Scepter of the Gods**, which tells him his enemy's weaknesses, cancels one spell or magic item used against it each round, and strikes for 1d100 +9. As a shrunken lesser god, he can be harmed only by +2 or better weapons.
 
-When a mortal creates a very useful device, there is a 5% chance Ptah rewards them with a **thet**, an amulet with 2d6 charges that either projects an *anti-magic shell* that does not stop its wearer's own spells, or makes the wearer ethereal once a week. The chance rises to 10% for his worshippers and 15% for his clerics.
+When a mortal builds a truly useful device, there is a 5% chance Ptah rewards them with a **thet**, an amulet with 2d6 charges that either projects an *anti-magic shell* that does not stop its wearer's own spells, or turns the wearer ethereal once a week. The chance rises to 10% for his worshippers and 15% for his clerics.
 
 **Clerics.** Must be Lawful. Favored weapon: hammer. Maldredist clerics count as Ptah's clerics for all purposes, though they cannot name him.
 
@@ -399,9 +405,9 @@ AC −2 \[21\], HD 24 (300 hp), Att 3 attacks every 2 rounds × bite (3d10), THA
 
 **Casts as:** cleric 20, magic-user 20; fights as paladin 12. **Spheres:** the dead, tombs, funerals, the guarding of souls. **Symbol:** a black jackal. **Worshippers:** the dying and their families, embalmers, the Sabuti. **Spell immunity:** 80%.
 
-Anubis is the guardian of the dead, who collects their souls and leads them to Osiris's hall, and the keeper of tombs. He appears as a man with the head of a black jackal. Unlike the other gods of Amaret, he never lost his worshippers: the Sabuti of the Sealed Glen in Valdren, a jackal-headed people, have honored him for thousands of years as **Inpu**, and so he alone stands at his full strength. The Sabuti believe they are his children.
+Anubis guards the dead: he collects their souls and leads them to Osiris's hall, and he keeps the tombs. He appears as a man with the head of a black jackal. Unlike the other gods of Amaret, he never lost his worshippers. The jackal-headed Sabuti of the Sealed Glen in Valdren have honored him for thousands of years as **Inpu**, and believe they are his children, so he alone stands at his full strength.
 
-**Powers.** Anubis can animate any statue of himself, cast two *charm monster* spells at once, change shape at will, and blink short distances like a blink dog. He hates thieves: if a tomb with his image in it is being robbed, there is a 5% chance he comes to kill the robbers, or 10% if the tomb was consecrated to him by a cleric of 10th level or higher with an offering of 50,000 gp in gems. When a cleric raises someone who worshipped the gods of Amaret from the dead, there is a 20% chance Anubis is angered, and the cleric must undertake a quest to increase his cult's power (no save). He likes best to bite his enemies, for 3d10.
+**Powers.** Anubis brings any statue of himself to life, casts two *charm monster* spells at once, changes shape at will, and teleports short distances. He hates tomb-robbers: if a tomb holding his image is being robbed, he has a 5% chance of coming to kill the thieves, or 10% if a cleric of 10th level or higher dedicated the tomb to him with an offering of 50,000 gp in gems. When a cleric raises someone who worshipped the gods of Amaret, there is a 20% chance Anubis is angered, and the cleric must take on a quest to strengthen his cult (no save). In battle he prefers to bite, for 3d10.
 
 **Clerics.** Must be Lawful. Favored weapon: staff. Sabuti priests of Inpu count as his clerics.
 
@@ -425,11 +431,11 @@ AC −4 \[23\], HD 24 (285 hp), Att 2 × Spear of Darkness (7d10), THAC0 4 \[+15
 
 **S** 14 **I** 25 **W** 23 **D** 20 **C** 25 **Ch** 3
 
-**Casts as:** cleric 15, illusionist 30; fights as fighter 17; assassin 15. **Spheres:** evil, the night, the desert, storms, betrayal. **Symbol:** a coiled cobra. **Worshippers:** evil beings, and those who want power at any price. **Spell immunity:** 34%.
+**Casts as:** cleric 15, illusionist 30; fights as fighter 17; assassin 15. **Spheres:** evil, the night, the desert, storms, betrayal. **Symbol:** a black beast with a forked tail. **Worshippers:** evil beings, and those who want power at any price. **Spell immunity:** 34%.
 
-Set is the murderer of his brother Osiris and the enemy of Osiris and Horus for all time. He appears as a scaled man with the head of a fierce jackal-like beast. He is devoted to spreading evil and thwarts his enemies through mortals whenever he can. His worship is forbidden in Amaret, and his old temples have stood empty for centuries, but rumors persist of a hidden cult among the kingdom's highest families. In 999 AC the pharaoh reopened one of his old temples for "night rites", and the queen attends him there. Set is as starved as the rest of his pantheon, and he is the most willing of them to make bargains for new worshippers.
+Set murdered his brother Osiris, and is the enemy of Osiris and Horus for all time. He appears as a lean, red-eyed man with the head of a fierce, jackal-like beast. He is devoted to spreading evil, and thwarts his enemies through mortals whenever he can. His worship is forbidden in Amaret and his old temples have stood empty for centuries, but rumors persist of a hidden cult among the kingdom's highest families. In 999 AC the pharaoh reopened one of his old temples for "night rites", and the queen attends him there. Set is as starved as the rest of his pantheon, and the most willing of them to bargain for new worshippers.
 
-**Powers.** With a touch, Set can turn any being who is not Chaotic to his cause (save vs. spells); those who fail become **Minions of Set** (below). His skin is deadly poison to the touch (save vs. poison or die). He fights with the **Spear of Darkness**, a jet-black +4 spear that strikes for 7d10. When one of his worshippers does something truly evil, there is a 5% chance Set is watching, and he lends them 2d10 Minions of Set for 12 weeks. As a shrunken lesser god, he can be harmed only by +2 or better weapons.
+**Powers.** With a touch, Set can turn any being who is not Chaotic to his cause (save vs. spells); those who fail become **the Marked of Set** (below). His skin is deadly poison to the touch (save vs. poison or die). He fights with the **Spear of Darkness**, a jet-black +4 spear that strikes for 7d10. When one of his worshippers does something truly evil, there is a 5% chance Set is watching, and he lends them 2d10 of the Marked of Set for 12 weeks. As a shrunken lesser god, he can be harmed only by +2 or better weapons.
 
 **Clerics.** Must be Chaotic. Favored weapon: spear. They worship in secret, at night, and many are assassins as well as priests.
 
@@ -437,7 +443,7 @@ Set is the murderer of his brother Osiris and the enemy of Osiris and Horus for 
 
 **Relationships.** Osiris's murderer and Horus's enemy, and once Nephthys's husband. He is the only god of Amaret with more worshippers this year than last, and the starved others know it.
 
-**Hooks.** A family of Edrenne whose son went to the night rites in Set's temple wants him back; he does not want to come. A Minion of Set in black scale armor has come ashore in Valdren, asking for the Sabuti.
+**Hooks.** A family of Edrenne whose son went to the night rites in Set's temple wants him back; he does not want to come. One of the Marked of Set, in black scale armor, has come ashore in Valdren, asking for the Sabuti.
 
 ### Bast
 
@@ -449,9 +455,9 @@ AC −2 \[21\], HD 19 (225 hp), Att 2 × claw (5d10/5d10), THAC0 6 \[+13\], MV 2
 
 **Casts as:** cleric 15, magic-user 15, illusionist 15; fights as fighter 10. **Spheres:** cats, pleasure, protection of the home. **Symbol:** a cat. **Worshippers:** households, cat-lovers, and free spirits. **Spell immunity:** 20%.
 
-Bast is the cat goddess, the protector of all cats. She appears as a lithe woman with the head of a cat. Amareti households keep cats in her honor, and to kill a cat in Amaret is a crime. She senses evil within 300', and Set and his minions are her bitter enemies.
+Bast is the cat goddess, protector of all cats. She appears as a lithe woman with a cat's head. Amareti households keep cats in her honor, and killing a cat in Amaret is a crime. She senses evil within 300', and Set and his minions are her bitter enemies.
 
-**Powers.** Bast changes shape at will and often teleports about in battle, changing shape so she can bring more claws to bear. Any weapon that strikes her has a 75% chance of shattering before it does damage. She is never surprised. When a being kills a cat, there is a 2% chance she sees it; if so, there is a 5% chance she comes to kill the slayer, or demands that they give her half of their remaining life. As a demigod, she can be harmed only by +1 or better weapons.
+**Powers.** Bast changes shape at will and often teleports around a fight, changing shape so as to bring more claws to bear. Any weapon that strikes her has a 75% chance of shattering before it does damage. She is never surprised. When a being kills a cat, there is a 2% chance she sees it; if so, there is a 5% chance she comes to kill the slayer, or demands half of their remaining life. As a demigod, she can be harmed only by +1 or better weapons.
 
 **Clerics.** Any non-Lawful alignment. Favored weapon: dagger. Bast's clerics gain +1 to hit snakes of every kind and +1 per die of damage against them, and snakes save at −2 against their spells, though they may never summon snakes.
 
@@ -469,7 +475,7 @@ AC 2 \[17\], HD 19 (150 hp), Att 3 attacks every 2 rounds × weapon, or death ra
 
 **Casts as:** cleric 15, magic-user 17; fights as fighter 8. **Spheres:** wealth, the protection of the dead, the edge where fields meet the desert. **Symbol:** horns around a lunar disk. **Worshippers:** the wealthy, frontier farmers, and those who fear for their dead. **Spell immunity:** 15%.
 
-Nephthys is Isis's twin sister. She was once married to Set but left him when he turned to evil. She appears as a beautiful woman. She protects the souls of the dead and the edge of civilization, where the fields end and the desert begins.
+Nephthys is Isis's twin sister. She was Set's wife until he turned to evil, and she left him. She appears as a beautiful woman, and she guards the souls of the dead and the edge of civilization, where the fields end and the desert begins.
 
 **Powers.** Nephthys hates evil of every kind and destroys it with twin *death rays* from her eyes, range 360' (save vs. death at −6). As a demigod, she can be harmed only by +1 or better weapons.
 
@@ -489,9 +495,9 @@ AC −2 \[21\], HD 19 (225 hp), Att 2 × halberd (3d10 +14) or mace (2d12 +14), 
 
 **Casts as:** cleric 13, druid 13, magic-user 12, illusionist 12; fights as paladin 15. **Spheres:** light, the destruction of evil, the protection of the dead. **Symbol:** a hawk-headed mummy holding an ankh in its right hand. **Worshippers:** those who love the light. **Spell immunity:** 15%.
 
-Seker is Shu's cousin and a god of the land beneath the world, who protects the souls of the dead. He looks like an ordinary man and is relentless in his war on evil.
+Seker is a cousin of Shu and a god of the land beneath the world, where he guards the souls of the dead. He looks like an ordinary man, and he never rests in his war on evil.
 
-**Powers.** Seker fights with a halberd (3d10 +14) or a +3 *mace of disintegration* (anything it hits must save vs. spells or be disintegrated; on a save it still deals 2d12 +14). He casts shafts of light from his hands that destroy any undead they touch, range 1,500'. He changes shape at will. As a demigod, he can be harmed only by +1 or better weapons.
+**Powers.** Seker fights with a halberd (3d10 +14) or a +3 *mace of disintegration* (a creature it hits must save vs. spells or be disintegrated, and on a save still takes 2d12 +14). Beams of light from his hands destroy any undead they touch, at range 1,500'. He changes shape at will. As a demigod, he can be harmed only by +1 or better weapons.
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: mace. They turn undead as clerics two levels higher.
 
@@ -509,9 +515,9 @@ AC −2 \[21\], HD 19 (260 hp), Att 3 attacks every 2 rounds × staff of the mag
 
 **Casts as:** cleric 15, magic-user 15; fights as paladin 12. **Spheres:** the sky, air, light, the heat of the day. **Symbol:** an ostrich feather. **Worshippers:** good beings. **Spell immunity:** 44%.
 
-Shu is the god of the air that holds the sky above the earth, and Tefnut's twin brother. He looks like an ordinary man, and he is fiercely protective of his sister: anything that harms her suffers his immediate vengeance, and there is a 75% chance Horus joins him.
+Shu is the air that holds the sky above the earth, and Tefnut's twin brother. He looks like an ordinary man and guards his sister fiercely: anything that harms her suffers his immediate vengeance, and there is a 75% chance Horus joins him.
 
-**Powers.** At will Shu can levitate, change shape, and bring the light of day as Ra does. Once per day he can call up 1d10 air elementals of 16 HD. Heat never harms him. He wears +5 scale mail made of phoenix feathers, which can wrap him in flames that deal 25 damage to anyone who touches him (no save). He fights with a double-strength *staff of the magi*. His touch withers anything (save vs. spells): metal weakens and shatters, flesh rots, and plants turn to dust. As a demigod, he can be harmed only by +1 or better weapons.
+**Powers.** At will Shu can levitate and change shape, and he can shed the light of day as Ra does. Once per day he calls up 1d10 air elementals of 16 HD. Heat never harms him. His +5 scale mail is woven of phoenix feathers and can wreathe him in flame that burns anyone touching him for 25 damage (no save). He fights with a *staff of the magi* of double strength. His touch withers anything (save vs. spells): metal weakens and shatters, flesh rots, plants turn to dust. As a demigod, he can be harmed only by +1 or better weapons.
 
 **Clerics.** Must be Lawful. Favored weapon: staff.
 
@@ -529,9 +535,9 @@ AC −2 \[21\], HD 19 (165 hp), Att 3 attacks every 2 rounds × weapon, or 2 × 
 
 **Casts as:** cleric 18, magic-user 13; fights as fighter 8. **Spheres:** storms, rain, flowing water. **Symbol:** a lioness's head. **Worshippers:** farmers, sailors, and good beings. **Spell immunity:** 44%.
 
-Tefnut is the goddess of storms and flowing water, and Shu's twin sister. She appears as a woman with a lioness's head.
+Tefnut is the goddess of storms and flowing water, Shu's twin sister. She appears as a woman with a lioness's head.
 
-**Powers.** Tefnut can call up windstorms, change shape at will, speak with the dead, and summon water monsters from anywhere within a mile. In battle she throws two lightning bolts each round, each dealing 24 damage at a range of 3,000'. If her lightning does not drive her enemies off, she teleports away. As a demigod, she can be harmed only by +1 or better weapons.
+**Powers.** Tefnut calls up windstorms, changes shape at will, speaks with the dead and summons water monsters from anywhere within a mile. In battle she throws two lightning bolts each round, each dealing 24 damage at a range of 3,000'; if they do not drive her enemies off, she teleports away. As a demigod, she can be harmed only by +1 or better weapons.
 
 **Clerics.** Must be Lawful. Favored weapon: club. In Amaret they bless every new well and canal.
 
@@ -549,9 +555,9 @@ AC −3 \[22\], HD 24 (255 hp), Att 2 × fist (6d10/6d10), THAC0 4 \[+15\], MV 1
 
 **Casts as:** magic-user 15; fights as fighter 17. **Spheres:** the earth, the land, burial. **Symbol:** the hieroglyph for earth. **Worshippers:** Neutral beings, farmers, and miners. **Spell immunity:** 5%.
 
-Geb is the god of the earth itself. He appears as a heavily muscled man and is the father of Osiris, Isis, Set, and Nephthys.
+Geb is the earth itself, a heavily muscled man, and the father of Osiris, Isis, Set and Nephthys.
 
-**Powers.** No physical weapon can harm Geb while he stands on the ground. He can change shape at will, negate any spell that has to do with earth (no save), and call up 2d6 earth elementals once per day. He strikes with his fists for 6d10 each. He is never without his crown, which can summon 2d4 random monsters to fight for him once per day, and his staff, which heals its holder 25 hp per round and drains 5 levels from any enemy it strikes. As a shrunken lesser god, he can otherwise be harmed only by +2 or better weapons.
+**Powers.** While Geb stands on the ground no physical weapon can harm him. He changes shape at will, cancels any earth spell (no save), and once per day summons 2d6 earth elementals. He strikes with his fists for 6d10 each. He is never without his crown, which can summon 2d4 random monsters to fight for him once per day, and his staff, which restores 25 hp per round to its holder and drains 5 levels from any enemy it strikes. As a shrunken lesser god, he can otherwise be harmed only by +2 or better weapons.
 
 **Clerics.** Must be Neutral. Favored weapon: club. Every Amareti tomb is dedicated to Geb before the burial, so that the earth will hold the dead gently.
 
@@ -569,9 +575,9 @@ AC −2 \[21\], HD 19 (260 hp), Att 2 × lance (6d10 +14), THAC0 6 \[+13\], MV 1
 
 **Casts as:** magic-user 8, illusionist 8; fights as ranger 20; assassin 10. **Spheres:** war, the hunt, warriors. **Symbol:** a cord. **Worshippers:** warriors. **Spell immunity:** none.
 
-Anhur is the god of war, unusually tall, who always appears as a man. He changes shape only when more than one enemy attacks him, and sometimes takes forms with more than two arms so he can use more weapons.
+Anhur is the god of war, unusually tall, and always in the form of a man. He changes shape only when more than one enemy attacks him, and sometimes takes a form with more than two arms to wield more weapons.
 
-**Powers.** Anhur fights in +4 scale mail with a +5 lance tipped with a piece of the sun, which strikes for 6d10 +14 and destroys every undead creature within 150', however they are protected. In combat he negates his enemy's strongest ability each round (no save). As a demigod, he can be harmed only by +1 or better weapons.
+**Powers.** Anhur fights in +4 scale mail with a +5 lance tipped with a sliver of the sun, which strikes for 6d10 +14 and destroys every undead creature within 150', however protected. Each round he negates his enemy's strongest ability (no save). As a demigod, he can be harmed only by +1 or better weapons.
 
 **Clerics.** Any alignment. Favored weapon: spear. Anhur's worshippers dedicate powerful enemies to him before battle. If a worshipper kills a foe at least twice as powerful as themselves after promising its life to Anhur, there is a 1% chance Anhur grants them enough experience to rise one level.
 
@@ -589,9 +595,9 @@ AC −2 \[21\], HD 19 (160 hp), Att 3 attacks every 2 rounds × sword (4d6, neve
 
 **Casts as:** magic-user 15, illusionist 15; fights as fighter 10; thief 15; bard 8. **Spheres:** luck, gambling, the protection of households. **Symbol:** a dwarf wearing a panther's skin and tail. **Worshippers:** gamblers, and anyone hoping for luck. **Spell immunity:** 65%.
 
-Bes is the god of luck, who appears as a stout mountain dwarf. He loves a good gamble, and the greater the risk (short of sheer foolishness), the better he likes it. He is the most popular god among Amaret's common folk, whose houses are full of little images of him to keep bad luck away. He often changes shape to watch and help beings of every kind.
+Bes is the god of luck, a stout little man, and he loves a good gamble: the greater the risk (short of sheer foolishness), the better he likes it. He is the most popular god among Amaret's common folk, whose houses are full of small images of him to turn away bad luck. He often changes shape to watch and help beings of every kind.
 
-**Powers.** Bes's +2 sword strikes for 4d6 and always hits. He always makes his saving throws, and any weapon that strikes him needs a natural 17 or better to hit, whatever its bonuses. He often fights invisibly. When a gambler really pleases him, there is a 5% chance he gives them a *luckstone*. As a demigod, he otherwise can be harmed only by +1 or better weapons.
+**Powers.** Bes's +2 sword strikes for 4d6 and always hits. He always makes his saving throws, and any weapon that strikes him needs a natural 17 or better to hit, whatever its bonuses. He often fights invisibly. When a gambler really pleases him, there is a 5% chance he gives them a *luckstone*. As a demigod, he can otherwise be harmed only by +1 or better weapons.
 
 **Clerics.** Any alignment. Favored weapon: sword. Most of Bes's priests are wandering fortune-tellers rather than temple clergy.
 
@@ -599,29 +605,29 @@ Bes is the god of luck, who appears as a stout mountain dwarf. He loves a good g
 
 **Hooks.** A fortune-teller of Bes tells one of the party their luck will change at the next crossroads, and then follows to see it happen. A gambling-house in Callowmere has a little stone dwarf over the door, and no one who touches it has lost there in a year.
 
-### Apshai
+### Khepri
 
-**Apshai** (Lord of Insects) · *Demigod* · Neutral
+**Khepri** (the Scarab, Lord of Insects) · *Demigod* · Neutral
 
 AC 3 \[16\], HD 19 (215 hp), Att 1 × bite (6d10, never misses), THAC0 6 \[+13\], MV 210' (70') / fly 210' (70'), SV D4 W4 P4 B4 S5, ML 12, AL Neutral, XP —
 
 **S** 20 **I** 17 **W** 25 **D** 18 **C** 19 **Ch** 3
 
-**Casts as:** none; fights as fighter 15. **Spheres:** insects, plagues, the harvest's enemies. **Symbol:** a praying mantis. **Worshippers:** farmers, who pray to him to spare their crops. **Spell immunity:** none.
+**Casts as:** none; fights as fighter 15. **Spheres:** insects, plagues, the dawn, the harvest's enemies. **Symbol:** a scarab beetle. **Worshippers:** farmers, who pray to him to spare their crops. **Spell immunity:** none.
 
-Apshai is a giant praying mantis, the god of insects. Farmers pray to him not out of love but to keep his plagues away.
+Khepri is a giant scarab with a blue-black shell, who rolls the sun up out of the land beneath the world each dawn, and the god of every swarming thing. Farmers pray to him not out of love but to keep his plagues away.
 
-**Powers.** Apshai changes shape at will and controls every ordinary insect. He can send a plague of insects against a person, a town, or a whole country. His bite deals 6d10 and never misses.
+**Powers.** Khepri changes shape at will and controls every ordinary insect. He can send a plague of insects against a person, a town, or a whole country. His bite deals 6d10 and never misses.
 
 **Clerics.** Any alignment. Favored weapon: sickle.
 
-**In the Charted World.** Apshai is the god Amaret's farmers pay so that he will stay away. This year the locusts came anyway, and his clerics blame offerings made to Set instead.
+**In the Charted World.** Khepri is the god Amaret's farmers pay so that he will stay away. This year the locusts came anyway, and his clerics blame offerings made to Set instead.
 
-**Hooks.** A swarm of insects moves through a town in a single straight line, and stops at one house, where Apshai's clerics say something has been hidden in the walls.
+**Hooks.** A swarm of insects moves through a town in a single straight line, and stops at one house, where Khepri's clerics say something has been hidden in the walls.
 
 ### The True Ankh
 
-The true ankhs are seven blue crosses of power, each about a foot long with a loop at the top, carried by the gods of Amaret at one time or another. A true ankh can raise any dead creature fully, as long as all of its body is present. Any mortal who touches one is burned to death by divine fire (save vs. death to survive with 6d6 damage). Seven exist at any one time; at least one is said to lie lost in the deep desert of Qasirah.
+The true ankhs are seven blue crosses of power, each about a foot long with a loop at the top, which the gods of Amaret have carried at one time or another. A true ankh can fully raise any dead creature, as long as all of its body is present. Any mortal who touches one is burned by divine fire (save vs. death to survive with 6d6 damage). Seven exist at any one time, and one is said to lie lost in the deep desert of Qasirah.
 
 ### Apep
 
@@ -629,33 +635,33 @@ The true ankhs are seven blue crosses of power, each about a foot long with a lo
 
 AC −4 \[23\], HD 16 (250 hp), Att 1 × bite (3d10 + poison) and 1 × constriction (4d6), or breath, THAC0 8 \[+11\], MV 180' (60'), SV D4 W5 P6 B5 S8, ML 12, AL Chaotic, XP —
 
-Apep is a serpent 300' long, the enemy of all the gods and above all of Ra, whom he fights every night in the land beneath the world. If he ever wins, the sun will not rise. He is usually attended by 5d10 flame snakes.
+Apep is a serpent 300' long, the enemy of all the gods and above all of Ra, whom he fights every night in the land beneath the world. If he ever wins, the sun will not rise. He is usually attended by 5d10 uraei.
 
-**Powers.** His bite forces a save vs. poison at −4 or death. Every other round he can breathe a cone of fire 30' wide and 100' long for 6d10 damage. His scales are so hard that only +3 or better weapons can harm him, and non-magical weapons shatter when they strike. Spell immunity 40%.
+**Powers.** His bite requires a save vs. poison at −4, or the victim dies. Every second round he breathes a cone of fire 30' wide and 100' long for 6d10 damage. His scales are so hard that only +3 or better weapons can harm him, and non-magical weapons shatter on them. Spell immunity 40%.
 
 **In the Charted World.** Ra's nightly enemy, and every year a little stronger, as Ra's worshippers dwindle. Ra's priests chant all night on the longest night of the year to help the sun-barge through. In 1000 AC there are fewer of them than ever before.
 
-**Hooks.** Flame snakes have been found coiled on the treasure of a Nekharan tomb in the Valdrenese hills, and Amaret's priests say they come only where Apep is near.
+**Hooks.** Uraei have been found coiled on the treasure of a Nekharan tomb in the Valdrenese hills, and Amaret's priests say they come only where Apep is near.
 
-### Minions of Set
+### The Marked of Set
 
-**Minions of Set**
+**The Marked of Set**
 
-AC −2 \[21\], HD 10 (25 hp), Att 3 attacks every 2 rounds × broadsword (1d8) or bite (1d12) in snake form, THAC0 11 \[+8\], MV 120' (40'), SV D6 W7 P8 B8 S10, ML 12, AL Chaotic, XP 1,700
+AC −2 \[21\], HD 10 (25 hp), Att 3 attacks every 2 rounds × khopesh (1d8) or sting (1d12) in scorpion form, THAC0 11 \[+8\], MV 120' (40'), SV D6 W7 P8 B8 S10, ML 12, AL Chaotic, XP 1,700
 
-The Minions of Set are mortals Set has turned with his touch. They wear black scaly plate armor, carry broadswords, and serve as Set's go-betweens with mortals. They are fully intelligent and never check morale.
+The Marked of Set are mortals Set has touched, and the touch leaves a black brand like a jackal's head on the skin. They wear black scale armor, carry khopeshes, and serve as Set's go-betweens with mortals. They are fully intelligent and never check morale.
 
-**Powers.** A minion can turn into a giant snake that bites for 1d12. Some can also become cave bears, giant crocodiles, or giant scorpions. Spell immunity 10%.
+**Powers.** One of the Marked can turn into a giant scorpion that stings for 1d12; some can also become giant crocodiles, hyenas or vultures. Once a day each can raise a blinding sandstorm in a 30' radius (save vs. spells or be blinded for 1d6 rounds). Spell immunity 10%.
 
-### Flame Snakes
+### Uraei
 
-**Flame Snake**
+**Uraeus**
 
 AC 2 \[17\], HD 1 (5 hp), Att 1 × bite (1d2) or flame, THAC0 19 \[0\], MV 30' (10'), SV D12 W13 P14 B15 S16, ML 9, AL Chaotic, XP 25
 
-A flame snake looks like a harmless grass snake and is usually found coiled on top of the highest pile of treasure in a tomb. They are kin to Apep, and the land beneath the world swarms with them.
+An uraeus looks like a harmless little cobra. It lies coiled on top of the richest heap of treasure in a tomb and spreads its hood in warning. It is kin to the fire-spitting serpent on Ra's crown and to Apep, and the land beneath the world swarms with them.
 
-**Powers.** Five times per day, a flame snake can blast fire up to 30' for 15 damage (save vs. breath for half). Spell immunity 85%.
+**Powers.** Five times a day an uraeus can spit fire up to 30' for 15 damage (save vs. breath for half). Spell immunity 85%.
 
 ### The Phoenix
 
@@ -663,9 +669,9 @@ A flame snake looks like a harmless grass snake and is usually found coiled on t
 
 AC 3 \[16\], HD 12 (50 hp), Att 2 × wing (3d6) and 1 × beak (4d6), plus heat, THAC0 10 \[+9\], MV 120' (40') / fly 240' (80'), SV D6 W7 P8 B8 S10, ML 12, AL Neutral, XP —
 
-The phoenix watched the making of the world, and it stands for an everlasting life beyond even the gods' reach. Amareti priests say it has risen from its ashes in the desert many times since their gods were forgotten, and that one day it will rise as a sign that they are remembered.
+The phoenix watched the making of the world, and it stands for a life beyond even the gods' reach. Amareti priests say it has risen from its ashes in the desert many times since their gods were forgotten, and that one day it will rise as a sign that they are remembered.
 
-**Powers.** The phoenix burns constantly: anything within 30' of it takes 25 fire damage per round, even if resistant to fire. It regenerates 5 hp per round, no spell can affect it, and any weapon less than +4 melts when it strikes, doing no damage. If killed, it explodes in flames that deal 10d10 to everything within 150' (save vs. breath for half), and 3d6 rounds later it is reborn from its ashes. It cannot be killed permanently.
+**Powers.** The phoenix burns without pause: anything within 30' takes 25 fire damage per round, even if resistant to fire. It regenerates 5 hp per round, no spell can affect it, and any weapon less than +4 melts on striking it, doing no damage. If it is killed it explodes in flame, dealing 10d10 to everything within 150' (save vs. breath for half), and is reborn from its ashes 3d6 rounds later. It cannot be killed permanently.
 
 <!-- plate: 257_plate_night_rites.jpg -->
 
@@ -679,17 +685,17 @@ The titans, heroes such as Heracles and Odysseus, and creatures such as Cerberus
 
 ### The faith in play
 
-**Temples and groves.** The first places of worship were places of natural beauty: a spring, a grove of oaks. In cities, clerics must build or serve in temples; in the countryside, they must keep a natural shrine instead. In Aurelion the temples are great buildings of marble; in rural Valdren, many Aurelian priests keep grove shrines.
+**Temples and groves.** The oldest shrines of the Twelve are places of natural beauty: a spring, a grove of oaks. A cleric must serve in a temple in the city, or keep a natural shrine in the countryside. Aurelion's temples are great buildings of marble; in rural Valdren, many Aurelian priests keep grove shrines.
 
-**One temple.** Every cleric is bound to a single temple or grove. Only there can they commune with their god, and a cleric who dies far from it is buried there if the faithful can manage it. They may travel, but they can regain 5th-level spells only by meditating there. If their temple is sacked or defiled, they lose those spells until it is reconsecrated.
+**One temple.** Every cleric is bound to one temple or grove, and only there can they commune with their god. A cleric who dies far from it is carried home for burial, if the faithful can manage it. They may travel, but can regain 5th-level spells only by meditating at their own temple, and if it is sacked or defiled they lose those spells until it is reconsecrated.
 
-**Riding.** Only clerics of Poseidon may ride horses. Clerics of the other gods must walk or ride in wagons or chariots.
+**Riding.** Only clerics of Poseidon, who made the first horses, may ride them. Clerics of the other gods walk, or ride in wagons or chariots.
 
-**Other faiths.** A cleric of the Greek gods may have no dealings with priests of other faiths (druids and shamans included), except in battle: they may not share rites, spells or counsel with them, though traveling and fighting together are allowed. A cleric who does loses all spells of 3rd level and higher for a lunar month. In Valdren this is a constant source of friction.
+**Other faiths.** A cleric of the Twelve will not deal with priests of other faiths (druids and shamans included), except in battle: they share no rites, spells or counsel, though they may travel and fight together. A cleric who does loses all spells of 3rd level and higher for a lunar month. In Valdren this is a constant source of friction.
 
 ### The Aegis
 
-The Aegis is a +5 shield owned by Zeus, though Athena often keeps it. Anyone who comes within 30' of its bearer must save vs. spells or flee in fear, if the bearer wills it. At a word, it can turn into a *displacer cloak* with the same power of fear. Zeus uses it in all his greatest battles and very rarely lends it to a mortal he favors.
+The Aegis is a +5 shield, which Zeus owns and Athena often carries. If its bearer wills it, anyone within 30' must save vs. spells or flee in fear. At a word it becomes a *cloak of displacement* with the same power of fear. Zeus uses it in his greatest battles and very rarely lends it to a mortal he favors.
 
 ### Zeus
 
@@ -699,11 +705,11 @@ AC −2 \[21\], HD 30 (400 hp), Att 2 × spear (6d10 +14), THAC0 2 \[+17\], MV 1
 
 **S** 25 **I** 25 **W** 25 **D** 25 **C** 25 **Ch** 25
 
-**Casts as:** cleric 25, magic-user 20, illusionist 20; fights as fighter 17; bard 15. **Spheres:** the sky, rulership, law, hospitality. **Symbol:** a fist full of lightning bolts on a black background. **Worshippers:** rulers, magistrates, and all who seek his favor. **Spell immunity:** 75%.
+**Casts as:** cleric 25, magic-user 20, illusionist 20; fights as fighter 17; bard 15. **Spheres:** the sky, rulership, law, hospitality. **Symbol:** a golden thunderbolt on a black field. **Worshippers:** rulers, magistrates, and all who seek his favor. **Spell immunity:** 75%.
 
-Zeus is the son of the titans Kronos and Rhea. He led the gods in their overthrow of the titans and became their ruler, lord of the upper air and of Olympus. His rule is not absolute, though, and the other gods often argue with him. He appears as a powerfully built bearded man and often changes shape. He scorns armor but carries the Aegis. In Aurelion, the emperor is crowned in Zeus's name, and the imperial eagle is his.
+Kronos and Rhea were Zeus's parents, and Kronos swallowed his other children; Zeus escaped, freed his siblings and led the gods against the titans. He now sits on Olympus as lord of the sky, but the other gods argue with him constantly and obey him only when it suits them. He is a broad, bearded man who changes shape often, wears no armor, and carries the Aegis. In Aurelion the emperor is crowned in Zeus's name, and the imperial eagle is his bird.
 
-**Powers.** Each round, Zeus can both attack and cast a 30-point *lightning bolt*. Each time his blood falls on the earth, it becomes a random monster of about 6 HD, which fights for him until slain or for 48 hours. A giant white eagle is always at his side, and he sometimes gives one of its kind to those he favors.
+**Powers.** Each round Zeus can both attack and cast a 30-point *lightning bolt*. Wherever his blood falls on the earth it becomes a random monster of about 6 HD, which fights for him until slain or for 48 hours. A giant white eagle is always at his side, and he sometimes gives one of its kind to those he favors.
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: spear. They use the eagle, the ram, and the oak as symbols on their vestments and relics.
 
@@ -733,7 +739,7 @@ AC 2 \[17\], HD 30 (300 hp), Att 3 attacks every 2 rounds × rod (2d10 +1), THAC
 
 **Casts as:** cleric 15, magic-user 12, illusionist 12; fights as fighter 10. **Spheres:** marriage, wives, intrigue, vengeance. **Symbol:** a peacock. **Worshippers:** wives and intriguers. **Spell immunity:** 50%.
 
-Hera is Zeus's wife and the patron of all married women. She is always attacking her husband's lovers, and her efforts to track them have made her the best spy among the gods. Her clerics share her thirst for revenge: for the slightest wrong, real or imagined, they will work for years to destroy the offender. In the Aurelian court, her temple is the center of every palace intrigue.
+Hera is Zeus's wife and the patron of married women. She is forever pursuing her husband's lovers, and the hunt has made her the best spy among the gods. Her clerics share her thirst for revenge: for the slightest wrong, real or imagined, they will work for years to destroy the offender. In the Aurelian court her temple is the center of every palace intrigue.
 
 **Powers.** Hera changes shape at will. When she is angry, her voice deals 20 damage to everyone within 150' (no save), and those who fail a save vs. spells flee in terror. When a woman prays to her about a husband's misdeeds, there is a 5% chance Hera hears and curses him (save vs. spells negates).
 
@@ -757,9 +763,9 @@ AC 3 \[16\], HD 30 (390 hp), Att 2 × trident (4d10 +14), THAC0 2 \[+17\], MV 18
 
 **Casts as:** cleric 12, druid 12, magic-user 17, illusionist 17; fights as fighter 13; bard 10. **Spheres:** the sea, rivers, earthquakes, horses. **Symbol:** a trident. **Worshippers:** sailors, fishers, horse-breeders, and all who depend on the sea. **Spell immunity:** 75%.
 
-Poseidon is the brother of Zeus and Hades. He appears as a huge man and commands every non-divine creature of the water. He made the first horses, and he rewards his high priests for great service with horses as fine as a paladin's steed. He is the patron of Saltmere's fleets and of the Aurelian navy.
+Poseidon is the brother of Zeus and Hades. He appears as a huge man and commands every non-divine creature of the water. He made the first horses, and he rewards his high priests for great service with steeds as fine as a paladin's. He is patron of Saltmere's fleets and the Aurelian navy.
 
-**Powers.** Poseidon changes shape, summons water creatures, and creates new life at will. His +5 trident can absorb one spell each round and send it back at his choice. In battle he often surrounds himself with a watery haze that works as a +5 *ring of protection*. Coastal towns that fail to sacrifice to him each month risk his anger: he may take their young men, level the town with an earthquake, or flood it and the land around.
+**Powers.** Poseidon changes shape, summons water creatures and creates new life at will. His +5 trident absorbs one spell each round and sends it back at his choice. In battle he often wraps himself in a watery haze that works as a +5 *ring of protection*. A coastal town that fails to sacrifice to him each month risks his anger: he may take its young men, level it with an earthquake, or flood it and the land around.
 
 **Clerics.** Any alignment. Favored weapon: trident or spear. Only Poseidon's clerics may ride horses. He answers their prayers with springs in dry lands, rain when needed, and floods against their enemies, and he plagues worshippers who break his laws with enchanted monsters.
 
@@ -785,9 +791,9 @@ AC −1 \[20\], HD 30 (390 hp), Att 2 × sword (5d10 +12), THAC0 2 \[+17\], MV 2
 
 **Casts as:** cleric 20, illusionist 25; fights as fighter 15; assassin 15. **Spheres:** death, the underworld, the earth's wealth. **Symbol:** a black ram. **Worshippers:** the dying, miners, and those who fear death. **Spell immunity:** 75%.
 
-Hades rules the realm of the dead that bears his name. In a good mood, speaking with mortals, he looks like a handsome, kindly, dark-skinned man; in battle he becomes a hideous figure with fangs and burning eyes. His realm is a dark underground place lit by pools of lava, where the dead move at his command and cannot be seen by mortals unless he wills it. It holds his chair of forgetfulness, which makes anyone who sits in it forget their past and serve him. There is only one way in, guarded by Cerberus.
+Hades rules the realm of the dead that bears his name. Speaking with mortals in a good mood, he looks like a handsome, kindly, dark-skinned man; in battle he becomes a hideous figure with fangs and burning eyes. His realm is a dark place under the earth, lit by pools of lava, where the dead move at his command and mortals cannot see them unless he wills it. In it stands his chair of forgetfulness, which makes anyone who sits in it forget their past and serve him. There is only one way in, guarded by Cerberus.
 
-**Powers.** Hades changes shape at will. If he is not in melee, his eyes can cast two *death spells* per round at a range of 120'. Touching his body with any non-metal object sets off an explosion of death rays in a 30' radius (save vs. death). He controls all things of earth and can reshape any amount of it in a word, turning a sword to dust or armor to gold (save allowed). He fights with a +4 sword. His chariot, drawn by nightmares, cannot be touched by mortals or gods while he rides it. He also owns a helm of invisibility, which he may use only against the enemies of Olympus.
+**Powers.** Hades changes shape at will. When he is not in melee, his eyes cast two *death spells* per round at a range of 120'. Touching his body with any non-metal object sets off an explosion of death rays in a 30' radius (save vs. death). He controls all things of earth and can reshape any amount of it in a word, turning a sword to dust or armor to gold (save allowed). He fights with a +4 sword. His chariot, drawn by nightmares, cannot be touched by mortals or gods while he rides it. His helm of invisibility he uses only against the enemies of Olympus.
 
 **Clerics.** Must be Lawful. Favored weapon: sword. Some traditions make Hades evil; this book keeps him Lawful, as the stern warden of the dead's order (see the conversion appendix). Initiates of the Mysteries of Hades in Valdren wear a black key, for the door of the dead that only Hades may open.
 
@@ -817,9 +823,9 @@ AC −2 \[21\], HD 30 (329 hp), Att 2 × spear (5d10 +11), THAC0 2 \[+17\], MV 1
 
 **Casts as:** cleric 20, druid 14, magic-user 12, illusionist 12; fights as fighter 20; bard 12. **Spheres:** wisdom, strategy, the art of war, crafts. **Symbol:** an owl. **Worshippers:** generals, strategists, scholars, Lawful fighters. **Spell immunity:** 80%.
 
-Athena appears as a beautiful woman in a war helm with a spear and shield, often with an owl on her shoulder. She is the goddess of war as an art, and she is the bitter rival of Ares, who loves only slaughter. Aurelian generals and the officers of the imperial legions are hers.
+Athena appears as a beautiful woman in a war helm, with a spear and shield and often an owl on her shoulder. She is the goddess of war as an art, and the bitter rival of Ares, who loves only slaughter. Aurelian generals and the officers of the imperial legions are hers.
 
-**Powers.** Athena changes shape at will, moves like a blink dog, and never misses. Anyone who looks at the medusa head on her shield may be turned to stone (save vs. petrification). Her helm can raise an *anti-magic shell* around her at will, through which she can still cast spells.
+**Powers.** Athena changes shape at will, teleports short distances at will, and never misses. Anyone who looks at the Gorgon's head on her shield may be turned to stone (save vs. petrification). Her helm raises an *anti-magic shell* around her at will, and she can still cast spells through it.
 
 **Clerics.** Must be Lawful. Favored weapon: spear. They are aggressive in spreading her faith, look down on all other clerics, and oppose clerics of Ares wherever they meet.
 
@@ -849,9 +855,9 @@ AC 1 \[18\], HD 30 (376 hp), Att 2 × bow or weapon, THAC0 2 \[+17\], MV 150' (5
 
 **Casts as:** cleric 20, druid 14, magic-user 15, illusionist 15; fights as ranger 15; thief 15; bard 23. **Spheres:** the sun, prophecy, music, archery, healing. **Symbol:** a lyre. **Worshippers:** musicians, archers, seers, healers. **Spell immunity:** 56%.
 
-Apollo is an incredibly handsome young man who drives the sun across the sky each day in his chariot. He is close to his twin sister Artemis: if either needs aid, there is a 60% chance the other comes. He may help a mortal he is fond of, indirectly in battle or with advice. Aurelion's oracles speak in his name.
+Apollo is a strikingly beautiful youth who hauls the sun across the heavens in his chariot each day. He and his twin sister Artemis are devoted, and when one calls for help there is a 60% chance the other answers. A mortal he favors may find him lending a hand from afar, by guiding a battle or by giving counsel. Aurelion's oracles speak in his name.
 
-**Powers.** At will, one per round, Apollo can change shape, *polymorph others*, turn flesh to stone, cause or cure disease, cure serious wounds, bestow a curse, or cast *disintegrate*. His +4 bow reaches as far as he can see, and his +3 arrows are made of adamantine. While he plays his lyre, a friendly creature gains a storm giant's strength. In battle he can wrap any one creature, usually himself, in a purple haze that works as a +5 *ring of protection*.
+**Powers.** Once per round, at will, Apollo may cast *disintegrate*, change shape, *polymorph others*, petrify, send or lift disease, cure serious wounds, or lay a curse. His +4 bow strikes anything he can see, and his +3 arrows are tipped with adamant. A friendly creature within earshot of his lyre fights with the strength of a storm giant. Once per battle he can wrap a creature, usually himself, in violet mist that gives the protection of a +5 *ring of protection*.
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: bow. They wear laurel leaves on their vestments, and use laurel wood, the laurel wreath, and the sun chariot as symbols.
 
@@ -871,9 +877,9 @@ AC −2 \[21\], HD 30 (333 hp), Att 2 × spear (5d10 +9) or sword (3d10 +9), THA
 
 **Casts as:** illusionist 10; fights as ranger 20; assassin 12. **Spheres:** war, slaughter, battle-lust. **Symbol:** a spear. **Worshippers:** warriors who love killing. **Spell immunity:** 59%.
 
-Ares looks like an ordinary man in chainmail. He loves killing and fighting for their own sake, and is the sworn rival of Athena. He often flies into battle and changes shape at will.
+Ares looks like an ordinary man in chainmail. He loves killing and fighting for their own sake, and is the sworn rival of Athena. He often flies into battle, and changes shape at will.
 
-**Powers.** Ares is immune to poison and petrification. His +3 spear causes *fear* in everyone within 30', and no mortal can lift it; while he holds it, he moves like a blink dog. His +5 sword can raise an *anti-magic shell* around him at will. He can use the spear or the sword, never both at once.
+**Powers.** Ares is immune to poison and petrification. His +3 spear causes *fear* in everyone within 30'; no mortal can lift it, and while he holds it he teleports short distances at will. His +5 sword raises an *anti-magic shell* around him at will. He uses the spear or the sword, never both at once.
 
 **Clerics.** Must be Chaotic. Favored weapon: spear. They oppose clerics of Athena at every opportunity.
 
@@ -893,9 +899,9 @@ AC 4 \[15\], HD 30 (259 hp), Att special, THAC0 2 \[+17\], MV 120' (40') / fly 2
 
 **Casts as:** cleric 10, magic-user 12, illusionist 25; bard 10. **Spheres:** love, beauty, passion. **Symbol:** a seashell. **Worshippers:** lovers, artists, the beautiful. **Spell immunity:** 50%.
 
-Aphrodite rouses strong passion in mortals and gods alike, and she is beautiful in every shape she takes. She is extremely vain and jealous: if any character compares another's charms favorably with hers, there is a 10% chance she hears and seeks revenge.
+Aphrodite rouses strong passion in mortals and gods alike, and she is beautiful in every shape she takes. She is vain and jealous: if anyone compares another's charms favorably with hers, there is a 10% chance she hears and seeks revenge.
 
-**Powers.** Anyone who sees Aphrodite and fails a save vs. spells is charmed and can never attack her. A wave of her hand causes 1d10 damage in pain to anyone who would harm her, with no save.
+**Powers.** Anyone who sees Aphrodite and fails a save vs. spells is charmed and can never attack her. With a wave of her hand she inflicts 1d10 damage in pain on anyone who would harm her, with no save.
 
 **Clerics.** Any alignment. Favored weapon: none; her clerics use spells only. They sacrifice doves to her every 10 days and destroy works of art and jewelry on her altar every new moon. Her female clerics must have Charisma 15 or higher, her male clerics Constitution 16 or higher.
 
@@ -913,11 +919,11 @@ AC 2 \[17\], HD 30 (340 hp), Att 2 × weapon (5d6), THAC0 2 \[+17\], MV 180' (60
 
 **Casts as:** druid 14, illusionist 15; fights as ranger 15; thief 25; bard 15. **Spheres:** thieves, trade, gambling, messengers, arbitration. **Symbol:** a caduceus. **Worshippers:** thieves, merchants, gamblers, messengers, arbitrators. **Spell immunity:** 35%.
 
-Hermes looks like a handsome youth and has every thieving ability at its peak. He is the messenger of the gods, sometimes seen by high-level clerics of the other Olympian faiths bringing word from their gods, and he settles disputes among the gods. In Saltmere, and wherever merchants deal, his arbitrators settle disputes between trading houses.
+Hermes looks like a handsome youth and has every thieving ability at its peak. He is the messenger of the gods, sometimes seen by high-level clerics of the other Olympian faiths carrying word from their god, and he settles disputes among the gods. In Saltmere, and wherever merchants deal, his arbitrators settle disputes between trading houses.
 
-**Powers.** Hermes moves like a blink dog and is always hasted. His winged sandals let him fly, his helm makes him invisible at will, and his white caduceus, a gift from Apollo, gives him complete control over every non-magical creature except humans (no save).
+**Powers.** Hermes teleports short distances at will and is always hasted. His winged sandals let him fly, his helm makes him invisible at will, and his white caduceus, a gift from Apollo, gives him complete control over every non-magical creature except humans (no save).
 
-**Clerics.** Any alignment. Favored weapon: club or staff. They must stay fit and be able to run long distances, and they carry a white rod as a sign of their faith. They often work as professional arbitrators, with a reputation for fairness; one who takes a bribe has a 15% chance per offense of being punished by the god.
+**Clerics.** Any alignment. Favored weapon: club or staff. They keep themselves in training, able to run a long course without tiring, and carry a rod of pale wood as the sign of their calling. Many serve as paid arbiters in disputes, and are known for fairness; a cleric caught taking a bribe has a 15% chance per offense of being struck down by the god.
 
 **Nature.** The god of the road, the deal and the clever lie. He loves quick wits and hates a slow payer, and he keeps every bargain to the letter and no further.
 
@@ -939,11 +945,11 @@ AC 4 \[15\], HD 30 (380 hp), Att 2 × thyrsus (4d10), THAC0 2 \[+17\], MV 150' (
 
 **S** 24 **I** 22 **W** 20 **D** 23 **C** 25 **Ch** 23
 
-**Casts as:** cleric 15, magic-user 13, illusionist 13; fights as fighter 14; bard 19. **Spheres:** wine, revelry, madness, theater. **Symbol:** a thyrsus (a staff tipped with a pine cone and twined with ivy). **Worshippers:** revelers, actors, the common people. **Spell immunity:** 45%.
+**Casts as:** cleric 15, magic-user 13, illusionist 13; fights as fighter 14; bard 19. **Spheres:** wine, revelry, madness, theater. **Symbol:** a thyrsus, an ivy-wound staff capped with a pine cone. **Worshippers:** revelers, actors, the common people. **Spell immunity:** 45%.
 
-Dionysus has two natures, just as wine brings both happiness and madness: joy and fellowship on one side, savage, mindless violence on the other. He usually appears as a young man in a purple robe, but also likes the shapes of a lion, panther, dolphin, or bear. His festivals fill the streets of Aurelion, and when a mob riots over an unpopular law, his priests are rarely far away.
+Dionysus has two natures, as wine brings both gladness and madness: joy and fellowship on one side, savage, mindless violence on the other. He usually appears as a young man in a purple robe, but also likes the shapes of a lion, panther, dolphin or bear. His festivals fill Aurelion's streets, and when a mob riots over an unpopular law, his priests are rarely far away.
 
-**Powers.** Dionysus is immune to illusions and magical control. He changes shape and casts *polymorph* at will, and controls all cats and bears. Anyone who attacks or offends him is driven mad (save vs. spells at −4); he may send the same madness on those who defile his temples or harm his high-level clerics. His thyrsus can *raise dead*, lets its bearer teleport from any plant to any other, and acts as a *mirror of life trapping* by touch. He rides a chariot drawn by panthers (AC 2 \[17\], HD 11, 50 hp each, Att 2 × claw (1d8) and 1 × bite (3d6), MV 240' (80')).
+**Powers.** Dionysus is immune to illusions and magical control. He changes shape and casts *polymorph* at will, and commands every cat and bear. Whoever attacks or insults him is driven mad (save vs. spells at −4), and he may curse with the same madness those who foul his temples or harm his higher clerics. His thyrsus can *raise dead*, carries its bearer from any plant to any other in an instant, and traps life like a *mirror of life trapping* when it touches a creature. He rides a chariot drawn by panthers (AC 2 \[17\], HD 11, 50 hp each, Att 2 × claw (1d8) and 1 × bite (3d6), MV 240' (80')).
 
 **Clerics.** Any alignment. Favored weapon: staff.
 
@@ -963,9 +969,9 @@ AC 1 \[18\], HD 24 (219 hp), Att 2 × bow (1d10 +5) or dagger (2d10 +9), THAC0 4
 
 **Casts as:** druid 14, illusionist 10; fights as ranger 16; bard 5. **Spheres:** the hunt, wild animals, the moon. **Symbol:** an ivory bow before the moon. **Worshippers:** hunters, rangers, the wilderness folk of Valdren. **Spell immunity:** special (see below).
 
-Artemis is Apollo's twin, daughter of Zeus and Leto. She appears as a slim young maiden and hunts every kind of animal, but only for food, never for sport. The animals she hunts are always those that have gained too great an advantage in the balance of nature.
+Artemis is Apollo's twin, daughter of Zeus and Leto. She appears as a slim young maiden and hunts every kind of animal, but only for food, never for sport, and always the ones that have won too great an advantage in the balance of nature.
 
-**Powers.** Any spell cast at Artemis reflects back on its caster. She changes shape at will and is hasted whenever she takes animal form. Her +3 bow reaches 3,000', firing +2 arrows. No magical creature that fights with fang and claw can harm her once it has seen her, and she has absolute power over the forest's non-magical animals. Up close, she fights with a +3 dagger.
+**Powers.** Any spell cast at Artemis reflects back on its caster. She changes shape at will and is hasted whenever she takes animal form. Her +3 bow reaches 3,000', firing +2 arrows. No magical creature that fights with fang and claw can harm her once it has seen her, and she has absolute power over the forest's non-magical animals. Up close she fights with a +3 dagger.
 
 **Clerics.** Her clergy are all druids, who must be pure in body and spirit. Favored weapon: bow.
 
@@ -983,9 +989,9 @@ AC 1 \[18\], HD 24 (219 hp), Att 3 attacks every 2 rounds × spear (2d10 +9), TH
 
 **Casts as:** druid 14, illusionist 15; fights as ranger 12; bard 10. **Spheres:** agriculture, grain, the harvest. **Symbol:** a mare's head. **Worshippers:** farmers. **Spell immunity:** 29%.
 
-Demeter appears as a beautiful woman and changes shape at will. If she neglects her duties, no grain grows anywhere on the earth. The grain estates of Aurelion honor her above all other gods.
+Demeter appears as a beautiful woman and changes shape at will. If she neglects her duties, no grain grows anywhere on earth. The grain estates of Aurelion honor her above all other gods.
 
-**Powers.** At will, Demeter can create any weather for any length of time, summon and control any plant or animal, and cast *polymorph others*. She rides a chariot drawn by two ancient green dragons and fights with a +2 ash-wood spear.
+**Powers.** At will Demeter can create any weather for any length of time, summon and control any plant or animal, and cast *polymorph others*. She rides a chariot drawn by two ancient green dragons and fights with a +2 ash-wood spear.
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: spear.
 
@@ -1003,7 +1009,7 @@ AC −5 \[24\], HD 24 (312 hp), Att 2 × hammer (20d4 +14), THAC0 4 \[+15\], MV 
 
 **Casts as:** magic-user 18; fights as fighter 18. **Spheres:** smithing, metalwork, fire, crafts. **Symbol:** a hammer and anvil. **Worshippers:** all who work metal, including dwarves. **Spell immunity:** 50%.
 
-Hephaestus looks like a tall hill giant with a hunched back and a club foot. He alone can easily work adamantine. He works inside a volcano with greater cyclopes, fire elementals, efreet, and some lesser intelligent demons as helpers, and a red dragon guards the tunnel entrance. He is a friend of the dwarves and has personally taught their best smiths, so he is honored in Deepcairn as well as Aurelion.
+Hephaestus looks like a tall hill giant with a hunched back and a club foot. He alone can easily work adamantine. He forges inside a volcano, with greater cyclopes, fire elementals, efreet and some lesser intelligent demons to help him and a red dragon guarding the tunnel entrance. He is a friend of the dwarves and has personally taught their best smiths, so he is honored in Deepcairn as well as Aurelion.
 
 **Powers.** Hephaestus fights with a 9-foot hammer. A worshipper who does him great service has a 5% chance of receiving a +5 shield that any class can use without hindrance.
 
@@ -1023,9 +1029,9 @@ AC −2 \[21\], HD 24 (289 hp), Att special, THAC0 4 \[+15\], MV 120' (40'), SV 
 
 **Casts as:** druid 14; any magic-user or illusionist spell as a 20th-level caster, without limit. **Spheres:** magic, the night, crossroads. **Symbol:** a setting moon. **Worshippers:** anyone who works magic. **Spell immunity:** 89%.
 
-Hecate appears as a beautiful woman, though her images often show her with three faces. From sunset to sunrise she can cast two spells per round; by day, one. In Veyrecourt, some wizard-princes are rumored to keep her shrines in secret.
+Hecate appears as a beautiful woman, though her images often show her with three faces. From sunset to sunrise she can cast two spells per round, and by day one. In Veyrecourt, some wizard-princes are rumored to keep her shrines in secret.
 
-**Powers.** Two *spheres of annihilation* move beside her at all times, attacking her enemies; once set moving, they cannot be controlled by mortals. Nine hell hounds with maximum hp serve her. They hunt anyone who desecrates her temples or attacks her clerics of above 10th level (10% chance per offense).
+**Powers.** Two *spheres of annihilation* move beside her at all times and attack her enemies; once set moving, mortals cannot control them. Nine hell hounds with maximum hp serve her, and hunt anyone who desecrates her temples or attacks her clerics above 10th level (10% chance per offense).
 
 **Clerics.** Must be Chaotic. Favored weapon: dagger. Her clerics sacrifice to her on the night of the full moon. Hell hounds never attack them, and her clerics can command hell hounds with the same chance they have to turn special undead.
 
@@ -1047,9 +1053,9 @@ AC −4 \[23\], HD 24 (357 hp), Att 2 × rod of power (5d10, no save), THAC0 4 \
 
 **Casts as:** special; fights as fighter 20. **Spheres:** victory. **Symbol:** a winged woman. **Worshippers:** Lawful folk and all who wish for victory. **Spell immunity:** 85%.
 
-Nike appears as a very tall woman with wings. She is a stubborn and stern goddess, and the legions of Aurelion carry her image on their standards.
+Nike is a very tall, winged woman, stubborn and stern, and the legions of Aurelion carry her image on their standards.
 
-**Powers.** Nike's divine awe stuns lesser creatures. She changes shape at will. She can destroy any device used against her with a touch (save allowed).
+**Powers.** Nike's divine awe stuns lesser creatures. She changes shape at will, and can destroy any device used against her with a touch (save allowed).
 
 **Clerics.** Must be Lawful. Favored weapon: sword. A cleric of Nike who breaks their alignment or the rules of their sect even once is destroyed by a bolt of lightning.
 
@@ -1067,9 +1073,9 @@ AC −2 \[21\], HD 24 (359 hp), Att 3 attacks every 2 rounds × fist (3d10), THA
 
 **Casts as:** druid 14, illusionist 15; fights as ranger 13; thief 15; bard 15. **Spheres:** wild nature, fertility, panic. **Symbol:** a syrinx (reed pipes). **Worshippers:** shepherds, wild folk, satyrs. **Spell immunity:** 89%.
 
-Pan has the body of a man with small goat horns, and the legs and hooves of a goat. He has two sides: the kindness and fertility of nature, and the terrifying indifference of its destructive force. Meeting him can be wonderful or terrifying, depending on his mood. He resents Apollo, who replaced him in many places, and plays practical jokes on him constantly; their clerics are often at odds. In Valdren, Pan is the Greek god most at home among the old ways.
+Pan has the body of a man with small goat horns and a goat's legs and hooves. He has two sides: the kindness and fertility of nature, and the terrifying indifference of its destructive force, so meeting him can be wonderful or terrible, depending on his mood. He resents Apollo, who replaced him in many places, and plays constant practical jokes on him; their clerics are often at odds. In Valdren, Pan is the Greek god most at home among the old ways.
 
-**Powers.** Pan's voice can cause *fear* within 150' (save vs. spells). His pipes work as a *rod of beguiling*. Once he has lost a quarter of his hp, he can shout so that everyone within 100' flees in fear for 4 rounds (no save).
+**Powers.** Pan's voice causes *fear* within 150' (save vs. spells). His pipes work as a *rod of beguiling*. Once he has lost a quarter of his hp, he can shout so that everyone within 100' flees in fear for 4 rounds (no save).
 
 **Clerics.** Any alignment. Favored weapon: club.
 
@@ -1087,9 +1093,9 @@ AC −3 \[22\], HD 24 (200 hp), Att special, THAC0 4 \[+15\], MV 120' (40') / fl
 
 **Casts as:** magic-user 15, illusionist 15; bard 10. **Spheres:** luck, fortune, chance. **Symbol:** a red pentagram. **Worshippers:** gamblers, merchants, anyone hoping for luck. **Spell immunity:** 90%.
 
-Tyche appears as a small, slim, elfin woman. The other gods treat her as a poor relative, so she rarely helps them against giants and titans. In Callowmere and Saltmere, every merchant venture begins with an offering to her.
+Tyche is a small, slim, elfin woman. The other gods treat her as a poor relation, so she rarely helps them against giants and titans. In Callowmere and Saltmere every merchant venture begins with an offering to her.
 
-**Powers.** Tyche can cast *good luck*: its target will win any single contest, no matter the odds. She changes shape and speaks with anything at will. If threatened, her touch drains half of an attacker's full hp (no save). Her small blue sphere absorbs one attack each round and reflects its full damage at any creature within reach; it works only for her.
+**Powers.** Tyche can cast *good luck*: its target wins any single contest, whatever the odds. She changes shape and speaks with anything at will. If threatened, her touch drains half of an attacker's full hp (no save). Her small blue sphere absorbs one attack each round and reflects its full damage at any creature within reach; it works only for her.
 
 **Clerics.** Any alignment. Favored weapon: dagger.
 
@@ -1119,7 +1125,7 @@ Aurelian myth calls Prometheus the brother of Atlas and Epimetheus, and says he 
 
 **Powers.** Prometheus can create any mortal creature from clay in 2 rounds. It serves him until it dies, though he usually frees it after a single task. He may reward a cleric's extraordinary service with a companion creature suited to the cleric's level.
 
-**Clerics.** Must be Lawful. Favored weapon: club. They wear an iron ring set with a chip of stone, like the ring Zeus made Prometheus wear from his chains. They must be self-reliant without being selfish, and Prometheus takes a dim view of clerics who call on him unless they have no other chance to survive. They kill griffons when they can, try to stop humans attacking Epimetheus, and will side with him if he is attacked.
+**Clerics.** Must be Lawful. Favored weapon: club. They wear a ring of iron with a splinter of rock set in it, recalling the chain-link Zeus forced on Prometheus. They must stand on their own feet without turning selfish, and Prometheus is displeased with any cleric who prays to him while other choices remain. They slay griffons when they can, protect Epimetheus from human attack, and take his side if he is attacked.
 
 **In the Charted World.** Prometheus is a god born in the War of the Gods, older than Olympus, and the patron of everyone the Twelve have left out: inventors, physicians, and the freedmen who learned a trade. The Thunder Guard hates his creed, that what was given to all belongs to all, and his clerics wear their iron rings openly, in the Guard's own streets.
 
@@ -1127,7 +1133,7 @@ Aurelian myth calls Prometheus the brother of Atlas and Epimetheus, and says he 
 
 ### The titans
 
-The titans were overthrown by the Olympians and most are now imprisoned in the depths. They use the lesser god tier. They have no clerics, except Prometheus above.
+The Olympians overthrew the titans, and most are now imprisoned in the depths. They use the lesser god tier. They have no clerics, apart from Prometheus above.
 
 **In the Charted World.** The titans of the pit, Kronos, Coeus, Crius and Oceanus, are Unmade: the powers the Olympians fought in the War of the Gods, seen through Aurelian eyes, and bound behind the bronze wall. Atlas is Unmade too, and his Binding is the sky he holds up; he is free only while someone else takes its weight for a time. Prometheus and Epimetheus are not Unmade at all. They are gods, born of the first prayers of the War of the Gods, and the Aurelians call them titans only because they are older than Olympus. (These identifications are new to this book.)
 
@@ -1145,7 +1151,7 @@ AC 2 \[17\], HD 24 (400 hp), Att 2 × sickle (5d10 +14), THAC0 4 \[+15\], MV 240
 
 **Casts as:** cleric 25; fights as fighter 17. **Spell immunity:** 50%.
 
-Kronos is the father of Zeus, Poseidon, and Hades, who overthrew him. He appears as a handsome giant 100' tall and changes shape at will. At the start of any battle, he hurls balls of lava from thin air, up to 600', each dealing 4d10 damage. His adamantine sickle is a +5 weapon.
+Kronos is the father of Zeus, Poseidon and Hades, who overthrew him. He appears as a handsome giant 100' tall, and changes shape at will. At the start of any battle he hurls balls of lava from thin air, up to 600', each dealing 4d10 damage. His adamantine sickle is a +5 weapon.
 
 ### Atlas
 
@@ -1157,7 +1163,7 @@ AC −3 \[22\], HD 24 (350 hp), Att 2 × fist (10d10), THAC0 4 \[+15\], MV 240' 
 
 **Fights as:** fighter 19. **Spell immunity:** 90%.
 
-Atlas is a massively built titan whose strength comes from the mortal world. On other planes his Strength is only 25, but in the mortal world there is nothing he can't lift, bend, or break. Despite his alignment, if he gives his word he keeps it, even unto death.
+Atlas is a massively built titan whose strength comes from the mortal world. On other planes his Strength is only 25, but in the mortal world nothing is beyond his power to lift, bend or break. Despite his alignment, if he gives his word he keeps it, even unto death.
 
 ### Coeus
 
@@ -1169,9 +1175,9 @@ AC 2 \[17\], HD 24 (344 hp), Att 2 × sword (5d6 +12), THAC0 4 \[+15\], MV 240' 
 
 **Casts as:** magic-user 15; fights as fighter 18. **Spell immunity:** 50%.
 
-Coeus is a horrifying titan who kills by fear, travels only by night, and never fights in daylight. He changes shape at will and fights with a +5 sword.
+Coeus is a horrifying titan who kills by fear, travels only by night and never fights in daylight. He changes shape at will and fights with a +5 sword.
 
-**Powers.** Anyone who first comes within 60' of Coeus must save vs. spells or die of fright. After that, they must save every 4 rounds or flee in fear for 10 turns. Anyone who sees him angry and fails a save vs. spells loses a quarter of their full hp.
+**Powers.** Anyone who first comes within 60' of Coeus must save vs. spells or die of fright. After that they must save every 4 rounds or flee in fear for 10 turns. Anyone who sees him angry and fails a save vs. spells loses a quarter of their full hp.
 
 ### Crius
 
@@ -1183,7 +1189,7 @@ AC −3 \[22\], HD 24 (390 hp), Att 2 × fist (10d6), THAC0 4 \[+15\], MV 240' (
 
 **Casts as:** cleric 15, magic-user 15; fights as fighter 18. **Spell immunity:** 50%.
 
-**Powers.** Crius can make objects weightless or heavier at will. He can make any non-living object too heavy to lift for 1d4 rounds, or permanently if he works on it for a full turn (save allowed). In battle, his field of gravity makes all missiles fall to the ground; attackers take −4 to hit and −1 to AC, and lose any Dexterity bonus.
+**Powers.** Crius can make objects weightless or heavier at will. He can make any non-living object too heavy to lift for 1d4 rounds, or permanently if he works on it for a full turn (save allowed). In battle his field of gravity makes all missiles fall to the ground; attackers take −4 to hit and −1 to AC, and lose any Dexterity bonus.
 
 ### Epimetheus
 
@@ -1197,7 +1203,7 @@ AC −3 \[22\], HD 24 (345 hp), Att 2 × fist (9d10), THAC0 4 \[+15\], MV 240' (
 
 Epimetheus is Prometheus's bumbling brother. He means well but is careless with his creations: anything he makes has a 45% chance of turning on him. He is fond of humanity. Like his brother he is a god, not one of the Unmade, and the honors paid at Prometheus's shrines are what keep him alive (new to this book).
 
-**Powers.** If Epimetheus is watching when someone does something especially difficult (5% chance), he may reward them with a ball of clay. When it is thrown to the ground and the creature desired is named, it becomes any creature of 4 HD or fewer, which obeys its owner until death. There is a 60% chance it tries to kill its maker instead.
+**Powers.** If Epimetheus is watching when someone does something especially difficult (5% chance), he may reward them with a ball of clay. Thrown to the ground with the desired creature named, it becomes any creature of 4 HD or fewer, which obeys its owner until death. There is a 60% chance it tries to kill its maker instead.
 
 **In the Charted World.** A god, not one of the Unmade, and the patron nobody chooses: every clumsy inventor in Aurelion has prayed to him at least once by accident. His balls of clay turn up in the workshops of the desperate.
 
@@ -1213,7 +1219,7 @@ AC −3 \[22\], HD 24 (390 hp), Att 2 × fist (7d10), THAC0 4 \[+15\], MV 240' (
 
 **Casts as:** cleric 10, druid 10; fights as fighter 15. **Spell immunity:** 50%.
 
-Oceanus always has a green shimmer around his body. With a wave of his hand he can raise hurricane winds, and he can make huge waves wherever there is water. All non-divine water creatures must obey him, although Poseidon has outranked him in the mortal world since the titans fell.
+Oceanus always has a green shimmer around his body. With a wave of his hand he raises hurricane winds and huge waves wherever there is water. All non-divine water creatures must obey him, although Poseidon has outranked him in the mortal world since the titans fell.
 
 ### Heracles
 
@@ -1225,9 +1231,9 @@ AC −2 \[21\], HD 19 (187 hp), Att 2 × club (5d10 +14) or bow, THAC0 6 \[+13\]
 
 **Fights as:** ranger 15; bard 3. **Spheres:** strength, labors, heroes. **Symbol:** a club and lion skin. **Worshippers:** athletes, gladiators, laborers, heroes.
 
-Heracles looks like an ordinary, very muscular man with a large beard. He is quite naive and will have nothing to do with magic-users or clerics, whom he does not trust. The slightest insult can make him lose his temper, and if he is tricked by lies or ingratitude he will always take revenge, even if it takes years. Aurelion's arena fighters pray to him before the games.
+Heracles is a bearded, heavily muscled man who could pass for any big laborer. He is trusting to a fault, yet will not deal with magic-users or clerics. A small slight can set off his temper, and a man who repays him with lies or ingratitude will be hunted, however many years it takes. Aurelion's arena fighters pray to him before the games.
 
-**Powers.** Heracles begins every battle with his bow, which only he can use well. It reaches a mile and never misses within half a mile; against giants and enchanted monsters he uses poisoned arrows. He wears the skin of the Nemean lion, which nothing can pierce: thrusting weapons deal only 1 damage plus bonuses, slashing weapons half damage, and only crushing weapons full damage. Once he has lost half his hp, he flies into a berserk rage, attacking everyone within reach, friend or foe, with +25 damage.
+**Powers.** Heracles opens every battle with his bow, that no one else can draw. It carries a mile and never misses within half a mile; against giants and magical beasts he draws a poisoned arrow. He wears the skin of the Nemean lion, which nothing can pierce: thrusting weapons deal only 1 damage plus bonuses, slashing weapons half damage, and only crushing weapons full damage. Once he has lost half his hp, he flies into a berserk rage and attacks everyone within reach, friend or foe, with +25 damage.
 
 **In the Charted World.** The patron of Aurelion's arena fighters, athletes and laborers, and the hero Galerius modeled himself on when he was a gladiator. Hera's priestesses bar his worshippers from her festivals. His shrines stand at every arena gate.
 
@@ -1245,9 +1251,9 @@ AC 0 \[19\], Fighter 14 (90 hp), Att 2 × weapon (1d10 +3), THAC0 10 \[+9\], MV 
 
 **Fights as:** fighter 15 (capped at 14).
 
-Achilles is the son of King Peleus and the sea nymph Thetis. He wears +2 chainmail and carries a gold-plated +2 shield. He is a skilled charioteer, and his chariot is drawn by immortal horses that run at 240' per round.
+Achilles is the son of King Peleus and the sea nymph Thetis. He wears +2 chainmail and carries a gold-plated +2 shield. He is a skilled charioteer, and immortal horses draw his chariot at 240' per round.
 
-**Powers.** No edged weapon can pierce Achilles's skin, except at his left heel. Only crushing weapons can harm him in battle.
+**Powers.** No edged weapon can pierce Achilles's skin except at his left heel. Only crushing weapons can harm him in battle.
 
 ### Bellerophon
 
@@ -1259,7 +1265,7 @@ AC 4 \[15\], Fighter 10 (69 hp), Att 3 attacks every 2 rounds × javelin or spea
 
 **Fights as:** ranger 10.
 
-Bellerophon, son of King Glaucus, slew the king of the chimeras and other monsters, riding a pegasus and fighting with javelins and a war spear.
+Bellerophon, son of King Glaucus, slew the Chimera and other monsters, riding a pegasus and fighting with javelins and a war spear.
 
 **Powers.** At any moment there is a 25% chance that a god of Olympus is watching over him. If so, there is a 75% chance he is saved from mortal danger.
 
@@ -1273,9 +1279,9 @@ AC 3 \[16\], Fighter 14 (129 hp), Att 2 × weapon, THAC0 10 \[+9\], MV 120' (40'
 
 **Fights as:** ranger 16 (capped at 14); thief 4; bard 7.
 
-Jason is famous for his leadership and his strength. He sailed far and wide in his ship, the Argo, and won the quest for the Golden Fleece.
+Jason is famous for his leadership and strength. He sailed far and wide in the Argo and won the quest for the Golden Fleece.
 
-**Powers.** The **Golden Fleece** heals any wound instantly, and laid over a body dead less than 3 days, it raises the dead overnight. Each time it is used, there is a 10% chance it vanishes forever.
+**Powers.** The **Golden Fleece** heals any wound instantly, and laid over a body dead less than 3 days it raises the dead overnight. Each use has a 10% chance that it vanishes forever.
 
 ### Odysseus
 
@@ -1287,7 +1293,7 @@ AC 2 \[17\], Fighter 13 (83 hp), Att 2 × bow or weapon (1d8), THAC0 10 \[+9\], 
 
 **Fights as:** fighter 13; thief 9.
 
-Odysseus is short but immensely strong, and prefers wit and cunning to strength. He devised the wooden horse that took Troy, blinded the cyclops Polyphemus, and spent ten years trying to get home under Poseidon's curse, facing Circe, the Sirens, Scylla and Charybdis, and many other dangers. On reaching home at last, he killed his wife's unwelcome suitors almost single-handedly.
+Odysseus is short but immensely strong, and prefers wit and cunning to strength. He devised the wooden horse that took Troy, blinded the cyclops Polyphemus, and spent ten years trying to get home under Poseidon's curse, facing Circe, the Sirens, Scylla and Charybdis and many other dangers. When he reached home at last, he killed his wife's unwelcome suitors almost single-handedly.
 
 **Powers.** Odysseus's great bow has a pull so strong that only he can string it, and he adds his Strength bonus to hit and damage with it.
 
@@ -1301,7 +1307,7 @@ AC 3 \[16\], Fighter 14 (112 hp), Att 2 × weapon, THAC0 10 \[+9\], MV 120' (40'
 
 **Fights as:** paladin 15 (capped at 14); bard 5.
 
-Perseus took the head of the first and most powerful medusa, with gifts from many gods: Hades lent him his helm of invisibility, Hermes his winged sandals and a *vorpal* blade, and Athena the Aegis. All were later returned. A referee who brings Perseus into a campaign may decide which, if any, he has borrowed again.
+Perseus took the head of the first and most powerful medusa with gifts from many gods: Hades lent him his helm of invisibility, Hermes his winged sandals and a *vorpal* blade, and Athena the Aegis. All were later returned. A referee who brings Perseus into a campaign may decide which, if any, he has borrowed again.
 
 ### Theseus
 
@@ -1327,9 +1333,9 @@ AC 10 \[9\], Cleric 14 (51 hp), Att 1 × dagger (1d4), THAC0 12 \[+7\], MV 120' 
 
 **Casts as:** cleric 15 (capped at 14), magic-user 12, illusionist 9; bard 5.
 
-Circe caught Odysseus and his crew, turned the crew into pigs, and fell in love with Odysseus. She always wears revealing black gowns when she meets mortals. She is almost immortal and never seems to age, and she has great powers of prophecy and can give useful advice if she chooses. She makes a fine villain or patron on any remote island.
+Circe, the enchantress of an island, turned Odysseus's crew into pigs and then fell in love with him. She wears black when she meets mortals, never seems to age, has great powers of prophecy, and gives good advice if she chooses. She makes a fine villain or patron on any remote island.
 
-**Powers.** All of Circe's magical attacks turn humans into animals. She owns every kind of magical item that polymorphs others: wands, potions, scrolls, and the like.
+**Powers.** All of Circe's magical attacks turn humans into animals. She owns every kind of magical item that polymorphs others: wands, potions, scrolls and the like.
 
 **In the Charted World.** She lives, in Aurelian sailors' tales, on an island no chart shows, somewhere in the Sea of Ashmaw, and some of the tales are true. Ships that find her island come home a man or two short, with a few more pigs than they sailed with.
 
@@ -1343,7 +1349,7 @@ Unique creatures have no XP value. Greater and lesser cyclopes use the standard 
 
 AC 2 \[17\], HD 16 (100 hp), Att 2 × claw (1d10) and 1 × beak (3d10), THAC0 8 \[+11\], MV 60' (20') / fly 480' (160'), SV D4 W5 P6 B5 S8, ML 12, AL Lawful, XP —
 
-This bird looks like an ordinary giant eagle with a 50' wingspan, but it is not. It can teleport between planes and speak with Zeus, and it serves as his messenger and symbol, carrying loads of his thunderbolts into battle. Spell immunity 10%.
+The white eagle looks like an ordinary giant eagle with a 50' wingspan, but it is not. It teleports between planes and speaks with Zeus, and it serves as his messenger and emblem, carrying loads of his thunderbolts into battle. Spell immunity 10%.
 
 ### Cerberus
 
@@ -1351,9 +1357,9 @@ This bird looks like an ordinary giant eagle with a 50' wingspan, but it is not.
 
 AC 1 \[18\], HD 16 (30 hp per head, 100 hp for the body), Att 3 × bite (3d10), THAC0 8 \[+11\], MV 240' (80'), SV D4 W5 P6 B5 S8, ML 12, AL Chaotic, XP —
 
-Cerberus is a monstrous dog with three mastiff heads and a huge body, always found guarding the doorway to the House of Hades. He keeps the dead in as well as the living out, and no magic can move him from his post.
+Cerberus is the monstrous three-headed hound at the doorway to the House of Hades. He keeps the dead in as well as the living out, and no magic can move him from his post.
 
-**Powers.** Each head bites for 3d10. Instead of biting, the middle head can spit a poison up to 30' that kills on contact (no save), and the three heads together can turn one mortal per round to stone with their gaze (save vs. petrification). Each head uses only one attack form per round. Cerberus regenerates 5 hp per round. Spell immunity 25%.
+**Powers.** Each head bites for 3d10. In place of a bite, the middle head can spit a poison up to 30' that kills on contact (no save), and the three heads together can turn one mortal per round to stone with their gaze (save vs. petrification). Each head uses only one attack form per round. Cerberus regenerates 5 hp per round. Spell immunity 25%.
 
 ### The Furies
 
@@ -1361,9 +1367,9 @@ Cerberus is a monstrous dog with three mastiff heads and a huge body, always fou
 
 AC −1 \[20\], HD 16 (200 hp each), Att 1 × whip (5d6 + ability loss), THAC0 8 \[+11\], MV 180' (60') / fly 240' (80'), SV D4 W5 P6 B5 S8, ML 12, AL Neutral, XP —
 
-The three Furies are the gods' punishment. Mortals who commit a crime the gods judge worthy of punishment face their wrath, and their judgments cannot be appealed. They appear as old winged crones carrying whips barbed with metal.
+The three Furies are the gods' punishment: when mortals commit a crime the gods judge worthy of it, they come for the criminal, and their judgments cannot be appealed. They are old winged crones with barbed metal whips.
 
-**Powers.** The Furies can find anyone or anything on any plane unless hidden by magic. Each hit of their whips strips points from the victim's ability scores, of a kind and amount suited to the crime. Spell immunity 90%.
+**Powers.** The Furies can find anyone or anything on any plane unless it is hidden by magic. Each hit of their whips strips points from the victim's ability scores, of a kind and amount suited to the crime. Spell immunity 90%.
 
 ### Antaeus
 
@@ -1371,9 +1377,9 @@ The three Furies are the gods' punishment. Mortals who commit a crime the gods j
 
 AC 4 \[15\], HD 16 (100 hp, rising to 250), Att 1 × fist (2d8, rising to 8d6), THAC0 8 \[+11\], MV 150' (50'), SV D4 W5 P6 B5 S8, ML 12, AL Chaotic, XP —
 
-Antaeus starts each fight like a hill giant, but every round he fights on the earth he grows to the size and strength of the next larger kind of giant, until he matches a titan. His damage grows each round: 2d8, 3d6, 4d6, 5d6, 6d6, 7d6, and finally 8d6.
+Antaeus begins each fight like a hill giant, but every round he fights with his feet on the earth he grows to the size and strength of the next larger kind of giant, until he matches a titan. His damage rises each round: 2d8, 3d6, 4d6, 5d6, 6d6, 7d6 and finally 8d6.
 
-**Powers.** Each time he grows, all his damage heals and he gains 25 hp, to a maximum of 250. Once he stops growing, any damage he takes in a round heals the next round, as long as he touches the earth. He shrinks back slowly when the fight ends. If he is lifted off the ground, he loses size and strength at the same rate he gained it, and can no longer heal.
+**Powers.** Each time he grows, all his damage heals and he gains 25 hp, to a maximum of 250. Once he stops growing, any damage he takes in a round heals the next round, as long as he touches the earth. He shrinks back slowly when the fight ends. If he is lifted off the ground, he loses size and strength at the rate he gained them, and can no longer heal.
 
 ### Enceladus
 
@@ -1383,7 +1389,7 @@ AC 1 \[18\], HD 16 (219 hp), Att 2 × fist (7d10), THAC0 8 \[+11\], MV 150' (50'
 
 Enceladus is an 85' giant with huge snakes for legs, who lives alone in a desolate swamp and has fought the gods of Olympus whenever he could.
 
-**Powers.** Anyone who comes within 300' must save vs. spells or flee in fear. His hands can snatch spells from the air before they take effect: he can grab up to four spells aimed at him each round, negating them, or grab two with one hand and punch with the other.
+**Powers.** Anyone who comes within 300' must save vs. spells or flee in fear. His hands snatch spells from the air before they take effect: each round he can catch up to four spells aimed at him, negating them, or catch two with one hand and punch with the other.
 
 ### The Hecatoncheires
 
@@ -1391,23 +1397,23 @@ Enceladus is an 85' giant with huge snakes for legs, who lives alone in a desola
 
 AC 5 \[14\], HD 16 (300 hp), Att 10 × fist (3d10), THAC0 8 \[+11\], MV 150' (50'), SV D4 W5 P6 B5 S8, ML 12, AL Neutral, XP —, NA 1
 
-These 100' giants have a hundred arms and fifty heads each, and are bitter enemies of the gods of Olympus.
+The Hundred-Handed Ones are giants of 100', with a hundred arms and fifty heads each, and bitter enemies of the gods of Olympus.
 
-**Powers.** They hurl volleys of boulders with the effect of a *meteor swarm*, up to 300'. Close up, up to ten fists can strike one foe; against creatures 20' tall or larger, each fist deals an extra 3d10. A creature they grab cannot escape unless it has Strength 18, which gives it a 10% chance to pull free. Spell immunity 25%.
+**Powers.** They hurl volleys of boulders with the effect of a *meteor swarm*, up to 300'. Close up, up to ten fists strike one foe; against creatures 20' tall or larger, each fist deals an extra 3d10. A creature they grab cannot escape unless it has Strength 18, which gives it a 10% chance to pull free. Spell immunity 25%.
 
 ### Greater cyclops
 
 AC −4 \[23\], HD 15\*\*, Att 1 × weapon (7d6), THAC0 9 \[+10\], MV 150' (50') / swim 150' (50'), SV D4 W5 P6 B5 S8, ML 10, AL Neutral, XP by the standard table, NA 1d4
 
-Greater cyclopes were a gift to Hephaestus from his mother Hera. They are far more intelligent than lesser cyclopes and serve the smith god in his mountain and in undersea caves near the shores of great cities. They spend most of their time making magical arms and armor, such as *javelins of lightning*. Each wears a personal suit of magical scale mail.
+The greater cyclopes belong to Hephaestus, a gift from his mother Hera. They are far sharper than their lesser cousins, and work the smith god's forges inside his mountain and in sea caves beside the great port cities. They pass the years forging enchanted weapons and armor, such as *javelins of lightning*, and each wears a suit of enchanted scale he made himself.
 
-**Powers.** Greater cyclopes are immune to all fire. If a mortal brings them gifts they can use, there is a 20% chance they reward the giver with a magic item, and an 80% chance they kill the giver for presumption. They use their own magic items freely. Spell immunity 25%.
+**Powers.** Greater cyclopes are immune to fire. A mortal who brings a gift they can use faces long odds: 20% of the time the cyclopes give back a magic item, and 80% of the time they kill the giver for his presumption. They use their own magic items freely. Spell immunity 25%.
 
 ### Lesser cyclops
 
 AC 2 \[17\], HD 13\*, Att 1 × club (6d6) or boulder (4d10), THAC0 10 \[+9\], MV 150' (50'), SV D4 W5 P6 B5 S8, ML 9, AL Chaotic, XP by the standard table, NA 1d2
 
-Lesser cyclopes are extremely ugly hill giants with a single eye under a heavy brow, created by Poseidon. They usually live alone on islands and react violently to any mortal who disturbs them. The Mistveil Isles or the outer isles of Corallis are natural homes for them.
+Poseidon made the lesser cyclopes: extremely ugly hill giants with a single eye under a heavy brow. They usually live alone on islands and react violently to any mortal who disturbs them. The Mistveil Isles and the outer isles of Corallis are natural homes for them.
 
 **Powers.** Lesser cyclopes always keep a supply of boulders to hurl, up to 500'.
 
@@ -2083,25 +2089,25 @@ Milu was once a chief who scorned the gods and was cast down to rule the underwo
 
 ## The Gods of the Mistveil Isles (Central American)
 
-What little the mainland knows of the Mistveil Isles, a thousand miles out to sea, is buried in myth and superstition. Sailors' tales speak of jungle islands crowned with stepped pyramids, ruled by priest-kings who serve gods that came from the stars. Those gods are drawn from the Central American pantheon of *Deities & Demigods*, which is based on the religions of the Aztec and Maya. Those peoples' descendants are very much alive today, and referees should treat the Mistveil temple-cities as a fictional culture of their own.
+What little the mainland knows of the Mistveil Isles, a thousand miles out to sea, is buried in myth and superstition. Sailors' tales speak of jungle islands crowned with stepped pyramids, ruled by priest-kings who serve gods that came from the stars. The gods are drawn from the religions of the Aztec and the Maya, whose descendants are very much alive today, and referees should treat the Mistveil temple-cities as a fictional culture of their own.
 
-These gods are neither better nor worse than those of other pantheons, but they are stranger: they are not moved by anything like human thoughts and feelings, and act only on their own inscrutable motives.
+These gods are no better and no worse than those of other lands, but they are stranger: nothing like human thoughts or feelings moves them, and they act only on motives of their own that mortals cannot read.
 
 ### A world apart
 
-Like every pantheon, these gods were born of their peoples' prayers in the War of the Gods, which the Xocani and Tolmani call the End of the Fifth Sun. Their priests teach otherwise: that the gods came from the stars, out of a world parallel to this one, and their realm is indeed set apart from those of other pantheons. *Commune* and *gate* spells cast by their clerics connect only with that realm. No one else can summon these gods without knowing the special ceremonies used to contact them, and the gods cannot travel to any plane except those where they have worshippers.
+Like every pantheon, these gods were born of their peoples' prayers in the War of the Gods, which the Xocani and Tolmani call the End of the Fifth Sun. Their priests teach otherwise: that the gods came from the stars, out of a world parallel to this one, and that their realm is set apart from those of other pantheons. A cleric's *commune* and *gate* spells connect only with that realm. No one else can summon these gods without knowing the special ceremonies that reach them, and the gods cannot travel to any plane except those where they have worshippers.
 
 ### The faith in play
 
-**The priesthood.** Mistveil clerics use the cleric class. They are the elite of the islands: even the lowest cleric has absolute authority over the common people, and a cleric of higher level may give orders to any lower cleric of the same god. The different sects must usually work together, but there is a great deal of secret infighting among them.
+**The priesthood.** Mistveil clerics use the cleric class. They are the elite of the islands: even the lowest cleric has absolute authority over the common people, and a cleric of higher level may give orders to any lower cleric of the same god. The sects must usually work together, but there is a great deal of secret infighting among them.
 
-**Pyramids and rites.** Every temple is a stepped pyramid with entrances at the base on all four sides and an altar at its top. Rites are held every 20 days, and the people are forced to attend. Sacrifices take many forms: food in spring and autumn, and captives before and after battles and during the rainy season.
+**Pyramids and rites.** Every temple is a stepped pyramid with entrances at the base on all four sides and an altar at the top. Rites are held every 20 days, and the people are made to attend. Offerings take many forms: food in spring and autumn, and captives before and after battles and during the rainy season.
 
-**Divine punishment.** These gods punish their clerics swiftly. Small mistakes, such as breaking a temple law or losing a duel, cost the cleric wealth or experience points. Major failures, such as losing a battle, failing a quest, or changing alignment, strip the cleric of all possessions and levels, and they must start again at 1st level.
+**Divine punishment.** These gods punish their clerics swiftly. Small mistakes, such as breaking a temple law or losing a duel, cost the cleric wealth or experience points. Major failures, such as losing a battle, failing a quest or changing alignment, strip the cleric of all possessions and levels, and they must begin again at 1st level.
 
 **The New Fire.** Every fifty-two years, the priests teach, the world may end. On the last night of the cycle every fire on the isles is put out, and the priests of the Old God drill a new fire on the chest of a captive at the top of his greatest pyramid. If it catches, runners carry it to every hearth and the world goes on; if it does not, the sun will not rise. The cycle ends in 1000 AC. Whichever sect's priest lights the New Fire commands the isles for the next fifty-two years, and every sect means it to be theirs.
 
-**The four directions.** At 1st level, every cleric chooses a compass direction to pray toward, meditate toward, and begin their quests toward. Afterward, any attack or spell they aim in that direction gains +1 to hit, or −1 to the target's saving throw. When a cleric's facing is not chosen by circumstance, the referee rolls 1d4 to determine it. Clerics of the east wear red, of the south yellow, of the west black, and of the north white.
+**The four directions.** At 1st level every cleric chooses a compass direction to pray toward, meditate toward, and begin their quests toward. Any attack or spell they aim in that direction afterward gains +1 to hit, or −1 to the target's saving throw. When circumstances do not decide a cleric's facing, the referee rolls 1d4. Clerics of the east wear red, of the south yellow, of the west black, and of the north white.
 
 ### Quetzalcoatl
 
@@ -2113,9 +2119,9 @@ AC −2 \[21\], HD 30 (400 hp), Att by form, THAC0 2 \[+17\], MV any distance, i
 
 **Casts as:** cleric 25, druid 13, magic-user 20, illusionist 20; fights as paladin 20; thief 20; bard 20. **Spheres:** the air, wind, law, the arts, metalwork. **Symbol:** a feathered serpent. **Worshippers:** people of every alignment. **Spell immunity:** 75%.
 
-Quetzalcoatl is also called Kukulcan, and in his aspect as god of the wind, Ehecatl. He is the mightiest of the gods, though the followers of his arch-enemy Tezcatlipoca dispute this. He appears in a bewildering number of forms. Although he usually acts by his alignment, at times he works in chaotic or even evil ways, which makes him very hard to pin down. He sometimes works closely with his worshippers against other gods. He is the patron of the arts and the founder of metalwork.
+The Aztec call him Quetzalcoatl, the Maya Kukulcan, and as lord of the wind he is Ehecatl. His priests rank him the greatest of the gods, a claim that the followers of his rival Tezcatlipoca deny. He takes many shapes. He usually acts as his alignment demands, but sometimes he turns chaotic or even cruel, and no one can predict which. At times he fights beside his worshippers against other gods. He is the patron of the arts and the first to work metal.
 
-**Powers.** In battle, Quetzalcoatl usually takes a monster's form and attacks with it. If he loses a great many hit points, he returns to the form he started the battle in, quadruples its powers, and attacks again. He fights until his side has won or he has been personally defeated. Nothing can harm him while it shares his current form: as a dragon, no dragon can hurt him, and as a magic-user, no spell can.
+**Powers.** In battle Quetzalcoatl usually takes a monster's form and fights with it. If he loses a great many hit points, he returns to the form he began the battle in, quadruples its powers, and attacks again. He fights until his side has won or he himself has been beaten. Nothing can harm him while it shares his current form: as a dragon, no dragon can hurt him, and as a magic-user, no spell can.
 
 **Clerics.** Lawful or Neutral. Favored weapon: club.
 
@@ -2145,9 +2151,9 @@ AC −2 \[21\], HD 30 (400 hp), Att 2 × claw (3d10), THAC0 2 \[+17\], MV any di
 
 **Casts as:** cleric 9, magic-user 15; fights as fighter 20; assassin 15; bard 6. **Spheres:** the sun, the moon and night, treachery, war, wealth. **Symbol:** a jaguar. **Worshippers:** the treacherous and the ambitious. **Spell immunity:** 85%.
 
-Tezcatlipoca is the sun that ripens the crops but also brings drought and famine, and he is the god of the moon and the night. He and his followers always plot the overthrow of Quetzalcoatl, and he is the patron of treacherous schemes and betrayal. He spreads disorder and war, but is also the source of wealth. He rarely takes physical form, preferring to remain invisible and ethereal; when he does, it is usually as a giant jaguar or bear. Sometimes he takes human form to pose as someone else in one of his schemes. His part in Charted World history, under In the Charted World below, is new to this book.
+Tezcatlipoca is the sun that ripens the crops but also brings drought and famine, and he is the god of the moon and the night. He and his followers always plot the overthrow of Quetzalcoatl, and he is the patron of treacherous schemes and betrayal. He spreads disorder and war, but is also the source of wealth. He rarely takes physical form, preferring to stay invisible and ethereal; when he does, it is usually as a giant jaguar or bear. Sometimes he takes human form to pose as someone else in one of his schemes. His part in Charted World history, under In the Charted World below, is new to this book.
 
-**Powers.** Each year, at a great festival, Tezcatlipoca's priests sacrifice a young, flawless captive who has been pampered for a full year beforehand. Adventurers stranded in the islands could find themselves chosen.
+**Powers.** Each year at a great festival, Tezcatlipoca's priests sacrifice a young, flawless captive who has been pampered for a full year beforehand. Adventurers stranded in the islands could find themselves chosen.
 
 **Clerics.** Must be Chaotic. Favored weapon: club.
 
@@ -2179,7 +2185,7 @@ AC −2 \[21\], HD 30 (377 hp), Att 3 attacks every 2 rounds × lightning (see b
 
 Tlaloc has great tusks and goggling eyes, and dresses all in black except for a garland of white feathers. His rites are the darkest in the pantheon; the referee decides what form his offerings take. If his rituals and sacrifices are carried out exactly, he usually grants his worshippers the rain they need. If he thinks his demands have not been met, he punishes them.
 
-**Powers.** Tlaloc has four pitchers of water: one with good water that makes crops grow; one with water full of spiders' eggs and webs that causes blight; one with water that turns to frost; and one with water that rots all fruit. When hard pressed in battle, he wields a bolt of lightning as a weapon: it deals 40 damage to those in armor, 30 to those in clothing, and 20 to bare flesh.
+**Powers.** Tlaloc keeps four jars of rain. The first is sweet water that makes crops grow, the second is thick with spider eggs and webbing and brings blight, the third freezes whatever it falls on, and the fourth rots all fruit. When pressed in battle he hurls a lightning bolt that deals 40 damage to those in armor, 30 to those in clothing and 20 to bare flesh.
 
 **Clerics.** Must be Chaotic. Favored weapon: club.
 
@@ -2197,9 +2203,9 @@ AC −2 \[21\], HD 30 (339 hp), Att 2 × spell or rod (see below), THAC0 2 \[+17
 
 **Casts as:** cleric 14, druid 14, magic-user 18, illusionist 18; fights as ranger 15; assassin 15. **Spheres:** death, the dead, the underworld. **Symbol:** a dog. **Worshippers:** people of every alignment, out of fear. **Spell immunity:** 90%.
 
-Mictlantecuhtli usually appears as a lich. He can be summoned only after at least fifty lives have been sacrificed to him, in the dark of the moon, and he demands those lives from among his own worshippers.
+Mictlantecuhtli usually appears as a skeletal figure crowned with owl feathers. He can be summoned only after at least fifty lives have been sacrificed to him in the dark of the moon, and he demands those lives from among his own worshippers.
 
-**Powers.** No undead can resist his commands. He can instantly summon 20d10 skeletons, 10d10 ghouls, 6d6 wights, and 1d4+1 specters. Anyone who touches his body must save vs. death. He fights with spells, but if enemies dare to touch him he draws a red jade rod that works as a *hammer of thunderbolts*.
+**Powers.** No undead can resist his commands. He can instantly summon 20d10 skeletons, 10d10 ghouls, 6d6 wights and 1d4+1 specters. Anyone who touches his body must save vs. death. He fights with spells, but if enemies dare to touch him he draws a red jade rod that works as a *hammer of thunderbolts*.
 
 **Clerics.** Must be Chaotic. Favored weapon: club.
 
@@ -2229,9 +2235,9 @@ AC −2 \[21\], HD 30 (373 hp), Att 1 × beam of light (50 damage), THAC0 2 \[+1
 
 **Casts as:** cleric 15, druid 10, magic-user 15, illusionist 15; fights as fighter 10; assassin 15. **Spheres:** fire, volcanoes, time. **Symbol:** an image of the god. **Worshippers:** the Chaotic. **Spell immunity:** 80%.
 
-Huhueteotl looks like a demon with a humanoid body and a reptile's face, wreathed in flames, patches of his hairy hide showing through red gem armor. He demands frequent sacrifices and punishes erring worshippers with destructive flames whenever the whim takes him. His offerings of fine clothing and jewels are thrown into the islands' volcanoes as the moon wanes.
+Huhueteotl is the Old God, whom the oldest carvings show as a bent old man with a brazier of fire on his back. In his anger he looks like a demon with a humanoid body and a reptile's face, wreathed in flames, patches of hairy hide showing through red gem armor. He demands frequent sacrifices and punishes erring worshippers with destructive flames whenever the whim takes him. His offerings of fine clothing and jewels are thrown into the islands' volcanoes as the moon wanes.
 
-**Powers.** Once per round, Huhueteotl can cast a beam of searing light that deals 50 damage, up to 2 miles. He also keeps time in motion, and every 52 years he must receive a special sacrifice of gems and feather robes, along with captives. During that 52nd year, he can stop the motion of any one thing for a single day; while stopped, nothing in the mortal world can harm it.
+**Powers.** Once per round Huhueteotl can loose a ray of blazing light, range 2 miles, that deals 50 damage. He also drives the turning of time, and at the close of each 52-year cycle he must be given gems, feather robes and captives. In that final year he can freeze any one thing in place for a day, and while frozen it is beyond harm from anything in the mortal world.
 
 **Clerics.** Must be Chaotic. Favored weapon: club.
 
@@ -2253,9 +2259,9 @@ AC −2 \[21\], HD 30 (350 hp), Att none (see below), THAC0 2 \[+17\], MV 150' (
 
 **Casts as:** cleric 20, magic-user 18; fights as paladin 12. **Spheres:** fate, the past, the future. **Symbol:** a human figure holding the sun. **Worshippers:** people of every alignment. **Spell immunity:** 50%.
 
-Camaxtli looks like a man. He can see the past and future of any being and uses that knowledge as he sees fit. He is not allowed to kill.
+Camaxtli looks like a man. He sees the past and future of any being and uses that knowledge as he sees fit. He is not allowed to kill.
 
-**Powers.** Camaxtli can look into a being's past, find the force that did it the most physical harm, and recreate that force to deal exactly the same damage again. In any light, he regenerates 5 hp per round. If 500,000 gp or more in precious metals is sacrificed to him, there is a 25% chance he favors the giver and does what he can to help for a short time. The offering is always cast into the beyond by the most powerful means available, such as *teleport* or *wish*.
+**Powers.** Camaxtli can read a being's history, find the single blow that hurt it worst, and bring that same blow down on it again for identical damage. He regenerates 5 hp per round in any light. A sacrifice of 500,000 gp or more in precious metal gives a 25% chance that he favors the giver and lends aid for a short while. The gift must be sent beyond the world by the strongest means at hand, such as *teleport* or *wish*.
 
 **Clerics.** Any alignment. Favored weapon: club.
 
@@ -2273,11 +2279,11 @@ AC −3 \[22\], HD 30 (369 hp), Att 2 × staff or beam of light (3d8), THAC0 2 \
 
 **Casts as:** cleric 22, magic-user 15; fights as paladin 13. **Spheres:** medicine, healing, writing, drawing. **Symbol:** a red hand. **Worshippers:** the good. **Spell immunity:** 85%.
 
-Itzamna usually appears as a toothless old man with sunken cheeks, leaning on a crooked staff, but he can also become any form of light, such as a blazing globe, a fading ember, or a dusty moonbeam, of any size. He is the friend and benefactor of mankind, teaching medicine, drawing, and letters, and his clerics often call on him to plead for people with the other gods in times of disaster and disease. He relies on his wits, not his strength, to win the other gods' favor for mankind. He is the son of Tezcatlipoca and tries to soften his father's harsh dealings with people, though he will call on his father in a desperate situation.
+Itzamna usually appears as a toothless old man with sunken cheeks, leaning on a crooked staff, but he can also become light in any shape and size: a blazing sphere, a dying coal, a thin shaft of dusty sun. He is humankind's friend and teacher, giver of medicine, painting and writing, and his clerics call on him in times of plague and disaster to speak for people before the other gods. He relies on his wits, not his strength, to win the other gods' favor for mankind. He is the son of Tezcatlipoca and tries to soften his father's harsh dealings with people, though he will call on his father in a desperate situation.
 
-**Powers.** Itzamna can see anything that happens wherever there is light, much like *wizard eye*. When attacked, he is surrounded by a nimbus that works as *protection from evil* in a 60' radius and as a *robe of scintillating colors*. In his light form he is intangible and can be harmed only by +2 or better weapons. He can draw any one magical *symbol* in the air each round.
+**Powers.** Itzamna can see anything that happens wherever there is light, much like *wizard eye*. When attacked, he is surrounded by a nimbus that works as *protection from evil* in a 60' radius and as a *robe of scintillating colors*. In his light form he is intangible and can be harmed only by +2 or better weapons. Each round he can draw any one magical *symbol* in the air.
 
-**Clerics.** Must be Lawful. Favored weapon: staff. They cast only spells of blessing and healing, and spells of written symbols, and avoid combat unless they have no other choice. They wear few garments, or just a coarse robe, and carry a staff and a medicine pouch, often with a red hand necklace. They are usually excellent scribes. Their ceremonies are held throughout the year, especially at planting, with sweet balsam burned and small animals offered.
+**Clerics.** Must be Lawful. Favored weapon: staff. They cast only spells of blessing and healing, and spells of written symbols, and avoid combat unless they have no other choice. They dress in little, or in a rough robe, and carry a staff and a pouch of medicines, often with a necklace of red hands. They are usually excellent scribes. Their ceremonies are held throughout the year, especially at planting, with sweet balsam burned and small animals offered.
 
 **Nature.** Mercy with a long memory: the old healer who pleads for people before the other gods, and who knows exactly how much each plea costs.
 
@@ -2299,7 +2305,7 @@ AC −3 \[22\], HD 24 (389 hp), Att 3 × battle axe (3d10 +14), THAC0 4 \[+15\],
 
 Huitzilopochtli is usually shown fully armed in blue jade armor, with a bright red axe and a headdress of hummingbird feathers. He may appear on any battlefield where his worshippers fight, and aid them, though never in a way that guarantees their victory. He can rarely be called on for anything but war, and can never be communed with.
 
-**Powers.** Any attack made against Huitzilopochtli from behind turns back on the attacker and never misses. Sacrifices are made to him only in battle, and only by fighting clerics. When he chooses to appear in a battle (5% chance), he takes the body of a dead warrior who won great victories in that battle or in the past. Whatever the outcome, that warrior is raised afterward and lives a long and lucky life, with +3 on all saves.
+**Powers.** A blow struck at Huitzilopochtli from behind rebounds on the attacker and cannot miss. He accepts sacrifice only on the battlefield, from clerics who fight. There is a 5% chance that he joins a battle, and when he does he enters the body of a fallen warrior who won great victories there or earlier. Win or lose, that warrior rises again and lives a long, lucky life, with +3 on all saves.
 
 **Clerics.** Any alignment. Favored weapon: battle axe. His clerics fight in the front ranks.
 
@@ -2317,7 +2323,7 @@ AC −5 \[24\], HD 24 (381 hp), Att 3 attacks every 2 rounds × hand axe (3d10),
 
 **Casts as:** cleric 12, druid 12, magic-user 12, illusionist 12; fights as paladin 12; thief 12; bard 12. **Spheres:** gambling, luck, flowers, happiness. **Symbol:** a monkey. **Worshippers:** people of every alignment, especially gamblers. **Spell immunity:** 25%.
 
-Xochipilli almost always appears as a young man, often wandering among the people and handing out good and bad luck in the form of saving throws won or lost. He is mostly peaceful and brings great happiness to his followers, and he is most pleased by those who take a large, calculated risk.
+Xochipilli almost always appears as a young man, often wandering among the people and handing out good and bad luck in the form of saving throws won or lost. He is mostly peaceful and brings great happiness to his followers, and is most pleased by those who take a large, calculated risk.
 
 **Powers.** Xochipilli's hand axe never misses, and any weapon that has any chance of missing him does miss.
 
@@ -2337,9 +2343,9 @@ AC −2 \[21\], HD 24 (200 hp), Att 3 attacks every 2 rounds × weapon (1d4), TH
 
 **Casts as:** cleric 20, magic-user 20; fights as paladin 12; bard 15. **Spheres:** running water, life, chaste love, healing. **Symbol:** a jade fish. **Worshippers:** people of every alignment. **Spell immunity:** 90%.
 
-Chalchiuhtlicue is Tlaloc's wife, a goddess of water, life, and chaste love. In each aspect she uses her power for the good of those she favors at the time. Those who sacrifice to her, of any alignment, can expect help if the proper forms are kept, and she is especially eager to help when healing or love is at stake.
+Chalchiuhtlicue is Tlaloc's wife, a goddess of water, life and chaste love. In each aspect she uses her power for the good of those she favors at the time. Those who sacrifice to her, of any alignment, can expect help if the proper forms are kept, and she is especially eager to help when healing or love is at stake.
 
-**Powers.** To save the lives of devout worshippers, she can turn 3d100 beings into any single form she wishes, usually fish. Her proper sacrifice is jade thrown into one of several bottomless mountain pools by the light of the full moon, with no other being within a mile; the finer the jade, the better the answer. A cleric performing this rite for someone in need has a 25% chance of success; an ordinary worshipper has 1%. It may be tried four times a year.
+**Powers.** To save the lives of devout worshippers she can turn 3d100 beings into any single form she wishes, usually fish. Her proper sacrifice is jade thrown into one of several bottomless mountain pools by the light of the full moon, with no other being within a mile; the finer the jade, the better the answer. A cleric performing this rite for someone in need has a 25% chance of success; an ordinary worshipper has 1%. It may be tried four times a year.
 
 **Clerics.** Any alignment. Favored weapon: dagger.
 
@@ -2381,7 +2387,7 @@ AC −3 \[22\], HD 24 (211 hp), Att none, THAC0 4 \[+15\], MV any distance, inst
 
 **Casts as:** cleric 14, druid 14, magic-user 15, illusionist 25; assassin 15; bard 15. **Spheres:** vice, temptation, corruption. **Symbol:** an ocelot. **Worshippers:** the Chaotic. **Spell immunity:** 25%.
 
-When Tlazolteotl is at ease, she appears as a beautiful woman who inspires desire and jealousy in all who see her. When she is stressed, hurried, or attacked, she appears as a terrible monster with a demon's face, fangs and blazing eyes, taloned hands and feet, and slick, warty black skin, though this form is only an illusion. She works hard to ruin Lawful heroes everywhere by tempting them into vice and destroying them when they give in.
+When Tlazolteotl is at ease she appears as a beautiful woman who inspires desire and jealousy in all who see her. When she is stressed, hurried or attacked she appears as a terrible monster with a demon's face, fangs and blazing eyes, taloned hands and feet, and slick, warty black skin, though this form is only an illusion. She works hard to ruin Lawful heroes everywhere by tempting them into vice and destroying them when they give in.
 
 **Powers.** Tlazolteotl may arrange an assassination, but she never fights physically. Her favorite weapons are charm spells of every kind. If she meets beings who cannot be affected by spells, she teleports away. No Chaotic being can even think of harming her, even under magical control.
 
@@ -2413,13 +2419,13 @@ These twin brothers are famed for their thirst for revenge. Their father was kil
 
 ## Nonhumans' Deities
 
-The gods of the elves, dwarves, halflings, gnomes, and humanoids are given statistics by this book's rules, set by tier: hit points, damage, spell immunity and class levels, with HD clamped to its tier. No Charisma is listed below 3. These gods rarely have human worshippers, and their shamans and clerics advance only to the low levels noted for each.
+The gods of the elves, dwarves, halflings, gnomes and humanoids have statistics built by the same rules as every other god here, set by tier: hit points, damage, spell immunity and class levels, with HD clamped to its tier. No Charisma is listed below 3. These gods rarely have human worshippers, and their shamans and clerics advance only to the low levels noted for each.
 
 A demihuman played as a race-class cannot be a cleric. Referees who want demihuman clergy can allow it using the optional rules for choosing race and class separately, capped at the level given for each god.
 
 ### Demihuman gods
 
-These gods belong to Sylvaine, Deepcairn, and the Five Hollows, plus the gnomes and sea elves found along the Charted World's hills and coasts.
+These gods belong to Sylvaine, Deepcairn and the Five Hollows, together with the gnomes and the sea elves of the hills and coasts of the Charted World.
 
 ### Thrunvald
 
@@ -2433,7 +2439,7 @@ AC −9 \[28\], HD 30 (400 hp), Att 2 × hammer (4d10 +14), THAC0 2 \[+17\], MV 
 
 Thrunvald forged the first dwarves from iron and ore in the fire at the heart of the world, and their souls woke when he blew on them to cool them. He leads a large dwarven pantheon whose other members vary from clan to clan. Deepcairn's great forges are his shrines, and every one holds an ever-burning hearth where offerings of metal are melted and recast into tools for his clergy.
 
-**Powers.** No forged weapon of any kind can harm Thrunvald. His glowing hammer is a +5 weapon that no one else can wield; it vanishes from any other hand and returns to him. His armor and shield, which give him his AC, cannot be taken from him.
+**Powers.** No forged weapon of any kind can harm Thrunvald. His glowing hammer is a +5 weapon that no one else can wield: it vanishes from any other hand and returns to him. His armor and shield, which give him his AC, cannot be taken from him.
 
 **Clerics.** Must be Lawful. Favored weapon: war hammer. Dwarven clerics of Thrunvald rise no higher than 7th level, and that only after centuries of service.
 
@@ -2465,7 +2471,7 @@ AC −3 \[22\], HD 24 (300 hp), Att 2 × battle axe (3d10 +12), THAC0 4 \[+15\],
 
 Hardrek is a broad, silver-bearded dwarf in battered plate, always armed, always watching the passes. He is Thrunvald's war-leader, and dwarves say he stood in the front rank at Stonegate Pass, unseen, beside the dwarves who held it. Every Deepcairn fortress keeps a shrine to him by its gate, where soldiers leave a notched blade after their first battle.
 
-**Powers.** Hardrek's two axes return to his hands after each throw and strike giants and orcs for double damage. Any dwarf fighting within sight of him is immune to fear.
+**Powers.** Hardrek's two axes return to his hands after each throw, and strike giants and orcs for double damage. Any dwarf fighting within sight of him is immune to fear.
 
 **Clerics.** Must be Lawful. Favored weapon: battle axe. Dwarven clerics of Hardrek rise no higher than 6th level and must have fought in a battle in defense of a dwarf-hold.
 
@@ -2493,7 +2499,7 @@ AC −4 \[23\], HD 24 (320 hp), Att 1 × mattock (4d10 +14), THAC0 4 \[+15\], MV
 
 Orrunhal is silent and patient: a huge dwarf with a beard of stone and eyes like uncut gems. He hides the earth's riches and grants them only to those who mine with care. He also guards the dwarven dead in their stone tombs until Thrunvald calls them to his forge. Miners in Deepcairn tap three times on a new seam and wait, in case he answers.
 
-**Powers.** Orrunhal moves through solid rock as easily as through air and knows the location of every vein and gem within a mile. Once per day he may *stone to flesh* or *flesh to stone* by touch.
+**Powers.** Orrunhal moves through solid rock as easily as through air, and knows the location of every vein and gem within a mile. Once per day he may *stone to flesh* or *flesh to stone* by touch.
 
 **Clerics.** Must be Neutral. Favored weapon: mattock or pick. Dwarven clerics of Orrunhal rise no higher than 6th level and may never sell a gem they mined themselves.
 
@@ -2521,7 +2527,7 @@ AC −1 \[20\], HD 19 (200 hp), Att 1 × jeweled dagger (2d10 +8), THAC0 6 \[+13
 
 Gorvenn is a dwarf in gold-chased armor, his fingers heavy with rings, who loves treasure for its own sake and hates to see it in anyone else's hands. He was once honored beside the other dwarven gods, but he was cast out for his greed, and he has schemed against them ever since. He is never worshipped openly in Deepcairn.
 
-**Powers.** Gorvenn knows the exact value of any treasure he can see. Once per day he may make a hoard appear worthless, or a worthless thing appear precious, to every mortal who looks on it.
+**Powers.** Gorvenn knows the exact value of any treasure he can see. Once per day he can make a hoard look worthless, or a worthless thing look precious, to every mortal who looks on it.
 
 **Clerics.** Must be Chaotic. Favored weapon: dagger. Dwarven clerics of Gorvenn rise no higher than 5th level and must keep their faith secret. In Deepcairn, Gorvenn's cult is a good source of villains.
 
@@ -2547,7 +2553,7 @@ AC −4 \[23\], HD 30 (350 hp), Att 2 × longbow (2d10) or 2 × sword (3d10 +9),
 
 **Casts as:** cleric 13, druid 13, magic-user 20, illusionist 20; fights as ranger 20; bard 15. **Spheres:** elves, magic, art, music, poetry, war. **Symbol:** a crescent moon. **Worshippers:** elves. **Spell immunity:** 90%.
 
-Laevenar is the ideal of the elves: a master of every art and craft, of music and magic, and of war. The god is male, female, both, or neither as it pleases. Elven legend says the elves sprang from the first song, sung against the silence of Ixmorra, then a queen of demons, whom the god drove from the sunlit world. In Sylvaine, Laevenar is the patron of the elven king.
+Laevenar is the ideal of the elves: a master of every art and craft, of music and magic, and of war. The god is male, female, both or neither as it pleases. Elven legend says the elves sprang from the first song, sung against the silence of Ixmorra, then a queen of demons, whom the god drove from the sunlit world. In Sylvaine, Laevenar is the patron of the elven king.
 
 **Powers.** Laevenar's arrows never miss. The god's +5 sword, drawn from the light of a fallen star, always knows which opponent is most dangerous; any other creature that picks it up takes 10d10 damage.
 
@@ -2611,7 +2617,7 @@ AC −3 \[22\], HD 24 (300 hp), Att 1 × weapon (3d10; double damage under water
 
 **Casts as:** cleric 19, magic-user 12, illusionist 12; fights as fighter 15; bard 10. **Spheres:** the sea elves, dolphins, the knowledge of the sea. **Symbol:** a dolphin. **Worshippers:** aquatic elves and human sailors. **Spell immunity:** 90% under water; none out of water.
 
-Nerisael always knows where food or enemies can be found beneath the waves. Twenty great dolphins follow him everywhere. Mortal sailors on any of the Charted World's coasts make offerings to him for safe passage, and his sea-elf clerics trade with them for the good of their people. His followers hunt sharks, and so they are the bitter enemies of Kharvex's Bloodfin.
+Nerisael always knows where food or enemies can be found beneath the waves, and twenty great dolphins follow him everywhere. Mortal sailors on every coast of the Charted World make offerings to him for safe passage, and his sea-elf clerics trade with them for the good of their people. His followers hunt sharks, and so they are the bitter enemies of Kharvex's Bloodfin.
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: trident. Clerics of Nerisael rise no higher than 7th level. They time their ceremonies to the highest and lowest tides.
 
@@ -2643,7 +2649,7 @@ AC −3 \[22\], HD 24 (290 hp), Att 2 × staff of light (3d10 +6) or 2 × longbo
 
 Aelvorn is the god of the shadow elves, and they made him. When Ixmorra drowned Umbreth in lava (1290 BC), the elves who survived fled into the deepest tunnels beneath the Shattered Reach, with no god willing to hear them. For nearly two hundred years they prayed into the dark, and in 1104 BC, in the great cavern they named Starhollow, their prayers were answered by a god of their own. He appears as a tall, pale elf with white hair and eyes like lamps, or as a cold light moving through the stone. He is patient, watchful, and jealous: a god of the light that survives underground, of endurance, and of the long memory of wrongs. He has never forgiven the surface elves for living in the sun while his people suffered, and he promises the shadow elves that one day they will walk under the sky again. Aelvorn is new to this book.
 
-**Powers.** Aelvorn sees perfectly in total darkness and hears every word spoken in the shadow elves' caverns. Once per round he can shine a beam of white light from his staff: undead and creatures of the deep take 3d10 damage, and any other creature it strikes must save vs. spells or be blinded for 1d6 turns. Once per day he can fill a cavern with gentle light that heals every shadow elf within it of 2d8 hp. Spiders will not approach him, and Ixmorra's servants within 60' of him must save vs. spells or flee. He regenerates 3 hp per round while touching living crystal.
+**Powers.** Aelvorn sees perfectly in total darkness and hears every word spoken in the shadow elves' caverns. Once per round he can shine a beam of white light from his staff: undead and creatures of the deep take 3d10 damage, and any other creature it hits is blinded for 1d6 turns unless it saves vs. spells. Once per day he can fill a cavern with gentle light that heals every shadow elf within it of 2d8 hp. Spiders will not come near him, and Ixmorra's servants within 60' flee unless they save vs. spells. He regenerates 3 hp per round while touching living crystal.
 
 **Clerics.** Must be Neutral. Favored weapon: staff. Shadow elf shamans of Aelvorn (see the GM's Book, *Shadow-elf shamans*) rise no higher than 9th level, higher than the surface elves' clergy, because their god lives so close to his people. The shamans have chosen the shadow elves' kings ever since Ivrandor (1040 BC), and every king is crowned at Aelvorn's temple. Their teaching is that Aelvorn is older than the sun; only the eldest shamans know that he was born of their ancestors' prayers, and they guard that secret closely.
 
@@ -2697,7 +2703,7 @@ AC 2 \[17\], HD 30 (350 hp), Att 3 attacks every 2 rounds × weapon, THAC0 2 \[+
 
 **Casts as:** cleric 12, druid 12, illusionist 25; fights as fighter 10; thief 15. **Spheres:** halflings, harvest, hearth, protection. **Symbol:** a shield. **Worshippers:** halflings. **Spell immunity:** 75%.
 
-Odalie is known by two faces. By harvest-time she is the giver of plenty, and the fields and herds are fat; when strangers come she is the keeper of the door, and her people are given the strength to defend what is theirs, with illusions to turn the wicked aside. Halflings keep one day a week as **hearthday**, a day of rest in her honor. In the Five Hollows, the sheriffs' four great feasts each year are also her holy days.
+Odalie is known by two faces. At harvest-time she is the giver of plenty, and the fields and herds are fat; when strangers come she is the keeper of the door, and her people are given the strength to defend what is theirs, with illusions to turn the wicked aside. Halflings keep one day a week as **hearthday**, a day of rest in her honor. In the Five Hollows, the sheriffs' four great feasts each year are also her holy days.
 
 **Powers.** Once per round, with a wave of her hand, Odalie can wither a creature: 1d4+1 damage, 10 years of aging, and one limb shriveled and useless. There is no saving throw.
 
@@ -2721,9 +2727,9 @@ Odalie is known by two faces. By harvest-time she is the giver of plenty, and th
 
 ### Humanoid gods
 
-These gods rule the outcasts and monsters of the Shattered Reach. They hate each other almost as much as they hate the demihumans, and the endless spirit war between Vashnak's orcs and Skreggoth's goblins is a mirror of the tribal raids in the badlands.
+These gods rule the outcasts and monsters of the Shattered Reach. They hate each other almost as much as they hate the demihumans, and the endless spirit war between Vashnak's orcs and Skreggoth's goblins mirrors the tribal raids in the badlands.
 
-Humanoid shamans use the Shaman class (see the GM's Book, *Humanoid shamans*) or the cleric class. They gain hit points and fighting ability as they rise in level; in play, use the creature's own HD and add 1 HD per 2 shaman levels. Their gods answer them; the Unmade sometimes answer instead, when a shaman reaches too deep.
+Humanoid shamans use the Shaman class (see the GM's Book, *Humanoid shamans*) or the cleric class. They gain hit points and fighting ability as they rise in level: in play, use the creature's own HD and add 1 HD per 2 shaman levels. Their gods answer them; the Unmade sometimes answer instead, when a shaman reaches too deep.
 
 ### Vashnak
 
@@ -2735,7 +2741,7 @@ AC −1 \[20\], HD 30 (350 hp), Att 1 × spear (3d10 +10 + paralysis), THAC0 2 \
 
 **Casts as:** cleric 15 (destructive spells only), magic-user 6; assassin 8. **Spheres:** orcs, war, conquest, survival. **Symbol:** an unwinking eye. **Worshippers:** orcs. **Spell immunity:** 75%.
 
-Vashnak is the chief of the orc gods, a huge one-eyed orc in soot-black mail who carries a smoking brand in one hand and a great iron spear in the other. Ordinary orcs never speak his name and call him He-Who-Watches instead, believing his single eye judges every one of them. In the afterlife, his spirit army of orcs wars forever against Skreggoth's goblins, and the orcs always win, though the goblin spirits always re-form.
+Vashnak is chief of the orc gods, a giant one-eyed orc in soot-black mail. He holds a smoldering torch in one fist and a heavy iron spear in the other. Ordinary orcs never speak his name and call him He-Who-Watches instead, believing his single eye judges every one of them. In the afterlife his spirit army of orcs wars forever against Skreggoth's goblins, and the orcs always win, though the goblin spirits always re-form.
 
 **Powers.** Vashnak's spear is a +5 weapon; anyone it hits must save vs. paralysis at −4 or be paralyzed.
 
@@ -2787,7 +2793,7 @@ AC 0 \[19\], HD 24 (219 hp), Att 1 × spear (2d12 +10) and 1 × tail sting (1d6 
 
 **Casts as:** cleric 10; assassin 12. **Spheres:** kobolds, mining, ambush, war. **Symbol:** a snare-loop of cord. **Worshippers:** kobolds. **Spell immunity:** 55%.
 
-Tikkazul is a giant, dog-faced kobold with a hide of hard scales and a barbed, poisonous tail. He taught the first kobolds to mine, to lay ambushes, and to loot, and he hates all life except his own people. Above all he hates gnomes, since Ormund Brightvein buried him under his own cavern, and he can smell a gnome a mile away.
+Tikkazul is a giant, dog-faced kobold with a hide of hard scales and a barbed, poisonous tail. He taught the first kobolds to mine, to lay ambushes and to loot, and he hates all life except his own people. Above all he hates gnomes, since Ormund Brightvein buried him under his own cavern, and he can smell a gnome a mile away.
 
 **Powers.** Tikkazul's spear is +4. His tail sting forces a save vs. poison or death. He gives off an aura of fear: enemies within 10' must save vs. spells or flee (gnomes save at −4). The scent of a gnome drives him into a killing frenzy.
 
@@ -2851,7 +2857,7 @@ AC 0 \[19\], HD 19 (198 hp), Att 2 × claw (2d10/2d10) and 1 × bite (1d12), THA
 
 **Casts as:** cleric 10. **Spheres:** ogres, trolls, destruction, hunger. **Symbol:** a taloned hand. **Worshippers:** ogres and trolls. **Spell immunity:** 50%.
 
-Maggoroth is a towering, long-armed brute with a wart-spotted hide and a slavering jaw, and he prefers to tear his prey apart with his claws rather than use weapons. He is always hungry. When times are troubled, he walks the mortal world robbing, killing, and eating whatever he finds.
+Maggoroth is a huge, long-armed brute with a warty hide and a dripping jaw. He would rather rend his prey with his claws than pick up a weapon. He is always hungry, and in troubled times he walks the mortal world, stealing, slaying and devouring whatever he meets.
 
 **Powers.** Maggoroth regenerates 7 hp per round. When an ogre or troll prays to him before battle, there is a 2% chance he sends them into a berserk rage: +2 to hit and damage, −2 to AC.
 
@@ -2873,7 +2879,7 @@ AC 0 \[19\], HD 19 (187 hp), Att 1 × bite (6d10), THAC0 6 \[+13\], MV 150' (50'
 
 Slothrak is a bloated, pallid lizard-thing forever half out of an old skin, with a mouth full of needle teeth. Troglodytes hold their most important rite deep underground at midwinter: the Shedding of Skins, in which they cast off their old skins and sacrifice them to him.
 
-**Powers.** Slothrak can exhale a *stinking cloud* at will. His skin oozes acid poison: any creature touching him takes 3d6 damage and must save vs. poison at −4. Weapons that touch him must save vs. acid or be destroyed.
+**Powers.** Slothrak breathes out a *stinking cloud* at will. Acidic venom seeps from his skin: a creature that touches him takes 3d6 damage and saves vs. poison at −4 or suffers the full effect, and any weapon that strikes him is destroyed unless it saves vs. acid.
 
 **Clerics.** Must be Chaotic. Favored weapon: club. Troglodyte shamans rise no higher than 3rd level.
 
@@ -2921,7 +2927,7 @@ AC 2 \[17\] or better, HD 24 (290 hp), Att varies by form; as a centaur, 1 × bo
 
 **Casts as:** cleric 14, druid 14, illusionist 10; bard 9. **Spheres:** the balance of nature, forests, the hunt. **Symbol:** a stag's antler. **Worshippers:** centaurs, satyrs, and some neutral wood elves. **Spell immunity:** 35%.
 
-Ardwen is the guiding hand of nature that keeps everything in balance, providing prey for hunters and food for the hunted. He can take the form of any forest creature and can briefly possess plants and animals to carry out his will. Centaurs picture him as the perfect centaur, and they worship him with dances and mock hunts on every night of the full moon. In Sylvaine, the more neutral elves honor him alongside Yrranel.
+Ardwen is the guiding hand of nature that keeps everything in balance, providing prey for hunters and food for the hunted. He can take the form of any forest creature and can briefly possess plants and animals to carry out his will. Centaurs picture him as the perfect centaur, and they worship him with dances and mock hunts on every night of the full moon. In Sylvaine the more neutral elves honor him alongside Yrranel.
 
 **Powers.** In a forest, everyone attacking Ardwen takes −4 to hit as branches move to block their blows. His spear is +3.
 
@@ -2941,7 +2947,7 @@ AC 0 \[19\], HD 24 (380 hp), Att 2 × fist (6d10), THAC0 4 \[+15\], MV 150' (50'
 
 **Casts as:** cleric 15, magic-user 12. **Spheres:** stone giants, the living rock, knowledge of the underground. **Symbol:** a cracked standing stone. **Worshippers:** stone giants. **Spell immunity:** 50%.
 
-Korrastone is the Mountain's Heart, a huge granite figure who lies asleep at the root of the world. He hears everything that happens in places touching rock through the vibrations carried to him. He never goes above ground. His stone giant shamans are aloof and indifferent, suspicious of both Law and Chaos, and they turn away the advances of either.
+Korrastone is the Mountain's Heart, a huge granite figure who lies asleep at the root of the world. He hears everything that happens in places touching rock, through the vibrations carried to him. He never goes above ground. His stone giant shamans are aloof and indifferent, suspicious of both Law and Chaos, and they turn away the advances of either.
 
 **Powers.** Korrastone can cast *earthquake* once per round, as a 30th-level caster. He regenerates 5 hp per round while touching raw stone, and he can summon 2d10 stone giants instantly.
 
@@ -2963,7 +2969,7 @@ AC −4 \[23\], HD 24 (211 hp), Att 1 × shell-edged club (2d10 +11), THAC0 4 \[
 
 Velkessa is the reptilian ideal: neither good nor evil, lawful nor chaotic, concerned only with survival. Live long, reproduce, and keep yourself and your kind safe; nothing else matters. He looks like an ordinary lizard man, but stronger and quicker in body and mind. He is the god of the lizard men of the Mirefen, on Callowmere's southern border.
 
-**Powers.** He commands all lizards and can summon 3d6 minotaur lizards at will.
+**Powers.** He commands all lizards and can summon 3d6 giant lizards at will.
 
 **Clerics.** Must be Neutral. Favored weapon: spear. Lizard man shamans copy Velkessa's silence and usually advise avoiding humans, humanoids, and demihumans. They rise no higher than 7th level.
 
@@ -3001,7 +3007,7 @@ AC −1 \[20\], HD 24 (310 hp), Att 2 × claw (4d6/4d6), THAC0 4 \[+15\], MV 120
 
 **Casts as:** cleric 15, magic-user 20; fights as fighter 15; assassin 15. **Spheres:** the Deepborn, the deep sea, madness. **Symbol:** a black pearl. **Worshippers:** Deepborn. **Spell immunity:** 55%.
 
-Graamuul appears as a vast, pallid woman with a fish's gaping mouth, drowned white eyes, webbed and clawed hands, and hair of trailing weed. She hates humans, demihumans, and humanoids for driving the Deepborn into the underworld. She demands sacrifices of gems and above all pearls, and on the greatest occasions her clerics drown captured humans in her honor.
+Graamuul appears as a vast, pallid woman with a fish's gaping mouth, drowned white eyes, webbed and clawed hands, and hair of trailing weed. She hates humans, demihumans and humanoids for driving the Deepborn into the underworld. She demands sacrifices of gems and above all pearls, and on the greatest occasions her clerics drown captured humans in her honor.
 
 **Powers.** A creature hit by both of her claws in one round is drawn to her face and must meet her gaze: save vs. spells at −4 or go insane. Once per day she can summon 3d10 giant crabs and 1d10 water elementals of 16 HD.
 
@@ -3021,7 +3027,7 @@ AC 0 \[19\], HD 24 (329 hp), Att 2 × bite (6d10), THAC0 4 \[+15\], MV swim 360'
 
 **Casts as:** cleric 15. **Spheres:** Bloodfin, the hunt, predators. **Symbol:** a shark. **Worshippers:** Bloodfin. **Spell immunity:** 47%.
 
-Kharvex always appears as a giant white shark. The Bloodfin say he swims in the deepest seas of the underworld, hunting only the largest and fiercest prey. When the tides are right, the Bloodfin feed their weak, crippled, and old to the holy sharks that accompany their clerics.
+Kharvex always appears as a giant white shark. The Bloodfin say he swims in the deepest seas of the underworld, hunting only the largest and fiercest prey. When the tides are right, the Bloodfin feed their weak, crippled and old to the holy sharks that accompany their clerics.
 
 **Powers.** On an unmodified attack roll of 16 or better, Kharvex swallows a man-sized or smaller creature whole.
 
@@ -3045,9 +3051,9 @@ Humanoid form: AC −2 \[21\], Att 1 × weapon, MV 150' (50'); otherwise as abov
 
 Ixmorra was once a demon queen, until the prayers of elves lost in the dark made her a goddess. She appears as a giant, pale-banded spider in the mortal world, or as a beautiful, gray-skinned elf. In the Charted World she was a demon queen with one forgotten temple beneath the Shattered Reach, until the elves who fled Veyrecourt's cataclysm into the darkness found it. They had no other god to pray to, and their prayers made her one. They built the city of Umbreth around her temple beneath the Shattered Reach (1420 BC), and she betrayed them, as she always does, drowning Umbreth in lava (1290 BC). The survivors became the shadow elves and turned from her, but some of their outcasts still hear her whispering in the dark. This history is new to this book.
 
-**Powers.** In spider form, Ixmorra spins webs 30' long that work like *web* and deal 1d4 damage per round from their poison. Her bite forces a save vs. poison at −4 or death. At will, one per round, she can use *comprehend languages*, *confusion* (on a creature she looks at), *darkness* (10' radius), *dispel magic*, *teleport* (without error), *tongues*, and *true seeing*; twice per day she can use *phase door* (treat as *dimension door*), *read magic*, and change shape. Once per day she can open a gate to bring a demon (66% chance of success), and she can summon spiders: roll 1d10 for 1d8+8 large spiders (1–2), 1d6+6 huge spiders (3–5), 2d4 giant spiders (6–9), or 1d4 phase spiders (10). She can converse with all spiders, and they obey her. She can heal herself fully three times per day.
+**Powers.** In spider form Ixmorra spins webs 30' long that work like *web* and deal 1d4 damage per round from their poison. Her bite forces a save vs. poison at −4 or death. At will, once per round, she can use *comprehend languages*, *confusion* (on a creature she looks at), *darkness* (10' radius), *dispel magic*, *teleport* (without error), *tongues* and *true seeing*; twice per day she can use *phase door* (treat as *dimension door*), *read magic* and change shape. Once per day she can open a gate to bring a demon (66% chance of success), and she can summon spiders: roll 1d10 for 1d8+8 large spiders (1–2), 1d6+6 huge spiders (3–5), 2d4 giant spiders (6–9) or 1d4 phase spiders (10). She speaks with all spiders, and they obey her. She can heal herself fully three times per day.
 
-Only silver or +1 or better weapons can harm her. Cold, lightning, and gas attacks do half damage. Holy water deals 6 damage from a splash or 3d6+3 from a direct hit.
+Only silver or +1 or better weapons can harm her. Cold, lightning and gas attacks do half damage. Holy water deals 6 damage from a splash, or 3d6+3 from a direct hit.
 
 **Clerics.** Must be Chaotic. Favored weapon: dagger. Her clerics are shadow elf outcasts, almost all of them women, and with Wisdom 18 they can rise as high as 14th level. They sacrifice both blood and treasure to her.
 
@@ -3351,19 +3357,19 @@ The old faith and the Path are not at war, but the Emirates are close to it.
 
 ## The Gods of Skaldmark (Norse)
 
-The Norse gods are as hard as the people who worship them. They belong to the farmers of the Skaldmark Freeholds and to the longship raiders of Vesthavn, Austrheim, and the Sundvik Jarldoms. Most are the **Aesir**, Odin's line, who live in Asgard, a realm reached by the Rainbow Bridge. A second family, the **Vanir**, are gods of the air, fertility, and plenty who will fight beside the Aesir at the end of the world but keep apart from them otherwise.
+The Norse gods are as hard as the people who worship them. They belong to the farmers of the Skaldmark Freeholds and to the longship raiders of Vesthavn, Austrheim and the Sundvik Jarldoms. Most are the **Aesir**, Odin's line, who live in Asgard, a realm reached by the Rainbow Bridge. A second family, the **Vanir**, are gods of the air, fertility and plenty, who will fight beside the Aesir at the end of the world but otherwise keep apart.
 
-That end is **Ragnarok**, the last battle, when the gods will fight Loki and the giants. Evil will win, and gods and giants will destroy each other, leaving a few of the gentlest gods to raise a better world. Every Norse warrior expects to fight in that battle, which explains much about how they live.
+That end is **Ragnarok**, the last battle, when the gods will fight Loki and the giants. Evil will win, and gods and giants will destroy each other, leaving a few of the gentlest gods to raise a better world. Every Norse warrior expects to fight in that battle, and that explains much about how they live.
 
 ### The faith in play
 
-**Halls of the gods.** Norse temples are long rectangular halls whose roof posts are carved into the gods' images. They are not places of worship so much as places where the images are kept safe. Each month the images are carried outside and given offerings of gold and silver that are both useful and beautiful.
+**Halls of the gods.** Norse temples are long rectangular halls whose roof posts are carved into the gods' images. They are less places of worship than places where the images are kept safe. Each month the images are carried outside and given offerings of gold and silver, useful and beautiful both.
 
-**Sacrifice.** Before a voyage of conquest or a great battle, the war leader sacrifices an enemy captive if one is available, or a steer if not. In Vesthavn and Sundvik, a jarl who sails without sacrifice will struggle to keep a crew.
+**Sacrifice.** Before a voyage of conquest or a great battle, the war leader sacrifices an enemy captive if one can be had, or a steer if not. In Vesthavn and Sundvik, a jarl who sails without a sacrifice will struggle to keep a crew.
 
-**Offending the gods.** The only sure ways to offend the Norse gods are to deal with giants or to show cowardice in battle. Oath-breaking, cursing, and defacing a god's image are all forgiven by success in the next battle.
+**Offending the gods.** The only sure ways to offend the Norse gods are to deal with giants or to show cowardice in battle. Oath-breaking, cursing and defacing a god's image are all forgiven by success in the next battle.
 
-**No healing.** Norse gods are warriors, and most will not heal. Clerics of the Norse gods cannot cast *cure* spells, except clerics of **Idun** and of **Odin**. Anyone Odin's clerics heal falls into a deep sleep for 1d10 days, during which nothing can wake them.
+**No healing.** The Norse gods are warriors, and most will not heal. Their clerics cannot cast *cure* spells, except clerics of **Idun** and of **Odin**. Anyone Odin's clerics heal falls into a deep sleep for 1d10 days, during which nothing can wake them.
 
 **Others in Asgard.** The dwarves of Norse legend are troll-like smiths who hide underground and make the gods' treasures in exchange for favors. The **Einheriar** are the honored dead, chosen by the Valkyries, who fight and die on Odin's practice field each day and rise again each evening; all are 4th level or higher, and hundreds are 8th or higher. The giants of **Jotunheim** are crafty in war but easily fooled in peace, and the fire and frost giants of the mortal world look to Surtur and Thrym as their lords. In the Charted World the giants are a mortal race, not gods' kin: like the orcs, they descend from the beastmen the Ysari bred in the godless age, and their lords are Unmade (see *Surtur* and *Thrym*).
 
@@ -3377,13 +3383,13 @@ AC −6 \[25\], HD 30 (400 hp), Att 2 × weapon (spear or bow), THAC0 2 \[+17\],
 
 **Casts as:** cleric 30, druid 14, magic-user 30; fights as ranger 18; bard 15. **Spheres:** rulership, wisdom, war, magic, the honored dead. **Symbol:** a watching blue eye. **Worshippers:** kings, jarls, poets, wizards, and warriors who hope for Valhalla. **Spell immunity:** 85%.
 
-Odin rules the gods from his hall of Valhalla and watches the worlds from his all-seeing throne, Hlidskialf (treat as an unlimited *crystal ball* with clairaudience). He sometimes walks among mortals as an old one-eyed man on a mangy horse, to see how his worship fares. His power has limits set by his own worshippers: he cannot raise the dead, and healing costs him dearly, since it leaves him helpless for days while Loki makes mischief.
+Odin rules the gods from his hall of Valhalla and watches the worlds from his all-seeing throne, Hlidskialf (treat as an unlimited *crystal ball* with clairaudience). He sometimes walks among mortals as an old, one-eyed man on a mangy horse, to see how his worship fares. His own worshippers limit his power: he cannot raise the dead, and healing costs him dearly, leaving him helpless for days while Loki makes mischief.
 
-**Powers.** Odin can change shape at will and speak telepathically to anyone within 300 miles. He can inspire a berserk rage in anyone he chooses within 90'. Allies within 60' of him fight as if 4 levels higher, for as many rounds as their own level. When angry, he can paralyze one non-divine being per round with his gaze (save vs. paralysis at −4).
+**Powers.** Odin changes shape at will and speaks telepathically to anyone within 300 miles. He can inspire a berserk rage in anyone he chooses within 90'. Allies within 60' of him fight as if 4 levels higher, for as many rounds as their own level. When angry he can paralyze one non-divine being per round with his gaze (save vs. paralysis at −4).
 
-**Gungnir**, his +5 spear, points out the strongest enemy in battle. While Odin holds it aloft, all foes within 60' are struck with fear. Those he lets touch it gain the effect of a double *bless* for the battle, at a cost of 1 of Odin's hp per touch. Anyone else who dares to touch it is turned into an ant if of a different alignment, or loses half their hp if of the same alignment.
+**Gungnir**, his +5 spear, points out the strongest enemy in battle. While Odin holds it aloft, all foes within 60' are struck with fear. Those he lets touch it gain the effect of a double *bless* for the battle, at a cost of 1 of Odin's hp per touch. Anyone else who dares touch it turns into an ant if of a different alignment, or loses half their hp if of the same.
 
-His +3 bow fires ten +3 arrows per round. He wears +5 mail and a +5 helm. His **Rune Wand** cannot be detected by magic; it is a *rod of rulership*, summons 1d4 elementals of his choice once per week, stores 12 spells of his choice, drains 6 levels and 100 hp from any other being who grabs it, and slays any mortal who touches it. His ring **Draupnir** produces a twin worth 30,000 gp each night, which he often gives to the Einheriar and others who please him.
+His +3 bow fires ten +3 arrows per round, and he wears +5 mail and a +5 helm. His **Rune Wand** cannot be detected by magic: it is a *rod of rulership*, summons 1d4 elementals of his choice once per week, stores 12 spells of his choice, drains 6 levels and 100 hp from any other being who grabs it, and slays any mortal who touches it. His ring **Draupnir** produces a twin worth 30,000 gp each night, which he often gives to the Einheriar and others who please him.
 
 **Clerics.** Must be Lawful. Favored weapon: spear. Clerics of Odin may cast *cure* spells, but the healed creature sleeps for 1d10 days.
 
@@ -3413,9 +3419,9 @@ AC −4 \[23\], HD 30 (366 hp), Att by shape, THAC0 2 \[+17\], MV 150' (50'), SV
 
 **Casts as:** cleric 15, magic-user 18; fights as ranger 7; bard 10. **Spheres:** the weather, the sky, marriage, the household. **Symbol:** a large cat. **Worshippers:** households, wives, those seeking marriage. **Spell immunity:** 75%.
 
-Frigga controls all forms of weather and can see any place that a breeze blows through. As Odin's wife she is the patron of the household and of those seeking a match, and she spins flax into gold to make Odin's clothes. Her handmaidens are the Valkyries and a court of lesser goddesses including Fulla, Vara, Lofn, Vor, Gna, Eira, Hlin, Syn, Vjofn, and Snotra.
+Frigga controls the weather in every form and can see any place a breeze reaches. As Odin's wife she is patron of the household and of those seeking a match, and she spins the gold-bright thread of Odin's cloaks. The Valkyries attend her, along with a train of lesser goddesses, among them Fulla, Gna, Hlin, Lofn, Snotra and Eira.
 
-**Powers.** In battle, Frigga changes shape to fight with each creature's powers, beginning with dragons and ending with birds. Her necklace of black opals charms anyone she chooses within her sight (save vs. spells); the charmed can do nothing but flatter her. Once a month there is a 1% chance she personally saves a worshipper who calls her name in mortal danger. She can be harmed only by +3 or better weapons, and has whatever other defenses her current shape gives.
+**Powers.** In battle Frigga changes shape to fight with each creature's powers, beginning with dragons and ending with birds. Her necklace of black opals charms anyone she chooses within sight (save vs. spells); the charmed can do nothing but flatter her. Once a month there is a 1% chance she personally saves a worshipper who calls her name in mortal danger. Only +3 or better weapons can harm her, and she has whatever other defenses her current shape gives.
 
 **Clerics.** Must be Lawful. Favored weapon: staff. In Skaldmark, every farmstead keeps a shrine to her by the hearth.
 
@@ -3435,11 +3441,11 @@ AC −4 \[23\], HD 30 (399 hp), Att 2 × hammer (10d10 +16), or 3 with his glove
 
 **Casts as:** druid 10; fights as fighter 20; bard 3. **Spheres:** thunder, storms, strength, protection of mankind, fair play. **Symbol:** a hammer. **Worshippers:** warriors, farmers who need rain, and anyone who wants a fair fight; people of every alignment. **Spell immunity:** 80%.
 
-Thor is a huge red-bearded warrior in black and yellow, who rides the sky in a chariot drawn by his goats, Tanngrisner and Tanngjost. He is mankind's best friend among the gods and warns his worshippers when evil comes. He spends much of his time fighting giants, and his name alone forces giants to check morale. He is the most popular god in the Fjordlands.
+Thor is a huge, red-bearded warrior in black and yellow who rides the sky in a chariot drawn by his goats, Tanngrisner and Tanngjost. He is mankind's best friend among the gods, and warns his worshippers when evil comes. He spends much of his time fighting giants, and his name alone makes giants check morale. He is the most popular god in the Fjordlands.
 
 **Powers.** Thor's servants and allies within 270' gain +2 on all dice rolls. His girdle, **Megingjard**, lets him wield his hammer and break any barrier or object. His iron glove, **Jarn Greiper**, lets him strike three times per round and hold his hammer even when it is red-hot. Any lightning spell cast within 200' of Thor turns and strikes its caster.
 
-**Mjolnir**, his +5 hammer, deals 10d10 damage. He can throw it up to 600' and it never misses, then returns to his hand; a throw is his only attack that round. Its thunderclap affects everyone within 30' of where it strikes as *power word stun* (save vs. spells negates). Each day it can hurl up to 100 dice of lightning bolts, divided however he likes. Only a being of Strength 25 can lift it, and only one stronger still can wield it.
+**Mjolnir**, his +5 hammer, deals 10d10 damage. He can throw it up to 600'; it never misses and returns to his hand, but a throw is his only attack that round. Its thunderclap affects everyone within 30' of where it strikes as *power word stun* (save vs. spells negates). Each day it can hurl up to 100 dice of lightning bolts, divided however he likes. Only a being of Strength 25 can lift it, and only one stronger still can wield it.
 
 **Clerics.** Any alignment. Favored weapon: war hammer; clerics of Thor fight with hammers only.
 
@@ -3469,7 +3475,7 @@ AC −5 \[24\], HD 30 (380 hp), Att 3 × sword (2d10 +12), THAC0 2 \[+17\], MV 1
 
 **Casts as:** druid 13, illusionist 10; fights as paladin 25; thief 15; bard 10. **Spheres:** war, law, oaths, justice. **Symbol:** a sword. **Worshippers:** all warriors. **Spell immunity:** 25%.
 
-Tyr lost his right hand to the Fenris Wolf. The dwarves had made a cord to bind the monster, but Fenris would only let it be put on him if one of the gods placed a hand in his mouth as a pledge. Tyr did so, knowing what would happen, and when Fenris found he could not escape, he bit off the hand. By keeping that bargain Tyr became the god of law. As god of war, he watches over the Valkyries to make sure only the bravest are taken to Valhalla.
+Tyr lost his right hand to the Fenris Wolf. The dwarves made a cord to bind the monster, but Fenris would let it be put on him only if one of the gods laid a hand in his mouth as a pledge. Tyr did so, knowing what would happen, and when Fenris found he could not escape, he bit off the hand. By keeping that bargain Tyr became the god of law. As god of war, he watches over the Valkyries to make sure that only the bravest are taken to Valhalla.
 
 **Powers.** Tyr fights with a +3 sword in his left hand. He senses any thief within 100' and sees invisible things.
 
@@ -3497,9 +3503,9 @@ AC −4 \[23\], HD 30 (388 hp), Att 3 attacks every 2 rounds × two-handed sword
 
 **Casts as:** cleric 12, druid 12; fights as ranger 20; bard 20. **Spheres:** beauty, light, charisma. **Symbol:** a gem-encrusted silver chalice. **Worshippers:** the young, the beautiful, those who seek favor. **Spell immunity:** 75%.
 
-Balder is the fairest of the gods and lives in his hall of Breidablik. Everything in the world swore never to harm him except the mistletoe, which was thought too young to matter.
+Balder is the fairest of the gods and lives in his hall of Breidablik. Everything in the world swore never to harm him, except the mistletoe, which was thought too young to matter.
 
-**Powers.** Only a weapon with mistletoe in it can harm Balder. No female of any species can attack him, even under another's control. Once in their lives, he can grant any being +2 Charisma. Mortals who look upon him must save vs. spells or be charmed, becoming devoted to his faith if they fail a second save. He fights with a +3 two-handed sword.
+**Powers.** Only a weapon with mistletoe in it can harm Balder. No woman or female beast can raise a hand against him, even if another controls her. Once in a lifetime he can grant a being +2 Charisma. A mortal who sees him must save vs. spells or be charmed, and one who fails a second save becomes his devotee. He fights with a two-handed +3 sword.
 
 **Clerics.** Must be Lawful. Favored weapon: sword.
 
@@ -3517,9 +3523,9 @@ AC −5 \[24\], HD 30 (390 hp), Att 2 × sword (3d10 +14), THAC0 2 \[+17\], MV 1
 
 **Casts as:** cleric 12, druid 12; fights as ranger 17; bard 8. **Spheres:** watchfulness, guardians, the Rainbow Bridge. **Symbol:** a horn. **Worshippers:** guards, watchmen, magic-users. **Spell immunity:** 80%.
 
-Heimdall guards the bridge to Asgard. His senses are so sharp that he can hear grass grow, and his eyesight works as unlimited *clairvoyance*. He is Loki's sworn enemy, and Loki mocks him for his endless watch.
+Heimdall guards the bridge to Asgard. His senses are so sharp that he hears grass grow, and his eyes see as unlimited *clairvoyance*. He is Loki's sworn enemy, and Loki mocks him for his endless watch.
 
-**Powers.** Heimdall always surprises his enemies and is never surprised. His sword, **Hofud**, is a *vorpal* sword of frost giant slaying. His +3 white armor works as a *gem of brightness*. His horn, **Gjallar**, will sound when the frost giants march on Asgard, calling the gods to the last battle.
+**Powers.** Heimdall always surprises his enemies and is never surprised. His sword **Hofud** is a *vorpal* sword of frost giant slaying. His +3 white armor works as a *gem of brightness*, and his horn **Gjallar** will sound when the frost giants march on Asgard, calling the gods to the last battle.
 
 **Clerics.** Must be Lawful. Favored weapon: sword. They are favored as watchmen in jarls' halls.
 
@@ -3559,7 +3565,7 @@ AC −5 \[24\], HD 30 (388 hp), Att 3 attacks every 2 rounds × two-handed sword
 
 Frey is a Vanir, son of Njord and Skadi, and lord of storms and calms. He rules Álfheim, the land of the elves, and Norse traders like to say that Álfheim is Sylvaine. The elves of Elderwold find this amusing.
 
-**Powers.** Frey's +4 two-handed sword deals 2d10 to most foes, 5d10 to giants, and 10d10 to fire giants. His ship, **Skidbladnir**, carries all the gods and their mounts, sails at 600' per round wherever he commands, and folds into a 1-inch cube when not in use.
+**Powers.** Frey's +4 two-handed sword deals 2d10 to most foes, 5d10 to giants and 10d10 to fire giants. His ship **Skidbladnir** carries all the gods and their mounts, sails at 600' per round wherever he commands, and folds into a 1-inch cube when not in use.
 
 **Clerics.** Must be Lawful. Favored weapon: sword. In Austrheim, Frey's priests bless the fields before each sowing.
 
@@ -3577,9 +3583,9 @@ AC −3 \[22\], HD 30 (339 hp), Att 1 × sword, THAC0 2 \[+17\], MV 180' (60') /
 
 **Casts as:** cleric 15, druid 10, illusionist 15; fights as ranger 7; bard 12. **Spheres:** love, fertility, magic, the chosen slain. **Symbol:** a falcon. **Worshippers:** lovers, mothers, seers. **Spell immunity:** 80%.
 
-Freya, Frey's twin, is a Vanir and the leader of the Valkyries, who sometimes rides with them to choose the slain from the greatest battles. She often travels as a falcon, using a cloak of falcon feathers, or in a chariot drawn by two great cats (AC 5 \[14\], HD 5, 30 hp, Att 2 × claw (1d8) and 1 × bite (1d12), MV 180' (60')).
+Freya, Frey's twin, is a Vanir and leader of the Valkyries, and sometimes rides with them to choose the slain from the greatest battles. She often travels as a falcon in a cloak of falcon feathers, or in a chariot drawn by two great cats (AC 5 \[14\], HD 5, 30 hp, Att 2 × claw (1d8) and 1 × bite (1d12), MV 180' (60')).
 
-**Powers.** Freya casts all fire spells as a 30th-level caster, and fire cannot harm her. She can remove any curse with a touch and change into any bird at will. She fights with a +3 *frost brand*. Her necklace, **Brisingamen**, is worth a million gold pieces and glows whenever a lie is told near her.
+**Powers.** Freya casts all fire spells as a 30th-level caster, and fire cannot harm her. She removes any curse with a touch and changes into any bird at will. She fights with a +3 *frost brand*. Her necklace **Brisingamen**, worth a million gold pieces, glows whenever a lie is told near her.
 
 **Clerics.** Must be Lawful. Favored weapon: sword.
 
@@ -3679,7 +3685,7 @@ AC −4 \[23\], HD 24 (379 hp), Att 2 × vorpal sword (25 damage), or 4 × (50 d
 
 Modi, another son of Thor, is always at the front of any battle. His *vorpal* blade deals a flat 25 damage per hit, and can behead as normal.
 
-**Powers.** Modi's allies within 270' deal +4 damage per hit. He is immune to magical control and illusions, and he always knows the best moment to retreat and regroup. Once he loses half his hp, he goes berserk, doubling his attacks and damage.
+**Powers.** Modi's allies within 270' deal +4 damage per hit. He is immune to magical control and illusions, and always knows the best moment to retreat and regroup. Once he loses half his hp he goes berserk, doubling his attacks and damage.
 
 **Clerics.** Any alignment. Favored weapon: sword. The berserkers of Vesthavn and Austrheim count Modi as their own god.
 
@@ -3699,7 +3705,7 @@ AC −3 \[22\], HD 24 (380 hp), Att 2 × iron shoe (8d10), THAC0 4 \[+15\], MV 2
 
 Vidar, a son of Odin, is a silent pillar of strength when the gods need him. He speaks only when he must, and in as few words as possible. He hates evil, and when the gods do not need him he fights it his own way.
 
-**Powers.** Vidar's iron shoe pins anything he steps on until he chooses to let it go; anything pinned cannot fight or cast spells. At will, he can make a 240' radius around himself completely silent; nothing can dispel it.
+**Powers.** Vidar's iron shoe pins anything he steps on until he chooses to release it; anything pinned cannot fight or cast spells. At will he can make a 240' radius around himself completely silent, and nothing can dispel it.
 
 **Clerics.** Any alignment. Favored weapon: club. They take vows of silence.
 
@@ -3719,7 +3725,7 @@ AC −3 \[22\], HD 24 (390 hp), Att 2 × longbow or two-handed sword (2d10 +11),
 
 Uller was once a great god, but his power waned as Odin rose. He is the greatest hunter of the Aesir and spends much of his time in Asgard's wilderness. The other gods respect him, and he has ruled in Odin's place when the All-Father was away. In the Skaldmark Freeholds, where winter decides who lives, he is honored above many greater gods.
 
-**Powers.** Uller's +5 longbow can hit any target he can see, with no range penalty, and never misses a target within 200'. He also wields a +4 two-handed sword. He cannot be harmed by fire, cold, lightning, or any elemental, and only by +2 or better weapons.
+**Powers.** Uller's +5 longbow hits any target he can see with no range penalty, and never misses a target within 200'. He also wields a +4 two-handed sword. Fire, cold, lightning and elemental attacks cannot harm him, and only +2 or better weapons can.
 
 **Clerics.** Any alignment. Favored weapon: bow.
 
@@ -3737,7 +3743,7 @@ AC −5 \[24\], HD 24 (387 hp), Att 2 × club (4d10 +11), THAC0 4 \[+15\], MV 42
 
 **Casts as:** cleric 15, magic-user 10, illusionist 10; fights as ranger 15; bard 5. **Spheres:** storms, the sea, shipwrecks. **Symbol:** rough ocean waves. **Worshippers:** sailors, raiders, coastal folk. **Spell immunity:** 50%.
 
-Aegir is neither Aesir nor Vanir. He is related to the giants, and the gods keep a close watch on him for that reason. He looks like a man with a long gray beard and loves to overturn ships and drag them down to his castle under the sea, where he lives with his wife Ran. He calms storms as often as he raises them, especially for his friends. Every longship in Sundvik sails with an offering for Aegir.
+Aegir is neither Aesir nor Vanir. He is kin to the giants, and the gods keep a close watch on him for that reason. He looks like a man with a long gray beard, and he loves to overturn ships and drag them down to his castle under the sea, where he lives with his wife Ran. He calms storms as often as he raises them, especially for his friends. Every longship in Sundvik sails with an offering for Aegir.
 
 **Powers.** Anyone Aegir hits with his club, carved in the shape of a maiden, is slowed (no save). In the sea he grows to 60' tall, and in that form he will fight any god who enters his realm without permission.
 
@@ -3761,7 +3767,7 @@ AC 0 \[19\], HD 24 (299 hp each), Att 1 × dagger (1d10 + special), THAC0 4 \[+1
 
 **Casts as:** cleric 12, druid 12, magic-user 15, illusionist 15; fights as ranger 5; thief 10; bard 8. **Spheres:** past, present, and future; fate. **Symbol:** a lightning bolt. **Worshippers:** none. **Spell immunity:** 80%.
 
-The three Norns are the past, present, and future. They tend Yggdrasil, the World Tree, and the gods often ask their advice. They visit the mortal world as swans, giving fate in the form of prophecy. At a birth, they know the child's fate, and they will tell it if offered rich gifts of gold and silver (1% chance). They are not ordinary goddesses, have no worshippers, and weave fate impartially. They are willing to tell of the past, present, and future to anyone who asks about small things.
+The three Norns are the past, present and future. They tend Yggdrasil, the World Tree, and the gods often ask their advice. They visit the mortal world as swans, giving fate in the form of prophecy. At a birth they know the child's fate, and will tell it if offered rich gifts of gold and silver (1% chance). They are not ordinary goddesses, have no worshippers, and weave fate impartially. They will tell of the past, present or future to anyone who asks about small things.
 
 **Powers.** Each hit of a Norn's dagger lowers every ability score of the victim by 1, with no save. The Norns are immune to all non-magical attacks.
 
@@ -3779,9 +3785,9 @@ AC −4 \[23\], HD 30 (300 hp), Att 3 attacks every 2 rounds × weapon, THAC0 2 
 
 **Casts as:** cleric 12, druid 12, magic-user 11, illusionist 20; fights as ranger 12; assassin 15; bard 5. **Spheres:** mischief, strife, fire, betrayal. **Symbol:** a flame. **Worshippers:** schemers, traitors, fire-raisers. **Spell immunity:** 75%.
 
-Loki lives among the gods in Asgard but is the most likely of them to betray them to the giants. He is Odin's blood-brother, and his cleverness has saved the gods from destruction more than once, so they tolerate him. He always wears red and black, even in disguise. His children are the Fenris Wolf, the Midgard Serpent, and Hel.
+Loki lives among the gods in Asgard but is the most likely of them to betray the gods to the giants. He is Odin's blood-brother, and his cleverness has saved the gods from destruction more than once, so they tolerate him. He always wears red and black, even in disguise. His children are the Fenris Wolf, the Midgard Serpent and Hel.
 
-**Powers.** Loki can change shape at will, but prefers to use *suggestion*: anyone who looks at him for 3 rounds or more loses their saving throw against it, and spell immunity does not help. He is immune to fire and to magical control; illusions affect him only if cast by a being above 20th level. His boots combine *water walking*, *flying*, and *speed*.
+**Powers.** Loki changes shape at will but prefers *suggestion*: anyone who looks at him for 3 rounds or more loses their saving throw against it, and spell immunity does not help. He is immune to fire and magical control, and illusions affect him only if cast by a being above 20th level. His boots combine *water walking*, *flying* and *speed*.
 
 **Clerics.** Must be Chaotic. Favored weapon: dagger. Loki's cults hide in the northern kingdoms, and a priest of Loki makes a good hidden villain at a jarl's court.
 
@@ -3809,7 +3815,7 @@ AC −5 \[24\], HD 30 (350 hp), Att 3 attacks every 2 rounds × sword (5d10 +8 +
 
 Hel rules the dead who did not die in battle from her dismal palace in Niflheim. She is a gaunt woman whose body is white on the left side and black on the right, and the left half of her face is blank. She rides a white, spectral, three-legged horse.
 
-**Powers.** With a wave of her hand, Hel can afflict any being she looks at with plague, costing it 5 hp per round until it dies or is cured. Her +3 sword causes disease. Within 270' of her is an aura of withering that drains 20 hp from anyone who fails a save vs. spells. No physical weapon can harm her.
+**Powers.** With a wave of her hand Hel can afflict any being she looks at with plague, costing it 5 hp per round until it dies or is cured. Her +3 sword causes disease. Within 270' of her an aura of withering drains 20 hp from anyone who fails a save vs. spells. No physical weapon can harm her.
 
 **Clerics.** Neutral or Chaotic. Favored weapon: sword. Hel's clerics are feared but needed, since they speak for the dead.
 
@@ -3839,9 +3845,9 @@ AC −2 \[21\], HD 24 (380 hp), Att 2 × flaming sword (6d10 +14), THAC0 4 \[+15
 
 **Casts as:** cleric 15, magic-user 5; fights as fighter 20. **Spheres:** fire giants, fire, destruction. **Symbol:** a flaming sword. **Worshippers:** fire giants. **Spell immunity:** 60%.
 
-Surtur is an immense fire giant with crackling flames for hair, who waits in Jotunheim for the day he leads the fire giants into the last battle. He wears heavy iron armor so hot that touching it with bare skin deals 1d10 damage, and he wields a 15-foot flaming iron sword.
+Surtur is a towering fire giant whose hair burns like a forge, and he waits in Jotunheim for the day he will lead his people to the last battle. His iron armor glows so hot that bare skin touching it takes 1d10 damage, and in his fist is a fifteen-foot blade of burning iron.
 
-**Powers.** Surtur is immune to fire attacks of every kind, and he can be harmed only by +3 or better weapons.
+**Powers.** Surtur is immune to fire attacks of every kind, and only +3 or better weapons can harm him.
 
 **Clerics.** Must be Chaotic. Favored weapon: sword. Fire giant shamans rise no higher than 7th level. Their talisman is a severed head, usually human, cured and dipped in molten steel.
 
@@ -3859,9 +3865,9 @@ AC −2 \[21\], HD 24 (300 hp), Att 2 × axe (4d10 +14), THAC0 4 \[+15\], MV 150
 
 **Casts as:** cleric 10, illusionist 3; fights as fighter 20. **Spheres:** frost giants, cold, winter. **Symbol:** a white double-bladed axe. **Worshippers:** frost giants. **Spell immunity:** 60%.
 
-Thrym is the leader and god of the frost giants. Like Surtur, he waits for the day he leads them against the Aesir. He looks like a very large frost giant in chainmail and a white fur coat, wielding a huge +3 double-bladed axe. In the north, his giants are a constant threat to the Skaldmark Freeholds.
+Thrym is the leader and god of the frost giants. Like Surtur, he waits for the day he leads them against the Aesir. He looks like a very large frost giant in chainmail and a white fur coat, wielding a huge +3 double-bladed axe. In the north his giants are a constant threat to the Skaldmark Freeholds.
 
-**Powers.** Thrym is immune to cold, and he can be harmed only by +3 or better weapons. He has ten brothers, who are like normal frost giants except that each has 100 hp and attacks as a 16 HD monster (THAC0 8 \[+11\]).
+**Powers.** Thrym is immune to cold, and only +3 or better weapons can harm him. He has ten brothers, who are like normal frost giants except that each has 100 hp and attacks as a 16 HD monster (THAC0 8 \[+11\]).
 
 **Clerics.** Must be Chaotic. Favored weapon: battle axe. Frost giant shamans rise no higher than 7th level. They often freeze living sacrifices in new ice to placate Thrym.
 
@@ -3913,7 +3919,7 @@ AC −3 \[22\], Fighter 9 (99 hp), Att 3 attacks every 2 rounds × two-handed sw
 
 **Fights as:** ranger 9; bard 5.
 
-Skirnir is Frey's loyal servant, always at his side in battle, and he serves in Frey's place when the god is away from his elven kingdom. He wears +4 chainmail and wields a +3 two-handed sword.
+Skirnir is Frey's faithful retainer. He stands beside the god in every fight, and rules the elven kingdom in Frey's name when Frey is gone. He wears +4 chainmail and carries a two-handed +3 sword.
 
 **Powers.** A split second before any blow or spell would end his life, Skirnir is teleported to Frey's elven realm, whether he wants to go or not.
 
@@ -3929,7 +3935,7 @@ AC −1 \[20\], HD 16 (200 hp), Att 2 × hoof (2d10) and 1 × bite (1d10), THAC0
 
 Sleipnir is gray, with the lower part of each of his eight legs white. He can pull almost any weight and obeys only one master at a time, usually Odin, though he sometimes carries those in great need to safety at Odin's command. Odin has honored exceptional heroes by letting a Valkyrie carry them to Valhalla on Sleipnir.
 
-**Powers.** Sleipnir moves so fast that only one enemy can attack his rider each round. He can teleport between planes at will and travel through air, earth, water, or any other medium. Spell immunity 25%.
+**Powers.** Sleipnir moves so fast that only one enemy can attack his rider each round. He can teleport between planes at will and travel through air, earth, water or any other medium. Spell immunity 25%.
 
 ### Freke and Gere
 
@@ -3937,7 +3943,7 @@ Sleipnir is gray, with the lower part of each of his eight legs white. He can pu
 
 AC 4 \[15\], HD 16 (75 hp each), Att 1 × bite (2d10), THAC0 8 \[+11\], MV 240' (80'), SV D4 W5 P6 B5 S8, ML 12, AL Neutral, XP —
 
-Odin's wolves are giant black wolves with graying muzzles. They travel the planes for Odin and tell him what is happening. Odin uses them to punish humans who aid giants against the gods.
+Odin's wolves are giant black wolves with graying muzzles. They range across the planes as Odin's scouts and bring him news of every realm. He sends them after any human who helps the giants against the gods.
 
 **Powers.** Freke and Gere can teleport between planes at will, find any hidden object, and sense anything magical. Spell immunity 50%.
 
@@ -3979,7 +3985,7 @@ AC −4 \[23\], HD 16 (100 hp), Att 2 × tusk (2d10), THAC0 8 \[+11\], MV 180' (
 
 Gullin-Bursti is a giant rust-colored boar with bristles of pure gold, made by the dwarves as a gift. It pulls Frey's war chariot.
 
-**Powers.** With a god on its back, Gullin-Bursti can teleport wherever its rider wishes. It regenerates 1 hp per round, and can be harmed only by +2 or better weapons. Spell immunity 75%.
+**Powers.** With a god on its back, Gullin-Bursti can teleport wherever its rider wishes. It regenerates 1 hp per round, and only +2 or better weapons can harm it. Spell immunity 75%.
 
 ### The Fenris Wolf
 
@@ -3989,7 +3995,7 @@ AC −4 \[23\], HD 16 (400 hp), Att 1 × bite (9d10), THAC0 8 \[+11\], MV 240' (
 
 Fenris looks like a vast timber wolf, 50' at the shoulder. As Loki's son, he could not be harmed by the other gods, and so he roamed free in Asgard until the dwarves made a cord from thoughts and concepts to bind him. That silken, golden thread holds him until the last battle.
 
-**Powers.** If a single bite deals more than half its victim's hp, the victim is swallowed whole. Fenris can be harmed only by +4 or better weapons. Spell immunity 90%.
+**Powers.** If a single bite deals more than half its victim's hp, the victim is swallowed whole. Only +4 or better weapons can harm Fenris. Spell immunity 90%.
 
 ### Jormungandr
 
@@ -3997,9 +4003,9 @@ Fenris looks like a vast timber wolf, 50' at the shoulder. As Loki's son, he cou
 
 AC −3 \[22\], HD 16 (head 300 hp; body indestructible), Att 1 × bite (5d10 + poison) and 1 × constriction (10d10), THAC0 8 \[+11\], MV special, SV D4 W5 P6 B5 S8, ML 12, AL Chaotic, XP —
 
-Jormungandr is another of Loki's children. Odin threw him into the sea when he was young, and he grew until he circled the whole world and could bite his own tail. His writhing causes great storms. Thor has tried many times to kill him, but the Norns have foretold that he will not succeed until the last battle, when Thor will kill the serpent and drown in its dying venom.
+Jormungandr is a second child of Loki. Odin cast the young serpent into the ocean, where it grew until it ringed the entire world with its tail in its jaws, and its thrashing raises the great storms. Thor has hunted it many times, but the Norns have decreed that he can kill it only at the last battle, and that he will die in the flood of its venom.
 
-**Powers.** Jormungandr can bring his head anywhere along his body in one round. He regenerates all damage the round after it is dealt, so only 300 damage to his head in a single round can kill him. Anyone bitten must save vs. poison at −5 or die within two rounds. If he dies, everyone within 50' of his head must save vs. poison at −5 or die as he spews venom. His body can be cut, but every wound heals the next round. Spell immunity 90%.
+**Powers.** Jormungandr can bring his head anywhere along his body in one round. He regenerates all damage the round after it is dealt, so only 300 damage to his head in a single round can kill him. A victim of his bite dies within two rounds unless a save vs. poison at −5 succeeds. When he dies, all within 50' of his head are drenched in venom and die unless they make the same save, at −5. His body can be cut, but every wound heals the next round. Spell immunity 90%.
 
 ### Garm
 
@@ -4007,9 +4013,9 @@ Jormungandr is another of Loki's children. Odin threw him into the sea when he w
 
 AC −1 \[20\], HD 16 (200 hp), Att 1 × bite (6d10), THAC0 8 \[+11\], MV 180' (60'), SV D4 W5 P6 B5 S8, ML 12, AL Chaotic, XP —
 
-Garm guards the gateway to the land of the dead so that nothing living goes in and nothing dead comes out. It looks like a giant dire wolf with an oversized head. It has killed many heroes, and a few gods, who tried to bring back someone they loved. Its treasure is whatever those who failed were carrying.
+Garm keeps the entrance to the realm of the dead, letting no living thing in and no dead thing out. It is a monstrous wolf with a head too big for its body. It has slain many heroes, and a few gods, who came to carry off someone they loved, and it keeps what they were carrying.
 
-**Powers.** The sight of Garm makes beings of 6th level or lower flee in terror; those of higher level must save vs. spells at −4 or flee. When Hel is away gathering the dead, Garm may travel the planes with a pack of 20 dire wolves. It can be harmed only by +2 or better weapons. Spell immunity 80%.
+**Powers.** The sight of Garm makes beings of 6th level or lower flee in terror; stronger beings flee unless they save vs. spells at −4. While Hel is out gathering the dead, Garm may roam the planes with twenty dire wolves at its heels. Only +2 or better weapons can harm it. Spell immunity 80%.
 
 ### Fossergrim
 
@@ -4017,37 +4023,37 @@ Garm guards the gateway to the land of the dead so that nothing living goes in a
 
 AC 0 \[19\], HD 5\*\* (5d8 hp), Att 1 × weapon (1d8), THAC0 15 \[+4\], MV 90' (30') / swim 360' (120'), SV D10 W11 P12 B13 S14, ML 8, AL Neutral, XP 275, NA 1, TT D
 
-Fossergrim are enchanted beings that live in waterfalls and look like normal men in chainmail. They fight like ordinary warriors until attacked, or until someone tries to force them away from their falls, and they cannot go more than a mile from the falls they call home. They sometimes court maidens who bathe in such places; their children are always male and always find a waterfall of their own when grown. They are common in the fjords of Vesthavn and Sundvik.
+Fossergrim are enchanted beings that live in waterfalls and look like ordinary men in chainmail. They fight like ordinary warriors until attacked, or until someone tries to force them away from their falls, and they cannot go more than a mile from the falls they call home. They sometimes court maidens who bathe in such places; their children are always male and always find a waterfall of their own when grown. They are common in the fjords of Vesthavn and Sundvik.
 
-**Powers.** In splashing water, a fossergrim regenerates 5 hp per round. Spells cannot affect a fossergrim while it stands in water.
+**Powers.** In splashing water a fossergrim regenerates 5 hp per round. Spells cannot affect a fossergrim while it stands in water.
 
 <!-- plate: 258_plate_song_of_the_end.jpg -->
 
 ## The Gods of the Tavoruk Clans (Native American)
 
-The herders, hunters, and fishers of the Clans of Tavoruk live in small villages on their grassy plateau, in its forests, and along its seacoast. All claim descent from the ancient hero Tavoruk. They worship the gods of the American Indian pantheon in *Deities & Demigods*, gods who stay close to the natural world and usually appear as animals of the land. A god can take human form when needed, but doing so costs it great effort and lasts only a short time.
+The herders, hunters and fishers of the Clans of Tavoruk live in small villages on their grassy plateau, in its forests and along its seacoast. Every clan counts the ancient hero Tavoruk as its forefather. Their gods are drawn from the traditions of North America's Native nations: powers that keep close to the natural world and most often show themselves as animals of the land. A god can take human shape when it must, but the effort is great and the form does not last.
 
-The book's pantheon blends figures from many different Native nations, from Raven of the Pacific Northwest to Hastseltsi of the Diné and Hotoru of the Pawnee. Those are real, living traditions, each with its own meaning. The Clans of Tavoruk are a fictional people, and referees should present them as their own culture, not as a stand-in for any real nation.
+The pantheon blends figures from many Native nations, from Raven of the Pacific Northwest to Hastseltsi of the Diné and Hotoru of the Pawnee. These are real, living traditions, each with its own meaning. The Clans of Tavoruk are a fictional people, and referees should present them as a culture of their own, not as a stand-in for any real nation.
 
 Tavoruk himself appears below among the heroes of the clans, as the demigod ancestor every clan honors.
 
 ### The faith in play
 
-**Sympathy.** A priest who wants to control something must have a part of it. To call for rain, the priest sprinkles water on the ground while casting. To set a quest on someone, the priest must have something of theirs: a lock of hair or a piece of worn clothing.
+**Sympathy.** A priest who wants power over something must hold a piece of it. To call rain, the priest pours water on the ground as the spell is cast. To lay a quest on someone, the priest needs something of theirs, such as a lock of hair or a scrap of worn clothing.
 
-**Names.** Names have great power. No charm spell works on a clan shaman of 7th level or higher unless the caster knows the shaman's true name. Any rite involving demons or devils requires a large fire to control them.
+**Names.** A name carries power. No charm spell can touch a clan shaman of 7th level or higher unless the caster knows the shaman's true name. Any rite that involves demons or devils needs a large fire to hold them.
 
-**The seasons.** At the turn of each season, the clan sacrifices important possessions for the good of the tribe: food, fine jewelry, and weapons used well in battle are burned.
+**The seasons.** At each turn of the seasons the clan gives up valued possessions for the tribe's sake, burning food, fine jewelry and weapons that served well in battle.
 
-**Shamans.** Clan priests are shamans and use the Shaman class, the druid variant in the Player's Guide, *Appendix: The Shaman*, which gives the clan shaman's own rules. Each spends time apart from the village every day, meditating with their patron. When great evil threatens the tribe, the shaman must protect it, by direct action or personal sacrifice. A shaman's lodge is taboo to the rest of the tribe and said to be guarded by strong spirits, so most worship takes place in the open.
+**Shamans.** Clan priests are shamans and use the Shaman class, the druid variant in the Player's Guide, *Appendix: The Shaman*, which gives the clan shaman's own rules. Each spends time apart from the village every day, meditating with their patron. When great evil threatens the tribe, the shaman must stand against it, in person or at the cost of a sacrifice of their own. No one else in the tribe may enter a shaman's lodge, which is said to be watched by powerful spirits, so most worship is held outdoors.
 
-**Relics.** Every priest wears magical symbols and relics, chosen through visions at the start of their career; one always reflects their patron's symbol. These are buried with the priest at death.
+**Relics.** Each priest wears magical emblems and relics, chosen in visions at the start of their calling; one always echoes their patron's symbol. They are buried with the priest.
 
-**War.** Young priests fight beside the other warriors, while older priests ask the gods for help. The tribe's priest makes the warpaint and blesses the warriors and their weapons before battle.
+**War.** Young priests fight alongside the warriors, and older priests petition the gods. Before a battle the tribe's priest mixes the warpaint and blesses the warriors and their weapons.
 
 ### Sacred bundles
 
-With a priest's help and the advice of a summoned spirit, a warrior can make a **sacred bundle**. It holds 5 to 10 items, each chosen by the spirit to prove the warrior's worth and dangerous to get: a rattle from a cave of giant snakes, a feather from a giant eagle's nest, the hair of 13 enemies killed in battle. When all are gathered, the priest must bring the last offering, which the spirit always chooses as something the priest can use.
+A warrior can build a **sacred bundle** with a priest's help and the counsel of a summoned spirit. It holds 5 to 10 items, each chosen by the spirit to prove the warrior's worth and each dangerous to obtain: a rattle taken from a den of giant serpents, a plume from a giant eagle's eyrie, a lock of hair from each of 13 slain enemies. When all are gathered, the priest brings the final offering, which the spirit always names as something the priest can put to use.
 
 A warrior carrying a finished bundle gains +2 on all saves, is surprised only on a 1 in 6, has AC 2 \[17\], and subtracts 1 from each die of damage they take (to a minimum of 1 per die).
 
@@ -4061,9 +4067,9 @@ AC 0 \[19\], HD 30 (400 hp), Att 2 × claw (3d6) and 1 × beak (3d10), THAC0 2 \
 
 **Casts as:** cleric 12, druid 12, magic-user 16, illusionist 16; fights as ranger 10; thief 14. **Spheres:** creation, transformation, trickery, fire. **Symbol:** a large raven. **Worshippers:** people of every alignment. **Spell immunity:** 75%.
 
-Raven is the great trickster who made and changed the world. He is known as mankind's great provider and gave people fire, but he loves to play tricks, usually to fill his endless appetite. He can take almost any form: a fox, a jay, even the moon. He fights only as a last resort, and then only as a giant raven.
+Raven is the great trickster who made the world and changed it. He is the provider of humankind and gave people fire, but he loves a prank, usually in service of his bottomless appetite. He can become nearly anything, a fox, a jay, even the moon. He fights only when nothing else will serve, and then only as a giant raven.
 
-**Powers.** Raven can change his own shape at will and cast *polymorph others* (save at −3). He is most likely to help his worshippers when they need the necessities of life, and the best way to win his favor is with offerings of food.
+**Powers.** Raven changes his own shape at will and casts *polymorph others* (save at −3). He is most likely to help worshippers who need the necessities of life, and the surest way to win him is with gifts of food.
 
 **Clerics.** Any alignment. Favored weapon: club.
 
@@ -4087,9 +4093,9 @@ AC −2 \[21\], HD 30 (350 hp), Att spells only, THAC0 2 \[+17\], MV 120' (40') 
 
 **Casts as:** cleric 10, druid 10, magic-user 15, illusionist 15; thief 8; bard 5. **Spheres:** reptiles, healing, renewal, age. **Symbol:** a snake on sand. **Worshippers:** Neutral folk of good heart. **Spell immunity:** 75%.
 
-Snake-Man looks like a man with rainbow-colored skin, always wearing 75,000 gp of jewelry. He ages at will and often visibly grows younger or older during a long conversation.
+Snake-Man is a man with rainbow-colored skin who always wears 75,000 gp of jewelry. He ages or grows younger at will, and during a long conversation his listener may watch the years shift on his face.
 
-**Powers.** Snake-Man commands all reptiles, and no reptile will attack him, even if magically controlled; this protects him from reptilian monsters such as dragons and some demons and devils. Once per day he can instantly summon 5d100 snakes of random kinds to serve him. He never attacks with anything but spells; against creatures immune to magic, he summons snakes to fight instead.
+**Powers.** Snake-Man rules all reptiles, and none will attack him even under another's control; this shields him from reptilian monsters such as dragons and some demons and devils. Once per day he calls up 5d100 snakes of assorted kinds to serve him. He attacks only with spells, and when his foes are immune to magic he sends snakes in his place.
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: staff.
 
@@ -4107,9 +4113,9 @@ AC −2 \[21\], HD 30 (390 hp), Att 2 × ice spear (3d10 +9), THAC0 2 \[+17\], M
 
 **Casts as:** magic-user 15; fights as ranger 12. **Spheres:** winter, cold, hunger. **Symbol:** an ice spear. **Worshippers:** none. **Spell immunity:** 90% against fire; none against other spells.
 
-Shakak is a white-skinned spirit who can bring any kind of cold weather at will. His form is usually human, but his face is a demon's, with fangs and blazing white eyes. No one prays to him, for fear that he will come; instead, in the dead of winter, the clans burn precious possessions to lessen his winters.
+Shakak is a pale spirit who can summon any sort of cold weather at will. He usually looks human, but his face is a demon's, with fangs and blazing white eyes. No one prays to him, for fear he will answer; instead the clans burn precious goods in midwinter to blunt his winters.
 
-**Powers.** Shakak's body radiates cold that deals 20 damage per round to everyone within 90' (no save). When the temperature is below freezing, he regenerates 10 hp per round.
+**Powers.** Shakak's body gives off cold that deals 20 damage per round to everyone within 90' (no save). When the air is below freezing, he regenerates 10 hp per round.
 
 **Clerics.** None.
 
@@ -4127,11 +4133,11 @@ AC 2 \[17\], HD 24 (330 hp), Att 2 × bite (3d10), THAC0 4 \[+15\], MV 240' (80'
 
 **Casts as:** cleric 14, druid 14, magic-user 14, illusionist 17; fights as fighter 15; thief 18. **Spheres:** trickery, theft, crafts, fire, light. **Symbol:** a coyote. **Worshippers:** thieves and the unruly. **Spell immunity:** 75%.
 
-Coyote taught people their arts and crafts and the use of light and fire, but he is above all a bullying, greedy trickster, and a cowardly thief. He usually travels with a giant wolf, or sometimes a giant fox, wildcat, badger, or porcupine. His tricks often backfire on him.
+Coyote taught people their arts and crafts and the uses of fire and light, but at heart he is a greedy, bullying, cowardly thief and trickster. He usually goes about with a giant wolf, or sometimes a giant fox, wildcat, badger or porcupine. His tricks often turn on him.
 
-**Powers.** Once per day Coyote can *polymorph* himself into any animal. His favorite tricks use *invisibility* and *animate object* to make things, himself included, disappear and move about. He flees combat whenever he can, but fights if cornered.
+**Powers.** Once per day Coyote can *polymorph* himself into any animal. His favorite tricks use *invisibility* and *animate object* to make things vanish or wander off, himself included. He runs from a fight whenever he can, and fights only when cornered.
 
-**Clerics.** Any non-Lawful alignment. Favored weapon: knife. His followers usually ask him for help with thieving, or for illusionist tricks of fire, light, or darkness.
+**Clerics.** Any non-Lawful alignment. Favored weapon: knife. His followers mostly ask him to help with thievery or with illusionist tricks of fire, light or darkness.
 
 **In the Charted World.** A second trickster, wilder and less kind than Raven, and the god of every clan-born trader who goes down the cliffs to deal with outsiders, and of every one who steals from them. Callowmere's caravan masters call any clan trader a coyote. The clans do not argue, and the traders who pray to Coyote take it as a compliment.
 
@@ -4147,9 +4153,9 @@ AC 3 \[16\], HD 24 (320 hp), Att 2 × hand axe (2d6 +14) or knife (1d10 +14), TH
 
 **Casts as:** cleric 10, magic-user 12, illusionist 12; fights as ranger 15; assassin 12. **Spheres:** racing, speed, horses. **Symbol:** a running horse. **Worshippers:** people of every alignment, especially riders and runners. **Spell immunity:** 50%.
 
-Hastseltsi appears as a man, all his gear red. When he joins a tribal race, it is because he wants to race someone, in any way. He never shows his full power, always running just a little faster than his opponent. The horse-herders of the Tavoruk plateau race in his honor.
+Hastseltsi appears as a man dressed all in red. He joins a tribal race because he wants to race someone, by any means. He never shows his full speed and always runs just ahead of his opponent. The horse-herders of the Tavoruk plateau hold their races in his honor.
 
-**Powers.** Hastseltsi always wins any race he enters, whether on foot or on his great maroon horse (AC 5 \[14\], HD 15, 70 hp, Att 2 × hoof (2d10) and 1 × bite (1d12)); on his own feet he can outrun a galloping horse. He cannot be harmed by missiles or attacks from the air. His hand axe is +3, his throwing knife +2. His priests paint a powerful running horse on their lodges and shields.
+**Powers.** Hastseltsi wins every race he enters, on foot or on his great maroon horse (AC 5 \[14\], HD 15, 70 hp, Att 2 × hoof (2d10) and 1 × bite (1d12)); on foot he outruns a galloping horse. Missiles and attacks from the air cannot hurt him. His hand axe is +3 and his throwing knife +2. His priests paint a running horse on their lodges and shields.
 
 **Clerics.** Any alignment. Favored weapon: hand axe.
 
@@ -4167,9 +4173,9 @@ AC −3 \[22\], HD 24 (320 hp), Att 2 × bow, axe, or lance (see below), THAC0 4
 
 **Casts as:** cleric 12 and druid 12 (offensive spells only), and fire spells as a 30th-level caster when fighting more than five enemies; fights as ranger 12. **Spheres:** fire, burning, destruction. **Symbol:** a torch. **Worshippers:** the fearful. **Spell immunity:** 45%.
 
-Hastsezini is jet black and extremely ugly, and always wreathed in flame. He loves to burn villages that fail to make sacrifices to him. Every tribe fears his anger, especially in the dry season, when they burn food and fresh meat for him at high noon.
+Hastsezini is coal-black and hideous, always wrapped in flame. He burns villages that neglect his sacrifices. Every tribe dreads his anger, most of all in the dry season, when they burn food and fresh meat for him at high noon.
 
-**Powers.** Hastsezini's flames deal 2d10 damage to everyone within 30'. He knows anything that happens within 150' of any fire. He cannot be attacked from behind. His bow shoots shafts of fire (1d10) as far as he can see; his hand axe deals 2d10, and he often throws it at the strongest enemy he faces; his lance of fire deals 3d10, and he never throws it. His +5 shield can be used by no one else.
+**Powers.** Hastsezini's flames deal 2d10 damage to everyone within 30'. He knows everything that happens within 150' of any fire, and cannot be attacked from behind. His bow shoots arrows of fire (1d10) as far as he can see; his hand axe deals 2d10, and he often hurls it at the strongest foe; his fire lance deals 3d10, and he never throws it. No one else can use his +5 shield.
 
 **Clerics.** Must be Chaotic. Favored weapon: hand axe.
 
@@ -4187,9 +4193,9 @@ AC 2 \[17\], HD 24 (250 hp), Att 3 attacks every 2 rounds × lightning bow (6d10
 
 **Casts as:** cleric 10, magic-user 12, illusionist 12; fights as ranger 10. **Spheres:** thunder, rain, luck. **Symbol:** a lightning bolt. **Worshippers:** the good-hearted. **Spell immunity:** 20%.
 
-Heng is loved by all the clans because he can sometimes be relied on to bring rain to those who suffer and luck to those who have been hurt.
+All the clans love Heng, because he can often be counted on to bring rain to those who suffer and luck to those who have been wronged.
 
-**Powers.** Heng's bow shoots lightning bolts up to 30 miles. He uses his lance only when hard pressed. His priests attract his attention by sprinkling large amounts of water on the ground. If he answers, he appears in a rolling thundercloud in the form of a braided warrior of the tribe that called him. That warrior has luck in battle for the rest of the year: +2 to hit all enemies.
+**Powers.** Heng's bow shoots lightning bolts up to 30 miles. He takes up his lance only when hard pressed. His priests catch his attention by pouring great quantities of water on the ground. If he answers, he comes in a rolling thundercloud as a braided warrior of the calling tribe, and that warrior is lucky in battle for the rest of the year: +2 to hit all enemies.
 
 **Clerics.** Must be Lawful. Favored weapon: bow.
 
@@ -4213,9 +4219,9 @@ AC −2 \[21\], HD 24 (200 hp), Att 3 attacks every 2 rounds × weapon, or light
 
 **Casts as:** magic-user 10, illusionist 10; fights as fighter 10. **Spheres:** wind, weather, crops. **Symbol:** clouds. **Worshippers:** farmers and the good-hearted. **Spell immunity:** 30%.
 
-Hotoru can sometimes be persuaded to bring the weather people need or to help their crops grow. But he can just as easily destroy those crops, and the people, for any slight to his priests.
+Hotoru can sometimes be coaxed into sending the weather people need or helping their crops grow. He can as easily wreck those crops, and the people with them, for any slight to his priests.
 
-**Powers.** Hotoru casts three lightning bolts per round, each dealing 2d10, up to 2,700'. If lightning fails against his enemies, he picks up any fallen weapon. He often takes the form of a nearby village chief; while he does, that chief gains +1 on all saves.
+**Powers.** Hotoru hurls three lightning bolts per round, each for 2d10, to a range of 2,700'. If lightning fails against his foes, he snatches up any fallen weapon. He often wears the form of a nearby village chief, and that chief gains +1 on all saves while he does.
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: spear.
 
@@ -4239,7 +4245,7 @@ AC −2 \[21\], HD 24 (344 hp), Att 2 × bow (1d10) or spear (3d10 +14), THAC0 4
 
 **Casts as:** cleric 10, druid 10, magic-user 10, illusionist 10; fights as ranger 18; assassin 10. **Spheres:** war, battle. **Symbol:** a crossed spear and shield. **Worshippers:** warriors. **Spell immunity:** 30%.
 
-Tobadzistsini usually appears as a massively built man, but he changes shape at will. On a whim, he sometimes joins battles between tribes that interest him, either fighting himself or strengthening one side. Warriors promise him kills in battle, which are burned after the victory.
+Tobadzistsini usually looks like a hugely built man, but he changes shape at will. On a whim he joins battles between tribes that catch his interest, fighting himself or strengthening one side. Warriors promise him kills in battle, and the kills are burned after the victory.
 
 **Clerics.** Neutral or Chaotic. Favored weapon: spear. They are often found in the war bands when the clans unite under an elected war leader.
 
@@ -4259,11 +4265,11 @@ AC 0 \[19\], HD 19 (200 hp), Att 2 × bear hug (2d10) or weapon, THAC0 6 \[+13\]
 
 **Casts as:** druid 8; fights as paladin 15 and ranger 10. **Spheres:** ancestry, unity, peace, the clans. **Symbol:** an ear of maize crossed with a spear. **Worshippers:** every clan. **Spell immunity:** 25%.
 
-Tavoruk is the ancestor of every clan and their greatest hero. He fights monsters, and even gods, on behalf of his people. He ignores the feuds between villages and helps anyone in trouble, a great peacemaker and defender of the weak; when the clans unite under an elected leader against a common threat, they do it in his name. He wrestled the great bear of death and won, and brought maize to the starving by defeating the god who guarded its secret. His stats are adapted from *Deities & Demigods*' Hiawatha.
+Tavoruk is the forefather of every clan and their greatest hero. He fights monsters, and even gods, for his people. He ignores village feuds and helps anyone in trouble, a peacemaker and a defender of the weak; when the clans unite under an elected leader against a common threat, they do so in his name. He wrestled the great bear of death and won, and he brought maize to the starving by beating the god who guarded its secret.
 
-**Powers.** Tavoruk travels the rivers in a canoe that moves by itself, and the animals of the area warn him of danger. He fights with bow and spear, but likes best to wrestle an enemy and crush them in a bear hug.
+**Powers.** Tavoruk travels the rivers in a canoe that moves by itself, and the animals of the region warn him of danger. He fights with bow and spear but prefers to wrestle an enemy and crush them in a bear hug.
 
-As a demigod, Tavoruk can be harmed only by +1 or better weapons and regenerates 1 hp per round. Once in a generation, when the clans meet to elect a war leader against a threat to them all, he may send a sign of his favor; the leader chosen that day gains +2 morale for every clan warrior under their command until the threat is ended.
+As a demigod, Tavoruk can be harmed only by +1 or better weapons and regenerates 1 hp per round. Once in a generation, when the clans meet to elect a war leader against a threat to all, he may send a sign of his favor; the leader chosen that day gives every clan warrior under their command +2 morale until the threat is over.
 
 **Clerics.** Any non-Chaotic alignment. Favored weapon: spear. Every clan keeps a priest of Tavoruk, who presides when the clans meet to elect a war leader.
 
@@ -4289,7 +4295,7 @@ AC 6 \[13\], Fighter 12 (150 hp), Att 3 attacks every 2 rounds × club, THAC0 12
 
 **Fights as:** ranger 12; bard 5.
 
-Qagwaaz roams the plains chasing and capturing horses and buffalo for sport, and enters villages to test his strength against their best warriors. He fights with a huge wooden club and is always first into battle. He seems to exist to set an example for the best warriors of any tribe. On the Tavoruk plateau, young herders try to match his deeds.
+Qagwaaz ranges over the plains, running down horses and buffalo for sport, and strides into villages to test his strength against their best warriors. He fights with an enormous wooden club and is always first into battle. He seems to exist as an example for the finest warriors of every tribe. On the Tavoruk plateau, young herders try to match his deeds.
 
 **In the Charted World.** The clans' model of a warrior, and the hero whose face Tezcatlipoca wore in 1259 BC to lead the Stallion Clan's priests into alliance with him. Only Itzaran knows that. The clans blame the priests, and the real Qagwaaz has never been told.
 
@@ -4305,9 +4311,9 @@ AC 6 \[13\], Fighter 10 (150 hp), Att 3 attacks every 2 rounds × bow or club, T
 
 **Fights as:** ranger 10.
 
-Stoneribs is famed for his great strength, and wanders from tribe to tribe to fight each one's best warrior. When he loses, he stays with that tribe for a year and fights in its battles. He is a natural hero for the Tavoruk fishing villages.
+Stoneribs is renowned for his great strength and travels from tribe to tribe to fight each one's best warrior. When he loses, he stays a year with that tribe and fights in its battles. He is a natural hero for the fishing villages of Tavoruk.
 
-**Powers.** Stoneribs has a cloak that lets him turn into a halibut at will, and he can shrink to any size he likes.
+**Powers.** Stoneribs owns a cloak that turns him into a halibut at will, and he can shrink to any size he likes.
 
 **In the Charted World.** The clans' prayers raised Stoneribs up after his death, as they raised Tavoruk, but too few honor him for more than a hero's strength. The fishing villages say that if they pray harder he will grow; the druids say that is how gods are made.
 
@@ -4323,7 +4329,7 @@ AC 3 \[16\], Cleric 14 (200 hp), Att 3 attacks every 2 rounds × weapon, THAC0 1
 
 **Casts as:** cleric 20 (capped at 14), druid 13, magic-user 9, illusionist 9; fights as ranger 10. **Spell immunity:** 30%.
 
-Yanauluha was the first of all clan priests, and he can summon any god of this pantheon to his people. He is now a friendly spirit, called on by priests who need an especially large favor from the gods. He is not worshipped as a god, but priests sacrifice magic items to him, with a 10% chance each time that he appears and helps in person. He appears as an old man in rich clothing who speaks very slowly.
+Yanauluha was the first of all clan priests, and he can bring any god of this pantheon before his people. He is now a kindly spirit whom priests invoke when they need an unusually large favor from the gods. He is not worshipped as a god, but priests sacrifice magic items to him, with a 10% chance each time that he comes and helps in person. He appears as an elderly man in fine clothes who speaks very slowly.
 
 **In the Charted World.** The clans' priests call on Yanauluha only for the greatest favors, and this year three clans' priests have called on him at once. He has appeared to none of them. The priests are afraid he has been called somewhere else first.
 
@@ -4333,9 +4339,9 @@ Yanauluha was the first of all clan priests, and he can summon any god of this p
 
 AC −2 \[21\], HD 16 (200 hp), Att 1 × beak (1d10) and 1 × wings (2d10), THAC0 8 \[+11\], MV 150' (50') / fly 240' (80'), SV D4 W5 P6 B5 S8, ML 12, AL Neutral, XP —
 
-The Thunder Bird is a great bird 12' tall that warns of great disaster. It often appears to fight powerful evil creatures summoned by the enemies of good tribes. It can never be called; it always comes of its own will and does not leave until the battle is done. It has died in several battles against powerful beings, only to return years later to face another evil.
+The Thunder Bird is a great bird, 12' tall, that warns of terrible disaster. It often arrives to fight powerful evil creatures summoned by the enemies of good tribes. No one can call it; it comes of its own will and stays until the battle is finished. It has died in several fights against mighty beings, only to return years later to face another evil.
 
-**Powers.** Each round, the Thunder Bird can cast one *lightning bolt* (30 damage, save vs. spells for half) at any target 150' to 900' away. It is never surprised; when it is ready to attack, its wings beat together with the sound of thunder. Spell immunity 32%.
+**Powers.** Each round the Thunder Bird can cast one *lightning bolt* (30 damage, save vs. spells for half) at any target 150' to 900' away. It is never surprised, and when it is ready to strike, its wings beat together with a crack of thunder. Spell immunity 32%.
 
 **In the Charted World.** It has been seen this year over the edge of the southern jungle, circling, and it has not come down. The clans say it waits for an evil great enough to fight.
 
@@ -4903,7 +4909,7 @@ AC −4 \[23\], HD 24 (388 hp), Att 2 × spear (3d12 +14), THAC0 4 \[+15\], MV v
 
 The Morrigan is a goddess of battle who comes as a crow, as a washerwoman at the ford, or as a woman whose body is beautiful and whose face is not. She has four servants, the demigoddesses Fea, Nemain, Badb and Macha, who look just like her except that each has 200 hp.
 
-**Powers.** Anyone who faces the Morrigan loses their courage, as the *fear* spell. She flies invisibly, sees clearly for 15 miles, and crosses land at any speed she likes when chasing a foe. When she watches a battle, any of her worshippers who flees has a 10% chance of being struck dead on the spot. Her two spears, one with a red head and one with a yellow, never miss. In battle, no non-divine magic-user's attack can touch her.
+**Powers.** Anyone who faces the Morrigan loses their courage, as the *fear* spell. She flies invisibly, sees clearly for 15 miles, and crosses land at any speed she likes when chasing a foe. When she watches a battle, any of her worshippers who flees has a 10% chance of being struck dead on the spot. She carries two spears that never miss, one red-headed and one yellow-headed. In battle, no non-divine magic-user's attack can touch her.
 
 **Clerics.** Druids only. Favored weapon: spear.
 
@@ -5021,7 +5027,7 @@ AC 0 \[19\], Fighter 14 (100 hp), Att 2 × spear (+3), THAC0 10 \[+9\], MV 180' 
 
 **S** 18 **I** 18 **W** 18 **D** 18 **C** 18 **Ch** 15
 
-The Master has jet-black skin and glowing green eyes, wears black leather, and is crowned with a stag's antlers. He never speaks. He runs a few feet behind his hounds, sounds his horn at every mile of the chase, and fights with a +3 spear. Spell immunity 25%. The Tuath say the Master was a mortal huntsman who kept the forests and stood beside Cú Chulainn at the Ford of the Bolga, and that the gods gave him the Hunt so that he could guard the People's woods forever.
+The Master is black-skinned, green-eyed and dressed in black leather, with a stag's antlers on his brow. He never speaks. He runs a few feet behind his hounds, sounds his horn at every mile of the chase, and fights with a +3 spear. Spell immunity 25%. The Tuath say the Master was a mortal huntsman who kept the forests and stood beside Cú Chulainn at the Ford of the Bolga, and that the gods gave him the Hunt so that he could guard the People's woods forever.
 
 **Hooks.** The Hunt has been heard on the edge of a wood the duke's foresters are clearing, every night for a week, and the foresters have stopped going in. An Aurelian hunting party has crossed the Master's path, and one of its riders came back with green-glowing eyes.
 
@@ -5607,7 +5613,7 @@ Each Lord of Death is described with its own pantheon, as listed above. The Judg
 
 **Hooks.** A Kesari widow wants to follow her husband to the Judge's gate, and needs guards for the road. Two Lords of Death claim one soul, and the Judge summons living witnesses to testify. A magistrate who swore falsely before the Judge's image begins to hear a bell no one else can.
 
-**Statistics.** The Judge of the Dead (Yama in *Deities & Demigods*) · *Demigod* · Lawful
+**Statistics.** The Judge of the Dead (Yama in Hindu myth) · *Demigod* · Lawful
 
 AC −1 \[20\], HD 19 (229 hp), Att 2 × mace (2d6 +9) or 1 × noose (see below), THAC0 6 \[+13\], MV 150' (50'), fly or swim 150' (50') in his robes, SV D4 W4 P4 B4 S5, ML 12, AL Lawful, XP —
 
@@ -5900,7 +5906,7 @@ AC −2 \[21\], HD 28 (320 hp), Att none (see below), THAC0 3 \[+16\], MV none, 
 
 Hazruun is a blind, mindless point of absolute dark the size of a star, hanging at the center of everything in the astral void. Nothing near it moves. It is attended by lesser things that hold a single, thin note forever, each one taking up the note as another runs out of breath. The gods never bound Hazruun, because it never rose; it does not know the world exists. That is the only mercy in its story.
 
-**Powers.** Any creature that comes within 1,000 miles of Hazruun must save vs. spells at −6 or go permanently mad. Within 100' of its center, every creature must save vs. death each round or fall into it and be gone.
+**Powers.** Any creature within 1,000 miles of Hazruun goes permanently mad unless it saves vs. spells at −6. Within 100' of its center, every creature must save vs. death each round or fall into it and be gone.
 
 **Clerics.** Hazruun's priests are all mad. No one knows how it grants their spells, or whether it is aware of them at all.
 
@@ -6174,7 +6180,7 @@ Every god, demigod, and titan in this book, by region. Tiers are G (greater god)
 
 ### Amaret
 
-The gods of Amaret are listed at their starved tiers; their tiers in the old stories are one higher, except Anubis's and Apshai's.
+The gods of Amaret are listed at their starved tiers; their tiers in the old stories are one higher, except Anubis's and Khepri's.
 
 | God | Tier | Alignment | Spheres |
 | --- | --- | --- | --- |
@@ -6194,7 +6200,7 @@ The gods of Amaret are listed at their starved tiers; their tiers in the old sto
 | Tefnut | D | Lawful | Storms, flowing water |
 | Anhur | D | Neutral | War |
 | Bes | D | Neutral | Luck |
-| Apshai | D | Neutral | Insects, plagues |
+| Khepri | D | Neutral | Insects, plagues, the dawn |
 
 ### Aurelion, Saltmere, and the Valdrenese nobility
 

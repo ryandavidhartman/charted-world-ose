@@ -53,7 +53,7 @@ Dates are given as AC (after the crowning of Aurelion's first emperor) or BC (be
 
 ### Acknowledgments
 
-The Charted World was inspired by the campaign settings of the early role-playing games, by the classic tales of Robert E. Howard, Jack Vance, H. P. Lovecraft, Fritz Leiber and others, and by the myths and religions of the world's peoples, but it is presented in a modern style. Its places, peoples and histories are its own.
+The Charted World draws on the myths and religions of the world's peoples, and on the adventure fiction of Robert E. Howard, Jack Vance, Fritz Leiber and H. P. Lovecraft. Its places, peoples and histories are its own.
 
 This book is not affiliated with, endorsed by or sponsored by Wizards of the Coast. Dungeons & Dragons is a trademark of Wizards of the Coast.
 

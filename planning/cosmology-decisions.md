@@ -39,9 +39,9 @@ Design decisions, 2026-10-16/17. All are now applied in the Gods book, the Campa
 
 ## The Gods of Amaret (2026-10-17)
 - New Gods book chapter, placed after the Oasis Cities. Since the Gods book became referee-only (2026-10-27) it names Nekhara and Sarhaith outright; the *Player's Guide* keeps the veil (Amaret's gods came from "a lost homeland whose people forgot them").
-- All 17 D&DG Egyptian gods get full entries, plus Apep, Minions of Set, Flame Snakes, the Phoenix and the True Ankh.
-- **Starved gods rule:** each counts one tier below its D&DG rank (hp ×¾, spell immunity −25); Apshai stays a demigod at ¾ hp. **Anubis is at full strength** because the Sabuti never stopped worshipping him as Inpu. A god regains its tier if new temples flourish for a generation.
-- Alignments follow the GM's Book list (Ra, Isis, Thoth, Geb, Nephthys, Seker, Anhur, Bast, Bes, Apshai Neutral; Osiris, Horus, Ptah, Anubis, Shu, Tefnut Lawful; Set Chaotic).
+- All 17 D&DG Egyptian gods get full entries, plus Apep, the Marked of Set (was Minions of Set), Uraei (were Flame Snakes), the Phoenix and the True Ankh. Apshai became Khepri (2026-12-17): Apshai, flame snakes and the Minions of Set looked like D&DG inventions, and Set's snake-shifting minions echoed Howard's Stygian Set.
+- **Starved gods rule:** each counts one tier below its D&DG rank (hp ×¾, spell immunity −25); Khepri (was Apshai) stays a demigod at ¾ hp. **Anubis is at full strength** because the Sabuti never stopped worshipping him as Inpu. A god regains its tier if new temples flourish for a generation.
+- Alignments follow the GM's Book list (Ra, Isis, Thoth, Geb, Nephthys, Seker, Anhur, Bast, Bes, Khepri Neutral; Osiris, Horus, Ptah, Anubis, Shu, Tefnut Lawful; Set Chaotic).
 - Set's worship is outlawed in Amaret, and his old temples stand empty until the pharaoh reopens one for "night rites" in 999 AC. Since the Gods book became referee-only (2026-10-27) it states the Black Weaver secret outright; the GM's Book tells it as a mystery (V.2).
 
 ## Other hero and god swaps (Gods book wins, including alignments)

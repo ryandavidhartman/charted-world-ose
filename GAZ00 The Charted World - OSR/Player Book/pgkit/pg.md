@@ -25,6 +25,12 @@ The map of the Charted World follows this page. Caelanthe, and Amaret on the Isl
 
 &#91;image: The Charted World, 1000 AC.\]
 
+### Acknowledgments
+
+The Charted World draws on the myths and religions of the world's peoples, and on the adventure fiction of Robert E. Howard, Jack Vance, Fritz Leiber and H. P. Lovecraft. Its places, peoples and histories are its own.
+
+This book is not affiliated with, endorsed by or sponsored by Wizards of the Coast. Dungeons & Dragons is a trademark of Wizards of the Coast.
+
 ## Making a character of the Charted World
 
 This chapter tells you about yourself: where you were born, what your class means there, and which god you serve. Use it alongside your OSR rules; nothing here replaces them.

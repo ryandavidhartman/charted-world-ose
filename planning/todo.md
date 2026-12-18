@@ -10,21 +10,65 @@ Every infringing item is part of the plan; none is optional.
 1. Check the rebuilt GM's Book and Gods book page by page (the user does
    this): the nine Vaelstone images, the new Unmade portraits, the Hrimmara,
    Ozmaar and Veshkaal entries.
-2. Rewrite the gods' stats and prose independent of *Deities & Demigods*
-   (about 65k words across the pantheons). This includes the "D&DG" source
-   table, the chapter structure that follows D&DG, and the direct citations
-   (`gods.md` lines 151-169 and 5588).
-   **Decided 2026-12-17 (option B):** keep the converted OSE stat lines; rewrite
-   only the prose that tracks D&DG (chapter intros, the descriptive paragraph
-   and Powers wording of each god, creature sections), fitted to our world and
-   drawn from the real myths. Then remove the "D&DG" column and citations.
-   Done so far: Celtic chapter (2026-12-17). Remaining: Norse, Greek, Amaret
-   (Egyptian), Tavoruk, Mistveil, Nonhumans, Lords of Death.
-3. Acknowledgments page and branding notes. The GM's Book acknowledgment was
-   reworded 2026-12-17: no Moorcock; Howard, Vance, Lovecraft and Leiber are
-   named; no D&D or Gazetteer. A lawyer reviews it.
-4. Phase B and C: see `fix-plan.md`. Includes the Umbreth book (shadow elf region), which must give the
-   website's Ashen dwarves and Delver gnomes a home and a culture.
+2. Rewrite the D&DG-derived prose of the Gods book (Phase A item 4).
+   **Decided 2026-12-17 (option B):** keep the converted OSE stat lines;
+   rewrite only the prose that tracks D&DG (chapter intros, each god's
+   description and Powers wording, creature sections), drawn from the real
+   myths. Do NOT work region-framing or history changes into this pass: those
+   are Phase B. The "D&DG" source column and every D&DG citation are already
+   removed from `gods.md`.
+   First pass done (2026-12-17): Celtic (Tuath), Amaret (Egyptian), Aurelion
+   (Greek), Mistveil, Nonhumans (all but Grokhar's history, see item 5),
+   Skaldmark (Norse). **Second pass done 2026-12-18:** the check against D&DG
+   (`reference/ddg_ocr.txt`, from the Internet Archive scan's OCR text; script
+   `cmp.py` in the session scratchpad: 6-word runs shared with D&DG) flags
+   nothing in these six Parts or the Unmade now. Tavoruk (Part IX) reworded too
+   (2026-12-18, clear). Remaining: the Lords of Death (Part XIII). Callowmere,
+   Corallis, Qasirah, Torghul, Veyrecourt and the Dragon Powers share nothing.
+   Paraphrase that follows D&DG's structure is not caught by the check.
+   Amaret replacements made: Apshai became Khepri, flame snakes became uraei,
+   Minions of Set became the Marked of Set (GM's Book parts 5 and 6 updated);
+   `85_portrait_khepri` and the new `40_spot_set` are processed into `img/`.
+3. Acknowledgments page: done 2026-12-18 (same text in the GM's Book, Player's
+   Guide and Gods book: myths and religions, Howard, Vance, Leiber, Lovecraft;
+   not affiliated with Wizards of the Coast). Left for the lawyer: any
+   compatibility notice or logo, and whether the Wizards line is wanted at all
+   now that the books carry no D&D content.
+4. Phase B and C: see `fix-plan.md`. Includes the Umbreth book (shadow elf
+   region), which must give the website's Ashen dwarves and Delver gnomes a
+   home and a culture.
+5. **Phase B items found in the D&DG pass (2026-12-17; do not work them
+   before Phase B):**
+   - **Appendix B timeline audit.** Compared with `reference/timeline-faithful-pass.md`
+     (the GAZ1-14 timeline), 136 of the GM's Book's 240 rows match a Gazetteer
+     entry on date and wording: 7 of 11 before 3000 BC (the Ys-Morath rows
+     mirror Blackmoor, Tolmani/Xocani mirror Oltecs/Azcans), 33 of 65 in
+     2000-500 BC, 12 of 20 in 500 BC-0, 22 of 31 in 0-500 AC, 36 of 47 in
+     500-900 AC, 26 of 43 in 900-1000 AC. Only the War of the Gods band
+     (3000-2000 BC) is original. Appendix A, the Player's Guide timeline and
+     the GAZ01 books carry the same events. Replaced as part of the new world
+     timeline (fix-plan item 6).
+   - **Grokhar and the orc storyline.** The Gods book entry (Nonhumans) says
+     Grokhar's history is "drawn from the Shattered Reach gazetteer": the Quest
+     for Steel, the Great Shaman and his floating gri-gri, the Battle of
+     Khazrun, ogres at the Marudhar Desert and Ogrefell, the three nations,
+     Larkwater, the Painted Orcs sacking the Tavoruk capital. Also Gorvak's
+     Great Horde, Ulzhai-Khan, the Obsidian Fang and the Rock of Gorzhul,
+     Queen Mozgra, Slobbertusk, Durgash, and the Ghrask/Ghurzak/Durgh Uzzor
+     orc rule of the Hollows. It runs through the GM's Book (Part 1 ledger,
+     Parts 2 and 6, Appendices A and B, index), the Player's Guide timeline and
+     index, the website data, and the Gods book (Grokhar, the Tavoruk
+     chapter). Geography problem: the new map puts the orcs in the Red Holds
+     (Wide East), Deepcairn is on the Cold West and Tavoruk and Hollowdown on
+     the Green South, so the old war on the dwarves, the sack of Tavoruk and the
+     orc rule of the Hollows do not work. "Shattered Reach", "Five Hollows",
+     Callowmere, Veyrecourt and Caelanthe are not among the 19 regions.
+     Proposed (not applied): Grokhar as a Red Holds chieftain who unites the
+     hill-tribes under red clay paint and fights the Torghul; the Red Drum
+     replaces the gri-gri; new names for Gorvak, Mozgra, Slobbertusk, Durgash
+     and the rest. Open decision: what happens to Tavoruk's enslavement.
+   - Duke Aurek, the empire's conquest, the baronies and the vampire woods
+     are replaced in the GAZ01 conversion to Tuathmor (fix-plan item 9).
 
 ## Done
 

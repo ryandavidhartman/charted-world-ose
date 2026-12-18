@@ -310,7 +310,7 @@ Nothing here is meant to come out all at once. A secret is worth most while the 
 
 **The pharaoh serves the Black Weaver.** Nebkharu XXIII secretly serves Set, whose hidden cult calls him the Black Weaver. Queen Tiyanet, who speaks for him, is Set's centuries-old daughter, a vampire and giant spider in human form, and the god's cult-name is hers. Whether the power behind it is Set, Sarhaith wearing his face, or both, is the referee's.
 
-**Who knows:** the pharaoh, the queen, a few of the cult. **Might come out:** the palace cats leave; a Minion of Set on the palace stair. **Told in:** *The Empires of the East*; *The Black Weaver's Master*.
+**Who knows:** the pharaoh, the queen, a few of the cult. **Might come out:** the palace cats leave; one of the Marked of Set on the palace stair. **Told in:** *The Empires of the East*; *The Black Weaver's Master*.
 {: .meta }
 
 **Khaemthot found the name.** In 1000 AC the scribe found Ptah's name on a mason's mark the edict missed. His last letter promised to send it another way. Whether the queen took it, turned him, or he is hiding with the stone is the referee's. Hesper Cadwell sails for Edrenne in Windmoon 1000.
