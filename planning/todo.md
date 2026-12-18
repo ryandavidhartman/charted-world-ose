@@ -69,11 +69,26 @@ Full plan and phases: `fix-plan.md`.
    Forms and stats of all five Unmade and the four creature races REWRITTEN 2026-12-17 (Gods book; Ishmeru's death changed in
    Gods book and GM's Book part 4). ALL Gods book images for the new names rendered and processed 2026-12-17 (33 opener, 34 Morrhuun, 35 Sarhaith, 36 Tidewrought,
    246 Veshkaal, 247 Hrimmara, 248 Ozmaar, 249 Ishvarra, 250 Ennuvar, 251 Hazruun); no art for Skevrin, Aeonwrights,
-   Unshaped, wind-rooks, cinder-wights, Primordial Ones (redesigned). Then rebuild.
+   Unshaped, wind-rooks, cinder-wights, Primordial Ones (redesigned). Gods book and GM's Book REBUILT and shipped 2026-12-17.
 8. Phase A item 4: rewrite the gods' stats and prose independent of
-   *Deities & Demigods*.
-9. Phase A item 5: acknowledgments page and branding notes.
-10. Phase B and C: see `fix-plan.md`.
+   *Deities & Demigods*. This includes the "D&DG" source table and the
+   chapter structure that follows D&DG (gods.md lines 151-169, 5588, 5698).
+9. Cleanse the OSE Demonic Grimoire demon names (Hargosh the Howling,
+   Ommerath the Twinned Prince, Sepulgaar the Grave-Prince: gods.md lines
+   1956 and 2130, GM's Book part7.md line 12, cosmology-decisions.md line 20).
+   Replace them with original names, or confirm the OSE license covers them.
+10. Cleanse TSR/WotC race names from the player website: Drow, Duergar and
+    Svirfneblin in `player-website/src/data/races.ts`, `setting.ts` and `osr.ts`.
+11. Cleanse the owlbear (TSR monster) from the GAZ01 GM's Book table,
+    `GAZ01 ... /GM Book/gmkit/ch14.md` line 82.
+12. Phase A item 5: acknowledgments page and branding notes. (The GM's Book
+    acknowledgment was reworded 2026-12-17: no Moorcock; Howard, Vance,
+    Lovecraft, Leiber named; no D&D or Gazetteer. Lawyer to review.)
+13. Phase B and C: see `fix-plan.md`.
+
+IP scans done 2026-12-17: Moorcock and Leiber, all five books clean in built
+text (stale art prompts deleted). TSR/WotC scan: items 8 to 11 above.
+Every infringing item is part of the plan; none is optional.
 
 ## Done
 
