@@ -21,6 +21,7 @@ Borders are sketches (nearest-seed regions that follow terrain), not final.
 | Wide East | Torghul Khanate | Horse clans; the steppe belt wrapping the badlands |
 | | The Red Holds | Orc badlands; the southern dry plateau |
 | | Umbreth | Shadow elves; under the badlands, one surface gate |
+<!-- Planning note 2026-12-17: the Umbreth book should add the other deep-dwelling peoples the players' website already offers as optional races: Ashen dwarves (cave-dwelling, ash-gray dwarves) and Delver gnomes (cavern-digging gnomes). They have no place in the setting yet; give them a home, a culture and a relationship to the shadow elves, so that the website and the books agree. Both need the GM's permission until then. -->
 | | Ostrelune (new) | Sorcerous city-state; the eastern peninsula basin |
 | | Kesaria | Indian-style monsoon-jungle realm on the southern jungle coast and peninsula; coast charted through Saltmere's trade, deep interior unexplored (added 2026-12-14) |
 | Long Ocean (far isles) | Kharesh | Priest-ruled theocracy on the volcanic island chain mid-ocean south-east of the Middle Lands; Saltmere and Amaret traders know its merchants, little else; later home of the Veiled Master (added 2026-12-14; the old western desert is gone) |

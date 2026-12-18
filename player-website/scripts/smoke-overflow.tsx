@@ -19,7 +19,7 @@ const { execFileSync } = await import('node:child_process');
 const tmp = (await import('node:os')).tmpdir();
 const home: Record<string, string> = { shaman: 'torghul', lampkeeper: 'qasirah', dwarf: 'deepcairn', elf: 'sylvaine', halfling: 'the-five-hollows' };
 let n = 0, bad = 0;
-for (const cls of CLASSES) for (const race of ['classic', 'human', 'svirfneblin', 'drow', 'duergar', 'gnome', 'elf'] as const) {
+for (const cls of CLASSES) for (const race of ['classic', 'human', 'delver-gnome', 'shadow-elf', 'ashen-dwarf', 'gnome', 'elf'] as const) {
   if (race === 'classic' ? cls.mode === 'advanced' : cls.mode === 'classic') continue;
   if (race !== 'classic' && race !== 'human' && (raceMaxLevel(RACES.find((r) => r.id === race)!, cls.id, maxLevel(cls.id)) === undefined || cls.homelands)) continue;
   const c = { ...blankCharacter(), rules: race === 'classic' ? 'classic' as const : 'advanced' as const, race: race === 'classic' ? undefined : race,

@@ -22,7 +22,7 @@ For three thousand years after the Maker's silence, the peoples of the world liv
 
 Every creation myth in this book remembers that war, each from where its own people stood. The Northmen say Odin and his brothers slew the frost giant Ymir and built the world from his body. The Aurelians say the Olympians cast the titans down into the pit. The druids of Valdren sing of the gods breaking the one-eyed Fomorians, the Torghul tell how Ülgen drove his brother Erlik Khan down into the underworld, and the chants of Corallis tell of the akua rising out of Pō, the first night. None of these myths is wrong. Each is one witness's account of the same war.
 
-**The Binding.** The gods could not destroy the Unmade, so they bound them: chained beneath mountains, drowned under the sea, sealed in stone, or lulled into a dreaming sleep. The Shattered Reach is the ruin of one such prison. Not all the Unmade sleep soundly, and some never slept at all; a few learned the gods' secret and found mortals to worship them. They and their cults are described in **The Unmade (the Morrhuun Mythos)**.
+**The Binding.** The gods could not destroy the Unmade, so they bound them: chained beneath mountains, drowned under the sea, sealed in stone, or lulled into a dreaming sleep. The Shattered Reach is the ruin of one such prison. Not all the Unmade sleep soundly, and some never slept at all; a few learned the gods' secret and found mortals to worship them. They and their cults are described in **The Unmade**.
 
 ### The Nature of the Gods
 
@@ -55,7 +55,7 @@ The gods in this book are not monsters to be slain. Their stats exist so the ref
 
 ### Sources
 
-Most of these gods come from the world's own myths and religions. They are given OSR statistics here and rewritten for the Charted World. Three pantheons are new to this book: the Hawaiian akua of Corallis, the Tengri sky faith of the Torghul, and the oasis gods of Qasirah, together with the Path of the Lamp, an original reform faith. The Lords of Order, the Chaos Lords, the Four Courts and the First Herds are new as well. The story of the Maker, the Unmade, and gods born of prayer is new as well; the Unmade are H. P. Lovecraft's Morrhuun Mythos, recast for the Charted World.
+Most of these gods come from the world's own myths and religions. They are given OSR statistics here and rewritten for the Charted World. Three pantheons are new to this book: the Hawaiian akua of Corallis, the Tengri sky faith of the Torghul, and the oasis gods of Qasirah, together with the Path of the Lamp, an original reform faith. The Lords of Order, the Chaos Lords, the Four Courts and the First Herds are new as well. The story of the Maker, the Unmade, and gods born of prayer is new as well; the Unmade draw on the weird fiction of H. P. Lovecraft and his circle, recast for the Charted World. The demon lords Andras, Ose and Bifrons take their names from spirits in the *Ars Goetia* (the *Lesser Key of Solomon*) and in Johann Weyer's *Pseudomonarchia Daemonum* (1577).
 
 ### A word on real faiths
 
@@ -169,7 +169,7 @@ Each region has a home pantheon, listed here alphabetically with the chapter tha
 | Valdren | *The Greek Gods* for the Aurelian nobility; *The Celtic Gods* among the Tuath | *D&DG* |
 | Veyrecourt | *The Lords of Order and the Chaos Lords*: pacts, not priests | New, this book |
 
-No land honors the Unmade. They are served only by hidden cults, which can be found anywhere; see The Unmade (the Morrhuun Mythos).
+No land honors the Unmade. They are served only by hidden cults, which can be found anywhere; see The Unmade.
 
 <!-- plate: 256_plate_first_prayer.jpg -->
 
@@ -1953,7 +1953,7 @@ Slothrak is a bloated, pallid lizard-thing forever half out of an old skin, with
 
 **Hooks.** A troglodyte, alone and shedding, has come up into a Deepcairn mine and begs for help in a language of clicks.
 
-**Gnolls.** Gnolls have no god of their own. They serve **Hargosh the Howling**, a demon lord, out of fear. His symbol is a triple flail, and every gnoll shaman carries one. Gnoll shamans rise no higher than 5th level.
+**Gnolls.** Gnolls have no god of their own. They serve **Andras, the Wolf-Rider**, a demon lord, out of fear. His symbol is a black wolf's head, and every gnoll shaman carries one. Gnoll shamans rise no higher than 5th level.
 
 ### Grokhar
 
@@ -2127,7 +2127,7 @@ Only silver or +1 or better weapons can harm her. Cold, lightning, and gas attac
 
 **Hooks.** A shadow elf exile hires the party to escort her to the surface. On the way she sings in her sleep, in a language no living elf speaks. A spider the size of a dog has spun a web across the door of a Sylvaine treehouse, and the elves inside will not cut it, because the web spells out a name.
 
-**Demon lords.** A few demon lords have rare worshippers and appear as lesser powers: **Hargosh the Howling** (slaughter and gnolls), **Ommerath, the Twinned Prince** (madness) and **Sepulgaar, the Grave-Prince** (undeath). They are not given full entries here. The fire giants follow Surtur and the frost giants Thrym, both found in the Norse pantheon.
+**Demon lords.** A few demon lords have rare worshippers and appear as lesser powers: **Andras, the Wolf-Rider** (slaughter and gnolls), **Ose, the Mind-Turner** (madness) and **Bifrons, the Candle-Lighter** (undeath). Their names come from the *Ars Goetia* (the *Lesser Key of Solomon*) and Johann Weyer's *Pseudomonarchia Daemonum* (1577), where Andras sows discord from the back of a black wolf, Ose leaves men believing they are other creatures, and Bifrons moves the dead from grave to grave and lights candles over them. They are not given full entries here. The fire giants follow Surtur and the frost giants Thrym, both found in the Norse pantheon.
 
 <!-- plate: 253_plate_nonhuman_faiths.jpg -->
 
@@ -5693,9 +5693,9 @@ AC −3 \[22\], HD 21 (168 hp), Att 2 × claw (2d6), 1 × bite (6d8), THAC0 6 \[
 
 **Clerics.** Must be Lawful. Favored weapon: sword. Orvathen has no church, but a few knightly orders keep chaplains in his name.
 
-## The Unmade (the Morrhuun Mythos)
+## The Unmade
 
-The Unmade are the powers that lay beneath the world before the gods were born: things of the drowned deep, the endless night, the killing ice, and the fire under the mountains. In *Deities & Demigods* they are the Old Ones of H. P. Lovecraft's stories and those of his friends, beings from beyond the stars who were locked away by forgotten elder gods. This book makes them the Unmade of the Charted World's own creation story (see In the Beginning). That identification is new to this book; their stats and most of their powers are the book's. Some peoples know a few of the Unmade by other names: the Aurelians' titans of the pit, and the giants' Surtur and Thrym (see *Surtur* and *Thrym*, and The titans among the Greek gods).
+The Unmade are the powers that lay beneath the world before the gods were born: things of the drowned deep, the endless night, the killing ice, and the fire under the mountains. They draw on the weird fiction of H. P. Lovecraft and his circle: beings from beyond the stars, locked away by forgotten elder gods. This book makes them the Unmade of the Charted World's own creation story (see In the Beginning). Their names, forms, stats and powers are the book's. Some peoples know a few of the Unmade by other names: the Aurelians' titans of the pit, and the giants' Surtur and Thrym (see *Surtur* and *Thrym*, and The titans among the Greek gods).
 
 No land honors the Unmade. They are served by hidden cults, by the inhuman races that crawled up in their wake, and by sorcerers greedy enough to read the wrong books. Most folk in the Charted World have never heard their names, and that is as it should be.
 

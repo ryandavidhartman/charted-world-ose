@@ -360,7 +360,7 @@ export function canUseWeapon(cls: ClassDef, weapon: string, favored: string[]): 
   }
 }
 
-/** OSE's size limits on weapons (p98): small races use the small-weapons list; dwarves and duergar no longbows or two-handed swords. */
+/** OSE's size limits on weapons (p98): small races use the small-weapons list; dwarves and ashen dwarves no longbows or two-handed swords. */
 export function sizeAllows(size: 'small' | 'small-normal' | undefined, weapon: string): boolean {
   if (size === 'small') return !HALFLING_NO.includes(weapon);
   if (size === 'small-normal') return !BIG.includes(weapon);

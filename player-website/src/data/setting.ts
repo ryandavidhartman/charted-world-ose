@@ -81,8 +81,8 @@ const HOMELAND_PEOPLE: Record<string, string> = {
   'the-five-hollows': 'Halflings',
 };
 export function peopleFor(homeland: string, cls?: ClassId, race?: string): string {
-  if (race === 'elf' || race === 'drow') return 'Elves';
-  if (race === 'dwarf' || race === 'duergar') return 'Dwarves';
+  if (race === 'elf' || race === 'shadow-elf') return 'Elves';
+  if (race === 'dwarf' || race === 'ashen-dwarf') return 'Dwarves';
   if (race === 'halfling') return 'Halflings';
   if (cls === 'elf') return 'Elves';
   if (cls === 'dwarf') return 'Dwarves';

@@ -3,7 +3,7 @@
 import type { Ability, ClassId } from './osr';
 import { baseHome, regionalRaces } from './regions';
 
-export type RaceId = 'human' | 'dwarf' | 'elf' | 'gnome' | 'half-elf' | 'halfling' | 'drow' | 'duergar' | 'half-orc' | 'svirfneblin';
+export type RaceId = 'human' | 'dwarf' | 'elf' | 'gnome' | 'half-elf' | 'halfling' | 'shadow-elf' | 'ashen-dwarf' | 'half-orc' | 'delver-gnome';
 
 export interface RaceDef {
   id: RaceId;
@@ -16,9 +16,9 @@ export interface RaceDef {
   /** Classes the OSE book marks "may only exist as NPCs in some settings (referee's option)". */
   npcOption?: ClassId[];
   abilities: string[];
-  /** Weapon size: small races use OSE's small-weapons list; dwarves and duergar no longbows or two-handed swords. */
+  /** Weapon size: small races use OSE's small-weapons list; dwarves and ashen dwarves no longbows or two-handed swords. */
   size?: 'small' | 'small-normal';
-  /** Saving throw bonus by CON (dwarf, duergar, halfling, gnome): which saves it covers. */
+  /** Saving throw bonus by CON (dwarf, ashen dwarf, halfling, gnome): which saves it covers. */
   resilience?: string;
   /** Not placed in the Charted World by the Player's Guide: the GM must agree. */
   gmPermission?: boolean;
@@ -84,7 +84,7 @@ export const RACES: RaceDef[] = [
     homelands: ['the-five-hollows', 'callowmere', ...VALDREN, 'corallis', 'saltmere'],
   },
   {
-    id: 'drow', name: 'Drow', minimums: { INT: 9 }, mods: { CON: -1, DEX: 1 }, gmPermission: true,
+    id: 'shadow-elf', name: 'Shadow elf', minimums: { INT: 9 }, mods: { CON: -1, DEX: 1 }, gmPermission: true,
     languages: ['Alignment', COMMON, 'Deepcommon', 'Elvish', 'Gnomish'],
     classes: { acrobat: 10, assassin: 10, cleric: 11, fighter: 7, knight: 9, 'magic-user': 9, ranger: 9, thief: 11 }, npcOption: ['cleric'],
     abilities: ['Detect secret doors: 2-in-6.', 'Immune to ghoul paralysis.', 'Infravision 90′.',
@@ -93,7 +93,7 @@ export const RACES: RaceDef[] = [
     listen: 2, secretDoors: 2, roomTraps: 1,
   },
   {
-    id: 'duergar', name: 'Duergar', minimums: { CON: 9, INT: 9 }, mods: { CHA: -1, CON: 1 }, gmPermission: true,
+    id: 'ashen-dwarf', name: 'Ashen dwarf', minimums: { CON: 9, INT: 9 }, mods: { CHA: -1, CON: 1 }, gmPermission: true,
     languages: ['Alignment', COMMON, 'Deepcommon', 'Dwarvish', 'Gnomish', 'Goblin', 'Kobold'],
     classes: { assassin: 9, cleric: 8, fighter: 9, thief: 9 }, npcOption: ['cleric'], size: 'small-normal',
     resilience: 'poison, wands, paralysis, spells, rods and staves',
@@ -109,7 +109,7 @@ export const RACES: RaceDef[] = [
     listen: 1, secretDoors: 1, roomTraps: 1,
   },
   {
-    id: 'svirfneblin', name: 'Svirfneblin', minimums: { CON: 9 }, mods: {}, gmPermission: true,
+    id: 'delver-gnome', name: 'Delver gnome', minimums: { CON: 9 }, mods: {}, gmPermission: true,
     languages: ['Alignment', COMMON, 'Deepcommon', 'Gnomish', 'Dwarvish', 'Kobold', 'The language of earth elementals'],
     classes: { assassin: 8, cleric: 7, fighter: 6, illusionist: 7, thief: 8 }, npcOption: ['cleric'], size: 'small',
     abilities: ['Blend into stone: 4-in-6 in gloom, 2-in-6 in good light, while still and silent.',
@@ -121,7 +121,7 @@ export const RACES: RaceDef[] = [
 ];
 export const raceById = (id: RaceId) => RACES.find((r) => r.id === id)!;
 
-/** OSE's CON-based resilience bonus (dwarves, duergar, gnomes, halflings). */
+/** OSE's CON-based resilience bonus (dwarves, ashen dwarves, gnomes, halflings). */
 export function resilienceBonus(con: number) { return con <= 6 ? 0 : con <= 10 ? 2 : con <= 14 ? 3 : con <= 17 ? 4 : 5; }
 
 /** Whether a race can come from a homeland in the Charted World. */

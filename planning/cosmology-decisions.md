@@ -8,7 +8,7 @@ Design decisions, 2026-10-16/17. All are now applied in the Gods book, the Campa
 
 ## Core cosmology
 - **The Maker** made the world and its peoples (c. 6000 BC), then fell silent. Its nature (ultimate god vs demiurge) is deliberately left open.
-- **The Unmade** slept beneath the world's foundations. **The Morrhuun Mythos beings are the Unmade.**
+- **The Unmade** slept beneath the world's foundations. **The Lovecraft-derived powers are the Unmade.**
 - **The Ysari were elves** (decided 2026-12-12). The Maker's elder race is the first elves; the Ysari are the line that remade itself over centuries by sorcery, seeking never to end, into the cold, inhuman Pale Lords. That is why the split took under a thousand years, and why elves will not say *Ilvarethi* before outsiders. Likewise the beastmen changed so fast (into orcs, goblins, ogres, giants and trolls by 2000 BC) because they were bred from Ishvarra's dreams and never breed true: sorcery and taint, not time. Supersedes "an inhuman elder race distantly related to the elves" in `setting-decisions.md`.
 - **The godless age (6000–3000 BC):** no gods existed. The Ysari bargained with the only powers there were, the sleeping Unmade.
 - **Gods are born from mortal prayer** (3000 BC onward). Their power follows their worshippers; they travel with their peoples; a forgotten god dies; mortals can be raised by worship (Tavoruk and Cú Chulainn confirmed; Grokhar raised by the Painted Orcs; Al-Sahir might yet be).
@@ -17,7 +17,7 @@ Design decisions, 2026-10-16/17. All are now applied in the Gods book, the Campa
 - **Other peoples' names for the Unmade** (decided 2026-11-21): the Greek titans of the pit (Kronos, Coeus, Crius, Oceanus) and Atlas, whose Binding is the sky he holds, are Unmade; Prometheus and Epimetheus are gods born in the War of the Gods, called titans only for their age. Surtur is the fire giants' face of **Ozmaar** and Thrym the frost giants' face of **Hrimmara**; Ragnarok is the Binding failing. Giants themselves are a mortal race descended from the Ysari's beastmen, not Unmade.
 
 ## Demon lords replaced by the Mythos Unmade
-"No demon lords" means **only the demon lords of the OSE Demonic Grimoire** (the old GM's Book's fiends) and the Nine Hells. **Demons from Deities & Demigods are renamed** (rule 7): Hargosh for the gnolls, Ommerath and Sepulgaar are done; **Juiblex and Quaolnargn still need new names**. Demons from real myths and spells stay. **Ixmorra** was one of them, but since 2026-12-05 she is a goddess, once a demon princess, raised by the prayers of the elves lost in the dark. Mapping of the Grimoire lords:
+"No demon lords" means **only demons from real myths and spells, and the three named for the grimoires: Andras (gnolls, slaughter), Ose (madness) and Bifrons (undeath)**, from the Ars Goetia and Weyer's Pseudomonarchia Daemonum (1577), replacing the D&D lords Yeenoghu, Demogorgon and Orcus (decided 2026-12-17). Juiblex and Quaolnargn were dropped: no book uses them. **Ixmorra** was one of them, but since 2026-12-05 she is a goddess, once a demon princess, raised by the prayers of the elves lost in the dark. Mapping of the Grimoire lords:
 - Infernus → **Ozmaar (was Cthuga)** (the Morathine's fire-arts). Avaraz → **Hrimmara** (was Ithaqua; renamed 2026-12-17) (holds the Ysari sleepers).
 - Ghursag and Ooyxblix → **Ishvarra**, chained beneath the Shattered Reach (seal cracked 1700 BC).
 - The working's breach → **Ennuvar**.
