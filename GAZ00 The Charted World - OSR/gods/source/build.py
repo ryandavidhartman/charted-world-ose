@@ -33,18 +33,18 @@ from weasyprint import HTML
 DRAFT = '--draft' in sys.argv
 
 PARTS = [  # first chapter title starts with, number, title, subtitle, divider art
-    ('The Akua of the Isles', 'I', 'The Akua of the Isles', 'The gods of Corallis', 'divider_corallis'),
-    ('The Eternal Sky', 'II', 'The Eternal Sky', 'The gods of the Torghul Khanate', 'divider_torghul'),
-    ('The Oasis Cities', 'III', 'The Oasis Cities and the Path of the Lamp', 'The gods of Qasirah', 'divider_qasirah'),
-    ('The Gods of Amaret', 'IV', 'The Gods of Amaret', 'The starved gods of the oldest kingdom', 'divider_amaret'),
-    ("Nonhumans' Deities", 'V', "Nonhumans' Deities", 'Gods of Sylvaine, Deepcairn, the Five Hollows and the Shattered Reach', 'divider_nonhumans'),
-    ('The Norse Gods', 'VI', 'The Norse Gods', 'The gods of Skaldmark, Vesthavn, Austrheim and Sundvik', 'divider_norse'),
-    ('The Greek Gods', 'VII', 'The Greek Gods', 'The gods of Aurelion, Saltmere and the Valdrenese nobility', 'divider_greek'),
-    ('The Celtic Gods', 'VIII', 'The Celtic Gods', 'The gods of the native people of Valdren', 'divider_celtic'),
-    ('The Gods of the Clans of Tavoruk', 'IX', 'The Gods of the Clans of Tavoruk', 'Spirits, gods and heroes of the plateau', 'divider_tavoruk'),
-    ('The Gods of the Mistveil Isles', 'X', 'The Gods of the Mistveil Isles', 'A world apart', 'divider_mistveil'),
-    ('The Lords of Order and the Chaos Lords', 'XI', 'The Lords of Order and the Chaos Lords', 'The powers of Veyrecourt and Caelanthe', 'divider_veyrecourt'),
-    ('The Gods of Callowmere', 'XII', 'The Gods of Callowmere', 'The gods of the city that sells everything', 'divider_callowmere'),
+    ('The Gods of Amaret', 'I', 'The Gods of Amaret', 'The starved gods of the oldest kingdom (Egyptian)', 'divider_amaret'),
+    ('The Gods of Aurelion', 'II', 'The Gods of Aurelion', 'The gods of Aurelion, Saltmere and the Valdrenese nobility (Greek)', 'divider_greek'),
+    ('The Gods of Callowmere', 'III', 'The Gods of Callowmere', 'The gods of the city that sells everything (Phoenician)', 'divider_callowmere'),
+    ('The Gods of Corallis', 'IV', 'The Gods of Corallis', 'The akua of the isles (Hawaiian)', 'divider_corallis'),
+    ('The Gods of the Mistveil Isles', 'V', 'The Gods of the Mistveil Isles', 'A world apart (Central American)', 'divider_mistveil'),
+    ("Nonhumans' Deities", 'VI', "Nonhumans' Deities", 'Gods of Sylvaine, Deepcairn, the Five Hollows and the Shattered Reach', 'divider_nonhumans'),
+    ('The Gods of Qasirah', 'VII', 'The Gods of Qasirah', 'The oasis gods and the Path of the Lamp', 'divider_qasirah'),
+    ('The Gods of Skaldmark', 'VIII', 'The Gods of Skaldmark', 'The gods of Skaldmark, Vesthavn, Austrheim and Sundvik (Norse)', 'divider_norse'),
+    ('The Gods of the Tavoruk Clans', 'IX', 'The Gods of the Tavoruk Clans', 'Spirits, gods and heroes of the plateau (Native American)', 'divider_tavoruk'),
+    ('The Gods of the Torghul', 'X', 'The Gods of the Torghul', 'The Eternal Sky and the gods of the Khanate', 'divider_torghul'),
+    ('The Gods of the Tuath', 'XI', 'The Gods of the Tuath', 'The gods of the native people of Valdren (Celtic)', 'divider_celtic'),
+    ('The Gods of Veyrecourt and Caelanthe', 'XII', 'The Gods of Veyrecourt and Caelanthe', 'The Lords of Order and the Chaos Lords', 'divider_veyrecourt'),
     ('The Lords of Death', 'XIII', 'Powers Beyond the Lands', 'The Lords of Death, the Dragon Powers and the Unmade', 'divider_beyond'),
 ]
 BACK = 'Quick Reference'

@@ -19,18 +19,18 @@ Which powers each people honors, for quick reference. *Gods of the Charted World
 
 | Region | Pantheon | Notable powers | In *Gods of the Charted World* |
 | --- | --- | --- | --- |
-| Valdren (the Tuath) | The Celtic gods | Dagda, Lugh, Brigit, Goibhnie, Arawn; Cú Chulainn, raised a demigod, and the hero Scáthach | The Celtic Gods |
-| Valdren (Aurelians), Aurelion | The Greek gods | Zeus, Athena; Hades and the Mysteries | The Greek Gods |
-| The Fjordlands (Vesthavn, Austrheim, Sundvik) and the Skaldmark | The Norse gods | Odin, Thor, Tyr, Loki, Hel | The Norse Gods |
+| Valdren (the Tuath) | The Celtic gods | Dagda, Lugh, Brigit, Goibhnie, Arawn; Cú Chulainn, raised a demigod, and the hero Scáthach | The Gods of the Tuath |
+| Valdren (Aurelians), Aurelion | The Greek gods | Zeus, Athena; Hades and the Mysteries | The Gods of Aurelion |
+| The Fjordlands (Vesthavn, Austrheim, Sundvik) and the Skaldmark | The Norse gods | Odin, Thor, Tyr, Loki, Hel | The Gods of Skaldmark |
 | Amaret, the Sabuti (and fallen Nekhara) | The Egyptian gods | Ra, Osiris, Thoth, Ptah, Anubis (Inpu) | The Gods of Amaret |
-| Qasirah | The gods of the Oasis Cities; the Path of the Lamp | Bel, Yarhibol, Allat, Manat | The Oasis Cities and the Path of the Lamp |
-| Caelanthe | The Lords of Order and the Four Courts | Ilvane the Even Hand; Anemar of the winds; Ashkarun of fire, a heresy | The Lords of Order and the Chaos Lords |
-| Veyrecourt | Pacts with the Lords of Order and the Chaos Lords; clerics outlawed | Qoreth, Yeshkaru, Ulmeth; the Founders | The Lords of Order and the Chaos Lords |
-| Callowmere | The Phoenician gods, and every faith besides | Baal Hammon, Tanit, Melqart, Mot; Hermes, Tyche and Manannan among merchants | The Gods of Callowmere; The Greek Gods; The Celtic Gods |
-| Corallis | The akua of the isles; settlers' gods | Pele, Kanaloa, Kāne, Lono | The Akua of the Isles |
-| Saltmere | The Greek gods; the elven and dwarven beliefs; Maldredism | Poseidon, Hermes; Nerisael, Yrranel, Thrunvald, Ptah | The Greek Gods; Nonhumans' Deities; The Gods of Amaret |
-| Torghul | The Eternal Sky | Tengri, Etügen, Ülgen, Erlik Khan | The Eternal Sky |
-| Tavoruk clans | The gods of the clans | Raven, Heng, Hotoru; Tavoruk | The Gods of the Clans of Tavoruk |
+| Qasirah | The gods of the Oasis Cities; the Path of the Lamp | Bel, Yarhibol, Allat, Manat | The Gods of Qasirah |
+| Caelanthe | The Lords of Order and the Four Courts | Ilvane the Even Hand; Anemar of the winds; Ashkarun of fire, a heresy | The Gods of Veyrecourt and Caelanthe |
+| Veyrecourt | Pacts with the Lords of Order and the Chaos Lords; clerics outlawed | Qoreth, Yeshkaru, Ulmeth; the Founders | The Gods of Veyrecourt and Caelanthe |
+| Callowmere | The Phoenician gods, and every faith besides | Baal Hammon, Tanit, Melqart, Mot; Hermes, Tyche and Manannan among merchants | The Gods of Callowmere; The Gods of Aurelion; The Gods of the Tuath |
+| Corallis | The akua of the isles; settlers' gods | Pele, Kanaloa, Kāne, Lono | The Gods of Corallis |
+| Saltmere | The Greek gods; the elven and dwarven beliefs; Maldredism | Poseidon, Hermes; Nerisael, Yrranel, Thrunvald, Ptah | The Gods of Aurelion; Nonhumans' Deities; The Gods of Amaret |
+| Torghul | The Eternal Sky | Tengri, Etügen, Ülgen, Erlik Khan | The Gods of the Torghul |
+| Tavoruk clans | The gods of the clans | Raven, Heng, Hotoru; Tavoruk | The Gods of the Tavoruk Clans |
 | Xocani, Tolmani, the Mistveil | The southern gods | Quetzalcoatl, Tezcatlipoca, Mictlantecuhtli | The Gods of the Mistveil Isles |
 | Kesaria | The gods of the southwest | The Judge of the Dead; other gods known only by their titles | The Lords of Death |
 | Elves (Sylvaine) | The elven gods | Laevenar, Yrranel, Nerisael | Nonhumans' Deities |
