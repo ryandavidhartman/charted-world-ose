@@ -66,3 +66,26 @@ Design decisions, 2026-10-16/17. All are now applied in the Gods book, the Campa
 ## Open threads
 - The Radiance in Veyrecourt as the bleeding heart of an Unmade (Ennuvar or Cthuga?) — not yet used.
 - GAZ1 dates the Rain of Fire 2000 BC (ignored; 3000 BC used).
+
+## New calendar and deep timeline (decided 2026-12-18)
+The old BC/AC dates came from Mystara and the Gazetteers; they are replaced.
+- **The calendar starts at the Binding** (year 0): the moment the gods seal the Unmade. Years before are **BB** (before the Binding), years after are **AB** (after the Binding). **The present is 6000 AB.** "AC" and "1000 AC" are retired.
+- **Deep past (draft dates, approximate):** c. 25,000 BB the Maker makes the world and its first peoples, then falls silent; 25,000 BB to 0 the Godless Age, the Unmade asleep beneath the foundations; c. 21,000 BB the elder people, one root of elves and Ysari; c. 16,000 BB they part into elves and Ysari; c. 11,000 BB the Ysari breed the beastmen from the Unmade's dreams; c. 7,000 BB Ys-Morath becomes an empire and bargains with the Unmade; c. 3,000 BB Ys-Morath at its height, the Ysari remade as the Pale Lords; year 0 the Working of the Unending Crown, the Unmade wake, the gods are born, the War of the Gods and the Binding.
+- **Method (replaces the per-region template, item 6 of `fix-plan.md`):** fix the deep past, then 5 to 8 world-scale forces that cross regions (migrations, empires, plagues, schisms, trade routes), then let each region's history emerge from them, with as many turning points as it needs. The timeline comes last.
+- **Open:** the c. 1700 BC "elves crack a seal" event used the dropped Shattered Reach geography and needs a new home on the new map. Dates after year 0 are not yet set.
+
+## The Maker and the Unmade (decided 2026-12-18)
+- **The Maker made the whole universe**, not only this world.
+- **The Unmade were there before the Maker made anything.** They are older than creation and were never made.
+- **How they found us:** they never went looking. The Maker's act of making was a flare in the dark where they already were; they noticed it as a small bright wrongness.
+- **What they did:** they came to look, and looking was enough: anything of them that touched this reality warped it. No invasion, no reason to invade. A few reached in out of curiosity, and some of those were caught.
+- **Why some sleep in the deep places:** this reality is too small and too slow to hold a waking mind of that size. To stay in it an Unmade must dream, and the deep places, where the world is thinnest, are where a dreamer can lie. The Maker did not imprison them. Their dreams leak (the Ysari bargained by reaching into their sleep; Shub-Niggurath's dreams bred the beastmen). A true waking would break the world's laws.
+- Tone: cosmic horror. The Unmade are not evil; they are indifferent and vast.
+- **Some Unmade stayed outside, and some are still awake.** Not all of them came in, and not all of those who did are asleep.
+- **None of the Unmade is fully in this reality.** What sleeps in the deep places is only the *shadow* an Unmade casts here, like a hand held before a lamp throwing a shape on a wall (a higher-dimensional being projected into a lower one). The shadow is vast by our measure and is still the smallest part of the being. The hand is elsewhere. Consequences: the gods could only Bind the shadows, never reach the Unmade; the Ysari's pacts were with dreaming shadows; a waking shadow may mean the hand behind it is reaching in. The Unmade who stayed outside, or are awake, cast no shadow here, or only a faint one.
+- **The Maker did not know it made our universe.** Our universe came from a small thought or daydream of the Maker, too slight to attract its notice. The Maker is not silent or hiding; it is unaware. Prayers to it go nowhere. The Unmade noticed the flare before the Maker did.
+- **The Maker's relation to the Unmade is deliberately unknowable:** it may differ in scale and power, or not. All of these beings are beyond mortal comprehension and categorizing.
+- **The first peoples (the elder people, root of the elves and the Ysari) were part of the Maker's daydream too.**
+- **The first peoples did not know they were a daydream,** but as original elements of it they may sense the truth at an instinctive level. Their descendants, the elves above all, may carry that unease without knowing why.
+- **The split of the elder people (c. 16,000 BB):** the elves chose to live in harmony with the original daydream, the world as it was; the Ysari wanted to change and remake it to their own ends, after being **tainted** by the Unmade: the dreams of the sleeping shadows leaked into them and warped what they wanted. The Unmade said nothing and never intended anything. The Ysari heard voices in the dreaming, mocking, promising, telling them the world could be remade, and took them for speech. They wrote the words themselves and then acted on them. Their fall is their own, and nothing out there was ever listening.
+- **Ishvarra (the Mother Beneath the Wood) is the Unmade whose dreams the Ysari used to breed the beastmen** (c. 11,000 BB). The name Shub-Niggurath is to be purged from every book; Ishvarra replaces it everywhere.

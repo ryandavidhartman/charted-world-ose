@@ -20,9 +20,7 @@ Every infringing item is part of the plan; none is optional.
 - Gods book, GM's Book and Player's Guide (with its Acknowledgments) rebuilt and
   copied to their shipped folders in the repo. Not copied to Drive.
 
-1. Check the rebuilt GM's Book and Gods book page by page (the user does
-   this): the nine Vaelstone images, the new Unmade portraits, the Hrimmara,
-   Ozmaar and Veshkaal entries.
+1. Page-by-page check of the rebuilt GM's Book and Gods book: done by the user (2026-12-18).
 2. Rewrite the D&DG-derived prose of the Gods book (Phase A item 4).
    **Decided 2026-12-17 (option B):** keep the converted OSE stat lines;
    rewrite only the prose that tracks D&DG (chapter intros, each god's

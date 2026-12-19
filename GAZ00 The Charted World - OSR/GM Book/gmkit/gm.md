@@ -33,7 +33,7 @@ The nations of the Known World in 1000 AC.
 | **The Skaldmark Freeholds** | Free farmers' holds, with no king | The Norse gods | The Northmen's kin to the north; they held off Tolugai Khan's Torghul horde (919–926 AC). |
 | **The Five Hollows** | Council of the five Sheriffs | Yondalla | The halfling homeland, won back from orcs and dwarves in three Risings. |
 | **Saltmere Compact** | Ruling guild master Oren Ventrel | The Greek gods (Poseidon and Hermes); the elven and dwarven beliefs; Maldredism | An island trading federation of guilds, merchant-princes and secret privateers. |
-| **The Shattered Reach** | King Durgash and his Legion | The humanoid gods, Gruumsh above all | A canyon maze carved when Shub-Niggurath's seal cracked, crowded with humanoid tribes; Ulzhai-Khan's lich lurks here. |
+| **The Shattered Reach** | King Durgash and his Legion | The humanoid gods, Gruumsh above all | A canyon maze carved when Ishvarra's seal cracked, crowded with humanoid tribes; Ulzhai-Khan's lich lurks here. |
 | **Republic of Callowmere** | Merchants' Council; Chancellor Benedict Marrow | The Nehwon gods, and a marketplace of every faith | A merchant republic of every creed, where dark cults hide most easily. |
 | **Torghul Khanate** | Orghai Khan, Khan of Khans | Tengri, the Eternal Blue Sky, and the spirits | Horse clans newly united, turning their aggression outward. |
 | **The Shadow Elves** | King Ilthenor | Aelvorn, the Light Below, their own god | Elves of the deep caverns beneath the Shattered Reach, survivors of Lolth's betrayal. |
@@ -59,7 +59,7 @@ The Maker raised the world, set its first peoples on it, and fell silent. For th
 
 Thalmorin the Last-Remembering, last emperor of a dying Ys-Morath, attempted the **Working of the Unending Crown** to make his empire eternal, and it opened the gate that is **Yog-Sothoth**. Fire and ice ended Ys-Morath (see [The Working of the Unending Crown](#the-working-of-the-unending-crown)), and through the open gate the shock ran down into the roots of the world: **the Unmade woke**. Fire fell, the seas rose, the world tipped on its axis and the land began to come apart.
 
-In their terror the surviving peoples cried out to anything that might save them, and something answered: **the gods were born** from those first prayers, each people's gods shaped by its own fears and hopes. Each pantheon fought the Unmade for its own people's corner of the world, and every creation myth remembers that war from where its people stood. The gods won, but could not destroy the Unmade, so they **bound** them with Elder Signs: Cthulhu drowned beneath the Sea of Ashmaw, Shub-Niggurath chained beneath the future Shattered Reach, Hastur cast out beyond the stars, Cthuga sealed in the realm of fire, and the gate of Yog-Sothoth shut. Ithaqua, which never slept, keeps the frozen north, and Nyarlathotep walks free. Ys-Morath's human sorcerer caste survived at the frozen edge.
+In their terror the surviving peoples cried out to anything that might save them, and something answered: **the gods were born** from those first prayers, each people's gods shaped by its own fears and hopes. Each pantheon fought the Unmade for its own people's corner of the world, and every creation myth remembers that war from where its people stood. The gods won, but could not destroy the Unmade, so they **bound** them with Elder Signs: Cthulhu drowned beneath the Sea of Ashmaw, Ishvarra chained beneath the future Shattered Reach, Hastur cast out beyond the stars, Cthuga sealed in the realm of fire, and the gate of Yog-Sothoth shut. Ithaqua, which never slept, keeps the frozen north, and Nyarlathotep walks free. Ys-Morath's human sorcerer caste survived at the frozen edge.
 
 ### Ice and migration (3000–2000 BC)
 
@@ -68,7 +68,7 @@ The surviving elves split over Ysari arts, and Thalorien led the Returnists nort
 ### The age of Nekhara (2000–500 BC)
 
 - **Elves and dwarves remade.** Moradin remade the dwarves to resist sorcery, and Thalorien planted the first Tree of Life (1800 BC).
-- **The Shattered Reach (1700 BC).** Gorvak's Great Horde, marching under Gruumsh, was buried when the Veyrecourt elves dug up the Elder Sign sealing **Shub-Niggurath**'s prison; its spawn poured up and carved the Shattered Reach. The surviving elves fled underground. Ulzhai-Khan gave himself to **Hastur** and became its lich (1688 BC).
+- **The Shattered Reach (1700 BC).** Gorvak's Great Horde, marching under Gruumsh, was buried when the Veyrecourt elves dug up the Elder Sign sealing **Ishvarra**'s prison; its spawn poured up and carved the Shattered Reach. The surviving elves fled underground. Ulzhai-Khan gave himself to **Hastur** and became its lich (1688 BC).
 - **The south.** **Tezcatlipoca**, the Xocani god of treachery, corrupted their priesthood through the elf Itzaran (1500 BC). The ruler Tavotzin escaped, became Tavoruk, and with the power of Quetzalcoatl, the Law-Giver, raised the Tavoruk Plateau (c. 800 BC); his people's prayers then raised him up as a demigod.
 - **Beneath the Shattered Reach.** The underground elves served **Lolth**, the Spider Queen, until she betrayed them (1290 BC); in the dark their prayers gave birth to a god of their own, Aelvorn, and they became the shadow elves (1104 BC).
 - **Nekhara rises.** Its traders reached the **Tuath**, the Celtic native people of Valdren (1500 BC), who later fell under the rule of Nekhara's jackal-headed servants, the Sabuti (1400 BC). Maldred colonized the isles that became Saltmere (1100 BC). Nekhara's experiments made the first gnolls (1050 BC), whose invasion of the Tuath's lands became *The Song of the Hound* (1000 BC), the saga of Cú Chulainn's last stand at the Ford of the Bolga. In the east, the native sorcerers of Caelanthe began their empire.
@@ -100,7 +100,7 @@ The Ysari are an inhuman elder race, distantly related to the elves: ancient, be
 
 - **Their names.** They called themselves the Ysari. Humans remember them, without knowing who they were, as **the Pale Lords**. Elves call them the **Ilvarethi**, "the elder-blooded": a word that sounds neutral but admits their common descent, so elves rarely say it in front of outsiders.
 - **Their empire.** Ys-Morath, ruled from its capital **Ys**, rose in the godless age, when the only powers that answered were the sleeping Unmade. It held power through a pact with **Cthuga**, whose fire its sorcerers learned to command, lesser bargains with **Ithaqua**, and bound dragons. It ruled humans as a lesser people and ruled the northern seas with **dragon ships**, some drawn by bound sea dragons, others with a dragon bound into the hull itself.
-- **The beastmen.** The Ysari bred them as slave stock from the dreams of **Shub-Niggurath**, which never meant them to serve Ys-Morath. The beastmen escaped in growing numbers, and the empire hunted them for sport.
+- **The beastmen.** The Ysari bred them as slave stock from the dreams of **Ishvarra**, which never meant them to serve Ys-Morath. The beastmen escaped in growing numbers, and the empire hunted them for sport.
 
 ### The Working of the Unending Crown
 
@@ -117,7 +117,7 @@ The Ysari are an inhuman elder race, distantly related to the elves: ancient, be
 - **The sleepers' dreams** leak into the waking world. They want to finish the working properly, and they have been feeding the designs for dragon ships to Honor Island's Observatory in Corallis for generations, so a fleet will be ready when they wake.
 - **The Unending Crown** still rests on Thalmorin's head, where he sits enthroned in frozen Ys: the ultimate artifact of the setting.
 - **The Rod of Eons**, Thalmorin's rod of office, was flung across the world. It will not let what it touches end, and keeps it as it was.
-- **The Binding.** The gods sealed each of the Unmade's prisons with Elder Signs. One, sealing Shub-Niggurath, was dug up by the Veyrecourt elves in 1700 BC, and the spawn that poured out carved the Shattered Reach. In 1000 AC the Binding is weakening.
+- **The Binding.** The gods sealed each of the Unmade's prisons with Elder Signs. One, sealing Ishvarra, was dug up by the Veyrecourt elves in 1700 BC, and the spawn that poured out carved the Shattered Reach. In 1000 AC the Binding is weakening.
 
 ### Ys-Morath's heirs
 
@@ -288,7 +288,7 @@ Orcs, goblins, gnolls and the other humanoids are served by shamans, who use the
 - **Spells.** Replace *warp wood* (2nd) with *bless* and *tree shape* (3rd) with *remove curse*; a Chaotic shaman usually casts both reversed, as *blight* and *curse*.
 - **As monsters.** A humanoid shaman keeps their race's HD and gains 1 HD for every 2 shaman levels.
 - **Rivalries.** Gruumsh's shamans call Grokhar an upstart and a usurper, and the two cults feud inside King Durgash's Legion. Goblin and orc shamans fight a spirit war that mirrors the raids in the badlands.
-- **Reaching too deep.** A shaman who prays in the canyon depths, close to Shub-Niggurath's cracked seal, may be answered by something other than their god. When a desperate humanoid shaman calls for help, the referee may decide the Unmade answer instead: the spell works, but stronger than it should and with a price paid later. Such shamans become the Black Goat's cultists, often without knowing it.
+- **Reaching too deep.** A shaman who prays in the canyon depths, close to Ishvarra's cracked seal, may be answered by something other than their god. When a desperate humanoid shaman calls for help, the referee may decide the Unmade answer instead: the spell works, but stronger than it should and with a price paid later. Such shamans become Ishvarra's cultists, often without knowing it.
 
 ### Clerics and faith
 
@@ -337,9 +337,9 @@ The world's great hidden truths, region by region. Each regional GM's Book expan
 | Northern Reaches | Ragnarok is the memory of Ys-Morath's fall and the War of the Gods. | No one |
 | Northern Reaches | Surtur and Thrym, the fire and frost giants' lords, are Cthuga and Ithaqua; the giants are a mortal race descended from the Ysari's beastmen. Ragnarok, the battle they wait for, is the Binding failing. | No one |
 | Saltmere | Maldredism's god is Ptah; Maldred lies in a Nekharan tomb beneath Cinderholm. | No one |
-| Shattered Reach | The canyons were carved when the Veyrecourt elves cracked the Elder Sign over Shub-Niggurath's prison in 1700 BC; it still seethes in the caverns below. Where the stolen Sign is now, no one knows. | Ulzhai-Khan; perhaps Aelvorn's eldest shamans |
+| Shattered Reach | The canyons were carved when the Veyrecourt elves cracked the Elder Sign over Ishvarra's prison in 1700 BC; it still seethes in the caverns below. Where the stolen Sign is now, no one knows. | Ulzhai-Khan; perhaps Aelvorn's eldest shamans |
 | Shattered Reach | Ulzhai-Khan, whom the Torghul have believed dead since 1688 BC, lives on as Hastur's lich. | Ulzhai-Khan alone |
-| Shattered Reach | Shub-Niggurath whispers in King Durgash's dreams and feeds his ambitions; Durgash does not know who helps him. | No one |
+| Shattered Reach | Ishvarra whispers in King Durgash's dreams and feeds his ambitions; Durgash does not know who helps him. | No one |
 | Callowmere | The god Callowmere honors as Death is the Collector, the Lords of Death's agent among the living. | The Lords of Death |
 | Callowmere | The city's tolerance of every creed makes it the easiest place in the world for the Unmade's cults to hide, and many do. | The cults themselves |
 | Torghul | The Ten Thousand Fists of Khan, who smuggle shamans and clerics into Veyrecourt to break the wizards' rule, are sponsored by Torghul. | The Fists' inner circle |
@@ -397,7 +397,7 @@ The Maker has fallen silent, and there are no gods yet. In this godless age the 
 | 6000 BC | Dawn of the sentient races, the era scholars call the Stone Age. The Maker has raised the world and set its first peoples on it, and now falls silent. No gods exist yet. Beneath the world's foundations the Unmade sleep. |
 | Before 5000 BC | The Ysari and the elves descend from a single elder people. The lines part so long before recorded history that, by the rise of Ys-Morath, neither remembers the parting willingly. |
 | 5000 BC | The first elven civilization rises on the southern continent, land that now lies under the polar ice. |
-| 4500 BC | Ysari sorcerers in the upper Borean Valley breed the first beastmen as slave stock, drawing on the dreams of Shub-Niggurath, the Black Goat of the Woods, the spawning Unmade. These are the ancestors of the modern humanoid races. |
+| 4500 BC | Ysari sorcerers in the upper Borean Valley breed the first beastmen as slave stock, drawing on the dreams of Ishvarra, the Mother Beneath the Wood, the spawning Unmade. These are the ancestors of the modern humanoid races. |
 | 4000 BC | Ys-Morath rises from a cluster of Ysari city-states into an empire. In a world without gods, the only powers that answer are the Unmade. Ys-Morath's sorcery reaches into their sleep: its chief pact is with Cthuga, the Living Flame, whose fire it learns to command, with lesser bargains struck with Ithaqua, the Wind Walker, the one Unmade that never slept. Bound dragons complete its strength, and it rules the northern humans as a lesser people. |
 | 4000 BC | The Tolmani culture arises in a tropical region with no contact with Ys-Morath or the elves. |
 | 3500 BC | Ys-Morath at its height. The southern elves both trade and war with their Ysari kin, and some elves are drawn to Ysari sorcery. |
@@ -420,10 +420,10 @@ Ys-Morath's final working wakes the Unmade, and the world begins to come apart. 
 | 3000 BC | **The Unmade wake.** Through the open gate the shock runs down into the roots of the world, and the sleeping Unmade rise. Fire falls, the seas rise, the world tips on its axis and the land begins to come apart. |
 | 3000 BC | **The gods are born.** In their terror the surviving peoples cry out to anything that might save them, and something answers. Out of those first prayers the gods are born, each people's gods shaped by its own fears and hopes, its own sky and sea: the gods of the elves and dwarves, of the northern and southern humans, of the Xocani and Tolmani, of the beastmen. |
 | 3000 BC | **The War of the Gods.** Each pantheon fights the Unmade for its own people's corner of the world, and every creation myth remembers that war from where its people stood: the Northmen's gods slaying the frost giant Ymir, the Olympians casting the titans into the pit, the Celtic gods breaking the one-eyed Fomorians, the Eternal Sky driving Erlik Khan below, the akua rising out of Pō, the first night. The gods win. |
-| 3000 BC | **The Binding.** The gods cannot destroy the Unmade, so they bind them, sealing each prison with Elder Signs. Cthulhu is drowned in a sunken city beneath the Sea of Ashmaw. Shub-Niggurath is chained in caverns beneath what will become the Shattered Reach. Hastur is cast out beyond the stars, Cthuga sealed in the realm of elemental fire (though it keeps a door, a Palace of Fire in a volcano of the Isle of Ashmaw), and the gate of Yog-Sothoth shut. Ithaqua, which never slept, cannot be caught and keeps the frozen north. Azathoth never rises at all. Nyarlathotep slips away, and walks free. |
+| 3000 BC | **The Binding.** The gods cannot destroy the Unmade, so they bind them, sealing each prison with Elder Signs. Cthulhu is drowned in a sunken city beneath the Sea of Ashmaw. Ishvarra is chained in caverns beneath what will become the Shattered Reach. Hastur is cast out beyond the stars, Cthuga sealed in the realm of elemental fire (though it keeps a door, a Palace of Fire in a volcano of the Isle of Ashmaw), and the gate of Yog-Sothoth shut. Ithaqua, which never slept, cannot be caught and keeps the frozen north. Azathoth never rises at all. Nyarlathotep slips away, and walks free. |
 | 3000 BC | Human slaves at the empire's edges survive the fire and the ice and scatter. Their descendants become some of the northern human peoples, barbarian kingdoms that inherit a dread of the Pale Lords long after forgetting who they were. |
 | 3000 BC | The empire's human sorcerer caste, servants whom the Ysari taught to wield Cthuga's fire, survives at Ys-Morath's frozen edge. They withdraw into the far north and keep the fire-arts alive. Their descendants are the Morathine. |
-| 3000 BC | Elves of the colony in Ys-Morath flee south and hide in the shattered country above Shub-Niggurath's prison, the future Shattered Reach. |
+| 3000 BC | Elves of the colony in Ys-Morath flee south and hide in the shattered country above Ishvarra's prison, the future Shattered Reach. |
 | 3000 BC | Cthuga's fire melts the old glaciers of the middle lands, raising the oceans by several hundred feet and flooding the marshes and coastal plains along the continent's southern edge. |
 | 3000 BC | The edge of Ithaqua's winter grips the region of the modern Known World, Veyrecourt included, in an ice age. |
 | 3000 BC | On the steppes, the herders' prayers to the sky give birth to the Eternal Blue Sky, Tengri, and to the Earth Mother Etügen and the spirits of land, water and ancestor beneath them. |
@@ -442,7 +442,7 @@ Ys-Morath's final working wakes the Unmade, and the world begins to come apart. 
 
 ### The age of Nekhara and the early peoples (2000–500 BC)
 
-The Veyrecourt elves crack the seal on Shub-Niggurath's prison, Tezcatlipoca steals the Xocani faith from the inside, the humanoid hordes march under Gruumsh, and Nekhara rises only to be taught to forget. The age ends in 500 BC, when Nekhara and its gods are erased from the world.
+The Veyrecourt elves crack the seal on Ishvarra's prison, Tezcatlipoca steals the Xocani faith from the inside, the humanoid hordes march under Gruumsh, and Nekhara rises only to be taught to forget. The age ends in 500 BC, when Nekhara and its gods are erased from the world.
 
 | Date | Event |
 | --- | --- |
@@ -457,7 +457,7 @@ The Veyrecourt elves crack the seal on Shub-Niggurath's prison, Tezcatlipoca ste
 | 1711–1710 BC | The Great Horde reaches the steppes. Ulzhai-Khan joins Gorvak against the Torghul nomads, and together their hordes enslave the Torghul. |
 | 1709 BC | Ulzhai-Khan betrays Gorvak for lands west of the Dunnar and goes over to the Torghul, and the Great Horde is defeated at the Battle of Tsagaan. The horde splinters: trolls east, goblins south, and Gorvak and the rest into the Shattered Reach. |
 | 1701 BC | Faith in the Eternal Sky revives among the Torghul. They betray Ulzhai-Khan, and he retreats from the Dunnar. |
-| 1700 BC | **The Veyrecourt elves crack the Binding.** Elves digging in the Shattered Reach unearth the Elder Sign that seals Shub-Niggurath's prison and carry it off as treasure. The seal fails, and the Black Goat's spawn pours up out of the deep: the seething flood dissolves the land into a maze of canyons, burying Gorvak's horde; Gorvak dies and the horde breaks apart. The blast scorches the steppes into the Land of Black Sand, and the upheaval drives the elves out of Veyrecourt. The survivors flee deep underground beneath an ash cloud that lingers for years. The spawn sinks back into the deep caverns, but the Shattered Reach has bred monsters ever since. |
+| 1700 BC | **The Veyrecourt elves crack the Binding.** Elves digging in the Shattered Reach unearth the Elder Sign that seals Ishvarra's prison and carry it off as treasure. The seal fails, and Ishvarra's spawn pours up out of the deep: the seething flood dissolves the land into a maze of canyons, burying Gorvak's horde; Gorvak dies and the horde breaks apart. The blast scorches the steppes into the Land of Black Sand, and the upheaval drives the elves out of Veyrecourt. The survivors flee deep underground beneath an ash cloud that lingers for years. The spawn sinks back into the deep caverns, but the Shattered Reach has bred monsters ever since. |
 | 1700 BC | Successive waves of migration drive giants, trolls and gnolls south into the Northern Reaches. |
 | 1691 BC | Baka betrays Ulzhai-Khan and drives his humanoids into the Shattered Reach. |
 | 1690 BC | Ulzhai-Khan builds a fortress in the Shattered Reach and begins raiding the borders of Veyrecourt and Torghul. |
@@ -540,7 +540,7 @@ The dwarves secure Deepcairn, Sylvaine's founder passes from the world, and Aure
 
 ### 0–500 AC
 
-The first five centuries of the new era bring Callowmere's early kings, colonies in Qasirah and the Saltmere isles, and the Morathine's arrival in Veyrecourt as heirs of Ys-Morath. Shub-Niggurath's curse of lycanthropy, with vampirism alongside it, spreads along the coasts until the Silver Purge.
+The first five centuries of the new era bring Callowmere's early kings, colonies in Qasirah and the Saltmere isles, and the Morathine's arrival in Veyrecourt as heirs of Ys-Morath. Ishvarra's curse of lycanthropy, with vampirism alongside it, spreads along the coasts until the Silver Purge.
 
 | Date | Event |
 | --- | --- |
@@ -563,10 +563,10 @@ The first five centuries of the new era bring Callowmere's early kings, colonies
 | 390 AC | A humanoid raid on Sylvaine ends in disaster, and some orcs are captured. |
 | 395 AC | The Morathine come south out of the far north as the ice retreats and colonize Veyrecourt. They are the heirs of Ys-Morath's human sorcerer caste, who kept the empire's fire-arts alive at its frozen edge for thirty-four centuries, and they see themselves as born to rule. |
 | 400 AC | Caelanthe is first recognized as a powerful eastern empire. |
-| 400 AC | Dún Mara shifts from fishing to trade and starts to grow. Aurelian clerics write down *The Song of the Hound* for the first time. Traders carrying Shub-Niggurath's curse of lycanthropy, and the curse of vampirism, which answers to no god or Unmade, settle in Tuathia's deep woods. |
+| 400 AC | Dún Mara shifts from fishing to trade and starts to grow. Aurelian clerics write down *The Song of the Hound* for the first time. Traders carrying Ishvarra's curse of lycanthropy, and the curse of vampirism, which answers to no god or Unmade, settle in Tuathia's deep woods. |
 | 400 AC | Austrheim raiders range as far south as Aurelion and as far north as Frostholm. The Northern Reaches mainland tribes suffer from both sea raiders and giant clans. |
 | 410 AC | Maldred traders unknowingly spread lycanthropy and vampirism to the seaside kingdoms. |
-| 443–445 AC | The Silver Purge: elven and human expeditions cleanse Greyholm, in the Saltmere isles, of Shub-Niggurath's lycanthropes, and the human population is decimated. |
+| 443–445 AC | The Silver Purge: elven and human expeditions cleanse Greyholm, in the Saltmere isles, of Ishvarra's lycanthropes, and the human population is decimated. |
 | 450 AC | The Morathine build the city of Brael. |
 | 450 AC | Bram Quickfinger leads a halfling slave revolt that breaks the hold of Cthulhu's cult on the Saltmere isles; the freed halflings sail to the island they name Open Isle. |
 | 475 AC | The forest elves found the trading port of Verdon. |
@@ -658,7 +658,7 @@ The last century brings Aurelion's conquest of Tuathia, Callowmere's merchant re
 | 975 AC | King Durgash unites the Shattered Reach, imposes the Durgash Code of Conduct and creates the Legion, threatening Callowmere's trade. Aurelion views the new military power with concern. |
 | 977–984 AC | A breakwater is built around the city of Port Corallis. In 980 the Council of Lords becomes the Corallis Tribunal, part elected and part appointed. |
 | 979–986 AC | Duke Aurek marries Lady Theodora Calvaris (979). Their children are born: Irina (980), Marcus (982) and Teodor (986). |
-| 980 AC | Shub-Niggurath's lycanthropes reappear in Saltmere, raising fears that some escaped the Silver Purge. |
+| 980 AC | Ishvarra's lycanthropes reappear in Saltmere, raising fears that some escaped the Silver Purge. |
 | 981 AC | Several thousand orcs and goblins attack Fort Runnels, the last Callowmere fort to come under direct assault. |
 | 984–990 AC | Orghai unites the clans of the Merget tribe (984). The Merget defeat the warring Mangut clans and put every Mangut male to the sword (985), and Orghai Khan wipes out the Khajin (986). The other clans band together into tribes for protection and fight one another (987–990). |
 | 985 AC | Empress Seraphine turns west and builds a new fortress city on the ruins of Cape Caela in Frostholm. |
@@ -674,7 +674,7 @@ The last century brings Aurelion's conquest of Tuathia, Callowmere's merchant re
 | 1000 AC | Trouble is beginning to stir again in the Five Hollows, a time ripe for adventurers. |
 | 1000 AC | Orghai Khan begins modernizing the Torghul. Foreign travelers are welcome at the Golden Court, while he turns Torghul aggression outward, probing the defenses of neighboring states. |
 | 1000 AC | In Veyrecourt, the Morathine hold only a single principality under the old Haalendoorn family, but still believe they are the land's rightful rulers. |
-| 1000 AC | **Beneath the surface.** The Binding is weakening. Ulzhai-Khan, Hastur's lich, still nurses his grudge in the Shattered Reach, above the caverns where Shub-Niggurath seethes. Cthulhu's cult works quietly along the southern coasts. Honor Island's dragon ships sail for Corallis, their designs fed by the dreams of the Ysari sleeping in Ithaqua's frozen library. Veyrecourt's wizard-princes bargain with the Chaos Lords and walk the road that Ys-Morath and Nekhara walked before them. Nyarlathotep walks free. |
+| 1000 AC | **Beneath the surface.** The Binding is weakening. Ulzhai-Khan, Hastur's lich, still nurses his grudge in the Shattered Reach, above the caverns where Ishvarra seethes. Cthulhu's cult works quietly along the southern coasts. Honor Island's dragon ships sail for Corallis, their designs fed by the dreams of the Ysari sleeping in Ithaqua's frozen library. Veyrecourt's wizard-princes bargain with the Chaos Lords and walk the road that Ys-Morath and Nekhara walked before them. Nyarlathotep walks free. |
 
 ## Appendix B: The calendar
 
