@@ -19,9 +19,6 @@ Every infringing item is part of the plan; none is optional.
   in `11_opener_veyrecourt`.
 - Gods book, GM's Book and Player's Guide (with its Acknowledgments) rebuilt and
   copied to their shipped folders in the repo. Not copied to Drive.
-- Open from the Gods-book prose: the Anhur entry says "always in the form of a
-  man" yet gives him extra arms, and follows D&DG's wording; reword it with the
-  Lords of Death pass (item 2).
 
 1. Check the rebuilt GM's Book and Gods book page by page (the user does
    this): the nine Vaelstone images, the new Unmade portraits, the Hrimmara,
@@ -39,7 +36,7 @@ Every infringing item is part of the plan; none is optional.
    (`reference/ddg_ocr.txt`, from the Internet Archive scan's OCR text; script
    `cmp.py` in the session scratchpad: 6-word runs shared with D&DG) flags
    nothing in these six Parts or the Unmade now. Tavoruk (Part IX) reworded too
-   (2026-12-18, clear). Remaining: the Lords of Death (Part XIII). Callowmere,
+   (2026-12-18, clear). **Lords of Death done 2026-12-18:** the Judge of the Dead's Powers (it followed D&DG's Yama) rewritten, numbers kept; Anhur's description, Powers and Clerics rewritten (extra arms now only when outnumbered). **Rewrite pass done 2026-12-18:** about 90 entries in Skaldmark, Aurelion, Nonhumans, Tavoruk, Mistveil, Tuath and Amaret had their descriptions, Powers and Clerics rewritten from the myths; all numbers and rules kept. Gods book rebuilt and copied to `gods/`. The word-overlap score is too crude to prove a clean result (it shares myth vocabulary and stat numbers), so a side-by-side read is the only real check. **Ixmorra done 2026-12-18:** her Powers were Lolth's set (a TSR/WotC character, so an IP problem); replaced with a new oath-and-web set; Gods book rebuilt and copied. **Ptah, Heracles and Tlazolteotl redone 2026-12-18** (second look found the first pass too close; rewritten more deeply, Gods book rebuilt and copied). **Full read-through done 2026-12-18:** every rewritten paragraph in the seven D&DG-based Parts was read next to the original, worst matches first, and the close ones rewritten (about 110 more paragraphs). What remains is one-line rule text, which can only be reworded; the stat lines themselves follow D&DG numbers (decision B). Callowmere,
    Corallis, Qasirah, Torghul, Veyrecourt and the Dragon Powers share nothing.
    Paraphrase that follows D&DG's structure is not caught by the check.
    Amaret replacements made: Apshai became Khepri, flame snakes became uraei,
